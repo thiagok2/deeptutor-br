@@ -1,0 +1,274 @@
+[
+ {
+  "chave": "q187",
+  "texto_base": "Na reta numérica da figura, as marcas estão igualmente espaçadas. Só duas marcas têm número.",
+  "enunciado": "Que número o ponto P representa?",
+  "alternativas": [
+   "30",
+   "4",
+   "50",
+   "40"
+  ],
+  "figura": "figura-q187.png"
+ },
+ {
+  "chave": "q188",
+  "texto_base": "Na reta numérica da figura, a distância entre duas marcas seguidas é sempre a mesma.",
+  "enunciado": "Que número o ponto M representa?",
+  "alternativas": [
+   "6",
+   "5",
+   "25",
+   "30"
+  ],
+  "figura": "figura-q188.png"
+ },
+ {
+  "chave": "q189",
+  "texto_base": "Na reta numérica da figura, as marcas estão igualmente espaçadas, e só as marcas do 100 e do 200 têm número.",
+  "enunciado": "Que número o ponto T representa?",
+  "alternativas": [
+   "180",
+   "130",
+   "150",
+   "175"
+  ],
+  "figura": "figura-q189.png"
+ },
+ {
+  "chave": "q190",
+  "texto_base": "Na reta numérica da figura, as marcas vão de 2 em 2 a partir do 0. Os pontos P, Q, R e S estão marcados.",
+  "enunciado": "Qual ponto representa o número 12?",
+  "alternativas": [
+   "S",
+   "Q",
+   "R",
+   "P"
+  ],
+  "figura": "figura-q190.png"
+ },
+ {
+  "chave": "q191",
+  "texto_base": "Ana tinha R$ 50,00 na conta do banco e fez uma compra de R$ 80,00 no débito, ficando com saldo negativo.",
+  "enunciado": "Qual é o saldo da conta de Ana depois da compra?",
+  "alternativas": [
+   "−R$ 130,00",
+   "R$ 30,00",
+   "R$ 130,00",
+   "−R$ 30,00"
+  ]
+ },
+ {
+  "chave": "q192",
+  "texto_base": "Numa cidade da serra, a temperatura de manhã era de −4 °C. À tarde, ela subiu 9 °C.",
+  "enunciado": "Qual era a temperatura à tarde?",
+  "alternativas": [
+   "5 °C",
+   "−13 °C",
+   "13 °C",
+   "−5 °C"
+  ]
+ },
+ {
+  "chave": "q193",
+  "texto_base": "Num jogo de perguntas, cada erro tira 3 pontos do jogador. Caio errou 6 perguntas.",
+  "enunciado": "Qual foi a variação nos pontos de Caio por causa dos erros?",
+  "alternativas": [
+   "−18 pontos",
+   "18 pontos",
+   "−9 pontos",
+   "−3 pontos"
+  ]
+ },
+ {
+  "chave": "q194",
+  "texto_base": "A conta de uma associação tinha saldo de R$ 400,00. Durante 4 meses seguidos, o saldo variou −R$ 150,00 por mês.",
+  "enunciado": "Qual era o saldo depois desses 4 meses?",
+  "alternativas": [
+   "R$ 200,00",
+   "−R$ 200,00",
+   "−R$ 1 000,00",
+   "R$ 1 000,00"
+  ]
+ },
+ {
+  "chave": "q195",
+  "texto_base": "Uma televisão custava R$ 1 200,00 e teve um aumento de 15%.",
+  "enunciado": "Qual é o novo preço da televisão?",
+  "alternativas": [
+   "R$ 180,00",
+   "R$ 1 215,00",
+   "R$ 1 380,00",
+   "R$ 1 020,00"
+  ]
+ },
+ {
+  "chave": "q196",
+  "texto_base": "Numa turma, 18 estudantes participam do coral. Eles são 45% dos estudantes da turma.",
+  "enunciado": "Quantos estudantes há na turma?",
+  "alternativas": [
+   "8",
+   "63",
+   "40",
+   "27"
+  ]
+ },
+ {
+  "chave": "q197",
+  "texto_base": "Um tênis custava R$ 250,00 e, na promoção, passou a custar R$ 200,00.",
+  "enunciado": "De quantos por cento foi o desconto?",
+  "alternativas": [
+   "25%",
+   "50%",
+   "20%",
+   "80%"
+  ]
+ },
+ {
+  "chave": "q198",
+  "texto_base": "O salário de Rosa era de R$ 2 000,00. Ela teve um aumento de 10% e, alguns meses depois, mais um aumento de 10% sobre o novo salário.",
+  "enunciado": "Qual é o salário de Rosa depois dos dois aumentos?",
+  "alternativas": [
+   "R$ 2 420,00",
+   "R$ 2 400,00",
+   "R$ 2 200,00",
+   "R$ 2 020,00"
+  ]
+ },
+ {
+  "chave": "q199",
+  "texto_base": "Mila forma quadrados enfileirados com palitos de fósforo, como mostra a figura. A figura 1 usa 4 palitos, a figura 2 usa 7 e a figura 3 usa 10.",
+  "enunciado": "Qual expressão dá o número de palitos da figura de número n?",
+  "alternativas": [
+   "4n",
+   "3n + 1",
+   "n + 3",
+   "3n"
+  ],
+  "figura": "figura-q199.png"
+ },
+ {
+  "chave": "q200",
+  "texto_base": "A sequência de números 5, 9, 13, 17, … segue sempre a mesma regra.",
+  "enunciado": "Qual expressão dá o termo que ocupa a posição n?",
+  "alternativas": [
+   "4n + 1",
+   "n + 4",
+   "5n",
+   "4n + 5"
+  ]
+ },
+ {
+  "chave": "q201",
+  "texto_base": "Na sequência da figura, cada figura é um quadrado formado por quadradinhos: a figura 1 tem 1 quadradinho, a figura 2 tem 4 e a figura 3 tem 9.",
+  "enunciado": "Qual expressão dá o número de quadradinhos da figura n?",
+  "alternativas": [
+   "n²",
+   "2n",
+   "3n − 2",
+   "n + 3"
+  ],
+  "figura": "figura-q201.png"
+ },
+ {
+  "chave": "q202",
+  "texto_base": "Numa festa, mesas quadradas são juntadas em fila. Com 1 mesa sentam 4 pessoas; com 2 mesas, 6 pessoas; com 3 mesas, 8 pessoas.",
+  "enunciado": "Qual expressão dá o número de pessoas que sentam com n mesas em fila?",
+  "alternativas": [
+   "2n + 4",
+   "4n",
+   "2n + 2",
+   "n + 4"
+  ]
+ },
+ {
+  "chave": "q203",
+  "texto_base": "Pensei num número x. O triplo desse número, diminuído de 7, é igual a 20.",
+  "enunciado": "Qual equação representa essa situação?",
+  "alternativas": [
+   "3x + 7 = 20",
+   "3(x − 7) = 20",
+   "x³ − 7 = 20",
+   "3x − 7 = 20"
+  ]
+ },
+ {
+  "chave": "q204",
+  "texto_base": "Pedro tem 5 anos a mais que Ana, e a soma das idades dos dois é 31 anos. Chame de x a idade de Ana.",
+  "enunciado": "Qual equação representa essa situação?",
+  "alternativas": [
+   "5x = 31",
+   "x + 5 = 31",
+   "x + (x + 5) = 31",
+   "x + 5x = 31"
+  ]
+ },
+ {
+  "chave": "q205",
+  "texto_base": "Um número somado com a sua metade dá 45. Chame esse número de x.",
+  "enunciado": "Qual equação representa essa situação?",
+  "alternativas": [
+   "2x + x/2 = 45",
+   "x/2 = 45",
+   "x + 2x = 45",
+   "x + x/2 = 45"
+  ]
+ },
+ {
+  "chave": "q206",
+  "texto_base": "Um táxi cobra R$ 5,00 fixos mais R$ 3,00 por quilômetro rodado. Lia tem no máximo R$ 50,00 para pagar a corrida. Chame de x o número de quilômetros.",
+  "enunciado": "Qual inequação representa os quilômetros que Lia pode rodar?",
+  "alternativas": [
+   "3 + 5x ≤ 50",
+   "5 + 3x ≥ 50",
+   "5 + 3x ≤ 50",
+   "5 + 3x = 50"
+  ]
+ },
+ {
+  "chave": "q207",
+  "texto_base": "O mapa mostra as ruas de um bairro, vistas de cima, com a direção norte (N) indicada. Saindo da escola, Téo andou 2 quarteirões para o norte e, depois, 3 quarteirões para o leste.",
+  "enunciado": "Aonde Téo chegou?",
+  "alternativas": [
+   "Praça",
+   "Igreja",
+   "Hospital",
+   "Mercado"
+  ],
+  "figura": "figura-q207.png"
+ },
+ {
+  "chave": "q208",
+  "texto_base": "O mapa mostra as ruas de um bairro, vistas de cima, com a direção norte (N) indicada. Lara sai de casa caminhando para o norte. Anda 1 quarteirão, dobra à direita, anda 2 quarteirões, dobra à esquerda e anda mais 1 quarteirão.",
+  "enunciado": "Aonde Lara chega?",
+  "alternativas": [
+   "Posto",
+   "Feira",
+   "Escola",
+   "Clube"
+  ],
+  "figura": "figura-q208.png"
+ },
+ {
+  "chave": "q209",
+  "texto_base": "Ana e Lia estão em pé, uma de frente para a outra. Ana levanta a mão direita.",
+  "enunciado": "Do ponto de vista de Lia, a mão levantada fica de que lado?",
+  "alternativas": [
+   "Do lado esquerdo de Ana.",
+   "Do lado direito de Lia.",
+   "Não dá para saber de que lado fica.",
+   "Do lado esquerdo de Lia."
+  ]
+ },
+ {
+  "chave": "q210",
+  "texto_base": "Num desfile, a turma marcha em direção ao norte. A professora dá o comando: \"Virem à esquerda!\", e todos giram um quarto de volta.",
+  "enunciado": "Para que direção a turma fica virada depois do comando?",
+  "alternativas": [
+   "Sul",
+   "Leste",
+   "Oeste",
+   "Norte"
+  ]
+ }
+]

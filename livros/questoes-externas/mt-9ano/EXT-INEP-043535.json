@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-043535",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D26",
+ "nivel": 4,
+ "bloom": "APLICAR",
+ "texto_base": "Uma casa tem 3,88 metros de altura. Um engenheiro foi contratado para projetar um segundo andar e foi informado que a prefeitura só permite construir casas de dois andares com altura de até 7,80 metros.",
+ "enunciado": "Qual deve ser a altura máxima, em metros, do segundo andar?",
+ "alternativas": [
+  "3,92",
+  "4,00",
+  "4,92",
+  "11,68"
+ ],
+ "gabarito": "A",
+ "nota_pedagogica": "Descritor D26 (nível 4). 7,80 − 3,88 = 3,92 (A). B arredonda as medidas antes de subtrair. C erra o empréstimo na subtração. D soma em vez de subtrair.",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_043535. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "A",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "7,80 − 3,88 = 3,92."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "7,80 − 3,88 = 3,92; distratores coerentes."
+  }
+ }
+}

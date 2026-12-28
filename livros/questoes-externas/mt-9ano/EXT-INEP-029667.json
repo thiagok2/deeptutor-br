@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-029667",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D11",
+ "nivel": 6,
+ "bloom": "APLICAR",
+ "texto_base": "Exatamente no centro de uma mesa redonda de 1 m de raio, foi colocado um prato de 30 cm de diâmetro, com doces e salgados para uma festa de final de ano.",
+ "enunciado": "Qual a distância entre a borda desse prato e a borda da mesa?",
+ "alternativas": [
+  "115 cm.",
+  "85 cm.",
+  "70 cm.",
+  "20 cm."
+ ],
+ "gabarito": "B",
+ "nota_pedagogica": "Descritor D11 (nível 6). Raio da mesa: 100 cm; raio do prato: 15 cm (metade do diâmetro). Distância entre as bordas: 100 − 15 = 85 cm (B). C usa o diâmetro do prato (100 − 30). A soma os raios (100 + 15). D toma 1 m como diâmetro da mesa (raio 50 cm) e subtrai o diâmetro do prato (50 − 30).",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_029667. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "B",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "Raio da mesa 100 cm − raio do prato 15 cm = 85 cm."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "100 − 15 = 85 cm; A e C bem explicados (explicação da D, 'confunde unidades', é vaga)."
+  }
+ }
+}

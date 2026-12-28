@@ -1,0 +1,648 @@
+[
+  {
+    "chave": "q399",
+    "id": "N7-MT-399",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "O tampo de uma mesa tem a forma de um pentágono. A soma dos ângulos internos de um pentágono é 540°. Quatro cantos do tampo medem 100°, 110°, 120° e 90°.",
+    "enunciado": "Quanto mede o quinto canto?",
+    "alternativas": [
+      "60°",
+      "120°",
+      "420°",
+      "140°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA27 (nível 1). 540 − (100 + 110 + 120 + 90) = 540 − 420 = 120 (B). A faz 420 − 360, como se fosse quadrilátero. C para na soma dos quatro. D erra a subtração."
+  },
+  {
+    "chave": "q400",
+    "id": "N7-MT-400",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A soma dos ângulos internos de um octógono é 1 080°. A placa de PARE tem a forma de um octógono regular.",
+    "enunciado": "Quanto mede cada ângulo interno da placa?",
+    "alternativas": [
+      "1 080°",
+      "135°",
+      "145°",
+      "120°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA27 (nível 2). 1 080 ÷ 8 = 135 (B). A é a soma. C erra a divisão. D é o ângulo do hexágono regular."
+  },
+  {
+    "chave": "q401",
+    "id": "N7-MT-401",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Cada ângulo interno de um polígono regular mede 108°. Num polígono de n lados, a soma dos ângulos internos é (n − 2) × 180°.",
+    "enunciado": "Quantos lados tem esse polígono?",
+    "alternativas": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA27 (nível 3). Com 5 lados, a soma é 540° e 540 ÷ 5 = 108 (A). B dá 120°. C dá 135°. D dá 60°."
+  },
+  {
+    "chave": "q402",
+    "id": "N7-MT-402",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA28",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Fluxograma para desenhar um quadrado:\n1. Trace um lado de 4 cm.\n2. Gire 90° no mesmo sentido.\n3. Volte ao passo 1 até completar a figura.",
+    "enunciado": "Quantas vezes, ao todo, o passo 1 é feito?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "90"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA28 (nível 1). O quadrado tem 4 lados (C). B esquece um lado. A desenha só dois. D confunde com o giro."
+  },
+  {
+    "chave": "q403",
+    "id": "N7-MT-403",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA28",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia vai escrever o fluxograma para desenhar um triângulo equilátero com régua e transferidor.",
+    "enunciado": "Qual ângulo interno ela deve marcar entre um lado e o seguinte?",
+    "alternativas": [
+      "180°",
+      "90°",
+      "120°",
+      "60°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA28 (nível 1). Os ângulos internos do triângulo equilátero medem 60° (D). B é do quadrado. C é o giro de fora. A é a meia volta."
+  },
+  {
+    "chave": "q404",
+    "id": "N7-MT-404",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA28",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Fluxograma do robô para desenhar um hexágono regular:\n1. Ande 3 cm.\n2. Gire ___ graus.\n3. Repita 6 vezes.\nNo fim, o robô terá dado uma volta completa, de 360°.",
+    "enunciado": "Quantos graus o robô deve girar no passo 2?",
+    "alternativas": [
+      "360",
+      "120",
+      "6",
+      "60"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA28 (nível 2). Seis giros iguais somam 360°: cada um vale 60 (D). B é o ângulo interno. C é o número de lados. A é a volta inteira."
+  },
+  {
+    "chave": "q405",
+    "id": "N7-MT-405",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA28",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Fluxograma: \"Repita 5 vezes: ande 5 cm e gire 72°.\"",
+    "enunciado": "Que figura o fluxograma desenha?",
+    "alternativas": [
+      "Um triângulo equilátero",
+      "Um hexágono regular",
+      "Um quadrado",
+      "Um pentágono regular"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA28 (nível 2). 5 lados iguais e 5 × 72° = 360°: pentágono regular (D). B teria 6 lados. C, 4 lados e giros de 90°. A, 3 lados e giros de 120°."
+  },
+  {
+    "chave": "q406",
+    "id": "N7-MT-406",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA28",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa escreveu o fluxograma: \"Repita 6 vezes: trace 4 cm e gire 90°.\" Ele queria um quadrado.",
+    "enunciado": "O que acontece quando o fluxograma é seguido?",
+    "alternativas": [
+      "Não sai figura fechada nenhuma.",
+      "Sai um hexágono, porque há 6 repetições.",
+      "Sai um retângulo de 4 cm por 6 cm.",
+      "Sai o quadrado, e 2 lados são traçados de novo por cima."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA28 (nível 3). Com giros de 90°, a figura fecha em 4 lados; as 2 repetições a mais passam por cima (D). B esquece o giro de 90°. C inventa medidas. A: a figura fecha no 4º lado."
+  },
+  {
+    "chave": "q407",
+    "id": "N7-MT-407",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA29",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A corrida de rua da cidade tem 2,5 km. Um quilômetro tem 1 000 metros.",
+    "enunciado": "Quantos metros tem a corrida?",
+    "alternativas": [
+      "250",
+      "2 500",
+      "25",
+      "25 000"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA29 (nível 1). 2,5 × 1 000 = 2 500 (B). A, C e D erram a quantidade de zeros."
+  },
+  {
+    "chave": "q408",
+    "id": "N7-MT-408",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA29",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "O filme durou 1 hora e 15 minutos.",
+    "enunciado": "Quantos minutos durou o filme?",
+    "alternativas": [
+      "65",
+      "115",
+      "75",
+      "90"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA29 (nível 1). 60 + 15 = 75 (C). B lê 1h15 como 115. A usa 50 minutos por hora. D soma meia hora."
+  },
+  {
+    "chave": "q409",
+    "id": "N7-MT-409",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA29",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para a festa, a turma precisa de 3 litros de refrigerante. Cada garrafa tem 600 mL. Um litro tem 1 000 mL.",
+    "enunciado": "Quantas garrafas a turma precisa comprar?",
+    "alternativas": [
+      "5",
+      "3",
+      "6",
+      "2"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA29 (nível 2). 3 000 ÷ 600 = 5 (A). B confunde garrafas com litros. C e D erram a divisão."
+  },
+  {
+    "chave": "q410",
+    "id": "N7-MT-410",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA29",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma receita de doce para a escola pede 2 kg de açúcar. O açúcar é vendido em pacotes de 250 g.",
+    "enunciado": "Quantos pacotes são necessários?",
+    "alternativas": [
+      "8",
+      "4",
+      "2",
+      "12"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA29 (nível 2). 2 kg = 2 000 g; 2 000 ÷ 250 = 8 (A). B usa pacotes de 500 g. C confunde pacotes com quilos. D erra a conta."
+  },
+  {
+    "chave": "q411",
+    "id": "N7-MT-411",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA29",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Uma sala retangular mede 4 m por 3 m. O arquiteto precisa escrever a área dela em centímetros quadrados. Um metro tem 100 cm.",
+    "enunciado": "Qual é a área da sala em cm²?",
+    "alternativas": [
+      "120 000 cm²",
+      "1 200 cm²",
+      "12 000 cm²",
+      "1 200 000 cm²"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA29 (nível 3). 400 cm × 300 cm = 120 000 cm², ou 12 m² × 10 000 (A). B multiplica 12 por 100, como se fosse medida de comprimento. C e D erram a quantidade de zeros."
+  },
+  {
+    "chave": "q412",
+    "id": "N7-MT-412",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA30",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma caixa de sapato tem a forma de bloco retangular, com 10 cm de comprimento, 5 cm de largura e 4 cm de altura.",
+    "enunciado": "Qual é o volume da caixa?",
+    "alternativas": [
+      "200 cm³",
+      "19 cm³",
+      "50 cm³",
+      "400 cm³"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA30 (nível 1). 10 × 5 × 4 = 200 (A). B soma as medidas. C esquece a altura. D dobra o resultado."
+  },
+  {
+    "chave": "q413",
+    "id": "N7-MT-413",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA30",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma caixa com 1 dm³ de volume comporta 1 litro. Um recipiente em forma de bloco mede 2 dm por 4 dm por 1 dm.",
+    "enunciado": "Quantos litros cabem no recipiente?",
+    "alternativas": [
+      "7",
+      "8",
+      "4",
+      "16"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA30 (nível 1). 2 × 4 × 1 = 8 dm³ = 8 litros (B). A soma as medidas. C usa só uma delas. D dobra."
+  },
+  {
+    "chave": "q414",
+    "id": "N7-MT-414",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA30",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A caixa d'água de uma casa tem forma de bloco: 2 m de comprimento, 1,5 m de largura e 1 m de altura. Cada metro cúbico comporta 1 000 litros.",
+    "enunciado": "Quantos litros cabem na caixa d'água?",
+    "alternativas": [
+      "3 000",
+      "4 500",
+      "300",
+      "30 000"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA30 (nível 2). 2 × 1,5 × 1 = 3 m³ = 3 000 litros (A). B soma as medidas e multiplica por 1 000. C e D erram os zeros."
+  },
+  {
+    "chave": "q415",
+    "id": "N7-MT-415",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA30",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um aquário tem 50 cm de comprimento, 30 cm de largura e 40 cm de altura. Ele está com água até 30 cm de altura. Um litro tem 1 000 cm³.",
+    "enunciado": "Quantos litros de água há no aquário?",
+    "alternativas": [
+      "60",
+      "45",
+      "4,5",
+      "450"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA30 (nível 2). 50 × 30 × 30 = 45 000 cm³ = 45 litros (B). A usa a altura do aquário. C e D erram a conversão."
+  },
+  {
+    "chave": "q416",
+    "id": "N7-MT-416",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA30",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma fábrica vai fazer uma caixa nova dobrando o comprimento, a largura e a altura da caixa antiga.",
+    "enunciado": "O que acontece com o volume?",
+    "alternativas": [
+      "Fica 6 vezes maior",
+      "Fica 2 vezes maior",
+      "Fica 8 vezes maior",
+      "Fica 4 vezes maior"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA30 (nível 3). 2 × 2 × 2 = 8 (C). B dobra uma vez só. A soma os três dobros. D dobra só duas medidas."
+  },
+  {
+    "chave": "q417",
+    "id": "N7-MT-417",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A área de um losango é dada por (diagonal maior × diagonal menor) ÷ 2. Um canteiro em forma de losango tem diagonais de 6 m e 4 m.",
+    "enunciado": "Qual é a área do canteiro?",
+    "alternativas": [
+      "24 m²",
+      "12 m²",
+      "10 m²",
+      "20 m²"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA31 (nível 1). 6 × 4 ÷ 2 = 12 (B). A esquece de dividir. C soma as diagonais. D usa o perímetro de um retângulo 6 por 4."
+  },
+  {
+    "chave": "q418",
+    "id": "N7-MT-418",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um terreno retangular de 8 m por 5 m foi dividido por uma cerca na diagonal, formando dois triângulos iguais.",
+    "enunciado": "Qual é a área de cada triângulo?",
+    "alternativas": [
+      "13 m²",
+      "40 m²",
+      "20 m²",
+      "26 m²"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA31 (nível 2). O retângulo tem 40 m²; cada triângulo é metade: 20 (C). B é o retângulo inteiro. A soma os lados. D é o perímetro."
+  },
+  {
+    "chave": "q419",
+    "id": "N7-MT-419",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um paralelogramo tem 48 m² de área, e sua base mede 8 m.",
+    "enunciado": "Quanto mede a altura do paralelogramo?",
+    "alternativas": [
+      "6 m",
+      "40 m",
+      "384 m",
+      "12 m"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA31 (nível 2). Área = base × altura, então 48 ÷ 8 = 6 (A). B subtrai. C multiplica. D divide por 4."
+  },
+  {
+    "chave": "q420",
+    "id": "N7-MT-420",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um paralelogramo tem lados de 10 m e 6 m, e a altura relativa ao lado de 10 m mede 5 m. Rui calculou a área fazendo 10 × 6 = 60 m².",
+    "enunciado": "O que está errado no cálculo de Rui?",
+    "alternativas": [
+      "Devia somar os lados; o certo é 32 m².",
+      "Nada: a área é mesmo 60 m².",
+      "Usou o lado inclinado no lugar da altura; o certo é 50 m².",
+      "Devia dividir por 2; o certo é 30 m²."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA31 (nível 3). A área é base × altura: 10 × 5 = 50 (C). B aceita o erro. A calcula o perímetro. D trata a figura como triângulo."
+  },
+  {
+    "chave": "q421",
+    "id": "N7-MT-421",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um triângulo e um retângulo têm a mesma base, de 6 cm, e a mesma altura, de 4 cm.",
+    "enunciado": "Qual é a relação entre as áreas deles?",
+    "alternativas": [
+      "As duas áreas são iguais.",
+      "A do triângulo é metade da do retângulo.",
+      "A do triângulo é o dobro da do retângulo.",
+      "A do triângulo é um terço da do retângulo."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA31 (nível 3). Retângulo: 24 cm²; triângulo: 12 cm² (B). A e C esquecem a divisão por 2 ou a invertem. D usa um terço."
+  },
+  {
+    "chave": "q422",
+    "id": "N7-MT-422",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma figura em forma de L é formada por dois retângulos que não se sobrepõem: um de 5 m por 2 m e outro de 3 m por 2 m.",
+    "enunciado": "Qual é a área da figura?",
+    "alternativas": [
+      "24 m²",
+      "12 m²",
+      "30 m²",
+      "16 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA32 (nível 1). 10 + 6 = 16 (D). B soma os lados. C multiplica 5 × 3 × 2. A erra uma das áreas."
+  },
+  {
+    "chave": "q423",
+    "id": "N7-MT-423",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A fachada de uma casinha de brinquedo é formada por um quadrado de 6 cm de lado e, em cima, um triângulo de base 6 cm e altura 2 cm.",
+    "enunciado": "Qual é a área da fachada?",
+    "alternativas": [
+      "38 cm²",
+      "48 cm²",
+      "36 cm²",
+      "42 cm²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA32 (nível 1). 36 + (6 × 2 ÷ 2) = 36 + 6 = 42 (D). B esquece de dividir o triângulo por 2. C esquece o triângulo. A soma só a altura."
+  },
+  {
+    "chave": "q424",
+    "id": "N7-MT-424",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma cruz foi montada com 5 quadrados iguais, de 2 cm de lado, sem sobreposição.",
+    "enunciado": "Qual é a área da cruz?",
+    "alternativas": [
+      "20 cm²",
+      "10 cm²",
+      "40 cm²",
+      "25 cm²"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA32 (nível 1). Cada quadrado tem 4 cm²; 5 × 4 = 20 (A). B usa 2 cm² por quadrado. C dobra. D usa 5 × 5."
+  },
+  {
+    "chave": "q425",
+    "id": "N7-MT-425",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "De uma placa retangular de 10 cm por 6 cm, foi recortado um furo quadrado de 2 cm de lado.",
+    "enunciado": "Qual é a área que sobrou da placa?",
+    "alternativas": [
+      "58 cm²",
+      "56 cm²",
+      "60 cm²",
+      "52 cm²"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA32 (nível 2). 60 − 4 = 56 (B). A tira só 2. C esquece o furo. D tira 8."
+  },
+  {
+    "chave": "q426",
+    "id": "N7-MT-426",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um canteiro tem a forma de um trapézio que pode ser dividido em um retângulo de 6 m por 4 m e um triângulo de base 2 m e altura 4 m.",
+    "enunciado": "Qual é a área do canteiro?",
+    "alternativas": [
+      "26 m²",
+      "32 m²",
+      "24 m²",
+      "28 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA32 (nível 2). 24 + (2 × 4 ÷ 2) = 24 + 4 = 28 (D). B esquece de dividir o triângulo. C esquece o triângulo. A usa metade de 4."
+  },
+  {
+    "chave": "q427",
+    "id": "N7-MT-427",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "A planta de uma sala em L é um retângulo de 8 m por 6 m do qual falta um canto de 3 m por 2 m. Lia calculou 8 × 6 − 3 × 2. Rui dividiu a sala em dois retângulos e calculou 8 × 4 + 5 × 2.",
+    "enunciado": "Quem chegou à área certa?",
+    "alternativas": [
+      "Os dois, pois ambos chegam a 42 m².",
+      "Só Lia, pois descontou o canto.",
+      "Só Rui, pois somou as partes.",
+      "Nenhum, pois a área é 48 m²."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA32 (nível 3). 48 − 6 = 42 e 32 + 10 = 42: caminhos diferentes, mesma área (A). B e C acham que só um caminho vale. D esquece o canto que falta."
+  },
+  {
+    "chave": "q428",
+    "id": "N7-MT-428",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O número π é a razão entre o contorno de qualquer circunferência e o seu diâmetro.",
+    "enunciado": "Qual é o valor aproximado de π usado com mais frequência na escola?",
+    "alternativas": [
+      "31,4",
+      "2,14",
+      "3,14",
+      "1,41"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA33 (nível 1). π vale cerca de 3,14 (C). B erra o primeiro algarismo. A erra a vírgula. D troca os algarismos."
+  },
+  {
+    "chave": "q429",
+    "id": "N7-MT-429",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma tampa de panela tem 10 cm de diâmetro. Use π ≈ 3,14.",
+    "enunciado": "Qual é, aproximadamente, o comprimento do contorno da tampa?",
+    "alternativas": [
+      "31,4 cm",
+      "13,14 cm",
+      "62,8 cm",
+      "15,7 cm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA33 (nível 1). Contorno = π × diâmetro = 3,14 × 10 (A). B soma. C usa o dobro do diâmetro. D usa a metade."
+  },
+  {
+    "chave": "q430",
+    "id": "N7-MT-430",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A roda-gigante do parque tem 20 m de raio. Use π ≈ 3.",
+    "enunciado": "Quantos metros uma cadeira percorre numa volta completa?",
+    "alternativas": [
+      "120 m",
+      "60 m",
+      "40 m",
+      "1 200 m"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA33 (nível 2). Diâmetro 40 m; 3 × 40 = 120 (A). B usa o raio no lugar do diâmetro. C é o diâmetro. D erra um zero."
+  },
+  {
+    "chave": "q431",
+    "id": "N7-MT-431",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O contorno de uma lata de leite mede 62,8 cm. Use π ≈ 3,14.",
+    "enunciado": "Quanto mede o diâmetro da lata?",
+    "alternativas": [
+      "20 cm",
+      "10 cm",
+      "197,2 cm",
+      "31,4 cm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA33 (nível 3). Diâmetro = contorno ÷ π = 62,8 ÷ 3,14 = 20 (A). B é o raio. C multiplica. D divide por 2."
+  },
+  {
+    "chave": "q432",
+    "id": "N7-MT-432",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Pedro mediu três tampas com barbante e dividiu o contorno pelo diâmetro de cada uma. Achou 3,1; 3,2 e 3,15.",
+    "enunciado": "Por que ele não achou exatamente 3,14 nas três?",
+    "alternativas": [
+      "Por erros de medida; a razão é a mesma em toda circunferência.",
+      "Porque cada tampa tem um valor de π diferente.",
+      "Porque π só vale para circunferências grandes.",
+      "Porque ele deveria dividir o diâmetro pelo contorno."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA33 (nível 3). π é constante; as diferenças vêm da medida com barbante (A). B e C negam que π seja constante. D inverte a razão."
+  }
+]

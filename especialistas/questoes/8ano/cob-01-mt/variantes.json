@@ -1,0 +1,515 @@
+[
+  {
+    "chave": "q301",
+    "id": "N8-MT-301",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma colônia de bactérias dobra a cada hora. Começou com 1 bactéria.",
+    "enunciado": "Quantas bactérias haverá depois de 6 horas, ou seja, 2⁶?",
+    "alternativas": [
+      "64",
+      "12",
+      "36",
+      "32"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA01 (nível 1). 2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64 (A). B faz 2 × 6. C faz 6 × 6. D para em 2⁵."
+  },
+  {
+    "chave": "q302",
+    "id": "N8-MT-302",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um vírus mede cerca de 1 × 10⁻⁷ m.",
+    "enunciado": "Qual é essa medida escrita como número decimal?",
+    "alternativas": [
+      "−10 000 000 m",
+      "0,000001 m",
+      "10 000 000 m",
+      "0,0000001 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA01 (nível 2). 10⁻⁷ é um décimo de milionésimo: 0,0000001 (D). B tem um zero a menos. C usa o expoente positivo. A acha que o expoente negativo torna o número negativo."
+  },
+  {
+    "chave": "q303",
+    "id": "N8-MT-303",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um HD guarda 2 × 10¹² bytes. Uma foto ocupa 4 × 10⁶ bytes.",
+    "enunciado": "Quantas fotos cabem no HD?",
+    "alternativas": [
+      "5 × 10⁶",
+      "8 × 10¹⁸",
+      "2 × 10⁶",
+      "5 × 10⁵"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA01 (nível 3). 2 ÷ 4 = 0,5 e 10¹² ÷ 10⁶ = 10⁶; 0,5 × 10⁶ = 5 × 10⁵ (D). B multiplica. C divide 4 por 2 e os expoentes. A esquece de ajustar a vírgula."
+  },
+  {
+    "chave": "q304",
+    "id": "N8-MT-304",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Um tabuleiro quadrado de xadrez tem 64 casas iguais.",
+    "enunciado": "Quantas casas há em cada lado do tabuleiro?",
+    "alternativas": [
+      "32",
+      "8",
+      "16",
+      "6"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA02 (nível 1). √64 = 8 (B). A divide por 2. C divide por 4. D erra a raiz."
+  },
+  {
+    "chave": "q305",
+    "id": "N8-MT-305",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A potência 5² = 25 e a raiz √25 = 5 são operações relacionadas.",
+    "enunciado": "Que relação existe entre elas?",
+    "alternativas": [
+      "A raiz quadrada é a metade do número: √25 = 12,5.",
+      "A raiz quadrada desfaz o quadrado: √(5²) = 5.",
+      "As duas dão sempre o mesmo resultado.",
+      "O quadrado de um número é o dobro dele."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA02 (nível 2). Radiciação é a operação inversa da potenciação (B). A confunde raiz com metade. C ignora a diferença entre 25 e 5. D confunde quadrado com dobro."
+  },
+  {
+    "chave": "q306",
+    "id": "N8-MT-306",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma praça quadrada tem 200 m² de área. A prefeitura quer cercá-la e precisa estimar o lado, que é √200.",
+    "enunciado": "Qual é a melhor estimativa para o lado da praça?",
+    "alternativas": [
+      "100 m",
+      "Pouco mais de 14 m",
+      "Pouco menos de 14 m",
+      "50 m"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA02 (nível 3). 14² = 196 e 15² = 225; 200 fica logo acima de 196 (B). A divide por 2. C erra o lado da estimativa. D divide por 4."
+  },
+  {
+    "chave": "q307",
+    "id": "N8-MT-307",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma sorveteria oferece 5 sabores de sorvete e 2 tipos de casquinha. Cada sorvete tem um sabor e uma casquinha.",
+    "enunciado": "Quantas combinações diferentes são possíveis?",
+    "alternativas": [
+      "10",
+      "7",
+      "25",
+      "3"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA03 (nível 1). 5 × 2 = 10 (A). B soma. C faz 5 × 5. D subtrai."
+  },
+  {
+    "chave": "q308",
+    "id": "N8-MT-308",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na eleição do grêmio, 6 alunos se candidataram. Serão escolhidos um presidente e um vice, que devem ser pessoas diferentes.",
+    "enunciado": "De quantas maneiras a dupla presidente e vice pode ser formada?",
+    "alternativas": [
+      "36",
+      "30",
+      "12",
+      "11"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA03 (nível 2). 6 opções para presidente e 5 para vice: 30 (B). A deixa repetir a pessoa. C faz 6 × 2. D soma 6 + 5."
+  },
+  {
+    "chave": "q309",
+    "id": "N8-MT-309",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Para ir de casa à escola, Lia passa pela praça. De casa à praça há 3 caminhos; da praça à escola há 4. Ela quer ir e voltar sem repetir na volta nenhum dos caminhos usados na ida.",
+    "enunciado": "Quantos trajetos de ida e volta são possíveis?",
+    "alternativas": [
+      "72",
+      "144",
+      "24",
+      "12"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA03 (nível 3). Ida: 3 × 4 = 12; volta: 2 × 3 = 6; 12 × 6 = 72 (A). B deixa repetir os caminhos. C soma 12 + 12. D conta só a ida."
+  },
+  {
+    "chave": "q310",
+    "id": "N8-MT-310",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "O preço da passagem de ônibus era R$ 5,00 e subiu 20%.",
+    "enunciado": "Qual é o novo preço da passagem?",
+    "alternativas": [
+      "R$ 5,20",
+      "R$ 6,00",
+      "R$ 25,00",
+      "R$ 7,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA04 (nível 1). 20% de 5 = 1; 5 + 1 = 6 (B). A soma 20 centavos. C soma 20. D soma 2."
+  },
+  {
+    "chave": "q311",
+    "id": "N8-MT-311",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma loja vende uma geladeira por R$ 2 000,00 à vista ou em 10 parcelas de R$ 230,00.",
+    "enunciado": "Quantos por cento a mais se paga comprando parcelado?",
+    "alternativas": [
+      "30%",
+      "15%",
+      "10%",
+      "23%"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA04 (nível 2). Parcelado: 2 300; diferença de 300 sobre 2 000 = 15% (B). A usa a diferença como porcentagem. C usa o número de parcelas. D usa o valor da parcela."
+  },
+  {
+    "chave": "q312",
+    "id": "N8-MT-312",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma loja deu dois descontos seguidos num tênis: primeiro 20% e, sobre o novo preço, mais 10%.",
+    "enunciado": "Qual foi o desconto total sobre o preço original?",
+    "alternativas": [
+      "28%",
+      "30%",
+      "20%",
+      "2%"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA04 (nível 3). Paga-se 0,8 × 0,9 = 0,72 do preço, isto é, 28% de desconto (A). B soma os descontos. C considera só o primeiro. D multiplica 20% × 10%."
+  },
+  {
+    "chave": "q313",
+    "id": "N8-MT-313",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Números: 0,5; 0,121212…; 0,75; 0,2.",
+    "enunciado": "Qual deles é uma dízima periódica?",
+    "alternativas": [
+      "0,2",
+      "0,5",
+      "0,75",
+      "0,121212…"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA05 (nível 1). Só 0,121212… repete o período \"12\" sem fim (D). B, C e A são decimais exatos."
+  },
+  {
+    "chave": "q314",
+    "id": "N8-MT-314",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A fração geratriz de uma dízima como 0,ab ab ab… é ab/99.",
+    "enunciado": "Qual fração gera a dízima 0,454545…?",
+    "alternativas": [
+      "45/100",
+      "45/99",
+      "4/9",
+      "45/90"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA05 (nível 2). Período de dois algarismos: 45/99 (B). A é o decimal exato 0,45. C usa só o 4. D usa 90 no denominador."
+  },
+  {
+    "chave": "q315",
+    "id": "N8-MT-315",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bruno dividiu 2 por 3 na calculadora e o visor mostrou 0,6666667.",
+    "enunciado": "Por que o último algarismo aparece como 7?",
+    "alternativas": [
+      "Porque 2 ÷ 3 termina mesmo em 7.",
+      "Porque o visor arredonda 0,666…",
+      "Porque a calculadora errou a conta.",
+      "Porque o período de 2/3 é 67."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA05 (nível 3). 2/3 = 0,666… sem fim; o visor corta e arredonda (B). A nega que seja dízima. C culpa a calculadora. D inventa um período."
+  },
+  {
+    "chave": "q316",
+    "id": "N8-MT-316",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A área de um quadrado de lado ℓ é ℓ².",
+    "enunciado": "Qual é a área de um quadrado de lado 1,5 m?",
+    "alternativas": [
+      "6 m²",
+      "3 m²",
+      "1,25 m²",
+      "2,25 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA06 (nível 1). 1,5 × 1,5 = 2,25 (D). B faz 2 × 1,5. C erra a multiplicação. A é o perímetro."
+  },
+  {
+    "chave": "q317",
+    "id": "N8-MT-317",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa planilha, a coluna do total usa a fórmula T = 3a − 2b.",
+    "enunciado": "Qual é o valor de T para a = 4 e b = −5?",
+    "alternativas": [
+      "2",
+      "22",
+      "−22",
+      "−2"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA06 (nível 2). 12 − 2 × (−5) = 12 + 10 = 22 (B). A faz 12 − 10. C troca o sinal de 22. D troca o sinal de 2."
+  },
+  {
+    "chave": "q318",
+    "id": "N8-MT-318",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia e Rui calcularam 4(x + 3) para x = 5. Lia fez 4 × 8 = 32. Rui fez 4 × 5 + 3 = 23.",
+    "enunciado": "Quem acertou, e por quê?",
+    "alternativas": [
+      "Rui, porque fez a multiplicação primeiro.",
+      "Lia, porque o 4 multiplica todo o parêntese.",
+      "Os dois, porque são jeitos diferentes da mesma conta.",
+      "Nenhum; o certo é 4 + 5 + 3 = 12."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA06 (nível 3). 4(x + 3) = 4x + 12 = 20 + 12 = 32 (B). A esquece de multiplicar o 3. C aceita resultados diferentes. D troca multiplicação por soma."
+  },
+  {
+    "chave": "q319",
+    "id": "N8-MT-319",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Lia comprou canetas de R$ 2,00 e borrachas de R$ 1,00 e gastou R$ 7,00. Com x canetas e y borrachas, vale 2x + y = 7.",
+    "enunciado": "Qual compra é possível?",
+    "alternativas": [
+      "4 canetas e 1 borracha",
+      "3 canetas e 2 borrachas",
+      "1 caneta e 6 borrachas",
+      "2 canetas e 3 borrachas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA07 (nível 1). 2 × 2 + 3 = 7 (D). B dá 8. C dá 8. A dá 9."
+  },
+  {
+    "chave": "q320",
+    "id": "N8-MT-320",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Os pares (0, 4), (1, 3), (2, 2) e (3, 1) foram marcados no plano cartesiano.",
+    "enunciado": "O que se pode afirmar sobre esses pontos?",
+    "alternativas": [
+      "Formam um quadrado.",
+      "Estão na reta de equação y = x + 4.",
+      "Estão alinhados na reta x + y = 4.",
+      "Não seguem nenhuma regra."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA07 (nível 2). Em todos, x + y = 4, e os pontos ficam numa mesma reta (C). B só vale para (0, 4). A e D ignoram a regra."
+  },
+  {
+    "chave": "q321",
+    "id": "N8-MT-321",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num jogo, cada acerto vale 2 pontos e cada erro tira 1 ponto. Gil fez 10 pontos. Chamando de a os acertos e de e os erros, vale 2a − e = 10.",
+    "enunciado": "Qual afirmação é correta?",
+    "alternativas": [
+      "Gil fez 5 acertos e 5 erros.",
+      "Só existe uma: 5 acertos e nenhum erro.",
+      "Não existe combinação que dê 10 pontos.",
+      "Há várias combinações, como 5 acertos e 0 erro."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA07 (nível 3). Uma equação com duas incógnitas tem várias soluções: 2 × 5 − 0 = 10 e 2 × 6 − 2 = 10 (D). B só vê uma. C ignora as soluções. A dá 2 × 5 − 5 = 5."
+  },
+  {
+    "chave": "q322",
+    "id": "N8-MT-322",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na feira, 2 abacaxis e 1 melão custam R$ 14,00; 1 abacaxi e 1 melão custam R$ 10,00. Use a para abacaxi e m para melão.",
+    "enunciado": "Qual sistema representa a situação?",
+    "alternativas": [
+      "2a + m = 10 e a + m = 14",
+      "a + 2m = 14 e a + m = 10",
+      "2a + m = 14 e a + m = 10",
+      "2am = 14 e am = 10"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA08 (nível 1). Traduz as duas compras (C). B troca as quantidades. A troca os totais. D multiplica as letras."
+  },
+  {
+    "chave": "q323",
+    "id": "N8-MT-323",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na cantina, 3 pastéis e 2 sucos custam R$ 19,00; 1 pastel e 2 sucos custam R$ 11,00.",
+    "enunciado": "Quanto custa um pastel?",
+    "alternativas": [
+      "R$ 2,00",
+      "R$ 8,00",
+      "R$ 3,50",
+      "R$ 4,00"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA08 (nível 2). Subtraindo as compras: 2 pastéis = 19 − 11 = 8, então 1 pastel = 4 (D). B esquece de dividir por 2. C é o preço do suco. A divide 8 por 4."
+  },
+  {
+    "chave": "q324",
+    "id": "N8-MT-324",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma prova tem 20 questões. Cada acerto vale 5 pontos e cada erro tira 2. Toda questão foi respondida, e Rita fez 58 pontos.",
+    "enunciado": "Quantas questões Rita acertou?",
+    "alternativas": [
+      "16",
+      "12",
+      "14",
+      "10"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA08 (nível 3). a + e = 20 e 5a − 2e = 58; com a = 14 e e = 6: 70 − 12 = 58 (C). B dá 44. A dá 72. D dá 30."
+  },
+  {
+    "chave": "q325",
+    "id": "N8-MT-325",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Para achar o lado de um azulejo quadrado de 400 cm² de área, resolve-se x² = 400.",
+    "enunciado": "Quanto mede o lado do azulejo?",
+    "alternativas": [
+      "100 cm",
+      "200 cm",
+      "40 cm",
+      "20 cm"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA09 (nível 1). 20 × 20 = 400 (D). B divide por 2. C erra os zeros. A divide por 4."
+  },
+  {
+    "chave": "q326",
+    "id": "N8-MT-326",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Três canteiros quadrados iguais somam 75 m² de área. Chamando de x o lado de cada canteiro, temos 3x² = 75.",
+    "enunciado": "Quanto mede o lado de cada canteiro?",
+    "alternativas": [
+      "5 m",
+      "25 m",
+      "15 m",
+      "8 m"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA09 (nível 2). x² = 25, então x = 5 (A). B para em x². C faz 75 ÷ 5. D erra a divisão."
+  },
+  {
+    "chave": "q327",
+    "id": "N8-MT-327",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um quadrado tem área de 50 cm². Outro quadrado tem o dobro dessa área.",
+    "enunciado": "Quanto mede o lado do quadrado maior?",
+    "alternativas": [
+      "50 cm",
+      "100 cm",
+      "10 cm",
+      "25 cm"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA09 (nível 3). A área do maior é 100, e x² = 100 dá x = 10 (C). B confunde área com lado. A repete a área menor. D divide 50 por 2."
+  }
+]

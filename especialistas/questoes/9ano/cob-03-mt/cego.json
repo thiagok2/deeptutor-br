@@ -1,0 +1,280 @@
+[
+ {
+  "chave": "q047",
+  "texto_base": "O auditório da escola tem 18 fileiras com 25 cadeiras cada uma. Na formatura, 382 pessoas estavam sentadas e todas as outras cadeiras ficaram vazias.",
+  "enunciado": "Quantas cadeiras ficaram vazias?",
+  "alternativas": [
+   "407",
+   "832",
+   "68",
+   "78"
+  ]
+ },
+ {
+  "chave": "q048",
+  "texto_base": "Ana tem 3 blusas e 4 saias, todas diferentes, e quer montar uma roupa com uma blusa e uma saia.",
+  "enunciado": "De quantas maneiras diferentes ela pode montar a roupa?",
+  "alternativas": [
+   "34",
+   "7",
+   "12",
+   "81"
+  ]
+ },
+ {
+  "chave": "q049",
+  "texto_base": "Numa experiência, uma colônia começa com 1 bactéria, e cada bactéria se divide em 2 a cada hora.",
+  "enunciado": "Quantas bactérias haverá depois de 5 horas?",
+  "alternativas": [
+   "32",
+   "10",
+   "25",
+   "64"
+  ]
+ },
+ {
+  "chave": "q050",
+  "texto_base": "Rui tinha algumas figurinhas. Ganhou 27 do primo e depois deu 15 ao irmão. No fim, ficou com 60 figurinhas.",
+  "enunciado": "Quantas figurinhas Rui tinha no início?",
+  "alternativas": [
+   "48",
+   "72",
+   "102",
+   "18"
+  ]
+ },
+ {
+  "chave": "q051",
+  "texto_base": "A figura mostra uma pizza dividida em partes iguais. A parte pintada já foi comida.",
+  "enunciado": "Que fração da pizza já foi comida?",
+  "alternativas": [
+   "3/4",
+   "1/3",
+   "4/1",
+   "1/4"
+  ],
+  "figura": "figura-q051.png"
+ },
+ {
+  "chave": "q052",
+  "texto_base": "A barra de chocolate da figura foi dividida em pedaços iguais. Os pedaços pintados foram dados a Júlia.",
+  "enunciado": "Que fração da barra Júlia recebeu?",
+  "alternativas": [
+   "2/3",
+   "2/5",
+   "3/5",
+   "5/2"
+  ],
+  "figura": "figura-q052.png"
+ },
+ {
+  "chave": "q053",
+  "texto_base": "Uma turma tem 30 alunos, e 13 deles são meninas.",
+  "enunciado": "Que fração da turma é formada por meninas?",
+  "alternativas": [
+   "17/30",
+   "13/17",
+   "13/30",
+   "30/13"
+  ]
+ },
+ {
+  "chave": "q054",
+  "texto_base": "Uma receita de bolo pede 3/4 de xícara de açúcar.",
+  "enunciado": "O que o número 4 indica nessa fração?",
+  "alternativas": [
+   "Em quantas partes iguais a xícara foi dividida.",
+   "Quantas xícaras de açúcar a receita usa.",
+   "Quantas partes da xícara sobram.",
+   "Quantas porções a receita rende."
+  ]
+ },
+ {
+  "chave": "q055",
+  "texto_base": "Quatro amigos dividiram igualmente 3 pizzas do mesmo tamanho, sem sobrar nada.",
+  "enunciado": "Que fração de pizza cada amigo comeu?",
+  "alternativas": [
+   "1/4",
+   "4/3",
+   "3/4",
+   "1/3"
+  ]
+ },
+ {
+  "chave": "q056",
+  "texto_base": "Numa escola, para cada 2 meninos há 3 meninas.",
+  "enunciado": "Que fração do total de alunos é formada por meninas?",
+  "alternativas": [
+   "3/2",
+   "3/5",
+   "2/3",
+   "2/5"
+  ]
+ },
+ {
+  "chave": "q057",
+  "texto_base": "Um piso retangular foi feito com lajotas quadradas iguais. Algumas lajotas são roxas, como mostra a figura.",
+  "enunciado": "Que fração do piso é formada por lajotas roxas?",
+  "alternativas": [
+   "1/12",
+   "1/3",
+   "3/4",
+   "1/4"
+  ],
+  "figura": "figura-q057.png"
+ },
+ {
+  "chave": "q058",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 2,5 + 1,75?",
+  "alternativas": [
+   "3,80",
+   "4,25",
+   "4,75",
+   "0,75"
+  ]
+ },
+ {
+  "chave": "q059",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 1,2 × 3?",
+  "alternativas": [
+   "3,6",
+   "36",
+   "0,36",
+   "4,2"
+  ]
+ },
+ {
+  "chave": "q060",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 1/2 + 1/4?",
+  "alternativas": [
+   "3/4",
+   "2/6",
+   "1/8",
+   "2/4"
+  ]
+ },
+ {
+  "chave": "q061",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 0,6 ÷ 0,2?",
+  "alternativas": [
+   "0,3",
+   "3",
+   "0,03",
+   "30"
+  ]
+ },
+ {
+  "chave": "q062",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 2/3 + 3/5?",
+  "alternativas": [
+   "6/15",
+   "5/8",
+   "19/15",
+   "5/15"
+  ]
+ },
+ {
+  "chave": "q063",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 3/4 ÷ 1/2?",
+  "alternativas": [
+   "3/8",
+   "3/2",
+   "2/3",
+   "1/4"
+  ]
+ },
+ {
+  "chave": "q064",
+  "texto_base": null,
+  "enunciado": "Qual é o valor da expressão (0,5)² + 1,2 − (0,3)²?",
+  "alternativas": [
+   "1,6",
+   "1,36",
+   "0,55",
+   "1,54"
+  ]
+ },
+ {
+  "chave": "q065",
+  "texto_base": "Numa turma de 32 alunos, o número de meninas é 6 a mais que o de meninos. Chame de x o número de meninas e de y o de meninos.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{x + y = 32; x = y + 6}",
+   "{x + y = 32; y = x + 6}",
+   "{x − y = 32; x + y = 6}",
+   "{x + y = 6; x = 32y}"
+  ]
+ },
+ {
+  "chave": "q066",
+  "texto_base": "Numa papelaria, 3 cadernos e 2 canetas custaram R$ 31,00. Cada caderno custa R$ 7,00 a mais que cada caneta. Chame de c o preço do caderno e de p o da caneta.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{3c + 2p = 31; c = p + 7}",
+   "{3c + 2p = 31; p = c + 7}",
+   "{c + p = 31; c = 7p}",
+   "{3c + 2p = 7; c + p = 31}"
+  ]
+ },
+ {
+  "chave": "q067",
+  "texto_base": "Num estacionamento há carros e motos: são 25 veículos e 80 rodas ao todo. Chame de x o número de carros e de y o de motos.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{x + y = 25; 4x + 2y = 80}",
+   "{x + y = 80; 4x + 2y = 25}",
+   "{x + y = 25; 2x + 4y = 80}",
+   "{4x + y = 80; x + 2y = 25}"
+  ]
+ },
+ {
+  "chave": "q068",
+  "texto_base": "A soma de dois números é 40, e a diferença entre o maior e o menor é 8. Chame de x o maior e de y o menor.",
+  "enunciado": "Qual sistema permite achar esses números?",
+  "alternativas": [
+   "{x + y = 40; x = 8y}",
+   "{x + y = 8; x − y = 40}",
+   "{x · y = 40; x − y = 8}",
+   "{x + y = 40; x − y = 8}"
+  ]
+ },
+ {
+  "chave": "q069",
+  "texto_base": "Num show, o ingresso de adulto custou R$ 20,00 e o de criança R$ 12,00. Foram vendidos 50 ingressos, e a arrecadação foi de R$ 760,00. Chame de a os ingressos de adulto e de c os de criança.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{a + c = 760; 20a + 12c = 50}",
+   "{a + c = 50; 20a + 12c = 760}",
+   "{20a + 12c = 50; a = c}",
+   "{a + c = 50; 12a + 20c = 760}"
+  ]
+ },
+ {
+  "chave": "q070",
+  "texto_base": "Hoje, Pedro tem o dobro da idade de Ana. Daqui a 5 anos, a soma das idades dos dois será 40 anos. Chame de p a idade atual de Pedro e de a a de Ana.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{p = a + 2; p + a + 10 = 40}",
+   "{p = 2a; p + a + 5 = 40}",
+   "{a = 2p; p + a = 40}",
+   "{p = 2a; p + a + 10 = 40}"
+  ]
+ },
+ {
+  "chave": "q071",
+  "texto_base": "Num teste com 20 questões, cada acerto vale 3 pontos e cada erro tira 1 ponto. Lia respondeu todas as questões e fez 36 pontos. Chame de a os acertos e de e os erros.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{a + e = 36; 3a − e = 20}",
+   "{a + e = 20; 3a + e = 36}",
+   "{a − e = 20; 3a − e = 36}",
+   "{a + e = 20; 3a − e = 36}"
+  ]
+ }
+]

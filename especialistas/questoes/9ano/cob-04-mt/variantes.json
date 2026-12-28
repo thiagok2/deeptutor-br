@@ -1,0 +1,562 @@
+[
+  {
+    "chave": "q072",
+    "id": "N9-MT-072",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Usando √5 ≈ 2,24, qual é o valor aproximado de √45 − √20?",
+    "alternativas": [
+      "11,20",
+      "5,00",
+      "6,72",
+      "2,24"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D27 (nível 7). √45 = 3√5 e √20 = 2√5, então √45 − √20 = √5 ≈ 2,24 (D). B subtrai dentro da raiz (√25). C calcula só √45 ≈ 6,72. A soma em vez de subtrair (5√5)."
+  },
+  {
+    "chave": "q073",
+    "id": "N9-MT-073",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Quanto vale o produto dos três números −3, 2 e −5?",
+    "alternativas": [
+      "30",
+      "−30",
+      "−6",
+      "−10"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D18 (nível 4). (−3) × 2 = −6 e (−6) × (−5) = 30: dois fatores negativos dão produto positivo (A). B erra a regra de sinais. C soma os três números (−3 + 2 − 5). D multiplica só 2 × (−5) e esquece o −3."
+  },
+  {
+    "chave": "q074",
+    "id": "N9-MT-074",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Na figura, o ponteiro do relógio estava apontando para o 12 (linha tracejada) e girou, no sentido horário, até apontar para o 3.",
+    "enunciado": "De quantos graus foi o giro do ponteiro?",
+    "alternativas": [
+      "90°",
+      "180°",
+      "45°",
+      "3°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D6 (nível 3). De 12 até 3 o ponteiro dá um quarto de volta, um ângulo reto: 360° ÷ 4 = 90° (A). B é meia-volta (de 12 até 6). C é metade de um ângulo reto. D confunde o número do relógio com a medida do giro.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"240\" fill=\"#fff\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"90.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"40.8\" x2=\"130.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"130.0\" y=\"61.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">12</text><line x1=\"169.6\" y1=\"51.4\" x2=\"175.0\" y2=\"42.1\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"162.4\" y=\"69.9\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">1</text><line x1=\"198.6\" y1=\"80.4\" x2=\"207.9\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"186.1\" y=\"93.6\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">2</text><line x1=\"209.2\" y1=\"120.0\" x2=\"220.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"194.8\" y=\"126.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">3</text><line x1=\"198.6\" y1=\"159.6\" x2=\"207.9\" y2=\"165.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"186.1\" y=\"158.4\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">4</text><line x1=\"169.6\" y1=\"188.6\" x2=\"175.0\" y2=\"197.9\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"162.4\" y=\"182.1\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">5</text><line x1=\"130.0\" y1=\"199.2\" x2=\"130.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"130.0\" y=\"190.8\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">6</text><line x1=\"90.4\" y1=\"188.6\" x2=\"85.0\" y2=\"197.9\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"97.6\" y=\"182.1\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">7</text><line x1=\"61.4\" y1=\"159.6\" x2=\"52.1\" y2=\"165.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"73.9\" y=\"158.4\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">8</text><line x1=\"50.8\" y1=\"120.0\" x2=\"40.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"65.2\" y=\"126.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">9</text><line x1=\"61.4\" y1=\"80.4\" x2=\"52.1\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"73.9\" y=\"93.6\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">10</text><line x1=\"90.4\" y1=\"51.4\" x2=\"85.0\" y2=\"42.1\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"97.6\" y=\"69.9\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">11</text><line x1=\"130.0\" y1=\"120.0\" x2=\"130.0\" y2=\"112.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"106.0\" x2=\"130.0\" y2=\"98.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"92.0\" x2=\"130.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"78.0\" x2=\"130.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"184.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"4\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Relógio com o ponteiro inicial tracejado apontando para o 12 e o ponteiro final apontando para o 3."
+  },
+  {
+    "chave": "q075",
+    "id": "N9-MT-075",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Marina estava de frente para a porta da escola. Ela deu meia-volta e ficou de costas para a porta.",
+    "enunciado": "De quantos graus foi o giro que Marina fez?",
+    "alternativas": [
+      "45°",
+      "90°",
+      "360°",
+      "180°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D6 (nível 3). Meia-volta é metade de uma volta completa: 360° ÷ 2 = 180° (D). B é um quarto de volta. C é a volta completa, que a deixaria de frente para a porta outra vez. A é um oitavo de volta."
+  },
+  {
+    "chave": "q076",
+    "id": "N9-MT-076",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Um robô anda 3 metros em linha reta, gira 90° para a esquerda, anda mais 3 metros, gira 90° para a esquerda, anda 3 metros, gira 90° para a esquerda e anda mais 3 metros.",
+    "enunciado": "Que figura o caminho do robô desenha no chão?",
+    "alternativas": [
+      "Um quadrado.",
+      "Um triângulo.",
+      "Uma linha reta.",
+      "Um hexágono."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D6 (nível 4). Cada giro de 90° forma um ângulo reto; quatro lados iguais com ângulos retos fecham um quadrado (A). B teria 3 lados e giros maiores que 90°. C não teria giros. D teria 6 lados e giros de 60°."
+  },
+  {
+    "chave": "q077",
+    "id": "N9-MT-077",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Num campeonato de skate, Téo deu uma volta e meia no ar, girando sempre no mesmo sentido.",
+    "enunciado": "De quantos graus foi o giro de Téo?",
+    "alternativas": [
+      "720°",
+      "180°",
+      "360°",
+      "540°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D6 (nível 4). Uma volta completa é um giro de 360° e meia-volta, de 180°; volta e meia: 360° + 180° = 540° (D). B considera só a meia-volta. C considera só a volta completa. A conta duas voltas completas."
+  },
+  {
+    "chave": "q078",
+    "id": "N9-MT-078",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "O ponteiro dos minutos de um relógio estava no 12 e andou, no sentido horário, até o 4.",
+    "enunciado": "De quantos graus foi o giro do ponteiro?",
+    "alternativas": [
+      "90°",
+      "120°",
+      "80°",
+      "240°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D6 (nível 5). Entre dois números seguidos do relógio há 360° ÷ 12 = 30°; de 12 até 4 são 4 × 30° = 120° (B). A confunde com um quarto de volta (até o 3). C multiplica 4 × 20 (os 20 minutos). D mede o giro pelo outro lado (360° − 120°)."
+  },
+  {
+    "chave": "q079",
+    "id": "N9-MT-079",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Um navio navegava rumo ao norte (N). O comandante mudou o rumo e o navio passou a seguir para o sudeste (SE), girando pelo lado do leste. A rosa dos ventos da figura mostra as direções.",
+    "enunciado": "De quantos graus foi a mudança de direção do navio?",
+    "alternativas": [
+      "90°",
+      "45°",
+      "135°",
+      "225°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D6 (nível 6). Na rosa dos ventos, as direções vizinhas formam 45°; de N para NE, L e SE são 3 × 45° = 135° (C). B para no nordeste. A para no leste. D gira pelo outro lado (pelo oeste), 360° − 135°.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"290\" fill=\"#fff\"/><circle cx=\"150.0\" cy=\"140.0\" r=\"6.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"150.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"150.0\" y=\"33.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">N</text><line x1=\"150.0\" y1=\"140.0\" x2=\"197.0\" y2=\"93.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"209.8\" y=\"86.2\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">NE</text><line x1=\"150.0\" y1=\"140.0\" x2=\"245.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"263.0\" y=\"146.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">L</text><line x1=\"150.0\" y1=\"140.0\" x2=\"197.0\" y2=\"187.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"209.8\" y=\"205.8\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">SE</text><line x1=\"150.0\" y1=\"140.0\" x2=\"150.0\" y2=\"235.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"150.0\" y=\"259.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">S</text><line x1=\"150.0\" y1=\"140.0\" x2=\"103.0\" y2=\"187.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.2\" y=\"205.8\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">SO</text><line x1=\"150.0\" y1=\"140.0\" x2=\"55.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"37.0\" y=\"146.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">O</text><line x1=\"150.0\" y1=\"140.0\" x2=\"103.0\" y2=\"93.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.2\" y=\"86.2\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">NO</text></svg>",
+    "figura_descricao": "Rosa dos ventos com as oito direções: N, NE, L, SE, S, SO, O e NO, igualmente espaçadas."
+  },
+  {
+    "chave": "q080",
+    "id": "N9-MT-080",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma seta desenhada num cartão aponta para cima. Lucas gira o cartão 180° no sentido horário e, depois, 90° no sentido anti-horário.",
+    "enunciado": "Para onde a seta aponta no final?",
+    "alternativas": [
+      "Para a direita.",
+      "Para a esquerda.",
+      "Para baixo.",
+      "Para cima."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D6 (nível 7). Com 180° a seta passa a apontar para baixo; girando 90° no sentido anti-horário a partir de baixo, ela aponta para a direita (A). B faz o segundo giro no sentido horário. C para depois do primeiro giro. D acha que os giros se anulam."
+  },
+  {
+    "chave": "q081",
+    "id": "N9-MT-081",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "No plano cartesiano da figura estão marcados os pontos P, Q, R e S.",
+    "enunciado": "Qual desses pontos tem coordenadas (5, 2)?",
+    "alternativas": [
+      "S",
+      "P",
+      "R",
+      "Q"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 4). No par (5, 2), o primeiro número é o x (5 para a direita) e o segundo é o y (2 para cima): ponto Q (D). B troca a ordem e lê (2, 5). C usa 5 nos dois eixos. A usa 2 nos dois eixos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 336 284\"><rect x=\"0\" y=\"0\" width=\"336\" height=\"284\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"72.0\" y1=\"20.0\" x2=\"72.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"104.0\" y1=\"20.0\" x2=\"104.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"136.0\" y1=\"20.0\" x2=\"136.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"168.0\" y1=\"20.0\" x2=\"168.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"20.0\" x2=\"200.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"232.0\" y1=\"20.0\" x2=\"232.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"20.0\" x2=\"264.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"296.0\" y1=\"20.0\" x2=\"296.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"296.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"52.0\" x2=\"296.0\" y2=\"52.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"84.0\" x2=\"296.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"116.0\" x2=\"296.0\" y2=\"116.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"148.0\" x2=\"296.0\" y2=\"148.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"296.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"212.0\" x2=\"296.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"244.0\" x2=\"296.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"244.0\" x2=\"308.0\" y2=\"244.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"244.0\" x2=\"40.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"314.0\" y=\"249.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"72.0\" y1=\"240.0\" x2=\"72.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"72.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"104.0\" y1=\"240.0\" x2=\"104.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"104.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"136.0\" y1=\"240.0\" x2=\"136.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"168.0\" y1=\"240.0\" x2=\"168.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"200.0\" y1=\"240.0\" x2=\"200.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"200.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"232.0\" y1=\"240.0\" x2=\"232.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"232.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"264.0\" y1=\"240.0\" x2=\"264.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"264.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">7</text><line x1=\"296.0\" y1=\"240.0\" x2=\"296.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"296.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"36.0\" y1=\"212.0\" x2=\"44.0\" y2=\"212.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"216.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"36.0\" y1=\"180.0\" x2=\"44.0\" y2=\"180.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"184.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"36.0\" y1=\"148.0\" x2=\"44.0\" y2=\"148.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"36.0\" y1=\"116.0\" x2=\"44.0\" y2=\"116.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"36.0\" y1=\"84.0\" x2=\"44.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"88.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"36.0\" y1=\"52.0\" x2=\"44.0\" y2=\"52.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"56.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><line x1=\"36.0\" y1=\"20.0\" x2=\"44.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">7</text><text x=\"32.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><circle cx=\"104.0\" cy=\"84.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"113.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">P</text><circle cx=\"200.0\" cy=\"180.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"209.0\" y=\"172.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">Q</text><circle cx=\"200.0\" cy=\"84.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"209.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">R</text><circle cx=\"104.0\" cy=\"180.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"113.0\" y=\"172.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">S</text></svg>",
+    "figura_descricao": "Plano cartesiano com malha quadriculada, x de 0 a 8 e y de 0 a 7. Pontos: P em (2, 5), Q em (5, 2), R em (5, 5) e S em (2, 2)."
+  },
+  {
+    "chave": "q082",
+    "id": "N9-MT-082",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Num jogo de caça ao tesouro, o mapa foi desenhado sobre um plano cartesiano e o tesouro foi escondido no ponto marcado na figura.",
+    "enunciado": "Qual par ordenado indica o lugar do tesouro?",
+    "alternativas": [
+      "(4, 4)",
+      "(7, 4)",
+      "(4, 7)",
+      "(7, 7)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D9 (nível 4). O ponto fica 4 unidades à direita (x = 4) e 7 para cima (y = 7): (4, 7) (C). B inverte x e y. A repete o x. D repete o y.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 300\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"20.0\" x2=\"70.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"20.0\" x2=\"130.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"20.0\" x2=\"160.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"190.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"20.0\" x2=\"220.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"20.0\" x2=\"250.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"280.0\" y1=\"20.0\" x2=\"280.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"280.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"50.0\" x2=\"280.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"280.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"280.0\" y2=\"110.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"140.0\" x2=\"280.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"280.0\" y2=\"170.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"280.0\" y2=\"200.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"280.0\" y2=\"230.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"280.0\" y2=\"260.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"292.0\" y2=\"260.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"298.0\" y=\"265.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"70.0\" y1=\"256.0\" x2=\"70.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"70.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"100.0\" y1=\"256.0\" x2=\"100.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"130.0\" y1=\"256.0\" x2=\"130.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"160.0\" y1=\"256.0\" x2=\"160.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"190.0\" y1=\"256.0\" x2=\"190.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"220.0\" y1=\"256.0\" x2=\"220.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"220.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"250.0\" y1=\"256.0\" x2=\"250.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"250.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">7</text><line x1=\"280.0\" y1=\"256.0\" x2=\"280.0\" y2=\"264.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"280.0\" y=\"278.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"36.0\" y1=\"230.0\" x2=\"44.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"234.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"36.0\" y1=\"200.0\" x2=\"44.0\" y2=\"200.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"204.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"36.0\" y1=\"170.0\" x2=\"44.0\" y2=\"170.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"174.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"36.0\" y1=\"140.0\" x2=\"44.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"144.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"36.0\" y1=\"110.0\" x2=\"44.0\" y2=\"110.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"114.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"36.0\" y1=\"80.0\" x2=\"44.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><line x1=\"36.0\" y1=\"50.0\" x2=\"44.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"54.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">7</text><line x1=\"36.0\" y1=\"20.0\" x2=\"44.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"32.0\" y=\"276.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><circle cx=\"160.0\" cy=\"50.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Plano cartesiano com malha quadriculada, x e y de 0 a 8, com um único ponto marcado em (4, 7)."
+  },
+  {
+    "chave": "q083",
+    "id": "N9-MT-083",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Os pontos P, Q e R da figura são três vértices de um retângulo com lados paralelos aos eixos.",
+    "enunciado": "Quais são as coordenadas do quarto vértice desse retângulo?",
+    "alternativas": [
+      "(1, 4)",
+      "(4, 1)",
+      "(4, 5)",
+      "(1, 5)"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 5). P = (1, 1), Q = (5, 1) e R = (5, 4). O quarto vértice fica acima de P (x = 1) e na altura de R (y = 4): (1, 4) (A). B inverte as coordenadas da resposta. C troca as coordenadas de R. D erra a altura do retângulo, usando y = 5.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 264\"><rect x=\"0\" y=\"0\" width=\"318\" height=\"264\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"74.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"108.0\" y1=\"20.0\" x2=\"108.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"20.0\" x2=\"142.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"20.0\" x2=\"176.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"20.0\" x2=\"210.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"278.0\" y1=\"20.0\" x2=\"278.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"278.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"54.0\" x2=\"278.0\" y2=\"54.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"88.0\" x2=\"278.0\" y2=\"88.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"122.0\" x2=\"278.0\" y2=\"122.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"156.0\" x2=\"278.0\" y2=\"156.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"278.0\" y2=\"190.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"278.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"290.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"296.0\" y=\"229.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"74.0\" y1=\"220.0\" x2=\"74.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"74.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"108.0\" y1=\"220.0\" x2=\"108.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"108.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"142.0\" y1=\"220.0\" x2=\"142.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"176.0\" y1=\"220.0\" x2=\"176.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"176.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"210.0\" y1=\"220.0\" x2=\"210.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"210.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"244.0\" y1=\"220.0\" x2=\"244.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"244.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"278.0\" y1=\"220.0\" x2=\"278.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"278.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">7</text><line x1=\"36.0\" y1=\"190.0\" x2=\"44.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"194.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"36.0\" y1=\"156.0\" x2=\"44.0\" y2=\"156.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"160.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"36.0\" y1=\"122.0\" x2=\"44.0\" y2=\"122.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"36.0\" y1=\"88.0\" x2=\"44.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"92.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"36.0\" y1=\"54.0\" x2=\"44.0\" y2=\"54.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"36.0\" y1=\"20.0\" x2=\"44.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><text x=\"32.0\" y=\"240.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><circle cx=\"74.0\" cy=\"190.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"83.0\" y=\"182.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">P</text><circle cx=\"210.0\" cy=\"190.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"219.0\" y=\"182.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">Q</text><circle cx=\"210.0\" cy=\"88.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"219.0\" y=\"80.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">R</text></svg>",
+    "figura_descricao": "Plano cartesiano com malha, x de 0 a 7 e y de 0 a 6. Pontos marcados: P em (1, 1), Q em (5, 1) e R em (5, 4)."
+  },
+  {
+    "chave": "q084",
+    "id": "N9-MT-084",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Num plano cartesiano, uma formiga está no ponto (1, 2). Ela anda 3 unidades para a direita e, depois, 4 unidades para cima.",
+    "enunciado": "Em que ponto a formiga chega?",
+    "alternativas": [
+      "(3, 4)",
+      "(5, 5)",
+      "(4, 2)",
+      "(4, 6)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 5). Andar para a direita aumenta o x: 1 + 3 = 4; andar para cima aumenta o y: 2 + 4 = 6. Chega em (4, 6) (D). B soma o 4 no x e o 3 no y. C esquece o movimento para cima. A usa só os deslocamentos, sem o ponto de partida."
+  },
+  {
+    "chave": "q085",
+    "id": "N9-MT-085",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Na figura, um ciclista vai do ponto M ao ponto N e, depois, do ponto N ao ponto T, sempre pelas linhas destacadas. Cada unidade do plano vale 1 km.",
+    "enunciado": "Quantos quilômetros o ciclista percorre ao todo?",
+    "alternativas": [
+      "9 km",
+      "5 km",
+      "4 km",
+      "20 km"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 5). M = (2, 1) e N = (2, 6): 6 − 1 = 5 km. N = (2, 6) e T = (6, 6): 6 − 2 = 4 km. Total 9 km (A). B conta só o trecho de M a N. C conta só o trecho de N a T. D soma as coordenadas de T e de N (6 + 6 + 2 + 6), sem calcular as distâncias.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 336 284\"><rect x=\"0\" y=\"0\" width=\"336\" height=\"284\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"72.0\" y1=\"20.0\" x2=\"72.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"104.0\" y1=\"20.0\" x2=\"104.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"136.0\" y1=\"20.0\" x2=\"136.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"168.0\" y1=\"20.0\" x2=\"168.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"20.0\" x2=\"200.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"232.0\" y1=\"20.0\" x2=\"232.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"20.0\" x2=\"264.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"296.0\" y1=\"20.0\" x2=\"296.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"296.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"52.0\" x2=\"296.0\" y2=\"52.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"84.0\" x2=\"296.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"116.0\" x2=\"296.0\" y2=\"116.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"148.0\" x2=\"296.0\" y2=\"148.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"296.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"212.0\" x2=\"296.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"244.0\" x2=\"296.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"244.0\" x2=\"308.0\" y2=\"244.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"244.0\" x2=\"40.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"314.0\" y=\"249.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"72.0\" y1=\"240.0\" x2=\"72.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"72.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"104.0\" y1=\"240.0\" x2=\"104.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"104.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"136.0\" y1=\"240.0\" x2=\"136.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"168.0\" y1=\"240.0\" x2=\"168.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"200.0\" y1=\"240.0\" x2=\"200.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"200.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"232.0\" y1=\"240.0\" x2=\"232.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"232.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"264.0\" y1=\"240.0\" x2=\"264.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"264.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">7</text><line x1=\"296.0\" y1=\"240.0\" x2=\"296.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"296.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"36.0\" y1=\"212.0\" x2=\"44.0\" y2=\"212.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"216.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"36.0\" y1=\"180.0\" x2=\"44.0\" y2=\"180.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"184.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"36.0\" y1=\"148.0\" x2=\"44.0\" y2=\"148.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"36.0\" y1=\"116.0\" x2=\"44.0\" y2=\"116.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"36.0\" y1=\"84.0\" x2=\"44.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"88.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"36.0\" y1=\"52.0\" x2=\"44.0\" y2=\"52.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"56.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><line x1=\"36.0\" y1=\"20.0\" x2=\"44.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">7</text><text x=\"32.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><circle cx=\"104.0\" cy=\"212.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"113.0\" y=\"204.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">M</text><circle cx=\"104.0\" cy=\"52.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"113.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">N</text><circle cx=\"232.0\" cy=\"52.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"241.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">T</text><line x1=\"104.0\" y1=\"212.0\" x2=\"104.0\" y2=\"52.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"104.0\" y1=\"52.0\" x2=\"232.0\" y2=\"52.0\" stroke=\"#c0392b\" stroke-width=\"3\"/></svg>",
+    "figura_descricao": "Plano cartesiano com malha, x de 0 a 8 e y de 0 a 7. Pontos M em (2, 1), N em (2, 6) e T em (6, 6). Um segmento vertical liga M a N e um horizontal liga N a T."
+  },
+  {
+    "chave": "q086",
+    "id": "N9-MT-086",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "No plano cartesiano da figura, os eixos estão marcados de 2 em 2.",
+    "enunciado": "Quais são as coordenadas do ponto P?",
+    "alternativas": [
+      "(6, 8)",
+      "(8, 6)",
+      "(4, 3)",
+      "(8, 8)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D9 (nível 6). As linhas tracejadas levam P ao 8 no eixo x e ao 6 no eixo y: (8, 6) (B). A inverte x e y. C conta as marcas como se valessem 1 (4 marcas e 3 marcas). D repete o x.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 268\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"268\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"228.0\" x2=\"312.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"228.0\" x2=\"40.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"318.0\" y=\"233.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"92.0\" y1=\"224.0\" x2=\"92.0\" y2=\"232.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"92.0\" y=\"246.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"144.0\" y1=\"224.0\" x2=\"144.0\" y2=\"232.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"144.0\" y=\"246.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"196.0\" y1=\"224.0\" x2=\"196.0\" y2=\"232.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"196.0\" y=\"246.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"248.0\" y1=\"224.0\" x2=\"248.0\" y2=\"232.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"248.0\" y=\"246.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"300.0\" y1=\"224.0\" x2=\"300.0\" y2=\"232.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"300.0\" y=\"246.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"36.0\" y1=\"176.0\" x2=\"44.0\" y2=\"176.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"36.0\" y1=\"124.0\" x2=\"44.0\" y2=\"124.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"128.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"36.0\" y1=\"72.0\" x2=\"44.0\" y2=\"72.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><line x1=\"36.0\" y1=\"20.0\" x2=\"44.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"32.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"32.0\" y=\"244.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><circle cx=\"248.0\" cy=\"72.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"257.0\" y=\"64.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">P</text><line x1=\"248.0\" y1=\"72.0\" x2=\"248.0\" y2=\"77.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"81.0\" x2=\"248.0\" y2=\"86.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"90.0\" x2=\"248.0\" y2=\"95.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"99.0\" x2=\"248.0\" y2=\"104.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"108.0\" x2=\"248.0\" y2=\"113.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"117.0\" x2=\"248.0\" y2=\"122.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"126.0\" x2=\"248.0\" y2=\"131.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"135.0\" x2=\"248.0\" y2=\"140.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"144.0\" x2=\"248.0\" y2=\"149.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"153.0\" x2=\"248.0\" y2=\"158.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"162.0\" x2=\"248.0\" y2=\"167.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"171.0\" x2=\"248.0\" y2=\"176.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"180.0\" x2=\"248.0\" y2=\"185.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"189.0\" x2=\"248.0\" y2=\"194.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"198.0\" x2=\"248.0\" y2=\"203.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"207.0\" x2=\"248.0\" y2=\"212.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"216.0\" x2=\"248.0\" y2=\"221.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"225.0\" x2=\"248.0\" y2=\"228.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"248.0\" y1=\"72.0\" x2=\"243.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"239.0\" y1=\"72.0\" x2=\"234.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"230.0\" y1=\"72.0\" x2=\"225.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"221.0\" y1=\"72.0\" x2=\"216.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"212.0\" y1=\"72.0\" x2=\"207.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"203.0\" y1=\"72.0\" x2=\"198.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"194.0\" y1=\"72.0\" x2=\"189.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"185.0\" y1=\"72.0\" x2=\"180.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"176.0\" y1=\"72.0\" x2=\"171.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"167.0\" y1=\"72.0\" x2=\"162.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"158.0\" y1=\"72.0\" x2=\"153.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"149.0\" y1=\"72.0\" x2=\"144.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"140.0\" y1=\"72.0\" x2=\"135.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"131.0\" y1=\"72.0\" x2=\"126.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"122.0\" y1=\"72.0\" x2=\"117.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"113.0\" y1=\"72.0\" x2=\"108.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"104.0\" y1=\"72.0\" x2=\"99.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"95.0\" y1=\"72.0\" x2=\"90.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"86.0\" y1=\"72.0\" x2=\"81.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"77.0\" y1=\"72.0\" x2=\"72.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"68.0\" y1=\"72.0\" x2=\"63.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"59.0\" y1=\"72.0\" x2=\"54.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"72.0\" x2=\"45.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/><line x1=\"41.0\" y1=\"72.0\" x2=\"40.0\" y2=\"72.0\" stroke=\"#666\" stroke-width=\"1.5\"/></svg>",
+    "figura_descricao": "Plano cartesiano sem malha, com os eixos marcados de 2 em 2 (x até 10, y até 8). O ponto P está em (8, 6), ligado aos eixos por linhas tracejadas."
+  },
+  {
+    "chave": "q087",
+    "id": "N9-MT-087",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D9",
+    "nivel": 7,
+    "bloom": "ENTENDER",
+    "texto_base": "O ponto P está marcado no plano cartesiano da figura.",
+    "enunciado": "Quais são as coordenadas do ponto P?",
+    "alternativas": [
+      "(3, 2)",
+      "(3, −2)",
+      "(2, −3)",
+      "(−3, 2)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 7). P está 3 unidades à esquerda da origem (x = −3) e 2 para cima (y = 2): (−3, 2) (D). B troca os dois sinais. C inverte a ordem do par. A ignora o sinal do x.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 320\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"320\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"20.0\" x2=\"66.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"20.0\" x2=\"92.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"118.0\" y1=\"20.0\" x2=\"118.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"144.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"196.0\" y1=\"20.0\" x2=\"196.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"222.0\" y1=\"20.0\" x2=\"222.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"248.0\" y1=\"20.0\" x2=\"248.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"20.0\" x2=\"274.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"20.0\" x2=\"300.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"300.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"46.0\" x2=\"300.0\" y2=\"46.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"72.0\" x2=\"300.0\" y2=\"72.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"98.0\" x2=\"300.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"124.0\" x2=\"300.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"176.0\" x2=\"300.0\" y2=\"176.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"202.0\" x2=\"300.0\" y2=\"202.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"228.0\" x2=\"300.0\" y2=\"228.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"254.0\" x2=\"300.0\" y2=\"254.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"280.0\" x2=\"300.0\" y2=\"280.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"312.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"280.0\" x2=\"170.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"318.0\" y=\"155.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"170.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"40.0\" y1=\"146.0\" x2=\"40.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−5</text><line x1=\"66.0\" y1=\"146.0\" x2=\"66.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−4</text><line x1=\"92.0\" y1=\"146.0\" x2=\"92.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"92.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−3</text><line x1=\"118.0\" y1=\"146.0\" x2=\"118.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"118.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−2</text><line x1=\"144.0\" y1=\"146.0\" x2=\"144.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"144.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−1</text><line x1=\"196.0\" y1=\"146.0\" x2=\"196.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"196.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"222.0\" y1=\"146.0\" x2=\"222.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"248.0\" y1=\"146.0\" x2=\"248.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"248.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"274.0\" y1=\"146.0\" x2=\"274.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"274.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"300.0\" y1=\"146.0\" x2=\"300.0\" y2=\"154.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"300.0\" y=\"168.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"166.0\" y1=\"280.0\" x2=\"174.0\" y2=\"280.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"284.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−5</text><line x1=\"166.0\" y1=\"254.0\" x2=\"174.0\" y2=\"254.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"258.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−4</text><line x1=\"166.0\" y1=\"228.0\" x2=\"174.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"232.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−3</text><line x1=\"166.0\" y1=\"202.0\" x2=\"174.0\" y2=\"202.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"206.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−2</text><line x1=\"166.0\" y1=\"176.0\" x2=\"174.0\" y2=\"176.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−1</text><line x1=\"166.0\" y1=\"124.0\" x2=\"174.0\" y2=\"124.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"128.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"166.0\" y1=\"98.0\" x2=\"174.0\" y2=\"98.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"166.0\" y1=\"72.0\" x2=\"174.0\" y2=\"72.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"166.0\" y1=\"46.0\" x2=\"174.0\" y2=\"46.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"166.0\" y1=\"20.0\" x2=\"174.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"162.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><text x=\"162.0\" y=\"166.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><circle cx=\"92.0\" cy=\"98.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101.0\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">P</text></svg>",
+    "figura_descricao": "Plano cartesiano com malha, x e y de −5 a 5, eixos se cruzando no centro. O ponto P está em (−3, 2), no segundo quadrante."
+  },
+  {
+    "chave": "q088",
+    "id": "N9-MT-088",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Lara montou um bloco maciço, sem buracos, com cubinhos iguais, como mostra a figura.",
+    "enunciado": "Quantos cubinhos Lara usou?",
+    "alternativas": [
+      "10",
+      "12",
+      "7",
+      "6"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D14 (nível 5). O bloco tem 3 cubinhos de comprimento, 2 de largura e 2 de altura: 3 × 2 × 2 = 12 (B). A conta só os cubinhos que aparecem (os escondidos ficam de fora). C soma 3 + 2 + 2. D conta só uma camada (3 × 2).",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"250\" fill=\"#fff\"/><polygon points=\"150.0,51.0 179.4,68.0 150.0,85.0 120.6,68.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,102.0 150.0,119.0 150.0,85.0 179.4,68.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,102.0 150.0,119.0 150.0,85.0 120.6,68.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,68.0 150.0,85.0 120.6,102.0 91.1,85.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,119.0 120.6,136.0 120.6,102.0 150.0,85.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"91.1,119.0 120.6,136.0 120.6,102.0 91.1,85.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,68.0 208.9,85.0 179.4,102.0 150.0,85.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,119.0 179.4,136.0 179.4,102.0 208.9,85.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,119.0 179.4,136.0 179.4,102.0 150.0,85.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,17.0 179.4,34.0 150.0,51.0 120.6,34.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,68.0 150.0,85.0 150.0,51.0 179.4,34.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,68.0 150.0,85.0 150.0,51.0 120.6,34.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,85.0 179.4,102.0 150.0,119.0 120.6,102.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,136.0 150.0,153.0 150.0,119.0 179.4,102.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,136.0 150.0,153.0 150.0,119.0 120.6,102.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,85.0 238.3,102.0 208.9,119.0 179.4,102.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"238.3,136.0 208.9,153.0 208.9,119.0 238.3,102.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,136.0 208.9,153.0 208.9,119.0 179.4,102.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,34.0 150.0,51.0 120.6,68.0 91.1,51.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,85.0 120.6,102.0 120.6,68.0 150.0,51.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"91.1,85.0 120.6,102.0 120.6,68.0 91.1,51.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,34.0 208.9,51.0 179.4,68.0 150.0,51.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,85.0 179.4,102.0 179.4,68.0 208.9,51.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,85.0 179.4,102.0 179.4,68.0 150.0,51.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,102.0 208.9,119.0 179.4,136.0 150.0,119.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,153.0 179.4,170.0 179.4,136.0 208.9,119.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,153.0 179.4,170.0 179.4,136.0 150.0,119.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,51.0 179.4,68.0 150.0,85.0 120.6,68.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,102.0 150.0,119.0 150.0,85.0 179.4,68.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,102.0 150.0,119.0 150.0,85.0 120.6,68.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,51.0 238.3,68.0 208.9,85.0 179.4,68.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"238.3,102.0 208.9,119.0 208.9,85.0 238.3,68.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,102.0 208.9,119.0 208.9,85.0 179.4,68.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,68.0 208.9,85.0 179.4,102.0 150.0,85.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,119.0 179.4,136.0 179.4,102.0 208.9,85.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,119.0 179.4,136.0 179.4,102.0 150.0,85.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Bloco retangular formado por cubinhos iguais: 3 no comprimento, 2 na largura e 2 de altura, desenhado em perspectiva."
+  },
+  {
+    "chave": "q089",
+    "id": "N9-MT-089",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Um cubo grande foi montado com 8 cubinhos iguais. Depois, Caio tirou um cubinho de um dos cantos de cima, e a peça ficou como na figura.",
+    "enunciado": "Quantos cubinhos formam a peça agora?",
+    "alternativas": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 5). O cubo grande tem 2 × 2 × 2 = 8 cubinhos; sem um deles, restam 7 (A). B esquece o cubinho retirado. C tira dois cubinhos. D soma o cubinho retirado em vez de subtrair.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"250\" fill=\"#fff\"/><polygon points=\"150.0,51.0 179.4,68.0 150.0,85.0 120.6,68.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,102.0 150.0,119.0 150.0,85.0 179.4,68.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,102.0 150.0,119.0 150.0,85.0 120.6,68.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,68.0 150.0,85.0 120.6,102.0 91.1,85.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,119.0 120.6,136.0 120.6,102.0 150.0,85.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"91.1,119.0 120.6,136.0 120.6,102.0 91.1,85.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,68.0 208.9,85.0 179.4,102.0 150.0,85.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,119.0 179.4,136.0 179.4,102.0 208.9,85.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,119.0 179.4,136.0 179.4,102.0 150.0,85.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,17.0 179.4,34.0 150.0,51.0 120.6,34.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,68.0 150.0,85.0 150.0,51.0 179.4,34.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,68.0 150.0,85.0 150.0,51.0 120.6,34.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,85.0 179.4,102.0 150.0,119.0 120.6,102.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,136.0 150.0,153.0 150.0,119.0 179.4,102.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,136.0 150.0,153.0 150.0,119.0 120.6,102.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120.6,34.0 150.0,51.0 120.6,68.0 91.1,51.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,85.0 120.6,102.0 120.6,68.0 150.0,51.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"91.1,85.0 120.6,102.0 120.6,68.0 91.1,51.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"179.4,34.0 208.9,51.0 179.4,68.0 150.0,51.0\" fill=\"#f3e3b5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"208.9,85.0 179.4,102.0 179.4,68.0 208.9,51.0\" fill=\"#d9b96a\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"150.0,85.0 179.4,102.0 179.4,68.0 150.0,51.0\" fill=\"#e8cd8c\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Cubo formado por 2 × 2 × 2 cubinhos, ao qual falta o cubinho do canto de cima, mais à frente, em perspectiva."
+  },
+  {
+    "chave": "q090",
+    "id": "N9-MT-090",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Uma caixa foi completamente preenchida com cubinhos iguais: cabem 5 cubinhos no comprimento, 3 na largura e 2 na altura.",
+    "enunciado": "Quantos cubinhos há na caixa?",
+    "alternativas": [
+      "15",
+      "10",
+      "30",
+      "60"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D14 (nível 5). O volume, em cubinhos, é comprimento × largura × altura: 5 × 3 × 2 = 30 (C). B soma as medidas. A conta só uma camada (5 × 3). D dobra o resultado."
+  },
+  {
+    "chave": "q091",
+    "id": "N9-MT-091",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "A figura mostra uma caixa em forma de bloco retangular, com as medidas indicadas.",
+    "enunciado": "Qual é o volume dessa caixa?",
+    "alternativas": [
+      "220 cm³",
+      "19 cm³",
+      "200 cm³",
+      "100 cm³"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D14 (nível 6). Volume = comprimento × largura × altura = 10 × 4 × 5 = 200 cm³ (C). B soma as medidas. A é a área da superfície da caixa: 2 × (40 + 50 + 20) = 220. D calcula só metade do volume.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\"><rect x=\"0\" y=\"0\" width=\"330\" height=\"220\" fill=\"#fff\"/><polygon points=\"70.0,180.0 240.0,180.0 240.0,90.0 70.0,90.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"70.0,90.0 240.0,90.0 274.6,70.0 104.6,70.0\" fill=\"#e6f0ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"240.0,180.0 274.6,160.0 274.6,70.0 240.0,90.0\" fill=\"#a9c8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">10 cm</text><text x=\"62.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"end\">5 cm</text><text x=\"269.3\" y=\"180.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">4 cm</text></svg>",
+    "figura_descricao": "Bloco retangular em perspectiva com comprimento 10 cm, largura (profundidade) 4 cm e altura 5 cm."
+  },
+  {
+    "chave": "q092",
+    "id": "N9-MT-092",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "As caixas P e Q da figura têm as medidas indicadas.",
+    "enunciado": "Qual afirmação sobre o volume das caixas é verdadeira?",
+    "alternativas": [
+      "P tem 4 cm³ a mais que Q.",
+      "Q tem 4 cm³ a mais que P.",
+      "As duas têm o mesmo volume.",
+      "P tem mais volume, porque é mais comprida."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D14 (nível 6). P: 6 × 5 × 2 = 60 cm³. Q: 4 × 4 × 4 = 64 cm³. Q tem 4 cm³ a mais (B). A troca as caixas. C acha que os volumes são iguais porque as medidas são parecidas. D julga o volume só pelo comprimento.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"225\" fill=\"#fff\"/><polygon points=\"40.0,160.0 160.0,160.0 160.0,120.0 40.0,120.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"40.0,120.0 160.0,120.0 177.3,110.0 57.3,110.0\" fill=\"#e6f0ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"160.0,160.0 177.3,150.0 177.3,110.0 160.0,120.0\" fill=\"#a9c8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">6 cm</text><text x=\"32.0\" y=\"145.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"end\">2 cm</text><text x=\"180.7\" y=\"165.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">5 cm</text><text x=\"100.0\" y=\"212.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">Caixa P</text><polygon points=\"270.0,160.0 350.0,160.0 350.0,80.0 270.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"270.0,80.0 350.0,80.0 384.6,60.0 304.6,60.0\" fill=\"#e6f0ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"350.0,160.0 384.6,140.0 384.6,60.0 350.0,80.0\" fill=\"#a9c8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"310.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">4 cm</text><text x=\"262.0\" y=\"125.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"end\">4 cm</text><text x=\"379.3\" y=\"160.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">4 cm</text><text x=\"310.0\" y=\"212.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">Caixa Q</text></svg>",
+    "figura_descricao": "Duas caixas em perspectiva: a caixa P com 6 cm de comprimento, 5 cm de largura e 2 cm de altura; a caixa Q, um cubo com 4 cm de aresta."
+  },
+  {
+    "chave": "q093",
+    "id": "N9-MT-093",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma caixa de 8 cm de comprimento, 5 cm de largura e 3 cm de altura está cheia de areia. Toda a areia foi despejada numa segunda caixa, vazia, com fundo retangular de 10 cm por 6 cm.",
+    "enunciado": "Que altura a areia atinge na segunda caixa?",
+    "alternativas": [
+      "2 cm",
+      "3 cm",
+      "12 cm",
+      "20 cm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 7). Volume da areia: 8 × 5 × 3 = 120 cm³. Na segunda caixa, o fundo tem 10 × 6 = 60 cm², e a altura é 120 ÷ 60 = 2 cm (A). B copia a altura da primeira caixa. C divide o volume só pelo 10. D divide o volume só pelo 6."
+  },
+  {
+    "chave": "q094",
+    "id": "N9-MT-094",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Uma piscina tem forma de bloco retangular, com 5 m de comprimento, 3 m de largura e 1,2 m de profundidade. Sabe-se que 1 m³ corresponde a 1 000 litros.",
+    "enunciado": "Quantos litros de água cabem nessa piscina cheia?",
+    "alternativas": [
+      "18 000 litros",
+      "1 800 litros",
+      "9 200 litros",
+      "180 000 litros"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 7). Volume: 5 × 3 × 1,2 = 18 m³; em litros, 18 × 1 000 = 18 000 litros (A). B e D erram a conversão por um fator 10. C soma as medidas (9,2) e multiplica por 1 000."
+  },
+  {
+    "chave": "q095",
+    "id": "N9-MT-095",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "A figura mostra um prisma de base triangular. As linhas tracejadas são arestas escondidas.",
+    "enunciado": "Quantas faces, quantos vértices e quantas arestas tem esse prisma?",
+    "alternativas": [
+      "5 faces, 6 vértices e 9 arestas",
+      "6 faces, 5 vértices e 9 arestas",
+      "5 faces, 9 vértices e 6 arestas",
+      "3 faces, 6 vértices e 6 arestas"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D2 (nível 4). São 2 bases triangulares e 3 faces laterais (5 faces); 3 vértices em cada base (6 vértices); 3 arestas em cada base e 3 laterais (9 arestas) (A). B troca faces e vértices. C troca vértices e arestas. D conta só as faces laterais e esquece as arestas laterais.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 230\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"230\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"56.5\" y2=\"197.3\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"61.1\" y1=\"195.5\" x2=\"67.6\" y2=\"192.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"72.2\" y1=\"190.9\" x2=\"78.7\" y2=\"188.3\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"83.3\" y1=\"186.4\" x2=\"89.8\" y2=\"183.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"94.4\" y1=\"181.8\" x2=\"100.9\" y2=\"179.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"105.5\" y1=\"177.3\" x2=\"112.0\" y2=\"174.6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.6\" y1=\"172.7\" x2=\"123.1\" y2=\"170.1\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"127.7\" y1=\"168.2\" x2=\"134.2\" y2=\"165.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"138.9\" y1=\"163.7\" x2=\"145.3\" y2=\"161.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"159.1\" x2=\"156.4\" y2=\"156.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"155.0\" x2=\"167.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"172.0\" y1=\"155.0\" x2=\"179.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"184.0\" y1=\"155.0\" x2=\"191.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"196.0\" y1=\"155.0\" x2=\"203.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"208.0\" y1=\"155.0\" x2=\"215.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"155.0\" x2=\"227.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"232.0\" y1=\"155.0\" x2=\"239.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"244.0\" y1=\"155.0\" x2=\"251.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"256.0\" y1=\"155.0\" x2=\"263.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268.0\" y1=\"155.0\" x2=\"275.0\" y2=\"155.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"155.0\" x2=\"163.6\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"166.2\" y1=\"144.7\" x2=\"169.8\" y2=\"138.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"172.3\" y1=\"134.4\" x2=\"175.9\" y2=\"128.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"178.5\" y1=\"124.1\" x2=\"182.1\" y2=\"118.1\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"184.7\" y1=\"113.8\" x2=\"188.3\" y2=\"107.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190.9\" y1=\"103.6\" x2=\"194.5\" y2=\"97.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"197.0\" y1=\"93.3\" x2=\"200.6\" y2=\"87.3\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"203.2\" y1=\"83.0\" x2=\"206.8\" y2=\"77.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"209.4\" y1=\"72.7\" x2=\"213.0\" y2=\"66.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"215.6\" y1=\"62.4\" x2=\"219.2\" y2=\"56.4\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"50.0,200.0 170.0,200.0 110.0,100.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"170.0,200.0 280.0,155.0 220.0,55.0 110.0,100.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/></svg>",
+    "figura_descricao": "Prisma de base triangular desenhado em perspectiva, com as três arestas escondidas tracejadas."
+  },
+  {
+    "chave": "q096",
+    "id": "N9-MT-096",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Pedro comparou um quadrado desenhado no caderno com um dado em forma de cubo.",
+    "enunciado": "Qual afirmação indica uma diferença correta entre essas duas figuras?",
+    "alternativas": [
+      "O quadrado tem vértices, e o cubo não tem.",
+      "O quadrado tem mais lados do que o cubo tem faces.",
+      "O cubo não tem ângulos retos, e o quadrado tem.",
+      "O cubo tem três dimensões, e o quadrado é uma figura plana."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D2 (nível 4). O cubo tem comprimento, largura e altura (é tridimensional); o quadrado tem só duas dimensões (D). B é falsa: o quadrado tem 4 lados e o cubo tem 6 faces. C é falsa: as faces do cubo são quadrados, com ângulos retos. A é falsa: o cubo tem 8 vértices."
+  },
+  {
+    "chave": "q097",
+    "id": "N9-MT-097",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Uma pirâmide tem a base em forma de quadrado.",
+    "enunciado": "Quantas faces triangulares e quantas faces, ao todo, tem essa pirâmide?",
+    "alternativas": [
+      "4 triangulares e 5 ao todo",
+      "4 triangulares e 4 ao todo",
+      "5 triangulares e 6 ao todo",
+      "3 triangulares e 4 ao todo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D2 (nível 4). Cada lado do quadrado da base forma uma face triangular: 4 triangulares, mais a base quadrada, 5 faces (A). B esquece a base. C conta uma face triangular a mais. D pensa na pirâmide de base triangular."
+  },
+  {
+    "chave": "q098",
+    "id": "N9-MT-098",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "A planificação de um sólido é formada por um hexágono e seis triângulos iguais, cada triângulo ligado a um lado do hexágono.",
+    "enunciado": "Que sólido se forma ao montar essa planificação?",
+    "alternativas": [
+      "Um prisma de base hexagonal.",
+      "Uma pirâmide de base hexagonal.",
+      "Um prisma de base triangular.",
+      "Uma pirâmide de base triangular."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D2 (nível 5). Uma única base (o hexágono) e faces laterais triangulares que se encontram num vértice formam uma pirâmide de base hexagonal (B). A teria dois hexágonos e seis retângulos. C teria dois triângulos e três retângulos. D teria só quatro triângulos."
+  },
+  {
+    "chave": "q099",
+    "id": "N9-MT-099",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A figura mostra a planificação de um cubo, com as faces numeradas de 1 a 6.",
+    "enunciado": "Depois de montado o cubo, qual face fica oposta à face 1?",
+    "alternativas": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D2 (nível 6). Na fileira de quatro quadrados, as faces se alternam ao dobrar: a 1 fica oposta à 3 e a 2 fica oposta à 4 (a 5 é oposta à 6) (D). B é vizinha da 1 na planificação. C fica na ponta da fileira e, ao dobrar, encosta na face 1. A é vizinha da face 1 no cubo montado.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"190\" fill=\"#fff\"/><rect x=\"30\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff4d6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"55.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">1</text><rect x=\"80\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff4d6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">2</text><rect x=\"130\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff4d6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">3</text><rect x=\"180\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff4d6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"205.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">4</text><rect x=\"80\" y=\"20\" width=\"50\" height=\"50\" fill=\"#fff4d6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">5</text><rect x=\"80\" y=\"120\" width=\"50\" height=\"50\" fill=\"#fff4d6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">6</text></svg>",
+    "figura_descricao": "Planificação de cubo em forma de cruz: fileira horizontal com as faces 1, 2, 3 e 4; a face 5 fica acima da face 2 e a face 6 abaixo da face 2."
+  }
+]

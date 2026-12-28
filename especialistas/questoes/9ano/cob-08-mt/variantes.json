@@ -1,0 +1,474 @@
+[
+  {
+    "chave": "q187",
+    "id": "N9-MT-187",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D16",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, as marcas estão igualmente espaçadas. Só duas marcas têm número.",
+    "enunciado": "Que número o ponto P representa?",
+    "alternativas": [
+      "30",
+      "4",
+      "50",
+      "40"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D16 (nível 3). De uma marca para a seguinte, o valor aumenta 10 (de 0 para 10). P está 4 marcas depois do 0: 4 × 10 = 40 (D). B conta as marcas sem multiplicar por 10. C conta uma marca a mais. A conta uma marca a menos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 105\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"105\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"480.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"30.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"103.3\" y1=\"52.0\" x2=\"103.3\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"103.3\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">10</text><line x1=\"176.7\" y1=\"52.0\" x2=\"176.7\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"52.0\" x2=\"250.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"323.3\" y1=\"52.0\" x2=\"323.3\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"396.7\" y1=\"52.0\" x2=\"396.7\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"470.0\" y1=\"52.0\" x2=\"470.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"323.3\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"323.3\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica com 7 marcas igualmente espaçadas; a primeira é 0 e a segunda é 10. O ponto P está na quinta marca."
+  },
+  {
+    "chave": "q188",
+    "id": "N9-MT-188",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D16",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, a distância entre duas marcas seguidas é sempre a mesma.",
+    "enunciado": "Que número o ponto M representa?",
+    "alternativas": [
+      "6",
+      "5",
+      "25",
+      "30"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D16 (nível 3). As marcas vão de 5 em 5 (0, 5, 10, …). M está na 5ª marca depois do 0: 5 × 5 = 25 (C). B repete o tamanho do passo. A conta as marcas incluindo o 0. D conta uma marca a mais.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 105\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"105\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"480.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"30.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"92.9\" y1=\"52.0\" x2=\"92.9\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"92.9\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">5</text><line x1=\"155.7\" y1=\"52.0\" x2=\"155.7\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"218.6\" y1=\"52.0\" x2=\"218.6\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"281.4\" y1=\"52.0\" x2=\"281.4\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"344.3\" y1=\"52.0\" x2=\"344.3\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"407.1\" y1=\"52.0\" x2=\"407.1\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"470.0\" y1=\"52.0\" x2=\"470.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"344.3\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"344.3\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">M</text></svg>",
+    "figura_descricao": "Reta numérica com 8 marcas igualmente espaçadas; a primeira é 0 e a segunda é 5. O ponto M está na sexta marca."
+  },
+  {
+    "chave": "q189",
+    "id": "N9-MT-189",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D16",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Na reta numérica da figura, as marcas estão igualmente espaçadas, e só as marcas do 100 e do 200 têm número.",
+    "enunciado": "Que número o ponto T representa?",
+    "alternativas": [
+      "180",
+      "130",
+      "150",
+      "175"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D16 (nível 3). Entre 100 e 200 há 4 espaços: cada um vale 100 ÷ 4 = 25. T está 3 marcas depois do 100: 100 + 3 × 25 = 175 (D). B usa passos de 10 (100 + 3 × 10). C conta só 2 marcas. A usa passos de 20 e conta 4 espaços (100 + 4 × 20).",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 105\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"105\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"480.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"30.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">100</text><line x1=\"118.0\" y1=\"52.0\" x2=\"118.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"206.0\" y1=\"52.0\" x2=\"206.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"294.0\" y1=\"52.0\" x2=\"294.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"382.0\" y1=\"52.0\" x2=\"382.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"382.0\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">200</text><line x1=\"470.0\" y1=\"52.0\" x2=\"470.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"294.0\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"294.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">T</text></svg>",
+    "figura_descricao": "Reta numérica com 6 marcas igualmente espaçadas; a primeira é 100 e a quinta é 200. O ponto T está na quarta marca."
+  },
+  {
+    "chave": "q190",
+    "id": "N9-MT-190",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D16",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, as marcas vão de 2 em 2 a partir do 0. Os pontos P, Q, R e S estão marcados.",
+    "enunciado": "Qual ponto representa o número 12?",
+    "alternativas": [
+      "S",
+      "Q",
+      "R",
+      "P"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D16 (nível 3). Contando de 2 em 2: 0, 2, 4, 6, 8, 10, 12. O 12 é a 7ª marca, onde está R (C). B está no 10. A está no 16. D está no 6, que é metade de 12.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 105\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"105\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"480.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"30.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"78.9\" y1=\"52.0\" x2=\"78.9\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"78.9\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><line x1=\"127.8\" y1=\"52.0\" x2=\"127.8\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"176.7\" y1=\"52.0\" x2=\"176.7\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"225.6\" y1=\"52.0\" x2=\"225.6\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"274.4\" y1=\"52.0\" x2=\"274.4\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"323.3\" y1=\"52.0\" x2=\"323.3\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"372.2\" y1=\"52.0\" x2=\"372.2\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"421.1\" y1=\"52.0\" x2=\"421.1\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"470.0\" y1=\"52.0\" x2=\"470.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"176.7\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"176.7\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">P</text><circle cx=\"274.4\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"274.4\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Q</text><circle cx=\"323.3\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"323.3\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">R</text><circle cx=\"421.1\" cy=\"60.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"421.1\" y=\"44.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">S</text></svg>",
+    "figura_descricao": "Reta numérica com 10 marcas igualmente espaçadas; a primeira é 0 e a segunda é 2. P está na marca do 6, Q na do 10, R na do 12 e S na do 16."
+  },
+  {
+    "chave": "q191",
+    "id": "N9-MT-191",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Ana tinha R$ 50,00 na conta do banco e fez uma compra de R$ 80,00 no débito, ficando com saldo negativo.",
+    "enunciado": "Qual é o saldo da conta de Ana depois da compra?",
+    "alternativas": [
+      "−R$ 130,00",
+      "R$ 30,00",
+      "R$ 130,00",
+      "−R$ 30,00"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D20 (nível 3). 50 − 80 = −30: ela ficou devendo 30 reais (D). B esquece o sinal. C soma a compra ao saldo. A soma e põe o sinal negativo."
+  },
+  {
+    "chave": "q192",
+    "id": "N9-MT-192",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Numa cidade da serra, a temperatura de manhã era de −4 °C. À tarde, ela subiu 9 °C.",
+    "enunciado": "Qual era a temperatura à tarde?",
+    "alternativas": [
+      "5 °C",
+      "−13 °C",
+      "13 °C",
+      "−5 °C"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D20 (nível 3). −4 + 9 = 5 °C (A). B soma os valores com sinal negativo. C soma 4 + 9, sem o sinal. D acerta o valor, mas erra o sinal."
+  },
+  {
+    "chave": "q193",
+    "id": "N9-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Num jogo de perguntas, cada erro tira 3 pontos do jogador. Caio errou 6 perguntas.",
+    "enunciado": "Qual foi a variação nos pontos de Caio por causa dos erros?",
+    "alternativas": [
+      "−18 pontos",
+      "18 pontos",
+      "−9 pontos",
+      "−3 pontos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D20 (nível 3). Cada erro vale −3; 6 erros: 6 × (−3) = −18 (A). B esquece que os pontos foram tirados. C soma 6 + 3. D considera um erro só."
+  },
+  {
+    "chave": "q194",
+    "id": "N9-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A conta de uma associação tinha saldo de R$ 400,00. Durante 4 meses seguidos, o saldo variou −R$ 150,00 por mês.",
+    "enunciado": "Qual era o saldo depois desses 4 meses?",
+    "alternativas": [
+      "R$ 200,00",
+      "−R$ 200,00",
+      "−R$ 1 000,00",
+      "R$ 1 000,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D20 (nível 4). Variação total: 4 × (−150) = −600; saldo: 400 − 600 = −200 reais (B). A erra o sinal. C soma −600 com −400. D soma 400 + 600."
+  },
+  {
+    "chave": "q195",
+    "id": "N9-MT-195",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D28",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Uma televisão custava R$ 1 200,00 e teve um aumento de 15%.",
+    "enunciado": "Qual é o novo preço da televisão?",
+    "alternativas": [
+      "R$ 180,00",
+      "R$ 1 215,00",
+      "R$ 1 380,00",
+      "R$ 1 020,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D28 (nível 6). 15% de 1 200 = 0,15 × 1 200 = 180; novo preço: 1 200 + 180 = 1 380 reais (C). B soma 15 reais. A é só o valor do aumento. D trata o aumento como desconto."
+  },
+  {
+    "chave": "q196",
+    "id": "N9-MT-196",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D28",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa turma, 18 estudantes participam do coral. Eles são 45% dos estudantes da turma.",
+    "enunciado": "Quantos estudantes há na turma?",
+    "alternativas": [
+      "8",
+      "63",
+      "40",
+      "27"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D28 (nível 6). Se 45% correspondem a 18, então 1% corresponde a 18 ÷ 45 = 0,4, e 100% a 40 estudantes (C). B soma 18 + 45. A calcula 45% de 18 (8,1) e arredonda. D soma a metade de 18."
+  },
+  {
+    "chave": "q197",
+    "id": "N9-MT-197",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D28",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Um tênis custava R$ 250,00 e, na promoção, passou a custar R$ 200,00.",
+    "enunciado": "De quantos por cento foi o desconto?",
+    "alternativas": [
+      "25%",
+      "50%",
+      "20%",
+      "80%"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D28 (nível 6). O desconto foi de 50 reais; 50 ÷ 250 = 0,2 = 20% (C). B confunde o desconto em reais com a porcentagem. A divide 50 pelo preço novo (200). D é a porcentagem que o preço novo representa do antigo."
+  },
+  {
+    "chave": "q198",
+    "id": "N9-MT-198",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D28",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "O salário de Rosa era de R$ 2 000,00. Ela teve um aumento de 10% e, alguns meses depois, mais um aumento de 10% sobre o novo salário.",
+    "enunciado": "Qual é o salário de Rosa depois dos dois aumentos?",
+    "alternativas": [
+      "R$ 2 420,00",
+      "R$ 2 400,00",
+      "R$ 2 200,00",
+      "R$ 2 020,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D28 (nível 6). Primeiro aumento: 2 000 + 200 = 2 200; segundo: 2 200 + 220 = 2 420 reais (A). B soma 20% de uma vez sobre o salário antigo. C conta um aumento só. D soma 10 + 10 reais."
+  },
+  {
+    "chave": "q199",
+    "id": "N9-MT-199",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D32",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Mila forma quadrados enfileirados com palitos de fósforo, como mostra a figura. A figura 1 usa 4 palitos, a figura 2 usa 7 e a figura 3 usa 10.",
+    "enunciado": "Qual expressão dá o número de palitos da figura de número n?",
+    "alternativas": [
+      "4n",
+      "3n + 1",
+      "n + 3",
+      "3n"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D32 (nível 8). A cada figura entram 3 palitos novos, a partir de 1 palito inicial: 3n + 1 (para n = 1, 2, 3 dá 4, 7, 10) (B). A conta 4 palitos por quadrado, sem os palitos compartilhados (dá 8 na figura 2). C soma 3 em vez de multiplicar. D esquece o palito inicial.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 120\"><rect x=\"0\" y=\"0\" width=\"470\" height=\"120\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"30.0\" x2=\"56.0\" y2=\"30.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"20.0\" y1=\"66.0\" x2=\"56.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"20.0\" y1=\"30.0\" x2=\"20.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"56.0\" y1=\"30.0\" x2=\"56.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><text x=\"38.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Figura 1</text><line x1=\"100.0\" y1=\"30.0\" x2=\"136.0\" y2=\"30.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"100.0\" y1=\"66.0\" x2=\"136.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"100.0\" y1=\"30.0\" x2=\"100.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"136.0\" y1=\"30.0\" x2=\"172.0\" y2=\"30.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"136.0\" y1=\"66.0\" x2=\"172.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"136.0\" y1=\"30.0\" x2=\"136.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"172.0\" y1=\"30.0\" x2=\"172.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><text x=\"136.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Figura 2</text><line x1=\"220.0\" y1=\"30.0\" x2=\"256.0\" y2=\"30.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"220.0\" y1=\"66.0\" x2=\"256.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"220.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"256.0\" y1=\"30.0\" x2=\"292.0\" y2=\"30.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"256.0\" y1=\"66.0\" x2=\"292.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"256.0\" y1=\"30.0\" x2=\"256.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"292.0\" y1=\"30.0\" x2=\"328.0\" y2=\"30.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"292.0\" y1=\"66.0\" x2=\"328.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"292.0\" y1=\"30.0\" x2=\"292.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><line x1=\"328.0\" y1=\"30.0\" x2=\"328.0\" y2=\"66.0\" stroke=\"#7a4b1e\" stroke-width=\"4\"/><text x=\"274.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Figura 3</text><text x=\"420.0\" y=\"55.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">. . .</text></svg>",
+    "figura_descricao": "Três figuras de quadrados enfileirados feitos com palitos: 1 quadrado (4 palitos), 2 quadrados (7 palitos) e 3 quadrados (10 palitos), seguidas de reticências."
+  },
+  {
+    "chave": "q200",
+    "id": "N9-MT-200",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D32",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "A sequência de números 5, 9, 13, 17, … segue sempre a mesma regra.",
+    "enunciado": "Qual expressão dá o termo que ocupa a posição n?",
+    "alternativas": [
+      "4n + 1",
+      "n + 4",
+      "5n",
+      "4n + 5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D32 (nível 8). Os termos aumentam de 4 em 4, e o 1º termo é 5 = 4 × 1 + 1: 4n + 1 (A). B soma 4 à posição (dá 5, 6, 7…). C multiplica a posição pelo 1º termo (dá 5, 10, 15…). D começa a sequência no 9."
+  },
+  {
+    "chave": "q201",
+    "id": "N9-MT-201",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D32",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Na sequência da figura, cada figura é um quadrado formado por quadradinhos: a figura 1 tem 1 quadradinho, a figura 2 tem 4 e a figura 3 tem 9.",
+    "enunciado": "Qual expressão dá o número de quadradinhos da figura n?",
+    "alternativas": [
+      "n²",
+      "2n",
+      "3n − 2",
+      "n + 3"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D32 (nível 8). A figura n é um quadrado com n quadradinhos de lado: n × n = n² (1, 4, 9) (A). B dobra a posição (2, 4, 6). C acerta as duas primeiras (1 e 4), mas dá 7 na terceira. D soma 3 à posição.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 130\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"130\" fill=\"#fff\"/><rect x=\"30\" y=\"60\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"38.0\" y=\"115.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Figura 1</text><rect x=\"120\" y=\"44\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"60\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"136\" y=\"44\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"136\" y=\"60\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"136.0\" y=\"115.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Figura 2</text><rect x=\"230\" y=\"28\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"44\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"60\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"246\" y=\"28\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"246\" y=\"44\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"246\" y=\"60\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"262\" y=\"28\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"262\" y=\"44\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"262\" y=\"60\" width=\"16\" height=\"16\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"254.0\" y=\"115.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Figura 3</text><text x=\"350.0\" y=\"70.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">. . .</text></svg>",
+    "figura_descricao": "Três figuras: um quadradinho; um quadrado de 2 por 2 quadradinhos; um quadrado de 3 por 3 quadradinhos; seguidas de reticências."
+  },
+  {
+    "chave": "q202",
+    "id": "N9-MT-202",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D32",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa festa, mesas quadradas são juntadas em fila. Com 1 mesa sentam 4 pessoas; com 2 mesas, 6 pessoas; com 3 mesas, 8 pessoas.",
+    "enunciado": "Qual expressão dá o número de pessoas que sentam com n mesas em fila?",
+    "alternativas": [
+      "2n + 4",
+      "4n",
+      "2n + 2",
+      "n + 4"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D32 (nível 8). Cada mesa nova acrescenta 2 lugares, e as pontas da fila têm 2 lugares fixos: 2n + 2 (4, 6, 8) (C). B conta 4 lugares por mesa, sem descontar os lados encostados. A começa com 6 lugares em 1 mesa. D soma 4 à quantidade de mesas."
+  },
+  {
+    "chave": "q203",
+    "id": "N9-MT-203",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D33",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Pensei num número x. O triplo desse número, diminuído de 7, é igual a 20.",
+    "enunciado": "Qual equação representa essa situação?",
+    "alternativas": [
+      "3x + 7 = 20",
+      "3(x − 7) = 20",
+      "x³ − 7 = 20",
+      "3x − 7 = 20"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D33 (nível 6). O triplo de x é 3x; diminuído de 7, 3x − 7; igual a 20 (D). B tira 7 antes de triplicar. C confunde triplo com cubo. A soma em vez de diminuir."
+  },
+  {
+    "chave": "q204",
+    "id": "N9-MT-204",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D33",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Pedro tem 5 anos a mais que Ana, e a soma das idades dos dois é 31 anos. Chame de x a idade de Ana.",
+    "enunciado": "Qual equação representa essa situação?",
+    "alternativas": [
+      "5x = 31",
+      "x + 5 = 31",
+      "x + (x + 5) = 31",
+      "x + 5x = 31"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D33 (nível 6). A idade de Pedro é x + 5; a soma das idades é x + (x + 5) = 31 (C). B usa só a idade de Pedro. A troca \"5 a mais\" por \"5 vezes\". D soma Ana com 5 vezes a idade dela."
+  },
+  {
+    "chave": "q205",
+    "id": "N9-MT-205",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D33",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Um número somado com a sua metade dá 45. Chame esse número de x.",
+    "enunciado": "Qual equação representa essa situação?",
+    "alternativas": [
+      "2x + x/2 = 45",
+      "x/2 = 45",
+      "x + 2x = 45",
+      "x + x/2 = 45"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D33 (nível 6). A metade de x é x/2; o número mais a metade: x + x/2 = 45 (D). B esquece o próprio número. C usa o dobro em vez da metade. A soma o dobro em vez do número."
+  },
+  {
+    "chave": "q206",
+    "id": "N9-MT-206",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D33",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Um táxi cobra R$ 5,00 fixos mais R$ 3,00 por quilômetro rodado. Lia tem no máximo R$ 50,00 para pagar a corrida. Chame de x o número de quilômetros.",
+    "enunciado": "Qual inequação representa os quilômetros que Lia pode rodar?",
+    "alternativas": [
+      "3 + 5x ≤ 50",
+      "5 + 3x ≥ 50",
+      "5 + 3x ≤ 50",
+      "5 + 3x = 50"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D33 (nível 7). O preço é 5 + 3x e não pode passar de 50: 5 + 3x ≤ 50 (C). B inverte o sentido, como se ela precisasse gastar pelo menos 50. A troca o valor fixo com o valor por quilômetro. D usa igualdade, e não \"no máximo\"."
+  },
+  {
+    "chave": "q207",
+    "id": "N9-MT-207",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "O mapa mostra as ruas de um bairro, vistas de cima, com a direção norte (N) indicada. Saindo da escola, Téo andou 2 quarteirões para o norte e, depois, 3 quarteirões para o leste.",
+    "enunciado": "Aonde Téo chegou?",
+    "alternativas": [
+      "Praça",
+      "Igreja",
+      "Hospital",
+      "Mercado"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 4). Da escola, 2 quarteirões para o norte levam ao cruzamento do mercado; dali, 3 quarteirões para o leste (para a direita no mapa) levam à praça (A). B anda 3 para o norte e 2 para o leste. C esquece o trecho para o norte. D para depois do primeiro trecho.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"310\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"110.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"180.0\" y1=\"30.0\" x2=\"180.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"250.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"320.0\" y1=\"30.0\" x2=\"320.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"390.0\" y1=\"30.0\" x2=\"390.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"390.0\" y2=\"30.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"390.0\" y2=\"90.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"390.0\" y2=\"150.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"390.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"270.0\" x2=\"390.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><circle cx=\"110.0\" cy=\"270.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"120.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Escola</text><circle cx=\"320.0\" cy=\"150.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"330.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Praça</text><circle cx=\"250.0\" cy=\"90.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"260.0\" y=\"80.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Igreja</text><circle cx=\"320.0\" cy=\"270.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"330.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Hospital</text><circle cx=\"110.0\" cy=\"150.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"120.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Mercado</text><line x1=\"440.0\" y1=\"90.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"3\"/><polygon points=\"433.0,50.0 447.0,50.0 440.0,36.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"440.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">N</text></svg>",
+    "figura_descricao": "Mapa de ruas em grade, com a seta do norte apontando para cima. A escola fica num cruzamento da rua de baixo; o mercado fica 2 quarteirões acima da escola; a praça fica 3 quarteirões à direita do mercado; o hospital fica 3 quarteirões à direita da escola; a igreja fica 3 quarteirões acima e 2 à direita da escola."
+  },
+  {
+    "chave": "q208",
+    "id": "N9-MT-208",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "O mapa mostra as ruas de um bairro, vistas de cima, com a direção norte (N) indicada. Lara sai de casa caminhando para o norte. Anda 1 quarteirão, dobra à direita, anda 2 quarteirões, dobra à esquerda e anda mais 1 quarteirão.",
+    "enunciado": "Aonde Lara chega?",
+    "alternativas": [
+      "Posto",
+      "Feira",
+      "Escola",
+      "Clube"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D1 (nível 4). Indo para o norte, dobrar à direita leva para o leste: Lara anda 2 quarteirões para o leste; dobrar à esquerda a faz voltar a seguir para o norte, e 1 quarteirão depois ela chega à escola (C). B dobra para o lado errado na segunda vez e segue para o sul. A não faz a última conversão e segue em frente para o leste. D soma só os trechos para o norte (1 + 1) e ignora os 2 quarteirões para o leste.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"310\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"110.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"180.0\" y1=\"30.0\" x2=\"180.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"250.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"320.0\" y1=\"30.0\" x2=\"320.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"390.0\" y1=\"30.0\" x2=\"390.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"390.0\" y2=\"30.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"390.0\" y2=\"90.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"390.0\" y2=\"150.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"390.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"10\"/><line x1=\"40.0\" y1=\"270.0\" x2=\"390.0\" y2=\"270.0\" stroke=\"#bbb\" stroke-width=\"10\"/><circle cx=\"40.0\" cy=\"270.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"50.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Casa</text><circle cx=\"180.0\" cy=\"150.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"190.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Escola</text><circle cx=\"180.0\" cy=\"270.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"190.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Feira</text><circle cx=\"250.0\" cy=\"210.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"260.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Posto</text><circle cx=\"40.0\" cy=\"150.0\" r=\"7.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"50.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Clube</text><line x1=\"440.0\" y1=\"90.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"3\"/><polygon points=\"433.0,50.0 447.0,50.0 440.0,36.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"440.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">N</text></svg>",
+    "figura_descricao": "Mapa de ruas em grade, com a seta do norte apontando para cima. A casa fica no canto de baixo à esquerda. A escola fica 2 quarteirões à direita e 2 acima da casa; a feira, 2 à direita da casa; o posto, 3 à direita e 1 acima; o clube, 2 acima da casa."
+  },
+  {
+    "chave": "q209",
+    "id": "N9-MT-209",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Ana e Lia estão em pé, uma de frente para a outra. Ana levanta a mão direita.",
+    "enunciado": "Do ponto de vista de Lia, a mão levantada fica de que lado?",
+    "alternativas": [
+      "Do lado esquerdo de Ana.",
+      "Do lado direito de Lia.",
+      "Não dá para saber de que lado fica.",
+      "Do lado esquerdo de Lia."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D1 (nível 4). Quem está de frente vê os lados trocados: a mão direita de Ana fica do lado esquerdo de Lia (D). B não troca o referencial. C não consegue mudar de referencial. A inverte o lado da própria Ana."
+  },
+  {
+    "chave": "q210",
+    "id": "N9-MT-210",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Num desfile, a turma marcha em direção ao norte. A professora dá o comando: \"Virem à esquerda!\", e todos giram um quarto de volta.",
+    "enunciado": "Para que direção a turma fica virada depois do comando?",
+    "alternativas": [
+      "Sul",
+      "Leste",
+      "Oeste",
+      "Norte"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D1 (nível 4). Quem está virado para o norte tem o oeste à esquerda e o leste à direita; virando à esquerda, fica de frente para o oeste (C). B vira para a direita. A dá meia-volta. D não muda de direção."
+  }
+]

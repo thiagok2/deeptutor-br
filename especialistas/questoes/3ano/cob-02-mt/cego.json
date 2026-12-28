@@ -1,0 +1,540 @@
+[
+ {
+  "chave": "q331",
+  "texto_base": "Joana fez a conta 4 + 4 no caderno. Ela quer escrever outra conta que dê o mesmo resultado.",
+  "enunciado": "Qual conta Joana pode escrever?",
+  "alternativas": [
+   "3 + 3",
+   "4 + 5",
+   "6 + 4",
+   "5 + 3"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Gabi tinha 10 figurinhas e deu 3 para a prima. Léo tem 4 figurinhas.",
+  "enunciado": "Quantas figurinhas Léo precisa ganhar para ficar com o mesmo tanto que Gabi?",
+  "alternativas": [
+   "1",
+   "7",
+   "6",
+   "3"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Na balança de dois pratos, de um lado estão 2 + 9 bolinhas. Do outro lado estão 5 bolinhas.",
+  "enunciado": "Quantas bolinhas é preciso pôr no segundo prato para a balança ficar equilibrada?",
+  "alternativas": [
+   "6",
+   "11",
+   "4",
+   "7"
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "Rafa escreveu quatro igualdades no caderno, mas só uma está certa.",
+  "enunciado": "Qual igualdade está certa?",
+  "alternativas": [
+   "8 + 7 = 10 + 7",
+   "8 + 7 = 10 + 5",
+   "6 + 6 = 10 + 3",
+   "9 + 4 = 10 + 4"
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "Lia explicou onde mora: \"Moro na casa amarela, ao lado da farmácia e em frente à praça.\"",
+  "enunciado": "Qual lugar fica em frente à casa de Lia?",
+  "alternativas": [
+   "A escola",
+   "A farmácia",
+   "A casa amarela",
+   "A praça"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "No croqui, cada lado de quadradinho é um quarteirão. Davi sai de casa, anda 3 quarteirões para a direita e depois 2 quarteirões para cima.",
+  "enunciado": "Aonde Davi chega?",
+  "alternativas": [
+   "Igreja",
+   "Praça",
+   "Mercado",
+   "Escola"
+  ],
+  "figura": "figura-q336.png"
+ },
+ {
+  "chave": "q337",
+  "texto_base": "Bia está na porta da escola, olhando para a rua. A padaria fica à direita dela. Então Bia dá meia-volta e fica de costas para a rua.",
+  "enunciado": "Agora a padaria fica de que lado de Bia?",
+  "alternativas": [
+   "Atrás",
+   "À direita",
+   "À frente",
+   "À esquerda"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Na caixa de embalagens há uma lata, uma bola, um dado e um funil.",
+  "enunciado": "Qual objeto tem a forma de um cubo?",
+  "alternativas": [
+   "A bola",
+   "A lata",
+   "O dado",
+   "O funil"
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Joana separou uma caixa de creme dental, um tijolo e uma caixa de sapato.",
+  "enunciado": "Com qual figura os três objetos se parecem?",
+  "alternativas": [
+   "Pirâmide",
+   "Cilindro",
+   "Bloco retangular",
+   "Esfera"
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "Na aula, a professora pôs quatro objetos no chão para ver qual rola.",
+  "enunciado": "Qual objeto rola para qualquer lado?",
+  "alternativas": [
+   "Uma lata de óleo",
+   "Uma bola de gude",
+   "Um dado",
+   "Uma caixa de suco"
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Caio diz que a lata de milho e o chapéu de festa se parecem, porque os dois têm uma face redonda.",
+  "enunciado": "O que diferencia a lata do chapéu?",
+  "alternativas": [
+   "A lata tem 1 face redonda; o chapéu tem 2 e um bico.",
+   "A lata tem 2 faces redondas; o chapéu tem 1 e um bico.",
+   "A lata não tem face redonda; o chapéu tem 1 e um bico.",
+   "As duas têm 2 faces redondas, e nenhuma tem bico."
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "Rafa descreveu uma figura: \"Ela tem a base quadrada e 4 faces de triângulo que se encontram numa ponta.\"",
+  "enunciado": "Que figura Rafa descreveu?",
+  "alternativas": [
+   "Pirâmide",
+   "Cone",
+   "Cubo",
+   "Bloco retangular"
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "A professora desenhou esta planificação na malha. Ela vai recortar e dobrar nas linhas.",
+  "enunciado": "Que figura vai ser montada?",
+  "alternativas": [
+   "Cilindro",
+   "Cubo",
+   "Cone",
+   "Pirâmide"
+  ],
+  "figura": "figura-q343.png"
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Na aula, a turma desmontou o rótulo e as tampas de uma lata de milho e abriu tudo no papel.",
+  "enunciado": "Que figuras apareceram no papel?",
+  "alternativas": [
+   "2 círculos e 1 retângulo",
+   "1 círculo e 1 triângulo",
+   "2 quadrados e 1 círculo",
+   "3 círculos e nenhum retângulo"
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "A professora desmontou uma pirâmide de papel com base quadrada.",
+  "enunciado": "Que figuras aparecem na planificação?",
+  "alternativas": [
+   "2 quadrados e 4 retângulos",
+   "4 quadrados e 1 triângulo",
+   "1 quadrado e 4 triângulos",
+   "6 quadrados e nenhum triângulo"
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Esta planificação tem uma parte em forma de leque e um círculo.",
+  "enunciado": "Ao recortar e montar, que figura se forma?",
+  "alternativas": [
+   "Cilindro",
+   "Cone",
+   "Pirâmide",
+   "Esfera"
+  ],
+  "figura": "figura-q346.png"
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Caio tentou desmontar uma bola de plástico para desenhar a planificação, como fez com a caixa.",
+  "enunciado": "Por que a bola não tem planificação como a da caixa?",
+  "alternativas": [
+   "Ela tem faces demais para caber no papel.",
+   "Ela não tem faces planas para abrir no papel.",
+   "Ela tem só uma face, que é um quadrado.",
+   "Ela tem bicos que não deixam dobrar o papel."
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "Lia desenhou quatro planificações, cada uma com 6 quadrados iguais. Ela quer montar um cubo.",
+  "enunciado": "Qual planificação NÃO forma um cubo?",
+  "alternativas": [
+   "Figura 2",
+   "Figura 1",
+   "Figura 3",
+   "Figura 4"
+  ],
+  "figura": "figura-q348.png"
+ },
+ {
+  "chave": "q349",
+  "texto_base": "No geoplano, Bia montou um triângulo com o elástico.",
+  "enunciado": "Quantos vértices (cantos) tem o triângulo?",
+  "alternativas": [
+   "2",
+   "4",
+   "3",
+   "6"
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Na malha, Caio desenhou uma figura de 4 lados. O lado de baixo é maior que o lado de cima, e os lados da direita e da esquerda são inclinados.",
+  "enunciado": "Que figura Caio desenhou?",
+  "alternativas": [
+   "Quadrado",
+   "Trapézio",
+   "Retângulo",
+   "Triângulo"
+  ],
+  "figura": "figura-q350.png"
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Caio disse: \"Todo quadrado é também um retângulo.\" Bia disse: \"Todo retângulo é também um quadrado.\"",
+  "enunciado": "Quem tem razão?",
+  "alternativas": [
+   "Só Bia",
+   "Só Caio",
+   "Os dois",
+   "Nenhum dos dois"
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "A professora desenhou um modelo na malha e outras quatro figuras.",
+  "enunciado": "Qual figura tem a mesma forma e o mesmo tamanho do modelo?",
+  "alternativas": [
+   "Figura 1",
+   "Figura 2",
+   "Figura 3",
+   "Figura 4"
+  ],
+  "figura": "figura-q352.png"
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Lia recortou dois quadrados de papel. Pôs um em cima do outro, e eles se cobriram certinho, sem sobrar papel.",
+  "enunciado": "O que Lia pode dizer dos dois quadrados?",
+  "alternativas": [
+   "Têm a mesma forma e tamanhos diferentes.",
+   "Têm a mesma forma e o mesmo tamanho.",
+   "Têm a mesma cor e o mesmo tipo de papel.",
+   "Têm o mesmo tamanho e formas diferentes."
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "Bia tem um quadrado de papel com 4 centímetros de lado. Ela quer recortar outro quadrado que, colocado em cima, cubra o primeiro certinho.",
+  "enunciado": "Quanto deve medir o lado do novo quadrado?",
+  "alternativas": [
+   "4 centímetros",
+   "8 centímetros",
+   "2 centímetros",
+   "5 centímetros"
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Caio desenhou quatro figuras na malha. Duas delas são congruentes, isto é, iguais em forma e tamanho.",
+  "enunciado": "Quais são as duas figuras congruentes?",
+  "alternativas": [
+   "Figura 3 e Figura 4",
+   "Figura 1 e Figura 2",
+   "Figura 2 e Figura 4",
+   "Figura 1 e Figura 3"
+  ],
+  "figura": "figura-q355.png"
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Ana e Davi desenharam, cada um, uma figura com 6 quadradinhos na malha. A de Ana é um retângulo comprido e a de Davi tem forma de L.",
+  "enunciado": "As duas figuras são congruentes?",
+  "alternativas": [
+   "Não, porque foram feitas por duas crianças.",
+   "Sim, porque têm 6 quadradinhos cada.",
+   "Sim, porque as duas estão na malha.",
+   "Não, porque as formas são diferentes."
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Na malha há um retângulo de 5 quadradinhos de comprimento por 2 de altura. Lia quer recortar um retângulo que cubra esse certinho, mesmo que ela tenha de girar o papel.",
+  "enunciado": "Qual retângulo serve?",
+  "alternativas": [
+   "Um de 5 por 3 quadradinhos",
+   "Um de 2 por 5 quadradinhos",
+   "Um de 5 por 5 quadradinhos",
+   "Um de 4 por 2 quadradinhos"
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "Na malha há um modelo e quatro figuras. Uma delas é congruente ao modelo, mas foi desenhada girada.",
+  "enunciado": "Qual figura é congruente ao modelo?",
+  "alternativas": [
+   "Figura 3",
+   "Figura 1",
+   "Figura 2",
+   "Figura 4"
+  ],
+  "figura": "figura-q358.png"
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Um quadrado na malha tem lados de 3 quadradinhos. Rafa desenhou outro quadrado congruente a ele, mas girado.",
+  "enunciado": "Quantos quadradinhos o quadrado de Rafa cobre?",
+  "alternativas": [
+   "6",
+   "3",
+   "12",
+   "9"
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "Lia mediu a mesa com o palmo e achou 6 palmos. Depois mediu a mesma mesa com um lápis e achou 4 lápis.",
+  "enunciado": "Por que deu números diferentes?",
+  "alternativas": [
+   "Ela errou uma das duas medidas.",
+   "A mesa mudou de tamanho no meio.",
+   "O lápis é maior que o palmo dela.",
+   "O palmo é maior que o lápis dela."
+  ]
+ },
+ {
+  "chave": "q361",
+  "texto_base": "Caio e o pai mediram o corredor da casa com passos. O passo do pai é bem maior que o de Caio.",
+  "enunciado": "Quem vai contar mais passos?",
+  "alternativas": [
+   "Os dois contam igual",
+   "O pai",
+   "Caio",
+   "Depende de quem começa"
+  ]
+ },
+ {
+  "chave": "q362",
+  "texto_base": "A turma mediu a mesma fita duas vezes: uma vez com clipes e outra vez com cubinhos, como no desenho.",
+  "enunciado": "Quantos cubinhos mede a fita?",
+  "alternativas": [
+   "4 cubinhos",
+   "8 cubinhos",
+   "12 cubinhos",
+   "6 cubinhos"
+  ],
+  "figura": "figura-q362.png"
+ },
+ {
+  "chave": "q363",
+  "texto_base": "O mesmo livro mede 5 borrachas de comprimento ou 10 tampinhas de comprimento.",
+  "enunciado": "O que é maior: a borracha ou a tampinha?",
+  "alternativas": [
+   "A borracha",
+   "A tampinha",
+   "As duas são do mesmo tamanho",
+   "Não dá para saber"
+  ]
+ },
+ {
+  "chave": "q364",
+  "texto_base": "A professora mediu a lousa com um barbante de 1 metro e achou 3 barbantes. Joana vai medir a mesma lousa com uma régua de 50 centímetros, que é a metade do barbante.",
+  "enunciado": "Quantas réguas Joana vai contar?",
+  "alternativas": [
+   "6 réguas",
+   "3 réguas",
+   "50 réguas",
+   "150 réguas"
+  ]
+ },
+ {
+  "chave": "q365",
+  "texto_base": "Uma corda mede 8 palmos de Rafa. O palmo do irmão de Rafa é o dobro do palmo dele.",
+  "enunciado": "Quantos palmos do irmão mede a corda?",
+  "alternativas": [
+   "16 palmos",
+   "4 palmos",
+   "8 palmos",
+   "10 palmos"
+  ]
+ },
+ {
+  "chave": "q366",
+  "texto_base": "Quatro crianças mediram a mesma mesa com o próprio palmo. Ana achou 10 palmos, Bia achou 8, Caio achou 12 e Davi achou 9.",
+  "enunciado": "Quem tem o maior palmo?",
+  "alternativas": [
+   "Ana",
+   "Caio",
+   "Bia",
+   "Davi"
+  ]
+ },
+ {
+  "chave": "q367",
+  "texto_base": "Cada criança da turma mediu a quadra com os próprios passos, e cada uma achou um número diferente.",
+  "enunciado": "O que a turma deve fazer para todos acharem a mesma medida?",
+  "alternativas": [
+   "Medir só a metade da quadra e dobrar.",
+   "Medir de novo, cada um com o seu passo.",
+   "Medir a quadra muitas vezes seguidas.",
+   "Usar todos a mesma unidade, como o metro."
+  ]
+ },
+ {
+  "chave": "q368",
+  "texto_base": "A turma quer saber quanto tempo dura o recreio.",
+  "enunciado": "Qual instrumento a turma deve usar?",
+  "alternativas": [
+   "Balança",
+   "Régua",
+   "Relógio",
+   "Copo medidor"
+  ]
+ },
+ {
+  "chave": "q369",
+  "texto_base": "O professor de Educação Física quer medir o comprimento da quadra da escola.",
+  "enunciado": "Qual instrumento é o mais adequado?",
+  "alternativas": [
+   "Copo medidor",
+   "Régua de 15 centímetros",
+   "Fita métrica",
+   "Relógio de parede"
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "A mãe de Lia vai fazer suco e precisa de meio litro de água.",
+  "enunciado": "O que ela deve usar para medir a água?",
+  "alternativas": [
+   "Um copo medidor",
+   "Uma fita métrica",
+   "Uma balança",
+   "Um termômetro"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "A professora perguntou em qual situação é melhor medir em metros, e não em centímetros.",
+  "enunciado": "Em qual situação o metro é a melhor unidade?",
+  "alternativas": [
+   "Medir uma borracha",
+   "Medir o muro da escola",
+   "Medir um lápis",
+   "Medir uma tampinha"
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "Pedro quer saber quantos minutos ele leva de casa até a escola. Ele vai usar o calendário da cozinha.",
+  "enunciado": "Pedro escolheu bem o instrumento?",
+  "alternativas": [
+   "Não: o calendário mostra dias, e o relógio mostra minutos.",
+   "Sim: o calendário mostra o tempo, e isso já basta.",
+   "Não: ele deveria usar a régua para medir o caminho.",
+   "Sim: o calendário da cozinha mostra os minutos."
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "A professora pediu que a turma pensasse no tamanho de alguns objetos.",
+  "enunciado": "Qual objeto mede mais ou menos 20 centímetros?",
+  "alternativas": [
+   "Um lápis novo",
+   "Uma porta",
+   "Um ônibus",
+   "Uma formiga"
+  ]
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Gabi mediu um chaveiro com a régua, em centímetros, mas o chaveiro não ficou encostado no zero.",
+  "enunciado": "Quanto mede o chaveiro?",
+  "alternativas": [
+   "2 centímetros",
+   "9 centímetros",
+   "11 centímetros",
+   "7 centímetros"
+  ],
+  "figura": "figura-q374.png"
+ },
+ {
+  "chave": "q375",
+  "texto_base": "Três fitas foram medidas: a azul tem 1 metro, a verde tem 85 centímetros e a rosa tem 110 centímetros. Um metro tem 100 centímetros.",
+  "enunciado": "Qual fita é a mais comprida?",
+  "alternativas": [
+   "A azul",
+   "A rosa",
+   "A verde",
+   "As três têm o mesmo tamanho"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "Na cozinha da escola há uma colher, uma caixa de leite, uma piscina de plástico e um copinho de café.",
+  "enunciado": "Em qual cabe mais ou menos 1 litro?",
+  "alternativas": [
+   "Na colher",
+   "Na caixa de leite",
+   "Na piscina",
+   "No copinho de café"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "Na feira, Seu Tonho pôs num saco 1 quilograma de algodão e, em outro saco, 1 quilograma de pedras.",
+  "enunciado": "Qual saco é mais pesado?",
+  "alternativas": [
+   "O saco de pedras",
+   "Os dois pesam o mesmo",
+   "O saco de algodão",
+   "O saco maior"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "Uma caixa tem 3 pacotes de café. Cada pacote tem 500 gramas. Um quilograma tem 1 000 gramas.",
+  "enunciado": "Quanto pesa o café da caixa ao todo?",
+  "alternativas": [
+   "1 500 quilogramas",
+   "1 quilograma",
+   "3 quilogramas",
+   "1 quilograma e meio"
+  ]
+ }
+]

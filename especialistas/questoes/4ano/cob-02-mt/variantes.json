@@ -1,0 +1,677 @@
+[
+  {
+    "chave": "q334",
+    "id": "N4-MT-334",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA12",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Lia repartiu 13 tampinhas em grupos de 4 tampinhas.",
+    "enunciado": "Quantas tampinhas sobraram fora dos grupos?",
+    "alternativas": [
+      "3",
+      "1",
+      "4",
+      "9"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA12 (nível 1). 3 grupos de 4 usam 12; 13 − 12 = 1 (B). A dá o número de grupos. C é o tamanho do grupo. D faz 13 − 4."
+  },
+  {
+    "chave": "q335",
+    "id": "N4-MT-335",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Quando repartimos um número em grupos de 2, pode sobrar 1 ou não sobrar nada.",
+    "enunciado": "Em qual par os dois números deixam sobrar 1?",
+    "alternativas": [
+      "10 e 15",
+      "8 e 14",
+      "7 e 14",
+      "7 e 15"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA12 (nível 1). 7 e 15 são ímpares: divididos por 2, sobra 1 (D). B são pares. C e A misturam um ímpar e um par."
+  },
+  {
+    "chave": "q336",
+    "id": "N4-MT-336",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora mostrou: 12, 17 e 22, divididos por 5, deixam todos resto 2.",
+    "enunciado": "Qual destes números também deixa resto 2 ao ser dividido por 5?",
+    "alternativas": [
+      "21",
+      "25",
+      "30",
+      "27"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA12 (nível 2). 27 = 5 × 5 + 2 (D). B e C são múltiplos de 5, resto 0. A deixa resto 1."
+  },
+  {
+    "chave": "q337",
+    "id": "N4-MT-337",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Ana vai repartir 23 balas em saquinhos de 5 balas. Bia vai repartir 18 balas em saquinhos de 5 balas.",
+    "enunciado": "O que acontece com as duas?",
+    "alternativas": [
+      "Sobram 5 balas para cada uma.",
+      "As duas enchem 4 saquinhos.",
+      "Não sobra bala para nenhuma.",
+      "Sobram 3 balas para cada uma."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA12 (nível 2). 23 = 4 × 5 + 3 e 18 = 3 × 5 + 3: as duas ficam com resto 3 (D). B: Bia enche só 3. C e A erram o resto."
+  },
+  {
+    "chave": "q338",
+    "id": "N4-MT-338",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Pensei num número entre 30 e 40. Dividido por 3, ele deixa resto 2. Dividido por 5, não deixa resto.",
+    "enunciado": "Em que número pensei?",
+    "alternativas": [
+      "30",
+      "32",
+      "35",
+      "38"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA12 (nível 3). 35 = 11 × 3 + 2 e 35 = 7 × 5 (C). B deixa resto 2 nas duas divisões. A deixa resto 0 por 3. D deixa resto 3 por 5."
+  },
+  {
+    "chave": "q339",
+    "id": "N4-MT-339",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na calculadora, Caio digitou 48, depois apertou + 12 e = . Apareceu 60.",
+    "enunciado": "O que Caio deve fazer com o 60 para voltar ao 48?",
+    "alternativas": [
+      "Apertar − 48",
+      "Apertar + 48",
+      "Apertar − 12",
+      "Apertar × 12"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA13 (nível 1). A subtração desfaz a adição: 60 − 12 = 48 (C). B e D aumentam o número. A dá 12."
+  },
+  {
+    "chave": "q340",
+    "id": "N4-MT-340",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA13",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Rafa tirou 30 de um número e achou 45.",
+    "enunciado": "Qual era o número de Rafa?",
+    "alternativas": [
+      "15",
+      "75",
+      "45",
+      "30"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA13 (nível 1). Desfazendo a subtração: 45 + 30 = 75 (B). A subtrai de novo. C e D repetem números do enunciado."
+  },
+  {
+    "chave": "q341",
+    "id": "N4-MT-341",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na calculadora, Bia fez 48 × 6 e apareceu 288.",
+    "enunciado": "Que tecla e que número ela deve apertar para o visor voltar a mostrar 48?",
+    "alternativas": [
+      "− 6",
+      "÷ 6",
+      "× 6",
+      "+ 6"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA13 (nível 2). A divisão desfaz a multiplicação: 288 ÷ 6 = 48 (B). A, C e D não desfazem o × 6."
+  },
+  {
+    "chave": "q342",
+    "id": "N4-MT-342",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um número foi dividido por 4, e o resultado foi 23.",
+    "enunciado": "Qual é esse número?",
+    "alternativas": [
+      "92",
+      "27",
+      "19",
+      "5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA13 (nível 2). A multiplicação desfaz a divisão: 23 × 4 = 92 (A). B soma. C subtrai. D divide 23 por 4 de novo e ignora o resto."
+  },
+  {
+    "chave": "q343",
+    "id": "N4-MT-343",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA13",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia pensou num número, tirou 8 e depois dividiu o resultado por 2. No fim, deu 15.",
+    "enunciado": "Em que número Lia pensou?",
+    "alternativas": [
+      "22",
+      "38",
+      "7",
+      "23"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA13 (nível 3). Desfazendo de trás para a frente: 15 × 2 = 30 e 30 + 8 = 38 (B). A multiplica, mas tira 8 em vez de somar. C faz 15 − 8. D só soma 8."
+  },
+  {
+    "chave": "q344",
+    "id": "N4-MT-344",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A balança de dois pratos está equilibrada. Ana pôs mais 2 laranjas iguais em cada prato.",
+    "enunciado": "O que acontece com a balança?",
+    "alternativas": [
+      "Continua equilibrada",
+      "Desce o prato da esquerda",
+      "Desce o prato da direita",
+      "Os pratos ficam vazios"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA14 (nível 1). Pondo o mesmo peso dos dois lados, a balança continua equilibrada (A). B e C só aconteceriam se um lado recebesse mais. D não tem relação."
+  },
+  {
+    "chave": "q345",
+    "id": "N4-MT-345",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa balança equilibrada, há 7 cubos iguais em cada prato. Rui tirou 3 cubos de cada prato.",
+    "enunciado": "Como fica a balança?",
+    "alternativas": [
+      "Pendendo, com 3 de um lado e 7 do outro",
+      "Pendendo, com 7 de um lado e 4 do outro",
+      "Equilibrada, com 4 cubos de cada lado",
+      "Equilibrada, com 3 cubos de cada lado"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA14 (nível 1). 7 − 3 = 4 dos dois lados: continua equilibrada (C). B e A tiram de um lado só. D conta os cubos tirados."
+  },
+  {
+    "chave": "q346",
+    "id": "N4-MT-346",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA14",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na lousa está escrito: 10 + 5 = 15.",
+    "enunciado": "Qual destas igualdades também é verdadeira?",
+    "alternativas": [
+      "10 + 5 + 3 = 15",
+      "10 + 5 + 3 = 15 + 3",
+      "10 + 5 = 15 + 3",
+      "10 + 5 − 3 = 15"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA14 (nível 2). Somando 3 dos dois lados, a igualdade continua verdadeira (B). A e D mudam só o lado esquerdo. C muda só o lado direito."
+  },
+  {
+    "chave": "q347",
+    "id": "N4-MT-347",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA14",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Sabe-se que 25 + 18 = 43. A professora escreveu: 25 + 18 − 10 = ___ − 10",
+    "enunciado": "Que número completa a igualdade?",
+    "alternativas": [
+      "33",
+      "43",
+      "53",
+      "25"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA14 (nível 2). Tirando 10 dos dois lados de 25 + 18 = 43, o lado direito fica 43 − 10 (B). A já faz a conta. C soma 10. D repete um dos números."
+  },
+  {
+    "chave": "q348",
+    "id": "N4-MT-348",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA14",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Rui disse: \"Se eu somar 5 só do lado esquerdo de 12 + 8 = 20, a igualdade continua verdadeira.\"",
+    "enunciado": "Rui está certo?",
+    "alternativas": [
+      "Não: é preciso somar 5 dos dois lados.",
+      "Sim: somar nunca muda uma igualdade.",
+      "Sim: desde que o 5 vá do lado esquerdo.",
+      "Não: só vale tirar, nunca somar."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA14 (nível 3). 12 + 8 + 5 = 25 e o outro lado é 20: a igualdade só se mantém somando dos dois lados (A). B e C ignoram o outro lado. D está errada: somar dos dois lados também mantém."
+  },
+  {
+    "chave": "q349",
+    "id": "N4-MT-349",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA15",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No quadro do número escondido está escrito: 45 − ___ = 30",
+    "enunciado": "Qual é o número escondido?",
+    "alternativas": [
+      "25",
+      "75",
+      "15",
+      "35"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA15 (nível 1). 45 − 15 = 30 (C). B soma 45 + 30. A e D erram a diferença."
+  },
+  {
+    "chave": "q350",
+    "id": "N4-MT-350",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA15",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na lousa, a professora escreveu uma igualdade com um número escondido: ___ + 14 = 26 + 24",
+    "enunciado": "Qual número completa a igualdade?",
+    "alternativas": [
+      "64",
+      "36",
+      "50",
+      "12"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA15 (nível 2). O lado direito dá 50; ___ + 14 = 50, então o número é 36 (B). A soma 50 + 14. C copia o resultado do lado direito. D faz 26 − 14."
+  },
+  {
+    "chave": "q351",
+    "id": "N4-MT-351",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA15",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na lousa está escrito: 8 × ___ = 4 × 10",
+    "enunciado": "Que número completa a igualdade?",
+    "alternativas": [
+      "6",
+      "5",
+      "80",
+      "40"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA15 (nível 3). 4 × 10 = 40 e 8 × 5 = 40 (B). A erra a tabuada. C faz 8 × 10. D copia o resultado do lado direito."
+  },
+  {
+    "chave": "q352",
+    "id": "N4-MT-352",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA16",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "No mapa do bairro, a Rua das Flores cruza a Rua do Sol formando um canto reto, como o canto de uma folha.",
+    "enunciado": "Como se chamam ruas que se cruzam assim?",
+    "alternativas": [
+      "Perpendiculares",
+      "Paralelas",
+      "Inclinadas",
+      "Transversais sem canto reto"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA16 (nível 1). Ruas que se cruzam em ângulo reto são perpendiculares (A). B nunca se cruzam. C e D se cruzam sem formar canto reto."
+  },
+  {
+    "chave": "q353",
+    "id": "N4-MT-353",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA16",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na planta da escola, a Rua A e a Rua B são paralelas. A Rua C corta as duas, fazendo um canto reto com cada uma.",
+    "enunciado": "Como é a Rua C em relação à Rua A?",
+    "alternativas": [
+      "Paralela",
+      "Perpendicular",
+      "Paralela à Rua B",
+      "Perpendicular só à Rua B"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA16 (nível 2). A rua que corta as outras duas faz canto reto com a primeira: é perpendicular a ela (B). A: ela cruza a primeira rua, então não é paralela. C: ela também cruza a segunda rua, então não é paralela a ela. D: ela faz canto reto com as duas, não só com uma."
+  },
+  {
+    "chave": "q354",
+    "id": "N4-MT-354",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA16",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa malha quadriculada, Davi sai de casa e anda 2 quadradinhos para cima, depois 3 quadradinhos para a direita e depois 2 quadradinhos para baixo.",
+    "enunciado": "Onde Davi termina o caminho?",
+    "alternativas": [
+      "3 quadradinhos à direita da casa",
+      "3 quadradinhos à esquerda da casa",
+      "2 quadradinhos acima da casa",
+      "No mesmo lugar da casa"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA16 (nível 3). Subir 2 e descer 2 se anulam; sobra andar 3 para a direita (A). B troca o lado. C esquece a descida. D esquece os 3 para a direita."
+  },
+  {
+    "chave": "q355",
+    "id": "N4-MT-355",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA17",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O dado do jogo tem a forma de um cubo.",
+    "enunciado": "Quantos vértices (pontas) tem um cubo?",
+    "alternativas": [
+      "4",
+      "6",
+      "12",
+      "8"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA17 (nível 1). O cubo tem 8 vértices (D). B é o número de faces. C é o de arestas. A conta só uma face."
+  },
+  {
+    "chave": "q356",
+    "id": "N4-MT-356",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora montou uma pirâmide com base triangular.",
+    "enunciado": "Quantas faces tem essa pirâmide?",
+    "alternativas": [
+      "6",
+      "3",
+      "5",
+      "4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA17 (nível 2). 1 base triangular e 3 faces laterais: 4 faces (D). B esquece a base. C é a pirâmide de base quadrada. A é o número de arestas."
+  },
+  {
+    "chave": "q357",
+    "id": "N4-MT-357",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A turma comparou um prisma de base quadrada (uma caixa) e uma pirâmide de base quadrada.",
+    "enunciado": "Qual tem mais vértices, e quantos a mais?",
+    "alternativas": [
+      "A pirâmide, com 3 a mais",
+      "O prisma, com 3 a mais",
+      "O prisma, com 4 a mais",
+      "Os dois têm o mesmo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA17 (nível 3). Prisma: 4 + 4 = 8 vértices. Pirâmide: 4 + 1 = 5. Diferença 3 (B). A inverte. C esquece o vértice do topo da pirâmide. D não conta."
+  },
+  {
+    "chave": "q358",
+    "id": "N4-MT-358",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA18",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora pediu que a turma achasse um ângulo reto, como o do canto de uma folha.",
+    "enunciado": "Qual destes forma um ângulo reto?",
+    "alternativas": [
+      "A ponta de um lápis apontado",
+      "A ponta de uma fatia de pizza",
+      "A quina de uma porta",
+      "A ponta de uma estrela"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA18 (nível 1). A quina da porta é reta como o da folha (C). B, A e D são pontas mais fechadas que o ângulo reto."
+  },
+  {
+    "chave": "q359",
+    "id": "N4-MT-359",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA18",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Davi olhou o relógio de ponteiros exatamente às 3 horas.",
+    "enunciado": "Que ângulo os dois ponteiros formam?",
+    "alternativas": [
+      "Nenhum ângulo",
+      "Um ângulo maior que o reto",
+      "Um ângulo menor que o reto",
+      "Um ângulo reto"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA18 (nível 2). Às 3 horas, um ponteiro aponta para o 12 e o outro para o 3: ângulo reto (D). B e C erram a abertura. A acha que ponteiros não formam ângulo."
+  },
+  {
+    "chave": "q360",
+    "id": "N4-MT-360",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA18",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Usando o canto de uma folha dobrada, Caio conferiu os ângulos de quatro figuras.",
+    "enunciado": "Qual figura tem os quatro ângulos retos?",
+    "alternativas": [
+      "Figura 3",
+      "Figura 1",
+      "Figura 2",
+      "Figura 4"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA18 (nível 2). A figura 2 é um retângulo: os 4 cantos são retos (C). B é um paralelogramo inclinado. A é um trapézio. D é um losango em pé, sem cantos retos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 140\"><rect x=\"0\" y=\"0\" width=\"540\" height=\"140\" fill=\"#fff\"/><polygon points=\"20.0,90.0 90.0,90.0 110.0,40.0 40.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"65.0\" y=\"128.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><polygon points=\"155.0,90.0 245.0,90.0 245.0,40.0 155.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"128.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><polygon points=\"290.0,90.0 380.0,90.0 360.0,40.0 310.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"335.0\" y=\"128.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><polygon points=\"470.0,30.0 515.0,65.0 470.0,100.0 425.0,65.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"470.0\" y=\"128.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+    "figura_descricao": "Quatro figuras de 4 lados. Figura 1: paralelogramo inclinado. Figura 2: retângulo deitado. Figura 3: trapézio com o lado de cima menor. Figura 4: losango apoiado numa ponta, com as pontas de cima e de baixo e as dos lados."
+  },
+  {
+    "chave": "q361",
+    "id": "N4-MT-361",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA18",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um quadrado e um losango que não é quadrado têm os 4 lados com a mesma medida.",
+    "enunciado": "O que diferencia as duas figuras?",
+    "alternativas": [
+      "Os dois têm 4 ângulos retos, só o nome muda.",
+      "O losango tem 4 ângulos retos; o quadrado, nenhum.",
+      "O quadrado tem 4 ângulos retos; o losango, nenhum.",
+      "O quadrado tem 2 ângulos retos; o losango, 4."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA18 (nível 3). Lados iguais nos dois; só o quadrado tem os cantos retos (C). B inverte. A ignora a diferença. D erra o número de ângulos retos."
+  },
+  {
+    "chave": "q362",
+    "id": "N4-MT-362",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A linha tracejada vermelha é o eixo de simetria de cada malha: é como um espelho em pé.",
+    "enunciado": "Qual figura é simétrica em relação ao eixo?",
+    "alternativas": [
+      "Figura 1",
+      "Figura 3",
+      "Figura 2",
+      "Figura 4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA19 (nível 1). Na figura 3, os dois lados do eixo são iguais, como reflexo (B). A tem forma de escada. C é um L. D tem os dois lados iguais, mas um quadradinho a mais embaixo, só de um lado.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 604 168\"><rect x=\"0\" y=\"0\" width=\"604\" height=\"168\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"24.0\" x2=\"20.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"24.0\" x2=\"60.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"24.0\" x2=\"80.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"24.0\" x2=\"100.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"24.0\" x2=\"120.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"24.0\" x2=\"140.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"24.0\" x2=\"140.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"44.0\" x2=\"140.0\" y2=\"44.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"64.0\" x2=\"140.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"84.0\" x2=\"140.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"104.0\" x2=\"140.0\" y2=\"104.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"124.0\" x2=\"140.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"40.0,44.0 60.0,44.0 60.0,64.0 40.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,44.0 80.0,44.0 80.0,64.0 60.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,64.0 80.0,64.0 80.0,84.0 60.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"80.0,64.0 100.0,64.0 100.0,84.0 80.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"80.0,84.0 100.0,84.0 100.0,104.0 80.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"100.0,84.0 120.0,84.0 120.0,104.0 100.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"80.0\" y1=\"16.0\" x2=\"80.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"26.0\" x2=\"80.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"36.0\" x2=\"80.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"46.0\" x2=\"80.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"56.0\" x2=\"80.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"66.0\" x2=\"80.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"76.0\" x2=\"80.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"86.0\" x2=\"80.0\" y2=\"92.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"96.0\" x2=\"80.0\" y2=\"102.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"106.0\" x2=\"80.0\" y2=\"112.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"116.0\" x2=\"80.0\" y2=\"122.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"80.0\" y1=\"126.0\" x2=\"80.0\" y2=\"132.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"80.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><line x1=\"166.0\" y1=\"24.0\" x2=\"166.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"24.0\" x2=\"186.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"206.0\" y1=\"24.0\" x2=\"206.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"24.0\" x2=\"226.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"24.0\" x2=\"246.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"266.0\" y1=\"24.0\" x2=\"266.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"286.0\" y1=\"24.0\" x2=\"286.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166.0\" y1=\"24.0\" x2=\"286.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166.0\" y1=\"44.0\" x2=\"286.0\" y2=\"44.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166.0\" y1=\"64.0\" x2=\"286.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166.0\" y1=\"84.0\" x2=\"286.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166.0\" y1=\"104.0\" x2=\"286.0\" y2=\"104.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166.0\" y1=\"124.0\" x2=\"286.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"206.0,24.0 226.0,24.0 226.0,44.0 206.0,44.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"206.0,44.0 226.0,44.0 226.0,64.0 206.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"206.0,64.0 226.0,64.0 226.0,84.0 206.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"206.0,84.0 226.0,84.0 226.0,104.0 206.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"226.0,84.0 246.0,84.0 246.0,104.0 226.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"246.0,84.0 266.0,84.0 266.0,104.0 246.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"226.0\" y1=\"16.0\" x2=\"226.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"26.0\" x2=\"226.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"36.0\" x2=\"226.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"46.0\" x2=\"226.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"56.0\" x2=\"226.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"66.0\" x2=\"226.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"76.0\" x2=\"226.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"86.0\" x2=\"226.0\" y2=\"92.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"96.0\" x2=\"226.0\" y2=\"102.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"106.0\" x2=\"226.0\" y2=\"112.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"116.0\" x2=\"226.0\" y2=\"122.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"226.0\" y1=\"126.0\" x2=\"226.0\" y2=\"132.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"226.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><line x1=\"312.0\" y1=\"24.0\" x2=\"312.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"332.0\" y1=\"24.0\" x2=\"332.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"352.0\" y1=\"24.0\" x2=\"352.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"372.0\" y1=\"24.0\" x2=\"372.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"24.0\" x2=\"392.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"24.0\" x2=\"412.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"432.0\" y1=\"24.0\" x2=\"432.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"24.0\" x2=\"432.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"44.0\" x2=\"432.0\" y2=\"44.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"64.0\" x2=\"432.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"84.0\" x2=\"432.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"104.0\" x2=\"432.0\" y2=\"104.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"124.0\" x2=\"432.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"352.0,44.0 372.0,44.0 372.0,64.0 352.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"372.0,44.0 392.0,44.0 392.0,64.0 372.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"332.0,64.0 352.0,64.0 352.0,84.0 332.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"352.0,64.0 372.0,64.0 372.0,84.0 352.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"372.0,64.0 392.0,64.0 392.0,84.0 372.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"392.0,64.0 412.0,64.0 412.0,84.0 392.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"332.0,84.0 352.0,84.0 352.0,104.0 332.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"352.0,84.0 372.0,84.0 372.0,104.0 352.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"372.0,84.0 392.0,84.0 392.0,104.0 372.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"392.0,84.0 412.0,84.0 412.0,104.0 392.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"372.0\" y1=\"16.0\" x2=\"372.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"26.0\" x2=\"372.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"36.0\" x2=\"372.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"46.0\" x2=\"372.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"56.0\" x2=\"372.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"66.0\" x2=\"372.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"76.0\" x2=\"372.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"86.0\" x2=\"372.0\" y2=\"92.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"96.0\" x2=\"372.0\" y2=\"102.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"106.0\" x2=\"372.0\" y2=\"112.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"116.0\" x2=\"372.0\" y2=\"122.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"372.0\" y1=\"126.0\" x2=\"372.0\" y2=\"132.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"372.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><line x1=\"458.0\" y1=\"24.0\" x2=\"458.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"478.0\" y1=\"24.0\" x2=\"478.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"498.0\" y1=\"24.0\" x2=\"498.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"518.0\" y1=\"24.0\" x2=\"518.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"538.0\" y1=\"24.0\" x2=\"538.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"558.0\" y1=\"24.0\" x2=\"558.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"578.0\" y1=\"24.0\" x2=\"578.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"458.0\" y1=\"24.0\" x2=\"578.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"458.0\" y1=\"44.0\" x2=\"578.0\" y2=\"44.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"458.0\" y1=\"64.0\" x2=\"578.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"458.0\" y1=\"84.0\" x2=\"578.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"458.0\" y1=\"104.0\" x2=\"578.0\" y2=\"104.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"458.0\" y1=\"124.0\" x2=\"578.0\" y2=\"124.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"478.0,44.0 498.0,44.0 498.0,64.0 478.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"478.0,64.0 498.0,64.0 498.0,84.0 478.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"498.0,64.0 518.0,64.0 518.0,84.0 498.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"518.0,64.0 538.0,64.0 538.0,84.0 518.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"538.0,64.0 558.0,64.0 558.0,84.0 538.0,84.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"538.0,44.0 558.0,44.0 558.0,64.0 538.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"498.0,84.0 518.0,84.0 518.0,104.0 498.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"518.0,84.0 538.0,84.0 538.0,104.0 518.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"538.0,84.0 558.0,84.0 558.0,104.0 538.0,104.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"518.0\" y1=\"16.0\" x2=\"518.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"26.0\" x2=\"518.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"36.0\" x2=\"518.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"46.0\" x2=\"518.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"56.0\" x2=\"518.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"66.0\" x2=\"518.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"76.0\" x2=\"518.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"86.0\" x2=\"518.0\" y2=\"92.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"96.0\" x2=\"518.0\" y2=\"102.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"106.0\" x2=\"518.0\" y2=\"112.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"116.0\" x2=\"518.0\" y2=\"122.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"518.0\" y1=\"126.0\" x2=\"518.0\" y2=\"132.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"518.0\" y=\"152.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+    "figura_descricao": "Quatro malhas de 6 por 5 quadradinhos, cada uma com um eixo tracejado vertical no meio. Figura 1: escada de quadradinhos subindo para a direita. Figura 2: L com coluna de 4 quadradinhos à esquerda do eixo e base de 3 que passa para a direita. Figura 3: casinha com telhado de 2 quadradinhos e corpo de 4 por 2, igual dos dois lados do eixo. Figura 4: forma de U com um quadradinho a mais embaixo, só do lado direito."
+  },
+  {
+    "chave": "q363",
+    "id": "N4-MT-363",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Ana dobrou uma folha ao meio, recortou meia borboleta junto da dobra e depois abriu a folha.",
+    "enunciado": "O que aconteceu com a borboleta?",
+    "alternativas": [
+      "Os dois lados ficaram iguais, como num espelho.",
+      "Um lado ficou bem maior que o outro lado.",
+      "Ficou só meia borboleta, sem a outra parte.",
+      "A borboleta ficou de cabeça para baixo."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA19 (nível 1). A dobra é o eixo de simetria: um lado é o reflexo do outro (A). B contradiz a dobra. C ignora que o papel estava dobrado. D não acontece."
+  },
+  {
+    "chave": "q364",
+    "id": "N4-MT-364",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Bia desenhou metade de uma figura de um lado do eixo tracejado. Ela vai completar a figura do outro lado, de forma simétrica.",
+    "enunciado": "Quantos quadradinhos pintados terá a figura completa?",
+    "alternativas": [
+      "10",
+      "5",
+      "15",
+      "20"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA19 (nível 2). A metade tem 5 quadradinhos; o reflexo tem outros 5: 10 (A). B conta só a metade. C e D contam a mais.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"140\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"20.0\" x2=\"80.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"20.0\" x2=\"140.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"20.0\" x2=\"160.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"20.0\" x2=\"180.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"180.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"180.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"180.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"180.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"120.0\" x2=\"180.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"80.0,20.0 100.0,20.0 100.0,40.0 80.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,40.0 80.0,40.0 80.0,60.0 60.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"80.0,40.0 100.0,40.0 100.0,60.0 80.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,60.0 60.0,60.0 60.0,80.0 40.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"80.0,60.0 100.0,60.0 100.0,80.0 80.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"12.0\" x2=\"100.0\" y2=\"18.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"22.0\" x2=\"100.0\" y2=\"28.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"32.0\" x2=\"100.0\" y2=\"38.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"42.0\" x2=\"100.0\" y2=\"48.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"52.0\" x2=\"100.0\" y2=\"58.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"62.0\" x2=\"100.0\" y2=\"68.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"72.0\" x2=\"100.0\" y2=\"78.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"82.0\" x2=\"100.0\" y2=\"88.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"92.0\" x2=\"100.0\" y2=\"98.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"102.0\" x2=\"100.0\" y2=\"108.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"112.0\" x2=\"100.0\" y2=\"118.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"122.0\" x2=\"100.0\" y2=\"128.0\" stroke=\"#c00\" stroke-width=\"2.5\"/></svg>",
+    "figura_descricao": "Malha de 8 por 5 quadradinhos com um eixo tracejado vertical no meio. Do lado esquerdo do eixo há 5 quadradinhos pintados; o lado direito está vazio."
+  },
+  {
+    "chave": "q365",
+    "id": "N4-MT-365",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na malha, o ponto A está do lado esquerdo do eixo tracejado. Os pontos P, Q, R e S estão do lado direito.",
+    "enunciado": "Qual ponto é o simétrico de A em relação ao eixo?",
+    "alternativas": [
+      "Q",
+      "P",
+      "R",
+      "S"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA19 (nível 2). A está a 2 quadradinhos do eixo; o simétrico fica na mesma linha, a 2 quadradinhos do outro lado: P (B). A está a 4 quadradinhos. C está a 1. D está a 2, mas em outra linha.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 130\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"130\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"20.0\" x2=\"80.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"20.0\" x2=\"140.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"20.0\" x2=\"160.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"20.0\" x2=\"180.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"180.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"180.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"180.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"180.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"12.0\" x2=\"100.0\" y2=\"18.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"22.0\" x2=\"100.0\" y2=\"28.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"32.0\" x2=\"100.0\" y2=\"38.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"42.0\" x2=\"100.0\" y2=\"48.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"52.0\" x2=\"100.0\" y2=\"58.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"62.0\" x2=\"100.0\" y2=\"68.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"72.0\" x2=\"100.0\" y2=\"78.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"82.0\" x2=\"100.0\" y2=\"88.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"92.0\" x2=\"100.0\" y2=\"98.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"102.0\" x2=\"100.0\" y2=\"108.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><circle cx=\"60.0\" cy=\"60.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"60.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">A</text><circle cx=\"140.0\" cy=\"60.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">P</text><circle cx=\"180.0\" cy=\"60.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Q</text><circle cx=\"120.0\" cy=\"60.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"120.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">R</text><circle cx=\"140.0\" cy=\"40.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140.0\" y=\"31.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">S</text></svg>",
+    "figura_descricao": "Malha de 8 por 4 quadradinhos com um eixo tracejado vertical no meio. O ponto A fica 2 quadradinhos à esquerda do eixo. Do lado direito: P fica 2 quadradinhos à direita do eixo, na mesma linha de A; Q fica 4 à direita, na mesma linha; R fica 1 à direita, na mesma linha; S fica 2 à direita, mas uma linha acima."
+  },
+  {
+    "chave": "q366",
+    "id": "N4-MT-366",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia pôs um espelho em pé bem no meio de alguns números escritos com traço reto: 8, 2, 4 e 7.",
+    "enunciado": "Qual número fica igual dos dois lados do espelho?",
+    "alternativas": [
+      "4",
+      "2",
+      "8",
+      "7"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA19 (nível 2). O 8 tem um eixo de simetria vertical no meio (C). B, A e D ficam diferentes de um lado e do outro."
+  },
+  {
+    "chave": "q367",
+    "id": "N4-MT-367",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O modelo mostra metade de uma figura à esquerda do eixo. Quatro crianças tentaram completá-la de forma simétrica.",
+    "enunciado": "Qual figura foi completada certo?",
+    "alternativas": [
+      "Figura 4",
+      "Figura 1",
+      "Figura 2",
+      "Figura 3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA19 (nível 3). Na figura 3, cada quadradinho tem o seu reflexo à mesma distância do eixo (D). B repete a metade sem refletir, como se arrastasse. C erra um quadradinho do reflexo. A reflete e ainda vira de cabeça para baixo.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 120\"><rect x=\"0\" y=\"0\" width=\"630\" height=\"120\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"24.0\" x2=\"20.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"33.0\" y1=\"24.0\" x2=\"33.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"24.0\" x2=\"46.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"59.0\" y1=\"24.0\" x2=\"59.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"72.0\" y1=\"24.0\" x2=\"72.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"24.0\" x2=\"85.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"24.0\" x2=\"98.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"111.0\" y1=\"24.0\" x2=\"111.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"124.0\" y1=\"24.0\" x2=\"124.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"24.0\" x2=\"124.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"37.0\" x2=\"124.0\" y2=\"37.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"50.0\" x2=\"124.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"63.0\" x2=\"124.0\" y2=\"63.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"76.0\" x2=\"124.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"59.0,24.0 72.0,24.0 72.0,37.0 59.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"46.0,37.0 59.0,37.0 59.0,50.0 46.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"59.0,37.0 72.0,37.0 72.0,50.0 59.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"33.0,50.0 46.0,50.0 46.0,63.0 33.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"46.0,50.0 59.0,50.0 59.0,63.0 46.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"59.0,50.0 72.0,50.0 72.0,63.0 59.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"59.0,63.0 72.0,63.0 72.0,76.0 59.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"72.0\" y1=\"16.0\" x2=\"72.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"26.0\" x2=\"72.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"36.0\" x2=\"72.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"46.0\" x2=\"72.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"56.0\" x2=\"72.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"66.0\" x2=\"72.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"76.0\" x2=\"72.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"72.0\" y=\"104.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Modelo</text><line x1=\"142.0\" y1=\"24.0\" x2=\"142.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"155.0\" y1=\"24.0\" x2=\"155.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"168.0\" y1=\"24.0\" x2=\"168.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"181.0\" y1=\"24.0\" x2=\"181.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"194.0\" y1=\"24.0\" x2=\"194.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"207.0\" y1=\"24.0\" x2=\"207.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"24.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"233.0\" y1=\"24.0\" x2=\"233.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"24.0\" x2=\"246.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"24.0\" x2=\"246.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"37.0\" x2=\"246.0\" y2=\"37.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"50.0\" x2=\"246.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"63.0\" x2=\"246.0\" y2=\"63.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"76.0\" x2=\"246.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"181.0,24.0 194.0,24.0 194.0,37.0 181.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"168.0,37.0 181.0,37.0 181.0,50.0 168.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"181.0,37.0 194.0,37.0 194.0,50.0 181.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"155.0,50.0 168.0,50.0 168.0,63.0 155.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"168.0,50.0 181.0,50.0 181.0,63.0 168.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"181.0,50.0 194.0,50.0 194.0,63.0 181.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"181.0,63.0 194.0,63.0 194.0,76.0 181.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"233.0,24.0 246.0,24.0 246.0,37.0 233.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"220.0,37.0 233.0,37.0 233.0,50.0 220.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"233.0,37.0 246.0,37.0 246.0,50.0 233.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"207.0,50.0 220.0,50.0 220.0,63.0 207.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"220.0,50.0 233.0,50.0 233.0,63.0 220.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"233.0,50.0 246.0,50.0 246.0,63.0 233.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"233.0,63.0 246.0,63.0 246.0,76.0 233.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"194.0\" y1=\"16.0\" x2=\"194.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"194.0\" y1=\"26.0\" x2=\"194.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"194.0\" y1=\"36.0\" x2=\"194.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"194.0\" y1=\"46.0\" x2=\"194.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"194.0\" y1=\"56.0\" x2=\"194.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"194.0\" y1=\"66.0\" x2=\"194.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"194.0\" y1=\"76.0\" x2=\"194.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"194.0\" y=\"104.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><line x1=\"264.0\" y1=\"24.0\" x2=\"264.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"277.0\" y1=\"24.0\" x2=\"277.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"290.0\" y1=\"24.0\" x2=\"290.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"303.0\" y1=\"24.0\" x2=\"303.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"316.0\" y1=\"24.0\" x2=\"316.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"329.0\" y1=\"24.0\" x2=\"329.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"342.0\" y1=\"24.0\" x2=\"342.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"355.0\" y1=\"24.0\" x2=\"355.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"368.0\" y1=\"24.0\" x2=\"368.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"24.0\" x2=\"368.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"37.0\" x2=\"368.0\" y2=\"37.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"50.0\" x2=\"368.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"63.0\" x2=\"368.0\" y2=\"63.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"76.0\" x2=\"368.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"303.0,24.0 316.0,24.0 316.0,37.0 303.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"290.0,37.0 303.0,37.0 303.0,50.0 290.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"303.0,37.0 316.0,37.0 316.0,50.0 303.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"277.0,50.0 290.0,50.0 290.0,63.0 277.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"290.0,50.0 303.0,50.0 303.0,63.0 290.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"303.0,50.0 316.0,50.0 316.0,63.0 303.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"303.0,63.0 316.0,63.0 316.0,76.0 303.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"316.0,24.0 329.0,24.0 329.0,37.0 316.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"329.0,37.0 342.0,37.0 342.0,50.0 329.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"316.0,37.0 329.0,37.0 329.0,50.0 316.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"329.0,50.0 342.0,50.0 342.0,63.0 329.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"316.0,50.0 329.0,50.0 329.0,63.0 316.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"316.0,63.0 329.0,63.0 329.0,76.0 316.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"342.0,63.0 355.0,63.0 355.0,76.0 342.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"316.0\" y1=\"16.0\" x2=\"316.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"316.0\" y1=\"26.0\" x2=\"316.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"316.0\" y1=\"36.0\" x2=\"316.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"316.0\" y1=\"46.0\" x2=\"316.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"316.0\" y1=\"56.0\" x2=\"316.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"316.0\" y1=\"66.0\" x2=\"316.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"316.0\" y1=\"76.0\" x2=\"316.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"316.0\" y=\"104.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><line x1=\"386.0\" y1=\"24.0\" x2=\"386.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"399.0\" y1=\"24.0\" x2=\"399.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"24.0\" x2=\"412.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"425.0\" y1=\"24.0\" x2=\"425.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"438.0\" y1=\"24.0\" x2=\"438.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"451.0\" y1=\"24.0\" x2=\"451.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"464.0\" y1=\"24.0\" x2=\"464.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"477.0\" y1=\"24.0\" x2=\"477.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"490.0\" y1=\"24.0\" x2=\"490.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"386.0\" y1=\"24.0\" x2=\"490.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"386.0\" y1=\"37.0\" x2=\"490.0\" y2=\"37.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"386.0\" y1=\"50.0\" x2=\"490.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"386.0\" y1=\"63.0\" x2=\"490.0\" y2=\"63.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"386.0\" y1=\"76.0\" x2=\"490.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"425.0,24.0 438.0,24.0 438.0,37.0 425.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"412.0,37.0 425.0,37.0 425.0,50.0 412.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"425.0,37.0 438.0,37.0 438.0,50.0 425.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"399.0,50.0 412.0,50.0 412.0,63.0 399.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"412.0,50.0 425.0,50.0 425.0,63.0 412.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"425.0,50.0 438.0,50.0 438.0,63.0 425.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"425.0,63.0 438.0,63.0 438.0,76.0 425.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"438.0,24.0 451.0,24.0 451.0,37.0 438.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"451.0,37.0 464.0,37.0 464.0,50.0 451.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"438.0,37.0 451.0,37.0 451.0,50.0 438.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"464.0,50.0 477.0,50.0 477.0,63.0 464.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"451.0,50.0 464.0,50.0 464.0,63.0 451.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"438.0,50.0 451.0,50.0 451.0,63.0 438.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"438.0,63.0 451.0,63.0 451.0,76.0 438.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"438.0\" y1=\"16.0\" x2=\"438.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"438.0\" y1=\"26.0\" x2=\"438.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"438.0\" y1=\"36.0\" x2=\"438.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"438.0\" y1=\"46.0\" x2=\"438.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"438.0\" y1=\"56.0\" x2=\"438.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"438.0\" y1=\"66.0\" x2=\"438.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"438.0\" y1=\"76.0\" x2=\"438.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"438.0\" y=\"104.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><line x1=\"508.0\" y1=\"24.0\" x2=\"508.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"521.0\" y1=\"24.0\" x2=\"521.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"534.0\" y1=\"24.0\" x2=\"534.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"547.0\" y1=\"24.0\" x2=\"547.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"560.0\" y1=\"24.0\" x2=\"560.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"573.0\" y1=\"24.0\" x2=\"573.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"586.0\" y1=\"24.0\" x2=\"586.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"599.0\" y1=\"24.0\" x2=\"599.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"612.0\" y1=\"24.0\" x2=\"612.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"508.0\" y1=\"24.0\" x2=\"612.0\" y2=\"24.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"508.0\" y1=\"37.0\" x2=\"612.0\" y2=\"37.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"508.0\" y1=\"50.0\" x2=\"612.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"508.0\" y1=\"63.0\" x2=\"612.0\" y2=\"63.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"508.0\" y1=\"76.0\" x2=\"612.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"547.0,24.0 560.0,24.0 560.0,37.0 547.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"534.0,37.0 547.0,37.0 547.0,50.0 534.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"547.0,37.0 560.0,37.0 560.0,50.0 547.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"521.0,50.0 534.0,50.0 534.0,63.0 521.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"534.0,50.0 547.0,50.0 547.0,63.0 534.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"547.0,50.0 560.0,50.0 560.0,63.0 547.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"547.0,63.0 560.0,63.0 560.0,76.0 547.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"560.0,63.0 573.0,63.0 573.0,76.0 560.0,76.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"573.0,50.0 586.0,50.0 586.0,63.0 573.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"560.0,50.0 573.0,50.0 573.0,63.0 560.0,63.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"586.0,37.0 599.0,37.0 599.0,50.0 586.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"573.0,37.0 586.0,37.0 586.0,50.0 573.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"560.0,37.0 573.0,37.0 573.0,50.0 560.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"560.0,24.0 573.0,24.0 573.0,37.0 560.0,37.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"560.0\" y1=\"16.0\" x2=\"560.0\" y2=\"22.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"560.0\" y1=\"26.0\" x2=\"560.0\" y2=\"32.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"560.0\" y1=\"36.0\" x2=\"560.0\" y2=\"42.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"560.0\" y1=\"46.0\" x2=\"560.0\" y2=\"52.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"560.0\" y1=\"56.0\" x2=\"560.0\" y2=\"62.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"560.0\" y1=\"66.0\" x2=\"560.0\" y2=\"72.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><line x1=\"560.0\" y1=\"76.0\" x2=\"560.0\" y2=\"82.0\" stroke=\"#c00\" stroke-width=\"2.5\"/><text x=\"560.0\" y=\"104.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+    "figura_descricao": "Cinco malhas de 8 por 4 quadradinhos com eixo tracejado vertical no meio. Modelo: só a metade esquerda pintada, em forma de triângulo em escada encostado no eixo, com um quadradinho a mais embaixo junto ao eixo. Figura 1: a metade repetida do lado direito, na mesma posição, sem espelhar. Figura 2: reflexo quase certo, com um quadradinho do lado direito uma linha abaixo do lugar certo. Figura 3: reflexo certo, igual dos dois lados do eixo. Figura 4: o lado direito espelhado e de cabeça para baixo."
+  },
+  {
+    "chave": "q368",
+    "id": "N4-MT-368",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A professora dobrou um retângulo de papel (que não é quadrado) de vários jeitos, procurando dobras em que as duas partes ficassem iguais, uma sobre a outra.",
+    "enunciado": "Quantos eixos de simetria tem esse retângulo?",
+    "alternativas": [
+      "1",
+      "4",
+      "2",
+      "0"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA19 (nível 3). Só as dobras ao meio, na vertical e na horizontal, sobrepõem as partes: 2 eixos (C). B é o quadrado, que também tem as diagonais. A esquece uma dobra. D acha que não há dobra simétrica."
+  }
+]

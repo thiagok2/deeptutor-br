@@ -1,0 +1,170 @@
+{
+ "q072": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3√5 − 2√5 = √5 ≈ 2,24"
+ },
+ "q073": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(−3)·2·(−5) = 30"
+ },
+ "q074": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12→3 = 3·30° = 90°; figura coerente"
+ },
+ "q075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "meia-volta = 180°"
+ },
+ "q076": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4 lados de 3 m com giros de 90° → quadrado"
+ },
+ "q078": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4·30° = 120°"
+ },
+ "q079": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "N→L 90° + L→SE 45° = 135°"
+ },
+ "q080": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cima →180° → baixo; 90° anti-horário a partir de baixo → direita"
+ },
+ "q081": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Q em (5,2); P(2,5), R(5,5), S(2,2)"
+ },
+ "q082": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ponto em x=4, y=7"
+ },
+ "q084": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(1+3, 2+4) = (4,6)"
+ },
+ "q086": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "linhas tracejadas em x=8, y=6"
+ },
+ "q087": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "P em x=−3, y=2"
+ },
+ "q090": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5·3·2 = 30"
+ },
+ "q091": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10·4·5 = 200 cm³"
+ },
+ "q092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "P = 6·5·2 = 60; Q = 4³ = 64; Q tem 4 a mais"
+ },
+ "q094": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5·3·1,2 = 18 m³ = 18 000 L"
+ },
+ "q095": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "prisma triangular: 5 faces, 6 vértices, 9 arestas; figura mostra as 9 arestas (3 tracejadas)"
+ },
+ "q096": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cubo é 3D, quadrado é plano; demais falsas (4 lados < 6 faces)"
+ },
+ "q097": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4 triangulares + base = 5"
+ },
+ "q098": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "hexágono + 6 triângulos → pirâmide hexagonal"
+ },
+ "q099": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "linha 1-2-3-4: 1 oposta a 3 (2↔4, 5↔6)"
+ },
+ "q077": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1,5×360=540°"
+ },
+ "q083": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "P(1,1), Q(5,1), R(5,4) → (1,4)"
+ },
+ "q085": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "M(2,1)→N(2,6)=5; N→T(6,6)=4; total 9"
+ },
+ "q088": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×2×2=12"
+ },
+ "q089": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8−1=7; figura confere"
+ },
+ "q093": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8×5×3=120; 120/(10×6)=2 cm"
+ }
+}

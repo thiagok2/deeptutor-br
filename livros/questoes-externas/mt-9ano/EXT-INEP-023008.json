@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-023008",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D34",
+ "nivel": 5,
+ "bloom": "ENTENDER",
+ "texto_base": "João e Pedro foram a um restaurante almoçar e a conta deles foi de R$ 28,00. A conta de Pedro foi o triplo do valor de seu amigo.",
+ "enunciado": "O sistema de equações do 1º grau que melhor traduz o problema é",
+ "alternativas": [
+  "{x + y = 28; x − y = 7}",
+  "{x + 3y = 28; x = y}",
+  "{x + y = 28; x = 3y}",
+  "{x + y = 28; x = y + 3}"
+ ],
+ "gabarito": "C",
+ "nota_pedagogica": "Descritor D34 (nível 5). Com x a conta de Pedro e y a de João: juntos, x + y = 28; Pedro pagou o triplo, x = 3y (C). D troca \"triplo\" por \"3 a mais\". B põe o 3 na soma e iguala as contas. A usa a diferença 7, que não está no problema.",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_023008. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "C",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "x = conta de Pedro = 3y; x + y = 28."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "x + y = 28 e x = 3y; distratores com erros reais (triplo × 3 a mais)."
+  }
+ }
+}

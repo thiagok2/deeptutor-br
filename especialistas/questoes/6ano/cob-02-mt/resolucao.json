@@ -1,0 +1,188 @@
+{
+  "q335": {
+    "resposta": "D",
+    "justificativa": "3 pizzas ÷ 4 = 3/4 de pizza cada",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q336": {
+    "resposta": "D",
+    "justificativa": "5/6=10/12 > 7/12; azul andou mais",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q337": {
+    "resposta": "D",
+    "justificativa": "6/8=3/4 e 9/12=3/4; empate",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q338": {
+    "resposta": "C",
+    "justificativa": "7/10 = 0,7",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q339": {
+    "resposta": "C",
+    "justificativa": "0,2=2/10=1/5",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q340": {
+    "resposta": "B",
+    "justificativa": "0,3; 1/4=0,25; 2/5=0,4 → Gabi, Duda, Rita",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q341": {
+    "resposta": "B",
+    "justificativa": "24÷6=4",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q342": {
+    "resposta": "A",
+    "justificativa": "45÷5×3=27 ocupados; 45-27=18 vazios",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q343": {
+    "resposta": "B",
+    "justificativa": "2/7=40 → 1/7=20 → 7/7=140",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q344": {
+    "resposta": "A",
+    "justificativa": "1-3/5=2/5",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q345": {
+    "resposta": "C",
+    "justificativa": "3/4-2/4=1/4",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q346": {
+    "resposta": "B",
+    "justificativa": "1/3+1/4=7/12; 1-7/12=5/12",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q347": {
+    "resposta": "B",
+    "justificativa": "20,00-13,65=6,35",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q348": {
+    "resposta": "A",
+    "justificativa": "6,20×2,5=15,50",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q350": {
+    "resposta": "B",
+    "justificativa": "3482 → 3500 (82 ≥ 50)",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q351": {
+    "resposta": "B",
+    "justificativa": "18760 → 19000 (760 ≥ 500)",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q352": {
+    "resposta": "A",
+    "justificativa": "300+400+200=900",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q353": {
+    "resposta": "B",
+    "justificativa": "3×400=1200",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q355": {
+    "resposta": "D",
+    "justificativa": "soma real 49,40 ≤ 50; arredondar para cima dá margem, então dá",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q356": {
+    "resposta": "D",
+    "justificativa": "4×2,95=11,80 < 12; cada pacote <3 e 4×3=12",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q357": {
+    "resposta": "B",
+    "justificativa": "10% de 70=7",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q358": {
+    "resposta": "C",
+    "justificativa": "5% de 400=20; 420",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q359": {
+    "resposta": "D",
+    "justificativa": "100→90→81, não 80",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q360": {
+    "resposta": "C",
+    "justificativa": "multiplicar os dois lados por 2",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q361": {
+    "resposta": "C",
+    "justificativa": "pôr 2 kg no prato dos pesos",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q363": {
+    "resposta": "A",
+    "justificativa": "3 partes+1 parte=4; 20÷4=5; Davi 15",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q364": {
+    "resposta": "A",
+    "justificativa": "1 de concentrado em 4 copos",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q365": {
+    "resposta": "B",
+    "justificativa": "x+2x=900; 300 e 600",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q349": {
+    "resposta": "C",
+    "justificativa": "0,5×0,5=0,25 m²; Rui errou ao pôr a vírgula.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q354": {
+    "resposta": "A",
+    "justificativa": "21 435 → 21 000 é arredondar ao milhar.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q362": {
+    "resposta": "B",
+    "justificativa": "27+6=33, 33÷3=11; Rui dividiu só o 27.",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

@@ -1,0 +1,477 @@
+[
+  {
+    "chave": "q056",
+    "id": "N5-LP-056",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "O despertador\n\nNaquela noite, Lucas esqueceu de ligar o despertador. De manhã, acordou com o sol batendo no rosto, olhou o relógio e deu um pulo da cama. Chegou à escola quando a turma já estava no recreio.",
+    "enunciado": "Por que Lucas chegou atrasado à escola?",
+    "alternativas": [
+      "Porque o sol estava forte",
+      "Porque esqueceu de ligar o despertador",
+      "Porque a escola mudou de horário",
+      "Porque ficou no recreio"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 4). Sem o despertador, Lucas perdeu a hora (B). A é o que o acordou, não a causa do atraso. C não aparece no texto. D confunde o momento em que chegou com a causa."
+  },
+  {
+    "chave": "q057",
+    "id": "N5-LP-057",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "A plantinha\n\nReguei a semente todo dia,\ndei sol, cantei canção.\nUm mês depois, a plantinha\nabriu flor no meu portão.",
+    "enunciado": "No poema, a flor se abriu porque a semente",
+    "alternativas": [
+      "ficou um mês sem água",
+      "foi plantada no portão",
+      "ouviu a canção uma vez",
+      "foi cuidada todos os dias"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D8 (nível 4). Rega, sol e cuidado diário fizeram a planta florir (D). B é só o lugar. C reduz o cuidado a um só dia. A contradiz o texto."
+  },
+  {
+    "chave": "q058",
+    "id": "N5-LP-058",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição)\n\nQuadrinho 1: Téo come um pote inteiro de doce de leite escondido na cozinha.\nQuadrinho 2: Na hora do almoço, a mãe serve feijão, arroz e salada. Téo olha o prato, sem vontade, e diz: “Hoje não estou com fome, mãe.”",
+    "enunciado": "Téo ficou sem fome no almoço porque",
+    "alternativas": [
+      "não gosta de feijão",
+      "comeu o doce de leite antes",
+      "estava doente",
+      "a comida estava fria"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 5). O primeiro quadrinho mostra a causa: ele comeu um pote inteiro de doce (B). A, C e D não aparecem na tirinha."
+  },
+  {
+    "chave": "q059",
+    "id": "N5-LP-059",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A lebre apressada\n\nA lebre queria chegar primeiro à festa da floresta. Correu tanto, sem olhar o caminho, que entrou na trilha errada e foi parar no outro lado do rio. Quando, enfim, chegou à festa, os bichos já estavam varrendo o salão.",
+    "enunciado": "Qual foi a consequência da pressa da lebre?",
+    "alternativas": [
+      "Ela se perdeu e chegou no fim da festa",
+      "Ela chegou antes de todos os bichos",
+      "Ela ficou para ajudar a varrer o salão",
+      "Ela atravessou o rio nadando para chegar"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D8 (nível 6). Correndo sem olhar, a lebre errou a trilha e chegou no fim da festa (A). B é o que ela queria, não o que aconteceu. C e D não estão no texto."
+  },
+  {
+    "chave": "q060",
+    "id": "N5-LP-060",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Sem luz\n\nNa sexta à noite, um temporal derrubou um poste na nossa rua. Ficamos três horas sem energia. Sem televisão e sem internet, a família inteira se juntou na sala, à luz de vela. Meu pai contou histórias da infância dele, e minha irmã, que nunca conversa, riu a noite toda. Quando a luz voltou, ninguém quis ligar nada.",
+    "enunciado": "Na crônica, a falta de energia teve como consequência",
+    "alternativas": [
+      "a família conversar e se divertir junta",
+      "a família ficar entediada à espera da luz",
+      "a irmã ficar com medo e ir dormir cedo",
+      "o pai sair para consertar o poste"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D8 (nível 7). Sem aparelhos, todos se reuniram, contaram histórias e riram (A). B contradiz as histórias e as risadas. C contradiz a irmã, que riu a noite toda. D não aparece na crônica."
+  },
+  {
+    "chave": "q061",
+    "id": "N5-LP-061",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "O cão e o osso\n\nO cachorro Faísca enterrou um osso no quintal, mas esqueceu o lugar. Cavou perto da goiabeira, cavou perto do muro, cavou até no canteiro da vovó.",
+    "enunciado": "Na frase “O cachorro Faísca enterrou um osso no quintal, mas esqueceu o lugar”, a palavra “mas” indica",
+    "alternativas": [
+      "a causa de ele enterrar o osso",
+      "oposição entre as duas ideias",
+      "o lugar onde ele enterrou o osso",
+      "o tempo em que ele enterrou o osso"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D12 (nível 5). Enterrar o osso e esquecer o lugar são ideias que se opõem, ligadas por “mas” (B). A, C e D atribuem a “mas” sentidos que ele não tem."
+  },
+  {
+    "chave": "q062",
+    "id": "N5-LP-062",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Feira do livro\n\nA biblioteca da escola ficou lotada na quinta-feira porque os estudantes podiam trocar livros usados por livros novos.",
+    "enunciado": "Na frase, a palavra “porque” introduz",
+    "alternativas": [
+      "o tempo em que a feira aconteceu",
+      "uma oposição ao que foi dito antes",
+      "a causa de a biblioteca ficar lotada",
+      "uma comparação entre livros"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D12 (nível 5). “Porque” explica o motivo da lotação: a troca de livros (C). B, A e D dão a “porque” sentidos que ele não tem na frase."
+  },
+  {
+    "chave": "q063",
+    "id": "N5-LP-063",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "A chuva no sertão\n\nFazia meses que não chovia no sítio de Seu Damião. Por isso, quando as primeiras gotas caíram, ele saiu para o terreiro e dançou com a família debaixo d’água.",
+    "enunciado": "No texto, a expressão “Por isso” liga as ideias indicando",
+    "alternativas": [
+      "uma oposição: a seca é contrária à alegria da família",
+      "uma conclusão: a dança é consequência dos meses de seca",
+      "um lugar: o terreiro onde a família dançou na chuva",
+      "uma comparação: o sítio parece com o terreiro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D12 (nível 7). “Por isso” introduz a consequência dos meses sem chuva: a alegria e a dança (B). A, C e D dão à expressão sentidos que ela não tem."
+  },
+  {
+    "chave": "q064",
+    "id": "N5-LP-064",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "O galo e a raposa\n\nEnquanto o galo cantava no alto do poleiro, a raposa rondava o galinheiro em silêncio. De repente, o cachorro latiu, e ela fugiu pela cerca.",
+    "enunciado": "Na fábula, a palavra “Enquanto” indica que",
+    "alternativas": [
+      "o galo cantava porque tinha visto a raposa chegar",
+      "o canto do galo e a ronda da raposa aconteciam juntos",
+      "a raposa fugiu do galinheiro antes de o galo cantar",
+      "o galo e a raposa conversavam perto do poleiro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D12 (nível 8). “Enquanto” liga duas ações que acontecem ao mesmo tempo (B). A dá à palavra sentido de causa. C inverte a ordem dos fatos. D não tem apoio no texto, pois os dois não conversam."
+  },
+  {
+    "chave": "q065",
+    "id": "N5-LP-065",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Cartaz (descrição)\n\nNo alto, em letras grandes: “CAMPANHA DO AGASALHO”. No meio, o desenho de uma caixa cheia de casacos e cobertores. Embaixo: “Doe roupas de frio em bom estado até 30 de junho. Ponto de entrega: secretaria da escola.”",
+    "enunciado": "Segundo o cartaz, onde as roupas devem ser entregues?",
+    "alternativas": [
+      "Na secretaria da escola",
+      "Numa caixa na rua",
+      "Na casa dos estudantes",
+      "Na igreja do bairro"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 3). O cartaz informa o “Ponto de entrega: secretaria da escola” (A). B confunde o desenho da caixa com o lugar. C e D não aparecem no cartaz."
+  },
+  {
+    "chave": "q066",
+    "id": "N5-LP-066",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição)\n\nQuadrinho 1: Bia está na fila do lanche, sorrindo, com uma moeda na mão.\nQuadrinho 2: A moça da cantina diz: “Acabou o pastel!”.\nQuadrinho 3: Bia aparece de cabeça baixa, com uma nuvenzinha escura em cima da cabeça.",
+    "enunciado": "No último quadrinho, a nuvenzinha escura em cima da cabeça de Bia mostra que ela ficou",
+    "alternativas": [
+      "triste",
+      "com frio",
+      "molhada de chuva",
+      "com sono"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D5 (nível 3). A cabeça baixa e a nuvem escura, depois da notícia do pastel, indicam tristeza (A). B, C e D leem a nuvem ao pé da letra ou ignoram o contexto."
+  },
+  {
+    "chave": "q067",
+    "id": "N5-LP-067",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Propaganda (descrição)\n\nImagem: um menino sorridente escovando os dentes, com a torneira fechada e um copo de água ao lado da pia.\nTexto: “Feche a torneira enquanto escova os dentes. Cada gota conta!”",
+    "enunciado": "A imagem do menino com a torneira fechada ajuda a propaganda a",
+    "alternativas": [
+      "mostrar como economizar água",
+      "vender uma escova de dentes",
+      "ensinar a lavar o copo",
+      "mostrar que a pia está quebrada"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D5 (nível 5). Imagem e texto juntos mostram o jeito certo de escovar sem desperdiçar água (A). B confunde o objeto com o produto. C e D não têm apoio na propaganda."
+  },
+  {
+    "chave": "q068",
+    "id": "N5-LP-068",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "História em quadrinhos (descrição)\n\nQuadrinho 1: O avô entrega um pacote ao neto e diz: “É do meu tempo de menino!”.\nQuadrinho 2: O neto abre e encontra um pião de madeira. Faz cara de dúvida e pergunta: “Onde liga?”.\nQuadrinho 3: O avô enrola a cordinha e solta o pião, que gira no chão. O neto aparece de olhos arregalados e boca aberta.",
+    "enunciado": "No último quadrinho, a expressão do neto mostra que ele",
+    "alternativas": [
+      "quis ligar o pião na tomada",
+      "ficou com raiva do avô",
+      "não gostou do presente",
+      "ficou encantado com o brinquedo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D5 (nível 7). Olhos arregalados e boca aberta, depois de ver o pião girar, mostram encantamento (D). B e C contradizem a expressão. A retoma a dúvida do quadrinho 2, que já foi resolvida."
+  },
+  {
+    "chave": "q069",
+    "id": "N5-LP-069",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Regras da biblioteca\n\n1. Fale baixo.\n2. Devolva o livro em até 7 dias.\n3. Não coma perto dos livros.\n4. Cuide das páginas: não dobre nem rabisque.",
+    "enunciado": "Esse texto serve para",
+    "alternativas": [
+      "contar uma história sobre um livro",
+      "orientar o comportamento na biblioteca",
+      "anunciar a venda de livros usados",
+      "convidar para uma festa na biblioteca"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D9 (nível 2). As regras orientam o comportamento dos leitores (B). A, C e D atribuem ao texto finalidades de outros gêneros."
+  },
+  {
+    "chave": "q070",
+    "id": "N5-LP-070",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Como plantar feijão no algodão\n\n1. Molhe um chumaço de algodão.\n2. Coloque-o num copinho.\n3. Ponha três grãos de feijão por cima.\n4. Deixe perto da janela e molhe um pouco todo dia.",
+    "enunciado": "Esse texto foi escrito para",
+    "alternativas": [
+      "convencer a comprar algodão",
+      "contar a história de um feijão",
+      "informar o preço do feijão",
+      "ensinar a fazer uma experiência"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 2). Os passos numerados ensinam a montar a experiência (D). B, C e A não combinam com as instruções do texto."
+  },
+  {
+    "chave": "q071",
+    "id": "N5-LP-071",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "ATENÇÃO, MORADORES!\n\nNa terça-feira, dia 12, haverá falta de água no bairro Ponta Grossa, das 8h às 17h, para conserto da rede. Guarde água com antecedência.\n\nCompanhia de Saneamento",
+    "enunciado": "Qual é a finalidade desse texto?",
+    "alternativas": [
+      "Contar uma notícia antiga",
+      "Ensinar a consertar canos",
+      "Vender caixas-d’água",
+      "Avisar sobre a falta de água"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 4). O texto informa quando faltará água e orienta os moradores (D). B confunde o conserto da rede com uma instrução. C não aparece no texto. A contradiz a data futura do aviso."
+  },
+  {
+    "chave": "q072",
+    "id": "N5-LP-072",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Estudantes criam aplicativo para achar ônibus\n\nTrês estudantes de uma escola pública de Maceió criaram um aplicativo que mostra, no celular, onde está o ônibus da linha do bairro. A ideia surgiu porque eles esperavam até uma hora no ponto. O aplicativo já foi baixado por 2 mil pessoas.",
+    "enunciado": "Esse texto foi escrito principalmente para",
+    "alternativas": [
+      "anunciar a venda de celulares",
+      "ensinar a usar o aplicativo",
+      "reclamar dos ônibus da cidade",
+      "noticiar uma criação de estudantes"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 5). A notícia informa o que os estudantes criaram, por que e com que resultado (D). B não há instruções de uso. C é só o motivo da ideia. A não aparece no texto."
+  },
+  {
+    "chave": "q073",
+    "id": "N5-LP-073",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "O pato e a lagoa\n\nO patinho olhou a lagoa pela primeira vez e gritou:\n— Que lagoa enorme!\nE pulou na água sem pensar duas vezes.",
+    "enunciado": "Na frase “Que lagoa enorme!”, o ponto de exclamação mostra",
+    "alternativas": [
+      "a admiração do patinho",
+      "uma pergunta do patinho",
+      "o medo do patinho",
+      "o fim da história"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 5). A exclamação expressa o espanto e a admiração do patinho diante da lagoa (A). B seria marcado por interrogação. C contradiz o pulo na água. D confunde o sinal com o fim do texto."
+  },
+  {
+    "chave": "q074",
+    "id": "N5-LP-074",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Noite de tempestade\n\nA luz apagou. Lá fora, o vento uivava. De repente, a porta do quarto começou a abrir, devagarinho... devagarinho...\nEra só o gato.",
+    "enunciado": "No texto, as reticências em “devagarinho... devagarinho...” ajudam a",
+    "alternativas": [
+      "criar suspense na cena",
+      "mostrar que o texto acabou",
+      "indicar uma pergunta",
+      "mostrar que alguém gritou"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 5). As reticências prolongam a cena e aumentam o suspense até a revelação (A). B, C e D atribuem às reticências funções de outros sinais."
+  },
+  {
+    "chave": "q075",
+    "id": "N5-LP-075",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "A entrevista\n\nO repórter perguntou à pescadora mais antiga da vila:\n— Há quanto tempo a senhora pesca?\n— Desde que me entendo por gente, meu filho.",
+    "enunciado": "No texto, os travessões (—) servem para",
+    "alternativas": [
+      "mostrar que alguém está pensando",
+      "separar os números do texto",
+      "indicar o título da entrevista",
+      "marcar as falas das pessoas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 4). O travessão introduz cada fala no diálogo (D). B e C não correspondem ao uso no texto. A confunde fala com pensamento."
+  },
+  {
+    "chave": "q076",
+    "id": "N5-LP-076",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "O sabiá e o espantalho\n\nO sabiá pousou no chapéu do espantalho e perguntou:\n— Você não cansa de ficar parado aí o dia inteiro?\nO espantalho não respondeu. O sabiá deu uma risadinha e começou a bicar o milho.",
+    "enunciado": "Na fábula, o ponto de interrogação na fala do sabiá, somado ao silêncio do espantalho, ajuda a mostrar que",
+    "alternativas": [
+      "o sabiá provoca o espantalho, que não pode responder",
+      "o sabiá tem medo de que o espantalho acorde",
+      "o espantalho responde à pergunta com raiva",
+      "o sabiá pede ajuda ao espantalho para comer"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 8). A pergunta é uma provocação: o sabiá sabe que o espantalho não fala e, em seguida, ri e bica o milho (A). B contradiz a atitude tranquila do sabiá. C contradiz o silêncio. D contradiz o sabiá, que bica o milho sozinho."
+  },
+  {
+    "chave": "q077",
+    "id": "N5-LP-077",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Bom dia!\nHoje vou sair cedo para o plantão no hospital.\nDeixei a roupa de educação física passada em cima da cadeira.\nNão esqueça a merendeira e faça a tarefa de Ciências antes de brincar.\nTe amo!",
+    "enunciado": "Pelo conteúdo do bilhete, ele foi escrito para",
+    "alternativas": [
+      "um vizinho",
+      "um médico do hospital",
+      "a professora de Ciências",
+      "um estudante"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D10 (nível 4). Roupa de educação física, merendeira e tarefa de Ciências mostram que o leitor é um estudante (D). B confunde quem lê com o lugar de trabalho de quem escreve. C é só citada pela tarefa. A não combina com os pedidos do bilhete."
+  },
+  {
+    "chave": "q078",
+    "id": "N5-LP-078",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Bom dia, professora Rose.\nO Caio está com febre desde a noite passada e não vai à aula hoje. Peço, por favor, que envie as tarefas pelo grupo da turma. Obrigada!",
+    "enunciado": "Quem provavelmente escreveu essa mensagem?",
+    "alternativas": [
+      "O próprio Caio",
+      "A responsável pelo Caio",
+      "A professora Rose",
+      "O diretor da escola"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D10 (nível 4). Quem escreve fala do Caio, pede as tarefas e agradece no feminino (“Obrigada”): é uma responsável por ele (B). A fala do Caio em terceira pessoa, o que ele não faria. C é a destinatária. D não combina com o pedido nem com “Obrigada”."
+  },
+  {
+    "chave": "q079",
+    "id": "N5-LP-079",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Placa na praça\n\nVocê que passeia aqui com seu amigo de quatro patas: leve um saquinho e recolha a sujeira dele. A praça é de todos!",
+    "enunciado": "A placa se dirige principalmente a",
+    "alternativas": [
+      "os garis da prefeitura",
+      "crianças no parquinho",
+      "quem passeia com cachorro",
+      "os vendedores da praça"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D10 (nível 4). “Amigo de quatro patas” e “recolha a sujeira dele” mostram que o aviso é para quem passeia com cachorro (C). B, A e D não combinam com o pedido da placa."
+  },
+  {
+    "chave": "q080",
+    "id": "N5-LP-080",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D6",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "A primeira pedalada\n\nBia caiu da bicicleta três vezes no sábado. Ralou o joelho, sujou a roupa e quase desistiu. No domingo, o pai segurou o banco só no começo e soltou sem ela perceber. Quando olhou para trás, Bia viu que estava pedalando sozinha e gritou de alegria.",
+    "enunciado": "Qual é o assunto principal desse conto?",
+    "alternativas": [
+      "Bia aprendendo a andar de bicicleta",
+      "O joelho ralado de Bia",
+      "Um passeio de domingo no parque",
+      "O pai consertando a bicicleta"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D6 (nível 4). O conto mostra as quedas e a conquista de Bia ao pedalar sozinha (A). B é só um detalhe. C não aparece no texto. D não acontece no conto."
+  }
+]

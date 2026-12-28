@@ -1,0 +1,158 @@
+{
+ "q021": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "49<50<64: entre 7 e 8"
+ },
+ "q022": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×1,41=4,23"
+ },
+ "q023": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "√20≈4,47"
+ },
+ "q024": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2√3+3√3=5√3≈8,65"
+ },
+ "q025": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5√2≈7,05"
+ },
+ "q026": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3√5≈6,72"
+ },
+ "q027": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "√(16+4)=√20=2√5≈4,48"
+ },
+ "q028": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "≈5,48+3,16=8,64"
+ },
+ "q029": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: 3×2 → 6×4; perímetro 10→20"
+ },
+ "q030": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "semelhança preserva ângulos; figura coerente (base 6/topo 2/alt 4 → 3/1/2)"
+ },
+ "q031": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10×3=30, 15×3=45"
+ },
+ "q032": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "área 4→16"
+ },
+ "q033": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "perímetro escala linear 1/3"
+ },
+ "q034": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6×9=54; figura confere"
+ },
+ "q035": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12×2²=48"
+ },
+ "q036": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12→3; figura confere"
+ },
+ "q037": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−8+5=−3"
+ },
+ "q038": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "24"
+ },
+ "q039": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−36/9=−4"
+ },
+ "q040": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7+5=12"
+ },
+ "q041": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−8"
+ },
+ "q042": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−3×(−5)−2=13"
+ },
+ "q043": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "25+12=37"
+ },
+ "q044": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12×24=288"
+ },
+ "q045": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "45−12+8=41"
+ },
+ "q046": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "150/6=25"
+ }
+}

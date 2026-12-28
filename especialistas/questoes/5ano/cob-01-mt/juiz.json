@@ -1,0 +1,258 @@
+{
+ "q001": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q002": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q003": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q004": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q005": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q006": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Nota de D errada: 6 503 troca centenas com dezenas (5 nas centenas, 0 nas dezenas), não dezenas com unidades. Corrigido como o juiz sugeriu."
+ },
+ "q007": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q008": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Nota de B incoerente: sem contar os zeros dá 3 ordens (é D), não 4. Bloom é reconhecimento (ENTENDER), não ANALISAR. Corrigido como o juiz sugeriu."
+ },
+ "q009": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q010": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q012": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contar dezenas de 3 450 é aplicação direta (÷10), Bloom APLICAR como em q013/q014, não ANALISAR. Corrigido como o juiz sugeriu."
+ },
+ "q013": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Não existe nota de R$ 1,00 hoje; e 'ou seja, 300 dezenas de reais' entrega a ideia. Conta e distratores ok. Corrigido como o juiz sugeriu."
+ },
+ "q014": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q015": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q016": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q017": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q018": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Nota de D errada: em 33 as unidades estão certas; o erro é tirar só as unidades (35 − 2). A e D ficariam ambos como erro das dezenas. Corrigido como o juiz sugeriu."
+ },
+ "q019": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "12 e 22 não correspondem a erro comum (48 − 30 não tem empréstimo); nota vaga 'erram a subtração'. Corrigido como o juiz sugeriu."
+ },
+ "q020": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q021": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Estado inicial desconhecido é o tipo mais difícil de D19 (a escala põe 'determinar o minuendo' no nível 9); nível 4 é baixo, usar 6 (teto da faixa). Corrigido como o juiz sugeriu."
+ },
+ "q022": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q023": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q024": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q025": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q026": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q027": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q028": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q029": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q030": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "C (5,15) não resulta do erro descrito ('esquece de somar os 90 centavos' dá 4,15). Nota de C não confere. Corrigido como o juiz sugeriu."
+ },
+ "q031": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Contas conferidas; descritor, nível e distratores coerentes."
+ },
+ "q032": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "D (0,45) não sai de erro de empréstimo identificável; o erro típico (não diminuir o inteiro) dá 1,35. Corrigido como o juiz sugeriu."
+ }
+}

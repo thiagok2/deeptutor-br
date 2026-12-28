@@ -1,0 +1,182 @@
+{
+ "q301": {
+  "resposta": "A",
+  "justificativa": "dois mil e cem = 2 100",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q302": {
+  "resposta": "D",
+  "justificativa": "1 250 > 1 205",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q303": {
+  "resposta": "D",
+  "justificativa": "4 001 está entre 3 990 e 4 010",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q304": {
+  "resposta": "B",
+  "justificativa": "700+40+2=742",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q305": {
+  "resposta": "B",
+  "justificativa": "6 308 = 6 000+300+8",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q306": {
+  "resposta": "B",
+  "justificativa": "2 000+130+4=2 134",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q307": {
+  "resposta": "A",
+  "justificativa": "9+9=18",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q308": {
+  "resposta": "B",
+  "justificativa": "5+6 = 10+1 = 11",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q310": {
+  "resposta": "B",
+  "justificativa": "entre 57 e 59 está 58",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q311": {
+  "resposta": "B",
+  "justificativa": "120−20=100",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q312": {
+  "resposta": "A",
+  "justificativa": "48 dista 2 de 50 e 8 de 40",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q313": {
+  "resposta": "D",
+  "justificativa": "7 dezenas = 70",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q314": {
+  "resposta": "B",
+  "justificativa": "125−1=124",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q316": {
+  "resposta": "D",
+  "justificativa": "25+10=35",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q317": {
+  "resposta": "B",
+  "justificativa": "15−9=6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q318": {
+  "resposta": "B",
+  "justificativa": "30−12+7=25",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q319": {
+  "resposta": "D",
+  "justificativa": "5+5=10",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q320": {
+  "resposta": "C",
+  "justificativa": "4×3=12",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q322": {
+  "resposta": "C",
+  "justificativa": "15÷5=3",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q323": {
+  "resposta": "D",
+  "justificativa": "23=5×4+3",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q324": {
+  "resposta": "C",
+  "justificativa": "36÷4=9 caixinhas, 9×3=27",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q325": {
+  "resposta": "D",
+  "justificativa": "metade de 8 = 4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q326": {
+  "resposta": "A",
+  "justificativa": "25÷5=5",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q328": {
+  "resposta": "C",
+  "justificativa": "de 3 em 3: 15",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q329": {
+  "resposta": "C",
+  "justificativa": "de 7 em 7: 25",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q309": {
+  "resposta": "A",
+  "justificativa": "4×6 é o dobro de 2×6: 2×12=24",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q315": {
+  "resposta": "B",
+  "justificativa": "52−17=35; 45 vem de 7−2=5 nas unidades sem trocar e 5−1=4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q321": {
+  "resposta": "D",
+  "justificativa": "4×5=20; 20−3=17",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q327": {
+  "resposta": "C",
+  "justificativa": "décima parte 5, metade 25; 50−30=20",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q330": {
+  "resposta": "B",
+  "justificativa": "diminui de 4 em 4: 42−4=38",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

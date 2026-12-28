@@ -1,0 +1,162 @@
+{
+ "q001": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Maior lado oposto ao maior ângulo (70° em P → MN); figura confere com descrição e gabarito."
+ },
+ "q002": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Dois ângulos iguais → isósceles; contas e nota corretas (distrator D fraco, mas aceitável)."
+ },
+ "q003": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(180−40)/2 = 70°; figura com tracinhos e 40° coerente; distratores com erros reais."
+ },
+ "q004": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Relação quadrado/retângulo/losango correta; nota explica cada letra."
+ },
+ "q005": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Ângulos consecutivos do paralelogramo somam 180° → 110°; figura coerente."
+ },
+ "q006": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Pitágoras com metades das diagonais (4²+3²=25 → 5 cm); figura com ângulo reto e cotas coerente; distratores com erros reais."
+ },
+ "q007": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3 triângulos × 180° = 540°; distratores com erros reais e bem explicados."
+ },
+ "q008": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(8−2)·180/8 = 135°; octógono regular na figura; distratores corretos."
+ },
+ "q009": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Externo 30° → 360/30 = 12 lados; nível 9 no topo da faixa de D8."
+ },
+ "q010": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Diâmetro = 2 raios = 12 cm; figura coerente com o enunciado."
+ },
+ "q011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "GH é a única corda que não passa por O; figura confere (OT raio, EF diâmetro)."
+ },
+ "q012": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3 diâmetros de 8 cm = 24 cm; sem figura, mas o texto basta."
+ },
+ "q013": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Retângulo 5×2 na malha confere; perímetro 14 cm; C é a área."
+ },
+ "q014": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Contorno em L = 28 m; figura com 8, 6, 3 e 2 m coerente; distratores conferidos (42 área, 23 sem o canto, 33 a mais)."
+ },
+ "q015": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Lado 8 m → perímetro 32 m; distratores conferem."
+ },
+ "q016": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Unidade em 4 partes, K na 1ª marca após o 1 → 1,25; figura confere."
+ },
+ "q017": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "−3/2 = −1,5 → V; posições V, W, Y, Z na figura conferem."
+ },
+ "q018": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "1 + 3/5 = 8/5; ok (explicação do distrator A, 4/5, é vaga: 'conta a partir do zero errado')."
+ },
+ "q019": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Retas r (x+y=5) e s (y=2x−1) cruzam em (2, 3) na figura; ENTENDER combina com ler a interseção; B troca x/y, A e C são cortes de r nos eixos."
+ },
+ "q020": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Mesma inclinação e interceptos diferentes → paralelas, sem solução; figura confere com as equações."
+ }
+}

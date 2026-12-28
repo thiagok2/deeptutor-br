@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "q461",
+    "id": "N6-MT-461",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA32",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Restos de comida jogados fora na cantina da escola, em quilos:\n\nDia | Quilos\nSegunda | 12\nTerça | 9\nQuarta | 15\nQuinta | 10\nSexta | 14\n\nA meta da escola é jogar fora no máximo 11 kg por dia.",
+    "enunciado": "Em quantos dias a escola passou da meta?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA32 (nível 2). Passaram de 11 kg: segunda (12), quarta (15) e sexta (14) (B). A esquece um dos dias. C conta também a quinta, que ficou abaixo. D conta todos os dias."
+  }
+]

@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-042450",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D26",
+ "nivel": 5,
+ "bloom": "APLICAR",
+ "texto_base": null,
+ "enunciado": "Quantos quilogramas de sementes são necessários para semear uma área de 10 m x 24 m, observando a recomendação de aplicar 1 kg de semente por 16 m² de terreno?",
+ "alternativas": [
+  "1/15",
+  "1,5",
+  "2,125",
+  "15"
+ ],
+ "gabarito": "D",
+ "nota_pedagogica": "Descritor D26 (nível 5). Área: 10 × 24 = 240 m²; 240 ÷ 16 = 15 kg (D). A inverte a divisão (16 ÷ 240 = 1/15). B divide por 160. C soma os lados e divide por 16 (34 ÷ 16).",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_042450. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "D",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "240 m² / 16 = 15 kg."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "240 ÷ 16 = 15 kg; distratores conferidos (1/15, 160, 34/16)."
+  }
+ }
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "chave": "q437",
+  "texto_base": "Numa caixa há 10 cartões iguais, numerados de 1 a 10. Um cartão será sorteado sem olhar.",
+  "enunciado": "Qual é a probabilidade de sair um número par?",
+  "alternativas": [
+   "1/10",
+   "1/2",
+   "1/5",
+   "2"
+  ]
+ },
+ {
+  "chave": "q438",
+  "texto_base": "A turma lançou um dado comum 60 vezes e anotou: o número 3 saiu 14 vezes.",
+  "enunciado": "O que se pode dizer sobre o número 3?",
+  "alternativas": [
+   "Saiu 1/6 das vezes, como sempre acontece.",
+   "Saiu 14/60 das vezes; então a chance dele é 14/60.",
+   "Saiu 14/60 das vezes; o esperado era perto de 10/60.",
+   "Saiu mais vezes, então o dado é viciado."
+  ]
+ },
+ {
+  "chave": "q439",
+  "texto_base": "Num saco há 4 bolas verdes e algumas bolas amarelas, todas iguais ao toque. A probabilidade de sortear uma verde é 1/3.",
+  "enunciado": "Quantas bolas amarelas há no saco?",
+  "alternativas": [
+   "8",
+   "4",
+   "12",
+   "3"
+  ]
+ },
+ {
+  "chave": "q440",
+  "texto_base": "Um gráfico de colunas tem o título \"Esporte preferido dos alunos do 6º ano\". No eixo horizontal estão os esportes e, no vertical, o número de alunos. Embaixo está escrito: \"Fonte: pesquisa da turma, março\".",
+  "enunciado": "Qual é a variável estudada na pesquisa?",
+  "alternativas": [
+   "O número de alunos",
+   "O esporte preferido",
+   "O mês da pesquisa",
+   "A turma do 6º ano"
+  ]
+ },
+ {
+  "chave": "q441",
+  "texto_base": "Embaixo de um gráfico do jornal sobre o consumo de água está escrito: \"Fonte: companhia de saneamento, 2025\".",
+  "enunciado": "Para que serve essa informação?",
+  "alternativas": [
+   "Mostrar de onde vieram os dados",
+   "Dizer o assunto do gráfico",
+   "Explicar as cores das colunas",
+   "Mostrar a unidade do eixo vertical"
+  ]
+ },
+ {
+  "chave": "q442",
+  "texto_base": "Resultado da pesquisa do esporte preferido, com 30 alunos:\n\nEsporte | Alunos\nFutebol | 12\nVôlei | 8\nBasquete | 5\nNatação | 5",
+  "enunciado": "Que fração da turma prefere vôlei?",
+  "alternativas": [
+   "8/12",
+   "8/30",
+   "1/8",
+   "8/22"
+  ]
+ },
+ {
+  "chave": "q443",
+  "texto_base": "Um gráfico mostra, em cada mês, uma coluna azul e uma coluna laranja, lado a lado. Uma é dos meninos e a outra, das meninas.",
+  "enunciado": "Que parte do gráfico diz qual cor é de quem?",
+  "alternativas": [
+   "A legenda",
+   "O título",
+   "A fonte",
+   "O eixo vertical"
+  ]
+ },
+ {
+  "chave": "q444",
+  "texto_base": "Rui recebeu um gráfico com três colunas, de alturas 10, 25 e 15. O gráfico não tem título, e os eixos não têm nome. Ele disse: \"Entendi tudo.\"",
+  "enunciado": "O que falta para saber o que o gráfico mostra?",
+  "alternativas": [
+   "Números maiores no eixo",
+   "Mais colunas no gráfico",
+   "Cores diferentes nas colunas",
+   "O título e os nomes dos eixos"
+  ]
+ },
+ {
+  "chave": "q445",
+  "texto_base": "Num gráfico de colunas do jornal, o eixo vertical começa em 50, e não em 0. A coluna de uma loja marca 55, e a de outra, 60. A segunda coluna parece ter o triplo da altura da primeira.",
+  "enunciado": "O que está acontecendo com o gráfico?",
+  "alternativas": [
+   "A segunda loja vendeu o triplo.",
+   "O eixo cortado aumenta a diferença.",
+   "A primeira loja vendeu mais.",
+   "As colunas estão com a cor trocada."
+  ]
+ },
+ {
+  "chave": "q446",
+  "texto_base": "Consumo de água da escola, em metros cúbicos:\n\nMês | Consumo\nJaneiro | 40\nFevereiro | 55\nMarço | 50\nAbril | 35",
+  "enunciado": "Em que mês a escola gastou mais água?",
+  "alternativas": [
+   "Fevereiro",
+   "Março",
+   "Janeiro",
+   "Abril"
+  ]
+ },
+ {
+  "chave": "q447",
+  "texto_base": "Material reciclável recolhido na campanha da escola, em quilos:\n\nMaterial | Quilos\nPapel | 30\nPlástico | 45\nVidro | 15\nMetal | 10",
+  "enunciado": "Que material foi mais recolhido?",
+  "alternativas": [
+   "Papel",
+   "Plástico",
+   "Vidro",
+   "Metal"
+  ]
+ },
+ {
+  "chave": "q448",
+  "texto_base": "Consumo de energia na casa de Lia, em quilowatts-hora:\n\nMês | Consumo\nMaio | 120\nJunho | 150\nJulho | 160",
+  "enunciado": "O que aconteceu com o consumo nesses meses?",
+  "alternativas": [
+   "Diminuiu a cada mês",
+   "Aumentou a cada mês",
+   "Ficou sempre igual",
+   "Subiu e depois caiu"
+  ]
+ },
+ {
+  "chave": "q449",
+  "texto_base": "Garrafas PET recolhidas pelo 6º ano:\n\nTurno | Garrafas\nManhã | 120\nTarde | 80",
+  "enunciado": "Quantas garrafas a turma da manhã recolheu a mais que a da tarde?",
+  "alternativas": [
+   "40",
+   "200",
+   "120",
+   "80"
+  ]
+ },
+ {
+  "chave": "q450",
+  "texto_base": "Árvores plantadas no bairro:\n\nAno | Árvores\n2023 | 50\n2024 | 80\n2025 | 110",
+  "enunciado": "Qual conclusão está de acordo com a tabela?",
+  "alternativas": [
+   "Em 2025 plantaram o dobro de 2023.",
+   "O plantio dobrou a cada ano.",
+   "O plantio cresceu 30 árvores por ano.",
+   "O plantio vai parar em 2026."
+  ]
+ },
+ {
+  "chave": "q451",
+  "texto_base": "A turma quer descobrir qual é a fruta preferida dos alunos do 6º ano.",
+  "enunciado": "Qual pergunta deve estar no questionário?",
+  "alternativas": [
+   "Qual é a fruta mais cara?",
+   "Você come frutas na escola?",
+   "Quantas frutas tem na feira?",
+   "Qual é a sua fruta preferida?"
+  ]
+ },
+ {
+  "chave": "q452",
+  "texto_base": "Na planilha da pesquisa, cada linha é um aluno e cada coluna é uma informação: Nome, Idade e Esporte.",
+  "enunciado": "Onde se anota a idade de Rui?",
+  "alternativas": [
+   "Na coluna Nome, linha de cima",
+   "Na linha Idade, coluna Rui",
+   "Na linha de Rui, coluna Idade",
+   "Numa linha nova, sem nome"
+  ]
+ },
+ {
+  "chave": "q453",
+  "texto_base": "A turma quer saber quanto tempo os alunos do 6º ano passam no celular por dia. Duda sugeriu perguntar só aos seus amigos.",
+  "enunciado": "Qual é o melhor jeito de coletar os dados?",
+  "alternativas": [
+   "Perguntar só aos amigos de Duda",
+   "Perguntar a todos os alunos do 6º ano",
+   "Perguntar só a quem tem celular novo",
+   "Perguntar aos professores da escola"
+  ]
+ },
+ {
+  "chave": "q454",
+  "texto_base": "Na planilha, a coluna Votos tem os valores 12, 8 e 5. A última célula da coluna deve mostrar o total de votos.",
+  "enunciado": "O que deve aparecer nessa célula?",
+  "alternativas": [
+   "A diferença: 7",
+   "O maior valor: 12",
+   "O menor valor: 5",
+   "A soma da coluna: 25"
+  ]
+ },
+ {
+  "chave": "q455",
+  "texto_base": "A turma quer saber se os alunos dormem o suficiente antes da aula.",
+  "enunciado": "Qual plano de pesquisa é o melhor?",
+  "alternativas": [
+   "Perguntar a cada um a hora de dormir e de acordar",
+   "Perguntar quem gosta de dormir até mais tarde",
+   "Contar quantos alunos bocejam na primeira aula",
+   "Perguntar a hora de dormir só aos atrasados"
+  ]
+ },
+ {
+  "chave": "q456",
+  "texto_base": "Fluxograma \"Lavar as mãos\":\n1. Abra a torneira.\n2. Molhe as mãos.\n3. Passe sabão e esfregue.\n4. Enxágue.\n5. Feche a torneira e seque as mãos.",
+  "enunciado": "Qual passo vem logo depois de \"Molhe as mãos\"?",
+  "alternativas": [
+   "Feche a torneira e seque as mãos.",
+   "Abra a torneira.",
+   "Enxágue.",
+   "Passe sabão e esfregue."
+  ]
+ },
+ {
+  "chave": "q457",
+  "texto_base": "Fluxograma da cantina:\n1. Pergunta: você tem dinheiro para o lanche?\n2. Se sim, compre o lanche na cantina.\n3. Se não, coma o lanche que trouxe de casa.",
+  "enunciado": "Rui está sem dinheiro. O que ele faz, seguindo o fluxograma?",
+  "alternativas": [
+   "Compra o lanche na cantina.",
+   "Come o lanche que trouxe de casa.",
+   "Pede dinheiro emprestado.",
+   "Fica sem lanche nesse dia."
+  ]
+ },
+ {
+  "chave": "q458",
+  "texto_base": "Fluxograma da escola:\n1. Leia a nota do bimestre.\n2. Pergunta: a nota é maior ou igual a 6?\n3. Se sim: APROVADO no bimestre. Se não: RECUPERAÇÃO.",
+  "enunciado": "Para a nota 5,5, que resultado sai?",
+  "alternativas": [
+   "Depende do aluno",
+   "APROVADO",
+   "RECUPERAÇÃO",
+   "Nenhum dos dois"
+  ]
+ },
+ {
+  "chave": "q459",
+  "texto_base": "Fluxograma:\n1. Comece com o número 1.\n2. Some 3.\n3. Pergunta: o resultado passou de 10?\n4. Se não, volte ao passo 2. Se sim, escreva o resultado.",
+  "enunciado": "Que número é escrito no fim?",
+  "alternativas": [
+   "13",
+   "10",
+   "12",
+   "16"
+  ]
+ },
+ {
+  "chave": "q460",
+  "texto_base": "Fluxograma para atravessar a rua:\n1. Pergunta: o sinal está verde para o pedestre?\n2. Se não, espere e volte ao passo 1.\n3. Se sim, atravesse.\nLia disse que falta um cuidado importante.",
+  "enunciado": "Que mudança deixa o fluxograma mais seguro?",
+  "alternativas": [
+   "Tirar a pergunta sobre o sinal",
+   "Perguntar \"vem carro?\" antes de atravessar",
+   "Atravessar logo, sem esperar",
+   "Esperar o sinal ficar vermelho"
+  ]
+ }
+]

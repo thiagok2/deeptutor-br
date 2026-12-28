@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "q452",
+    "id": "N7-MT-452",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA18",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No aluguel de bicicletas da orla, paga-se R$ 8,00 fixos mais R$ 3,00 por hora de uso. Bia pagou R$ 23,00. Para achar as horas h, ela escreveu a equação 8 + 3h = 23.",
+    "enunciado": "Por quantas horas Bia usou a bicicleta?",
+    "alternativas": [
+      "8",
+      "15",
+      "5",
+      "31"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA18 (nível 2). 3h = 23 − 8 = 15, então h = 5 (C). B para em 15 e esquece de dividir por 3. A repete o valor fixo. D soma 23 + 8."
+  }
+]

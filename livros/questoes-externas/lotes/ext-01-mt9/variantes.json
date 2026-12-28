@@ -1,0 +1,191 @@
+[
+ {
+  "chave": "it_029654",
+  "id": "EXT-INEP-029654",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D3",
+  "nivel": 7,
+  "bloom": "APLICAR",
+  "texto_base": "As armações tipo tesouras correspondem ao sistema de vigas estruturais  que sustentam os telhados das casas e são, geralmente, executadas com barras situadas num plano e ligadas umas ao outras em forma de triângulos interligados apoiadas nas extremidades. Fabrício percebeu que as tesouras das vigas do telhado da sua casa formavam um triângulo retângulo que tinha um ângulo de 68°.",
+  "enunciado": "Quanto mede o terceiro ângulo?",
+  "alternativas": [
+   "22°",
+   "45°",
+   "56°",
+   "158°"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Descritor D3 (nível 7). No triângulo retângulo um ângulo é 90°; a soma é 180°: 180° − 90° − 68° = 22° (A). D soma 90° + 68° = 158° e para aí. C faz (180° − 68°) ÷ 2 = 56°, como se o triângulo fosse isósceles. B chuta a metade do ângulo reto.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_029654. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_029667",
+  "id": "EXT-INEP-029667",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D11",
+  "nivel": 6,
+  "bloom": "APLICAR",
+  "texto_base": "Exatamente no centro de uma mesa redonda de 1 m de raio, foi colocado um prato de 30 cm de diâmetro, com doces e salgados para uma festa de final de ano.",
+  "enunciado": "Qual a distância entre a borda desse prato e a borda da mesa?",
+  "alternativas": [
+   "115 cm.",
+   "85 cm.",
+   "70 cm.",
+   "20 cm."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Descritor D11 (nível 6). Raio da mesa: 100 cm; raio do prato: 15 cm (metade do diâmetro). Distância entre as bordas: 100 − 15 = 85 cm (B). C usa o diâmetro do prato (100 − 30). A soma os raios (100 + 15). D toma 1 m como diâmetro da mesa (raio 50 cm) e subtrai o diâmetro do prato (50 − 30).",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_029667. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_023548",
+  "id": "EXT-INEP-023548",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D18",
+  "nivel": 7,
+  "bloom": "APLICAR",
+  "texto_base": null,
+  "enunciado": "Sendo N = (-3)² - 3², então, o valor de N é",
+  "alternativas": [
+   "–18.",
+   "0.",
+   "12.",
+   "18."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Descritor D18 (nível 7). (−3)² = 9, porque o expoente vale para o −3 inteiro; 3² = 9. N = 9 − 9 = 0 (B). A faz (−3)² = −9 e calcula −9 − 9. D soma 9 + 9. C calcula 9 + 3, tratando 3² como 3.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_023548. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_036299",
+  "id": "EXT-INEP-036299",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D19",
+  "nivel": 3,
+  "bloom": "APLICAR",
+  "texto_base": "Em uma loja de informática, Pedro comprou: um computador no valor de R$ 2200,00, uma impressora por R$ 800,00 e três cartuchos de tinta que custam R$ 90,00 cada um. Essas mercadorias foram pagas em cinco parcelas de mesmo valor.",
+  "enunciado": "O valor de cada parcela, em reais, foi igual a",
+  "alternativas": [
+   "414.",
+   "494.",
+   "600.",
+   "654."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Descritor D19 (nível 3). Total: 2 200 + 800 + 3 × 90 = 3 270; em 5 parcelas: 3 270 ÷ 5 = 654 (D). B esquece a impressora: (2 200 + 270) ÷ 5 = 494. C esquece os cartuchos: 3 000 ÷ 5 = 600. A não vem de uma conta direta: é erro na soma ou na divisão.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_036299. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_025570",
+  "id": "EXT-INEP-025570",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D25",
+  "nivel": 6,
+  "bloom": "APLICAR",
+  "texto_base": null,
+  "enunciado": "Fazendo-se as operações indicadas em 0,74 + 0,5 – 1,5 obtém-se",
+  "alternativas": [
+   "– 0,64.",
+   "– 0,26.",
+   "0,26.",
+   "0,64."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Descritor D25 (nível 6). 0,74 + 0,5 = 1,24; 1,24 − 1,5 = −0,26 (B). C acerta a diferença e esquece o sinal. A e D vêm de alinhar mal as vírgulas, por exemplo tratando 0,5 como 0,05 e 1,5 como 0,15 (0,74 + 0,05 − 0,15 = 0,64, em D); A ainda troca o sinal.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_025570. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_043535",
+  "id": "EXT-INEP-043535",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D26",
+  "nivel": 4,
+  "bloom": "APLICAR",
+  "texto_base": "Uma casa tem 3,88 metros de altura. Um engenheiro foi contratado para projetar um segundo andar e foi informado que a prefeitura só permite construir casas de dois andares com altura de até 7,80 metros.",
+  "enunciado": "Qual deve ser a altura máxima, em metros, do segundo andar?",
+  "alternativas": [
+   "3,92",
+   "4,00",
+   "4,92",
+   "11,68"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Descritor D26 (nível 4). 7,80 − 3,88 = 3,92 (A). B arredonda as medidas antes de subtrair. C erra o empréstimo na subtração. D soma em vez de subtrair.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_043535. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_042450",
+  "id": "EXT-INEP-042450",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D26",
+  "nivel": 5,
+  "bloom": "APLICAR",
+  "texto_base": null,
+  "enunciado": "Quantos quilogramas de sementes são necessários para semear uma área de 10 m x 24 m, observando a recomendação de aplicar 1 kg de semente por 16 m² de terreno?",
+  "alternativas": [
+   "1/15",
+   "1,5",
+   "2,125",
+   "15"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Descritor D26 (nível 5). Área: 10 × 24 = 240 m²; 240 ÷ 16 = 15 kg (D). A inverte a divisão (16 ÷ 240 = 1/15). B divide por 160. C soma os lados e divide por 16 (34 ÷ 16).",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_042450. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_037263",
+  "id": "EXT-INEP-037263",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D27",
+  "nivel": 6,
+  "bloom": "APLICAR",
+  "texto_base": "Para ligar a energia elétrica em seu apartamento, Felipe contratou um eletricista que mediu a distância do poste da rede elétrica até seu imóvel. Essa distância é representada pela expressão (2√50 + 6√12)m. Para fazer a ligação, será necessário o dobro da medida fornecida pela expressão, já que serão necessários dois fios.",
+  "enunciado": "Nessas condições, a quantidade aproximada de fio, em metros, que Felipe terá que comprar é de",
+  "alternativas": [
+   "18,48.",
+   "32,00.",
+   "34,86.",
+   "38,00."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Descritor D27 (nível 6). 2√50 = 10√2 ≈ 14,1 e 6√12 = 12√3 ≈ 20,76; soma ≈ 34,86 (C, gabarito do INEP). Atenção: o enunciado pede o dobro (≈ 69,7 m), que não está nas alternativas.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_037263. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ },
+ {
+  "chave": "it_023008",
+  "id": "EXT-INEP-023008",
+  "componente": "MT",
+  "ano_avaliado": "9º ano",
+  "descritor_codigo": "D34",
+  "nivel": 5,
+  "bloom": "ENTENDER",
+  "texto_base": "João e Pedro foram a um restaurante almoçar e a conta deles foi de R$ 28,00. A conta de Pedro foi o triplo do valor de seu amigo.",
+  "enunciado": "O sistema de equações do 1º grau que melhor traduz o problema é",
+  "alternativas": [
+   "{x + y = 28; x − y = 7}",
+   "{x + 3y = 28; x = y}",
+   "{x + y = 28; x = 3y}",
+   "{x + y = 28; x = y + 3}"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Descritor D34 (nível 5). Com x a conta de Pedro e y a de João: juntos, x + y = 28; Pedro pagou o triplo, x = 3y (C). D troca \"triplo\" por \"3 a mais\". B põe o 3 na soma e iguala as contas. A usa a diferença 7, que não está no problema.",
+  "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_023008. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+  "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor."
+ }
+]

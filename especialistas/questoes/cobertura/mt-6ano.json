@@ -1,0 +1,883 @@
+{
+ "descritores": [
+  {
+   "codigo": "EF06MA01",
+   "texto": "Comparar, ordenar, ler e escrever números naturais e racionais na forma decimal, inclusive na reta numérica.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA02",
+   "texto": "Reconhecer o sistema de numeração decimal e compará-lo com outros sistemas (romano, egípcio).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA03",
+   "texto": "Resolver problemas com as quatro operações de naturais, por cálculo mental, estimativa e algoritmos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA04",
+   "texto": "Construir fluxograma para decidir se um natural é par ou ímpar.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA05",
+   "texto": "Classificar naturais em primos e compostos e usar critérios de divisibilidade.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA06",
+   "texto": "Resolver problemas com as ideias de múltiplo e divisor.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA07",
+   "texto": "Compreender, comparar e ordenar frações como parte do inteiro e resultado de divisão; frações equivalentes.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA08",
+   "texto": "Reconhecer que um racional pode ser escrito como fração e como decimal e localizá-lo na reta.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA09",
+   "texto": "Calcular a fração de uma quantidade (com resultado natural).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA10",
+   "texto": "Resolver problemas de adição e subtração de frações.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA11",
+   "texto": "Resolver problemas com operações de decimais (adição, subtração, multiplicação, divisão, potência).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA12",
+   "texto": "Fazer estimativas e arredondar para a dezena, centena ou milhar mais próxima.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA13",
+   "texto": "Resolver problemas de porcentagem pela ideia de proporcionalidade, sem regra de três.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA14",
+   "texto": "Reconhecer que uma igualdade se mantém ao fazer a mesma operação dos dois lados.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA15",
+   "texto": "Resolver problemas de partilha em duas partes desiguais, usando razão entre as partes e entre a parte e o todo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA16",
+   "texto": "Associar pares ordenados a pontos do plano cartesiano (1º quadrante).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA17",
+   "texto": "Contar e relacionar vértices, faces e arestas de prismas e pirâmides.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA18",
+   "texto": "Reconhecer, nomear e comparar polígonos pelos lados, vértices e ângulos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA19",
+   "texto": "Identificar características dos triângulos e classificá-los por lados e ângulos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA20",
+   "texto": "Identificar características dos quadriláteros e classificá-los (inclusão de classes).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA21",
+   "texto": "Construir figuras ampliadas e reduzidas em malhas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA22",
+   "texto": "Usar régua e esquadro para traçar paralelas e perpendiculares e construir quadriláteros.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA23",
+   "texto": "Descrever por algoritmo um deslocamento passo a passo.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA24",
+   "texto": "Resolver problemas com comprimento, massa, tempo, temperatura, área, capacidade e volume, sem fórmulas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA25",
+   "texto": "Reconhecer a abertura do ângulo como grandeza.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA26",
+   "texto": "Resolver problemas com a noção de ângulo como giro.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA27",
+   "texto": "Medir ângulos com transferidor.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA28",
+   "texto": "Ler e desenhar plantas baixas simples e vistas aéreas.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA29",
+   "texto": "Ver o que acontece com o perímetro e a área do quadrado quando o lado aumenta ou diminui.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA30",
+   "texto": "Calcular a probabilidade de um evento simples e comparar com a frequência em experimentos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA31",
+   "texto": "Identificar variáveis, frequências e elementos de um gráfico (título, eixos, legenda, fonte).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA32",
+   "texto": "Interpretar dados de tabelas e gráficos sobre temas como ambiente e consumo e escrever conclusões.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": [
+    [
+     "N6-MT-203",
+     "N6-MT-204"
+    ]
+   ]
+  },
+  {
+   "codigo": "EF06MA33",
+   "texto": "Planejar e coletar dados de pesquisa e organizá-los em planilha.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06MA34",
+   "texto": "Interpretar e desenvolver fluxogramas simples.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 0
+}

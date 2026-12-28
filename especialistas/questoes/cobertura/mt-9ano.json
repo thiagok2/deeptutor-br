@@ -1,0 +1,1501 @@
+{
+ "descritores": [
+  {
+   "codigo": "D16",
+   "texto": "Identificar a localização de números inteiros na reta numérica.",
+   "total": 16,
+   "distintas": 8,
+   "com_figura": 8,
+   "niveis": {
+    "3": 4,
+    "4": 4
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-087FD2",
+     "MT9-44F9FB",
+     "P-MT9C2-15"
+    ],
+    [
+     "MT9-1A5D67",
+     "MT9-71BB10",
+     "P-MT9C1-15"
+    ],
+    [
+     "MT9-30B053",
+     "MT9-AA25D2",
+     "P-MT9-15"
+    ],
+    [
+     "MT9-51F25D",
+     "MT9-D0938E",
+     "P-MT9C3-15"
+    ]
+   ]
+  },
+  {
+   "codigo": "D17",
+   "texto": "Identificar a localização de números racionais na reta numérica.",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 5,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 3,
+    "7": 3
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D18",
+   "texto": "Efetuar cálculos com números inteiros, envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "3": 1,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D19",
+   "texto": "Resolver problema com números naturais, envolvendo diferentes significados das operações (adição, subtração, multiplicação, divisão, potenciação).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "2": 3,
+    "3": 3,
+    "4": 2
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D20",
+   "texto": "Resolver problema com números inteiros envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
+   "total": 77,
+   "distintas": 69,
+   "com_figura": 0,
+   "niveis": {
+    "3": 67,
+    "4": 2
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "faltam_niveis": {
+    "2": 3
+   },
+   "faltam": 3,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-1C0B51",
+     "MT9-709002",
+     "P-MT9C1-12"
+    ],
+    [
+     "MT9-1DA877",
+     "MT9-C20915",
+     "P-MT9C3-12"
+    ],
+    [
+     "MT9-3AC1C5",
+     "MT9-76250E",
+     "P-MT9-12"
+    ],
+    [
+     "MT9-59F5B6",
+     "MT9-CF7117",
+     "P-MT9C2-12"
+    ]
+   ]
+  },
+  {
+   "codigo": "D21",
+   "texto": "Reconhecer as diferentes representações de um número racional.",
+   "total": 78,
+   "distintas": 70,
+   "com_figura": 0,
+   "niveis": {
+    "2": 64,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-39B5C3",
+     "MT9-43F29D",
+     "P-MT9C1-07"
+    ],
+    [
+     "MT9-4DA31D",
+     "MT9-B72D0D",
+     "P-MT9-07"
+    ],
+    [
+     "MT9-4E85D9",
+     "MT9-57739D",
+     "P-MT9C2-07"
+    ],
+    [
+     "MT9-71B0C3",
+     "MT9-9F13E2",
+     "P-MT9C3-07"
+    ]
+   ]
+  },
+  {
+   "codigo": "D22",
+   "texto": "Identificar fração como representação que pode estar associada a diferentes significados.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 5,
+   "niveis": {
+    "1": 3,
+    "2": 5,
+    "3": 3
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-6CD879",
+     "MT9-A6292F",
+     "P-MT9-06"
+    ]
+   ]
+  },
+  {
+   "codigo": "D23",
+   "texto": "Identificar frações equivalentes.",
+   "total": 77,
+   "distintas": 69,
+   "com_figura": 0,
+   "niveis": {
+    "2": 64,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-1D0850",
+     "MT9-89B073",
+     "P-MT9C3-08"
+    ],
+    [
+     "MT9-21772F",
+     "MT9-302D00",
+     "P-MT9-08"
+    ],
+    [
+     "MT9-2E82F9",
+     "MT9-67EC82",
+     "P-MT9C2-08"
+    ],
+    [
+     "MT9-384D26",
+     "MT9-53179B",
+     "P-MT9C1-08"
+    ]
+   ]
+  },
+  {
+   "codigo": "D24",
+   "texto": "Reconhecer as representações decimais dos números racionais como uma extensão do sistema de numeração decimal, identificando a existência de “ordens” como décimos, centésimos e milésimos.",
+   "total": 96,
+   "distintas": 86,
+   "com_figura": 0,
+   "niveis": {
+    "1": 80,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-0B3B42",
+     "MT9-157968",
+     "P-MT9C1-02"
+    ],
+    [
+     "MT9-1C5770",
+     "MT9-EB520E",
+     "P-MT9-01"
+    ],
+    [
+     "MT9-267802",
+     "MT9-6B443C",
+     "P-MT9C3-02"
+    ],
+    [
+     "MT9-6310AA",
+     "MT9-F76925",
+     "P-MT9C2-02"
+    ],
+    [
+     "MT9-8B641A",
+     "MT9-F9A5C4",
+     "P-MT9-02"
+    ]
+   ]
+  },
+  {
+   "codigo": "D25",
+   "texto": "Efetuar cálculos que envolvam operações com números racionais (adição, subtração, multiplicação, divisão, potenciação).",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 3,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D26",
+   "texto": "Resolver problema com números racionais envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 4
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7
+   ],
+   "faltam_niveis": {
+    "6": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D27",
+   "texto": "Efetuar cálculos simples com valores aproximados de radicais.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "5": 3,
+    "6": 3,
+    "7": 2
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D28",
+   "texto": "Resolver problema que envolva porcentagem.",
+   "total": 75,
+   "distintas": 66,
+   "com_figura": 0,
+   "niveis": {
+    "5": 62,
+    "6": 4
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-02C873",
+     "MT9-0CCC8C",
+     "P-MT9C3-19"
+    ],
+    [
+     "MT9-0683E6",
+     "MT9-AE85A9",
+     "P-MT9C1-19"
+    ],
+    [
+     "MT9-8ADBED",
+     "MT9-E94094",
+     "P-MT9-19"
+    ],
+    [
+     "MT9-90A3F8",
+     "MT9-E49CEF",
+     "P-MT9C2-19"
+    ],
+    [
+     "T-MT9-E49CEF-1",
+     "T-P-MT9C2-19-1"
+    ]
+   ]
+  },
+  {
+   "codigo": "D29",
+   "texto": "Resolver problema que envolva variação proporcional, direta ou inversa, entre grandezas.",
+   "total": 79,
+   "distintas": 71,
+   "com_figura": 0,
+   "niveis": {
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 65
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    7,
+    8,
+    8
+   ],
+   "faltam_niveis": {
+    "7": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-2E409F",
+     "MT9-3BAC9A",
+     "P-MT9C2-25"
+    ],
+    [
+     "MT9-3DA06C",
+     "MT9-EBABA0",
+     "P-MT9C3-25"
+    ],
+    [
+     "MT9-8D62D3",
+     "MT9-A9940E",
+     "P-MT9C1-25"
+    ],
+    [
+     "MT9-D31129",
+     "MT9-EA4246",
+     "P-MT9-25"
+    ]
+   ]
+  },
+  {
+   "codigo": "D30",
+   "texto": "Calcular o valor numérico de uma expressão algébrica.",
+   "total": 21,
+   "distintas": 19,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 2,
+    "8": 14
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    7,
+    7,
+    8,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-8D5246",
+     "MT9-93E962",
+     "P-MT9-24"
+    ]
+   ]
+  },
+  {
+   "codigo": "D31",
+   "texto": "Resolver problema que envolva equação do 2º grau.",
+   "total": 23,
+   "distintas": 21,
+   "com_figura": 0,
+   "niveis": {
+    "6": 3,
+    "7": 16,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-1D1875",
+     "MT9-9EEB53",
+     "P-MT9-22"
+    ]
+   ]
+  },
+  {
+   "codigo": "D32",
+   "texto": "Identificar a expressão algébrica que expressa uma regularidade observada em sequências de números ou figuras (padrões).",
+   "total": 10,
+   "distintas": 8,
+   "com_figura": 6,
+   "niveis": {
+    "8": 4,
+    "9": 4
+   },
+   "meta": 8,
+   "alvo": [
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-10692D",
+     "MT9-662BF8",
+     "P-MT9-26"
+    ]
+   ]
+  },
+  {
+   "codigo": "D33",
+   "texto": "Identificar uma equação ou inequação do 1º grau que expressa um problema.",
+   "total": 76,
+   "distintas": 67,
+   "com_figura": 0,
+   "niveis": {
+    "5": 63,
+    "6": 3,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-2CDD08",
+     "MT9-40C12C",
+     "P-MT9C1-18"
+    ],
+    [
+     "MT9-3E853F",
+     "MT9-999405",
+     "P-MT9C2-18"
+    ],
+    [
+     "MT9-45559A",
+     "MT9-890A1A",
+     "P-MT9-18"
+    ],
+    [
+     "MT9-9A466C",
+     "MT9-F6C1C7",
+     "P-MT9C3-18"
+    ],
+    [
+     "T-MT9-9A466C-1",
+     "T-MT9-F6C1C7-1"
+    ]
+   ]
+  },
+  {
+   "codigo": "D34",
+   "texto": "Identificar um sistema de equações do 1º grau que expressa um problema.",
+   "total": 11,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 8,
+    "6": 2
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "faltam_niveis": {
+    "4": 2
+   },
+   "faltam": 2,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D35",
+   "texto": "Identificar a relação entre as representações algébrica e geométrica de um sistema de equações do 1º grau.",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 4,
+   "niveis": {
+    "6": 3,
+    "7": 4,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D1",
+   "texto": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas.",
+   "total": 16,
+   "distintas": 8,
+   "com_figura": 6,
+   "niveis": {
+    "3": 4,
+    "4": 4
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-1B90C8",
+     "MT9-2F1FD3",
+     "P-MT9C1-13"
+    ],
+    [
+     "MT9-26D9D9",
+     "MT9-E421DF",
+     "P-MT9C2-13"
+    ],
+    [
+     "MT9-3D0EB2",
+     "MT9-C379B9",
+     "P-MT9-13"
+    ],
+    [
+     "MT9-5A26F4",
+     "MT9-B8F446",
+     "P-MT9C3-13"
+    ]
+   ]
+  },
+  {
+   "codigo": "D2",
+   "texto": "Identificar propriedades comuns e diferenças entre figuras bidimensionais e tridimensionais, relacionando-as com as suas planificações.",
+   "total": 17,
+   "distintas": 9,
+   "com_figura": 6,
+   "niveis": {
+    "3": 4,
+    "4": 3,
+    "5": 1,
+    "6": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-214E6A",
+     "MT9-225C65",
+     "P-MT9C3-11"
+    ],
+    [
+     "MT9-299664",
+     "MT9-A3BEF6",
+     "P-MT9-11"
+    ],
+    [
+     "MT9-5E6415",
+     "MT9-749B72",
+     "P-MT9C2-11"
+    ],
+    [
+     "MT9-85EC16",
+     "MT9-B4ED62",
+     "P-MT9C1-11"
+    ]
+   ]
+  },
+  {
+   "codigo": "D3",
+   "texto": "Identificar propriedades de triângulos pela comparação de medidas de lados e ângulos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "6": 4,
+    "7": 3,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D4",
+   "texto": "Identificar relação entre quadriláteros por meio de suas propriedades.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "6": 3,
+    "7": 3,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D5",
+   "texto": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro, da área em ampliação e/ou redução de figuras poligonais usando malhas quadriculadas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 5,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D6",
+   "texto": "Reconhecer ângulos como mudança de direção ou giros, identificando ângulos retos e não-retos.",
+   "total": 10,
+   "distintas": 8,
+   "com_figura": 3,
+   "niveis": {
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-887AC6",
+     "MT9-AC0C3C",
+     "P-MT9-10"
+    ]
+   ]
+  },
+  {
+   "codigo": "D7",
+   "texto": "Reconhecer que as imagens de uma figura construída por uma transformação homotética são semelhantes, identificando propriedades e/ou medidas que se modificam ou não se alteram.",
+   "total": 32,
+   "distintas": 24,
+   "com_figura": 4,
+   "niveis": {
+    "5": 3,
+    "6": 19,
+    "7": 2
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-2563FF",
+     "MT9-46FC21",
+     "P-MT9C3-21"
+    ],
+    [
+     "MT9-279683",
+     "MT9-6DB195",
+     "P-MT9-21"
+    ],
+    [
+     "MT9-3599D2",
+     "MT9-692662",
+     "P-MT9C2-21"
+    ],
+    [
+     "MT9-76B52C",
+     "MT9-9742F5",
+     "P-MT9C1-21"
+    ]
+   ]
+  },
+  {
+   "codigo": "D8",
+   "texto": "Resolver problema utilizando propriedades dos polígonos (soma de seus ângulos internos, número de diagonais, cálculo da medida de cada ângulo interno nos polígonos regulares).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "7": 3,
+    "8": 3,
+    "9": 2
+   },
+   "meta": 8,
+   "alvo": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    9,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D9",
+   "texto": "Interpretar informações apresentadas por meio de coordenadas cartesianas.",
+   "total": 10,
+   "distintas": 8,
+   "com_figura": 7,
+   "niveis": {
+    "4": 3,
+    "5": 3,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-15CFF0",
+     "MT9-5028EB",
+     "P-MT9-14"
+    ]
+   ]
+  },
+  {
+   "codigo": "D10",
+   "texto": "Utilizar relações métricas do triângulo retângulo para resolver problemas significativos.",
+   "total": 11,
+   "distintas": 9,
+   "com_figura": 4,
+   "niveis": {
+    "6": 4,
+    "7": 5
+   },
+   "meta": 8,
+   "alvo": [
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-590E4C",
+     "MT9-9968A7",
+     "P-MT9-20"
+    ]
+   ]
+  },
+  {
+   "codigo": "D11",
+   "texto": "Reconhecer círculo/circunferência, seus elementos e algumas de suas relações.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 3,
+   "niveis": {
+    "5": 2,
+    "6": 4,
+    "7": 2
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7
+   ],
+   "faltam_niveis": {
+    "5": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D12",
+   "texto": "Resolver problema envolvendo o cálculo de perímetro de figuras planas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 3,
+   "niveis": {
+    "4": 2,
+    "5": 3,
+    "6": 2,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D13",
+   "texto": "Resolver problema envolvendo o cálculo de área de figuras planas.",
+   "total": 16,
+   "distintas": 8,
+   "com_figura": 5,
+   "niveis": {
+    "7": 4,
+    "8": 4
+   },
+   "meta": 8,
+   "alvo": [
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-1B074B",
+     "MT9-4D3C73",
+     "P-MT9C1-23"
+    ],
+    [
+     "MT9-3EACDA",
+     "MT9-A151DC",
+     "P-MT9C2-23"
+    ],
+    [
+     "MT9-56A572",
+     "MT9-E4973F",
+     "P-MT9C3-23"
+    ],
+    [
+     "MT9-806D22",
+     "MT9-A11571",
+     "P-MT9-23"
+    ]
+   ]
+  },
+  {
+   "codigo": "D14",
+   "texto": "Resolver problema envolvendo noções de volume.",
+   "total": 11,
+   "distintas": 9,
+   "com_figura": 5,
+   "niveis": {
+    "5": 4,
+    "6": 2,
+    "7": 3
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "6": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-407F37",
+     "MT9-B2660A",
+     "P-MT9-17"
+    ]
+   ]
+  },
+  {
+   "codigo": "D15",
+   "texto": "Resolver problema utilizando relações entre diferentes unidades de medida.",
+   "total": 75,
+   "distintas": 66,
+   "com_figura": 0,
+   "niveis": {
+    "4": 60,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-51B939",
+     "MT9-C510DA",
+     "P-MT9C3-16"
+    ],
+    [
+     "MT9-5D5208",
+     "MT9-756A90",
+     "P-MT9C2-16"
+    ],
+    [
+     "MT9-762F9E",
+     "MT9-C202C2",
+     "P-MT9C1-16"
+    ],
+    [
+     "MT9-7AA6F4",
+     "MT9-DD1B77",
+     "P-MT9-16"
+    ],
+    [
+     "T-MT9-5D5208-4",
+     "T-P-MT9C2-16-4"
+    ]
+   ]
+  },
+  {
+   "codigo": "D36",
+   "texto": "Resolver problema envolvendo informações apresentadas em tabelas e/ou gráficos.",
+   "total": 103,
+   "distintas": 79,
+   "com_figura": 15,
+   "niveis": {
+    "1": 72,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-04C6BB",
+     "MT9-22C678",
+     "P-MT9-03"
+    ],
+    [
+     "MT9-127254",
+     "MT9-CEA3D1",
+     "P-MT9C1-04"
+    ],
+    [
+     "MT9-130A43",
+     "MT9-3F5391",
+     "P-MT9-04"
+    ],
+    [
+     "MT9-23736A",
+     "MT9-391AE3",
+     "P-MT9C3-04"
+    ],
+    [
+     "MT9-27B2DE",
+     "MT9-579C6B",
+     "P-MT9C1-05"
+    ],
+    [
+     "MT9-47EC93",
+     "MT9-A22CA2",
+     "P-MT9C3-05"
+    ],
+    [
+     "MT9-484AF2",
+     "MT9-FC2343",
+     "P-MT9C3-03"
+    ],
+    [
+     "MT9-6FFCD0",
+     "MT9-DB47C2",
+     "P-MT9C2-05"
+    ],
+    [
+     "MT9-970C5E",
+     "MT9-F41341",
+     "P-MT9C2-04"
+    ],
+    [
+     "MT9-AE48BF",
+     "MT9-EBA89E",
+     "P-MT9C2-03"
+    ],
+    [
+     "MT9-AF6A5F",
+     "MT9-BB516D",
+     "P-MT9-05"
+    ],
+    [
+     "MT9-E78CE6",
+     "MT9-EB9EF1",
+     "P-MT9C1-03"
+    ]
+   ]
+  },
+  {
+   "codigo": "D37",
+   "texto": "Associar informações apresentadas em listas e/ou tabelas simples aos gráficos que as representam e vice-versa.",
+   "total": 21,
+   "distintas": 13,
+   "com_figura": 13,
+   "niveis": {
+    "2": 10,
+    "3": 3
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "faltam_niveis": {
+    "3": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT9-05EABB",
+     "MT9-8B4B00",
+     "P-MT9C3-09"
+    ],
+    [
+     "MT9-5D9300",
+     "MT9-D09DCC",
+     "P-MT9-09"
+    ],
+    [
+     "MT9-845744",
+     "MT9-A2F472",
+     "P-MT9C1-09"
+    ],
+    [
+     "MT9-9BC518",
+     "MT9-DBA0A8",
+     "P-MT9C2-09"
+    ]
+   ]
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 10
+}

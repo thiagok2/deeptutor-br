@@ -1,0 +1,56 @@
+{
+ "it_029654": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "180−90−68 = 22°."
+ },
+ "it_029667": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Raio da mesa 100 cm − raio do prato 15 cm = 85 cm."
+ },
+ "it_023548": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "9 − 9 = 0."
+ },
+ "it_036299": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(2200+800+270)/5 = 3270/5 = 654."
+ },
+ "it_025570": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1,24 − 1,5 = −0,26."
+ },
+ "it_043535": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7,80 − 3,88 = 3,92."
+ },
+ "it_042450": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "240 m² / 16 = 15 kg."
+ },
+ "it_037263": {
+  "resposta": "C",
+  "ambiguo": true,
+  "outras_corretas": [],
+  "obs": "2√50+6√12 = 10√2+12√3 ≈ 14,1+20,76 = 34,86 m (com √2≈1,41, √3≈1,73). O texto pede o DOBRO (≈69,7 m), que não está nas alternativas; C só vale ignorando a duplicação."
+ },
+ "it_023008": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x = conta de Pedro = 3y; x + y = 28."
+ }
+}

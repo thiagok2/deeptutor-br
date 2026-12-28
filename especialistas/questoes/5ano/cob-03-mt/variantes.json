@@ -1,0 +1,515 @@
+[
+  {
+    "chave": "q061",
+    "id": "N5-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Um caminhão levou 3 toneladas de cana-de-açúcar até a usina.",
+    "enunciado": "Quantos quilogramas de cana o caminhão levou?",
+    "alternativas": [
+      "300 kg",
+      "3 000 kg",
+      "30 000 kg",
+      "30 kg"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D7 (nível 7). 1 tonelada = 1 000 kg; 3 × 1 000 = 3 000 kg (B). A multiplica por 100. C multiplica por 10 000. D multiplica por 10."
+  },
+  {
+    "chave": "q062",
+    "id": "N5-MT-062",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "Uma receita de bolo leva 1 quilograma e meio de farinha. Dona Rosa já colocou 600 gramas.",
+    "enunciado": "Quantos gramas de farinha ainda faltam colocar?",
+    "alternativas": [
+      "2 100 g",
+      "400 g",
+      "900 g",
+      "0,9 g"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D7 (nível 8). 1 kg e meio = 1 500 g; 1 500 − 600 = 900 g (C). B considera só 1 kg (1 000 − 600). A soma 1 500 + 600. D escreve a resposta em quilogramas (0,9) com a unidade grama."
+  },
+  {
+    "chave": "q063",
+    "id": "N5-MT-063",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 9,
+    "bloom": "APLICAR",
+    "texto_base": "A professora tem uma fita de 2 metros e vai cortá-la em pedaços de 25 centímetros cada.",
+    "enunciado": "Quantos pedaços ela vai conseguir?",
+    "alternativas": [
+      "80",
+      "8",
+      "4",
+      "50"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D7 (nível 9). 2 m = 200 cm; 200 ÷ 25 = 8 (B). A usa 1 m = 1 000 cm. C divide só um metro (100 ÷ 25). D multiplica 2 × 25."
+  },
+  {
+    "chave": "q064",
+    "id": "N5-MT-064",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 9,
+    "bloom": "APLICAR",
+    "texto_base": "No salto em distância, Ana pulou 2,35 m e Bia pulou 198 cm.",
+    "enunciado": "Quantos centímetros Ana pulou a mais que Bia?",
+    "alternativas": [
+      "433 cm",
+      "37 cm",
+      "163 cm",
+      "137 cm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D7 (nível 9). 2,35 m = 235 cm; 235 − 198 = 37 cm (B). A soma as medidas. C tira sempre o algarismo menor do maior em cada ordem. D esquece de tirar o 1 emprestado das centenas."
+  },
+  {
+    "chave": "q065",
+    "id": "N5-MT-065",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 9,
+    "bloom": "APLICAR",
+    "texto_base": "Um rolo de barbante tem 3 metros. Na aula de Artes, a professora usou 1 metro e 40 centímetros.",
+    "enunciado": "Quantos centímetros de barbante sobraram no rolo?",
+    "alternativas": [
+      "160 cm",
+      "260 cm",
+      "440 cm",
+      "16 cm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D7 (nível 9). 3 m = 300 cm; 1 m e 40 cm = 140 cm; 300 − 140 = 160 cm (A). B tira só os 40 cm. C soma 300 + 140. D dá a resposta em decímetros (16 dm) com a unidade centímetro."
+  },
+  {
+    "chave": "q066",
+    "id": "N5-MT-066",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A aula de Artes começou às 9h10 e terminou às 9h55 do mesmo dia.",
+    "enunciado": "Quanto tempo durou a aula?",
+    "alternativas": [
+      "45 minutos",
+      "55 minutos",
+      "65 minutos",
+      "1 hora"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 4). Mesma hora: 55 − 10 = 45 minutos (A). B usa só os minutos do fim. C soma os minutos (10 + 55). D arredonda para 1 hora."
+  },
+  {
+    "chave": "q067",
+    "id": "N5-MT-067",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "O ônibus da excursão saiu da escola às 7h20. A viagem durou 95 minutos.",
+    "enunciado": "A que horas o ônibus chegou?",
+    "alternativas": [
+      "8h55",
+      "8h15",
+      "8h20",
+      "16h25"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 5). 95 minutos = 1 hora e 35 minutos; 7h20 + 1h35 = 8h55 (A). B trata 100 minutos como 1 hora (7h115 = 8h15). C soma só 1 hora. D lê 95 como 9 horas e 5 minutos."
+  },
+  {
+    "chave": "q068",
+    "id": "N5-MT-068",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "A campanha do agasalho começou no início de outubro e terminou no fim de fevereiro do ano seguinte.",
+    "enunciado": "Quantos meses durou a campanha?",
+    "alternativas": [
+      "12 meses",
+      "8 meses",
+      "4 meses",
+      "5 meses"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D9 (nível 6). Outubro, novembro, dezembro, janeiro e fevereiro: 5 meses (D). B faz 10 − 2 com os números dos meses. C conta a distância entre os meses sem incluir o primeiro. A pensa que dura um ano."
+  },
+  {
+    "chave": "q069",
+    "id": "N5-MT-069",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Na noite de Ano Novo, Seu Zé saiu de casa às 22h40 e voltou às 1h15 da madrugada.",
+    "enunciado": "Quanto tempo Seu Zé ficou fora de casa?",
+    "alternativas": [
+      "21 horas e 25 minutos",
+      "2 horas e 35 minutos",
+      "1 hora e 20 minutos",
+      "2 horas e 55 minutos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D9 (nível 7). Das 22h40 à meia-noite: 1h20; da meia-noite à 1h15: 1h15; total 2h35 (B). A faz 22h40 − 1h15. C conta só até a meia-noite. D conta 2 horas das 22h à meia-noite e soma os minutos 40 + 15."
+  },
+  {
+    "chave": "q070",
+    "id": "N5-MT-070",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "O médico receitou um remédio para Lucas: uma dose a cada 8 horas, durante 2 dias.",
+    "enunciado": "Quantas doses Lucas vai tomar ao todo?",
+    "alternativas": [
+      "4",
+      "16",
+      "3",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D8 (nível 8). Um dia tem 24 horas: 24 ÷ 8 = 3 doses por dia; 2 × 3 = 6 (D). B multiplica 2 × 8. C conta só um dia. A divide 8 ÷ 2."
+  },
+  {
+    "chave": "q071",
+    "id": "N5-MT-071",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "A viagem de barco até a ilha durou 2 dias e 6 horas.",
+    "enunciado": "Quantas horas durou a viagem?",
+    "alternativas": [
+      "8 horas",
+      "26 horas",
+      "30 horas",
+      "54 horas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D8 (nível 8). 2 dias = 48 horas; 48 + 6 = 54 horas (D). B junta os algarismos 2 e 6. C conta só um dia (24 + 6). A soma 2 + 6."
+  },
+  {
+    "chave": "q072",
+    "id": "N5-MT-072",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Pedro quer trocar R$ 3,00 por moedas de 50 centavos.",
+    "enunciado": "Quantas moedas de 50 centavos ele vai receber?",
+    "alternativas": [
+      "1,5",
+      "3",
+      "150",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D10 (nível 3). Duas moedas de 50 centavos formam R$ 1,00; para R$ 3,00 são 3 × 2 = 6 moedas (D). B pensa uma moeda por real. C multiplica 3 × 50. A divide 3 por 2."
+  },
+  {
+    "chave": "q073",
+    "id": "N5-MT-073",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na carteira de Bruna há 1 cédula de R$ 5,00 e 3 moedas de R$ 1,00.",
+    "enunciado": "Quanto dinheiro Bruna tem?",
+    "alternativas": [
+      "R$ 8,00",
+      "R$ 4,00",
+      "R$ 5,30",
+      "R$ 53,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 2). 5 + 1 + 1 + 1 = R$ 8,00 (A). B conta a quantidade de cédulas e moedas. C escreve as moedas como centavos. D junta os algarismos 5 e 3."
+  },
+  {
+    "chave": "q074",
+    "id": "N5-MT-074",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Lucas pagou a conta de luz com 2 cédulas de R$ 10,00 e 1 cédula de R$ 5,00, sem receber troco.",
+    "enunciado": "Qual era o valor da conta?",
+    "alternativas": [
+      "R$ 25,00",
+      "R$ 3,00",
+      "R$ 15,00",
+      "R$ 205,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 2). 10 + 10 + 5 = R$ 25,00 (A). B conta as cédulas. C conta só uma cédula de R$ 10,00. D junta os algarismos 20 e 5."
+  },
+  {
+    "chave": "q075",
+    "id": "N5-MT-075",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "No cofrinho de Malu há 1 cédula de R$ 2,00, 2 moedas de 50 centavos e 1 moeda de 25 centavos.",
+    "enunciado": "Quanto dinheiro há no cofrinho?",
+    "alternativas": [
+      "R$ 77,00",
+      "R$ 2,125",
+      "R$ 2,75",
+      "R$ 3,25"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D23 (nível 4). 2 moedas de 50 centavos = R$ 1,00; 2,00 + 1,00 + 0,25 = R$ 3,25 (D). B escreve os 125 centavos depois da vírgula. C conta só uma moeda de 50 centavos. A soma 2 + 50 + 25 como reais."
+  },
+  {
+    "chave": "q076",
+    "id": "N5-MT-076",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Ana tinha uma cédula de R$ 20,00 e comprou um caderno que custa R$ 12,75.",
+    "enunciado": "Quanto Ana recebeu de troco?",
+    "alternativas": [
+      "R$ 7,25",
+      "R$ 8,75",
+      "R$ 32,75",
+      "R$ 8,25"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 5). 20,00 − 12,75 = 7,25 (A). B subtrai os reais e copia os centavos. C soma os valores. D faz 100 − 75 nos centavos, mas não tira o 1 real que foi trocado."
+  },
+  {
+    "chave": "q077",
+    "id": "N5-MT-077",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D26",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na turma do 5º ano, metade dos estudantes veio com a camiseta azul do projeto.",
+    "enunciado": "Que porcentagem da turma veio com a camiseta azul?",
+    "alternativas": [
+      "25%",
+      "2%",
+      "100%",
+      "50%"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D26 (nível 4). Metade do total é 50% (D). B usa o 2 de 1/2. C confunde metade com o todo. A confunde metade com a quarta parte."
+  },
+  {
+    "chave": "q078",
+    "id": "N5-MT-078",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D26",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "O time de futsal da escola jogou 12 partidas no campeonato e venceu 100% delas.",
+    "enunciado": "Quantas partidas o time venceu?",
+    "alternativas": [
+      "100",
+      "12",
+      "6",
+      "1"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D26 (nível 5). 100% é o total: 12 partidas (B). A usa o número 100. C calcula 50%. D pensa em uma partida só."
+  },
+  {
+    "chave": "q079",
+    "id": "N5-MT-079",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D26",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Júlia tinha 18 balas e deu 50% delas para a prima.",
+    "enunciado": "Quantas balas Júlia deu para a prima?",
+    "alternativas": [
+      "50",
+      "36",
+      "9",
+      "68"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D26 (nível 6). 50% é a metade: 18 ÷ 2 = 9 (C). B dobra a quantidade. A usa o número 50. D soma 18 + 50."
+  },
+  {
+    "chave": "q080",
+    "id": "N5-MT-080",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D26",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "A escola tem 36 professores. Desses, 25% ensinam Matemática.",
+    "enunciado": "Quantos professores ensinam Matemática?",
+    "alternativas": [
+      "9",
+      "25",
+      "18",
+      "11"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D26 (nível 7). 25% é a quarta parte: 36 ÷ 4 = 9 (A). B usa o número 25. C calcula 50%. D faz 36 − 25."
+  },
+  {
+    "chave": "q081",
+    "id": "N5-MT-081",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D26",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Um livro tem 120 páginas. Lia já leu 25% do livro.",
+    "enunciado": "Quantas páginas ainda faltam para Lia terminar o livro?",
+    "alternativas": [
+      "60",
+      "30",
+      "95",
+      "90"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D26 (nível 7). 25% de 120 = 30 páginas lidas; 120 − 30 = 90 (D). B dá as páginas lidas. C faz 120 − 25. A calcula 50%."
+  },
+  {
+    "chave": "q082",
+    "id": "N5-MT-082",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D26",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Um sítio colheu 200 cocos. Vendeu 25% na feira e mandou 50% para a merenda da escola. O resto ficou no sítio.",
+    "enunciado": "Quantos cocos ficaram no sítio?",
+    "alternativas": [
+      "150",
+      "75",
+      "50",
+      "125"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D26 (nível 8). 25% de 200 = 50; 50% de 200 = 100; 200 − 150 = 50 (C). B soma as porcentagens como se fossem cocos. A dá os cocos que saíram. D faz 200 − 75."
+  },
+  {
+    "chave": "q083",
+    "id": "N5-MT-083",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D27",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Gols marcados no torneio da escola:\n\nTime | Manhã | Tarde\nLeões | 12 | 9\nTubarões | 8 | 15\nGaviões | 14 | 11\nOnças | 10 | 13",
+    "enunciado": "Qual time marcou mais gols no turno da tarde?",
+    "alternativas": [
+      "Tubarões",
+      "Gaviões",
+      "Onças",
+      "Leões"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D27 (nível 3). Na coluna Tarde, o maior valor é 15, dos Tubarões (A). B olha a coluna Manhã (14). C escolhe o segundo maior da tarde (13). D escolhe o primeiro time da tabela."
+  },
+  {
+    "chave": "q084",
+    "id": "N5-MT-084",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D27",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Sucos vendidos na cantina da escola:\n\nDia | Manhã | Tarde\nSegunda | 25 | 18\nTerça | 30 | 22\nQuarta | 17 | 26\nQuinta | 21 | 19",
+    "enunciado": "Em que dia a cantina vendeu menos sucos no turno da tarde?",
+    "alternativas": [
+      "Terça",
+      "Quarta",
+      "Quinta",
+      "Segunda"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D27 (nível 3). Na coluna Tarde, o menor valor é 18, na segunda (D). B olha a coluna Manhã (17). C escolhe o segundo menor da tarde (19). A escolhe o dia de maior venda pela manhã."
+  },
+  {
+    "chave": "q085",
+    "id": "N5-MT-085",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D27",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Vacinas aplicadas no posto de saúde do bairro:\n\nMês | Crianças | Adultos\nJaneiro | 145 | 310\nFevereiro | 162 | 298\nMarço | 178 | 325\nAbril | 153 | 340",
+    "enunciado": "Quantas vacinas o posto aplicou em crianças no mês de março?",
+    "alternativas": [
+      "178",
+      "325",
+      "162",
+      "503"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D27 (nível 4). Linha Março, coluna Crianças: 178 (A). B lê a coluna Adultos. C lê a linha de fevereiro. D soma a linha de março."
+  },
+  {
+    "chave": "q086",
+    "id": "N5-MT-086",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D27",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Turistas que visitaram o museu da cidade:\n\nMês | Turistas\nJaneiro | 4 850\nAbril | 2 310\nJunho | 1 975\nDezembro | 4 120",
+    "enunciado": "Quantos turistas a mais visitaram o museu em janeiro do que em junho?",
+    "alternativas": [
+      "6 825",
+      "2 875",
+      "3 125",
+      "730"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D27 (nível 5). 4 850 − 1 975 = 2 875 (B). A soma os valores. C tira sempre o algarismo menor do maior em cada ordem. D compara janeiro com dezembro."
+  },
+  {
+    "chave": "q087",
+    "id": "N5-MT-087",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D27",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Inscritos nas oficinas da tarde:\n\nOficina | Inscritos\nFutsal | 28\nDança | 19\nXadrez | 12\nCapoeira | 24\nCoral | 20",
+    "enunciado": "Quantas oficinas têm mais de 20 inscritos?",
+    "alternativas": [
+      "5",
+      "3",
+      "28",
+      "2"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D27 (nível 6). Mais de 20: Futsal (28) e Capoeira (24), 2 oficinas (D). B conta também o Coral, que tem exatamente 20. C dá o maior número de inscritos. A conta todas as oficinas."
+  }
+]

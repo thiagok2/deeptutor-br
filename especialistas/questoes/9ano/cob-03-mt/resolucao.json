@@ -1,0 +1,152 @@
+{
+ "q047": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "18×25=450; 450−382=68"
+ },
+ "q048": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×4=12"
+ },
+ "q049": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2^5=32"
+ },
+ "q050": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x+27−15=60 → x=48"
+ },
+ "q051": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: 1 de 4 partes pintada = 1/4"
+ },
+ "q052": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: 2 de 5 pedaços pintados = 2/5"
+ },
+ "q053": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "13/30"
+ },
+ "q054": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "denominador = partes iguais da xícara"
+ },
+ "q055": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3÷4=3/4"
+ },
+ "q056": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/(2+3)=3/5"
+ },
+ "q057": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura 3×4=12 lajotas, 3 roxas: 3/12=1/4"
+ },
+ "q058": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2,50+1,75=4,25"
+ },
+ "q059": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1,2×3=3,6"
+ },
+ "q060": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2/4+1/4=3/4"
+ },
+ "q061": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6÷2=3"
+ },
+ "q062": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10/15+9/15=19/15"
+ },
+ "q063": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/4×2=6/4=3/2"
+ },
+ "q064": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,25+1,2−0,09=1,36"
+ },
+ "q065": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x+y=32; x=y+6"
+ },
+ "q066": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3c+2p=31; c=p+7 (c=9, p=2)"
+ },
+ "q067": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x+y=25; 4x+2y=80 (x=15, y=10)"
+ },
+ "q068": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x+y=40; x−y=8 (24 e 16)"
+ },
+ "q069": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "a+c=50; 20a+12c=760 (a=20, c=30)"
+ },
+ "q070": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(p+5)+(a+5)=40 → p+a+10=40; p=2a (a=10, p=20)"
+ },
+ "q071": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "a+e=20; 3a−e=36 (a=14, e=6)"
+ }
+}

@@ -1,0 +1,1083 @@
+{
+ "descritores": [
+  {
+   "codigo": "D1",
+   "texto": "Localizar informações explícitas em um texto.",
+   "total": 18,
+   "distintas": 16,
+   "com_figura": 0,
+   "niveis": {
+    "2": 16
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "faltam": 6,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-131638",
+     "LP9-2AADCD",
+     "P-LP9-06"
+    ]
+   ]
+  },
+  {
+   "codigo": "D3",
+   "texto": "Inferir o sentido de uma palavra ou expressão.",
+   "total": 65,
+   "distintas": 55,
+   "com_figura": 0,
+   "niveis": {
+    "3": 44,
+    "8": 11
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "1": 1,
+    "2": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "faltam": 6,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-014431",
+     "LP9-8D82B0",
+     "P-LP9-25"
+    ],
+    [
+     "LP9-1386FF",
+     "LP9-B6B6A3",
+     "P-LP9-12"
+    ],
+    [
+     "LP9-35AE58",
+     "LP9-5BB90E",
+     "P-LP9C1-12"
+    ],
+    [
+     "LP9-6F9E83",
+     "LP9-97C049",
+     "P-LP9C2-12"
+    ],
+    [
+     "LP9-99EAE4",
+     "LP9-C1EA0A",
+     "P-LP9C3-12"
+    ]
+   ]
+  },
+  {
+   "codigo": "D4",
+   "texto": "Inferir uma informação implícita em um texto.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "5": 11
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5
+   ],
+   "faltam_niveis": {
+    "4": 4
+   },
+   "faltam": 4,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-90E5B6",
+     "LP9-A455C0",
+     "P-LP9-18"
+    ]
+   ]
+  },
+  {
+   "codigo": "D6",
+   "texto": "Identificar o tema de um texto.",
+   "total": 53,
+   "distintas": 45,
+   "com_figura": 0,
+   "niveis": {
+    "2": 45
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-175EE6",
+     "LP9-A87E97",
+     "P-LP9-07"
+    ],
+    [
+     "LP9-3D12A4",
+     "LP9-EA6383",
+     "P-LP9C3-07"
+    ],
+    [
+     "LP9-A69D68",
+     "LP9-C8287C",
+     "P-LP9C1-07"
+    ],
+    [
+     "LP9-BC32CF",
+     "LP9-BF6CF1",
+     "P-LP9C2-07"
+    ]
+   ]
+  },
+  {
+   "codigo": "D14",
+   "texto": "Distinguir um fato da opinião relativa a esse fato.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "6": 11
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "7": 1,
+    "8": 1
+   },
+   "faltam": 7,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-8872B8",
+     "LP9-903ED2",
+     "P-LP9-21"
+    ]
+   ]
+  },
+  {
+   "codigo": "D2",
+   "texto": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade dele.",
+   "total": 114,
+   "distintas": 98,
+   "com_figura": 0,
+   "niveis": {
+    "1": 98
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    4
+   ],
+   "faltam_niveis": {
+    "2": 3,
+    "3": 1,
+    "4": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-13C514",
+     "LP9-C7F932",
+     "P-LP9C1-02"
+    ],
+    [
+     "LP9-167B5E",
+     "LP9-16C692",
+     "P-LP9-03"
+    ],
+    [
+     "LP9-1B3E62",
+     "LP9-8CE5E4",
+     "P-LP9C2-02"
+    ],
+    [
+     "LP9-1CABC6",
+     "LP9-7696BA",
+     "P-LP9C2-03"
+    ],
+    [
+     "LP9-2258BB",
+     "LP9-7F8663",
+     "P-LP9C3-03"
+    ],
+    [
+     "LP9-3A3DB4",
+     "LP9-63517B",
+     "P-LP9C3-02"
+    ],
+    [
+     "LP9-5AA145",
+     "LP9-9B48AA",
+     "P-LP9C1-03"
+    ],
+    [
+     "LP9-664704",
+     "LP9-DC4845",
+     "P-LP9-02"
+    ]
+   ]
+  },
+  {
+   "codigo": "D7",
+   "texto": "Identificar a tese de um texto.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "4": 11
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5
+   ],
+   "faltam_niveis": {
+    "3": 3,
+    "5": 2
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-5AF9B6",
+     "LP9-7C8FFA",
+     "P-LP9-15"
+    ]
+   ]
+  },
+  {
+   "codigo": "D8",
+   "texto": "Estabelecer relação entre a tese e os argumentos oferecidos para sustentá-la.",
+   "total": 52,
+   "distintas": 44,
+   "com_figura": 0,
+   "niveis": {
+    "2": 44
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-1BE838",
+     "LP9-DFB6F8",
+     "P-LP9C2-09"
+    ],
+    [
+     "LP9-3B44DF",
+     "LP9-92E630",
+     "P-LP9C1-09"
+    ],
+    [
+     "LP9-CDD2F6",
+     "LP9-DCA7A8",
+     "P-LP9-09"
+    ],
+    [
+     "LP9-D052B3",
+     "LP9-DF1860",
+     "P-LP9C3-09"
+    ]
+   ]
+  },
+  {
+   "codigo": "D9",
+   "texto": "Diferenciar as partes principais das secundárias em um texto.",
+   "total": 104,
+   "distintas": 88,
+   "com_figura": 0,
+   "niveis": {
+    "5": 44,
+    "8": 44
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "3": 1,
+    "4": 2,
+    "6": 1,
+    "7": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-087C0E",
+     "LP9-191E38",
+     "P-LP9-26"
+    ],
+    [
+     "LP9-158F79",
+     "LP9-6C8D39",
+     "P-LP9C1-26"
+    ],
+    [
+     "LP9-22B8E5",
+     "LP9-50D911",
+     "P-LP9C3-19"
+    ],
+    [
+     "LP9-288E8B",
+     "LP9-8D2458",
+     "P-LP9C1-19"
+    ],
+    [
+     "LP9-2F1958",
+     "LP9-3CF870",
+     "P-LP9C3-26"
+    ],
+    [
+     "LP9-438BA6",
+     "LP9-8CAC4E",
+     "P-LP9C2-19"
+    ],
+    [
+     "LP9-43C764",
+     "LP9-912350",
+     "P-LP9-19"
+    ],
+    [
+     "LP9-5787DE",
+     "LP9-AFE49D",
+     "P-LP9C2-26"
+    ]
+   ]
+  },
+  {
+   "codigo": "D10",
+   "texto": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa.",
+   "total": 52,
+   "distintas": 44,
+   "com_figura": 0,
+   "niveis": {
+    "6": 44
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "7": 1,
+    "8": 1
+   },
+   "faltam": 6,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-1B6829",
+     "LP9-255FFC",
+     "P-LP9C2-22"
+    ],
+    [
+     "LP9-24C6F3",
+     "LP9-E782F6",
+     "P-LP9C1-22"
+    ],
+    [
+     "LP9-74CF06",
+     "LP9-EB575E",
+     "P-LP9-22"
+    ],
+    [
+     "LP9-A560CD",
+     "LP9-F61762",
+     "P-LP9C3-22"
+    ]
+   ]
+  },
+  {
+   "codigo": "D11",
+   "texto": "Estabelecer relação causa/consequência entre partes e elementos do texto.",
+   "total": 49,
+   "distintas": 41,
+   "com_figura": 0,
+   "niveis": {
+    "2": 41
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-1D77A5",
+     "LP9-BBAF25",
+     "P-LP9C1-08"
+    ],
+    [
+     "LP9-256C6A",
+     "LP9-9A1165",
+     "P-LP9C3-08"
+    ],
+    [
+     "LP9-4821AF",
+     "LP9-C6530E",
+     "P-LP9C2-08"
+    ],
+    [
+     "LP9-58532F",
+     "LP9-9D87E2",
+     "P-LP9-08"
+    ]
+   ]
+  },
+  {
+   "codigo": "D15",
+   "texto": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc.",
+   "total": 98,
+   "distintas": 82,
+   "com_figura": 0,
+   "niveis": {
+    "3": 42,
+    "6": 40
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "2": 2,
+    "4": 1,
+    "5": 1,
+    "7": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-1D970A",
+     "LP9-7B5C2D",
+     "P-LP9C3-13"
+    ],
+    [
+     "LP9-3EFE8D",
+     "LP9-CF7CB5",
+     "P-LP9C1-23"
+    ],
+    [
+     "LP9-52CCAF",
+     "LP9-627DC2",
+     "P-LP9-23"
+    ],
+    [
+     "LP9-5AEC77",
+     "LP9-F3858B",
+     "P-LP9C3-23"
+    ],
+    [
+     "LP9-88CC3C",
+     "LP9-9CCF2E",
+     "P-LP9-13"
+    ],
+    [
+     "LP9-AF6794",
+     "LP9-C5C9A5",
+     "P-LP9C1-13"
+    ],
+    [
+     "LP9-B42E91",
+     "LP9-F322FE",
+     "P-LP9C2-13"
+    ],
+    [
+     "LP9-E7DC2E",
+     "LP9-F29BFE",
+     "P-LP9C2-23"
+    ]
+   ]
+  },
+  {
+   "codigo": "D5",
+   "texto": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, fotos etc.).",
+   "total": 18,
+   "distintas": 10,
+   "com_figura": 10,
+   "niveis": {
+    "4": 10
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "2": 1,
+    "3": 2,
+    "5": 2,
+    "6": 1
+   },
+   "faltam": 6,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-131176",
+     "LP9-C1E216",
+     "P-LP9C1-16"
+    ],
+    [
+     "LP9-1630F2",
+     "LP9-3E4AB4",
+     "P-LP9C3-16"
+    ],
+    [
+     "LP9-2FD17F",
+     "LP9-336094",
+     "P-LP9-16"
+    ],
+    [
+     "LP9-C3A6B1",
+     "LP9-C42F49",
+     "P-LP9C2-16"
+    ]
+   ]
+  },
+  {
+   "codigo": "D12",
+   "texto": "Identificar a finalidade de textos de diferentes gêneros.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "3": 11
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-5C860A",
+     "LP9-FDD27D",
+     "P-LP9-11"
+    ]
+   ]
+  },
+  {
+   "codigo": "D20",
+   "texto": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que abordam o mesmo tema, em função das condições em que ele foi produzido e daquelas em que será recebido.",
+   "total": 50,
+   "distintas": 42,
+   "com_figura": 0,
+   "niveis": {
+    "3": 42
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "4": 3,
+    "5": 1,
+    "6": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-0B3D73",
+     "LP9-252D10",
+     "P-LP9-14"
+    ],
+    [
+     "LP9-1D625F",
+     "LP9-7865A9",
+     "P-LP9C3-14"
+    ],
+    [
+     "LP9-374B0F",
+     "LP9-55C2A7",
+     "P-LP9C2-14"
+    ],
+    [
+     "LP9-55D9E0",
+     "LP9-7F09DD",
+     "P-LP9C1-14"
+    ]
+   ]
+  },
+  {
+   "codigo": "D21",
+   "texto": "Reconhecer posições distintas entre duas ou mais opiniões relativas ao mesmo fato ou ao mesmo tema.",
+   "total": 52,
+   "distintas": 44,
+   "com_figura": 0,
+   "niveis": {
+    "4": 44
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-052D14",
+     "LP9-0BEF28",
+     "P-LP9-17"
+    ],
+    [
+     "LP9-1827A2",
+     "LP9-BCF9E2",
+     "P-LP9C1-17"
+    ],
+    [
+     "LP9-392991",
+     "LP9-60B7F3",
+     "P-LP9C3-17"
+    ],
+    [
+     "LP9-6E872D",
+     "LP9-718EF0",
+     "P-LP9C2-17"
+    ]
+   ]
+  },
+  {
+   "codigo": "D13",
+   "texto": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto.",
+   "total": 18,
+   "distintas": 16,
+   "com_figura": 0,
+   "niveis": {
+    "1": 16
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "faltam": 6,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-289345",
+     "LP9-FDAAB5",
+     "P-LP9-01"
+    ]
+   ]
+  },
+  {
+   "codigo": "D16",
+   "texto": "Identificar efeitos de ironia ou humor em textos variados.",
+   "total": 11,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "7": 9
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7
+   ],
+   "faltam_niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 3
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-5146C4",
+     "LP9-6AA607",
+     "P-LP9-24"
+    ]
+   ]
+  },
+  {
+   "codigo": "D17",
+   "texto": "Reconhecer o efeito de sentido decorrente do uso da pontuação e de outras notações.",
+   "total": 51,
+   "distintas": 43,
+   "com_figura": 0,
+   "niveis": {
+    "5": 43
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6
+   ],
+   "faltam_niveis": {
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "6": 2
+   },
+   "faltam": 6,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-19FEB1",
+     "LP9-6894F4",
+     "P-LP9C1-20"
+    ],
+    [
+     "LP9-1CE325",
+     "LP9-4371B9",
+     "P-LP9-20"
+    ],
+    [
+     "LP9-3B1F2B",
+     "LP9-D293E2",
+     "P-LP9C3-20"
+    ],
+    [
+     "LP9-60F8D8",
+     "LP9-737250",
+     "P-LP9C2-20"
+    ]
+   ]
+  },
+  {
+   "codigo": "D18",
+   "texto": "Reconhecer o efeito de sentido decorrente da escolha de uma determinada palavra ou expressão.",
+   "total": 114,
+   "distintas": 98,
+   "com_figura": 0,
+   "niveis": {
+    "1": 98
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "faltam": 6,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-0AAABF",
+     "LP9-C34477",
+     "P-LP9C2-04"
+    ],
+    [
+     "LP9-0EFC29",
+     "LP9-B601FA",
+     "P-LP9C1-04"
+    ],
+    [
+     "LP9-135FA2",
+     "LP9-656761",
+     "P-LP9C3-05"
+    ],
+    [
+     "LP9-2AA323",
+     "LP9-99B2C0",
+     "P-LP9C1-05"
+    ],
+    [
+     "LP9-57AE58",
+     "LP9-A00A95",
+     "P-LP9-04"
+    ],
+    [
+     "LP9-59BD2A",
+     "LP9-77900B",
+     "P-LP9C3-04"
+    ],
+    [
+     "LP9-8A1416",
+     "LP9-E85D4D",
+     "P-LP9C2-05"
+    ],
+    [
+     "LP9-9BC46D",
+     "LP9-DF18FB",
+     "P-LP9-05"
+    ]
+   ]
+  },
+  {
+   "codigo": "D19",
+   "texto": "Reconhecer o efeito de sentido decorrente da exploração de recursos ortográficos e/ou morfossintáticos.",
+   "total": 52,
+   "distintas": 44,
+   "com_figura": 0,
+   "niveis": {
+    "2": 44
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "faltam": 5,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP9-08BA88",
+     "LP9-C08549",
+     "P-LP9C2-10"
+    ],
+    [
+     "LP9-267CA3",
+     "LP9-AE72B1",
+     "P-LP9C1-10"
+    ],
+    [
+     "LP9-3178A6",
+     "LP9-3E874C",
+     "P-LP9C3-10"
+    ],
+    [
+     "LP9-33064A",
+     "LP9-CB0CB3",
+     "P-LP9-10"
+    ]
+   ]
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 113
+}

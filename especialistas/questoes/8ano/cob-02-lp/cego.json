@@ -1,0 +1,332 @@
+[
+ {
+  "chave": "q331",
+  "texto_base": "Anúncio de uma loja de colchões, com o desenho de uma menina dormindo ao lado de sete anõezinhos: \"Durma como uma princesa de conto de fadas.\"",
+  "enunciado": "A que o anúncio faz alusão?",
+  "alternativas": [
+   "A uma regra de trânsito",
+   "A uma notícia de jornal",
+   "A uma receita de bolo",
+   "A um conto de fadas conhecido"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Ditado popular: \"Quem espera sempre alcança.\"\nVersão numa charge sobre a fila do posto de saúde: \"Quem espera sempre... continua esperando.\"",
+  "enunciado": "Que efeito a mudança no ditado produz?",
+  "alternativas": [
+   "Um conselho para chegar mais cedo",
+   "Um elogio à paciência dos pacientes",
+   "Uma explicação sobre o significado do ditado",
+   "Uma crítica bem-humorada à demora no atendimento"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Texto 1 (Carlos Drummond de Andrade): \"No meio do caminho tinha uma pedra / tinha uma pedra no meio do caminho.\"\nTexto 2 (post de um aluno): \"No meio do caminho tinha um buraco / tinha um buraco no meio do caminho / e a prefeitura não viu.\"",
+  "enunciado": "Como o texto 2 dialoga com o texto 1?",
+  "alternativas": [
+   "Imita a forma do poema para fazer uma crítica sobre a cidade.",
+   "Copia o poema sem mudar o sentido.",
+   "Explica o que o poema de Drummond quer dizer.",
+   "Contradiz o poema, dizendo que não havia pedra."
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "Frase: \"Estou morrendo de fome!\"",
+  "enunciado": "Que figura de linguagem aparece na frase?",
+  "alternativas": [
+   "Eufemismo",
+   "Hipérbole",
+   "Antítese",
+   "Metáfora"
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "Verso de uma canção: \"Meu coração é um balão que sobe quando você chega.\"",
+  "enunciado": "Que sentido a metáfora do balão cria?",
+  "alternativas": [
+   "Que a pessoa tem medo de altura",
+   "Que o coração da pessoa está doente",
+   "Que a pessoa vai viajar de balão",
+   "A alegria que a chegada da pessoa traz"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "Manchete de um site de humor: \"Prefeitura conclui obra em tempo recorde: só 12 anos.\"",
+  "enunciado": "Que figura de linguagem sustenta o humor da manchete?",
+  "alternativas": [
+   "Hipérbole: exagera o número de obras",
+   "Eufemismo: suaviza uma notícia triste",
+   "Antítese: opõe a prefeitura à obra",
+   "Ironia: elogia a rapidez para criticar a demora"
+  ]
+ },
+ {
+  "chave": "q337",
+  "texto_base": "Infográfico \"O caminho da água até a sua casa\": 1. captação no rio → 2. estação de tratamento → 3. reservatório → 4. canos da rua → 5. torneira.",
+  "enunciado": "Que informação o infográfico apresenta?",
+  "alternativas": [
+   "As doenças transmitidas pela água",
+   "A quantidade de água gasta por pessoa",
+   "O preço da conta de água",
+   "As etapas que a água percorre do rio até a casa"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Reportagem de ciência: \"As abelhas são essenciais para a produção de alimentos. Cerca de 75% das culturas agrícolas dependem, em alguma medida, da polinização. Sem elas, frutas como a maçã e o caju ficariam raras.\"",
+  "enunciado": "Qual é o papel da frase sobre a maçã e o caju?",
+  "alternativas": [
+   "Contradizer o dado de 75%",
+   "Apresentar a ideia principal do texto",
+   "Dar exemplos da ideia principal",
+   "Contar a história das abelhas"
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Dois textos sobre o mesmo assunto:\nI. \"Um estudo com 2 mil adolescentes, publicado por uma universidade, indica que dormir menos de 7 horas reduz a atenção nas aulas.\"\nII. \"Meu primo dorme pouco e é o melhor aluno da sala, então dormir pouco não atrapalha.\"",
+  "enunciado": "Qual texto tem as características de divulgação científica, e por quê?",
+  "alternativas": [
+   "O II, porque fala de forma mais simples.",
+   "O II, porque traz um exemplo real.",
+   "O I, porque apresenta estudo e fonte verificáveis.",
+   "Os dois, porque falam de sono."
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "Frase incompleta de um aviso: \"___ muitos alunos na fila da merenda hoje.\"",
+  "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "Haviam",
+   "Havia",
+   "Houveram",
+   "Tinham havido"
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Um aluno escreveu: \"Prefiro mais futebol do que vôlei.\"",
+  "enunciado": "Como fica a frase de acordo com a regência da norma-padrão?",
+  "alternativas": [
+   "\"Prefiro mais futebol que vôlei.\"",
+   "\"Prefiro futebol a vôlei.\"",
+   "\"Prefiro futebol do que vôlei.\"",
+   "A frase já está de acordo com a norma-padrão."
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "Duas frases:\n1. \"Vamos comer, crianças!\"\n2. \"Vamos comer crianças!\"",
+  "enunciado": "Que efeito a vírgula produz na frase 1?",
+  "alternativas": [
+   "Marca que as crianças são chamadas a comer.",
+   "Não muda nada; a vírgula é opcional.",
+   "Indica uma pausa para respirar, sem mudar o sentido.",
+   "Mostra que a frase é uma pergunta."
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "Frase: \"O muro da escola foi pintado pelos alunos.\"",
+  "enunciado": "Em que voz está a frase?",
+  "alternativas": [
+   "Voz ativa",
+   "Voz passiva",
+   "Voz reflexiva",
+   "Não tem voz verbal"
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Frase na voz ativa: \"Os bombeiros resgataram o gato do telhado.\"",
+  "enunciado": "Qual é a versão na voz passiva, com o mesmo sentido?",
+  "alternativas": [
+   "\"O gato foi resgatado do telhado pelos bombeiros.\"",
+   "\"O gato resgatou os bombeiros do telhado.\"",
+   "\"Os bombeiros foram resgatados pelo gato.\"",
+   "\"O telhado resgatou o gato e os bombeiros.\""
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Comunicado de uma empresa de ônibus: \"Foi decidido que a linha 12 deixará de circular aos domingos.\"",
+  "enunciado": "Que efeito a voz passiva sem agente produz no comunicado?",
+  "alternativas": [
+   "Mostra que a decisão foi dos passageiros.",
+   "Destaca o nome do diretor que decidiu.",
+   "Esconde quem decidiu, sem apontar um responsável.",
+   "Deixa claro o motivo da decisão."
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Frase: \"Estudei bastante; por isso, fui bem na prova.\"",
+  "enunciado": "A expressão \"por isso\" indica:",
+  "alternativas": [
+   "Oposição",
+   "Conclusão",
+   "Tempo",
+   "Condição"
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Frase: \"Mesmo que chova, a feira vai acontecer.\"",
+  "enunciado": "Qual frase mantém o mesmo sentido?",
+  "alternativas": [
+   "\"Porque chove, a feira vai acontecer.\"",
+   "\"Ainda que chova, a feira vai acontecer.\"",
+   "\"Se chover, a feira vai acontecer.\"",
+   "\"Quando chover, a feira vai acontecer.\""
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "Trecho de um artigo: \"A escola nova tem quadra e laboratório. ______, ainda não tem professores suficientes.\"",
+  "enunciado": "Qual conector completa o trecho e por quê?",
+  "alternativas": [
+   "\"Entretanto\", porque a segunda frase contrasta com a primeira.",
+   "\"Por isso\", porque a segunda frase é consequência da primeira.",
+   "\"Além disso\", porque a segunda frase soma vantagens.",
+   "\"Ou seja\", porque a segunda frase explica a primeira."
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Texto: \"Maria comprou uma bicicleta nova. Ela vai usá-la para ir à escola.\"",
+  "enunciado": "A palavra \"la\", em \"usá-la\", retoma:",
+  "alternativas": [
+   "a escola",
+   "Maria",
+   "a bicicleta",
+   "uma pessoa que não aparece no texto"
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Texto: \"O Velho Chico nasce em Minas Gerais e deságua entre Alagoas e Sergipe. O rio da integração nacional banha cinco estados.\"",
+  "enunciado": "As expressões \"O Velho Chico\" e \"O rio da integração nacional\" se referem a:",
+  "alternativas": [
+   "dois rios diferentes",
+   "o rio São Francisco",
+   "Minas Gerais e Alagoas",
+   "um morador antigo e um rio"
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Texto de um aluno: \"A diretora conversou com a professora. Ela disse que a reunião foi adiada.\"",
+  "enunciado": "Qual reescrita resolve a ambiguidade de \"Ela\"?",
+  "alternativas": [
+   "\"A diretora conversou com a professora. Ela disse que a reunião foi adiada para ela.\"",
+   "\"A diretora conversou com a professora e disse a ela que a reunião foi adiada.\"",
+   "\"Ela conversou com ela. Ela disse que a reunião foi adiada.\"",
+   "\"A diretora conversou com a professora. Disseram que a reunião foi adiada.\""
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Frase: \"A música que tocou na festa é de um cantor de Penedo.\"",
+  "enunciado": "A palavra \"que\" retoma:",
+  "alternativas": [
+   "a música",
+   "a festa",
+   "o cantor",
+   "Penedo"
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Frase: \"O professor cujo livro ganhou o prêmio dá aula na nossa escola.\"",
+  "enunciado": "O que a palavra \"cujo\" indica?",
+  "alternativas": [
+   "Que o professor ganhou um livro de presente",
+   "Que o livro pertence ao professor",
+   "Que o livro dá aula na escola",
+   "Que o prêmio pertence à escola"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "Frase de uma notícia: \"A diretora recebeu os pais dos alunos que fizeram a reclamação.\"",
+  "enunciado": "Por que a frase é ambígua?",
+  "alternativas": [
+   "Porque \"que\" pode retomar \"os pais\" ou \"os alunos\".",
+   "Porque não se sabe quem é a diretora.",
+   "Porque \"recebeu\" pode significar ganhar um presente.",
+   "Porque falta dizer qual foi a reclamação."
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Frase de um aviso: \"É obrigatório o uso de crachá na escola.\"",
+  "enunciado": "A expressão \"É obrigatório\" indica:",
+  "alternativas": [
+   "Opinião sobre o crachá",
+   "Dúvida",
+   "Possibilidade",
+   "Obrigação"
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Trecho de reportagem: \"A nova ponte tem 300 metros. É, sem dúvida, a obra mais bonita da cidade.\"",
+  "enunciado": "Qual parte do trecho é opinião?",
+  "alternativas": [
+   "As duas partes são opiniões.",
+   "\"A nova ponte tem 300 metros.\"",
+   "As duas partes são fatos.",
+   "\"É, sem dúvida, a obra mais bonita da cidade.\""
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Duas frases de um texto sobre um novo remédio:\n1. \"O remédio pode reduzir a febre em algumas pessoas.\"\n2. \"O remédio certamente acaba com qualquer febre.\"",
+  "enunciado": "Por que a frase 1 é mais adequada num texto informativo?",
+  "alternativas": [
+   "Porque é mais curta que a frase 2.",
+   "Porque usa \"pode\" e \"algumas\", sem afirmar mais do que se sabe.",
+   "Porque a frase 2 está errada gramaticalmente.",
+   "Porque \"certamente\" é uma palavra difícil."
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "Frase dita por um avô: \"Quando eu era moço, ia ao cinema de terno e chapéu.\" Frase de um neto: \"Fui no cinema de bermuda, de boa.\"",
+  "enunciado": "O que as falas mostram?",
+  "alternativas": [
+   "Que o neto fala errado",
+   "Que o avô fala errado",
+   "Que a língua varia com a época e a idade",
+   "Que as duas falas são iguais"
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Numa entrevista de emprego, um jovem disse: \"E aí, véi, beleza? Tô na pegada pra essa vaga.\"",
+  "enunciado": "Por que essa fala pode não ser a mais adequada à situação?",
+  "alternativas": [
+   "Porque entrevistas só aceitam respostas escritas.",
+   "Porque gíria é sempre errada.",
+   "Porque o jovem não sabe falar português.",
+   "Porque a situação pede uma linguagem mais formal."
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "Um apresentador de TV corrigiu, rindo, o sotaque de um entrevistado do Sertão: \"Não é 'oxe', é 'nossa'!\"",
+  "enunciado": "Qual avaliação é mais adequada?",
+  "alternativas": [
+   "O apresentador ensinou a norma-padrão de forma correta.",
+   "O apresentador estava certo, porque \"oxe\" não existe.",
+   "Foi preconceito linguístico: \"oxe\" é uma forma legítima da fala regional.",
+   "Foi adequado, porque na TV só se pode falar \"nossa\"."
+  ]
+ }
+]

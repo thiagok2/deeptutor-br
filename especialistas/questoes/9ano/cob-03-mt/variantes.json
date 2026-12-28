@@ -1,0 +1,483 @@
+[
+  {
+    "chave": "q047",
+    "id": "N9-MT-047",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "O auditório da escola tem 18 fileiras com 25 cadeiras cada uma. Na formatura, 382 pessoas estavam sentadas e todas as outras cadeiras ficaram vazias.",
+    "enunciado": "Quantas cadeiras ficaram vazias?",
+    "alternativas": [
+      "407",
+      "832",
+      "68",
+      "78"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D19 (nível 3). Total de cadeiras: 18 × 25 = 450; vazias: 450 − 382 = 68 (C). B soma 450 + 382. A soma 382 + 25. D erra o empréstimo na subtração."
+  },
+  {
+    "chave": "q048",
+    "id": "N9-MT-048",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Ana tem 3 blusas e 4 saias, todas diferentes, e quer montar uma roupa com uma blusa e uma saia.",
+    "enunciado": "De quantas maneiras diferentes ela pode montar a roupa?",
+    "alternativas": [
+      "34",
+      "7",
+      "12",
+      "81"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D19 (nível 3). Para cada uma das 3 blusas há 4 saias: 3 × 4 = 12 combinações (C). B soma 3 + 4. A junta os algarismos. D calcula 3 elevado a 4."
+  },
+  {
+    "chave": "q049",
+    "id": "N9-MT-049",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Numa experiência, uma colônia começa com 1 bactéria, e cada bactéria se divide em 2 a cada hora.",
+    "enunciado": "Quantas bactérias haverá depois de 5 horas?",
+    "alternativas": [
+      "32",
+      "10",
+      "25",
+      "64"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D19 (nível 4). A quantidade dobra a cada hora: 2, 4, 8, 16, 32, ou seja, 2⁵ = 32 (A). B multiplica 2 × 5. C calcula 5². D conta uma hora a mais (2⁶)."
+  },
+  {
+    "chave": "q050",
+    "id": "N9-MT-050",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Rui tinha algumas figurinhas. Ganhou 27 do primo e depois deu 15 ao irmão. No fim, ficou com 60 figurinhas.",
+    "enunciado": "Quantas figurinhas Rui tinha no início?",
+    "alternativas": [
+      "48",
+      "72",
+      "102",
+      "18"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D19 (nível 4). Desfazendo as operações: 60 + 15 (devolve o que deu) − 27 (tira o que ganhou) = 48 (A). B faz 60 + 27 − 15, invertendo as operações. C soma tudo. D subtrai tudo."
+  },
+  {
+    "chave": "q051",
+    "id": "N9-MT-051",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A figura mostra uma pizza dividida em partes iguais. A parte pintada já foi comida.",
+    "enunciado": "Que fração da pizza já foi comida?",
+    "alternativas": [
+      "3/4",
+      "1/3",
+      "4/1",
+      "1/4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D22 (nível 2). A pizza tem 4 partes iguais e 1 está pintada: 1/4 (D). B compara a parte pintada com as não pintadas (1 para 3). C inverte numerador e denominador. A é a parte que sobrou.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"260\" fill=\"#fff\"/><path d=\"M 150 130 L 150.0 30.0 A 100 100 0 0 1 250.0 130.0 Z\" fill=\"#f6c177\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 150 130 L 250.0 130.0 A 100 100 0 0 1 150.0 230.0 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 150 130 L 150.0 230.0 A 100 100 0 0 1 50.0 130.0 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 150 130 L 50.0 130.0 A 100 100 0 0 1 150.0 30.0 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Círculo dividido em 4 partes iguais; uma das partes está pintada."
+  },
+  {
+    "chave": "q052",
+    "id": "N9-MT-052",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A barra de chocolate da figura foi dividida em pedaços iguais. Os pedaços pintados foram dados a Júlia.",
+    "enunciado": "Que fração da barra Júlia recebeu?",
+    "alternativas": [
+      "2/3",
+      "2/5",
+      "3/5",
+      "5/2"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D22 (nível 2). São 5 pedaços iguais e 2 estão pintados: 2/5 (B). A compara pintados com não pintados. C é a parte que sobrou. D inverte a fração.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 110\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"110\" fill=\"#fff\"/><rect x=\"30\" y=\"30\" width=\"64\" height=\"50\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"94\" y=\"30\" width=\"64\" height=\"50\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"158\" y=\"30\" width=\"64\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"222\" y=\"30\" width=\"64\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"286\" y=\"30\" width=\"64\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Barra retangular dividida em 5 partes iguais; as 2 primeiras, da esquerda, estão pintadas."
+  },
+  {
+    "chave": "q053",
+    "id": "N9-MT-053",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma turma tem 30 alunos, e 13 deles são meninas.",
+    "enunciado": "Que fração da turma é formada por meninas?",
+    "alternativas": [
+      "17/30",
+      "13/17",
+      "13/30",
+      "30/13"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D22 (nível 2). A fração compara a parte (13 meninas) com o todo (30 alunos): 13/30 (C). B compara meninas com meninos (17). A é a fração dos meninos. D inverte a fração."
+  },
+  {
+    "chave": "q054",
+    "id": "N9-MT-054",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma receita de bolo pede 3/4 de xícara de açúcar.",
+    "enunciado": "O que o número 4 indica nessa fração?",
+    "alternativas": [
+      "Em quantas partes iguais a xícara foi dividida.",
+      "Quantas xícaras de açúcar a receita usa.",
+      "Quantas partes da xícara sobram.",
+      "Quantas porções a receita rende."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D22 (nível 2). O denominador diz em quantas partes iguais o inteiro (a xícara) foi dividido; o numerador, quantas partes se usam (A). B lê o 4 como quantidade de xícaras. C confunde com a parte que não se usa (que é 1/4). D dá ao número um sentido fora da fração."
+  },
+  {
+    "chave": "q055",
+    "id": "N9-MT-055",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Quatro amigos dividiram igualmente 3 pizzas do mesmo tamanho, sem sobrar nada.",
+    "enunciado": "Que fração de pizza cada amigo comeu?",
+    "alternativas": [
+      "1/4",
+      "4/3",
+      "3/4",
+      "1/3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D22 (nível 3). A fração também indica divisão: 3 pizzas divididas por 4 pessoas dão 3 ÷ 4 = 3/4 de pizza para cada um (C). B divide 4 por 3. A considera uma pizza só. D usa 1 dividido por 3."
+  },
+  {
+    "chave": "q056",
+    "id": "N9-MT-056",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa escola, para cada 2 meninos há 3 meninas.",
+    "enunciado": "Que fração do total de alunos é formada por meninas?",
+    "alternativas": [
+      "3/2",
+      "3/5",
+      "2/3",
+      "2/5"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D22 (nível 3). Em cada grupo de 2 + 3 = 5 alunos, 3 são meninas: 3/5 do total (B). A compara meninas com meninos. C compara meninos com meninas. D é a fração dos meninos."
+  },
+  {
+    "chave": "q057",
+    "id": "N9-MT-057",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um piso retangular foi feito com lajotas quadradas iguais. Algumas lajotas são roxas, como mostra a figura.",
+    "enunciado": "Que fração do piso é formada por lajotas roxas?",
+    "alternativas": [
+      "1/12",
+      "1/3",
+      "3/4",
+      "1/4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D22 (nível 3). O piso tem 4 × 3 = 12 lajotas, e 3 são roxas: 3/12, que simplificada é 1/4 (D). B compara roxas com brancas (3 para 9). C é a parte branca. A conta só uma lajota roxa.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 150\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"150\" fill=\"#fff\"/><rect x=\"40\" y=\"20\" width=\"36\" height=\"36\" fill=\"#c9a0dc\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"40\" y=\"56\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"40\" y=\"92\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"76\" y=\"20\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"76\" y=\"56\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"76\" y=\"92\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"112\" y=\"20\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"112\" y=\"56\" width=\"36\" height=\"36\" fill=\"#c9a0dc\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"112\" y=\"92\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"148\" y=\"20\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"148\" y=\"56\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"148\" y=\"92\" width=\"36\" height=\"36\" fill=\"#c9a0dc\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Retângulo dividido em 12 quadrados iguais (4 colunas e 3 linhas); 3 quadrados, espalhados, estão pintados de roxo."
+  },
+  {
+    "chave": "q058",
+    "id": "N9-MT-058",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 2,5 + 1,75?",
+    "alternativas": [
+      "3,80",
+      "4,25",
+      "4,75",
+      "0,75"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D25 (nível 4). Alinhando as vírgulas: 2,50 + 1,75 = 4,25 (B). A alinha mal, lendo 2,5 como 2,05. C arredonda 2,5 para 3. D subtrai em vez de somar."
+  },
+  {
+    "chave": "q059",
+    "id": "N9-MT-059",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 1,2 × 3?",
+    "alternativas": [
+      "3,6",
+      "36",
+      "0,36",
+      "4,2"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D25 (nível 5). 12 × 3 = 36 e há uma casa decimal: 3,6 (A). B esquece a vírgula. C põe casas demais. D soma 1,2 + 3."
+  },
+  {
+    "chave": "q060",
+    "id": "N9-MT-060",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 1/2 + 1/4?",
+    "alternativas": [
+      "3/4",
+      "2/6",
+      "1/8",
+      "2/4"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D25 (nível 7). Com denominador comum 4: 2/4 + 1/4 = 3/4 (A). B soma numeradores e denominadores. C multiplica as frações. D soma só os numeradores e fica com o 4."
+  },
+  {
+    "chave": "q061",
+    "id": "N9-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 0,6 ÷ 0,2?",
+    "alternativas": [
+      "0,3",
+      "3",
+      "0,03",
+      "30"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D25 (nível 6). Multiplicando os dois por 10: 6 ÷ 2 = 3 (B). A e C põem casas decimais no quociente. D multiplica por 10 só o dividendo."
+  },
+  {
+    "chave": "q062",
+    "id": "N9-MT-062",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 2/3 + 3/5?",
+    "alternativas": [
+      "6/15",
+      "5/8",
+      "19/15",
+      "5/15"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D25 (nível 7). Denominador comum 15: 10/15 + 9/15 = 19/15 (C). B soma numeradores e denominadores. A multiplica as frações. D soma os numeradores sem converter."
+  },
+  {
+    "chave": "q063",
+    "id": "N9-MT-063",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 3/4 ÷ 1/2?",
+    "alternativas": [
+      "3/8",
+      "3/2",
+      "2/3",
+      "1/4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D25 (nível 7). Dividir por 1/2 é multiplicar por 2/1: 3/4 × 2 = 6/4 = 3/2 (B). A multiplica direto (3/4 × 1/2). C inverte a resposta. D subtrai as frações."
+  },
+  {
+    "chave": "q064",
+    "id": "N9-MT-064",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D25",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor da expressão (0,5)² + 1,2 − (0,3)²?",
+    "alternativas": [
+      "1,6",
+      "1,36",
+      "0,55",
+      "1,54"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D25 (nível 8). (0,5)² = 0,25 e (0,3)² = 0,09: 0,25 + 1,2 − 0,09 = 1,36 (B). A multiplica por 2 em vez de elevar ao quadrado (1 + 1,2 − 0,6). C calcula (0,3)² como 0,9. D soma o último termo em vez de subtrair."
+  },
+  {
+    "chave": "q065",
+    "id": "N9-MT-065",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa turma de 32 alunos, o número de meninas é 6 a mais que o de meninos. Chame de x o número de meninas e de y o de meninos.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "{x + y = 32; x = y + 6}",
+      "{x + y = 32; y = x + 6}",
+      "{x − y = 32; x + y = 6}",
+      "{x + y = 6; x = 32y}"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D34 (nível 5). O total dá x + y = 32, e meninas são 6 a mais que meninos: x = y + 6 (A). B põe os 6 a mais nos meninos. C troca o total pela diferença. D inventa uma multiplicação."
+  },
+  {
+    "chave": "q066",
+    "id": "N9-MT-066",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa papelaria, 3 cadernos e 2 canetas custaram R$ 31,00. Cada caderno custa R$ 7,00 a mais que cada caneta. Chame de c o preço do caderno e de p o da caneta.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "{3c + 2p = 31; c = p + 7}",
+      "{3c + 2p = 31; p = c + 7}",
+      "{c + p = 31; c = 7p}",
+      "{3c + 2p = 7; c + p = 31}"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D34 (nível 5). A compra dá 3c + 2p = 31, e o caderno custa 7 a mais: c = p + 7 (A). B põe os 7 a mais na caneta. C esquece as quantidades e troca \"7 a mais\" por \"7 vezes\". D troca os números das duas equações."
+  },
+  {
+    "chave": "q067",
+    "id": "N9-MT-067",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Num estacionamento há carros e motos: são 25 veículos e 80 rodas ao todo. Chame de x o número de carros e de y o de motos.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "{x + y = 25; 4x + 2y = 80}",
+      "{x + y = 80; 4x + 2y = 25}",
+      "{x + y = 25; 2x + 4y = 80}",
+      "{4x + y = 80; x + 2y = 25}"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D34 (nível 5). Os veículos dão x + y = 25; cada carro tem 4 rodas e cada moto 2: 4x + 2y = 80 (A). B troca os totais. C dá 2 rodas ao carro e 4 à moto. D mistura as rodas nas duas equações."
+  },
+  {
+    "chave": "q068",
+    "id": "N9-MT-068",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "A soma de dois números é 40, e a diferença entre o maior e o menor é 8. Chame de x o maior e de y o menor.",
+    "enunciado": "Qual sistema permite achar esses números?",
+    "alternativas": [
+      "{x + y = 40; x = 8y}",
+      "{x + y = 8; x − y = 40}",
+      "{x · y = 40; x − y = 8}",
+      "{x + y = 40; x − y = 8}"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D34 (nível 5). Soma: x + y = 40; diferença: x − y = 8 (D). B troca a soma com a diferença. C usa produto em vez de soma. A troca \"diferença 8\" por \"8 vezes\"."
+  },
+  {
+    "chave": "q069",
+    "id": "N9-MT-069",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Num show, o ingresso de adulto custou R$ 20,00 e o de criança R$ 12,00. Foram vendidos 50 ingressos, e a arrecadação foi de R$ 760,00. Chame de a os ingressos de adulto e de c os de criança.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "{a + c = 760; 20a + 12c = 50}",
+      "{a + c = 50; 20a + 12c = 760}",
+      "{20a + 12c = 50; a = c}",
+      "{a + c = 50; 12a + 20c = 760}"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D34 (nível 5). Ingressos: a + c = 50; dinheiro: 20a + 12c = 760 (B). A troca os totais. C usa o número de ingressos como dinheiro e supõe quantidades iguais. D troca os preços de adulto e criança."
+  },
+  {
+    "chave": "q070",
+    "id": "N9-MT-070",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Hoje, Pedro tem o dobro da idade de Ana. Daqui a 5 anos, a soma das idades dos dois será 40 anos. Chame de p a idade atual de Pedro e de a a de Ana.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "{p = a + 2; p + a + 10 = 40}",
+      "{p = 2a; p + a + 5 = 40}",
+      "{a = 2p; p + a = 40}",
+      "{p = 2a; p + a + 10 = 40}"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D34 (nível 6). Hoje, p = 2a. Daqui a 5 anos, cada um terá 5 anos a mais: (p + 5) + (a + 5) = 40, ou p + a + 10 = 40 (D). B soma 5 anos uma vez só. C inverte o dobro e esquece os 5 anos. A troca \"dobro\" por \"2 a mais\"."
+  },
+  {
+    "chave": "q071",
+    "id": "N9-MT-071",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Num teste com 20 questões, cada acerto vale 3 pontos e cada erro tira 1 ponto. Lia respondeu todas as questões e fez 36 pontos. Chame de a os acertos e de e os erros.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "{a + e = 36; 3a − e = 20}",
+      "{a + e = 20; 3a + e = 36}",
+      "{a − e = 20; 3a − e = 36}",
+      "{a + e = 20; 3a − e = 36}"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D34 (nível 6). As questões dão a + e = 20; os pontos: 3 por acerto menos 1 por erro, 3a − e = 36 (D). B soma os erros em vez de descontar. C usa a diferença no total de questões. A troca os totais."
+  }
+]

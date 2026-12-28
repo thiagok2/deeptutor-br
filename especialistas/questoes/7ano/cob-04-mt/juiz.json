@@ -1,0 +1,274 @@
+{
+ "q399": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "540−420=120 certo; nota correta: A=420−360=60, C=420, D=140. Nível 1 ok."
+ },
+ "q400": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "1 080÷8=135 certo; nota: A=1 080 (soma), D=120 (hexágono: 720÷6), C=145 inventado. Ok."
+ },
+ "q401": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "180(n−2)=108n → n=5; nota confere: 6→120°, 8→135°, 3→60°. Nível 3 ok (exige a fórmula inversa)."
+ },
+ "q402": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Quadrado = 4 lados = 4 vezes o passo 1; nota: B=3, A=2, D=90 (giro). Ok."
+ },
+ "q404": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "360÷6=60 certo; nota: B=120 (interno do hexágono), C=6, A=360. Ok."
+ },
+ "q405": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "5 lados, giro 72° (5×72=360) = pentágono; nota: B=6 lados, C=90°, A=120°. Ok."
+ },
+ "q406": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "6×90°=540°: fecha em 4 lados e repete 2; nota confere. D é um pouco mais longa (53 caracteres contra 33–43), sem destoar muito."
+ },
+ "q407": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "2,5×1 000=2 500 certo; 250, 25 e 25 000 são erros de zeros. Ok."
+ },
+ "q408": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "60+15=75; nota: B=115, A=50+15=65, D=60+30=90. Ok."
+ },
+ "q409": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "3 000÷600=5 certo; nota: B=3 (litros), C=6 e D=2 erram a divisão. Ok."
+ },
+ "q410": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "2 000÷250=8; nota: B=4 (pacote de 500 g), C=2 (quilos), D=12. Ok."
+ },
+ "q412": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "10×5×4=200; nota: B=10+5+4=19, C=10×5=50, D=400. Ok."
+ },
+ "q414": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "2×1,5×1=3 m³=3 000 L; nota: B=(2+1,5+1)×1 000=4 500, C=300 e D=30 000 erram zeros. Ok."
+ },
+ "q415": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "50×30×30=45 000 cm³=45 L; nota: A=50×30×40=60 000 cm³=60 L, C=4,5 e D=450 erram a conversão. Ok."
+ },
+ "q416": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "2×2×2=8; nota: A=6 (2+2+2), B=2, D=4 (2×2). Ok."
+ },
+ "q417": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "6×4÷2=12; nota: A=24, C=6+4=10, D=2(6+4)=20. Ok."
+ },
+ "q418": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "8×5÷2=20; nota: A=13 (8+5), B=40, D=26 (perímetro). Ok."
+ },
+ "q419": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "48÷8=6; nota: B=48−8=40, C=48×8=384, D=48÷4=12. Ok."
+ },
+ "q420": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "10×5=50 (altura é 5, não 6); nota: A=2(10+6)=32 perímetro, D=60÷2=30. Alternativa correta é a de mesmo formato das demais. Ok."
+ },
+ "q421": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Retângulo 6×4=24, triângulo 12: metade; nota ok. Nível 3 é generoso (conceito direto), mas aceitável por exigir comparar sem usar números."
+ },
+ "q422": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "5×2+3×2=16; nota: B=5+2+3+2=12, C=5×3×2=30, A=24 (soma 10+14 ou erro de área). Ok."
+ },
+ "q423": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "36+6×2÷2=42; nota: A=36+2=38, B=36+12=48, C=36. Ok."
+ },
+ "q424": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "5×(2×2)=20; nota: B=5×2=10, C=40, D=25. Ok."
+ },
+ "q425": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "60−4=56; nota: A=60−2=58, D=60−8=52, C=60. Ok."
+ },
+ "q426": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "24+2×4÷2=28; nota: B=24+8=32, C=24, A=24+2=26. Ok."
+ },
+ "q427": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Lia 48−6=42; Rui 8×4+5×2=32+10=42 (decomposição coerente com o canto 3×2 faltando); nota correta. Ok."
+ },
+ "q428": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "π≈3,14; nota: B=2,14, A=31,4, D=1,41. Ok."
+ },
+ "q429": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "3,14×10=31,4; nota: B=13,14 (10+3,14), C=62,8, D=15,7. Ok."
+ },
+ "q430": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Raio 20 → diâmetro 40; 3×40=120; nota: B=60 (3×20), C=40, D=1 200. Ok."
+ },
+ "q431": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "62,8÷3,14=20; nota: B=10 (raio), C=62,8×3,14=197,2, D=31,4. Ok."
+ },
+ "q432": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "π constante, diferença por erro de medida; nota confere. Correta é mais longa que as outras, mas todas têm tamanho parecido. Ok."
+ },
+ "q403": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Nota confere: B=90° (quadrado), C=120° (giro de fora), A=180° (meia volta). Nível 1 coerente (recordar 60°). Cobertura fraca de EF07MA28: o fluxograma só aparece no texto-base; a pergunta é só o valor do ângulo interno."
+ },
+ "q411": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Corrigido: bloom trocado para APLICAR, como o juiz sugeriu; o descritor fica, porque a base do 7º ano (especialistas/base/mt-7ano) põe conversão de área no EF07MA29. Conta confere (400×300=120 000); B=1 200 é 12×100, C=12 000 e D=1 200 000 erram zeros, letras da nota certas. Mas EF07MA29 na BNCC é grandezas inseparáveis (velocidade, densidade); conversão m²→cm² não o cobre. E o bloom ANALISAR não se sustenta: é aplicar a conversão de unidades."
+ },
+ "q413": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Conta confere: 2×4×1=8; A=7 (soma 2+4+1), C=4 (só uma medida), D=16 (dobra), letras da nota certas. EF07MA30 (volume de bloco, dm³ e litro) coberto; nível 1 APLICAR coerente."
+ }
+}

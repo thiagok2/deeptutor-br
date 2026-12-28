@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-036299",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D19",
+ "nivel": 3,
+ "bloom": "APLICAR",
+ "texto_base": "Em uma loja de informática, Pedro comprou: um computador no valor de R$ 2200,00, uma impressora por R$ 800,00 e três cartuchos de tinta que custam R$ 90,00 cada um. Essas mercadorias foram pagas em cinco parcelas de mesmo valor.",
+ "enunciado": "O valor de cada parcela, em reais, foi igual a",
+ "alternativas": [
+  "414.",
+  "494.",
+  "600.",
+  "654."
+ ],
+ "gabarito": "D",
+ "nota_pedagogica": "Descritor D19 (nível 3). Total: 2 200 + 800 + 3 × 90 = 3 270; em 5 parcelas: 3 270 ÷ 5 = 654 (D). B esquece a impressora: (2 200 + 270) ÷ 5 = 494. C esquece os cartuchos: 3 000 ÷ 5 = 600. A não vem de uma conta direta: é erro na soma ou na divisão.",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_036299. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "D",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "(2200+800+270)/5 = 3270/5 = 654."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "(2200 + 800 + 270) ÷ 5 = 654 (D); B e C bem explicados; nota admite com honestidade que A não sai de conta direta."
+  }
+ }
+}

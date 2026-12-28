@@ -1,0 +1,282 @@
+[
+ {
+  "chave": "q129",
+  "texto_base": "Num programa de desenho, Bia ampliou um triângulo de modo que a medida de cada lado ficou multiplicada por 2.",
+  "enunciado": "O que aconteceu com as medidas dos ângulos do triângulo?",
+  "alternativas": [
+   "Ficaram multiplicadas por 2.",
+   "Ficaram iguais às do triângulo original.",
+   "Ficaram divididas por 2.",
+   "Aumentaram 2 graus cada uma."
+  ]
+ },
+ {
+  "chave": "q130",
+  "texto_base": "O triângulo da direita é uma ampliação do triângulo da esquerda: cada lado ficou com o dobro da medida. Alguns ângulos estão indicados na figura.",
+  "enunciado": "Quanto mede o ângulo marcado com ? no triângulo ampliado?",
+  "alternativas": [
+   "140°",
+   "70°",
+   "35°",
+   "110°"
+  ],
+  "figura": "figura-q130.png"
+ },
+ {
+  "chave": "q131",
+  "texto_base": "Uma foto de 10 cm por 15 cm foi reduzida de modo que cada lado ficou com a metade da medida, sem deformar a imagem.",
+  "enunciado": "Quais são as medidas da foto reduzida?",
+  "alternativas": [
+   "8 cm por 13 cm",
+   "5 cm por 7,5 cm",
+   "20 cm por 30 cm",
+   "5 cm por 15 cm"
+  ]
+ },
+ {
+  "chave": "q132",
+  "texto_base": "Um retângulo tem 10 cm² de área. Ele foi ampliado de modo que cada lado ficou 3 vezes maior.",
+  "enunciado": "Qual é a área do retângulo ampliado?",
+  "alternativas": [
+   "60 cm²",
+   "30 cm²",
+   "13 cm²",
+   "90 cm²"
+  ]
+ },
+ {
+  "chave": "q133",
+  "texto_base": "Um triângulo foi reduzido, e cada um de seus lados passou a medir a metade do que media antes.",
+  "enunciado": "O que aconteceu com a área do triângulo?",
+  "alternativas": [
+   "Não mudou.",
+   "Ficou igual a 1/2 da área original.",
+   "Ficou igual a 1/4 da área original.",
+   "Ficou igual a 1/8 da área original."
+  ]
+ },
+ {
+  "chave": "q134",
+  "texto_base": "Num quadrilátero, três ângulos internos medem 80°, 95° e 110°.",
+  "enunciado": "Quanto mede o quarto ângulo?",
+  "alternativas": [
+   "75°",
+   "90°",
+   "85°",
+   "285°"
+  ]
+ },
+ {
+  "chave": "q135",
+  "texto_base": "A figura mostra um octógono (polígono de 8 lados) com um dos vértices marcado. Uma diagonal liga dois vértices que não são vizinhos.",
+  "enunciado": "Quantas diagonais saem de um mesmo vértice de um octógono?",
+  "alternativas": [
+   "7",
+   "8",
+   "20",
+   "5"
+  ],
+  "figura": "figura-q135.png"
+ },
+ {
+  "chave": "q136",
+  "texto_base": "O piso de uma praça foi feito com lajotas em forma de hexágono regular.",
+  "enunciado": "Quanto mede cada ângulo interno dessas lajotas?",
+  "alternativas": [
+   "108°",
+   "60°",
+   "720°",
+   "120°"
+  ]
+ },
+ {
+  "chave": "q137",
+  "texto_base": "Para montar um painel, Rui ligou com barbante todos os pares de vértices não vizinhos de um hexágono.",
+  "enunciado": "Quantos pedaços de barbante (diagonais) ele usou?",
+  "alternativas": [
+   "3",
+   "18",
+   "6",
+   "9"
+  ]
+ },
+ {
+  "chave": "q138",
+  "texto_base": "Um polígono convexo tem 20 diagonais.",
+  "enunciado": "Quantos lados tem esse polígono?",
+  "alternativas": [
+   "10",
+   "8",
+   "5",
+   "23"
+  ]
+ },
+ {
+  "chave": "q139",
+  "texto_base": "Uma escada de 5 m está encostada numa parede vertical. O pé da escada fica a 3 m da parede, como mostra a figura.",
+  "enunciado": "A que altura da parede a escada chega?",
+  "alternativas": [
+   "4 m",
+   "2 m",
+   "8 m",
+   "5,8 m"
+  ],
+  "figura": "figura-q139.png"
+ },
+ {
+  "chave": "q140",
+  "texto_base": "A tela retangular de uma televisão mede 60 cm de altura e 80 cm de largura.",
+  "enunciado": "Quanto mede a diagonal dessa tela?",
+  "alternativas": [
+   "100 cm",
+   "140 cm",
+   "70 cm",
+   "120 cm"
+  ]
+ },
+ {
+  "chave": "q141",
+  "texto_base": "Um triângulo retângulo tem catetos de 9 cm e 12 cm.",
+  "enunciado": "Quanto mede a hipotenusa?",
+  "alternativas": [
+   "7,9 cm",
+   "21 cm",
+   "225 cm",
+   "15 cm"
+  ]
+ },
+ {
+  "chave": "q142",
+  "texto_base": "No triângulo retângulo da figura, a altura h, relativa à hipotenusa, divide a hipotenusa em dois segmentos de 4 cm e 9 cm. Nesse caso, vale a relação h² = 4 × 9.",
+  "enunciado": "Quanto mede a altura h?",
+  "alternativas": [
+   "36 cm",
+   "13 cm",
+   "6 cm",
+   "5 cm"
+  ],
+  "figura": "figura-q142.png"
+ },
+ {
+  "chave": "q143",
+  "texto_base": "Num triângulo retângulo, a hipotenusa mede 25 cm, e a projeção de um dos catetos sobre ela mede 9 cm. Vale a relação: cateto² = hipotenusa × projeção.",
+  "enunciado": "Quanto mede esse cateto?",
+  "alternativas": [
+   "16 cm",
+   "15 cm",
+   "225 cm",
+   "34 cm"
+  ]
+ },
+ {
+  "chave": "q144",
+  "texto_base": "A figura mostra o contorno de um jardim desenhado numa malha quadriculada. O lado de cada quadradinho representa 1 m.",
+  "enunciado": "Qual é o perímetro desse jardim?",
+  "alternativas": [
+   "14 m",
+   "18 m",
+   "16 m",
+   "9 m"
+  ],
+  "figura": "figura-q144.png"
+ },
+ {
+  "chave": "q145",
+  "texto_base": "Um terreno retangular mede 25 m por 12 m. O dono quer cercá-lo com 3 voltas de arame.",
+  "enunciado": "Quantos metros de arame ele vai usar?",
+  "alternativas": [
+   "111 m",
+   "74 m",
+   "300 m",
+   "222 m"
+  ]
+ },
+ {
+  "chave": "q146",
+  "texto_base": "Para enfeitar o contorno de um quadro quadrado, Nina usou exatamente 36 cm de fita.",
+  "enunciado": "Quanto mede cada lado do quadro?",
+  "alternativas": [
+   "18 cm",
+   "9 cm",
+   "6 cm",
+   "144 cm"
+  ]
+ },
+ {
+  "chave": "q147",
+  "texto_base": "Um retângulo tem perímetro de 48 cm, e o comprimento mede o dobro da largura.",
+  "enunciado": "Quais são as medidas do retângulo?",
+  "alternativas": [
+   "24 cm e 12 cm",
+   "16 cm e 8 cm",
+   "32 cm e 16 cm",
+   "12 cm e 12 cm"
+  ]
+ },
+ {
+  "chave": "q148",
+  "texto_base": "Dois cartões retangulares iguais, de 8 cm por 3 cm, foram colados lado a lado, encostando os lados de 8 cm, formando um novo retângulo.",
+  "enunciado": "Qual é o perímetro do novo retângulo?",
+  "alternativas": [
+   "38 cm",
+   "44 cm",
+   "28 cm",
+   "22 cm"
+  ]
+ },
+ {
+  "chave": "q149",
+  "texto_base": "Ana participa de uma corrida de 5 km e já percorreu 3 200 m.",
+  "enunciado": "Quantos metros ainda faltam para ela terminar a corrida?",
+  "alternativas": [
+   "8 200 m",
+   "3 195 m",
+   "2 800 m",
+   "1 800 m"
+  ]
+ },
+ {
+  "chave": "q150",
+  "texto_base": "Um médico receitou 5 mL de xarope, 3 vezes por dia, durante 8 dias. O frasco tem 0,1 L.",
+  "enunciado": "Quantos mililitros de xarope serão tomados ao todo, e o frasco basta?",
+  "alternativas": [
+   "15 mL; basta e sobram 85 mL.",
+   "120 mL; basta e sobram 880 mL.",
+   "40 mL; basta e sobram 60 mL.",
+   "120 mL; não basta, faltam 20 mL."
+  ]
+ },
+ {
+  "chave": "q151",
+  "texto_base": "Um filme começa às 19 h 40 min e dura 2 h 35 min.",
+  "enunciado": "A que horas o filme termina?",
+  "alternativas": [
+   "22 h 15 min",
+   "21 h 75 min",
+   "21 h 15 min",
+   "22 h 05 min"
+  ]
+ },
+ {
+  "chave": "q152",
+  "texto_base": "Uma caixa d'água de 1,5 m³ está vazia e vai ser enchida por uma torneira que despeja 25 litros por minuto. Sabe-se que 1 m³ = 1 000 litros.",
+  "enunciado": "Quanto tempo a caixa leva para encher?",
+  "alternativas": [
+   "1 hora",
+   "6 minutos",
+   "10 horas",
+   "37,5 minutos"
+  ]
+ },
+ {
+  "chave": "q153",
+  "texto_base": "Um terreno de 0,5 hectare vai ser dividido em lotes de 250 m² cada. Sabe-se que 1 hectare = 10 000 m².",
+  "enunciado": "Quantos lotes serão formados?",
+  "alternativas": [
+   "2",
+   "20",
+   "200",
+   "40"
+  ]
+ }
+]

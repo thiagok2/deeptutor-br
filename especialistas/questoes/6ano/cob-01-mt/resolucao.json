@@ -1,0 +1,206 @@
+{
+ "q301": {
+  "resposta": "A",
+  "justificativa": "Doze mil = 12 000, quarenta e cinco = 45: 12 045.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q302": {
+  "resposta": "D",
+  "justificativa": "Comparando centésimos com 12,: 09<50<90<99, logo 12,09 é o menor.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q303": {
+  "resposta": "D",
+  "justificativa": "Com duas casas: 3,05; 3,40; 3,45; 3,50 → 3,05<3,4<3,45<3,5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q304": {
+  "resposta": "B",
+  "justificativa": "2,40 = 2,4; zero à direita da parte decimal não muda o valor, são iguais.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q305": {
+  "resposta": "B",
+  "justificativa": "4 572: o 5 está na casa das centenas, vale 500.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q306": {
+  "resposta": "B",
+  "justificativa": "XIV = X(10)+IV(4) = 14.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q307": {
+  "resposta": "A",
+  "justificativa": "70 307: o primeiro 7 está na dezena de milhar (70 000); o último é unidade (7).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q308": {
+  "resposta": "B",
+  "justificativa": "MM=2000, XX=20, VI=6 → 2026.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q309": {
+  "resposta": "A",
+  "justificativa": "25 centenas = 2 500; +3 unidades = 2 503.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q310": {
+  "resposta": "B",
+  "justificativa": "325 = 3 cordas + 2 calcanhares + 5 bastões = 3+2+5 = 10 símbolos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q311": {
+  "resposta": "B",
+  "justificativa": "O sistema é posicional: o valor do algarismo depende da posição, permitindo infinitos números.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q312": {
+  "resposta": "A",
+  "justificativa": "1 250 + 875 = 2 125.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q313": {
+  "resposta": "D",
+  "justificativa": "144 ÷ 6 = 24.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q314": {
+  "resposta": "B",
+  "justificativa": "255 − 98 − 60 = 97.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q315": {
+  "resposta": "B",
+  "justificativa": "25×36 = 25×4×9 = 100×9 = 900; funciona porque 36 = 4×9 (fatoração, não soma).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q316": {
+  "resposta": "D",
+  "justificativa": "347 termina em 7, que não está em 0,2,4,6,8 → ÍMPAR pelo último algarismo.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q317": {
+  "resposta": "B",
+  "justificativa": "58 ÷ 2 = 29, resto 0 → PAR.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q318": {
+  "resposta": "B",
+  "justificativa": "Só a pergunta sobre o último algarismo decide paridade; as demais não.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q319": {
+  "resposta": "D",
+  "justificativa": "Ler (II), testar o resto (III), escrever (I): II, III, I.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q320": {
+  "resposta": "C",
+  "justificativa": "14 termina em 4, não em 0: fluxo diz ÍMPAR, mas 14 é par. 20, 35 e 7 dão resposta certa.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q321": {
+  "resposta": "D",
+  "justificativa": "9→7→5→3→1: 4 subtrações, sobra 1 → ÍMPAR.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q322": {
+  "resposta": "C",
+  "justificativa": "Múltiplos de 5 terminam em 0 ou 5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q323": {
+  "resposta": "D",
+  "justificativa": "A paridade depende só do último algarismo; o primeiro não decide (ex.: 21).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q324": {
+  "resposta": "C",
+  "justificativa": "Só 135 termina em 0 ou 5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q325": {
+  "resposta": "D",
+  "justificativa": "32 é divisível por 4 (32=4×8); 132÷4 = 33 grupos, sem sobra.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q326": {
+  "resposta": "A",
+  "justificativa": "21 = 3×7 tem divisores 1,3,7,21; 13, 29 e 2 são primos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q327": {
+  "resposta": "C",
+  "justificativa": "36 = 2×2×3×3; 6×6, 4×9 e 2×18 têm fatores não primos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q328": {
+  "resposta": "C",
+  "justificativa": "Par: 4_2 termina em 2. Soma 4+x+2 múltiplo de 3: x=3 (9). 4→10, 1→7, 5→11 não servem.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q329": {
+  "resposta": "C",
+  "justificativa": "6×1..4 = 6, 12, 18, 24.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q330": {
+  "resposta": "B",
+  "justificativa": "12: 1,2,3,4,6,12 (12÷5 deixa resto).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q331": {
+  "resposta": "D",
+  "justificativa": "60 ÷ 12 = 5, resto 0: 5 caixas.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q332": {
+  "resposta": "D",
+  "justificativa": "Múltiplos comuns de 4 e 6: 12, 24, 36. 36=4×9=6×6; 10, 18, 16 falham em um deles.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q333": {
+  "resposta": "A",
+  "justificativa": "6 = 2×3, então múltiplo de 6 = 2×3×k, múltiplo de 3.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q334": {
+  "resposta": "B",
+  "justificativa": "Divisores de 30: 1,2,3,5,6,10,15,30; excluindo 1 e 30 (filas>1 e cadeiras por fila>1): 2,3,5,6,10,15.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

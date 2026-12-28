@@ -1,0 +1,486 @@
+[
+ {
+  "chave": "q344",
+  "texto_base": "No caderno, Davi escreveu o nome do veículo de quatro rodas que leva a família ao passeio.",
+  "enunciado": "Qual é a escrita certa?",
+  "alternativas": [
+   "carro",
+   "caro",
+   "carru",
+   "karro"
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Complete a frase: \"O menino comeu um pedaço de ___ com goiabada.\"",
+  "enunciado": "Qual palavra completa a frase com a escrita certa?",
+  "alternativas": [
+   "qeijo",
+   "queiju",
+   "queijo",
+   "queigo"
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Bia leu duas frases: \"O carro é vermelho.\" e \"O sorvete é caro.\"",
+  "enunciado": "Por que \"carro\" e \"caro\" são palavras diferentes?",
+  "alternativas": [
+   "São iguais: o segundo R é só enfeite.",
+   "Entre vogais, RR tem som forte; R, fraco.",
+   "Caro tem uma letra a mais que carro.",
+   "Entre vogais, R tem som forte; RR, fraco."
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "A professora pediu para separar as sílabas da palavra \"prato\".",
+  "enunciado": "Como ficam as sílabas de \"prato\"?",
+  "alternativas": [
+   "p-ra-to",
+   "pra-to",
+   "pr-at-o",
+   "prat-o"
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "Com as sílabas móveis BO, LA e CA, Lia juntou a primeira com a segunda.",
+  "enunciado": "Que palavra Lia formou?",
+  "alternativas": [
+   "bola",
+   "cola",
+   "bolo",
+   "lata"
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Em \"prato\", a primeira sílaba, PRA, tem duas consoantes juntas antes da vogal.",
+  "enunciado": "Qual palavra começa com uma sílaba do mesmo tipo?",
+  "alternativas": [
+   "casa",
+   "bola",
+   "blusa",
+   "sapo"
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Lia separou \"porta\" assim: por-ta. A sílaba POR tem consoante, vogal e consoante.",
+  "enunciado": "Qual palavra tem a primeira sílaba desse mesmo tipo?",
+  "alternativas": [
+   "pato",
+   "carta",
+   "prato",
+   "ave"
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Toda sílaba tem pelo menos uma vogal. Caio separou a palavra \"livro\" assim: l-iv-ro.",
+  "enunciado": "Qual é o erro de Caio?",
+  "alternativas": [
+   "Livro tem uma sílaba só.",
+   "A sílaba \"l\" ficou sem vogal.",
+   "Faltou uma letra em livro.",
+   "A sílaba \"ro\" não tem vogal."
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Complete o nome do bicho: o pintinho é filho da gali__a.",
+  "enunciado": "Que letras completam a palavra?",
+  "alternativas": [
+   "nh",
+   "lh",
+   "ch",
+   "n"
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Trocando o L por LH, \"mola\" vira \"molha\".",
+  "enunciado": "Fazendo a mesma troca em \"fila\", que palavra se forma?",
+  "alternativas": [
+   "finha",
+   "filha",
+   "ficha",
+   "filia"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "A professora pediu uma frase com duas palavras escritas com NH.",
+  "enunciado": "Qual frase atende ao pedido?",
+  "alternativas": [
+   "A aranha fez a teia no ninho.",
+   "A abelha fez mel na colmeia.",
+   "O chinelo ficou na chuva.",
+   "A galinha comeu o milho."
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Complete a frase: \"O ___ chorou no berço.\"",
+  "enunciado": "Qual é a escrita certa?",
+  "alternativas": [
+   "bêbe",
+   "bebe",
+   "bébe",
+   "bebê"
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Na lista de frutas estão: jiló, caju, maracujá, abacaxi.",
+  "enunciado": "Quais palavras da lista levam acento?",
+  "alternativas": [
+   "as quatro palavras",
+   "caju e abacaxi",
+   "jiló e caju",
+   "jiló e maracujá"
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Ana escreveu: \"A avó fez um ovo frito.\"",
+  "enunciado": "Por que \"avó\" tem acento e \"ovo\" não tem?",
+  "alternativas": [
+   "Avó é uma palavra maior que ovo.",
+   "Em avó, a sílaba forte é a última.",
+   "Em ovo, a sílaba forte é a última.",
+   "Todo nome de pessoa leva acento."
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "Ana bateu uma palma para cada sílaba da palavra \"goiaba\".",
+  "enunciado": "Quantas sílabas ela contou?",
+  "alternativas": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "No jogo, a professora pediu uma palavra com duas sílabas (dissílaba).",
+  "enunciado": "Quem acertou?",
+  "alternativas": [
+   "Davi, que disse abacaxi",
+   "Bia, que disse sol",
+   "Caio, que disse boneca",
+   "Ana, que disse gato"
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "A palavra polissílaba tem quatro sílabas ou mais.",
+  "enunciado": "Qual palavra é polissílaba?",
+  "alternativas": [
+   "mesa",
+   "janela",
+   "telefone",
+   "pão"
+  ]
+ },
+ {
+  "chave": "q361",
+  "texto_base": "A turma separou palavras em grupos pelo número de sílabas.",
+  "enunciado": "Em qual grupo todas as palavras têm três sílabas?",
+  "alternativas": [
+   "casa, bola, dedo",
+   "mão, pé, flor",
+   "sapato, janela, cabelo",
+   "borboleta, telefone, abacate"
+  ]
+ },
+ {
+  "chave": "q362",
+  "texto_base": "Caio disse: \"A palavra boi tem mais sílabas que a palavra pulga, porque o boi é maior.\"",
+  "enunciado": "Caio está certo?",
+  "alternativas": [
+   "Sim: boi tem 2 sílabas e pulga, 1.",
+   "Não: boi tem 1 sílaba e pulga, 2.",
+   "Sim: as duas têm 2 sílabas cada.",
+   "Não: boi tem 3 sílabas e pulga, 2."
+  ]
+ },
+ {
+  "chave": "q363",
+  "texto_base": "A professora chamou de longe, como se chamasse alguém: \"Jacaré!\"",
+  "enunciado": "Qual é a sílaba mais forte de \"jacaré\"?",
+  "alternativas": [
+   "ré",
+   "ja",
+   "ca",
+   "nenhuma"
+  ]
+ },
+ {
+  "chave": "q364",
+  "texto_base": "Lia falou devagar a palavra \"sapato\", batendo palmas: sa-pa-to.",
+  "enunciado": "Qual é a sílaba mais forte (tônica) de \"sapato\"?",
+  "alternativas": [
+   "pa",
+   "sa",
+   "to",
+   "nenhuma"
+  ]
+ },
+ {
+  "chave": "q365",
+  "texto_base": "Palavra oxítona é aquela em que a sílaba mais forte é a última.",
+  "enunciado": "Qual palavra é oxítona?",
+  "alternativas": [
+   "mesa",
+   "café",
+   "árvore",
+   "janela"
+  ]
+ },
+ {
+  "chave": "q366",
+  "texto_base": "Na hora da chamada, a professora brincou: \"Quem tem o nome com a sílaba mais forte na penúltima, como em ca-ne-ta, levanta a mão!\"",
+  "enunciado": "Qual criança deve levantar a mão?",
+  "alternativas": [
+   "Ângela",
+   "Davi",
+   "Mariana",
+   "José"
+  ]
+ },
+ {
+  "chave": "q367",
+  "texto_base": "Proparoxítona é a palavra em que a sílaba mais forte é a antepenúltima (a terceira de trás para a frente).",
+  "enunciado": "Em qual grupo todas as palavras são proparoxítonas?",
+  "alternativas": [
+   "pássaro, casa, café",
+   "café, sofá, jiló",
+   "casa, bola, mesa",
+   "pássaro, máquina, lâmpada"
+  ]
+ },
+ {
+  "chave": "q368",
+  "texto_base": "Bia disse: \"Sábado e sapato têm a sílaba mais forte no mesmo lugar.\"",
+  "enunciado": "Bia está certa?",
+  "alternativas": [
+   "Sim: nas duas é a sílaba do meio.",
+   "Sim: nas duas é a primeira sílaba.",
+   "Não: em sábado é sá; em sapato, pa.",
+   "Não: em sábado é do; em sapato, to."
+  ]
+ },
+ {
+  "chave": "q369",
+  "texto_base": "As frases abaixo estão sem o sinal do final.",
+  "enunciado": "Qual frase deve terminar com ponto de exclamação?",
+  "alternativas": [
+   "Hoje é segunda-feira",
+   "Qual é o seu nome",
+   "Que susto você me deu",
+   "Onde fica a escola"
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "Leia: A mãe disse:\n— Arrume a cama antes do café.",
+  "enunciado": "Para que servem os dois-pontos depois de \"disse\"?",
+  "alternativas": [
+   "Para anunciar a fala da mãe",
+   "Para fazer uma pergunta",
+   "Para mostrar o fim da frase",
+   "Para separar as sílabas"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "Lia perguntou à mãe se podia brincar na rua. A turma vai reescrever esse trecho como diálogo.",
+  "enunciado": "Qual é o jeito certo de escrever a fala de Lia?",
+  "alternativas": [
+   "Mãe, posso brincar. — perguntou Lia?",
+   "— Mãe, posso brincar? — perguntou Lia.",
+   "— Mãe, posso brincar! perguntou Lia.",
+   "Mãe posso brincar — perguntou Lia"
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "Verbo é a palavra que indica uma ação.",
+  "enunciado": "Qual destas palavras é um verbo?",
+  "alternativas": [
+   "pular",
+   "sapato",
+   "azul",
+   "mesa"
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "Frase: \"A menina regou as flores.\"",
+  "enunciado": "O que recebeu a ação de regar?",
+  "alternativas": [
+   "as flores",
+   "a menina",
+   "regou",
+   "o jardim"
+  ]
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Frase incompleta: \"O ___ latiu a noite toda.\"",
+  "enunciado": "Qual palavra completa a frase nomeando quem fez a ação?",
+  "alternativas": [
+   "depressa",
+   "correu",
+   "bonito",
+   "cachorro"
+  ]
+ },
+ {
+  "chave": "q375",
+  "texto_base": "Frase 1: \"O gato perseguiu o rato.\"\nFrase 2: \"O rato perseguiu o gato.\"",
+  "enunciado": "O que mudou da frase 1 para a frase 2?",
+  "alternativas": [
+   "A ação, que virou outra ação",
+   "Quem faz e quem sofre a ação",
+   "Nada, o sentido ficou igual",
+   "Os bichos, que são outros"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "Frase: \"Vovó costurou um vestido para a neta.\"",
+  "enunciado": "Quem fez a ação, qual foi a ação e o que foi feito?",
+  "alternativas": [
+   "Neta; costurou; vestido",
+   "Vovó; costurou; vestido",
+   "Vovó; vestido; costurou",
+   "Vestido; costurou; neta"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "Frase: \"O sol quente secou a roupa.\"",
+  "enunciado": "Qual palavra diz como era o sol?",
+  "alternativas": [
+   "secou",
+   "quente",
+   "roupa",
+   "sol"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "A turma vai descrever o gatinho da escola com uma palavra.",
+  "enunciado": "Qual palavra pode descrever o gatinho?",
+  "alternativas": [
+   "depois",
+   "correr",
+   "ontem",
+   "macio"
+  ]
+ },
+ {
+  "chave": "q379",
+  "texto_base": "Frase incompleta: \"A girafa tem o pescoço ___.\"",
+  "enunciado": "Qual palavra completa a frase dizendo como é o pescoço?",
+  "alternativas": [
+   "girafa",
+   "comeu",
+   "comprido",
+   "depois"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "A professora pediu uma frase com uma palavra que diga como é a praia.",
+  "enunciado": "Qual frase atende ao pedido?",
+  "alternativas": [
+   "Fomos à praia cedo.",
+   "Ana correu na praia.",
+   "A praia estava limpa.",
+   "A praia fica ali."
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "O abrigo de animais vai fazer um cartaz para um gatinho ser adotado.",
+  "enunciado": "Qual frase deixa o gatinho mais encantador para quem lê?",
+  "alternativas": [
+   "Gatinho dócil, brincalhão e carinhoso.",
+   "Gatinho que dorme e come a ração.",
+   "Gatinho que mora aqui no abrigo.",
+   "Gatinho de três meses de idade."
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Frase: \"A menina corajosa entrou na caverna escura.\"",
+  "enunciado": "Quais palavras descrevem, e o que cada uma descreve?",
+  "alternativas": [
+   "corajosa (a caverna); escura (a menina)",
+   "entrou (a menina); escura (a caverna)",
+   "menina (corajosa); caverna (escura)",
+   "corajosa (a menina); escura (a caverna)"
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "A palavra \"casinha\" vem de \"casa\".",
+  "enunciado": "O que é uma casinha?",
+  "alternativas": [
+   "Quem cuida da casa",
+   "Uma casa grande",
+   "Uma casa pequena",
+   "Uma casa desfeita"
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "De \"pão\" vem a palavra que nomeia quem faz pão.",
+  "enunciado": "Como se chama quem faz pão?",
+  "alternativas": [
+   "panela",
+   "pãozinho",
+   "pãozão",
+   "padeiro"
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "Veja os pares: fazer e desfazer; ligar e desligar.",
+  "enunciado": "O que quer dizer \"desarrumar\"?",
+  "alternativas": [
+   "deixar tudo limpo",
+   "pôr no lugar de novo",
+   "deixar fora do lugar",
+   "guardar bem rápido"
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "Lia estava feliz, mas perdeu o brinquedo e ficou triste.",
+  "enunciado": "Qual palavra quer dizer o contrário de feliz?",
+  "alternativas": [
+   "infeliz",
+   "desfeliz",
+   "refeliz",
+   "felizão"
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Leia as palavras: sapatão, sapatinho, sapateiro.",
+  "enunciado": "O que os finais -ão, -inho e -eiro indicam, nessa ordem?",
+  "alternativas": [
+   "grande, pequeno e profissão",
+   "pequeno, grande e profissão",
+   "profissão, pequeno e grande",
+   "grande, profissão e pequeno"
+  ]
+ }
+]

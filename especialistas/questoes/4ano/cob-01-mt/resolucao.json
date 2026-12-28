@@ -1,0 +1,200 @@
+{
+ "q301": {
+  "resposta": "A",
+  "justificativa": "70 208 = setenta mil, duzentos e oito",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q302": {
+  "resposta": "D",
+  "justificativa": "52 130 < 52 310 < 53 001",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q303": {
+  "resposta": "D",
+  "justificativa": "único redondo em milhar no intervalo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q304": {
+  "resposta": "B",
+  "justificativa": "6 centenas = 600",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q305": {
+  "resposta": "B",
+  "justificativa": "2 400 ÷ 100 = 24",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q307": {
+  "resposta": "A",
+  "justificativa": "1 340+225 = 1 565",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q308": {
+  "resposta": "B",
+  "justificativa": "1 900+2 100 ≈ 4 000",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q309": {
+  "resposta": "A",
+  "justificativa": "2 450−380 = 2 070; +500 = 2 570",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q310": {
+  "resposta": "B",
+  "justificativa": "operação inversa: 250",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q312": {
+  "resposta": "A",
+  "justificativa": "9×8 = 72",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q313": {
+  "resposta": "D",
+  "justificativa": "20×7 = 140",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q314": {
+  "resposta": "B",
+  "justificativa": "25+75 = 100",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q315": {
+  "resposta": "B",
+  "justificativa": "10×48÷2 = 240",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q316": {
+  "resposta": "D",
+  "justificativa": "6×4 = 24",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q317": {
+  "resposta": "B",
+  "justificativa": "5 vezes 2 min → 5×3 = 15",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q318": {
+  "resposta": "B",
+  "justificativa": "12×15 = 180; 180−40 = 140",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q319": {
+  "resposta": "D",
+  "justificativa": "84÷4 = 21",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q320": {
+  "resposta": "C",
+  "justificativa": "91÷13 = 7",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q321": {
+  "resposta": "D",
+  "justificativa": "100 = 8×12 + 4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q322": {
+  "resposta": "C",
+  "justificativa": "4×2 = 8",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q323": {
+  "resposta": "D",
+  "justificativa": "3×2 = 6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q324": {
+  "resposta": "C",
+  "justificativa": "12÷3 = 4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q325": {
+  "resposta": "D",
+  "justificativa": "1 de 10 partes = 1/10",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q326": {
+  "resposta": "A",
+  "justificativa": "menos partes, pedaço maior: 1/2",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q327": {
+  "resposta": "C",
+  "justificativa": "1/10 < 1/5",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q328": {
+  "resposta": "C",
+  "justificativa": "7×0,10 = 0,70",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q329": {
+  "resposta": "C",
+  "justificativa": "1,25+0,80 = 2,05",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q330": {
+  "resposta": "B",
+  "justificativa": "3 na casa dos décimos = R$ 0,30",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q331": {
+  "resposta": "D",
+  "justificativa": "múltiplos de 5: 35 e 50",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q332": {
+  "resposta": "D",
+  "justificativa": "54 = 9×6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q333": {
+  "resposta": "A",
+  "justificativa": "49 e 56 múltiplos de 7; 50 não",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q306": {
+  "resposta": "B",
+  "justificativa": "60 000 + 300 + 4 = 60 304; Rui errou",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q311": {
+  "resposta": "B",
+  "justificativa": "divisão é inversa: 80 ÷ 16 = 5",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

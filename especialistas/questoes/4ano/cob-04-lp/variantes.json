@@ -1,0 +1,78 @@
+[
+  {
+    "chave": "q408",
+    "id": "N4-LP-408",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Davi leu a frase \"Que pena que choveu no dia do passeio!\" e foi procurar a palavra \"pena\" no dicionário.",
+    "enunciado": "Qual definição combina com a frase que Davi leu?",
+    "alternativas": [
+      "Castigo dado a quem fez algo errado",
+      "Parte que cobre o corpo das aves",
+      "Tristeza por algo que não deu certo",
+      "Ponta de metal das canetas antigas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP03 (nível 3). Na frase, \"que pena\" mostra tristeza porque o passeio deu errado (C). B, A e D são outros sentidos da palavra, que não cabem na frase."
+  },
+  {
+    "chave": "q409",
+    "id": "N4-LP-409",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Ninhos de tartaruga\n\nAs tartarugas marinhas saem do mar à noite para pôr os ovos na areia da praia. Voluntários marcam os ninhos para protegê-los.\n\nMês | Ninhos marcados em Maceió\nOutubro | 12\nNovembro | 30\nDezembro | 45\nJaneiro | 20",
+    "enunciado": "Que informação só a tabela permite saber?",
+    "alternativas": [
+      "Dezembro teve mais ninhos marcados.",
+      "As tartarugas põem os ovos na areia.",
+      "Os voluntários protegem os ninhos.",
+      "As tartarugas saem do mar à noite."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP20 (nível 3). Só a tabela mostra o número de ninhos de cada mês, e o maior é o de dezembro (A). B, C e D já estão escritas no texto."
+  },
+  {
+    "chave": "q410",
+    "id": "N4-LP-410",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de um texto de aluno: \"Meu tio é pedrero. No domingo, ele chegô cedo da fera com um saco de laranja.\"",
+    "enunciado": "Quantas palavras do trecho foram escritas como se fala, sem a vogal que a escrita pede?",
+    "alternativas": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP02 (nível 3). Pedrero, chegô e fera devem ser pedreiro, chegou e feira: são 3 (A). B não percebe uma delas. C percebe só uma. D conta também uma palavra que está certa."
+  },
+  {
+    "chave": "q411",
+    "id": "N4-LP-411",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "A frase \"As flor amarela murchou.\" foi corrigida por dois alunos.\n\nCorreção 1: \"As flores amarelas murcharam.\"\nCorreção 2: \"As flores amarela murcharam.\"",
+    "enunciado": "Qual correção está certa, e por quê?",
+    "alternativas": [
+      "A 1, porque o adjetivo também vai para o plural.",
+      "A 2, porque o adjetivo fica sempre no singular.",
+      "A 2, porque só o nome e o verbo mudam no plural.",
+      "As duas, porque o sentido da frase continua igual."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP07 (nível 3). Artigo, nome e adjetivo concordam: as flores amarelas (A). B e C deixam o adjetivo no singular. D ignora a concordância."
+  }
+]

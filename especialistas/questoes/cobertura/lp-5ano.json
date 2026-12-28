@@ -1,0 +1,594 @@
+{
+ "descritores": [
+  {
+   "codigo": "D1",
+   "texto": "Localizar informações explícitas em um texto.",
+   "total": 14,
+   "distintas": 12,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 1,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "5": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-88D745",
+     "P-LP5-08"
+    ],
+    [
+     "LP5-AB8A48",
+     "P-LP5-01"
+    ]
+   ]
+  },
+  {
+   "codigo": "D3",
+   "texto": "Inferir o sentido de uma palavra ou expressão.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "3": 3,
+    "4": 3,
+    "5": 1,
+    "6": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-A2622C",
+     "P-LP5-10"
+    ]
+   ]
+  },
+  {
+   "codigo": "D4",
+   "texto": "Inferir uma informação implícita em um texto.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "2": 4,
+    "3": 1,
+    "5": 1,
+    "6": 4,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "4": 1,
+    "8": 1
+   },
+   "faltam": 2,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-8336A1",
+     "P-LP5-20"
+    ],
+    [
+     "LP5-FAF46B",
+     "P-LP5-06"
+    ]
+   ]
+  },
+  {
+   "codigo": "D6",
+   "texto": "Identificar o tema de um texto.",
+   "total": 12,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-27E059",
+     "P-LP5-02"
+    ]
+   ]
+  },
+  {
+   "codigo": "D11",
+   "texto": "Distinguir um fato da opinião relativa a esse fato.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "4": 2,
+    "5": 3,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 3
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-4C8896",
+     "P-LP5-16"
+    ],
+    [
+     "LP5-546153",
+     "P-LP5-25"
+    ]
+   ]
+  },
+  {
+   "codigo": "D2",
+   "texto": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade dele.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-C8851A",
+     "P-LP5-13"
+    ],
+    [
+     "LP5-EB96CF",
+     "P-LP5-04"
+    ]
+   ]
+  },
+  {
+   "codigo": "D7",
+   "texto": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa.",
+   "total": 14,
+   "distintas": 12,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 3
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-B2D88E",
+     "P-LP5-23"
+    ],
+    [
+     "LP5-B88CA7",
+     "P-LP5-03"
+    ]
+   ]
+  },
+  {
+   "codigo": "D8",
+   "texto": "Estabelecer relação causa/consequência entre partes e elementos do texto.",
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 3
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-887D58",
+     "P-LP5-09"
+    ],
+    [
+     "LP5-FA9FC3",
+     "P-LP5-24"
+    ]
+   ]
+  },
+  {
+   "codigo": "D12",
+   "texto": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc.",
+   "total": 12,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "5": 5,
+    "7": 1,
+    "8": 1,
+    "9": 3
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    7,
+    8,
+    9
+   ],
+   "faltam_niveis": {
+    "6": 2
+   },
+   "faltam": 2,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-0A54C3",
+     "P-LP5-26"
+    ],
+    [
+     "LP5-94C42E",
+     "P-LP5-15"
+    ]
+   ]
+  },
+  {
+   "codigo": "D5",
+   "texto": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, fotos etc.).",
+   "total": 11,
+   "distintas": 8,
+   "com_figura": 5,
+   "niveis": {
+    "2": 2,
+    "3": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {
+    "4": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-2B1908",
+     "P-LP5-11"
+    ],
+    [
+     "LP5-4B99CC",
+     "P-LP5-18"
+    ],
+    [
+     "LP5-FBE135",
+     "P-LP5-07"
+    ]
+   ]
+  },
+  {
+   "codigo": "D9",
+   "texto": "Identificar a finalidade de textos de diferentes gêneros.",
+   "total": 12,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "2": 5,
+    "4": 1,
+    "5": 1,
+    "6": 3
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "3": 2
+   },
+   "faltam": 2,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-BFBC39",
+     "P-LP5-05"
+    ],
+    [
+     "LP5-F2AFC9",
+     "P-LP5-19"
+    ]
+   ]
+  },
+  {
+   "codigo": "D15",
+   "texto": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que abordam o mesmo tema, em função das condições em que ele foi produzido e daquelas em que será recebido.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 2,
+    "7": 3,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-0B6EDC",
+     "P-LP5-21"
+    ]
+   ]
+  },
+  {
+   "codigo": "D10",
+   "texto": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto.",
+   "total": 12,
+   "distintas": 11,
+   "com_figura": 0,
+   "niveis": {
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 2
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-5DA6A3",
+     "P-LP5-17"
+    ]
+   ]
+  },
+  {
+   "codigo": "D13",
+   "texto": "Identificar efeitos de ironia ou humor em textos variados.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "4": 3,
+    "5": 3,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-07C8CD",
+     "P-LP5-12"
+    ]
+   ]
+  },
+  {
+   "codigo": "D14",
+   "texto": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações.",
+   "total": 12,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "4": 4,
+    "5": 2,
+    "7": 3,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "6": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "LP5-1D2699",
+     "P-LP5-14"
+    ],
+    [
+     "LP5-7266CF",
+     "P-LP5-22"
+    ]
+   ]
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 9
+}

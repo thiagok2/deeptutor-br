@@ -1,0 +1,286 @@
+[
+ {
+  "chave": "q147",
+  "texto_base": "O mapa do bairro foi desenhado numa malha quadriculada. Ana está na escola. Ela anda 2 quadradinhos para a direita e depois 1 quadradinho para cima.",
+  "enunciado": "Aonde Ana chega?",
+  "alternativas": [
+   "Praça",
+   "Padaria",
+   "Igreja",
+   "Farmácia"
+  ],
+  "figura": "figura-q147.png"
+ },
+ {
+  "chave": "q148",
+  "texto_base": "A planta mostra as carteiras da sala, vistas de cima, com o quadro na frente. A carteira de Lia fica entre a de Bia e a de Caio e logo atrás da carteira de Davi.",
+  "enunciado": "Qual é o número da carteira de Lia?",
+  "alternativas": [
+   "2",
+   "8",
+   "5",
+   "6"
+  ],
+  "figura": "figura-q148.png"
+ },
+ {
+  "chave": "q149",
+  "texto_base": "No mapa, cada quadradinho é um trecho de mar. O barco sai do porto, navega 3 quadradinhos para o leste (L) e depois 2 quadradinhos para o norte (N).",
+  "enunciado": "Aonde o barco chega?",
+  "alternativas": [
+   "Boia",
+   "Farol",
+   "Pedra",
+   "Ilha"
+  ],
+  "figura": "figura-q149.png"
+ },
+ {
+  "chave": "q150",
+  "texto_base": "O desenho mostra, numa malha quadriculada, o caminho que Rafael faz de casa até a escola.",
+  "enunciado": "Qual descrição corresponde ao caminho desenhado?",
+  "alternativas": [
+   "1 quadradinho para a direita, 4 para cima e 2 para a direita",
+   "3 quadradinhos para a direita e 4 para cima",
+   "2 quadradinhos para a direita, 4 para baixo e 1 para a direita",
+   "2 quadradinhos para a direita, 4 para cima e 1 para a direita"
+  ],
+  "figura": "figura-q150.png"
+ },
+ {
+  "chave": "q151",
+  "texto_base": "O desenho mostra, vistos de cima, Pedro e Ana um de frente para o outro. As setas mostram para onde cada um está olhando. A bola está do lado direito de Pedro.",
+  "enunciado": "Para Ana, de que lado está a bola?",
+  "alternativas": [
+   "Do lado esquerdo",
+   "Do lado direito",
+   "Atrás dela",
+   "Na frente dela, entre ela e Pedro"
+  ],
+  "figura": "figura-q151.png"
+ },
+ {
+  "chave": "q152",
+  "texto_base": "O mapa mostra algumas ruas do centro da cidade.",
+  "enunciado": "Qual rua é paralela à Rua das Flores?",
+  "alternativas": [
+   "Rua do Sol",
+   "Avenida Brasil",
+   "Rua da Lagoa",
+   "Rua do Porto"
+  ],
+  "figura": "figura-q152.png"
+ },
+ {
+  "chave": "q153",
+  "texto_base": "A professora desenhou quatro figuras no quadro.",
+  "enunciado": "Qual figura é um triângulo?",
+  "alternativas": [
+   "Figura I",
+   "Figura III",
+   "Figura II",
+   "Figura IV"
+  ],
+  "figura": "figura-q153.png"
+ },
+ {
+  "chave": "q154",
+  "texto_base": "Observe as quatro figuras.",
+  "enunciado": "Qual figura tem exatamente 5 lados?",
+  "alternativas": [
+   "Figura I",
+   "Figura II",
+   "Figura III",
+   "Figura IV"
+  ],
+  "figura": "figura-q154.png"
+ },
+ {
+  "chave": "q155",
+  "texto_base": "Lucas desenhou a figura abaixo para enfeitar o mural da turma.",
+  "enunciado": "Quantos vértices tem a figura?",
+  "alternativas": [
+   "12",
+   "5",
+   "6",
+   "7"
+  ],
+  "figura": "figura-q155.png"
+ },
+ {
+  "chave": "q156",
+  "texto_base": "Observe os quatro quadriláteros desenhados na malha.",
+  "enunciado": "Qual figura tem os quatro ângulos retos?",
+  "alternativas": [
+   "Figura III",
+   "Figura II",
+   "Figura I",
+   "Figura IV"
+  ],
+  "figura": "figura-q156.png"
+ },
+ {
+  "chave": "q157",
+  "texto_base": "Observe as quatro figuras desenhadas na malha.",
+  "enunciado": "Qual figura tem 3 lados e um ângulo reto?",
+  "alternativas": [
+   "Figura IV",
+   "Figura I",
+   "Figura II",
+   "Figura III"
+  ],
+  "figura": "figura-q157.png"
+ },
+ {
+  "chave": "q158",
+  "texto_base": "O mosaico abaixo foi feito com quadrados e triângulos.",
+  "enunciado": "Quantos triângulos há no mosaico?",
+  "alternativas": [
+   "11",
+   "4",
+   "7",
+   "3"
+  ],
+  "figura": "figura-q158.png"
+ },
+ {
+  "chave": "q159",
+  "texto_base": "A figura mostra o trapézio PQRS.",
+  "enunciado": "Quais lados do trapézio são paralelos?",
+  "alternativas": [
+   "PQ e PS",
+   "PS e QR",
+   "PQ e SR",
+   "QR e SR"
+  ],
+  "figura": "figura-q159.png"
+ },
+ {
+  "chave": "q160",
+  "texto_base": "Observe os quatro quadriláteros desenhados na malha.",
+  "enunciado": "Qual quadrilátero tem dois pares de lados paralelos?",
+  "alternativas": [
+   "Figura IV",
+   "Figura I",
+   "Figura III",
+   "Figura II"
+  ],
+  "figura": "figura-q160.png"
+ },
+ {
+  "chave": "q161",
+  "texto_base": "Bia desenhou quatro quadriláteros na malha para a aula de Geometria.",
+  "enunciado": "Qual quadrilátero tem apenas um par de lados paralelos?",
+  "alternativas": [
+   "Figura II",
+   "Figura I",
+   "Figura IV",
+   "Figura III"
+  ],
+  "figura": "figura-q161.png"
+ },
+ {
+  "chave": "q162",
+  "texto_base": "Observe os quadriláteros desenhados na malha.",
+  "enunciado": "Qual quadrilátero tem os lados vizinhos perpendiculares, mas nem todos os lados com a mesma medida?",
+  "alternativas": [
+   "Figura I",
+   "Figura III",
+   "Figura II",
+   "Figura IV"
+  ],
+  "figura": "figura-q162.png"
+ },
+ {
+  "chave": "q163",
+  "texto_base": "Observe os quadriláteros desenhados na malha.",
+  "enunciado": "Qual quadrilátero tem os quatro lados com a mesma medida, mas não tem lados vizinhos perpendiculares?",
+  "alternativas": [
+   "Figura I",
+   "Figura II",
+   "Figura III",
+   "Figura IV"
+  ],
+  "figura": "figura-q163.png"
+ },
+ {
+  "chave": "q164",
+  "texto_base": "Lia desenhou um quadrilátero com os lados opostos paralelos, os quatro lados com a mesma medida e os lados vizinhos perpendiculares.",
+  "enunciado": "Que quadrilátero Lia desenhou?",
+  "alternativas": [
+   "Trapézio",
+   "Losango",
+   "Retângulo",
+   "Quadrado"
+  ]
+ },
+ {
+  "chave": "q165",
+  "texto_base": "Júlia colocou o lápis sobre a régua, mas não começou a medir no zero, como mostra a figura. A régua está graduada em centímetros.",
+  "enunciado": "Qual é o comprimento do lápis?",
+  "alternativas": [
+   "11 cm",
+   "9 cm",
+   "7 cm",
+   "2 cm"
+  ],
+  "figura": "figura-q165.png"
+ },
+ {
+  "chave": "q166",
+  "texto_base": "A turma vai medir a altura da porta da sala de aula.",
+  "enunciado": "Qual é a medida mais provável da altura da porta?",
+  "alternativas": [
+   "20 metros",
+   "20 centímetros",
+   "2 metros",
+   "2 quilômetros"
+  ]
+ },
+ {
+  "chave": "q167",
+  "texto_base": "Dona Zefa comprou uma melancia média na feira.",
+  "enunciado": "Qual é a massa mais provável dessa melancia?",
+  "alternativas": [
+   "5 quilogramas",
+   "5 gramas",
+   "500 quilogramas",
+   "50 miligramas"
+  ]
+ },
+ {
+  "chave": "q168",
+  "texto_base": "Na merenda, cada estudante recebe um copo de suco.",
+  "enunciado": "Qual é a quantidade mais provável de suco num copo?",
+  "alternativas": [
+   "20 litros",
+   "2 litros",
+   "200 mililitros",
+   "2 mililitros"
+  ]
+ },
+ {
+  "chave": "q169",
+  "texto_base": "Davi mediu o comprimento do lápis com clipes iguais, como mostra a figura. Cada clipe mede 3 centímetros.",
+  "enunciado": "Quanto mede o lápis, aproximadamente?",
+  "alternativas": [
+   "15 cm",
+   "5 cm",
+   "8 cm",
+   "18 cm"
+  ],
+  "figura": "figura-q169.png"
+ },
+ {
+  "chave": "q170",
+  "texto_base": "Rui tem 1,30 m de altura. Ele está ao lado do muro da escola. O muro está dividido em três partes de mesma altura, e a cabeça de Rui chega na marca de cima da segunda parte, como mostra a figura.",
+  "enunciado": "Quanto o muro é mais alto que Rui, aproximadamente?",
+  "alternativas": [
+   "65 cm",
+   "1,95 m",
+   "3 m",
+   "10 cm"
+  ],
+  "figura": "figura-q170.png"
+ }
+]

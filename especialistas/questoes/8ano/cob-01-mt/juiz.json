@@ -1,0 +1,218 @@
+{
+ "q301": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: 2⁶=64 (A); B=2×6=12, C=6×6=36, D=2⁵=32, conforme a nota. Nível 1 e EF08MA01 coerentes."
+ },
+ "q302": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D 0,0000001 (7 casas); B 0,000001 tem um zero a menos; C usa expoente positivo; A é o negativo. Nível 2 coerente; EF08MA01 coberto."
+ },
+ "q303": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D 5×10⁵; B 8×10¹⁸ (multiplica); C 2×10⁶ (4÷2 e 12−6); A 5×10⁶ (não ajusta 0,5). Nível 3 aceitável; EF08MA01 coberto."
+ },
+ "q304": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B 8; A 32 (÷2), C 16 (÷4). D 6 é só \"erra a raiz\" (vago, mas sem erro). Nível 1; EF08MA02 coberto."
+ },
+ "q305": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B (inversa), A confunde com metade, C ignora 25 vs 5, D confunde quadrado com dobro. Nível 2 ENTENDER coerente; EF08MA02 coberto."
+ },
+ "q306": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B (pouco mais de 14); A 100 (÷2), D 50 (÷4), C \"pouco menos\" erra o lado da estimativa. Conta 14²=196, 15²=225 certa. Nível 3 aceitável; EF08MA02 coberto."
+ },
+ "q307": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: A 10; B 7 soma; C 25 = 5×5; D 3 subtrai. Nível 1; EF08MA03 coberto."
+ },
+ "q308": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B 30; A 36 repete a pessoa; C 12 = 6×2; D 11 = 6+5. Nível 2; EF08MA03 coberto."
+ },
+ "q309": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: A 72 (12×6); B 144 = 12×12 (repete caminhos); C 24 = 12+12; D 12 só a ida. Conta confere. Nível 3 coerente; EF08MA03 coberto."
+ },
+ "q310": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B 6,00; A 5,20 (20 centavos), C 25 (5+20), D 7 (5+2). Nível 1; EF08MA04 coberto."
+ },
+ "q311": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B 15%; A 30% (usa 300 como %), C 10% (nº de parcelas), D 23% (parcela). Conta certa. Nível 2; EF08MA04 coberto."
+ },
+ "q312": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: A 28%; B 30% soma; C 20% só o primeiro; D 2% = 20%×10%. Nível 3 coerente; EF08MA04 coberto."
+ },
+ "q313": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D; os demais são decimais exatos (A 0,2, B 0,5, C 0,75). Nível 1; EF08MA05 coberto."
+ },
+ "q314": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B 45/99; A 45/100 decimal exato; C 4/9 só o 4; D 45/90. Nível 2; EF08MA05 coberto. Ressalva: o texto-base já dá a fórmula ab/99, o que deixa o item quase de substituição."
+ },
+ "q316": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D 2,25; B 3 = 2×1,5; A 6 = perímetro 4×1,5; C 1,25 erro de conta. Nível 1; EF08MA06 coberto."
+ },
+ "q317": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B 22; A 2 = 12−10. Ressalva: a nota diz que C e D \"erram o sinal do resultado\", mas C (−22) é o oposto de B e D (−2) é o oposto de A; vale reescrever como \"C inverte o sinal de 22 e D o de 2\". Nível 2; EF08MA06 coberto."
+ },
+ "q318": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B (4×8=32); A atribui a razão errada a Rui; C aceita resultados diferentes; D 4+5+3=12. Nível 3 aceitável (propriedade distributiva); EF08MA06 coberto."
+ },
+ "q319": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D 7; B e C dão 8, A dá 9. Só uma é possível. Nível 1; EF08MA07 coberto."
+ },
+ "q322": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: C; B troca as quantidades (a+2m); A troca os totais; D usa produto. Nível 1; EF08MA08 coberto."
+ },
+ "q323": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D 4,00; B 8 não divide; C 3,50 é o suco; A 2 = 8÷4. Conta certa. Nível 2; EF08MA08 coberto."
+ },
+ "q324": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Corrigido como o juiz sugeriu (nota: B dá 44). Conta certa (14 acertos: 70−12=58). A nota erra em B: 12 acertos e 8 erros dão 60−16 = 44, não 48 (A=72 e D=30 estão certos). Nível 3; EF08MA08 coberto."
+ },
+ "q325": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D 20; A 100 (÷4), B 200 (÷2), C 40 erra os zeros. Nível 1; EF08MA09 coberto."
+ },
+ "q326": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: A 5; B 25 para em x²; C 15 = 75÷5; D 8 erro. Nível 2; EF08MA09 coberto."
+ },
+ "q327": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: C 10; B 100 confunde área com lado; A 50 repete a área; D 25 = 50÷2. Nível 3 aceitável; EF08MA09 coberto."
+ },
+ "q315": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: B (visor arredonda 0,666…); A nega a dízima, C culpa a calculadora, D inventa período 67, como a nota diz. Cobre dízima periódica (EF08MA05). Nível 3 um pouco alto para a conta, mas aceitável pela análise do visor."
+ },
+ "q320": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: C (0+4, 1+3, 2+2, 3+1 = 4); B y=x+4 só vale em (0,4), como a nota diz; A e D ignoram a regra. EF08MA07 coberto, nível 2 coerente."
+ },
+ "q321": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_8ano": true,
+  "motivo": "Letras certas: D (2×5−0=10, 2×6−2=10); B só vê uma solução; C nega; A 2×5−5=5, conta da nota bate. EF08MA07 coberto, nível 3 coerente. Observação: a variável 'e' ao lado do 'e' conjunção (\"a acertos e e erros\") pode confundir na leitura, sem erro."
+ }
+}

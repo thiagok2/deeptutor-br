@@ -1,0 +1,572 @@
+[
+  {
+    "chave": "q331",
+    "id": "N7-LP-331",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Palavras: \"desligar\", \"desfazer\", \"desamarrar\".",
+    "enunciado": "O prefixo \"des-\" acrescenta a essas palavras a ideia de:",
+    "alternativas": [
+      "Lugar",
+      "Repetição",
+      "Tamanho pequeno",
+      "Ação contrária"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP03 (nível 1). Desligar é o contrário de ligar (D). B é o sentido de \"re-\". C é o de \"-inho\". A não se aplica."
+  },
+  {
+    "chave": "q332",
+    "id": "N7-LP-332",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Quem tem coragem é corajoso. Quem tem cuidado é cuidadoso.",
+    "enunciado": "Seguindo o mesmo modelo, quem tem carinho é:",
+    "alternativas": [
+      "Descarinho",
+      "Carinheiro",
+      "Carinhista",
+      "Carinhoso"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP03 (nível 2). O sufixo \"-oso\" forma o adjetivo \"carinhoso\" (D). B e C usam sufixos que indicam profissão ou ofício. A usa o prefixo de sentido contrário."
+  },
+  {
+    "chave": "q333",
+    "id": "N7-LP-333",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"Ela respondeu calmamente, mas o irmão reagiu de forma impaciente.\"",
+    "enunciado": "Que sentidos acrescentam o sufixo \"-mente\" em \"calmamente\" e o prefixo \"im-\" em \"impaciente\"?",
+    "alternativas": [
+      "Modo da ação e negação",
+      "Tempo da ação e repetição",
+      "Lugar da ação e intensidade",
+      "Modo da ação e repetição"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP03 (nível 3). \"Calmamente\" = de modo calmo; \"impaciente\" = não paciente (A). B e D atribuem a \"im-\" a repetição, que é de \"re-\". C erra os dois sentidos."
+  },
+  {
+    "chave": "q334",
+    "id": "N7-LP-334",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase incompleta: \"O carteiro entregou ___.\"",
+    "enunciado": "Por que a frase parece incompleta?",
+    "alternativas": [
+      "Porque falta dizer quem é o carteiro.",
+      "Porque o verbo \"entregou\" pede um complemento: entregou o quê?",
+      "Porque o verbo está no passado.",
+      "Porque a frase não tem sujeito."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP05 (nível 1). \"Entregar\" é transitivo e pede o que foi entregue (B). A e D: o sujeito é \"o carteiro\". C: o tempo verbal não deixa a frase incompleta."
+  },
+  {
+    "chave": "q335",
+    "id": "N7-LP-335",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frases:\n1. O avô sorriu.\n2. O avô precisa de ajuda.\n3. O avô contou uma história.",
+    "enunciado": "Em quais frases o verbo precisa de complemento?",
+    "alternativas": [
+      "Na 1, na 2 e na 3",
+      "Só na 1",
+      "Só na 3",
+      "Só na 2 e na 3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP05 (nível 2). \"Precisa de\" algo e \"contou\" algo pedem complemento; \"sorriu\" não (D). B escolhe justamente a frase sem complemento. C esquece o complemento com preposição. A inclui \"sorriu\"."
+  },
+  {
+    "chave": "q336",
+    "id": "N7-LP-336",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: \"A menina lê todos os dias.\"\nFrase 2: \"A menina lê gibis todos os dias.\"",
+    "enunciado": "O que acontece com o verbo \"ler\" nas duas frases?",
+    "alternativas": [
+      "Na 2, \"gibis\" é o sujeito, porque vem logo depois do verbo.",
+      "Na 1, a frase está errada, porque \"ler\" sempre pede complemento.",
+      "Nas duas, \"todos os dias\" é o complemento do verbo \"ler\".",
+      "Na 1, não tem complemento; na 2, o complemento diz o que ela lê."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP05 (nível 3). O mesmo verbo aparece sem complemento na 1 e com complemento na 2 (D). B nega esse uso. C confunde circunstância de tempo com complemento. A: o sujeito é \"a menina\"."
+  },
+  {
+    "chave": "q337",
+    "id": "N7-LP-337",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Frase incompleta: \"As janelas da sala estão ___.\"",
+    "enunciado": "Qual palavra completa a frase de acordo com a norma-padrão?",
+    "alternativas": [
+      "abertos",
+      "aberta",
+      "aberto",
+      "abertas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP06 (nível 1). Concorda com \"janelas\": feminino plural (D). B fica no singular. C e A erram o gênero."
+  },
+  {
+    "chave": "q338",
+    "id": "N7-LP-338",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP06",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um aluno escreveu: \"Faltou dois alunos na aula de ontem.\"",
+    "enunciado": "Como fica a frase de acordo com a norma-padrão?",
+    "alternativas": [
+      "\"Faltou dois alunos nas aulas de ontem.\"",
+      "\"Faltou dois aluno na aula de ontem.\"",
+      "\"Faltaram dois alunos na aula de ontem.\"",
+      "A frase já está de acordo com a norma-padrão."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07LP06 (nível 2). O sujeito \"dois alunos\" vem depois do verbo, mas o verbo concorda com ele (C). B piora a concordância. A muda outra parte. D não percebe o erro."
+  },
+  {
+    "chave": "q339",
+    "id": "N7-LP-339",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP06",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Mensagem de um aluno para a turma: \"A gente vamos levar o bolo e os refrigerante.\"",
+    "enunciado": "Qual reescrita adapta a mensagem à norma-padrão sem mudar o sentido?",
+    "alternativas": [
+      "\"A gente vai levar o bolo e os refrigerante.\"",
+      "\"A gente vamos levar o bolo e os refrigerantes.\"",
+      "\"A gente vai levar o bolo e os refrigerantes.\"",
+      "\"Nós vai levar o bolo e os refrigerante.\""
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07LP06 (nível 3). \"A gente\" pede verbo na 3ª pessoa do singular, e \"refrigerantes\" concorda com \"os\" (C). B corrige só o substantivo. A corrige só o verbo. D mantém os dois problemas."
+  },
+  {
+    "chave": "q340",
+    "id": "N7-LP-340",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP07",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"As crianças brincavam na areia da praia.\"",
+    "enunciado": "Qual é o predicado da frase?",
+    "alternativas": [
+      "As crianças",
+      "brincavam na areia da praia",
+      "na areia",
+      "As crianças brincavam"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP07 (nível 1). O predicado é o que se diz do sujeito (B). A é o sujeito. C é só parte do predicado. D mistura sujeito e verbo."
+  },
+  {
+    "chave": "q341",
+    "id": "N7-LP-341",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP07",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"No fim da tarde, chegaram à praça as bandas de pífano.\"",
+    "enunciado": "Qual é o sujeito da frase?",
+    "alternativas": [
+      "No fim da tarde",
+      "as bandas de pífano",
+      "à praça",
+      "chegaram"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP07 (nível 2). Quem chegou? As bandas de pífano, mesmo depois do verbo (B). A indica tempo. C indica lugar. D é o verbo."
+  },
+  {
+    "chave": "q342",
+    "id": "N7-LP-342",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"Vendem-se casas.\" e \"Choveu a noite toda.\"",
+    "enunciado": "O que é correto dizer sobre o sujeito dessas frases?",
+    "alternativas": [
+      "Na 1ª, o sujeito é \"casas\"; na 2ª, não há sujeito.",
+      "Nas duas, o sujeito está escondido no verbo.",
+      "Na 1ª, o sujeito é \"se\"; na 2ª, é \"a noite toda\".",
+      "Nas duas, não há sujeito."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP07 (nível 3). \"Casas são vendidas\": casas é o sujeito; \"chover\", fenômeno da natureza, não tem sujeito (A). B, C e D erram uma ou as duas frases."
+  },
+  {
+    "chave": "q343",
+    "id": "N7-LP-343",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"O cachorro peludo dormia no tapete velho.\"",
+    "enunciado": "Quais palavras são adjetivos?",
+    "alternativas": [
+      "cachorro e tapete",
+      "peludo e velho",
+      "dormia e tapete",
+      "cachorro e peludo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP08 (nível 1). \"Peludo\" e \"velho\" caracterizam os substantivos (B). A são substantivos. C mistura verbo e substantivo. D mistura substantivo e adjetivo."
+  },
+  {
+    "chave": "q344",
+    "id": "N7-LP-344",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: \"Entrei numa sala escura.\"\nFrase 2: \"Entrei numa sala escura, úmida e silenciosa.\"",
+    "enunciado": "O que os novos adjetivos acrescentam à frase 2?",
+    "alternativas": [
+      "Uma descrição mais detalhada, que cria um clima de mistério.",
+      "Uma informação sobre quando a pessoa entrou.",
+      "Uma ação nova da personagem.",
+      "Nada, porque repetem a ideia de \"escura\"."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP08 (nível 2). \"Úmida\" e \"silenciosa\" enriquecem a cena e o clima (A). B: adjetivos não indicam tempo. C: não há ação nova. D ignora o novo sentido."
+  },
+  {
+    "chave": "q345",
+    "id": "N7-LP-345",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP08",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um aluno escreveu num anúncio de venda: \"Vendo bicicleta.\" O colega sugeriu acrescentar adjetivos para convencer o comprador.",
+    "enunciado": "Qual versão cumpre melhor esse objetivo?",
+    "alternativas": [
+      "\"Vendo bicicleta hoje à tarde.\"",
+      "\"Vendo bicicleta velha, pesada e enferrujada.\"",
+      "\"Vendo bicicleta nova, leve e resistente.\"",
+      "\"Vendo bicicleta para meu primo.\""
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07LP08 (nível 3). Adjetivos positivos valorizam o produto (C). B afasta o comprador. A e D acrescentam tempo e destinatário, não adjetivos."
+  },
+  {
+    "chave": "q346",
+    "id": "N7-LP-346",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Os alunos esperaram ali, perto do portão.\"",
+    "enunciado": "A palavra \"ali\" indica:",
+    "alternativas": [
+      "Tempo",
+      "Lugar",
+      "Modo",
+      "Intensidade"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP09 (nível 1). \"Ali\" diz onde esperaram (B). A, C e D são outras circunstâncias."
+  },
+  {
+    "chave": "q347",
+    "id": "N7-LP-347",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP09",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"O vento soprou muito forte durante a noite.\"",
+    "enunciado": "Que ideias \"muito\" e \"durante a noite\" acrescentam à frase?",
+    "alternativas": [
+      "Lugar e modo",
+      "Intensidade e tempo",
+      "Dúvida e lugar",
+      "Negação e tempo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP09 (nível 2). \"Muito\" intensifica \"forte\"; \"durante a noite\" diz quando (B). A, C e D trocam as circunstâncias."
+  },
+  {
+    "chave": "q348",
+    "id": "N7-LP-348",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP09",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Aviso da escola: \"Os alunos devem chegar.\" A coordenadora quer deixar claro quando e como os alunos devem chegar.",
+    "enunciado": "Qual reescrita cumpre esse objetivo?",
+    "alternativas": [
+      "\"Os alunos devem chegar amanhã, pontualmente, às 7h.\"",
+      "\"Os alunos devem chegar à escola.\"",
+      "\"Os alunos novos devem chegar.\"",
+      "\"Todos os alunos devem chegar.\""
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP09 (nível 3). \"Amanhã\" e \"às 7h\" dizem quando; \"pontualmente\" diz como (A). B diz só onde. C e D caracterizam os alunos, não a ação."
+  },
+  {
+    "chave": "q349",
+    "id": "N7-LP-349",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Placa na porta do laboratório: \"Lave as mãos antes de entrar.\"",
+    "enunciado": "Por que o verbo \"lave\" está nessa forma?",
+    "alternativas": [
+      "Porque faz uma previsão para o futuro.",
+      "Porque conta algo que já aconteceu.",
+      "Porque a placa dá uma orientação ao leitor.",
+      "Porque expressa uma dúvida."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07LP10 (nível 1). O imperativo serve para orientar e ordenar (C). B é o pretérito. A é o futuro. D não se aplica."
+  },
+  {
+    "chave": "q350",
+    "id": "N7-LP-350",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Previsão do tempo: \"Amanhã o céu ___ nublado no litoral, e ___ chuva à tarde.\"",
+    "enunciado": "Quais formas completam a previsão?",
+    "alternativas": [
+      "ficou / houve",
+      "ficará / haverá",
+      "fique / haja",
+      "ficava / havia"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP10 (nível 2). A previsão fala do futuro (B). A e D estão no passado. C está no subjuntivo, que não combina com a afirmação."
+  },
+  {
+    "chave": "q351",
+    "id": "N7-LP-351",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas frases de uma conversa:\n1. \"Eu vou à festa.\"\n2. \"Eu iria à festa se não estivesse chovendo.\"",
+    "enunciado": "Que diferença de sentido a forma \"iria\" cria?",
+    "alternativas": [
+      "Indica que a pessoa já foi à festa.",
+      "Indica que a ida depende de uma condição que não está acontecendo.",
+      "Indica que a pessoa está indo agora.",
+      "Não há diferença de sentido entre as frases."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP10 (nível 3). O futuro do pretérito, com \"se\", mostra uma condição que não se realiza (B). A e C erram o tempo. D ignora a diferença."
+  },
+  {
+    "chave": "q352",
+    "id": "N7-LP-352",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Lucas lavou a louça e Mila varreu a casa.\"",
+    "enunciado": "O conector \"e\" liga as duas ideias indicando:",
+    "alternativas": [
+      "Soma",
+      "Oposição",
+      "Causa",
+      "Conclusão"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP11 (nível 1). As duas tarefas se somam (A). B seria \"mas\". C seria \"porque\". D seria \"portanto\"."
+  },
+  {
+    "chave": "q353",
+    "id": "N7-LP-353",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase incompleta: \"O time jogou bem, ___ perdeu nos pênaltis.\"",
+    "enunciado": "Qual conector completa a frase com sentido de oposição?",
+    "alternativas": [
+      "pois",
+      "mas",
+      "também",
+      "então"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP11 (nível 2). Jogar bem e perder se opõem (B). A indica explicação. C soma. D indica conclusão."
+  },
+  {
+    "chave": "q354",
+    "id": "N7-LP-354",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP11",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas frases:\n1. \"O remédio é amargo, mas faz bem.\"\n2. \"O remédio faz bem, mas é amargo.\"",
+    "enunciado": "Qual diferença de sentido há entre elas?",
+    "alternativas": [
+      "Na 1, o destaque é que faz bem; na 2, o destaque é que é amargo.",
+      "Na 1, o remédio é ruim; na 2, é bom.",
+      "As duas dizem exatamente a mesma coisa, com o mesmo destaque.",
+      "Na 2, o remédio deixou de fazer bem."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP11 (nível 3). A ideia depois do \"mas\" é a que pesa mais (A). B e D distorcem as frases. C ignora a ordem das ideias."
+  },
+  {
+    "chave": "q355",
+    "id": "N7-LP-355",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto: \"O peixe-boi é um animal manso. Esse mamífero pode viver mais de 50 anos.\"",
+    "enunciado": "A expressão \"Esse mamífero\" retoma:",
+    "alternativas": [
+      "um mamífero do texto seguinte",
+      "um animal manso qualquer",
+      "50 anos",
+      "o peixe-boi"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP12 (nível 1). \"Esse mamífero\" substitui \"o peixe-boi\" (D). B generaliza. C é outra informação. A aponta para algo que não existe."
+  },
+  {
+    "chave": "q356",
+    "id": "N7-LP-356",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Texto: \"Ana encontrou um gatinho na rua. Ana levou o gatinho para casa. Ana deu leite ao gatinho.\"",
+    "enunciado": "Qual reescrita evita as repetições sem deixar dúvida?",
+    "alternativas": [
+      "\"Ana encontrou um gatinho na rua. Ana levou para casa. Ana deu leite.\"",
+      "\"Ana encontrou um gatinho na rua. Ele levou ela para casa e deu leite.\"",
+      "\"Encontrou um gatinho na rua. Levou para casa. Deu leite.\"",
+      "\"Ana encontrou um gatinho na rua. Ela o levou para casa e lhe deu leite.\""
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP12 (nível 2). \"Ela\", \"o\" e \"lhe\" retomam Ana e o gatinho sem ambiguidade (D). B inverte quem faz a ação. C apaga quem fez. A mantém a repetição de Ana."
+  },
+  {
+    "chave": "q357",
+    "id": "N7-LP-357",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto: \"O prefeito se reuniu com a diretora da escola. Ela pediu mais merendeiras, e ele prometeu contratar três. A promessa foi registrada em ata.\"",
+    "enunciado": "As palavras \"Ela\", \"ele\" e \"A promessa\" retomam, respectivamente:",
+    "alternativas": [
+      "o prefeito; a diretora; a reunião",
+      "a diretora; o prefeito; a contratação de três merendeiras",
+      "a escola; o prefeito; o pedido de merendeiras",
+      "a diretora; a escola; a ata"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP12 (nível 3). \"Ela\" é a diretora, \"ele\" o prefeito, e \"a promessa\" resume \"contratar três\" (B). A troca as pessoas. C e D erram um dos referentes."
+  },
+  {
+    "chave": "q358",
+    "id": "N7-LP-358",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma menina de Maceió disse \"Vou ali na bodega\"; uma prima de Curitiba disse \"Vou ali no mercadinho\".",
+    "enunciado": "O que mostra essa diferença?",
+    "alternativas": [
+      "Que a prima de Curitiba falou errado.",
+      "Que a menina de Maceió falou errado.",
+      "Que há variação regional no vocabulário.",
+      "Que as duas falaram de lugares diferentes por engano."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP55 (nível 1). As palavras variam de região para região (C). B e A são preconceito linguístico. D ignora a variação."
+  },
+  {
+    "chave": "q359",
+    "id": "N7-LP-359",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Fala 1 (no grupo de amigos): \"Mó legal o rolê de ontem!\"\nFala 2 (num e-mail à diretora): \"O passeio de ontem foi muito proveitoso.\"",
+    "enunciado": "Por que a mesma pessoa falou de modos diferentes?",
+    "alternativas": [
+      "Porque passeio e rolê são coisas diferentes.",
+      "Porque esqueceu as gírias ao escrever o e-mail.",
+      "Porque a fala 1 está errada e a fala 2, certa.",
+      "Porque adequou a linguagem à situação e ao interlocutor."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP55 (nível 2). Informal entre amigos, formal com a diretora (D). B não explica a escolha. C é preconceito linguístico. A: falam do mesmo passeio."
+  },
+  {
+    "chave": "q360",
+    "id": "N7-LP-360",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Num vídeo, um influenciador zomba do jeito de falar de pessoas do interior, imitando o sotaque para fazer rir.",
+    "enunciado": "Qual avaliação é mais adequada?",
+    "alternativas": [
+      "É uma aula de norma-padrão para quem mora no interior.",
+      "É só humor, e o sotaque do interior é mesmo errado.",
+      "É preconceito linguístico: todo falar é legítimo e não deve ser ridicularizado.",
+      "É adequado, porque a internet é um espaço informal."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP55 (nível 3). Ridicularizar um falar é preconceito linguístico (C). B reforça o preconceito. A confunde zombaria com ensino. D: a informalidade não autoriza o desrespeito."
+  }
+]

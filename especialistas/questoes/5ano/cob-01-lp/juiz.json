@@ -1,0 +1,226 @@
+{
+ "q001": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Expressão em narrativa curta, distratores claros."
+ },
+ "q002": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Sentido figurado em poema, nível 4 pela escala."
+ },
+ "q003": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Expressão idiomática bem apoiada no contexto."
+ },
+ "q004": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Expressão em notícia; nível 5 plausível (entre 4 e 6 da escala)."
+ },
+ "q005": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. A frase final ('Ele não esconde nada') é repetida no gabarito, o que facilita: mudar para nível 4 e bloom ENTENDER (inferir sentido de expressão). Nota: 'Descritor D3 (nível 4). ...'. Alternativa: manter nível 6 só se apagar a frase final do texto e trocar na nota 'como confirma a frase final' por 'como mostram as lembranças que ele conta'."
+ },
+ "q006": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Assunto de notícia, nível 2 pela escala."
+ },
+ "q007": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Assunto em carta, nível 3 pela escala."
+ },
+ "q008": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. A escala põe assunto em poemas a partir do nível 5: mudar para nível 5; nota: 'Descritor D6 (nível 5). ...'."
+ },
+ "q009": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Assunto inferido em poema, nível 5 pela escala."
+ },
+ "q010": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Tema/moral de fábula, nível 6 pela escala."
+ },
+ "q011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Tema inferido em crônica; ok. Leve: o irmão 'jogava' não diz celular, mas o gabarito segue defensável."
+ },
+ "q012": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Tema de conto exigindo síntese, nível 8 plausível."
+ },
+ "q013": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Basta ler a assinatura 'Mamãe': mudar para nível 3; nota 'Descritor D10 (nível 3). ...'. O distrator C 'O gato' não é plausível: trocar por 'O pai' e na nota 'C não aparece no texto.' (D continua 'não aparece no texto')."
+ },
+ "q014": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Interlocutor explícito no vocativo: mudar para nível 3; nota 'Descritor D10 (nível 3). ...'."
+ },
+ "q015": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Locutor explícito na assinatura e em 'meus 10 anos': mudar para nível 3; nota 'Descritor D10 (nível 3). ...'."
+ },
+ "q016": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Registro informal com marcas regionais, sem estereótipo."
+ },
+ "q017": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Locutor, interlocutor e registro formal; ok."
+ },
+ "q018": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Humor em piada, nível 5 pela escala."
+ },
+ "q019": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Duplo sentido de 'com', humor claro."
+ },
+ "q020": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Humor em piada; distratores plausíveis."
+ },
+ "q021": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Humor em tirinha descrita; ok."
+ },
+ "q022": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ironia em narrativa, nível 7 plausível."
+ },
+ "q023": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Assunto comum explícito a notícia e cartaz; nível 4 plausível pela facilidade."
+ },
+ "q024": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Poema x verbete, tratamento diferente; ok."
+ },
+ "q025": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Notícia x diário sobre a mesma chuva; ok."
+ },
+ "q026": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. O texto 2 é informação nutricional, não lista de ingredientes: trocar B por 'O texto 2, com a informação nutricional'. Nota de B fica igual."
+ },
+ "q027": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Carta do leitor x notícia, opinião x fato; nível 8 pela escala."
+ },
+ "q028": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 'Contam os povos indígenas' generaliza povos diversos: trocar por 'Contam os indígenas tupis que...'. Resto ok."
+ }
+}

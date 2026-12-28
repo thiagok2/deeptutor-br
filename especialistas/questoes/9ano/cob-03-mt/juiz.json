@@ -1,0 +1,202 @@
+{
+ "q047": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "18×25=450; 450−382=68 conferido; distratores coerentes (407, 832, 78 por empréstimo esquecido)."
+ },
+ "q048": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Princípio multiplicativo 3×4=12; distratores explicados (A fraco, mas aceitável)."
+ },
+ "q049": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Potenciação 2⁵=32 conferida; distratores 10, 25, 64 explicados."
+ },
+ "q050": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "60+15−27=48 conferido (48+27−15=60); distratores 72, 102, 18 corretos. ANALISAR aceitável (inverter operações)."
+ },
+ "q051": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Gabarito 1/4 e figura ok, mas parte-todo com figura hachurada é habilidade do nível 2 na escala; nível 1 abaixo. Nível ajustado para 2, como o juiz sugeriu."
+ },
+ "q052": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Gabarito 2/5 e figura ok (5 partes, 2 pintadas), mas parte-todo com figura é nível 2 na escala. Nível ajustado para 2, como o juiz sugeriu."
+ },
+ "q053": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "13/30 correto, distratores ok; parte-todo sem figura (e com 17 implícito) não é mais fácil que o nível 2 da escala. Nível ajustado para 2, como o juiz sugeriu."
+ },
+ "q054": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Significado do denominador; gabarito e distratores ok; nível 2 plausível."
+ },
+ "q055": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3/4 correto; fração como quociente é mais exigente que parte-todo (nível 2 na escala); nível 3 mais plausível. Nível ajustado para 3, como o juiz sugeriu."
+ },
+ "q056": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Razão 2:3 → 3/5 do total; distratores ok; nível 3 e ANALISAR ok."
+ },
+ "q057": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "12 lajotas, 3 roxas = 3/12 = 1/4; figura confere (4×3, 3 roxas); distratores ok."
+ },
+ "q058": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "2,50+1,75=4,25; A (2,05+1,75=3,80), C (3+1,75), D (subtração) conferidos; nível 4 bate com a escala."
+ },
+ "q059": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "1,2×3=3,6; distratores ok; nível 5 bate com a escala (multiplicação de racionais)."
+ },
+ "q060": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3/4 correto e distratores ok, mas a escala põe soma de frações com denominadores diferentes no nível 7; nível 5 baixo demais. Nível ajustado para 7, como o juiz sugeriu."
+ },
+ "q061": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,6÷0,2=3; D (6÷0,2=30) conferido; nível 6 plausível (escala põe quociente de racionais em situação-problema no 7, cálculo direto é mais fácil)."
+ },
+ "q062": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "10/15+9/15=19/15; distratores 6/15, 5/8, 5/15 conferidos; nível 7 bate com a escala."
+ },
+ "q063": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3/4×2=3/2; distratores 3/8, 2/3, 1/4 (=3/4−1/2) conferidos; nível 7 ok."
+ },
+ "q064": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,25+1,2−0,09=1,36; A=1,6, C=0,55, D=1,54 conferidos; nível 8 bate exatamente com a escala."
+ },
+ "q065": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Sistema correto (x=19, y=13); distratores ok, mas associar problema a sistema linear é nível 5 na escala. Nível ajustado para 5, como o juiz sugeriu."
+ },
+ "q066": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Sistema correto (p=2, c=9 conferidos); distratores ok, mas a habilidade é nível 5 na escala. Nível ajustado para 5, como o juiz sugeriu."
+ },
+ "q067": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Sistema correto (15 carros, 10 motos); distratores ok, mas a habilidade é nível 5 na escala. Nível ajustado para 5, como o juiz sugeriu."
+ },
+ "q068": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Sistema correto (24 e 16); distratores ok. Nota diz 'troca 8 a mais por 8 vezes', mas o texto fala em diferença; aceitável. Nota corrigida conforme sugestão."
+ },
+ "q069": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Sistema correto (20 adultos, 30 crianças: 400+360=760); distratores ok."
+ },
+ "q070": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "p=2a e (p+5)+(a+5)=40 → a=10, p=20; distratores ok; nível 6 e ANALISAR adequados."
+ },
+ "q071": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "a+e=20, 3a−e=36 → 14 acertos e 6 erros (42−6=36); distratores ok; nível 6 adequado."
+ }
+}

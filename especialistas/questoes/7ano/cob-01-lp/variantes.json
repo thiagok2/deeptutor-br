@@ -1,0 +1,572 @@
+[
+  {
+    "chave": "q301",
+    "id": "N7-LP-301",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "CORURIPE. Um grupo de voluntários plantou 500 mudas de árvores nativas às margens do rio, no sábado, para proteger a nascente que abastece a cidade.",
+    "enunciado": "Onde as mudas foram plantadas?",
+    "alternativas": [
+      "Às margens do rio",
+      "Na praça da cidade",
+      "No pátio da escola",
+      "Dentro da nascente"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF69LP03 (nível 1). O texto diz \"às margens do rio\" (A). B e C são lugares que não aparecem. D confunde o lugar com o que se quer proteger."
+  },
+  {
+    "chave": "q302",
+    "id": "N7-LP-302",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A ponte que liga dois bairros de uma cidade do litoral foi interditada ontem pela Defesa Civil, depois que moradores notaram rachaduras na estrutura. Os ônibus estão fazendo um desvio de 4 km. A prefeitura promete uma vistoria até sexta-feira.",
+    "enunciado": "Por que a ponte foi interditada?",
+    "alternativas": [
+      "Porque a ponte liga dois bairros.",
+      "Porque os ônibus passaram a fazer um desvio.",
+      "Porque a prefeitura marcou uma vistoria.",
+      "Porque moradores notaram rachaduras na estrutura."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP03 (nível 2). O texto apresenta as rachaduras como o motivo da interdição (D). B é consequência da interdição. C é o que vai acontecer depois. A é uma informação sobre a ponte, não a causa."
+  },
+  {
+    "chave": "q303",
+    "id": "N7-LP-303",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lide de uma notícia: \"Na madrugada de terça-feira, um caminhão carregado de laranjas tombou na rodovia que liga Arapiraca a Palmeira dos Índios. O motorista não se feriu.\"",
+    "enunciado": "Que pergunta do lide a notícia ainda não respondeu?",
+    "alternativas": [
+      "O que o caminhão levava?",
+      "Quando o caminhão tombou?",
+      "Onde o caminhão tombou?",
+      "Por que o caminhão tombou?"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP03 (nível 3). O lide informa quando, onde e o quê, mas não a causa (D). B, C e A já estão respondidas no trecho."
+  },
+  {
+    "chave": "q304",
+    "id": "N7-LP-304",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Manchete: \"INACREDITÁVEL! Gato de rua invade loja e CAUSA CAOS no centro!\"",
+    "enunciado": "Qual é o objetivo principal dessa manchete?",
+    "alternativas": [
+      "Informar o fato com precisão e calma",
+      "Chamar a atenção do leitor com exagero",
+      "Explicar as causas do problema",
+      "Apresentar dados de uma pesquisa"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP01 (nível 1). Letras maiúsculas, exclamação e \"caos\" buscam impacto (B). A é o oposto do que a manchete faz. C e D não aparecem nela."
+  },
+  {
+    "chave": "q305",
+    "id": "N7-LP-305",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP01",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Dois jornais sobre o mesmo fato:\nJornal 1: \"Escola municipal tem telhado danificado após chuva; aulas seguem em outro prédio.\"\nJornal 2: \"DESCASO TOTAL: telhado DESABA e crianças ficam ao relento!\"",
+    "enunciado": "O que distingue a proposta do jornal 2?",
+    "alternativas": [
+      "Ele dá mais informações que o jornal 1.",
+      "Ele exagera o fato para provocar indignação.",
+      "Ele é mais imparcial que o jornal 1.",
+      "Ele informa onde as aulas vão continuar."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP01 (nível 2). \"Desaba\" e \"ao relento\" aumentam o fato e buscam revolta (B). A: o jornal 2 informa menos. C: ele é menos imparcial. D é o que o jornal 1 faz."
+  },
+  {
+    "chave": "q306",
+    "id": "N7-LP-306",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP01",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Sobre a mesma obra, dois veículos publicaram:\nJornal: \"Obra da creche custou o dobro do previsto, segundo contratos obtidos pela reportagem; moradores contam que ela está parada há um ano.\"\nSite: \"ESCÂNDALO! Dinheiro da creche SUMIU!\"",
+    "enunciado": "Qual comparação entre as duas publicações é mais adequada?",
+    "alternativas": [
+      "O site é mais completo, porque vai direto ao ponto.",
+      "O jornal cita suas fontes; o site acusa sem provas.",
+      "Os dois são confiáveis, porque tratam da mesma obra.",
+      "O jornal é sensacionalista, porque fala em dobro."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP01 (nível 3). O jornal indica de onde vêm as informações (contratos, moradores); o site afirma um sumiço que não comprova (B). A confunde brevidade com qualidade. C ignora a diferença de apuração. D confunde um dado apurado com exagero."
+  },
+  {
+    "chave": "q307",
+    "id": "N7-LP-307",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto 1: \"Biblioteca do bairro recebe 2 mil livros doados.\"\nTexto 2: \"Em quatro páginas, com entrevistas de leitores, bibliotecários e números do município, a revista mostra como as bibliotecas de bairro estão mudando a rotina dos jovens.\"",
+    "enunciado": "Qual dos textos descreve uma reportagem?",
+    "alternativas": [
+      "O texto 2, porque aprofunda o tema com entrevistas e dados.",
+      "O texto 1, porque informa um fato recente.",
+      "O texto 1, porque é curto e direto.",
+      "Os dois, porque falam de bibliotecas."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP02 (nível 1). A reportagem desenvolve o tema com várias fontes (A). B e C descrevem a notícia. D ignora a diferença entre os gêneros."
+  },
+  {
+    "chave": "q308",
+    "id": "N7-LP-308",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "O mesmo fato foi publicado de dois jeitos:\nNo rádio: \"Atenção, ouvinte: a feira livre deste domingo muda de lugar e vai para a praça da matriz.\"\nNo site: o mesmo aviso, com um mapa do novo local e a lista das ruas fechadas.",
+    "enunciado": "O que o site oferece que o rádio não oferece?",
+    "alternativas": [
+      "A informação mais rápida, no momento em que acontece.",
+      "Recursos visuais, como mapa e lista, para consultar com calma.",
+      "Uma voz que conversa diretamente com o ouvinte.",
+      "Uma opinião sobre a mudança da feira."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP02 (nível 2). Mapa e lista só funcionam no meio escrito e visual (B). A e C são marcas do rádio. D: nenhum dos dois opina."
+  },
+  {
+    "chave": "q309",
+    "id": "N7-LP-309",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP02",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um aluno quer entender por que tantos jovens da cidade deixam de estudar. Ele encontrou:\nI. Uma notícia de 5 linhas: \"Evasão escolar cresce 8% no município\".\nII. Uma reportagem com depoimentos de alunos, de professores e dados de cinco anos.",
+    "enunciado": "Qual texto atende melhor ao objetivo dele, e por quê?",
+    "alternativas": [
+      "O II, porque explica causas e mostra diferentes pontos de vista.",
+      "O I, porque é mais curto e vai direto ao número.",
+      "O I, porque notícias são mais confiáveis que reportagens.",
+      "Os dois atendem igualmente, porque tratam do mesmo tema."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07LP02 (nível 3). Para entender causas, é preciso o aprofundamento da reportagem (A). B confunde rapidez com compreensão. C não tem base. D ignora a diferença de profundidade."
+  },
+  {
+    "chave": "q310",
+    "id": "N7-LP-310",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Cartaz: \"Vacina é proteção. Leve seu filho ao posto de saúde até o dia 30.\" Abaixo, o brasão da prefeitura.",
+    "enunciado": "Quem é o responsável pela campanha?",
+    "alternativas": [
+      "Uma fábrica de vacinas",
+      "A prefeitura",
+      "Um posto de saúde particular",
+      "Os pais dos alunos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF69LP02 (nível 1). O brasão da prefeitura assina o cartaz (B). A, C e D não aparecem no cartaz."
+  },
+  {
+    "chave": "q311",
+    "id": "N7-LP-311",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A mesma campanha contra a dengue foi feita em duas peças:\nCartaz: \"Sem água parada, sem mosquito.\"\nVídeo: uma família vira os vasos, tampa a caixa d'água e, no fim, aparece a mesma frase do cartaz.",
+    "enunciado": "O que as duas peças têm em comum?",
+    "alternativas": [
+      "O mesmo jeito de mostrar a mensagem, só com texto.",
+      "O mesmo slogan e o mesmo objetivo: evitar água parada.",
+      "A venda de um produto contra o mosquito.",
+      "O mesmo público-alvo: só crianças."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF69LP02 (nível 2). O slogan se repete e une as duas peças (B). A: o vídeo usa cenas e o cartaz, texto. C: não há produto. D: a campanha fala com todos os moradores."
+  },
+  {
+    "chave": "q312",
+    "id": "N7-LP-312",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Dois anúncios de tênis:\nAnúncio 1: \"9 em cada 10 adolescentes já escolheram o Tênis Raio. Só falta você!\"\nAnúncio 2: \"Tênis Trilha: solado testado por 500 km em laboratório.\"",
+    "enunciado": "Qual afirmação avalia corretamente as estratégias dos dois anúncios?",
+    "alternativas": [
+      "O 1 apela ao desejo de seguir o grupo; o 2 usa um dado sobre o produto.",
+      "O 1 usa um dado técnico; o 2 apela ao desejo de seguir o grupo.",
+      "Os dois usam só dados técnicos sobre o produto.",
+      "Os dois usam a fala de um atleta famoso."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF69LP02 (nível 3). \"Só falta você\" apela ao pertencimento; o teste de 500 km é argumento sobre o produto (A). B inverte as estratégias. C ignora o apelo do anúncio 1. D: nenhum cita atleta."
+  },
+  {
+    "chave": "q313",
+    "id": "N7-LP-313",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha: o pai pergunta ao filho se ele arrumou o quarto. O filho responde: \"Arrumei!\". No último quadro, ele empurra a bagunça para baixo da cama.",
+    "enunciado": "Onde está o humor da tirinha?",
+    "alternativas": [
+      "O filho não entende a pergunta do pai.",
+      "O pai não sabe o que é um quarto arrumado.",
+      "O quarto já estava arrumado desde o início.",
+      "O filho diz que arrumou, mas só escondeu a bagunça."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP05 (nível 1). O humor vem da diferença entre o que ele diz e o que faz (D). B, C e A não correspondem às cenas."
+  },
+  {
+    "chave": "q314",
+    "id": "N7-LP-314",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Charge: um rio cheio de garrafas e sacolas. Um peixe, com um cartaz, diz: \"Procura-se: água.\"",
+    "enunciado": "Qual é a crítica da charge?",
+    "alternativas": [
+      "A falta de chuva na região",
+      "A poluição dos rios pelo lixo",
+      "A pesca proibida no rio",
+      "O excesso de peixes no rio"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF69LP05 (nível 2). O peixe não acha água por causa do lixo (B). A: o rio está cheio. C e D não aparecem."
+  },
+  {
+    "chave": "q315",
+    "id": "N7-LP-315",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Meme: foto de um aluno sorrindo, com a legenda: \"Eu quando o professor diz que a prova vai ser em dupla\". Abaixo, outra foto do mesmo aluno, assustado: \"Eu quando ele sorteia as duplas\".",
+    "enunciado": "O humor do meme depende de o leitor perceber que:",
+    "alternativas": [
+      "O aluno não gosta de fazer provas.",
+      "O aluno contava escolher um colega que o ajudasse.",
+      "O professor sorteia as notas da prova.",
+      "O aluno prefere fazer a prova sozinho."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF69LP05 (nível 3). O susto revela a expectativa frustrada de escolher a dupla (B). A não explica a alegria inicial. C confunde duplas com notas. D contradiz o primeiro quadro."
+  },
+  {
+    "chave": "q316",
+    "id": "N7-LP-316",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Provavelmente vai chover no fim de semana.\"",
+    "enunciado": "A palavra \"provavelmente\" indica:",
+    "alternativas": [
+      "Tempo passado",
+      "Certeza absoluta",
+      "Ordem",
+      "Possibilidade"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07LP14 (nível 1). \"Provavelmente\" marca algo possível, não garantido (D). B é o contrário. C e A não têm relação com a palavra."
+  },
+  {
+    "chave": "q317",
+    "id": "N7-LP-317",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP14",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas frases de um comentário sobre o novo ginásio:\n1. \"O ginásio tem 500 lugares.\"\n2. \"Felizmente, o ginásio finalmente ficou pronto.\"",
+    "enunciado": "O que as palavras \"felizmente\" e \"finalmente\" mostram na frase 2?",
+    "alternativas": [
+      "Uma informação sobre o tamanho do ginásio.",
+      "A satisfação de quem escreve e a ideia de que a obra demorou.",
+      "Uma dúvida sobre a data de inauguração.",
+      "Que o ginásio é o maior da cidade."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP14 (nível 2). \"Felizmente\" avalia, e \"finalmente\" sugere espera longa (B). A é o que a frase 1 informa. C: não há dúvida. D não aparece."
+  },
+  {
+    "chave": "q318",
+    "id": "N7-LP-318",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP14",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um aluno escreveu num artigo de opinião: \"É óbvio que todos os jovens odeiam ler.\" A professora sugeriu reescrever.",
+    "enunciado": "Qual reescrita é mais adequada para um texto argumentativo cuidadoso?",
+    "alternativas": [
+      "\"É claro que todos os jovens odeiam ler.\"",
+      "\"Muitos jovens parecem ler pouco, segundo algumas pesquisas.\"",
+      "\"Com certeza nenhum jovem gosta de ler.\"",
+      "\"Todo mundo sabe que jovem não lê.\""
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07LP14 (nível 3). \"Muitos\", \"parecem\" e a fonte suavizam a generalização (B). A, C e D mantêm a certeza absoluta sem base."
+  },
+  {
+    "chave": "q319",
+    "id": "N7-LP-319",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Trecho: \"Naquela noite de São João, enquanto as fogueiras estalavam no terreiro, Zeca decidiu contar o segredo ao avô.\"",
+    "enunciado": "Quando acontece a cena?",
+    "alternativas": [
+      "Numa tarde de chuva",
+      "Numa manhã de domingo",
+      "No dia do aniversário do avô",
+      "Numa noite de São João"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP47 (nível 1). O trecho começa com \"naquela noite de São João\" (D). B, C e A não aparecem."
+  },
+  {
+    "chave": "q320",
+    "id": "N7-LP-320",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Resumo de um conto: Lia quer participar do concurso de dança, mas a mãe proíbe, com medo de que ela se machuque. Lia treina escondida. No dia do concurso, a mãe aparece na plateia e aplaude.",
+    "enunciado": "Qual é o conflito do conto?",
+    "alternativas": [
+      "A falta de vagas no concurso de dança",
+      "O medo de Lia de se machucar",
+      "O desejo de Lia de dançar contra a proibição da mãe",
+      "A briga de Lia com as colegas de dança"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP47 (nível 2). O conflito opõe o desejo de Lia à proibição da mãe (C). B: o medo é da mãe. A e D não aparecem no resumo."
+  },
+  {
+    "chave": "q321",
+    "id": "N7-LP-321",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho: \"Marta abriu a porta devagar. Ela não sabia, mas o irmão estava escondido atrás do sofá, segurando o riso, pronto para dar o susto.\"",
+    "enunciado": "Que tipo de narrador conta a história?",
+    "alternativas": [
+      "Um narrador que só vê o que Marta vê",
+      "Marta, narrando em 1ª pessoa",
+      "O irmão, narrando em 1ª pessoa",
+      "Um narrador em 3ª pessoa que sabe o que a personagem ignora"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP47 (nível 3). O narrador conta de fora (\"ela\") e revela o que Marta não sabe (D). B e C: o texto não usa \"eu\". A: ele mostra o irmão escondido, que Marta não vê."
+  },
+  {
+    "chave": "q322",
+    "id": "N7-LP-322",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Fábula (Esopo, recontada): o leão poupou um ratinho que o tinha acordado. Dias depois, preso numa rede, o leão foi salvo pelo ratinho, que roeu as cordas.",
+    "enunciado": "Que valor a fábula transmite?",
+    "alternativas": [
+      "Os animais pequenos devem fugir dos grandes.",
+      "Quem é forte não precisa de ninguém.",
+      "Uma boa ação pode ser retribuída, até por quem parece fraco.",
+      "É melhor não acordar quem está dormindo."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP44 (nível 1). O ratinho retribui a bondade do leão (C). B é desmentida pela história. A e D se prendem a detalhes e perdem a lição."
+  },
+  {
+    "chave": "q323",
+    "id": "N7-LP-323",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Conto: Juca achou uma carteira com dinheiro no ônibus. Os amigos disseram para ele ficar com tudo. Juca procurou o dono pelo documento e devolveu a carteira. O dono ofereceu uma recompensa, mas Juca recusou.",
+    "enunciado": "Que valor o conto destaca?",
+    "alternativas": [
+      "A coragem de andar de ônibus sozinho",
+      "A amizade, porque Juca ouviu os amigos",
+      "A esperteza, porque Juca achou o dono",
+      "A honestidade, mesmo sem ganhar nada em troca"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP44 (nível 2). Juca devolve e recusa a recompensa (D). B: ele não segue os amigos. C reduz a atitude a esperteza. A não está no conto."
+  },
+  {
+    "chave": "q324",
+    "id": "N7-LP-324",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Crônica: no ponto de ônibus, uma senhora reclama dos jovens \"que só olham o celular\". Minutos depois, ela se atrapalha com o aplicativo do ônibus e um rapaz, de fone no ouvido, a ajuda com paciência. Ela agradece e guarda o celular em silêncio.",
+    "enunciado": "Que visão a crônica propõe sobre os jovens?",
+    "alternativas": [
+      "Que os mais velhos sempre têm razão sobre os jovens.",
+      "Que os jovens de fato só se interessam pelo celular.",
+      "Que um julgamento apressado pode ser desmentido pela convivência.",
+      "Que é falta de educação usar fone de ouvido em público."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP44 (nível 3). A atitude do rapaz desfaz o preconceito da senhora (C). B e A confirmam o julgamento que a crônica põe em dúvida. D se prende a um detalhe."
+  },
+  {
+    "chave": "q325",
+    "id": "N7-LP-325",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Versos:\n\"Lá vem o vento ventando,\ncarregando a folha a voar.\"",
+    "enunciado": "Que som se repete no começo de várias palavras?",
+    "alternativas": [
+      "O som de \"r\"",
+      "O som de \"l\"",
+      "O som de \"f\"",
+      "O som de \"v\""
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP54 (nível 1). \"Vem\", \"vento\", \"ventando\", \"voar\" (D). B aparece só em \"lá\". C e A quase não aparecem."
+  },
+  {
+    "chave": "q326",
+    "id": "N7-LP-326",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Poema:\n\"Trem de ferro, trem de ferro,\ncorre, corre sem parar,\npassa ponte, passa serra,\nvai chegando devagar.\"",
+    "enunciado": "Que efeito a repetição de palavras produz no poema?",
+    "alternativas": [
+      "Imita o ritmo do trem andando nos trilhos.",
+      "Mostra que o trem está parado na estação.",
+      "Indica que o poeta esqueceu o que ia dizer.",
+      "Cria um clima de silêncio e tristeza."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF69LP54 (nível 2). \"Trem de ferro\", \"corre, corre\", \"passa... passa\" marcam a batida do trem (A). B contradiz \"sem parar\". C não considera o efeito. D: o ritmo é animado."
+  },
+  {
+    "chave": "q327",
+    "id": "N7-LP-327",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Poema visual: a palavra \"chuva\" aparece escrita várias vezes, de cima para baixo, em colunas, com as letras se espalhando na parte de baixo da página.",
+    "enunciado": "Qual é o efeito da forma desse poema?",
+    "alternativas": [
+      "As colunas servem só para economizar espaço na página.",
+      "A repetição mostra que o poeta não sabia outras palavras.",
+      "A disposição das palavras desenha a chuva caindo e molhando o chão.",
+      "A forma não tem relação com o sentido do poema."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP54 (nível 3). No poema visual, a forma reforça o sentido (C). B e A ignoram a intenção. D nega o recurso."
+  },
+  {
+    "chave": "q328",
+    "id": "N7-LP-328",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Verbete: \"Jangada: embarcação de pesca feita de troncos ou tábuas, com vela triangular, usada no litoral do Nordeste.\"",
+    "enunciado": "Qual informação o verbete dá sobre a jangada?",
+    "alternativas": [
+      "Quanto custa uma jangada",
+      "Quem inventou a jangada",
+      "Do que ela é feita e onde é usada",
+      "Como se pesca em alto-mar"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP42 (nível 1). O verbete diz material, vela e lugar de uso (C). B, A e D não aparecem."
+  },
+  {
+    "chave": "q329",
+    "id": "N7-LP-329",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Reportagem de ciência: \"O coração de um beija-flor pode bater mais de mil vezes por minuto. Para comparar, o coração de uma pessoa adulta em repouso bate cerca de 70 vezes.\"",
+    "enunciado": "Por que o texto compara com o coração humano?",
+    "alternativas": [
+      "Para ensinar a medir os batimentos do leitor.",
+      "Para mostrar que o beija-flor é doente.",
+      "Para ajudar o leitor a perceber como mil batidas é muito.",
+      "Para provar que as pessoas são mais fortes."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP42 (nível 2). A comparação com algo conhecido torna o número compreensível (C). B, A e D não correspondem à função da comparação."
+  },
+  {
+    "chave": "q330",
+    "id": "N7-LP-330",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Dois textos sobre o mesmo animal:\nI. \"A tartaruga-verde pode viver mais de 80 anos e volta à praia onde nasceu para pôr seus ovos.\"\nII. \"A tartaruga-verde é o bicho mais incrível do planeta e todo mundo devia amá-la!\"",
+    "enunciado": "Qual texto segue as características da divulgação científica, e por quê?",
+    "alternativas": [
+      "O II, porque desperta o interesse do leitor.",
+      "O I, porque traz informações que podem ser verificadas.",
+      "O II, porque fala diretamente com todo mundo.",
+      "Os dois, porque falam do mesmo animal."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF69LP42 (nível 3). A divulgação científica apresenta dados verificáveis (B). A e C confundem entusiasmo com informação. D ignora a diferença."
+  }
+]

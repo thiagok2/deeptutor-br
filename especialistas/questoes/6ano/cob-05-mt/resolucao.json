@@ -1,0 +1,146 @@
+{
+ "q437": {
+  "resposta": "B",
+  "justificativa": "5 pares em 10 cartões: 5/10 = 1/2.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q438": {
+  "resposta": "C",
+  "justificativa": "14/60 observado; esperado 1/6 = 10/60; diferença normal, sem concluir viés.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q439": {
+  "resposta": "A",
+  "justificativa": "4 verdes = 1/3 do total, total 12, amarelas 8.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q440": {
+  "resposta": "B",
+  "justificativa": "A variável é a característica pesquisada: esporte preferido.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q441": {
+  "resposta": "A",
+  "justificativa": "A fonte indica a origem dos dados.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q442": {
+  "resposta": "B",
+  "justificativa": "8 de 30 alunos = 8/30.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q443": {
+  "resposta": "A",
+  "justificativa": "A legenda associa cores a grupos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q444": {
+  "resposta": "D",
+  "justificativa": "Faltam título e nomes dos eixos para interpretar.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q445": {
+  "resposta": "B",
+  "justificativa": "Eixo começando em 50 exagera a diferença; 55 e 60 são próximos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q446": {
+  "resposta": "A",
+  "justificativa": "Fevereiro 55 é o maior.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q447": {
+  "resposta": "B",
+  "justificativa": "Plástico 45 é o maior.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q448": {
+  "resposta": "B",
+  "justificativa": "120<150<160 aumentou.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q449": {
+  "resposta": "A",
+  "justificativa": "120-80=40.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q450": {
+  "resposta": "C",
+  "justificativa": "+30 por ano; 110 não é dobro de 50; 80 não é dobro de 50.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q451": {
+  "resposta": "D",
+  "justificativa": "A pergunta deve coletar a variável: fruta preferida.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q452": {
+  "resposta": "C",
+  "justificativa": "Linha do aluno, coluna da informação.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q453": {
+  "resposta": "B",
+  "justificativa": "Coleta com toda a população, sem viés.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q454": {
+  "resposta": "D",
+  "justificativa": "Total = 12+8+5 = 25.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q455": {
+  "resposta": "A",
+  "justificativa": "Hora de dormir e acordar mede o sono diretamente.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q456": {
+  "resposta": "D",
+  "justificativa": "Depois de molhar vem o passo 3: sabão e esfregar.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q457": {
+  "resposta": "B",
+  "justificativa": "Sem dinheiro → ramo 'não': lanche de casa.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q458": {
+  "resposta": "C",
+  "justificativa": "5,5<6 → recuperação.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q459": {
+  "resposta": "A",
+  "justificativa": "1→4→7→10 (não passou de 10)→13 passou; escreve 13.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q460": {
+  "resposta": "B",
+  "justificativa": "Verificar se vem carro é o cuidado de segurança.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

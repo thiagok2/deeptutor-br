@@ -1,0 +1,211 @@
+[
+ {
+  "chave": "q433",
+  "texto_base": "Num jogo de roleta da festa junina, a seta parou na cor verde 30 vezes em 120 giradas.",
+  "enunciado": "Qual foi a frequência relativa da cor verde?",
+  "alternativas": [
+   "1/3",
+   "1/4",
+   "30",
+   "1/120"
+  ]
+ },
+ {
+  "chave": "q434",
+  "texto_base": "Um percevejo de metal, jogado na mesa, pode cair de ponta para cima ou deitado. A turma jogou o percevejo 200 vezes, e ele caiu deitado 150 vezes.",
+  "enunciado": "Se ele for jogado mais 40 vezes, quantas vezes, aproximadamente, deve cair deitado?",
+  "alternativas": [
+   "150",
+   "20",
+   "10",
+   "30"
+  ]
+ },
+ {
+  "chave": "q435",
+  "texto_base": "Rita quer saber se um dado está viciado. Ela pensa em três planos:\nI. Lançar o dado 6 vezes e ver se sai cada número uma vez.\nII. Lançar o dado 600 vezes e comparar a frequência de cada número com 1/6.\nIII. Perguntar aos colegas se o dado parece normal.",
+  "enunciado": "Qual plano é o mais adequado?",
+  "alternativas": [
+   "Qualquer um, porque todos dão o mesmo resultado.",
+   "O plano I, porque cada número deve sair uma vez.",
+   "O plano III, porque ouve mais pessoas.",
+   "O plano II, porque usa muitos lançamentos."
+  ]
+ },
+ {
+  "chave": "q436",
+  "texto_base": "Nas três primeiras partidas do campeonato, o time da escola marcou 2, 4 e 3 gols.",
+  "enunciado": "Qual foi a média de gols por partida?",
+  "alternativas": [
+   "2",
+   "9",
+   "4",
+   "3"
+  ]
+ },
+ {
+  "chave": "q437",
+  "texto_base": "As idades dos cinco primos de Davi são 8, 10, 10, 11 e 16 anos.",
+  "enunciado": "Qual é a amplitude dessas idades?",
+  "alternativas": [
+   "10 anos",
+   "8 anos",
+   "16 anos",
+   "11 anos"
+  ]
+ },
+ {
+  "chave": "q438",
+  "texto_base": "Ana tirou 6, 7 e 8 nas três primeiras provas. Ela quer fechar as quatro provas com média 7,5.",
+  "enunciado": "Quanto ela precisa tirar na quarta prova?",
+  "alternativas": [
+   "8",
+   "7,5",
+   "9",
+   "10"
+  ]
+ },
+ {
+  "chave": "q439",
+  "texto_base": "A média de altura de 4 jogadores de vôlei é 1,80 m. Um quinto jogador, com 1,90 m, entrou no grupo.",
+  "enunciado": "O que acontece com a média do grupo?",
+  "alternativas": [
+   "Aumenta, mas fica abaixo de 1,90 m.",
+   "Passa a ser exatamente 1,90 m.",
+   "Continua 1,80 m.",
+   "Diminui, porque o grupo ficou maior."
+  ]
+ },
+ {
+  "chave": "q440",
+  "texto_base": "Uma loja vendeu 12, 15, 9 e 20 bicicletas nos quatro meses do ano passado e 14 bicicletas em cada mês deste ano.",
+  "enunciado": "Em qual período a média mensal de vendas foi maior?",
+  "alternativas": [
+   "Na do ano passado, que tem média maior.",
+   "São iguais, com média 14.",
+   "Na deste ano, que tem média maior.",
+   "Na do ano passado, com média 20."
+  ]
+ },
+ {
+  "chave": "q441",
+  "texto_base": "Os salários de uma pequena empresa são: quatro funcionários com R$ 2 000,00 e o dono com R$ 12 000,00. O anúncio de vaga diz: \"Média salarial de R$ 4 000,00\".",
+  "enunciado": "O anúncio dá uma ideia correta do salário de um funcionário?",
+  "alternativas": [
+   "Não; o salário do dono puxa a média para cima.",
+   "Sim; a média mostra o que cada um ganha.",
+   "Não; a conta da média está errada.",
+   "Sim; o maior salário não muda a média."
+  ]
+ },
+ {
+  "chave": "q442",
+  "texto_base": "A escola tem 800 alunos. Para saber o lanche preferido, a direção vai entrevistar 80 deles, sorteados.",
+  "enunciado": "Nessa pesquisa, os 80 alunos sorteados formam:",
+  "alternativas": [
+   "A população",
+   "A amostra",
+   "A variável",
+   "A frequência"
+  ]
+ },
+ {
+  "chave": "q443",
+  "texto_base": "Uma pesquisa vai perguntar aos moradores de um bairro: \"Quantas pessoas moram na sua casa?\".",
+  "enunciado": "Que tipo de variável é essa?",
+  "alternativas": [
+   "Quantitativa, porque a resposta é um número.",
+   "Qualitativa, porque a resposta é uma palavra.",
+   "Qualitativa, porque fala de pessoas.",
+   "Não é variável, porque cada casa tem um valor."
+  ]
+ },
+ {
+  "chave": "q444",
+  "texto_base": "Para saber se os alunos da escola gostam de futebol, Caio entrevistou só os 30 colegas do time da escola.",
+  "enunciado": "Qual é o problema dessa pesquisa?",
+  "alternativas": [
+   "Não há problema, porque 30 pessoas bastam.",
+   "A amostra é grande demais.",
+   "A pergunta deveria ter alternativas.",
+   "A amostra não representa todos os alunos da escola."
+  ]
+ },
+ {
+  "chave": "q445",
+  "texto_base": "A turma vai pesquisar quanto tempo os alunos do 7º ano passam no celular por dia. Ela vai entrevistar alunos e montar um relatório com tabela e gráfico.",
+  "enunciado": "Qual é a ordem correta das etapas?",
+  "alternativas": [
+   "Escrever o relatório, definir a pergunta, coletar, escolher a amostra, fazer o gráfico",
+   "Definir a pergunta, escolher a amostra, coletar, organizar em tabela e gráfico, escrever o relatório",
+   "Coletar, definir a pergunta, escolher a amostra, escrever o relatório, fazer o gráfico",
+   "Fazer o gráfico, coletar, definir a pergunta, escrever o relatório, escolher a amostra"
+  ]
+ },
+ {
+  "chave": "q446",
+  "texto_base": "Uma escola tem 300 alunos de manhã e 100 à tarde. Para escolher 40 alunos para uma pesquisa sobre o horário do recreio, foram propostos três jeitos:\nI. Sortear 40 alunos só da manhã.\nII. Sortear 30 alunos da manhã e 10 da tarde.\nIII. Sortear 20 alunos de cada turno.",
+  "enunciado": "Qual jeito dá a amostra mais representativa da escola?",
+  "alternativas": [
+   "O II, porque respeita a proporção de cada turno.",
+   "O I, porque a manhã tem mais alunos.",
+   "O III, porque divide igualmente.",
+   "Os três dão o mesmo resultado."
+  ]
+ },
+ {
+  "chave": "q447",
+  "texto_base": "Num gráfico de setores sobre o transporte dos alunos, o setor \"a pé\" ocupa um quarto do círculo.",
+  "enunciado": "Que porcentagem dos alunos vai a pé?",
+  "alternativas": [
+   "4%",
+   "25%",
+   "40%",
+   "75%"
+  ]
+ },
+ {
+  "chave": "q448",
+  "texto_base": "Um gráfico de setores mostra a fruta preferida da turma: banana 50%, maçã 30% e uva 20%.",
+  "enunciado": "Qual fruta tem o maior setor?",
+  "alternativas": [
+   "Maçã",
+   "Banana",
+   "Uva",
+   "Os três setores são iguais"
+  ]
+ },
+ {
+  "chave": "q449",
+  "texto_base": "Numa pesquisa com 40 alunos sobre o gênero de filme preferido, 10 escolheram comédia. O círculo inteiro tem 360°.",
+  "enunciado": "Qual deve ser o ângulo do setor da comédia?",
+  "alternativas": [
+   "90°",
+   "10°",
+   "36°",
+   "40°"
+  ]
+ },
+ {
+  "chave": "q450",
+  "texto_base": "Um gráfico de setores sobre o meio de transporte dos moradores mostra: ônibus 45%, carro 30%, bicicleta 20% e a pé 10%.",
+  "enunciado": "O que há de errado nesse gráfico?",
+  "alternativas": [
+   "Gráfico de setores não serve para porcentagens.",
+   "Bicicleta deveria ter o maior setor.",
+   "As porcentagens somam 105%, mais que o círculo inteiro.",
+   "Não há nada errado."
+  ]
+ },
+ {
+  "chave": "q451",
+  "texto_base": "Numa eleição para representante, 600 alunos votaram. No gráfico de setores, o setor da candidata Lia tem 120°.",
+  "enunciado": "Quantos votos Lia recebeu?",
+  "alternativas": [
+   "60",
+   "120",
+   "300",
+   "200"
+  ]
+ }
+]

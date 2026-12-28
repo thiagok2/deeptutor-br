@@ -1,0 +1,354 @@
+[
+ {
+  "chave": "q001",
+  "texto_base": "A professora escreveu no quadro o número 3 428.",
+  "enunciado": "Qual é a decomposição desse número?",
+  "alternativas": [
+   "3 milhares, 4 centenas, 2 dezenas e 8 unidades",
+   "3 milhares, 2 centenas, 4 dezenas e 8 unidades",
+   "8 milhares, 2 centenas, 4 dezenas e 3 unidades",
+   "3 centenas, 4 dezenas, 2 unidades e 8 décimos"
+  ]
+ },
+ {
+  "chave": "q002",
+  "texto_base": "No convite da festa da escola estava escrito por extenso o número de convidados: dois mil, trezentos e seis.",
+  "enunciado": "Qual decomposição corresponde a esse número?",
+  "alternativas": [
+   "2 000 + 300 + 60",
+   "2 000 + 300 + 6",
+   "200 + 30 + 6",
+   "2 000 + 36"
+  ]
+ },
+ {
+  "chave": "q003",
+  "texto_base": "O número da casa de Joana é 7 254.",
+  "enunciado": "Quanto vale o algarismo 2 nesse número?",
+  "alternativas": [
+   "200",
+   "2",
+   "20",
+   "2 000"
+  ]
+ },
+ {
+  "chave": "q004",
+  "texto_base": "Uma escola tem 4 091 livros na biblioteca.",
+  "enunciado": "Qual algarismo está na ordem das centenas desse número?",
+  "alternativas": [
+   "0",
+   "9",
+   "4",
+   "1"
+  ]
+ },
+ {
+  "chave": "q005",
+  "texto_base": "O estádio da cidade recebeu 36 718 torcedores num jogo.",
+  "enunciado": "Qual algarismo ocupa a 4ª ordem (unidades de milhar) desse número?",
+  "alternativas": [
+   "7",
+   "6",
+   "3",
+   "1"
+  ]
+ },
+ {
+  "chave": "q006",
+  "texto_base": "Um número tem 6 unidades de milhar, 0 centenas, 5 dezenas e 3 unidades.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "6 530",
+   "6 053",
+   "653",
+   "6 503"
+  ]
+ },
+ {
+  "chave": "q007",
+  "texto_base": "Um número tem 2 dezenas de milhar, 4 unidades de milhar, 7 centenas, 0 dezenas e 1 unidade.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "247 001",
+   "24 710",
+   "2 471",
+   "24 701"
+  ]
+ },
+ {
+  "chave": "q008",
+  "texto_base": "A população de uma cidade é de 50 208 habitantes.",
+  "enunciado": "Quantas ordens tem esse número, e em que ordem está o algarismo 5?",
+  "alternativas": [
+   "5 ordens; o 5 está na unidade de milhar.",
+   "4 ordens; o 5 está na unidade de milhar.",
+   "5 ordens; o 5 está na dezena de milhar.",
+   "3 ordens; o 5 está na centena."
+  ]
+ },
+ {
+  "chave": "q009",
+  "texto_base": "Numa atividade, Rui escreveu a soma 30 000 + 4 000 + 200 + 9.",
+  "enunciado": "Que número Rui representou?",
+  "alternativas": [
+   "34 209",
+   "34 290",
+   "3 429",
+   "340 209"
+  ]
+ },
+ {
+  "chave": "q010",
+  "texto_base": "Lia decompôs o número 52 380 assim: 50 000 + ___ + 300 + 80.",
+  "enunciado": "Que número completa a decomposição?",
+  "alternativas": [
+   "2 000",
+   "2",
+   "200",
+   "20 000"
+  ]
+ },
+ {
+  "chave": "q011",
+  "texto_base": null,
+  "enunciado": "Que número é representado por 5 × 1 000 + 7 × 100 + 3 × 1?",
+  "alternativas": [
+   "573",
+   "5 730",
+   "5 703",
+   "15"
+  ]
+ },
+ {
+  "chave": "q012",
+  "texto_base": "A professora pediu para pensar no número 3 450 como dezenas.",
+  "enunciado": "Quantas dezenas há, ao todo, em 3 450?",
+  "alternativas": [
+   "5",
+   "345",
+   "34",
+   "4"
+  ]
+ },
+ {
+  "chave": "q013",
+  "texto_base": "Um caixa de banco recebeu 300 saquinhos, cada um com 10 moedas de R$ 1,00.",
+  "enunciado": "Quantos reais ele recebeu?",
+  "alternativas": [
+   "R$ 300,00",
+   "R$ 3 000,00",
+   "R$ 30 000,00",
+   "R$ 310,00"
+  ]
+ },
+ {
+  "chave": "q014",
+  "texto_base": "Uma fábrica embala lápis em caixas com 100 lápis cada. Hoje foram fabricados 4 700 lápis.",
+  "enunciado": "Quantas caixas completas serão formadas?",
+  "alternativas": [
+   "4 700",
+   "470",
+   "47",
+   "7"
+  ]
+ },
+ {
+  "chave": "q015",
+  "texto_base": null,
+  "enunciado": "Qual é a forma polinomial do número 405 060?",
+  "alternativas": [
+   "4 × 100 000 + 5 × 1 000 + 6 × 100",
+   "4 × 100 000 + 5 × 10 000 + 6 × 10",
+   "4 × 10 000 + 5 × 1 000 + 6 × 10",
+   "4 × 100 000 + 5 × 1 000 + 6 × 10"
+  ]
+ },
+ {
+  "chave": "q016",
+  "texto_base": null,
+  "enunciado": "Que número é representado por 2 × 100 000 + 3 × 10 000 + 8 × 100 + 4 × 1?",
+  "alternativas": [
+   "23 804",
+   "238 004",
+   "230 804",
+   "230 840"
+  ]
+ },
+ {
+  "chave": "q017",
+  "texto_base": "Ana tinha 12 figurinhas e ganhou mais 7 da prima.",
+  "enunciado": "Com quantas figurinhas Ana ficou?",
+  "alternativas": [
+   "84",
+   "5",
+   "18",
+   "19"
+  ]
+ },
+ {
+  "chave": "q018",
+  "texto_base": "Num ônibus havia 35 passageiros. No ponto da praça, desceram 12 e ninguém subiu.",
+  "enunciado": "Quantos passageiros ficaram no ônibus?",
+  "alternativas": [
+   "13",
+   "47",
+   "23",
+   "33"
+  ]
+ },
+ {
+  "chave": "q019",
+  "texto_base": "Pedro tem 48 bolinhas de gude, e Caio tem 30.",
+  "enunciado": "Quantas bolinhas Pedro tem a mais que Caio?",
+  "alternativas": [
+   "8",
+   "78",
+   "48",
+   "18"
+  ]
+ },
+ {
+  "chave": "q020",
+  "texto_base": "Um livro tem 120 páginas. Lia já leu 75.",
+  "enunciado": "Quantas páginas faltam para Lia terminar o livro?",
+  "alternativas": [
+   "55",
+   "195",
+   "45",
+   "35"
+  ]
+ },
+ {
+  "chave": "q021",
+  "texto_base": "Mara ganhou R$ 25,00 da avó e ficou com R$ 80,00.",
+  "enunciado": "Quantos reais Mara tinha antes de ganhar o presente?",
+  "alternativas": [
+   "R$ 65,00",
+   "R$ 105,00",
+   "R$ 55,00",
+   "R$ 45,00"
+  ]
+ },
+ {
+  "chave": "q022",
+  "texto_base": "Um estádio tem 42 500 lugares. No jogo de domingo, 18 760 lugares foram ocupados.",
+  "enunciado": "Quantos lugares ficaram vazios?",
+  "alternativas": [
+   "23 840",
+   "36 260",
+   "61 260",
+   "23 740"
+  ]
+ },
+ {
+  "chave": "q023",
+  "texto_base": "Num jogo, Rui tinha 150 pontos. Na primeira rodada ganhou 75 pontos e, na segunda, perdeu 40.",
+  "enunciado": "Com quantos pontos Rui ficou?",
+  "alternativas": [
+   "265",
+   "185",
+   "115",
+   "35"
+  ]
+ },
+ {
+  "chave": "q024",
+  "texto_base": "A biblioteca da escola tinha 1 245 livros. Recebeu uma doação de 380 livros e, no mesmo mês, emprestou 215 livros.",
+  "enunciado": "Quantos livros ficaram na biblioteca no fim do mês?",
+  "alternativas": [
+   "1 410",
+   "1 840",
+   "650",
+   "1 080"
+  ]
+ },
+ {
+  "chave": "q025",
+  "texto_base": "Ana tinha R$ 10,00 e comprou um sanduíche de R$ 6,50.",
+  "enunciado": "Quanto sobrou para Ana?",
+  "alternativas": [
+   "R$ 3,05",
+   "R$ 4,50",
+   "R$ 16,50",
+   "R$ 3,50"
+  ]
+ },
+ {
+  "chave": "q026",
+  "texto_base": "Na papelaria, um lápis custa R$ 1,25 e um caderno custa R$ 8,50.",
+  "enunciado": "Quanto custam o lápis e o caderno juntos?",
+  "alternativas": [
+   "R$ 10,75",
+   "R$ 7,25",
+   "R$ 9,65",
+   "R$ 9,75"
+  ]
+ },
+ {
+  "chave": "q027",
+  "texto_base": "Na cantina, Caio comprou um suco de R$ 3,75 e um pão de queijo de R$ 4,50. Ele tinha R$ 20,00.",
+  "enunciado": "Quanto Caio gastou?",
+  "alternativas": [
+   "R$ 7,25",
+   "R$ 11,75",
+   "R$ 8,25",
+   "R$ 28,25"
+  ]
+ },
+ {
+  "chave": "q028",
+  "texto_base": "Dona Rosa fez compras de R$ 32,80 e pagou com uma nota de R$ 50,00.",
+  "enunciado": "Quanto Dona Rosa recebeu de troco?",
+  "alternativas": [
+   "R$ 18,80",
+   "R$ 17,20",
+   "R$ 82,80",
+   "R$ 27,20"
+  ]
+ },
+ {
+  "chave": "q029",
+  "texto_base": "Bia tem R$ 15,40 no cofrinho, e Léo tem R$ 9,90.",
+  "enunciado": "Quantos reais Bia tem a mais que Léo?",
+  "alternativas": [
+   "R$ 6,40",
+   "R$ 6,50",
+   "R$ 25,30",
+   "R$ 5,50"
+  ]
+ },
+ {
+  "chave": "q030",
+  "texto_base": "Lucas juntou três quantias: R$ 2,35, R$ 1,80 e R$ 0,90.",
+  "enunciado": "Quanto Lucas juntou ao todo?",
+  "alternativas": [
+   "R$ 5,05",
+   "R$ 4,05",
+   "R$ 4,15",
+   "R$ 6,05"
+  ]
+ },
+ {
+  "chave": "q031",
+  "texto_base": "Seu Zé tinha uma tábua de 2,75 m e cortou um pedaço de 1,4 m.",
+  "enunciado": "Quanto mede o pedaço que sobrou?",
+  "alternativas": [
+   "1,71 m",
+   "1,35 m",
+   "4,15 m",
+   "0,35 m"
+  ]
+ },
+ {
+  "chave": "q032",
+  "texto_base": "No salto em distância, Júlia saltou 3,8 m e Bruna saltou 4,15 m.",
+  "enunciado": "Quantos metros Bruna saltou a mais que Júlia?",
+  "alternativas": [
+   "0,35 m",
+   "3,77 m",
+   "7,95 m",
+   "1,35 m"
+  ]
+ }
+]

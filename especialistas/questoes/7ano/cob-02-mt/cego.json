@@ -1,0 +1,310 @@
+[
+ {
+  "chave": "q333",
+  "texto_base": "Lia pensou num número n, dividiu esse número por 2 e, do resultado, tirou 3.",
+  "enunciado": "Qual expressão mostra o que Lia fez?",
+  "alternativas": [
+   "n/2 − 3",
+   "2n − 3",
+   "n − 3/2",
+   "3 − n/2"
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "No parque, o ingresso custa R$ 15,00 por pessoa, e o estacionamento custa R$ 10,00 por carro.",
+  "enunciado": "Quanto paga, ao todo, um carro com p pessoas?",
+  "alternativas": [
+   "10p + 15",
+   "15p + 10",
+   "25p",
+   "15 + 10 + p"
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "Na equação x + 4 = 10, a letra x é uma incógnita. Na fórmula y = 2x, a letra x é uma variável.",
+  "enunciado": "O que é uma incógnita?",
+  "alternativas": [
+   "Um sinal de operação na conta",
+   "Um número que pode assumir qualquer valor",
+   "Uma letra que sempre vale zero",
+   "Um valor desconhecido que se quer descobrir"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "Para escrever \"o triplo de um número\", Rui escreveu 3 + x.",
+  "enunciado": "O que está errado na expressão de Rui?",
+  "alternativas": [
+   "Faltou somar mais 3: o certo é 3 + x + 3.",
+   "Nada: 3 + x é o triplo de x.",
+   "Triplo é dividir por 3: o certo é x/3.",
+   "Triplo é multiplicar por 3: o certo é 3x."
+  ]
+ },
+ {
+  "chave": "q337",
+  "texto_base": "O perímetro P de um quadrado de lado L é dado por P = 4L.",
+  "enunciado": "O que acontece com o perímetro quando o lado dobra?",
+  "alternativas": [
+   "Continua igual",
+   "Fica 4 vezes maior",
+   "Aumenta só 2 unidades",
+   "Dobra também"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Uma sequência começa assim: 5, 10, 15, 20, …",
+  "enunciado": "Como se obtém cada termo a partir do anterior?",
+  "alternativas": [
+   "Somando 10",
+   "Multiplicando por 2",
+   "Somando 5",
+   "Multiplicando por 5"
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Uma sequência é recursiva quando cada termo é obtido a partir do anterior. Veja quatro sequências:\nI. 1, 3, 9, 27, 81, …\nII. Os dias do mês em que choveu: 2, 5, 6, 11, …\nIII. Os algarismos de π: 3, 1, 4, 1, 5, …\nIV. Os números sorteados no bingo: 12, 45, 3, 30, …",
+  "enunciado": "Qual delas é recursiva?",
+  "alternativas": [
+   "A sequência III",
+   "A sequência II",
+   "A sequência I",
+   "A sequência IV"
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "Na sequência 1, 1, 2, 3, 5, 8, …, cada termo, a partir do terceiro, é a soma dos dois anteriores.",
+  "enunciado": "Qual é o próximo termo?",
+  "alternativas": [
+   "11",
+   "13",
+   "16",
+   "10"
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Uma sequência começa com 3. Cada termo seguinte é o dobro do anterior, menos 1.",
+  "enunciado": "Qual é o quarto termo?",
+  "alternativas": [
+   "9",
+   "17",
+   "24",
+   "18"
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "A sequência dos quadrados é 1, 4, 9, 16, 25, …",
+  "enunciado": "Dá para achar qualquer termo sem conhecer o anterior?",
+  "alternativas": [
+   "Sim: o termo da posição n é n × n.",
+   "Não: é preciso somar 3 ao anterior.",
+   "Não: é preciso dobrar o anterior.",
+   "Sim: o termo da posição n é n + 3."
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "Um aluno afirmou: \"A sequência 2, 4, 6, 8, … só pode ser descrita de forma recursiva, somando 2 ao anterior.\"",
+  "enunciado": "O aluno está certo?",
+  "alternativas": [
+   "Sim: só existe a regra de somar 2.",
+   "Não: ela também pode ser escrita como 2n.",
+   "Não: ela só pode ser escrita como n + 2.",
+   "Sim: sequências de pares são sempre recursivas."
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Num jogo, a primeira rodada vale 5 pontos, e cada rodada vale o dobro da anterior.",
+  "enunciado": "Em qual rodada os pontos passam de 100 pela primeira vez?",
+  "alternativas": [
+   "6ª rodada",
+   "5ª rodada",
+   "20ª rodada",
+   "4ª rodada"
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "No teatro da escola, as poltronas do lado direito de cada fileira recebem os números 2, 4, 6, 8, e assim por diante.",
+  "enunciado": "Que número recebe a poltrona que ocupa a posição n desse lado?",
+  "alternativas": [
+   "n × n",
+   "n + 2",
+   "2n",
+   "4n"
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Num aplicativo de treino de tabuada, no dia n o aluno ganha 3n + 1 estrelas. No 1º dia ganha 4, no 2º ganha 7, e assim por diante.",
+  "enunciado": "Quantas estrelas o aluno ganha no 5º dia?",
+  "alternativas": [
+   "15",
+   "16",
+   "8",
+   "31"
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Com palitos, Lia montou triângulos encostados lado a lado: 1 triângulo usa 3 palitos, 2 triângulos usam 5 e 3 triângulos usam 7.",
+  "enunciado": "Qual expressão dá o número de palitos para n triângulos?",
+  "alternativas": [
+   "3n",
+   "2n + 1",
+   "n + 2",
+   "2n − 1"
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "Na sequência 5, 9, 13, 17, …, o termo geral é 4n + 1.",
+  "enunciado": "Em que posição está o termo 81?",
+  "alternativas": [
+   "20ª",
+   "21ª",
+   "16ª",
+   "81ª"
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Uma sequência tem termo geral 3n − 2, com n = 1, 2, 3, …",
+  "enunciado": "O número 100 aparece nessa sequência?",
+  "alternativas": [
+   "Sim, como 33º termo",
+   "Não, porque 100 é par",
+   "Sim, como 34º termo",
+   "Não, pois 100 não é múltiplo de 3"
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Na aula, a professora escreveu a expressão 2(x + 3).",
+  "enunciado": "Qual expressão é equivalente a ela?",
+  "alternativas": [
+   "2x + 3",
+   "2x + 6",
+   "x + 6",
+   "2x + 5"
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Lia escreveu a soma x + x + x.",
+  "enunciado": "Qual expressão é equivalente?",
+  "alternativas": [
+   "x³",
+   "3x",
+   "x + 3",
+   "9x"
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Para testar se 4x + 4 e 4(x + 1) são equivalentes, Rui colocou x = 2 nas duas.",
+  "enunciado": "Que valores ele encontrou?",
+  "alternativas": [
+   "12 e 12",
+   "12 e 9",
+   "10 e 12",
+   "8 e 12"
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Quatro alunos escreveram expressões para 6x + 12.",
+  "enunciado": "Qual expressão NÃO é equivalente a 6x + 12?",
+  "alternativas": [
+   "6(x + 2)",
+   "6x + 2",
+   "3(2x + 4)",
+   "2(3x + 6)"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "Na lição, apareceu a expressão 5a + 3 − 2a + 4.",
+  "enunciado": "Qual é a forma simplificada?",
+  "alternativas": [
+   "3a + 7",
+   "7a + 7",
+   "3a + 1",
+   "10a"
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Uma receita para 4 pessoas usa 2 xícaras de arroz.",
+  "enunciado": "Quantas xícaras são necessárias para 12 pessoas?",
+  "alternativas": [
+   "24",
+   "4",
+   "10",
+   "6"
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Uma torneira enche um tanque em 6 horas. Foi instalada outra torneira igual, e as duas vão encher o mesmo tanque juntas.",
+  "enunciado": "Em quanto tempo o tanque fica cheio?",
+  "alternativas": [
+   "2 horas",
+   "12 horas",
+   "6 horas",
+   "3 horas"
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Num mapa, a escala é 1 : 50 000, ou seja, 1 cm no mapa vale 50 000 cm na realidade. Duas praças estão a 4 cm de distância no mapa.",
+  "enunciado": "Qual é a distância real entre as praças?",
+  "alternativas": [
+   "20 km",
+   "2 km",
+   "200 km",
+   "0,2 km"
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "No caderno de Rui está a equação x − 7 = 12.",
+  "enunciado": "Qual é o valor de x?",
+  "alternativas": [
+   "−5",
+   "5",
+   "19",
+   "84"
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Ana tem o triplo da idade do irmão. Juntos, os dois têm 32 anos.",
+  "enunciado": "Qual é a idade do irmão?",
+  "alternativas": [
+   "11 anos",
+   "24 anos",
+   "10 anos",
+   "8 anos"
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "O ônibus da excursão custa R$ 900,00. A escola paga R$ 150,00, e cada aluno paga R$ 25,00 do restante.",
+  "enunciado": "Quantos alunos vão à excursão?",
+  "alternativas": [
+   "36",
+   "42",
+   "30",
+   "24"
+  ]
+ }
+]

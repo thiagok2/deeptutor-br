@@ -1,0 +1,572 @@
+[
+  {
+    "chave": "q301",
+    "id": "N3-MT-301",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "No ditado de números, a professora falou: dois mil e cem.",
+    "enunciado": "Como esse número se escreve com algarismos?",
+    "alternativas": [
+      "2 100",
+      "2 010",
+      "20 100",
+      "210"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03MA01 (nível 1). Dois mil e cem: 2 milhares e 1 centena, 2 100 (A). B põe o 1 nas dezenas. C escreve 2 000 e 100 colados. D esquece os milhares."
+  },
+  {
+    "chave": "q302",
+    "id": "N3-MT-302",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na escola Sol estudam 1 205 crianças. Na escola Lua estudam 1 250 crianças.",
+    "enunciado": "Qual escola tem mais crianças?",
+    "alternativas": [
+      "Não dá para saber",
+      "A escola Sol",
+      "As duas têm o mesmo número",
+      "A escola Lua"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA01 (nível 2). Milhares e centenas iguais; nas dezenas, 5 é maior que 0: 1 250 é maior (D). B olha só o último algarismo. C acha que os números são iguais porque usam os mesmos algarismos. A não compara."
+  },
+  {
+    "chave": "q303",
+    "id": "N3-MT-303",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rui pensou num número que fica entre 3 990 e 4 010.",
+    "enunciado": "Qual pode ser o número de Rui?",
+    "alternativas": [
+      "3 909",
+      "3 899",
+      "4 100",
+      "4 001"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA01 (nível 3). 4 001 é maior que 3 990 e menor que 4 010 (D). B e A são menores que 3 990. C é maior que 4 010."
+  },
+  {
+    "chave": "q304",
+    "id": "N3-MT-304",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "No quadro de ordens, Caio colocou 7 centenas, 4 dezenas e 2 unidades.",
+    "enunciado": "Que número Caio formou?",
+    "alternativas": [
+      "7 042",
+      "742",
+      "247",
+      "70 402"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA02 (nível 1). 700 + 40 + 2 = 742 (B). A põe um zero a mais. C inverte a ordem. D escreve cada parte com zeros."
+  },
+  {
+    "chave": "q305",
+    "id": "N3-MT-305",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora escreveu o número 6 308 no quadro e pediu a decomposição.",
+    "enunciado": "Qual decomposição está certa?",
+    "alternativas": [
+      "6 000 + 30 + 8",
+      "6 000 + 300 + 8",
+      "600 + 300 + 8",
+      "6 + 3 + 0 + 8"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA02 (nível 2). 6 milhares, 3 centenas, 0 dezena e 8 unidades (B). A põe o 3 nas dezenas. C põe o 6 nas centenas. D soma os algarismos sem o valor de cada um."
+  },
+  {
+    "chave": "q306",
+    "id": "N3-MT-306",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No jogo de fichas, Ana tem 2 fichas de mil, 13 fichas de dez e 4 fichas de um.",
+    "enunciado": "Que número Ana tem ao todo?",
+    "alternativas": [
+      "2 034",
+      "2 134",
+      "2 314",
+      "3 134"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA02 (nível 3). 2 000 + 130 + 4 = 2 134 (B). A conta as 13 dezenas como 3. C troca a ordem dos algarismos. D soma um milhar a mais."
+  },
+  {
+    "chave": "q307",
+    "id": "N3-MT-307",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na brincadeira do dobro, Lia disse o número 9.",
+    "enunciado": "Quanto é 9 + 9?",
+    "alternativas": [
+      "18",
+      "99",
+      "17",
+      "81"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03MA03 (nível 1). O dobro de 9 é 18 (A). B junta os algarismos. C erra a conta por um. D multiplica 9 × 9."
+  },
+  {
+    "chave": "q308",
+    "id": "N3-MT-308",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Pedro sabe que 5 + 5 = 10.",
+    "enunciado": "Usando o que Pedro sabe, quanto é 5 + 6?",
+    "alternativas": [
+      "10",
+      "11",
+      "56",
+      "12"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA03 (nível 2). 5 + 6 é um a mais que 5 + 5: 11 (B). A repete o resultado conhecido. C junta os algarismos. D soma dois a mais."
+  },
+  {
+    "chave": "q309",
+    "id": "N3-MT-309",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia sabe que 2 × 6 = 12. Ela quer descobrir quanto é 4 × 6 usando esse resultado.",
+    "enunciado": "Quanto é 4 × 6?",
+    "alternativas": [
+      "24",
+      "14",
+      "12",
+      "18"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03MA03 (nível 3). 4 é o dobro de 2, então 4 × 6 é o dobro de 12: 24 (A). B soma 2 a 12. C repete o resultado de 2 × 6. D soma 6 a 12, como se fosse 3 × 6."
+  },
+  {
+    "chave": "q310",
+    "id": "N3-MT-310",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da sala, os números vão de 1 em 1.",
+    "enunciado": "Qual número fica entre o 57 e o 59?",
+    "alternativas": [
+      "56",
+      "58",
+      "60",
+      "509"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA04 (nível 1). Entre 57 e 59 está o 58 (B). A vem antes do 57. C vem depois do 59. D junta o 5 e o 9."
+  },
+  {
+    "chave": "q311",
+    "id": "N3-MT-311",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na reta numérica, Marina estava no número 120 e andou 20 para trás.",
+    "enunciado": "Em que número Marina parou?",
+    "alternativas": [
+      "140",
+      "100",
+      "118",
+      "122"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA04 (nível 2). Andar 20 para trás é tirar 20: 120 − 20 = 100 (B). A anda para a frente. C e D andam só 2."
+  },
+  {
+    "chave": "q312",
+    "id": "N3-MT-312",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na reta numérica de 0 a 100, a professora marcou o número 48.",
+    "enunciado": "O 48 está mais perto do 40 ou do 50?",
+    "alternativas": [
+      "Do 50, porque faltam só 2",
+      "Do 40, porque começa com 4",
+      "Está no meio dos dois",
+      "Do 100, porque é maior"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03MA04 (nível 3). De 48 a 50 faltam 2; de 40 a 48 são 8: está mais perto do 50 (A). B olha só a dezena. C acha que fica no meio. D compara com um número distante."
+  },
+  {
+    "chave": "q313",
+    "id": "N3-MT-313",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Para calcular 40 + 30 de cabeça, Pedro pensou: 4 dezenas mais 3 dezenas.",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "700",
+      "7",
+      "43",
+      "70"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA05 (nível 1). 4 dezenas + 3 dezenas = 7 dezenas = 70 (D). B esquece que são dezenas. C junta os algarismos. A põe zeros a mais."
+  },
+  {
+    "chave": "q314",
+    "id": "N3-MT-314",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para calcular 99 + 25, Rafa fez 100 + 25 e depois tirou 1.",
+    "enunciado": "Qual é o resultado de 99 + 25?",
+    "alternativas": [
+      "125",
+      "124",
+      "126",
+      "1 025"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA05 (nível 2). 100 + 25 = 125; tirando 1, 124 (B). A esquece de tirar 1. C soma 1 em vez de tirar. D junta 100 e 25 com zeros."
+  },
+  {
+    "chave": "q315",
+    "id": "N3-MT-315",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Ana armou a conta 52 − 17 e achou 45. A professora disse que estava errado.",
+    "enunciado": "Qual foi o erro de Ana?",
+    "alternativas": [
+      "Somou as unidades em vez de subtrair",
+      "Fez 7 − 2 nas unidades, sem trocar",
+      "Fez 5 − 1 errado nas dezenas",
+      "Não errou: 52 − 17 dá 45"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA05 (nível 3). Nas unidades, 2 − 7 exige trocar uma dezena; Ana fez 7 − 2 = 5 e chegou a 45, quando o certo é 35 (B). A daria 9 nas unidades. C não explica o 4 das dezenas. D contradiz a professora."
+  },
+  {
+    "chave": "q316",
+    "id": "N3-MT-316",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na cozinha da escola havia 25 bananas. Chegaram mais 10 bananas.",
+    "enunciado": "Quantas bananas há agora?",
+    "alternativas": [
+      "36",
+      "15",
+      "2 510",
+      "35"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA06 (nível 1). 25 + 10 = 35 (D). B subtrai. C junta os números. A erra a soma por um."
+  },
+  {
+    "chave": "q317",
+    "id": "N3-MT-317",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O irmão de Léo tem 15 anos. Léo tem 9 anos.",
+    "enunciado": "Quantos anos o irmão tem a mais que Léo?",
+    "alternativas": [
+      "24",
+      "6",
+      "15",
+      "5"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA06 (nível 2). Comparar é tirar: 15 − 9 = 6 (B). A soma as idades. C dá só a idade do irmão. D erra a subtração."
+  },
+  {
+    "chave": "q318",
+    "id": "N3-MT-318",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num ônibus havia 30 pessoas. No primeiro ponto, desceram 12 e subiram 7.",
+    "enunciado": "Quantas pessoas há no ônibus agora?",
+    "alternativas": [
+      "49",
+      "25",
+      "18",
+      "11"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA06 (nível 3). 30 − 12 = 18; 18 + 7 = 25 (B). A soma todos os números. C esquece os que subiram. D tira também os que subiram."
+  },
+  {
+    "chave": "q319",
+    "id": "N3-MT-319",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Cada mão tem 5 dedos.",
+    "enunciado": "Quantos dedos há em 2 mãos?",
+    "alternativas": [
+      "52",
+      "7",
+      "25",
+      "10"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA07 (nível 1). 2 × 5 = 10 (D). B soma 5 + 2. C multiplica 5 × 5. A junta os números."
+  },
+  {
+    "chave": "q320",
+    "id": "N3-MT-320",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para fazer um bolo, Dona Rosa usa 3 ovos. Ela vai fazer 4 bolos para a festa.",
+    "enunciado": "Quantos ovos ela vai usar?",
+    "alternativas": [
+      "34",
+      "7",
+      "12",
+      "15"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03MA07 (nível 2). 4 × 3 = 12 (C). B soma 3 + 4. A junta os números. D conta 5 bolos."
+  },
+  {
+    "chave": "q321",
+    "id": "N3-MT-321",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No auditório da escola há 4 fileiras com 5 cadeiras em cada uma. 3 cadeiras estão quebradas.",
+    "enunciado": "Quantas cadeiras dá para usar?",
+    "alternativas": [
+      "23",
+      "20",
+      "12",
+      "17"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA07 (nível 3). 4 × 5 = 20 cadeiras; 20 − 3 = 17 (D). B esquece as quebradas. C faz 4 × 3. A soma as quebradas."
+  },
+  {
+    "chave": "q322",
+    "id": "N3-MT-322",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A tia de Bia tem 15 balas para dividir igualmente entre 5 crianças.",
+    "enunciado": "Quantas balas cada criança vai ganhar?",
+    "alternativas": [
+      "20",
+      "10",
+      "3",
+      "75"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03MA08 (nível 1). 15 ÷ 5 = 3 (C). B subtrai 15 − 5. A soma 15 + 5. D multiplica 15 × 5."
+  },
+  {
+    "chave": "q323",
+    "id": "N3-MT-323",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Lucas tem 23 figurinhas e vai colar 4 em cada página do álbum.",
+    "enunciado": "Quantas páginas ele completa e quantas figurinhas sobram?",
+    "alternativas": [
+      "4 páginas e sobram 7",
+      "6 páginas e sobra 1",
+      "5 páginas e sobra 1",
+      "5 páginas e sobram 3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA08 (nível 2). 5 × 4 = 20; 23 − 20 = 3: 5 páginas e sobram 3 (D). B passa do total (6 × 4 = 24). C erra a sobra. A para antes e deixa sobrar mais que 4."
+  },
+  {
+    "chave": "q324",
+    "id": "N3-MT-324",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Tia Rosa fez 36 bombons e vai colocar 4 em cada caixinha. Ela vai vender cada caixinha por 3 reais.",
+    "enunciado": "Quanto ela vai receber se vender todas as caixinhas?",
+    "alternativas": [
+      "12 reais",
+      "9 reais",
+      "27 reais",
+      "108 reais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03MA08 (nível 3). 36 ÷ 4 = 9 caixinhas; 9 × 3 = 27 reais (C). B dá só o número de caixinhas. A divide 36 por 3. D multiplica 36 × 3."
+  },
+  {
+    "chave": "q325",
+    "id": "N3-MT-325",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Joana tem 8 laranjas e deu a metade para a vizinha.",
+    "enunciado": "Quantas laranjas Joana deu?",
+    "alternativas": [
+      "2",
+      "16",
+      "6",
+      "4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03MA09 (nível 1). A metade de 8 é 4 (D). B dobra. C tira só 2. A divide por 4."
+  },
+  {
+    "chave": "q326",
+    "id": "N3-MT-326",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na turma há 25 crianças. A quinta parte delas veio de bicicleta.",
+    "enunciado": "Quantas crianças vieram de bicicleta?",
+    "alternativas": [
+      "5",
+      "20",
+      "30",
+      "125"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03MA09 (nível 2). A quinta parte é dividir por 5: 25 ÷ 5 = 5 (A). B subtrai 25 − 5. C soma 25 + 5. D multiplica 25 × 5."
+  },
+  {
+    "chave": "q327",
+    "id": "N3-MT-327",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Caio ganhou 50 reais. Gastou a décima parte em pipoca e a metade em um brinquedo.",
+    "enunciado": "Quanto dinheiro sobrou para Caio?",
+    "alternativas": [
+      "45 reais",
+      "15 reais",
+      "20 reais",
+      "25 reais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03MA09 (nível 3). Décima parte de 50 = 5; metade de 50 = 25; 50 − 5 − 25 = 20 (C). B lê a décima parte como 10 reais: 50 − 10 − 25. A tira só a pipoca. D tira só o brinquedo."
+  },
+  {
+    "chave": "q328",
+    "id": "N3-MT-328",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na fila do pula-pula, as crianças receberam fichas numeradas: 3, 6, 9, 12. A próxima criança vai receber a ficha seguinte.",
+    "enunciado": "Qual número vai estar na próxima ficha?",
+    "alternativas": [
+      "18",
+      "13",
+      "15",
+      "14"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03MA10 (nível 1). As fichas aumentam de 3 em 3: 12 + 3 = 15 (C). B aumenta de 1. A pula uma ficha. D aumenta de 2."
+  },
+  {
+    "chave": "q329",
+    "id": "N3-MT-329",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No calendário da campanha de leitura, Lia marcou com um X os dias 4, 11 e 18 do mês. Ela marca um dia a cada semana.",
+    "enunciado": "Qual será o próximo dia marcado por Lia?",
+    "alternativas": [
+      "22",
+      "19",
+      "25",
+      "32"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03MA10 (nível 2). A cada semana passam 7 dias: 18 + 7 = 25 (C). B soma 1. A soma 4. D soma 14, pulando uma semana."
+  },
+  {
+    "chave": "q330",
+    "id": "N3-MT-330",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na corrida de rolimã, as placas da descida marcam: 50, 46, 42, ___, 34 metros até a chegada.",
+    "enunciado": "Qual número falta na placa?",
+    "alternativas": [
+      "40",
+      "38",
+      "36",
+      "30"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03MA10 (nível 3). A sequência diminui de 4 em 4: 42 − 4 = 38, e 38 − 4 = 34 (B). A diminui de 2. C acha que o número fica perto do 34. D diminui de 4 a partir do 34."
+  }
+]

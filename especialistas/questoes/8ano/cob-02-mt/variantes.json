@@ -1,0 +1,686 @@
+[
+  {
+    "chave": "q328",
+    "id": "N8-MT-328",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Fluxograma de uma sequência:\n1. Comece com 2.\n2. Multiplique o último número por 3.\n3. Escreva o resultado e volte ao passo 2.",
+    "enunciado": "Quais são os quatro primeiros termos?",
+    "alternativas": [
+      "2, 6, 10, 14",
+      "2, 5, 8, 11",
+      "2, 6, 18, 54",
+      "3, 6, 9, 12"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA10 (nível 1). 2; 2 × 3 = 6; 6 × 3 = 18; 18 × 3 = 54 (C). B soma 3. A soma 4. D é a tabuada do 3."
+  },
+  {
+    "chave": "q329",
+    "id": "N8-MT-329",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma sequência começa com 100, e cada termo é o anterior menos 7.",
+    "enunciado": "Qual é o 5º termo?",
+    "alternativas": [
+      "79",
+      "65",
+      "72",
+      "93"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA10 (nível 2). 100, 93, 86, 79, 72 (C). B vai até o 6º termo. A para no 4º. D é o 2º termo."
+  },
+  {
+    "chave": "q330",
+    "id": "N8-MT-330",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Na sequência 1, 1, 2, 3, 5, 8, …, cada termo, a partir do 3º, é obtido de um jeito a partir dos termos anteriores.",
+    "enunciado": "Qual é o próximo termo?",
+    "alternativas": [
+      "11",
+      "13",
+      "10",
+      "16"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA10 (nível 2). Cada termo é a soma dos dois anteriores: 5 + 8 = 13 (B). A soma 3 ao último. C soma 2 ao dobro de 4. D dobra o último."
+  },
+  {
+    "chave": "q331",
+    "id": "N8-MT-331",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um fluxograma gera a sequência 3, 7, 15, 31, …",
+    "enunciado": "Qual regra o fluxograma usa?",
+    "alternativas": [
+      "Somar 8 ao termo anterior",
+      "Somar 4 ao termo anterior",
+      "Dobrar o termo anterior",
+      "Dobrar o termo anterior e somar 1"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA10 (nível 2). 3 × 2 + 1 = 7, 7 × 2 + 1 = 15, 15 × 2 + 1 = 31 (D). B só vale do 1º para o 2º. C dá 6, 12, 24. A só vale do 2º para o 3º."
+  },
+  {
+    "chave": "q332",
+    "id": "N8-MT-332",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma sequência recursiva começa com 5. A regra é: \"se o termo é par, divida por 2; se é ímpar, multiplique por 3 e some 1\".",
+    "enunciado": "Qual é o 4º termo dessa sequência?",
+    "alternativas": [
+      "10",
+      "16",
+      "8",
+      "4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA10 (nível 3). 5 → 16 → 8 → 4 (D). B é o 2º termo. C é o 3º. A faz 5 × 2."
+  },
+  {
+    "chave": "q333",
+    "id": "N8-MT-333",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Dois alunos descreveram a sequência 4, 8, 12, 16, …\nPaulo: \"cada termo é o anterior mais 4\".\nRita: \"o termo da posição n é 4n\".",
+    "enunciado": "O que se pode dizer das duas descrições?",
+    "alternativas": [
+      "As duas descrevem a mesma sequência: a de Paulo é recursiva e a de Rita não.",
+      "Só a de Paulo está certa, porque toda sequência é recursiva.",
+      "Só a de Rita está certa, porque usa a letra n.",
+      "Nenhuma está certa, porque a sequência é 4, 8, 16, 32."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA10 (nível 3). As duas geram 4, 8, 12, 16; uma depende do anterior e a outra da posição (A). B e C aceitam só um jeito. D muda a sequência."
+  },
+  {
+    "chave": "q334",
+    "id": "N8-MT-334",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No auditório da escola, a fileira número n tem 2n + 3 cadeiras.",
+    "enunciado": "Quantas cadeiras tem a primeira fileira?",
+    "alternativas": [
+      "3",
+      "5",
+      "2",
+      "6"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA11 (nível 1). 2 × 1 + 3 = 5 (B). A usa n = 0. C usa só o 2. D faz 2 × 3."
+  },
+  {
+    "chave": "q335",
+    "id": "N8-MT-335",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A sequência dos números pares é 2, 4, 6, 8, …",
+    "enunciado": "Qual expressão dá o termo da posição n?",
+    "alternativas": [
+      "2n + 2",
+      "n + 2",
+      "n²",
+      "2n"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA11 (nível 1). Posição 1 → 2, posição 2 → 4: o termo é o dobro da posição (D). B dá 3, 4, 5. C dá 1, 4, 9. A dá 4, 6, 8."
+  },
+  {
+    "chave": "q336",
+    "id": "N8-MT-336",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um estacionamento cobra R$ 10,00 por 1 hora, R$ 14,00 por 2 horas, R$ 18,00 por 3 horas, e assim por diante. O preço de n horas é 4n + 6 reais.",
+    "enunciado": "Quanto paga quem deixa o carro por 12 horas?",
+    "alternativas": [
+      "R$ 48,00",
+      "R$ 120,00",
+      "R$ 22,00",
+      "R$ 54,00"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA11 (nível 2). 4 × 12 + 6 = 54 (D). B faz (4 + 6) × 12. C soma 4 + 12 + 6. A esquece o 6."
+  },
+  {
+    "chave": "q337",
+    "id": "N8-MT-337",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Figuras de uma sequência: a 1ª tem 1 quadradinho, a 2ª tem 4, a 3ª tem 9 e a 4ª tem 16.",
+    "enunciado": "Quantos quadradinhos terá a figura 15?",
+    "alternativas": [
+      "31",
+      "30",
+      "60",
+      "225"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA11 (nível 3). O termo é n²; 15² = 225 (D). B faz 2 × 15. C faz 4 × 15. A soma o 15 ao 16."
+  },
+  {
+    "chave": "q338",
+    "id": "N8-MT-338",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa sequência de termo geral 3n − 1, um aluno quer saber se 59 é um termo.",
+    "enunciado": "59 é termo da sequência?",
+    "alternativas": [
+      "Não, porque 59 é ímpar.",
+      "Sim, é o 59º termo.",
+      "Sim, é o 20º termo.",
+      "Não, porque 59 não é múltiplo de 3."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA11 (nível 3). 3n − 1 = 59 dá n = 20 (C). B confunde valor com posição. A e D usam regras que não valem para 3n − 1."
+  },
+  {
+    "chave": "q339",
+    "id": "N8-MT-339",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma costureira faz 4 camisas por dia; em 2 dias faz 8 e em 5 dias faz 20.",
+    "enunciado": "Como são as grandezas \"dias de trabalho\" e \"camisas feitas\"?",
+    "alternativas": [
+      "Não proporcionais",
+      "Inversamente proporcionais",
+      "Diretamente proporcionais",
+      "Iguais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA12 (nível 1). Dobrando os dias, dobram as camisas: razão constante 4 (C). B seria se uma aumentasse e a outra diminuísse. A ignora a razão constante. D não faz sentido."
+  },
+  {
+    "chave": "q340",
+    "id": "N8-MT-340",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A tabela mostra a idade e a altura de Duda: 2 anos, 85 cm; 4 anos, 100 cm; 8 anos, 125 cm.",
+    "enunciado": "Como são as grandezas \"idade\" e \"altura\"?",
+    "alternativas": [
+      "Diretamente proporcionais, porque as duas aumentam.",
+      "Não proporcionais, porque dobrar a idade não dobra a altura.",
+      "Inversamente proporcionais, porque a altura cresce devagar.",
+      "Diretamente proporcionais, porque a razão é sempre 42,5."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA12 (nível 2). 85/2 ≠ 100/4 ≠ 125/8: a razão muda (B). A acha que crescer junto basta. C usa um critério que não existe. D usa só a primeira razão."
+  },
+  {
+    "chave": "q341",
+    "id": "N8-MT-341",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma turma vai dividir igualmente o custo de R$ 600,00 de uma excursão. Chame de n o número de alunos e de v o valor pago por cada um.",
+    "enunciado": "Qual expressão descreve a relação entre n e v?",
+    "alternativas": [
+      "v = 600n, diretamente proporcionais",
+      "n · v = 600, inversamente proporcionais",
+      "v = n + 600, não proporcionais",
+      "n = v · 600, diretamente proporcionais"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA12 (nível 3). Mais alunos, menor a parte de cada um, e o produto é fixo (B). A, C e D descrevem relações que não correspondem à divisão do custo."
+  },
+  {
+    "chave": "q342",
+    "id": "N8-MT-342",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na escala de uma planta, 1 cm representa 2 m. A sala aparece com 3 cm de comprimento.",
+    "enunciado": "Qual é o comprimento real da sala?",
+    "alternativas": [
+      "6 m",
+      "5 m",
+      "1,5 m",
+      "3 m"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA13 (nível 1). 3 × 2 = 6 (A). B soma. C divide. D repete a medida da planta."
+  },
+  {
+    "chave": "q343",
+    "id": "N8-MT-343",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Com 10 latas de tinta, pintam-se 250 m² de muro.",
+    "enunciado": "Quantas latas são necessárias para 400 m²?",
+    "alternativas": [
+      "25",
+      "16",
+      "40",
+      "4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA13 (nível 2). Cada lata pinta 25 m²; 400 ÷ 25 = 16 (B). A é a área de uma lata. C faz 400 ÷ 10. D faz 400 ÷ 100."
+  },
+  {
+    "chave": "q344",
+    "id": "N8-MT-344",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma ração dura 30 dias para 4 cachorros. Mais 2 cachorros foram adotados, e todos comem a mesma quantidade.",
+    "enunciado": "Quantos dias a mesma ração vai durar?",
+    "alternativas": [
+      "20",
+      "45",
+      "28",
+      "15"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA13 (nível 3). Inversamente proporcional: 30 × 4 = 120; 120 ÷ 6 = 20 (A). B trata como direta. C subtrai 2. D divide 30 por 2."
+  },
+  {
+    "chave": "q345",
+    "id": "N8-MT-345",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Dois triângulos têm um lado de 6 cm e, nesse lado, os ângulos de 50° e 70°, nos dois triângulos.",
+    "enunciado": "Qual caso de congruência garante que os triângulos são congruentes?",
+    "alternativas": [
+      "LAL",
+      "LLL",
+      "ALA",
+      "LLA"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA14 (nível 1). Dois ângulos e o lado entre eles (C). B pede os três lados. A pede dois lados e o ângulo entre eles. D não é caso de congruência."
+  },
+  {
+    "chave": "q346",
+    "id": "N8-MT-346",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Num retângulo, as duas diagonais formam, com os lados, triângulos congruentes pelo caso LAL: dois lados do retângulo e o ângulo reto entre eles.",
+    "enunciado": "O que essa congruência permite concluir?",
+    "alternativas": [
+      "As diagonais são perpendiculares.",
+      "As duas diagonais do retângulo têm a mesma medida.",
+      "Os quatro lados são iguais.",
+      "As diagonais medem o dobro dos lados."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA14 (nível 2). Em triângulos congruentes, os lados correspondentes (as diagonais) são iguais (B). A vale para o losango. C vale para o quadrado. D não decorre da congruência."
+  },
+  {
+    "chave": "q347",
+    "id": "N8-MT-347",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Rui disse: \"Dois triângulos com os três ângulos iguais, 30°, 60° e 90°, são sempre congruentes.\"",
+    "enunciado": "Rui está certo?",
+    "alternativas": [
+      "Sim; o caso AAA garante a congruência.",
+      "Não; eles têm a mesma forma, mas podem ter tamanhos diferentes.",
+      "Sim; triângulos com ângulo reto são sempre congruentes.",
+      "Não; triângulos com ângulo de 90° nunca são congruentes."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA14 (nível 3). Ângulos iguais garantem semelhança, não congruência (B). A inventa um caso. C e D generalizam sem base."
+  },
+  {
+    "chave": "q348",
+    "id": "N8-MT-348",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Com régua e compasso, Téo traçou a bissetriz de um ângulo reto.",
+    "enunciado": "Quanto mede cada ângulo formado pela bissetriz?",
+    "alternativas": [
+      "45°",
+      "90°",
+      "30°",
+      "180°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA15 (nível 1). Metade de 90° (A). B é o ângulo todo. C é um terço. D é o dobro."
+  },
+  {
+    "chave": "q349",
+    "id": "N8-MT-349",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Para construir um ângulo de 60° com régua e compasso, Ana traçou um segmento PQ, abriu o compasso com a medida de PQ e traçou arcos com centro em P e em Q, que se cruzaram no ponto R.",
+    "enunciado": "Por que o ângulo em P mede 60°?",
+    "alternativas": [
+      "Porque os arcos têm a metade de PQ.",
+      "Porque PQR é um triângulo retângulo.",
+      "Porque PQR é um triângulo equilátero.",
+      "Porque o compasso sempre marca 60°."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA15 (nível 2). PQ = PR = QR: triângulo equilátero, com ângulos de 60° (C). B não tem ângulo reto. A erra a abertura. D não tem base."
+  },
+  {
+    "chave": "q350",
+    "id": "N8-MT-350",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Depois de construir um ângulo de 60° com régua e compasso, Lia quer um ângulo de 30°.",
+    "enunciado": "O que ela deve fazer?",
+    "alternativas": [
+      "Traçar a mediatriz de um dos lados do ângulo.",
+      "Traçar a bissetriz do ângulo de 60°.",
+      "Construir outro ângulo de 60° ao lado.",
+      "Medir 30 cm com a régua."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA15 (nível 2). A bissetriz divide 60° em dois de 30° (B). A dá um ângulo reto com o lado. C dá 120°. D confunde medida de ângulo com comprimento."
+  },
+  {
+    "chave": "q351",
+    "id": "N8-MT-351",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Para construir um ângulo de 90° num ponto de uma reta, Caio vai usar régua e compasso.",
+    "enunciado": "Qual construção dá esse ângulo?",
+    "alternativas": [
+      "A bissetriz de um ângulo de 60°.",
+      "A perpendicular à reta que passa pelo ponto.",
+      "Um arco qualquer com centro no ponto.",
+      "A paralela à reta que passa pelo ponto."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA15 (nível 2). A perpendicular forma 90° com a reta (B). A dá 30°. C não determina ângulo. D forma 0°."
+  },
+  {
+    "chave": "q352",
+    "id": "N8-MT-352",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Para construir com régua e compasso um quadrado inscrito numa circunferência, Bia vai traçar dois diâmetros e ligar as suas quatro pontas.",
+    "enunciado": "Como devem ser esses dois diâmetros?",
+    "alternativas": [
+      "Perpendiculares entre si",
+      "Formando um ângulo de 60°",
+      "Formando um ângulo de 30°",
+      "De tamanhos diferentes"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA15 (nível 3). Diâmetros perpendiculares dividem a circunferência em 4 arcos iguais e dão um quadrado (A). B e C dão retângulos que não são quadrados. D: todos os diâmetros têm o mesmo tamanho."
+  },
+  {
+    "chave": "q353",
+    "id": "N8-MT-353",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Para construir um ângulo de 45°, Rafa propôs: traçar a perpendicular a uma reta e, depois, a bissetriz do ângulo reto formado. Duda propôs: construir um ângulo de 60° e tirar 15° com o transferidor.",
+    "enunciado": "Qual proposta usa só régua e compasso?",
+    "alternativas": [
+      "A de Duda",
+      "A de Rafa",
+      "As duas",
+      "Nenhuma"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA15 (nível 3). Perpendicular e bissetriz são construções com régua e compasso (B). A usa transferidor. C inclui a de Duda. D ignora a de Rafa."
+  },
+  {
+    "chave": "q354",
+    "id": "N8-MT-354",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA16",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Fluxograma para construir um hexágono regular:\n1. Trace uma circunferência de raio r.\n2. Marque um ponto P na circunferência.\n3. Com o compasso aberto na medida r e ponta seca no último ponto marcado, marque o próximo ponto na circunferência.\n4. Repita o passo 3 até voltar a P.\n5. Ligue os pontos em ordem.",
+    "enunciado": "Quantos pontos ficam marcados na circunferência?",
+    "alternativas": [
+      "6",
+      "5",
+      "8",
+      "12"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA16 (nível 1). O raio cabe 6 vezes na circunferência (A). B, C e D dariam outros polígonos."
+  },
+  {
+    "chave": "q355",
+    "id": "N8-MT-355",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA16",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "No fluxograma de construção do hexágono regular, a abertura do compasso é igual ao raio da circunferência.",
+    "enunciado": "Por isso, cada lado do hexágono mede:",
+    "alternativas": [
+      "o triplo do raio",
+      "o dobro do raio",
+      "a metade do raio",
+      "o mesmo que o raio"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA16 (nível 1). O lado do hexágono regular inscrito é igual ao raio (D). B confunde com o diâmetro. C divide o raio. A triplica o raio."
+  },
+  {
+    "chave": "q356",
+    "id": "N8-MT-356",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA16",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um aluno escreveu este fluxograma:\n1. Trace uma circunferência de raio 3 cm.\n2. Marque pontos na circunferência com o compasso aberto em 3 cm.\n3. Ligue os pontos.\nO colega seguiu e não chegou a um hexágono.",
+    "enunciado": "Que passo está faltando para o colega acertar?",
+    "alternativas": [
+      "Tirar o passo 1 e começar pelo passo 2.",
+      "Dizer de que cor é a circunferência desenhada.",
+      "Trocar o raio de 3 cm por um raio de 6 cm.",
+      "Marcar cada ponto a partir do anterior até fechar."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA16 (nível 2). Sem a ordem e a repetição, os pontos podem ser marcados de qualquer jeito (D). B não importa. C não resolve. A tira a base da construção."
+  },
+  {
+    "chave": "q357",
+    "id": "N8-MT-357",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA16",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No fluxograma do hexágono regular, depois de marcar os 6 pontos na circunferência, um aluno ligou só um ponto sim, outro não.",
+    "enunciado": "Que figura ele obteve?",
+    "alternativas": [
+      "Um quadrado",
+      "Um triângulo equilátero",
+      "Um hexágono regular",
+      "Um pentágono regular"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA16 (nível 2). Pulando um ponto, sobram 3 vértices igualmente espaçados (B). A teria 4 vértices. C liga todos. D teria 5."
+  },
+  {
+    "chave": "q358",
+    "id": "N8-MT-358",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA16",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Dois fluxogramas para o hexágono regular:\nI. \"Repita 6 vezes: ande 4 cm e gire 60°.\"\nII. \"Trace uma circunferência de raio 4 cm, marque 6 pontos com o compasso aberto em 4 cm, um a partir do outro, e ligue-os.\"",
+    "enunciado": "O que se pode dizer dos dois fluxogramas?",
+    "alternativas": [
+      "Só o II funciona, porque usa compasso.",
+      "Só o I funciona, porque usa giro.",
+      "Os dois constroem um hexágono regular de lado 4 cm.",
+      "Nenhum funciona, porque o giro deveria ser 120°."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA16 (nível 3). Seis giros de 60° fecham 360°, e o raio cabe 6 vezes na circunferência (C). B e A aceitam só um. D confunde o giro com o ângulo interno."
+  },
+  {
+    "chave": "q359",
+    "id": "N8-MT-359",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um ponto está sobre a mediatriz do segmento PQ.",
+    "enunciado": "O que se pode afirmar sobre esse ponto?",
+    "alternativas": [
+      "Está sobre o segmento PQ.",
+      "Está mais perto de P do que de Q.",
+      "É sempre o ponto médio de PQ.",
+      "Está à mesma distância de P e de Q."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08MA17 (nível 1). Todo ponto da mediatriz equidista dos extremos (D). B contradiz a definição. C e A valem só para o ponto médio."
+  },
+  {
+    "chave": "q360",
+    "id": "N8-MT-360",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Duas ruas retas se cruzam formando um ângulo. Um quiosque deve ficar à mesma distância das duas ruas.",
+    "enunciado": "Onde o quiosque pode ficar?",
+    "alternativas": [
+      "Somente no cruzamento das ruas",
+      "Sobre a mediatriz de uma das ruas",
+      "Sobre a bissetriz do ângulo das ruas",
+      "Em qualquer ponto de uma das ruas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA17 (nível 1). A bissetriz reúne os pontos à mesma distância dos dois lados (C). B não faz sentido para uma reta. A é só um dos pontos. D fica a zero de uma rua só."
+  },
+  {
+    "chave": "q361",
+    "id": "N8-MT-361",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No mapa, as escolas ficam nos pontos P e Q, a 8 km uma da outra. Uma biblioteca deve ficar à mesma distância das duas e a 3 km da estrada reta que liga P a Q.",
+    "enunciado": "Quantas posições são possíveis para a biblioteca?",
+    "alternativas": [
+      "Infinitas",
+      "1",
+      "2",
+      "0"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08MA17 (nível 2). Na mediatriz de PQ há dois pontos a 3 km da estrada, um de cada lado (C). B esquece o outro lado. A ignora a condição dos 3 km. D acha impossível."
+  },
+  {
+    "chave": "q362",
+    "id": "N8-MT-362",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Três casas ficam nos pontos P, Q e R. Uma antena deve ficar à mesma distância das três.",
+    "enunciado": "Qual é o lugar da antena?",
+    "alternativas": [
+      "O ponto de encontro das bissetrizes do triângulo PQR",
+      "O ponto de encontro das mediatrizes de PQ e QR",
+      "O ponto médio de PQ",
+      "Qualquer ponto da mediatriz de PQ"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08MA17 (nível 3). Na mediatriz de PQ fica longe igual de P e Q; na de QR, de Q e R; o cruzamento serve às três (B). A equidista dos lados, não das casas. C e D atendem só duas casas."
+  },
+  {
+    "chave": "q363",
+    "id": "N8-MT-363",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um sítio tem duas cercas retas que se encontram num canto. O dono quer pôr um bebedouro à mesma distância das duas cercas e a 10 m do canto. O filho diz que basta marcar a mediatriz do canto.",
+    "enunciado": "O que está errado na ideia do filho?",
+    "alternativas": [
+      "Deveria usar a bissetriz, e não uma mediatriz.",
+      "Nada; a mediatriz resolve o problema.",
+      "Deveria medir 10 m sobre uma das cercas.",
+      "Não há nenhum ponto que atenda às duas condições."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA17 (nível 3). A distância igual às duas cercas está na bissetriz; nela, marca-se o ponto a 10 m do canto (A). B aceita o erro. C põe o bebedouro sobre uma cerca. D ignora a solução."
+  }
+]

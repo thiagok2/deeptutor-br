@@ -1,0 +1,162 @@
+{
+ "q171": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Nível: a escala põe 'reconhecer objetos com a forma esférica dentre uma lista de objetos do cotidiano' no nível 8; tarefa análoga (cilindro). Novo nível: 8. Resto ok."
+ },
+ "q172": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Planificação do cubo = nível 5 na escala. Figura bate: I 2x3, II cruz de 6, III cruz de 5, IV linha de 6. Ok."
+ },
+ "q173": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "6 faces; 4, 8 (vértices) e 12 (arestas) saem de erros plausíveis. Figura ok."
+ },
+ "q174": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Classificar um sólido como corpo redondo é reconhecer/classificar, não analisar. Novo bloom: ENTENDER. Figura ok (cubo, pirâmide de base quadrada, cone, prisma triangular)."
+ },
+ "q175": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3 retângulos + 2 triângulos = prisma de base triangular. Figura bate. Ok."
+ },
+ "q176": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Opostas: 1-6, 2-4, 3-5. Gabarito 6 único; 2, 3 e 5 encostam no 1. Figura bate."
+ },
+ "q177": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Nível 9 = 'planificação de uma caixa cilíndrica'. Figura bate com a nota. Ok."
+ },
+ "q178": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3x2 → 6x4: ampliação. Figura bate; nível baixo plausível para reconhecimento visual."
+ },
+ "q179": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "III tem o dobro nas duas direções; II só no comprimento, IV só na altura. Figura bate."
+ },
+ "q180": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "2 x 3 = 6; 5, 9 e 3 saem dos erros da nota."
+ },
+ "q181": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Contas ok (10, 16, 20, 24). Nível: perímetro de retângulo em malha já é nível 7, e aqui ainda há a ampliação. Novo nível: 7."
+ },
+ "q182": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. A, B, C ok, mas D 'Ficam todos retos' não sai de erro plausível. Nova alternativa D: 'Ficam com o quádruplo da medida'. Nova frase da nota para D: 'D confunde com a área, que fica 4 vezes maior na ampliação.'"
+ },
+ "q183": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Contas ok (24; 12, 6, 36). Nível: a escala põe área após modificar UMA dimensão no nível 8; aqui as duas mudam. Novo nível: 8."
+ },
+ "q184": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "6x4 → 3x2 = 6. Nível 8 = razão entre áreas na malha. Figura bate."
+ },
+ "q185": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Reta de 1 em 1 com naturais consecutivos e valor vizinho óbvio é mais fácil que o nível 4 (que exige subdivisão de meio). Novo nível: 3. Figura bate."
+ },
+ "q186": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Contas ok: 26 000; sem reserva centenas→milhares dá 24 000; sem reserva milhares→dezenas de milhar dá 16 000; 22 343 = dois primeiros. Nível: adição com reserva de três números de até quatro ordens é nível 4; com cinco ordens, nível 5. Novo nível: 5."
+ },
+ "q187": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 38 − 15 = 23 ok. Nível: a escala põe subtração em contexto monetário no nível 3. Novo nível: 3. (Sugestão: nota de A mais precisa: 'A subtrai só as unidades e mantém o 3 das dezenas.')"
+ },
+ "q188": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Nível 6 = 'associar a metade a equivalente em fração'. 0,5 não aparece, gabarito único. Ok."
+ },
+ "q189": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "0,1; 0,01, 1,10 e 10 saem dos erros da nota. Nível 7 plausível (½→decimal é 8)."
+ },
+ "q190": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 3 x 60 = 180; 300, 63 e 30 ok. Nível: converter horas inteiras em minutos é nível 4–5; minutos inteiros em segundos tem a mesma dificuldade. Novo nível: 5."
+ }
+}

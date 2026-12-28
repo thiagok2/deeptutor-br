@@ -1,0 +1,914 @@
+[
+  {
+    "chave": "q337",
+    "id": "N6-LP-337",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Depois do treino, o menino devorou o lanche.\"",
+    "enunciado": "O que o verbo \"devorou\" indica, em vez de \"comeu\"?",
+    "alternativas": [
+      "Que ele não gostou do lanche",
+      "Que ele comeu bem devagar",
+      "Que ele dividiu o lanche",
+      "Que ele comeu muito depressa"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06LP03 (nível 1). \"Devorar\" é comer com pressa e fome (D). B diz o contrário. C e A não estão no sentido da palavra."
+  },
+  {
+    "chave": "q338",
+    "id": "N6-LP-338",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "As palavras \"casa\", \"lar\", \"residência\" e \"barraco\" têm sentidos próximos, mas não são usadas nas mesmas situações.",
+    "enunciado": "Em qual frase \"residência\" é a escolha mais adequada?",
+    "alternativas": [
+      "A residência de papelão caiu com a chuva.",
+      "Depois da viagem, que bom voltar à residência!",
+      "Informe no formulário o endereço da sua residência.",
+      "Mãe, já cheguei na residência, pode abrir!"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP03 (nível 2). \"Residência\" é palavra mais formal, própria de documentos (C). B pede \"lar\" ou \"casa\", com afeto. A pede \"barraco\". D é fala do dia a dia, que pede \"casa\"."
+  },
+  {
+    "chave": "q339",
+    "id": "N6-LP-339",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num texto sobre a enchente, o jornal trocou \"muitas famílias saíram de casa\" por \"muitas famílias fugiram de casa\".",
+    "enunciado": "Que efeito a troca de \"saíram\" por \"fugiram\" produz?",
+    "alternativas": [
+      "Deixa o texto mais neutro e sem emoção.",
+      "Mostra que as famílias saíram para passear.",
+      "Reforça a ideia de perigo e de pressa.",
+      "Indica que as famílias voltaram logo."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP03 (nível 3). \"Fugir\" carrega a ideia de escapar de um perigo (C). B contradiz o contexto. A é o contrário do efeito. D não está no verbo."
+  },
+  {
+    "chave": "q340",
+    "id": "N6-LP-340",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP04",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"O ator famoso chegou ao teatro.\"",
+    "enunciado": "Como fica a expressão \"o ator famoso\" no feminino?",
+    "alternativas": [
+      "a atora famosa",
+      "a atriz famosa",
+      "a ator famosa",
+      "a atriz famoso"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP04 (nível 1). O feminino de ator é atriz, e o adjetivo acompanha: famosa (B). A cria uma forma que não existe. C não flexiona o substantivo. D não flexiona o adjetivo."
+  },
+  {
+    "chave": "q341",
+    "id": "N6-LP-341",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP04",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"Elas cantavam no coral da igreja.\"",
+    "enunciado": "O verbo \"cantavam\" está em que pessoa, número e tempo?",
+    "alternativas": [
+      "1ª pessoa do plural, no passado",
+      "3ª pessoa do plural, no passado",
+      "3ª pessoa do singular, no presente",
+      "3ª pessoa do plural, no futuro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP04 (nível 2). \"Elas\" é 3ª pessoa do plural, e \"-avam\" indica passado (B). A confunde com \"nós\". C erra número e tempo. D erra o tempo."
+  },
+  {
+    "chave": "q342",
+    "id": "N6-LP-342",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Mensagem da avó para a neta: \"Que vestidinho lindinho você ganhou!\"",
+    "enunciado": "O que os diminutivos indicam nessa frase?",
+    "alternativas": [
+      "Carinho e entusiasmo da avó",
+      "Que o vestido é muito pequeno",
+      "Que o vestido é feio",
+      "Que a neta é um bebê"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP04 (nível 3). Aqui o diminutivo mostra afeto, e não tamanho (A). B toma o diminutivo só como tamanho. C contradiz \"lindinho\". D não decorre da frase."
+  },
+  {
+    "chave": "q343",
+    "id": "N6-LP-343",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Os modos do verbo mostram se a frase expressa certeza, desejo ou ordem.",
+    "enunciado": "Qual frase expressa um desejo, com o verbo no subjuntivo?",
+    "alternativas": [
+      "Choveu muito ontem à noite.",
+      "Tomara que chova amanhã.",
+      "Chove todo dia em junho.",
+      "Leve o guarda-chuva hoje."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP05 (nível 1). \"Tomara que chova\" expressa desejo (B). A e C afirmam fatos, no indicativo. D dá uma ordem, no imperativo."
+  },
+  {
+    "chave": "q344",
+    "id": "N6-LP-344",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: \"Se eu tivesse dinheiro, viajaria para Maragogi.\"\nFrase 2: \"Tenho dinheiro e vou viajar para Maragogi.\"",
+    "enunciado": "Qual é a diferença de sentido entre as frases?",
+    "alternativas": [
+      "A 1 imagina uma hipótese; a 2 afirma um plano certo.",
+      "A 1 afirma um plano certo; a 2 imagina uma hipótese.",
+      "As duas dizem que a pessoa já viajou.",
+      "As duas são ordens para alguém viajar."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP05 (nível 2). \"Se eu tivesse\" cria uma hipótese; \"tenho\" e \"vou\" afirmam (A). B inverte. C e D não correspondem aos modos usados."
+  },
+  {
+    "chave": "q345",
+    "id": "N6-LP-345",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Manual de um aparelho: \"Conecte o cabo e ligue o aparelho.\"\nUm aluno reescreveu: \"Você conecta o cabo e liga o aparelho.\"",
+    "enunciado": "O que muda com a reescrita?",
+    "alternativas": [
+      "As ações passam a ser do passado.",
+      "O texto passa a expressar um desejo.",
+      "A instrução direta vira uma descrição.",
+      "O sentido fica exatamente o mesmo."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP05 (nível 3). O imperativo instrui; o indicativo descreve o que a pessoa faz (C). B confunde com o subjuntivo. A erra o tempo. D ignora a mudança de modo."
+  },
+  {
+    "chave": "q346",
+    "id": "N6-LP-346",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"A turma do 6º ano ___ ao museu na sexta-feira.\" (verbo ir, no passado)",
+    "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+    "alternativas": [
+      "foram",
+      "foi",
+      "fomos",
+      "fui"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP06 (nível 1). O núcleo do sujeito é \"turma\", no singular: foi (B). A concorda com a ideia de muitos alunos. C e D concordam com nós e eu."
+  },
+  {
+    "chave": "q347",
+    "id": "N6-LP-347",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"Os livros e a revista ficaram ___ na mesa da varanda.\" (molhado)",
+    "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+    "alternativas": [
+      "molhada",
+      "molhados",
+      "molhado",
+      "molhadas"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP06 (nível 2). Substantivos de gêneros diferentes pedem o adjetivo no masculino plural (B). A concorda só com \"revista\". C fica no singular. D fica no feminino."
+  },
+  {
+    "chave": "q348",
+    "id": "N6-LP-348",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP06",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "A professora pediu que a turma escolhesse a frase escrita de acordo com a norma-padrão.",
+    "enunciado": "Qual frase segue a norma-padrão?",
+    "alternativas": [
+      "Chegaram as cartas que esperávamos.",
+      "Chegou as cartas que esperávamos.",
+      "Chegaram a carta que esperávamos.",
+      "Chegou as carta que esperávamos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP06 (nível 3). O sujeito \"as cartas\", mesmo depois do verbo, pede plural (A). B deixa o verbo no singular. C põe o verbo no plural com uma carta só. D erra verbo e nome."
+  },
+  {
+    "chave": "q349",
+    "id": "N6-LP-349",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP07",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Algumas orações são ligadas só por vírgula, sem palavra de ligação.",
+    "enunciado": "Qual período tem orações separadas apenas por vírgulas?",
+    "alternativas": [
+      "Abri a porta porque fazia calor.",
+      "Abri a porta e entrei na sala.",
+      "Abri a porta, entrei, acendi a luz.",
+      "Quando abri a porta, ele entrou."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP07 (nível 1). As orações vêm lado a lado, só com vírgula (C). B usa \"e\". A usa \"porque\". D usa \"quando\"."
+  },
+  {
+    "chave": "q350",
+    "id": "N6-LP-350",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP07",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Período: \"O sol nasceu, os galos cantaram, a fazenda acordou.\"",
+    "enunciado": "O que separa as orações desse período?",
+    "alternativas": [
+      "A palavra \"e\"",
+      "Vírgulas",
+      "Pontos finais",
+      "A palavra \"porque\""
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP07 (nível 1). As orações estão separadas por vírgulas (B). A e D não aparecem. C separaria em períodos diferentes."
+  },
+  {
+    "chave": "q351",
+    "id": "N6-LP-351",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Lia escreveu três frases: \"Lavei a louça. Varri a casa. Arrumei a cama.\" Ela quer juntar tudo num só período, sem usar palavra de ligação.",
+    "enunciado": "Qual reescrita faz isso?",
+    "alternativas": [
+      "Lavei a louça e varri a casa e arrumei a cama.",
+      "Lavei a louça, varri a casa, arrumei a cama.",
+      "Lavei a louça porque varri a casa e a cama.",
+      "Lavei a louça. Depois varri. Depois arrumei."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP07 (nível 1). As orações ficam lado a lado, separadas por vírgula (B). A usa \"e\". C usa \"porque\" e muda o sentido. D mantém períodos separados."
+  },
+  {
+    "chave": "q352",
+    "id": "N6-LP-352",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP07",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Período: \"Faltou luz, a geladeira desligou, o sorvete derreteu.\"",
+    "enunciado": "Que relação há entre as orações, mesmo sem palavra de ligação?",
+    "alternativas": [
+      "Cada fato causa o seguinte, em sequência.",
+      "Os fatos são opostos uns aos outros.",
+      "Os fatos acontecem em lugares diferentes.",
+      "Não há nenhuma relação entre os fatos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP07 (nível 2). A falta de luz desliga a geladeira, e isso derrete o sorvete (A). B, C e D não correspondem ao sentido."
+  },
+  {
+    "chave": "q353",
+    "id": "N6-LP-353",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Período: \"Estudei muito, tirei nota boa.\"",
+    "enunciado": "Que palavra pode ligar as orações sem mudar o sentido?",
+    "alternativas": [
+      "mas",
+      "por isso",
+      "embora",
+      "ou"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP07 (nível 2). A nota boa é consequência do estudo: \"por isso\" (B). A e C indicam oposição. D indica alternativa."
+  },
+  {
+    "chave": "q354",
+    "id": "N6-LP-354",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de um conto de suspense: \"A porta rangeu, a vela apagou, alguém respirou atrás dela.\"",
+    "enunciado": "Por que o autor juntou as orações só com vírgulas?",
+    "alternativas": [
+      "Para acelerar o ritmo e aumentar a tensão",
+      "Para mostrar que os fatos não têm ligação",
+      "Para deixar a cena mais calma e lenta",
+      "Para evitar que o leitor sinta medo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP07 (nível 3). As orações curtas, em sequência, dão pressa e suspense (A). B nega a ligação entre os fatos. C e D são o contrário do efeito."
+  },
+  {
+    "chave": "q355",
+    "id": "N6-LP-355",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP08",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Frase: \"A professora explicou a matéria, e os alunos anotaram tudo.\"",
+    "enunciado": "Quantos verbos há na frase?",
+    "alternativas": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06LP08 (nível 1). Os verbos são \"explicou\" e \"anotaram\" (D). B vê um só. C e A contam palavras que não são verbos."
+  },
+  {
+    "chave": "q356",
+    "id": "N6-LP-356",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP08",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na gramática, a oração é um enunciado organizado de um jeito próprio.",
+    "enunciado": "A oração se organiza em torno de:",
+    "alternativas": [
+      "um ponto final",
+      "um substantivo",
+      "uma vírgula",
+      "um verbo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06LP08 (nível 1). Cada oração tem um verbo (D). B, C e A não definem a oração."
+  },
+  {
+    "chave": "q357",
+    "id": "N6-LP-357",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Mensagem: \"Mãe, já arrumei a mochila, escovei os dentes e estou pronto.\"",
+    "enunciado": "Quantas orações tem esse período?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP08 (nível 2). Três verbos: arrumei, escovei e estou (B). A esquece um deles. C conta \"Mãe\" como oração. D toma o período todo como uma oração."
+  },
+  {
+    "chave": "q358",
+    "id": "N6-LP-358",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A professora pediu um período com exatamente duas orações.",
+    "enunciado": "Qual período atende ao pedido?",
+    "alternativas": [
+      "Saímos, corremos, voltamos.",
+      "Saímos logo cedo.",
+      "Quando a chuva parou, saímos.",
+      "Depois da chuva, saímos para a praça."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP08 (nível 2). Há dois verbos: \"parou\" e \"saímos\" (C). B e D têm um verbo só. A tem três."
+  },
+  {
+    "chave": "q359",
+    "id": "N6-LP-359",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia quer escrever um período com quatro orações.",
+    "enunciado": "Qual período ela pode usar?",
+    "alternativas": [
+      "Acordei, levantei e saí.",
+      "Acordei cedo e saí de casa.",
+      "De manhã cedo, saí de casa.",
+      "Acordei, levantei, tomei café e saí."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06LP08 (nível 3). Quatro verbos: acordei, levantei, tomei e saí (D). B tem dois. C tem um. A tem três."
+  },
+  {
+    "chave": "q360",
+    "id": "N6-LP-360",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bilhete na geladeira: \"Cheguei. Fui ao mercado. Volto logo.\"",
+    "enunciado": "Quantos períodos e quantas orações tem o bilhete?",
+    "alternativas": [
+      "3 períodos e 1 oração",
+      "1 período e 3 orações",
+      "3 períodos e 3 orações",
+      "2 períodos e 3 orações"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP08 (nível 3). Cada ponto fecha um período, e cada período tem um verbo (C). B ignora os pontos. A ignora os verbos. D erra a contagem de pontos."
+  },
+  {
+    "chave": "q361",
+    "id": "N6-LP-361",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"O ônibus da escola chegou atrasado.\"",
+    "enunciado": "Como se classifica esse período?",
+    "alternativas": [
+      "Simples, sem nenhum verbo",
+      "Composto, com dois verbos",
+      "Simples, com um só verbo",
+      "Composto, com três verbos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP09 (nível 1). Só há o verbo \"chegou\": período simples (C). B e D contam verbos que não existem. A nega o verbo."
+  },
+  {
+    "chave": "q362",
+    "id": "N6-LP-362",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Período composto é o que tem duas ou mais orações.",
+    "enunciado": "Qual destes períodos é composto?",
+    "alternativas": [
+      "A sala estava cheia.",
+      "Entrei na sala e sentei.",
+      "Os alunos do 6º ano.",
+      "Na sala, todos quietos."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP09 (nível 1). \"Entrei\" e \"sentei\" formam duas orações (B). A tem um verbo. C e D não têm verbo."
+  },
+  {
+    "chave": "q363",
+    "id": "N6-LP-363",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"Os alunos do 6º ano visitaram o museu da cidade no sábado.\"",
+    "enunciado": "A frase é período simples ou composto, e por quê?",
+    "alternativas": [
+      "Simples, porque tem um só verbo.",
+      "Composto, porque é uma frase longa.",
+      "Composto, porque fala de muitos alunos.",
+      "Simples, porque não tem vírgula."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP09 (nível 2). O que decide é o número de verbos: só \"visitaram\" (A). B e C usam critérios errados. D acerta a classificação, mas o motivo está errado."
+  },
+  {
+    "chave": "q364",
+    "id": "N6-LP-364",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Duas frases: \"Rui estudou.\" e \"Rui passou de ano.\"",
+    "enunciado": "Qual reescrita junta as duas num período composto?",
+    "alternativas": [
+      "Rui estudou e passou de ano.",
+      "Rui, estudioso, passou de ano.",
+      "Rui passou de ano com estudo.",
+      "O estudo de Rui no ano."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP09 (nível 2). Dois verbos, \"estudou\" e \"passou\", num só período (A). B e C ficam com um verbo só. D não tem verbo."
+  },
+  {
+    "chave": "q365",
+    "id": "N6-LP-365",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Períodos:\n1. Choveu.\n2. Choveu e esfriou.\n3. O dia amanheceu frio.\n4. Saí quando parou de chover.",
+    "enunciado": "Quantos desses períodos são simples?",
+    "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06LP09 (nível 2). O 1 e o 3 têm um verbo só (B). A esquece um deles. C conta um período composto como simples. D conta todos."
+  },
+  {
+    "chave": "q366",
+    "id": "N6-LP-366",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um aluno disse: \"O período 'Os meninos e as meninas da turma correram no pátio' é composto, porque tem dois sujeitos.\"",
+    "enunciado": "O aluno está certo?",
+    "alternativas": [
+      "Sim: toda frase longa é composta.",
+      "Sim: dois sujeitos formam duas orações.",
+      "Não: há um só verbo, então é simples.",
+      "Não: ele é composto por ter vírgula."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP09 (nível 3). \"Correram\" é o único verbo; o sujeito é que tem dois núcleos (C). B confunde sujeito com oração. A usa o tamanho. D erra a classificação e o motivo, pois não há vírgula."
+  },
+  {
+    "chave": "q367",
+    "id": "N6-LP-367",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A turma discutiu como reconhecer períodos simples e compostos.",
+    "enunciado": "Qual afirmação é verdadeira?",
+    "alternativas": [
+      "Período simples tem até cinco palavras.",
+      "Todo período longo é um período composto.",
+      "Todo período com vírgula é composto.",
+      "Todo período composto tem mais de um verbo."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06LP09 (nível 3). Composto quer dizer duas ou mais orações, logo dois ou mais verbos (D). B, C e A usam critérios que não decidem a classificação."
+  },
+  {
+    "chave": "q368",
+    "id": "N6-LP-368",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto: \"Ana e Bia foram à praia de Pajuçara. Elas voltaram só no fim da tarde.\"",
+    "enunciado": "A palavra \"Elas\" retoma:",
+    "alternativas": [
+      "a tarde",
+      "a praia",
+      "Ana e Bia",
+      "Pajuçara"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP12 (nível 1). \"Elas\" se refere às duas amigas que foram à praia (C). B, A e D não são as pessoas que voltaram."
+  },
+  {
+    "chave": "q369",
+    "id": "N6-LP-369",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Discurso direto: A diretora avisou: \"Amanhã não haverá aula.\"",
+    "enunciado": "Qual é a forma em discurso indireto?",
+    "alternativas": [
+      "A diretora avisou que amanhã não haverá aula?",
+      "A diretora avisou: amanhã não haverá aula.",
+      "A diretora avisou que no dia seguinte não haveria aula.",
+      "A diretora: \"No dia seguinte não haveria aula.\""
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06LP12 (nível 2). No indireto, a fala entra com \"que\", e os tempos e as palavras de tempo se ajustam (C). B mantém a fala direta. A vira pergunta. D mistura os dois discursos."
+  },
+  {
+    "chave": "q370",
+    "id": "N6-LP-370",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06LP12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto: \"O cajueiro do quintal é antigo. A árvore foi plantada pelo bisavô de Caio. Hoje, o velho cajueiro dá frutos todo verão.\"",
+    "enunciado": "Por que o autor usou \"a árvore\" e \"o velho cajueiro\"?",
+    "alternativas": [
+      "Para retomar sem repetir e acrescentar informação",
+      "Para falar de três árvores diferentes",
+      "Para mostrar que o texto é uma notícia",
+      "Para esconder de que árvore se trata"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06LP12 (nível 3). As expressões retomam o cajueiro sem repetir a palavra, e \"velho\" acrescenta um dado (A). B entende que são árvores diferentes. C e D não explicam a escolha."
+  },
+  {
+    "chave": "q371",
+    "id": "N6-LP-371",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP33",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Aviso no mural: \"Atenção: a reunião de pais começa às 8h.\"",
+    "enunciado": "Para que servem os dois-pontos depois de \"Atenção\"?",
+    "alternativas": [
+      "Marcar o fim de uma pergunta",
+      "Anunciar a informação que vem depois",
+      "Separar os itens de uma lista",
+      "Mostrar a fala de um personagem"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF67LP33 (nível 1). Os dois-pontos introduzem o aviso (B). A é o papel do ponto de interrogação. C é papel da vírgula numa lista. D é papel do travessão."
+  },
+  {
+    "chave": "q372",
+    "id": "N6-LP-372",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP33",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Vocativo é o nome usado para chamar alguém. Ele vem separado por vírgula.",
+    "enunciado": "Qual frase usa a vírgula corretamente com o vocativo?",
+    "alternativas": [
+      "Pedro, venha jantar agora.",
+      "Pedro venha, jantar agora.",
+      "Pedro venha jantar, agora.",
+      "Pedro venha jantar agora."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF67LP33 (nível 2). A vírgula separa o nome de quem é chamado (A). B e C põem a vírgula no lugar errado. D não separa o vocativo."
+  },
+  {
+    "chave": "q373",
+    "id": "N6-LP-373",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP33",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase sem pontuação: \"Maria disse a professora está atrasada\"",
+    "enunciado": "Em qual versão quem está atrasada é Maria, segundo a professora?",
+    "alternativas": [
+      "Maria, disse a professora, está atrasada.",
+      "Maria disse: a professora está atrasada.",
+      "Maria disse que a professora está atrasada.",
+      "Maria disse a professora: está atrasada?"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF67LP33 (nível 3). Entre vírgulas, \"disse a professora\" indica quem fala, e o atraso é de Maria (A). B e C fazem Maria falar do atraso da professora. D vira uma pergunta confusa."
+  },
+  {
+    "chave": "q374",
+    "id": "N6-LP-374",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Alguns antônimos se formam com um prefixo, como em \"ligar\" e \"desligar\".",
+    "enunciado": "Qual é o antônimo de \"fazer\" formado com prefixo?",
+    "alternativas": [
+      "fazedor",
+      "refazer",
+      "perfazer",
+      "desfazer"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF67LP34 (nível 1). \"Des-\" indica o contrário: desfazer (D). B indica repetição. C não é antônimo. A usa sufixo."
+  },
+  {
+    "chave": "q375",
+    "id": "N6-LP-375",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "O quarto de Rui está sempre organizado. O do irmão, nunca.",
+    "enunciado": "Qual palavra, formada com prefixo, descreve o quarto do irmão?",
+    "alternativas": [
+      "reorganizado",
+      "desorganizado",
+      "organizadinho",
+      "superorganizado"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF67LP34 (nível 1). \"Des-\" dá a ideia contrária (B). A indica organizar de novo. C e D reforçam a ideia de organizado."
+  },
+  {
+    "chave": "q376",
+    "id": "N6-LP-376",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Os pares abaixo foram formados com prefixos.",
+    "enunciado": "Qual par NÃO é formado por antônimos?",
+    "alternativas": [
+      "fazer e desfazer",
+      "ler e reler",
+      "capaz e incapaz",
+      "legal e ilegal"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF67LP34 (nível 2). \"Re-\" indica repetição, não oposição (B). A, C e D usam prefixos de negação."
+  },
+  {
+    "chave": "q377",
+    "id": "N6-LP-377",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Os prefixos \"im-\" e \"in-\" formam antônimos, como em \"impossível\" e \"infeliz\".",
+    "enunciado": "Por que se escreve \"impossível\" com M?",
+    "alternativas": [
+      "Porque a palavra é longa",
+      "Porque vem antes de P",
+      "Porque vem antes de vogal",
+      "Porque é palavra feminina"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF67LP34 (nível 2). Antes de p e de b, usa-se m: im-possível (B). A, C e D não explicam a escrita."
+  },
+  {
+    "chave": "q378",
+    "id": "N6-LP-378",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"A letra da carta estava tão ruim que ficou ___.\" (antônimo de \"legível\")",
+    "enunciado": "Qual palavra completa a frase?",
+    "alternativas": [
+      "relegível",
+      "inlegível",
+      "deslegível",
+      "ilegível"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF67LP34 (nível 2). Antes de L, o prefixo de negação vira \"i-\": ilegível (D). B mantém o N. C usa o prefixo errado. A indica repetição."
+  },
+  {
+    "chave": "q379",
+    "id": "N6-LP-379",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Em \"desleal\" e \"desligar\", o \"des-\" é um prefixo que dá a ideia de oposição.",
+    "enunciado": "Em qual palavra o \"des\" do começo NÃO é prefixo de oposição?",
+    "alternativas": [
+      "descobrir",
+      "desarrumar",
+      "desenho",
+      "desconfiar"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF67LP34 (nível 3). \"Desenho\" não vem de \"enho\" com prefixo (C). B, A e D vêm de arrumar, cobrir e confiar, com a ideia contrária."
+  },
+  {
+    "chave": "q380",
+    "id": "N6-LP-380",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP34",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Palavra: \"irregular\", o contrário de \"regular\".",
+    "enunciado": "Como se explica o começo \"ir-\" dessa palavra?",
+    "alternativas": [
+      "É um prefixo que indica movimento para dentro.",
+      "É o prefixo \"re-\", que indica repetição.",
+      "É o prefixo \"in-\", que vira \"ir-\" antes de R.",
+      "Não tem prefixo: é uma palavra simples."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF67LP34 (nível 3). O \"in-\" de negação se adapta antes de R: ir-regular (C). B confunde com \"re-\". A não é o sentido aqui. D ignora o par regular e irregular."
+  },
+  {
+    "chave": "q381",
+    "id": "N6-LP-381",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP35",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Palavra: \"beija-flor\".",
+    "enunciado": "Como essa palavra foi formada?",
+    "alternativas": [
+      "Por composição, juntando duas palavras",
+      "Por derivação, com um prefixo",
+      "Por derivação, com um sufixo",
+      "Ela não foi formada de outras"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF67LP35 (nível 1). Junta \"beija\" e \"flor\": composição (A). B e C exigiriam prefixo ou sufixo. D ignora as duas palavras."
+  },
+  {
+    "chave": "q382",
+    "id": "N6-LP-382",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP35",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Palavra: \"sapataria\".",
+    "enunciado": "De que palavra ela se forma, e como?",
+    "alternativas": [
+      "De pata, com prefixo e sufixo",
+      "De sapato e aria, duas palavras",
+      "De sapo, com o sufixo -taria",
+      "De sapato, com o sufixo -aria"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF67LP35 (nível 1). Sapato + -aria, lugar onde se faz ou vende: derivação (D). B toma o sufixo por palavra. C e A erram a palavra de origem."
+  },
+  {
+    "chave": "q383",
+    "id": "N6-LP-383",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP35",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Grupos de palavras:",
+    "enunciado": "Qual grupo tem só palavras derivadas?",
+    "alternativas": [
+      "girassol, felizmente, desligar",
+      "leiteiro, guarda-roupa, desligar",
+      "leiteiro, felizmente, desligar",
+      "leiteiro, felizmente, pontapé"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF67LP35 (nível 2). Todas têm prefixo ou sufixo (C). B, A e D incluem uma palavra composta: guarda-roupa, girassol e pontapé."
+  },
+  {
+    "chave": "q384",
+    "id": "N6-LP-384",
+    "componente": "LP",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF67LP35",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A palavra \"planalto\" foi formada de \"plano\" e \"alto\".",
+    "enunciado": "Por que ela é composta, e não derivada?",
+    "alternativas": [
+      "Foi formada só pelo acréscimo de letras.",
+      "Tem um prefixo que indica posição alta.",
+      "Tem um sufixo que indica lugar plano.",
+      "Junta duas palavras que têm sentido próprio."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF67LP35 (nível 3). \"Plano\" e \"alto\" são palavras com sentido próprio, que se juntaram (D). B e C inventam afixos. A descreve mal a formação."
+  }
+]

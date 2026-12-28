@@ -1,0 +1,506 @@
+[
+  {
+    "chave": "q021",
+    "id": "N9-MT-021",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Sem usar calculadora, Bia quer saber onde fica √50 entre os números inteiros.",
+    "enunciado": "Entre quais números inteiros consecutivos está √50?",
+    "alternativas": [
+      "8 e 9",
+      "6 e 7",
+      "7 e 8",
+      "25 e 26"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D27 (nível 5). 7² = 49 e 8² = 64; como 50 fica entre 49 e 64, √50 fica entre 7 e 8 (C). B para em 6² = 36, longe de 50. A pula para 8² e 9². D divide 50 por 2 em vez de tirar a raiz."
+  },
+  {
+    "chave": "q022",
+    "id": "N9-MT-022",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Num exercício, a professora informou que √2 ≈ 1,41.",
+    "enunciado": "Qual é o valor aproximado de 3√2?",
+    "alternativas": [
+      "2,82",
+      "4,41",
+      "1,73",
+      "4,23"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D27 (nível 5). 3√2 é 3 vezes √2: 3 × 1,41 = 4,23 (D). B soma 3 + 1,41. C confunde com √3. A calcula 2√2."
+  },
+  {
+    "chave": "q023",
+    "id": "N9-MT-023",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Dona Lúcia quer cercar um canteiro quadrado que tem 20 m² de área e precisa saber, mais ou menos, quanto mede cada lado.",
+    "enunciado": "Qual é a medida aproximada do lado desse canteiro?",
+    "alternativas": [
+      "Cerca de 10 m",
+      "Cerca de 4,5 m",
+      "Cerca de 80 m",
+      "Cerca de 2,2 m"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D27 (nível 5). O lado é √20; como 4² = 16 e 5² = 25, √20 fica entre 4 e 5, perto de 4,5 (4,5² = 20,25) (B). A divide a área por 2. C multiplica a área por 4. D se aproxima de √5, não de √20."
+  },
+  {
+    "chave": "q024",
+    "id": "N9-MT-024",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Use √3 ≈ 1,73.",
+    "enunciado": "Qual é o valor aproximado de √12 + √27?",
+    "alternativas": [
+      "8,65",
+      "6,24",
+      "5,19",
+      "10,38"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D27 (nível 6). √12 = 2√3 e √27 = 3√3; somando, 5√3 ≈ 5 × 1,73 = 8,65 (A). B soma dentro da raiz: √39 ≈ 6,24. C calcula só 3√3. D calcula 6√3, multiplicando 2 por 3 em vez de somar."
+  },
+  {
+    "chave": "q025",
+    "id": "N9-MT-025",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Um portão quadrado tem 5 m de lado e vai receber uma barra de ferro na diagonal. Use √2 ≈ 1,41.",
+    "enunciado": "Qual é o comprimento aproximado dessa barra?",
+    "alternativas": [
+      "3,55 m",
+      "10 m",
+      "6,41 m",
+      "7,05 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D27 (nível 6). A diagonal do quadrado de lado 5 é 5√2 ≈ 5 × 1,41 = 7,05 m (D). B soma dois lados. C soma 5 + 1,41. A divide 5 por 1,41."
+  },
+  {
+    "chave": "q026",
+    "id": "N9-MT-026",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Num cálculo de área, apareceu a expressão 2√5 + √5. Use √5 ≈ 2,24.",
+    "enunciado": "Qual é o valor aproximado dessa expressão?",
+    "alternativas": [
+      "5,24",
+      "3,87",
+      "4,48",
+      "6,72"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D27 (nível 6). 2√5 + √5 = 3√5 ≈ 3 × 2,24 = 6,72 (D). B soma dentro da raiz e multiplica errado: √15 ≈ 3,87. C para em 2√5. A soma 3 + 2,24."
+  },
+  {
+    "chave": "q027",
+    "id": "N9-MT-027",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D10",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Uma praça retangular mede 4 m por 2 m. Um caminho reto vai de um canto ao canto oposto. Use √5 ≈ 2,24.",
+    "enunciado": "Qual é o comprimento aproximado desse caminho?",
+    "alternativas": [
+      "20 m",
+      "6 m",
+      "4,48 m",
+      "2,24 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D10 (nível 7). Pelo teorema de Pitágoras, o caminho mede √(4² + 2²) = √20 = 2√5 ≈ 2 × 2,24 = 4,48 m (C). B soma os lados. A esquece de tirar a raiz. D para em √5 sem multiplicar por 2."
+  },
+  {
+    "chave": "q028",
+    "id": "N9-MT-028",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D27",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Sem calculadora, Caio quer estimar o valor de √30 + √10.",
+    "enunciado": "Qual destes números está mais próximo de √30 + √10?",
+    "alternativas": [
+      "6,3",
+      "8,6",
+      "20",
+      "40"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D27 (nível 7). √30 fica entre 5 e 6 (perto de 5,5) e √10 um pouco acima de 3 (perto de 3,2): a soma fica perto de 8,7, e a mais próxima é 8,6 (B). A soma dentro da raiz: √40 ≈ 6,3. C faz a média (30 + 10) ÷ 2. D soma sem tirar raiz."
+  },
+  {
+    "chave": "q029",
+    "id": "N9-MT-029",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na malha quadriculada, Pedro desenhou um retângulo e depois uma ampliação dele, com os lados dobrados.",
+    "enunciado": "O que aconteceu com o perímetro do retângulo ampliado, em relação ao original?",
+    "alternativas": [
+      "Aumentou 2 quadradinhos.",
+      "Quadruplicou.",
+      "Ficou igual.",
+      "Dobrou."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D5 (nível 4). O original tem 3 por 2 quadradinhos (perímetro 10) e o ampliado tem 6 por 4 (perímetro 20): o perímetro dobrou, como os lados (D). B confunde com a área, que quadruplica. C acha que a forma igual mantém as medidas. A soma em vez de multiplicar.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"200\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"10.0\" x2=\"34.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"10.0\" x2=\"58.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82.0\" y1=\"10.0\" x2=\"82.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"10.0\" x2=\"106.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"10.0\" x2=\"130.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"10.0\" x2=\"154.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"10.0\" x2=\"178.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202.0\" y1=\"10.0\" x2=\"202.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"10.0\" x2=\"226.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"10.0\" x2=\"250.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298.0\" y1=\"10.0\" x2=\"298.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"10.0\" x2=\"322.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"346.0\" y1=\"10.0\" x2=\"346.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"370.0\" y1=\"10.0\" x2=\"370.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"394.0\" y1=\"10.0\" x2=\"394.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"394.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"34.0\" x2=\"394.0\" y2=\"34.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"58.0\" x2=\"394.0\" y2=\"58.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"82.0\" x2=\"394.0\" y2=\"82.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"106.0\" x2=\"394.0\" y2=\"106.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"394.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"154.0\" x2=\"394.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"178.0\" x2=\"394.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34.0,58.0 106.0,58.0 106.0,106.0 34.0,106.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"178.0,34.0 322.0,34.0 322.0,130.0 178.0,130.0\" fill=\"#ffe0b2\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"70.0\" y=\"190.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">original</text><text x=\"250.0\" y=\"190.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">ampliada</text></svg>",
+    "figura_descricao": "Malha quadriculada com dois retângulos: o original, de 3 por 2 quadradinhos, e o ampliado, de 6 por 4 quadradinhos."
+  },
+  {
+    "chave": "q030",
+    "id": "N9-MT-030",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Na malha, um trapézio foi reduzido: todos os lados da nova figura têm a metade da medida dos lados do original.",
+    "enunciado": "O que aconteceu com os ângulos do trapézio reduzido?",
+    "alternativas": [
+      "Ficaram com as mesmas medidas.",
+      "Ficaram com a metade da medida.",
+      "Ficaram com o dobro da medida.",
+      "Só os ângulos da base mudaram."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D5 (nível 5). Na redução, os lados mudam na mesma proporção, mas os ângulos não mudam: a figura fica com a mesma forma (A). B e D aplicam a redução também aos ângulos. C inverte a ideia de redução.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"210\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"10.0\" x2=\"34.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"10.0\" x2=\"58.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82.0\" y1=\"10.0\" x2=\"82.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"10.0\" x2=\"106.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"10.0\" x2=\"130.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"10.0\" x2=\"154.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"10.0\" x2=\"178.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202.0\" y1=\"10.0\" x2=\"202.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"10.0\" x2=\"226.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"10.0\" x2=\"250.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298.0\" y1=\"10.0\" x2=\"298.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"10.0\" x2=\"322.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"346.0\" y1=\"10.0\" x2=\"346.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"370.0\" y1=\"10.0\" x2=\"370.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"394.0\" y1=\"10.0\" x2=\"394.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"418.0\" y1=\"10.0\" x2=\"418.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"418.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"34.0\" x2=\"418.0\" y2=\"34.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"58.0\" x2=\"418.0\" y2=\"58.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"82.0\" x2=\"418.0\" y2=\"82.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"106.0\" x2=\"418.0\" y2=\"106.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"418.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"154.0\" x2=\"418.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"178.0\" x2=\"418.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34.0,154.0 178.0,154.0 130.0,58.0 82.0,58.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"250.0,154.0 322.0,154.0 298.0,106.0 274.0,106.0\" fill=\"#ffe0b2\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"100.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">original</text><text x=\"290.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">reduzida</text></svg>",
+    "figura_descricao": "Malha quadriculada com dois trapézios: o original, com base maior de 6 quadradinhos, base menor de 2 e altura 4, e o reduzido, com base maior de 3, base menor de 1 e altura 2."
+  },
+  {
+    "chave": "q031",
+    "id": "N9-MT-031",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Uma foto mede 10 cm por 15 cm. Ela será ampliada de modo que cada lado fique 3 vezes maior.",
+    "enunciado": "Quais serão as medidas da foto ampliada?",
+    "alternativas": [
+      "13 cm por 18 cm",
+      "30 cm por 45 cm",
+      "30 cm por 15 cm",
+      "90 cm por 135 cm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D5 (nível 5). Cada lado é multiplicado por 3: 10 × 3 = 30 e 15 × 3 = 45 (B). A soma 3 em vez de multiplicar. C amplia só um lado. D multiplica por 9, que é o fator da área."
+  },
+  {
+    "chave": "q032",
+    "id": "N9-MT-032",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Na malha, um quadrado de lado 2 foi ampliado para um quadrado de lado 4, como na figura.",
+    "enunciado": "A área do quadrado ampliado é quantas vezes a área do original?",
+    "alternativas": [
+      "4 vezes",
+      "2 vezes",
+      "8 vezes",
+      "16 vezes"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D5 (nível 6). O original tem 2 × 2 = 4 quadradinhos e o ampliado 4 × 4 = 16: 16 ÷ 4 = 4 vezes (A). B usa o fator dos lados. C dobra o fator. D é o número de quadradinhos do ampliado, não a razão.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 190\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"190\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"10.0\" x2=\"34.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"10.0\" x2=\"58.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82.0\" y1=\"10.0\" x2=\"82.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"10.0\" x2=\"106.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"10.0\" x2=\"130.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"10.0\" x2=\"154.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"10.0\" x2=\"178.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202.0\" y1=\"10.0\" x2=\"202.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"10.0\" x2=\"226.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"10.0\" x2=\"250.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298.0\" y1=\"10.0\" x2=\"298.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"10.0\" x2=\"322.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"346.0\" y1=\"10.0\" x2=\"346.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"370.0\" y1=\"10.0\" x2=\"370.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"370.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"34.0\" x2=\"370.0\" y2=\"34.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"58.0\" x2=\"370.0\" y2=\"58.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"82.0\" x2=\"370.0\" y2=\"82.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"106.0\" x2=\"370.0\" y2=\"106.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"154.0\" x2=\"370.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"178.0\" x2=\"370.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34.0,82.0 82.0,82.0 82.0,130.0 34.0,130.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"178.0,34.0 274.0,34.0 274.0,130.0 178.0,130.0\" fill=\"#ffe0b2\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"58.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">original</text><text x=\"226.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">ampliado</text></svg>",
+    "figura_descricao": "Malha quadriculada com um quadrado de 2 por 2 quadradinhos (original) e outro de 4 por 4 quadradinhos (ampliado)."
+  },
+  {
+    "chave": "q033",
+    "id": "N9-MT-033",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "O desenho de um terreno retangular foi reduzido para caber num caderno: cada lado do desenho ficou com a terça parte da medida do lado anterior.",
+    "enunciado": "O que aconteceu com o perímetro do desenho?",
+    "alternativas": [
+      "Ficou com a terça parte do anterior.",
+      "Ficou com a nona parte do anterior.",
+      "Ficou com o triplo do anterior.",
+      "Ficou igual ao anterior."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D5 (nível 6). O perímetro é a soma dos lados; se cada lado ficou com 1/3, a soma também fica com 1/3 (A). B aplica ao perímetro o fator da área (1/9). C inverte redução e ampliação. D acha que a forma igual mantém o contorno."
+  },
+  {
+    "chave": "q034",
+    "id": "N9-MT-034",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Na malha, um retângulo de 2 por 3 quadradinhos foi ampliado com os lados multiplicados por 3.",
+    "enunciado": "Quantos quadradinhos cabem no retângulo ampliado?",
+    "alternativas": [
+      "18",
+      "54",
+      "36",
+      "12"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D5 (nível 7). O ampliado tem 6 por 9 quadradinhos: 6 × 9 = 54. A área ficou 3 × 3 = 9 vezes maior que a original, de 6 quadradinhos (B). A multiplica a área só por 3. C faz 6 × 6. D dobra a área.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"300\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"10.0\" x2=\"34.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"10.0\" x2=\"58.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82.0\" y1=\"10.0\" x2=\"82.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"10.0\" x2=\"106.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"10.0\" x2=\"130.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"10.0\" x2=\"154.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"10.0\" x2=\"178.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202.0\" y1=\"10.0\" x2=\"202.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"10.0\" x2=\"226.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"10.0\" x2=\"250.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298.0\" y1=\"10.0\" x2=\"298.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"10.0\" x2=\"322.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"346.0\" y1=\"10.0\" x2=\"346.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"370.0\" y1=\"10.0\" x2=\"370.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"394.0\" y1=\"10.0\" x2=\"394.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"418.0\" y1=\"10.0\" x2=\"418.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"418.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"34.0\" x2=\"418.0\" y2=\"34.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"58.0\" x2=\"418.0\" y2=\"58.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"82.0\" x2=\"418.0\" y2=\"82.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"106.0\" x2=\"418.0\" y2=\"106.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"418.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"154.0\" x2=\"418.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"178.0\" x2=\"418.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"202.0\" x2=\"418.0\" y2=\"202.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"226.0\" x2=\"418.0\" y2=\"226.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"250.0\" x2=\"418.0\" y2=\"250.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"274.0\" x2=\"418.0\" y2=\"274.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34.0,34.0 82.0,34.0 82.0,106.0 34.0,106.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"154.0,34.0 298.0,34.0 298.0,250.0 154.0,250.0\" fill=\"#ffe0b2\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"58.0\" y=\"292.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">original</text><text x=\"226.0\" y=\"292.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">ampliado</text></svg>",
+    "figura_descricao": "Malha quadriculada com um retângulo de 2 por 3 quadradinhos (original) e outro de 6 por 9 quadradinhos (ampliado)."
+  },
+  {
+    "chave": "q035",
+    "id": "N9-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "O logotipo de uma escola ocupa 12 cm² numa folha. Para fazer um cartaz, ele foi ampliado com todas as medidas de comprimento multiplicadas por 2.",
+    "enunciado": "Qual é a área do logotipo no cartaz?",
+    "alternativas": [
+      "24 cm²",
+      "48 cm²",
+      "14 cm²",
+      "144 cm²"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D5 (nível 7). Se os comprimentos dobram, a área fica 2 × 2 = 4 vezes maior: 12 × 4 = 48 cm² (B). A só dobra a área. C soma 2. D eleva 12 ao quadrado."
+  },
+  {
+    "chave": "q036",
+    "id": "N9-MT-036",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D5",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Na malha, o triângulo original tem base 6 e altura 4. O triângulo reduzido tem base 3 e altura 2.",
+    "enunciado": "A área do triângulo reduzido corresponde a que parte da área do original?",
+    "alternativas": [
+      "O dobro",
+      "A metade",
+      "A mesma área",
+      "A quarta parte"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D5 (nível 8). Original: 6 × 4 ÷ 2 = 12; reduzido: 3 × 2 ÷ 2 = 3. Como 3 é 1/4 de 12, a área ficou com a quarta parte: os lados caíram pela metade e a área por 2 × 2 (D). B aplica à área o fator dos lados. C acha que a forma igual mantém a área. A inverte.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"210\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"10.0\" x2=\"34.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"10.0\" x2=\"58.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82.0\" y1=\"10.0\" x2=\"82.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"10.0\" x2=\"106.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"10.0\" x2=\"130.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"10.0\" x2=\"154.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"10.0\" x2=\"178.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202.0\" y1=\"10.0\" x2=\"202.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"10.0\" x2=\"226.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"10.0\" x2=\"250.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298.0\" y1=\"10.0\" x2=\"298.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"10.0\" x2=\"322.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"346.0\" y1=\"10.0\" x2=\"346.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"370.0\" y1=\"10.0\" x2=\"370.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"394.0\" y1=\"10.0\" x2=\"394.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"418.0\" y1=\"10.0\" x2=\"418.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"418.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"34.0\" x2=\"418.0\" y2=\"34.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"58.0\" x2=\"418.0\" y2=\"58.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"82.0\" x2=\"418.0\" y2=\"82.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"106.0\" x2=\"418.0\" y2=\"106.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"418.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"154.0\" x2=\"418.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"178.0\" x2=\"418.0\" y2=\"178.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34.0,154.0 178.0,154.0 106.0,58.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"250.0,154.0 322.0,154.0 286.0,106.0\" fill=\"#ffe0b2\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"100.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">original</text><text x=\"290.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">reduzido</text></svg>",
+    "figura_descricao": "Malha quadriculada com dois triângulos: o original, de base 6 e altura 4 quadradinhos, e o reduzido, de base 3 e altura 2 quadradinhos."
+  },
+  {
+    "chave": "q037",
+    "id": "N9-MT-037",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de (−8) + 5?",
+    "alternativas": [
+      "13",
+      "3",
+      "−13",
+      "−3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D18 (nível 3). Sinais diferentes: subtrai os valores (8 − 5 = 3) e fica o sinal do maior, −8: −3 (D). B esquece o sinal. C soma os valores e mantém o menos. A soma tudo como positivo."
+  },
+  {
+    "chave": "q038",
+    "id": "N9-MT-038",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de (−6) × (−4)?",
+    "alternativas": [
+      "−10",
+      "−24",
+      "24",
+      "10"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D18 (nível 4). Menos vezes menos dá mais: 6 × 4 = 24 (C). B erra a regra de sinais. A e D somam em vez de multiplicar."
+  },
+  {
+    "chave": "q039",
+    "id": "N9-MT-039",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Numa câmara fria, a temperatura caiu 36 °C em 9 horas, sempre o mesmo tanto por hora. A variação total foi registrada como −36 °C.",
+    "enunciado": "Qual foi a variação de temperatura por hora?",
+    "alternativas": [
+      "4 °C",
+      "−4 °C",
+      "−27 °C",
+      "−45 °C"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D20 (nível 4). (−36) ÷ 9 = −4: menos dividido por mais dá menos (B). A esquece o sinal. C subtrai 36 − 9. D soma −36 e −9."
+  },
+  {
+    "chave": "q040",
+    "id": "N9-MT-040",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 7 − (−5)?",
+    "alternativas": [
+      "2",
+      "12",
+      "−12",
+      "−2"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D18 (nível 5). Subtrair um negativo é o mesmo que somar o positivo: 7 + 5 = 12 (B). A faz 7 − 5. C e D erram o sinal do resultado."
+  },
+  {
+    "chave": "q041",
+    "id": "N9-MT-041",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor de (−2)³?",
+    "alternativas": [
+      "−8",
+      "8",
+      "−6",
+      "6"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D18 (nível 5). (−2)³ = (−2) × (−2) × (−2) = 4 × (−2) = −8; expoente ímpar mantém o sinal negativo (A). B esquece o sinal. C e D multiplicam a base pelo expoente."
+  },
+  {
+    "chave": "q042",
+    "id": "N9-MT-042",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor da expressão −3 × (4 − 9) + (−2)?",
+    "alternativas": [
+      "−17",
+      "13",
+      "17",
+      "−13"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D18 (nível 6). Primeiro o parêntese: 4 − 9 = −5. Depois −3 × (−5) = 15. Por fim 15 + (−2) = 13 (B). A erra o sinal do produto (−15 − 2). C soma 15 + 2. D troca o sinal do resultado."
+  },
+  {
+    "chave": "q043",
+    "id": "N9-MT-043",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D18",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor da expressão (−5)² − 4 × (−3)?",
+    "alternativas": [
+      "13",
+      "37",
+      "−13",
+      "−37"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D18 (nível 6). (−5)² = 25 e 4 × (−3) = −12; então 25 − (−12) = 25 + 12 = 37 (B). A faz 25 − 12, esquecendo que subtrair negativo soma. C faz −25 + 12. D erra os dois sinais."
+  },
+  {
+    "chave": "q044",
+    "id": "N9-MT-044",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma escola comprou 12 caixas de lápis. Cada caixa tem 24 lápis.",
+    "enunciado": "Quantos lápis a escola comprou?",
+    "alternativas": [
+      "248",
+      "36",
+      "288",
+      "268"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D19 (nível 2). São 12 grupos de 24: 12 × 24 = 288 (C). B soma 12 + 24. A faz 12 × 20 + 8, multiplicando só a dezena por 12. D faz 240 + 28, errando a conta 12 × 4."
+  },
+  {
+    "chave": "q045",
+    "id": "N9-MT-045",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um ônibus saiu do terminal com 45 passageiros. No primeiro ponto, desceram 12 pessoas e subiram 8.",
+    "enunciado": "Quantos passageiros ficaram no ônibus depois desse ponto?",
+    "alternativas": [
+      "25",
+      "49",
+      "65",
+      "41"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D19 (nível 2). 45 − 12 = 33 e 33 + 8 = 41 (D). B troca: soma os que desceram e tira os que subiram (45 + 12 − 8). C soma tudo. A tira os dois grupos."
+  },
+  {
+    "chave": "q046",
+    "id": "N9-MT-046",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na festa da escola, 150 balas foram divididas igualmente entre 6 crianças, sem sobrar nenhuma.",
+    "enunciado": "Quantas balas cada criança recebeu?",
+    "alternativas": [
+      "25",
+      "144",
+      "156",
+      "900"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D19 (nível 2). Dividir 150 em 6 partes iguais: 150 ÷ 6 = 25 (A). B subtrai 6. C soma 6. D multiplica 150 por 6."
+  }
+]

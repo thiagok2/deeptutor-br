@@ -1,0 +1,332 @@
+[
+ {
+  "chave": "q331",
+  "texto_base": "Palavras: \"desligar\", \"desfazer\", \"desamarrar\".",
+  "enunciado": "O prefixo \"des-\" acrescenta a essas palavras a ideia de:",
+  "alternativas": [
+   "Lugar",
+   "Repetição",
+   "Tamanho pequeno",
+   "Ação contrária"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Quem tem coragem é corajoso. Quem tem cuidado é cuidadoso.",
+  "enunciado": "Seguindo o mesmo modelo, quem tem carinho é:",
+  "alternativas": [
+   "Descarinho",
+   "Carinheiro",
+   "Carinhista",
+   "Carinhoso"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Frase: \"Ela respondeu calmamente, mas o irmão reagiu de forma impaciente.\"",
+  "enunciado": "Que sentidos acrescentam o sufixo \"-mente\" em \"calmamente\" e o prefixo \"im-\" em \"impaciente\"?",
+  "alternativas": [
+   "Modo da ação e negação",
+   "Tempo da ação e repetição",
+   "Lugar da ação e intensidade",
+   "Modo da ação e repetição"
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "Frase incompleta: \"O carteiro entregou ___.\"",
+  "enunciado": "Por que a frase parece incompleta?",
+  "alternativas": [
+   "Porque falta dizer quem é o carteiro.",
+   "Porque o verbo \"entregou\" pede um complemento: entregou o quê?",
+   "Porque o verbo está no passado.",
+   "Porque a frase não tem sujeito."
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "Frases:\n1. O avô sorriu.\n2. O avô precisa de ajuda.\n3. O avô contou uma história.",
+  "enunciado": "Em quais frases o verbo precisa de complemento?",
+  "alternativas": [
+   "Na 1, na 2 e na 3",
+   "Só na 1",
+   "Só na 3",
+   "Só na 2 e na 3"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "Frase 1: \"A menina lê todos os dias.\"\nFrase 2: \"A menina lê gibis todos os dias.\"",
+  "enunciado": "O que acontece com o verbo \"ler\" nas duas frases?",
+  "alternativas": [
+   "Na 2, \"gibis\" é o sujeito, porque vem logo depois do verbo.",
+   "Na 1, a frase está errada, porque \"ler\" sempre pede complemento.",
+   "Nas duas, \"todos os dias\" é o complemento do verbo \"ler\".",
+   "Na 1, não tem complemento; na 2, o complemento diz o que ela lê."
+  ]
+ },
+ {
+  "chave": "q337",
+  "texto_base": "Frase incompleta: \"As janelas da sala estão ___.\"",
+  "enunciado": "Qual palavra completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "abertos",
+   "aberta",
+   "aberto",
+   "abertas"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Um aluno escreveu: \"Faltou dois alunos na aula de ontem.\"",
+  "enunciado": "Como fica a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "\"Faltou dois alunos nas aulas de ontem.\"",
+   "\"Faltou dois aluno na aula de ontem.\"",
+   "\"Faltaram dois alunos na aula de ontem.\"",
+   "A frase já está de acordo com a norma-padrão."
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Mensagem de um aluno para a turma: \"A gente vamos levar o bolo e os refrigerante.\"",
+  "enunciado": "Qual reescrita adapta a mensagem à norma-padrão sem mudar o sentido?",
+  "alternativas": [
+   "\"A gente vai levar o bolo e os refrigerante.\"",
+   "\"A gente vamos levar o bolo e os refrigerantes.\"",
+   "\"A gente vai levar o bolo e os refrigerantes.\"",
+   "\"Nós vai levar o bolo e os refrigerante.\""
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "Frase: \"As crianças brincavam na areia da praia.\"",
+  "enunciado": "Qual é o predicado da frase?",
+  "alternativas": [
+   "As crianças",
+   "brincavam na areia da praia",
+   "na areia",
+   "As crianças brincavam"
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Frase: \"No fim da tarde, chegaram à praça as bandas de pífano.\"",
+  "enunciado": "Qual é o sujeito da frase?",
+  "alternativas": [
+   "No fim da tarde",
+   "as bandas de pífano",
+   "à praça",
+   "chegaram"
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "Frase: \"Vendem-se casas.\" e \"Choveu a noite toda.\"",
+  "enunciado": "O que é correto dizer sobre o sujeito dessas frases?",
+  "alternativas": [
+   "Na 1ª, o sujeito é \"casas\"; na 2ª, não há sujeito.",
+   "Nas duas, o sujeito está escondido no verbo.",
+   "Na 1ª, o sujeito é \"se\"; na 2ª, é \"a noite toda\".",
+   "Nas duas, não há sujeito."
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "Frase: \"O cachorro peludo dormia no tapete velho.\"",
+  "enunciado": "Quais palavras são adjetivos?",
+  "alternativas": [
+   "cachorro e tapete",
+   "peludo e velho",
+   "dormia e tapete",
+   "cachorro e peludo"
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Frase 1: \"Entrei numa sala escura.\"\nFrase 2: \"Entrei numa sala escura, úmida e silenciosa.\"",
+  "enunciado": "O que os novos adjetivos acrescentam à frase 2?",
+  "alternativas": [
+   "Uma descrição mais detalhada, que cria um clima de mistério.",
+   "Uma informação sobre quando a pessoa entrou.",
+   "Uma ação nova da personagem.",
+   "Nada, porque repetem a ideia de \"escura\"."
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Um aluno escreveu num anúncio de venda: \"Vendo bicicleta.\" O colega sugeriu acrescentar adjetivos para convencer o comprador.",
+  "enunciado": "Qual versão cumpre melhor esse objetivo?",
+  "alternativas": [
+   "\"Vendo bicicleta hoje à tarde.\"",
+   "\"Vendo bicicleta velha, pesada e enferrujada.\"",
+   "\"Vendo bicicleta nova, leve e resistente.\"",
+   "\"Vendo bicicleta para meu primo.\""
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Frase: \"Os alunos esperaram ali, perto do portão.\"",
+  "enunciado": "A palavra \"ali\" indica:",
+  "alternativas": [
+   "Tempo",
+   "Lugar",
+   "Modo",
+   "Intensidade"
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Frase: \"O vento soprou muito forte durante a noite.\"",
+  "enunciado": "Que ideias \"muito\" e \"durante a noite\" acrescentam à frase?",
+  "alternativas": [
+   "Lugar e modo",
+   "Intensidade e tempo",
+   "Dúvida e lugar",
+   "Negação e tempo"
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "Aviso da escola: \"Os alunos devem chegar.\" A coordenadora quer deixar claro quando e como os alunos devem chegar.",
+  "enunciado": "Qual reescrita cumpre esse objetivo?",
+  "alternativas": [
+   "\"Os alunos devem chegar amanhã, pontualmente, às 7h.\"",
+   "\"Os alunos devem chegar à escola.\"",
+   "\"Os alunos novos devem chegar.\"",
+   "\"Todos os alunos devem chegar.\""
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Placa na porta do laboratório: \"Lave as mãos antes de entrar.\"",
+  "enunciado": "Por que o verbo \"lave\" está nessa forma?",
+  "alternativas": [
+   "Porque faz uma previsão para o futuro.",
+   "Porque conta algo que já aconteceu.",
+   "Porque a placa dá uma orientação ao leitor.",
+   "Porque expressa uma dúvida."
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Previsão do tempo: \"Amanhã o céu ___ nublado no litoral, e ___ chuva à tarde.\"",
+  "enunciado": "Quais formas completam a previsão?",
+  "alternativas": [
+   "ficou / houve",
+   "ficará / haverá",
+   "fique / haja",
+   "ficava / havia"
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Duas frases de uma conversa:\n1. \"Eu vou à festa.\"\n2. \"Eu iria à festa se não estivesse chovendo.\"",
+  "enunciado": "Que diferença de sentido a forma \"iria\" cria?",
+  "alternativas": [
+   "Indica que a pessoa já foi à festa.",
+   "Indica que a ida depende de uma condição que não está acontecendo.",
+   "Indica que a pessoa está indo agora.",
+   "Não há diferença de sentido entre as frases."
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Frase: \"Lucas lavou a louça e Mila varreu a casa.\"",
+  "enunciado": "O conector \"e\" liga as duas ideias indicando:",
+  "alternativas": [
+   "Soma",
+   "Oposição",
+   "Causa",
+   "Conclusão"
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Frase incompleta: \"O time jogou bem, ___ perdeu nos pênaltis.\"",
+  "enunciado": "Qual conector completa a frase com sentido de oposição?",
+  "alternativas": [
+   "pois",
+   "mas",
+   "também",
+   "então"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "Duas frases:\n1. \"O remédio é amargo, mas faz bem.\"\n2. \"O remédio faz bem, mas é amargo.\"",
+  "enunciado": "Qual diferença de sentido há entre elas?",
+  "alternativas": [
+   "Na 1, o destaque é que faz bem; na 2, o destaque é que é amargo.",
+   "Na 1, o remédio é ruim; na 2, é bom.",
+   "As duas dizem exatamente a mesma coisa, com o mesmo destaque.",
+   "Na 2, o remédio deixou de fazer bem."
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Texto: \"O peixe-boi é um animal manso. Esse mamífero pode viver mais de 50 anos.\"",
+  "enunciado": "A expressão \"Esse mamífero\" retoma:",
+  "alternativas": [
+   "um mamífero do texto seguinte",
+   "um animal manso qualquer",
+   "50 anos",
+   "o peixe-boi"
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Texto: \"Ana encontrou um gatinho na rua. Ana levou o gatinho para casa. Ana deu leite ao gatinho.\"",
+  "enunciado": "Qual reescrita evita as repetições sem deixar dúvida?",
+  "alternativas": [
+   "\"Ana encontrou um gatinho na rua. Ana levou para casa. Ana deu leite.\"",
+   "\"Ana encontrou um gatinho na rua. Ele levou ela para casa e deu leite.\"",
+   "\"Encontrou um gatinho na rua. Levou para casa. Deu leite.\"",
+   "\"Ana encontrou um gatinho na rua. Ela o levou para casa e lhe deu leite.\""
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Texto: \"O prefeito se reuniu com a diretora da escola. Ela pediu mais merendeiras, e ele prometeu contratar três. A promessa foi registrada em ata.\"",
+  "enunciado": "As palavras \"Ela\", \"ele\" e \"A promessa\" retomam, respectivamente:",
+  "alternativas": [
+   "o prefeito; a diretora; a reunião",
+   "a diretora; o prefeito; a contratação de três merendeiras",
+   "a escola; o prefeito; o pedido de merendeiras",
+   "a diretora; a escola; a ata"
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "Uma menina de Maceió disse \"Vou ali na bodega\"; uma prima de Curitiba disse \"Vou ali no mercadinho\".",
+  "enunciado": "O que mostra essa diferença?",
+  "alternativas": [
+   "Que a prima de Curitiba falou errado.",
+   "Que a menina de Maceió falou errado.",
+   "Que há variação regional no vocabulário.",
+   "Que as duas falaram de lugares diferentes por engano."
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Fala 1 (no grupo de amigos): \"Mó legal o rolê de ontem!\"\nFala 2 (num e-mail à diretora): \"O passeio de ontem foi muito proveitoso.\"",
+  "enunciado": "Por que a mesma pessoa falou de modos diferentes?",
+  "alternativas": [
+   "Porque passeio e rolê são coisas diferentes.",
+   "Porque esqueceu as gírias ao escrever o e-mail.",
+   "Porque a fala 1 está errada e a fala 2, certa.",
+   "Porque adequou a linguagem à situação e ao interlocutor."
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "Num vídeo, um influenciador zomba do jeito de falar de pessoas do interior, imitando o sotaque para fazer rir.",
+  "enunciado": "Qual avaliação é mais adequada?",
+  "alternativas": [
+   "É uma aula de norma-padrão para quem mora no interior.",
+   "É só humor, e o sotaque do interior é mesmo errado.",
+   "É preconceito linguístico: todo falar é legítimo e não deve ser ridicularizado.",
+   "É adequado, porque a internet é um espaço informal."
+  ]
+ }
+]

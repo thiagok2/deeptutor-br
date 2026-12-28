@@ -1,0 +1,116 @@
+{
+ "q433": {
+  "resposta": "B",
+  "justificativa": "30/120=1/4.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q434": {
+  "resposta": "D",
+  "justificativa": "150/200=0,75; 0,75×40=30.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q435": {
+  "resposta": "D",
+  "justificativa": "Muitos lançamentos e comparação com 1/6.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q436": {
+  "resposta": "D",
+  "justificativa": "(2+4+3)÷3=3.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q437": {
+  "resposta": "B",
+  "justificativa": "16−8=8.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q438": {
+  "resposta": "C",
+  "justificativa": "4×7,5=30; 30−21=9.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q439": {
+  "resposta": "A",
+  "justificativa": "(7,2+1,9)÷5=1,82 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q440": {
+  "resposta": "B",
+  "justificativa": "Ano passado 56÷4=14; este ano 14.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q442": {
+  "resposta": "B",
+  "justificativa": "Os 80 sorteados são a amostra.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q443": {
+  "resposta": "A",
+  "justificativa": "Quantitativa discreta.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q444": {
+  "resposta": "D",
+  "justificativa": "Amostra enviesada.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q445": {
+  "resposta": "B",
+  "justificativa": "Pergunta, amostra, coleta, organização, relatório.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q446": {
+  "resposta": "A",
+  "justificativa": "30/300 e 10/100: proporcional (3:1).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q447": {
+  "resposta": "B",
+  "justificativa": "1/4=25%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q448": {
+  "resposta": "B",
+  "justificativa": "50% é o maior.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q449": {
+  "resposta": "A",
+  "justificativa": "10/40×360=90°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q450": {
+  "resposta": "C",
+  "justificativa": "45+30+20+10=105%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q451": {
+  "resposta": "D",
+  "justificativa": "120/360×600=200.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q441": {
+  "resposta": "A",
+  "justificativa": "Média = 20 000÷5 = 4 000 está certa, mas o salário de R$ 12 000,00 do dono puxa a média; os funcionários ganham R$ 2 000,00.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

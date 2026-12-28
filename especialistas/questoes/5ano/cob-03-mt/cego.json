@@ -1,0 +1,299 @@
+[
+ {
+  "chave": "q061",
+  "texto_base": "Um caminhão levou 3 toneladas de cana-de-açúcar até a usina.",
+  "enunciado": "Quantos quilogramas de cana o caminhão levou?",
+  "alternativas": [
+   "300 kg",
+   "3 000 kg",
+   "30 000 kg",
+   "30 kg"
+  ]
+ },
+ {
+  "chave": "q062",
+  "texto_base": "Uma receita de bolo leva 1 quilograma e meio de farinha. Dona Rosa já colocou 600 gramas.",
+  "enunciado": "Quantos gramas de farinha ainda faltam colocar?",
+  "alternativas": [
+   "2 100 g",
+   "400 g",
+   "900 g",
+   "0,9 g"
+  ]
+ },
+ {
+  "chave": "q063",
+  "texto_base": "A professora tem uma fita de 2 metros e vai cortá-la em pedaços de 25 centímetros cada.",
+  "enunciado": "Quantos pedaços ela vai conseguir?",
+  "alternativas": [
+   "80",
+   "8",
+   "4",
+   "50"
+  ]
+ },
+ {
+  "chave": "q064",
+  "texto_base": "No salto em distância, Ana pulou 2,35 m e Bia pulou 198 cm.",
+  "enunciado": "Quantos centímetros Ana pulou a mais que Bia?",
+  "alternativas": [
+   "433 cm",
+   "37 cm",
+   "163 cm",
+   "137 cm"
+  ]
+ },
+ {
+  "chave": "q065",
+  "texto_base": "Um rolo de barbante tem 3 metros. Na aula de Artes, a professora usou 1 metro e 40 centímetros.",
+  "enunciado": "Quantos centímetros de barbante sobraram no rolo?",
+  "alternativas": [
+   "160 cm",
+   "260 cm",
+   "440 cm",
+   "16 cm"
+  ]
+ },
+ {
+  "chave": "q066",
+  "texto_base": "A aula de Artes começou às 9h10 e terminou às 9h55 do mesmo dia.",
+  "enunciado": "Quanto tempo durou a aula?",
+  "alternativas": [
+   "45 minutos",
+   "55 minutos",
+   "65 minutos",
+   "1 hora"
+  ]
+ },
+ {
+  "chave": "q067",
+  "texto_base": "O ônibus da excursão saiu da escola às 7h20. A viagem durou 95 minutos.",
+  "enunciado": "A que horas o ônibus chegou?",
+  "alternativas": [
+   "8h55",
+   "8h15",
+   "8h20",
+   "16h25"
+  ]
+ },
+ {
+  "chave": "q068",
+  "texto_base": "A campanha do agasalho começou no início de outubro e terminou no fim de fevereiro do ano seguinte.",
+  "enunciado": "Quantos meses durou a campanha?",
+  "alternativas": [
+   "12 meses",
+   "8 meses",
+   "4 meses",
+   "5 meses"
+  ]
+ },
+ {
+  "chave": "q069",
+  "texto_base": "Na noite de Ano Novo, Seu Zé saiu de casa às 22h40 e voltou às 1h15 da madrugada.",
+  "enunciado": "Quanto tempo Seu Zé ficou fora de casa?",
+  "alternativas": [
+   "21 horas e 25 minutos",
+   "2 horas e 35 minutos",
+   "1 hora e 20 minutos",
+   "2 horas e 55 minutos"
+  ]
+ },
+ {
+  "chave": "q070",
+  "texto_base": "O médico receitou um remédio para Lucas: uma dose a cada 8 horas, durante 2 dias.",
+  "enunciado": "Quantas doses Lucas vai tomar ao todo?",
+  "alternativas": [
+   "4",
+   "16",
+   "3",
+   "6"
+  ]
+ },
+ {
+  "chave": "q071",
+  "texto_base": "A viagem de barco até a ilha durou 2 dias e 6 horas.",
+  "enunciado": "Quantas horas durou a viagem?",
+  "alternativas": [
+   "8 horas",
+   "26 horas",
+   "30 horas",
+   "54 horas"
+  ]
+ },
+ {
+  "chave": "q072",
+  "texto_base": "Pedro quer trocar R$ 3,00 por moedas de 50 centavos.",
+  "enunciado": "Quantas moedas de 50 centavos ele vai receber?",
+  "alternativas": [
+   "1,5",
+   "3",
+   "150",
+   "6"
+  ]
+ },
+ {
+  "chave": "q073",
+  "texto_base": "Na carteira de Bruna há 1 cédula de R$ 5,00 e 3 moedas de R$ 1,00.",
+  "enunciado": "Quanto dinheiro Bruna tem?",
+  "alternativas": [
+   "R$ 8,00",
+   "R$ 4,00",
+   "R$ 5,30",
+   "R$ 53,00"
+  ]
+ },
+ {
+  "chave": "q074",
+  "texto_base": "Lucas pagou a conta de luz com 2 cédulas de R$ 10,00 e 1 cédula de R$ 5,00, sem receber troco.",
+  "enunciado": "Qual era o valor da conta?",
+  "alternativas": [
+   "R$ 25,00",
+   "R$ 3,00",
+   "R$ 15,00",
+   "R$ 205,00"
+  ]
+ },
+ {
+  "chave": "q075",
+  "texto_base": "No cofrinho de Malu há 1 cédula de R$ 2,00, 2 moedas de 50 centavos e 1 moeda de 25 centavos.",
+  "enunciado": "Quanto dinheiro há no cofrinho?",
+  "alternativas": [
+   "R$ 77,00",
+   "R$ 2,125",
+   "R$ 2,75",
+   "R$ 3,25"
+  ]
+ },
+ {
+  "chave": "q076",
+  "texto_base": "Ana tinha uma cédula de R$ 20,00 e comprou um caderno que custa R$ 12,75.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "R$ 7,25",
+   "R$ 8,75",
+   "R$ 32,75",
+   "R$ 8,25"
+  ]
+ },
+ {
+  "chave": "q077",
+  "texto_base": "Na turma do 5º ano, metade dos estudantes veio com a camiseta azul do projeto.",
+  "enunciado": "Que porcentagem da turma veio com a camiseta azul?",
+  "alternativas": [
+   "25%",
+   "2%",
+   "100%",
+   "50%"
+  ]
+ },
+ {
+  "chave": "q078",
+  "texto_base": "O time de futsal da escola jogou 12 partidas no campeonato e venceu 100% delas.",
+  "enunciado": "Quantas partidas o time venceu?",
+  "alternativas": [
+   "100",
+   "12",
+   "6",
+   "1"
+  ]
+ },
+ {
+  "chave": "q079",
+  "texto_base": "Júlia tinha 18 balas e deu 50% delas para a prima.",
+  "enunciado": "Quantas balas Júlia deu para a prima?",
+  "alternativas": [
+   "50",
+   "36",
+   "9",
+   "68"
+  ]
+ },
+ {
+  "chave": "q080",
+  "texto_base": "A escola tem 36 professores. Desses, 25% ensinam Matemática.",
+  "enunciado": "Quantos professores ensinam Matemática?",
+  "alternativas": [
+   "9",
+   "25",
+   "18",
+   "11"
+  ]
+ },
+ {
+  "chave": "q081",
+  "texto_base": "Um livro tem 120 páginas. Lia já leu 25% do livro.",
+  "enunciado": "Quantas páginas ainda faltam para Lia terminar o livro?",
+  "alternativas": [
+   "60",
+   "30",
+   "95",
+   "90"
+  ]
+ },
+ {
+  "chave": "q082",
+  "texto_base": "Um sítio colheu 200 cocos. Vendeu 25% na feira e mandou 50% para a merenda da escola. O resto ficou no sítio.",
+  "enunciado": "Quantos cocos ficaram no sítio?",
+  "alternativas": [
+   "150",
+   "75",
+   "50",
+   "125"
+  ]
+ },
+ {
+  "chave": "q083",
+  "texto_base": "Gols marcados no torneio da escola:\n\nTime | Manhã | Tarde\nLeões | 12 | 9\nTubarões | 8 | 15\nGaviões | 14 | 11\nOnças | 10 | 13",
+  "enunciado": "Qual time marcou mais gols no turno da tarde?",
+  "alternativas": [
+   "Tubarões",
+   "Gaviões",
+   "Onças",
+   "Leões"
+  ]
+ },
+ {
+  "chave": "q084",
+  "texto_base": "Sucos vendidos na cantina da escola:\n\nDia | Manhã | Tarde\nSegunda | 25 | 18\nTerça | 30 | 22\nQuarta | 17 | 26\nQuinta | 21 | 19",
+  "enunciado": "Em que dia a cantina vendeu menos sucos no turno da tarde?",
+  "alternativas": [
+   "Terça",
+   "Quarta",
+   "Quinta",
+   "Segunda"
+  ]
+ },
+ {
+  "chave": "q085",
+  "texto_base": "Vacinas aplicadas no posto de saúde do bairro:\n\nMês | Crianças | Adultos\nJaneiro | 145 | 310\nFevereiro | 162 | 298\nMarço | 178 | 325\nAbril | 153 | 340",
+  "enunciado": "Quantas vacinas o posto aplicou em crianças no mês de março?",
+  "alternativas": [
+   "178",
+   "325",
+   "162",
+   "503"
+  ]
+ },
+ {
+  "chave": "q086",
+  "texto_base": "Turistas que visitaram o museu da cidade:\n\nMês | Turistas\nJaneiro | 4 850\nAbril | 2 310\nJunho | 1 975\nDezembro | 4 120",
+  "enunciado": "Quantos turistas a mais visitaram o museu em janeiro do que em junho?",
+  "alternativas": [
+   "6 825",
+   "2 875",
+   "3 125",
+   "730"
+  ]
+ },
+ {
+  "chave": "q087",
+  "texto_base": "Inscritos nas oficinas da tarde:\n\nOficina | Inscritos\nFutsal | 28\nDança | 19\nXadrez | 12\nCapoeira | 24\nCoral | 20",
+  "enunciado": "Quantas oficinas têm mais de 20 inscritos?",
+  "alternativas": [
+   "5",
+   "3",
+   "28",
+   "2"
+  ]
+ }
+]

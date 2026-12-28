@@ -1,0 +1,290 @@
+{
+  "q337": {
+    "resposta": "D",
+    "justificativa": "devorar indica comer muito depressa, com voracidade.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q338": {
+    "resposta": "C",
+    "justificativa": "registro formal de formulário pede 'residência'; as outras são informais, afetivas ou depreciativas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q339": {
+    "resposta": "C",
+    "justificativa": "'fugiram' traz ideia de perigo e urgência.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q340": {
+    "resposta": "B",
+    "justificativa": "feminino de ator é atriz, com adjetivo concordando: famosa.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q341": {
+    "resposta": "B",
+    "justificativa": "cantavam: 3ª pessoa do plural, pretérito imperfeito.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q342": {
+    "resposta": "A",
+    "justificativa": "diminutivos afetivos: carinho.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q343": {
+    "resposta": "B",
+    "justificativa": "'Tomara que chova' é desejo, subjuntivo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q344": {
+    "resposta": "A",
+    "justificativa": "tivesse/viajaria é hipótese; tenho/vou viajar é plano certo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q345": {
+    "resposta": "C",
+    "justificativa": "imperativo (instrução) vira indicativo descritivo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q346": {
+    "resposta": "B",
+    "justificativa": "sujeito 'a turma' singular: foi.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q347": {
+    "resposta": "B",
+    "justificativa": "sujeito composto misto, masculino plural: molhados.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q348": {
+    "resposta": "A",
+    "justificativa": "concordância correta: chegaram as cartas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q349": {
+    "resposta": "C",
+    "justificativa": "só vírgulas, sem conectivo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q350": {
+    "resposta": "B",
+    "justificativa": "vírgulas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q351": {
+    "resposta": "B",
+    "justificativa": "junta as três orações só por vírgulas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q352": {
+    "resposta": "A",
+    "justificativa": "sequência causal: luz, geladeira, sorvete.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q353": {
+    "resposta": "B",
+    "justificativa": "relação de causa e consequência; 'e' seria o mais neutro mas não está; mas/embora/ou mudam o sentido.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q354": {
+    "resposta": "A",
+    "justificativa": "orações curtas aceleram o ritmo e criam tensão.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q355": {
+    "resposta": "D",
+    "justificativa": "explicou e anotaram: 2.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q356": {
+    "resposta": "D",
+    "justificativa": "a oração se organiza em torno de um verbo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q357": {
+    "resposta": "B",
+    "justificativa": "arrumei, escovei, estou: 3 orações (Mãe é vocativo).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q358": {
+    "resposta": "C",
+    "justificativa": "'Quando a chuva parou, saímos': 2 verbos.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q359": {
+    "resposta": "D",
+    "justificativa": "4 verbos: acordei, levantei, tomei, saí.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q360": {
+    "resposta": "C",
+    "justificativa": "3 períodos, 3 verbos, 3 orações.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q361": {
+    "resposta": "C",
+    "justificativa": "um só verbo (chegou): simples.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q362": {
+    "resposta": "B",
+    "justificativa": "entrei e sentei: dois verbos.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q363": {
+    "resposta": "A",
+    "justificativa": "um só verbo (visitaram): simples.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q364": {
+    "resposta": "A",
+    "justificativa": "duas orações ligadas por 'e'.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q365": {
+    "resposta": "B",
+    "justificativa": "períodos 1 e 3 são simples.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q366": {
+    "resposta": "C",
+    "justificativa": "um só verbo (correram), sujeito composto: simples.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q367": {
+    "resposta": "D",
+    "justificativa": "composto tem mais de um verbo; as outras são falsas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q368": {
+    "resposta": "C",
+    "justificativa": "'Elas' retoma Ana e Bia.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q369": {
+    "resposta": "C",
+    "justificativa": "discurso indireto com mudança de tempo e dêitico (amanhã→no dia seguinte, haveria).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q370": {
+    "resposta": "A",
+    "justificativa": "retomada por nome mais caracterização.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q371": {
+    "resposta": "B",
+    "justificativa": "dois-pontos anunciam o que vem.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q372": {
+    "resposta": "A",
+    "justificativa": "vocativo isolado por vírgula.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q373": {
+    "resposta": "A",
+    "justificativa": "vocativo/aposto: Maria, disse a professora, está atrasada.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q374": {
+    "resposta": "D",
+    "justificativa": "desfazer.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q375": {
+    "resposta": "B",
+    "justificativa": "desorganizado.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q376": {
+    "resposta": "B",
+    "justificativa": "ler e reler: repetição, não oposição.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q377": {
+    "resposta": "B",
+    "justificativa": "m antes de p.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q378": {
+    "resposta": "D",
+    "justificativa": "ilegível (in- → il- antes de l).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q379": {
+    "resposta": "C",
+    "justificativa": "desenho não é des- de oposição.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q380": {
+    "resposta": "C",
+    "justificativa": "in- vira ir- antes de r.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q381": {
+    "resposta": "A",
+    "justificativa": "composição: beija + flor.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q382": {
+    "resposta": "D",
+    "justificativa": "sapato + -aria.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q383": {
+    "resposta": "C",
+    "justificativa": "leiteiro (sufixo), felizmente (sufixo), desligar (prefixo).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q384": {
+    "resposta": "D",
+    "justificativa": "junta duas palavras com sentido próprio.",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

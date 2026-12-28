@@ -1,0 +1,212 @@
+{
+  "q334": {
+    "resposta": "B",
+    "justificativa": "13 = 3×4 + 1; sobra 1",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q335": {
+    "resposta": "D",
+    "justificativa": "7 e 15 são ímpares",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q336": {
+    "resposta": "D",
+    "justificativa": "27 = 5×5 + 2",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q337": {
+    "resposta": "D",
+    "justificativa": "23 = 4×5+3 e 18 = 3×5+3; sobram 3 para cada",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q338": {
+    "resposta": "C",
+    "justificativa": "múltiplo de 5 entre 30 e 40 com resto 2 por 3: 35 = 11×3+2",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q339": {
+    "resposta": "C",
+    "justificativa": "operação inversa de +12 é −12",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q340": {
+    "resposta": "B",
+    "justificativa": "45 + 30 = 75",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q341": {
+    "resposta": "B",
+    "justificativa": "inversa de ×6 é ÷6",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q343": {
+    "resposta": "B",
+    "justificativa": "15×2 = 30; 30+8 = 38",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q344": {
+    "resposta": "A",
+    "justificativa": "acrescentar o mesmo nos dois pratos mantém o equilíbrio",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q345": {
+    "resposta": "C",
+    "justificativa": "7−3 = 4 de cada lado, continua equilibrada",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q346": {
+    "resposta": "B",
+    "justificativa": "somar 3 dos dois lados mantém a igualdade",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q347": {
+    "resposta": "B",
+    "justificativa": "25+18 = 43, logo 43 − 10",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q348": {
+    "resposta": "A",
+    "justificativa": "é preciso somar o mesmo dos dois lados",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q349": {
+    "resposta": "C",
+    "justificativa": "45 − 15 = 30",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q351": {
+    "resposta": "B",
+    "justificativa": "4×10 = 40 = 8×5",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q354": {
+    "resposta": "A",
+    "justificativa": "sobe 2 e desce 2; fica 3 à direita",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q355": {
+    "resposta": "D",
+    "justificativa": "cubo tem 8 vértices",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q356": {
+    "resposta": "D",
+    "justificativa": "base triangular + 3 faces laterais = 4",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q357": {
+    "resposta": "B",
+    "justificativa": "prisma 8, pirâmide 5: prisma com 3 a mais",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q359": {
+    "resposta": "D",
+    "justificativa": "às 3 h os ponteiros formam ângulo reto",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q360": {
+    "resposta": "C",
+    "justificativa": "Figura 2 é o retângulo",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q361": {
+    "resposta": "C",
+    "justificativa": "losango não quadrado não tem ângulo reto",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q362": {
+    "resposta": "B",
+    "justificativa": "Figura 3 tem os dois lados iguais em relação ao eixo",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q363": {
+    "resposta": "A",
+    "justificativa": "recorte na dobra gera figura simétrica",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q364": {
+    "resposta": "A",
+    "justificativa": "metade tem 5 quadradinhos; completa 10",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q365": {
+    "resposta": "B",
+    "justificativa": "A está a 2 casas do eixo; P a 2 casas do outro lado, mesma linha",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q366": {
+    "resposta": "C",
+    "justificativa": "8 é simétrico em relação a eixo vertical",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q367": {
+    "resposta": "D",
+    "justificativa": "Figura 3 é o reflexo do modelo; 1 é translação, 2 tem quadradinho a mais, 4 deslocada",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q368": {
+    "resposta": "C",
+    "justificativa": "retângulo não quadrado tem 2 eixos",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q342": {
+    "resposta": "A",
+    "justificativa": "23x4=92",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q350": {
+    "resposta": "B",
+    "justificativa": "26+24=50; 50-14=36",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q352": {
+    "resposta": "A",
+    "justificativa": "canto reto = perpendiculares",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q353": {
+    "resposta": "B",
+    "justificativa": "C faz canto reto com A",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q358": {
+    "resposta": "C",
+    "justificativa": "quina da porta = 90°",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

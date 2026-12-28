@@ -1,0 +1,738 @@
+[
+  {
+    "chave": "q369",
+    "id": "N4-MT-369",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A família de Lia vai de carro de Maceió até Arapiraca, que fica a cerca de 130 de distância.",
+    "enunciado": "Qual unidade completa a frase?",
+    "alternativas": [
+      "Litros",
+      "Centímetros",
+      "Quilômetros",
+      "Gramas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA20 (nível 1). Distâncias entre cidades se medem em quilômetros (C). B é pequena demais. A mede capacidade. D mede massa."
+  },
+  {
+    "chave": "q370",
+    "id": "N4-MT-370",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um pacote de feijão tem 1 quilograma, ou 1 000 gramas. Para o almoço, Dona Rita usou 350 gramas.",
+    "enunciado": "Quantos gramas de feijão sobraram no pacote?",
+    "alternativas": [
+      "650 gramas",
+      "750 gramas",
+      "1 350 gramas",
+      "350 gramas"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA20 (nível 2). 1 000 − 350 = 650 (A). B erra a subtração das centenas. C soma. D repete o que foi usado."
+  },
+  {
+    "chave": "q371",
+    "id": "N4-MT-371",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA20",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um canteiro tem a forma de um quadrado. Para cercá-lo, foram usados 36 metros de tela, contornando os quatro lados.",
+    "enunciado": "Quanto mede cada lado do canteiro?",
+    "alternativas": [
+      "18 metros",
+      "9 metros",
+      "6 metros",
+      "144 metros"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA20 (nível 3). O quadrado tem 4 lados iguais: 36 ÷ 4 = 9 (B). A divide por 2. C pensa em 6 × 6 = 36, que é área. D multiplica por 4."
+  },
+  {
+    "chave": "q372",
+    "id": "N4-MT-372",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA21",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Para cobrir uma mesa, Davi arrumou quadradinhos de papel iguais em 3 fileiras, com 5 quadradinhos em cada fileira, sem deixar buraco.",
+    "enunciado": "Qual é a área da mesa, em quadradinhos?",
+    "alternativas": [
+      "15",
+      "8",
+      "16",
+      "35"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA21 (nível 1). 3 fileiras de 5: 15 quadradinhos (A). B soma 3 + 5. C conta a volta da mesa. D junta os algarismos."
+  },
+  {
+    "chave": "q373",
+    "id": "N4-MT-373",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA21",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na malha, cada quadradinho é uma unidade de área. Caio desenhou três figuras.",
+    "enunciado": "Quais duas figuras têm a mesma área?",
+    "alternativas": [
+      "A e B",
+      "A e C",
+      "B e C",
+      "As três"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA21 (nível 2). A tem 8 quadradinhos, B tem 8 e C tem 9: A e B têm a mesma área, mesmo com formas diferentes (A). B e C envolvem a figura C, que tem 9. D ignora a diferença.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 170\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"170\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"20.0\" x2=\"42.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"64.0\" y1=\"20.0\" x2=\"64.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"86.0\" y1=\"20.0\" x2=\"86.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"108.0\" y1=\"20.0\" x2=\"108.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"20.0\" x2=\"130.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"130.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"42.0\" x2=\"130.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"64.0\" x2=\"130.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"86.0\" x2=\"130.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"108.0\" x2=\"130.0\" y2=\"108.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"130.0\" x2=\"130.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"20.0,20.0 42.0,20.0 42.0,42.0 20.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"20.0,42.0 42.0,42.0 42.0,64.0 20.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"20.0,64.0 42.0,64.0 42.0,86.0 20.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"20.0,86.0 42.0,86.0 42.0,108.0 20.0,108.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"42.0,86.0 64.0,86.0 64.0,108.0 42.0,108.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"64.0,86.0 86.0,86.0 86.0,108.0 64.0,108.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"42.0,64.0 64.0,64.0 64.0,86.0 42.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"64.0,64.0 86.0,64.0 86.0,86.0 64.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"75.0\" y=\"154.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura A</text><line x1=\"160.0\" y1=\"20.0\" x2=\"160.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"20.0\" x2=\"182.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"204.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"20.0\" x2=\"226.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"248.0\" y1=\"20.0\" x2=\"248.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"270.0\" y1=\"20.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"20.0\" x2=\"270.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"42.0\" x2=\"270.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"64.0\" x2=\"270.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"86.0\" x2=\"270.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"108.0\" x2=\"270.0\" y2=\"108.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"160.0,42.0 182.0,42.0 182.0,64.0 160.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"160.0,64.0 182.0,64.0 182.0,86.0 160.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"182.0,42.0 204.0,42.0 204.0,64.0 182.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"182.0,64.0 204.0,64.0 204.0,86.0 182.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"204.0,42.0 226.0,42.0 226.0,64.0 204.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"204.0,64.0 226.0,64.0 226.0,86.0 204.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"226.0,42.0 248.0,42.0 248.0,64.0 226.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"226.0,64.0 248.0,64.0 248.0,86.0 226.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"154.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura B</text><line x1=\"300.0\" y1=\"20.0\" x2=\"300.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"20.0\" x2=\"322.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"344.0\" y1=\"20.0\" x2=\"344.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"366.0\" y1=\"20.0\" x2=\"366.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"388.0\" y1=\"20.0\" x2=\"388.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"410.0\" y1=\"20.0\" x2=\"410.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"20.0\" x2=\"410.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"42.0\" x2=\"410.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"64.0\" x2=\"410.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"86.0\" x2=\"410.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"108.0\" x2=\"410.0\" y2=\"108.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"130.0\" x2=\"410.0\" y2=\"130.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"300.0,20.0 322.0,20.0 322.0,42.0 300.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"300.0,42.0 322.0,42.0 322.0,64.0 300.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"300.0,64.0 322.0,64.0 322.0,86.0 300.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"322.0,20.0 344.0,20.0 344.0,42.0 322.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"322.0,42.0 344.0,42.0 344.0,64.0 322.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"322.0,64.0 344.0,64.0 344.0,86.0 322.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"344.0,20.0 366.0,20.0 366.0,42.0 344.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"344.0,42.0 366.0,42.0 366.0,64.0 344.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"344.0,64.0 366.0,64.0 366.0,86.0 344.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"355.0\" y=\"154.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura C</text></svg>",
+    "figura_descricao": "Três malhas. Figura A: forma de bota, com uma coluna de 4 quadradinhos e mais 4 quadradinhos em 2 por 2 ao lado, embaixo, 8 ao todo. Figura B: retângulo de 4 por 2 quadradinhos, 8 ao todo. Figura C: quadrado de 3 por 3, 9 ao todo."
+  },
+  {
+    "chave": "q374",
+    "id": "N4-MT-374",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA21",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na malha, cada quadradinho inteiro vale 1 unidade de área. A figura pintada tem quadradinhos inteiros e metades de quadradinho.",
+    "enunciado": "Qual é a área da figura?",
+    "alternativas": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA21 (nível 3). São 4 quadradinhos inteiros e 4 metades; duas metades formam um inteiro: 4 + 2 = 6 (D). B conta cada metade como inteiro. C esquece as metades. A conta demais.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"200\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"20.0\" x2=\"140.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"20.0\" x2=\"180.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"20.0\" x2=\"220.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"260.0\" y1=\"20.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"260.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"260.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"260.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"180.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"100.0,60.0 140.0,60.0 140.0,100.0 100.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"140.0,60.0 180.0,60.0 180.0,100.0 140.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"100.0,100.0 140.0,100.0 140.0,140.0 100.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"140.0,100.0 180.0,100.0 180.0,140.0 140.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"100.0,60.0 100.0,100.0 60.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,100.0 100.0,100.0 100.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"180.0,60.0 180.0,100.0 220.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"180.0,100.0 220.0,100.0 180.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>",
+    "figura_descricao": "Malha de 6 por 4 quadradinhos com uma figura de 6 lados: no meio, 4 quadradinhos inteiros em 2 por 2; à esquerda e à direita, 2 metades de quadradinho cortadas na diagonal de cada lado, formando pontas."
+  },
+  {
+    "chave": "q375",
+    "id": "N4-MT-375",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA22",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "O ônibus da escola saiu do bairro às 7h15 e chegou à escola 30 minutos depois.",
+    "enunciado": "A que horas o ônibus chegou?",
+    "alternativas": [
+      "7h30",
+      "7h45",
+      "8h15",
+      "8h45"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA22 (nível 1). 7h15 + 30 minutos = 7h45 (B). A soma só 15 minutos. C soma 1 hora. D soma 1 hora e meia."
+  },
+  {
+    "chave": "q376",
+    "id": "N4-MT-376",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O filme da TV começou às 19h40 e terminou às 21h15.",
+    "enunciado": "Quanto tempo durou o filme?",
+    "alternativas": [
+      "2 horas e 25 minutos",
+      "1 hora e 35 minutos",
+      "1 hora e 25 minutos",
+      "2 horas e 35 minutos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA22 (nível 2). De 19h40 a 20h40 é 1 hora; de 20h40 a 21h15 são 35 minutos (B). A faz 21 − 19 = 2 horas e 40 − 15 = 25 minutos, subtraindo os minutos ao contrário. C erra os minutos. D soma uma hora a mais."
+  },
+  {
+    "chave": "q377",
+    "id": "N4-MT-377",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na corrida da escola, Caio fez o percurso em 2 minutos e 15 segundos. Rui fez o mesmo percurso em 150 segundos. Um minuto tem 60 segundos.",
+    "enunciado": "Quem chegou primeiro, e quantos segundos antes?",
+    "alternativas": [
+      "Rui, 15 segundos antes",
+      "Caio, 15 segundos antes",
+      "Rui, 65 segundos antes",
+      "Os dois chegaram juntos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA22 (nível 3). Caio: 60 + 60 + 15 = 135 segundos, menos que 150: chegou 15 segundos antes (B). A inverte. C lê 2 minutos e 15 segundos como 215: 215 − 150 = 65. D não converte."
+  },
+  {
+    "chave": "q378",
+    "id": "N4-MT-378",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O termômetro da sala mostra a temperatura de hoje. Cada risquinho vale 2 graus.",
+    "enunciado": "Que temperatura o termômetro marca?",
+    "alternativas": [
+      "38 °C",
+      "30 °C",
+      "24 °C",
+      "28 °C"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA23 (nível 1). O vermelho para 4 risquinhos acima do 20, e cada risquinho vale 2: 28 graus (D). B lê a marca do 30. C conta só 2 risquinhos. A conta os risquinhos a partir do 30.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 240\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"240\" fill=\"#fff\"/><polygon points=\"70.0,20.0 90.0,20.0 90.0,200.0 70.0,200.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"80.0\" cy=\"215.0\" r=\"16.0\" fill=\"#e33\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"76.0,136.0 84.0,136.0 84.0,205.0 76.0,205.0\" fill=\"#e33\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"90.0\" y1=\"200.0\" x2=\"106.0\" y2=\"200.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"112.0\" y=\"205.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\">20 °C</text><line x1=\"90.0\" y1=\"184.0\" x2=\"100.0\" y2=\"184.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"168.0\" x2=\"100.0\" y2=\"168.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"152.0\" x2=\"100.0\" y2=\"152.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"136.0\" x2=\"100.0\" y2=\"136.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"120.0\" x2=\"106.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"112.0\" y=\"125.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\">30 °C</text><line x1=\"90.0\" y1=\"104.0\" x2=\"100.0\" y2=\"104.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"88.0\" x2=\"100.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"72.0\" x2=\"100.0\" y2=\"72.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"56.0\" x2=\"100.0\" y2=\"56.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"40.0\" x2=\"106.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"112.0\" y=\"45.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\">40 °C</text></svg>",
+    "figura_descricao": "Termômetro de 20 °C a 40 °C, com um risquinho a cada 2 graus e números só no 20, no 30 e no 40. A coluna vermelha sobe até o quarto risquinho acima do 20, que é 28 °C."
+  },
+  {
+    "chave": "q379",
+    "id": "N4-MT-379",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num dia de verão, a turma foi à praia em Maceió e estava muito calor.",
+    "enunciado": "Qual temperatura combina com esse dia?",
+    "alternativas": [
+      "0 °C",
+      "5 °C",
+      "32 °C",
+      "90 °C"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA23 (nível 1). 32 graus é um dia quente (C). B e A são frios demais. D é quente demais para o ar."
+  },
+  {
+    "chave": "q380",
+    "id": "N4-MT-380",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No mesmo dia, a previsão do tempo mostrou 31 °C em Maceió e 14 °C em Curitiba.",
+    "enunciado": "Quantos graus Maceió estava mais quente que Curitiba?",
+    "alternativas": [
+      "13 °C",
+      "45 °C",
+      "17 °C",
+      "27 °C"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA23 (nível 2). 31 − 14 = 17 (C). B soma. A e D erram a subtração."
+  },
+  {
+    "chave": "q381",
+    "id": "N4-MT-381",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Ao meio-dia, o termômetro da escola marcava 30 °C. À noite, a temperatura baixou 6 graus.",
+    "enunciado": "Qual era a temperatura à noite?",
+    "alternativas": [
+      "24 °C",
+      "36 °C",
+      "26 °C",
+      "6 °C"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA23 (nível 2). 30 − 6 = 24 (A). B soma em vez de baixar. C erra a subtração. D repete o quanto baixou."
+  },
+  {
+    "chave": "q382",
+    "id": "N4-MT-382",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA23",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Temperaturas às 15h de um dia de julho:\n\nCidade | Temperatura\nMaceió | 29 °C\nRecife | 30 °C\nPorto Alegre | 12 °C\nSão Paulo | 18 °C",
+    "enunciado": "Qual frase está de acordo com a tabela?",
+    "alternativas": [
+      "Recife e Maceió tinham a mesma temperatura.",
+      "Maceió era a mais quente; São Paulo, a mais fria.",
+      "Porto Alegre era a mais quente; Recife, a mais fria.",
+      "Recife era a mais quente; Porto Alegre, a mais fria."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA23 (nível 3). 30 graus é a maior e 12 graus a menor (D). B erra as duas. C inverte. A: 30 e 29 são diferentes."
+  },
+  {
+    "chave": "q383",
+    "id": "N4-MT-383",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA24",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Temperaturas do fim de semana:\n\nDia | Máxima | Mínima\nSábado | 33 °C | 24 °C\nDomingo | 30 °C | 23 °C",
+    "enunciado": "Qual foi a temperatura mínima do domingo?",
+    "alternativas": [
+      "24 °C",
+      "30 °C",
+      "23 °C",
+      "33 °C"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA24 (nível 1). Na linha do domingo, coluna da mínima: 23 graus (C). B é a máxima do domingo. A e D são do sábado."
+  },
+  {
+    "chave": "q384",
+    "id": "N4-MT-384",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA24",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "A turma vai registrar, na porta da sala, a temperatura máxima e a mínima de cada dia.",
+    "enunciado": "Qual instrumento a turma deve usar?",
+    "alternativas": [
+      "Relógio",
+      "Régua",
+      "Balança",
+      "Termômetro"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA24 (nível 1). Temperatura se mede com termômetro (D). B mede comprimento. C mede massa. A mede tempo."
+  },
+  {
+    "chave": "q385",
+    "id": "N4-MT-385",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Temperaturas da semana em Maceió:\n\nDia | Máxima | Mínima\nSegunda | 30 °C | 22 °C\nTerça | 31 °C | 23 °C\nQuarta | 28 °C | 21 °C\nQuinta | 29 °C | 24 °C\nSexta | 32 °C | 22 °C",
+    "enunciado": "A turma vai fazer um gráfico de colunas só com as máximas. Qual coluna vai ficar mais alta?",
+    "alternativas": [
+      "A de segunda",
+      "A de terça",
+      "A de sexta",
+      "A de quinta"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA24 (nível 2). A maior máxima é 32 graus, na sexta (C). B é a segunda maior. A e D são menores."
+  },
+  {
+    "chave": "q386",
+    "id": "N4-MT-386",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA24",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Temperaturas de um dia de verão:\n\nCidade | Máxima | Mínima\nMaceió | 31 °C | 24 °C\nGaranhuns | 26 °C | 15 °C\nPenedo | 33 °C | 23 °C",
+    "enunciado": "Em qual cidade a diferença entre a máxima e a mínima foi maior?",
+    "alternativas": [
+      "Garanhuns",
+      "Penedo",
+      "Maceió",
+      "As três tiveram a mesma"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA24 (nível 3). Diferenças: Maceió 7, Garanhuns 11, Penedo 10 (A). B tem a maior máxima, mas não a maior diferença. C tem a menor diferença. D não calcula."
+  },
+  {
+    "chave": "q387",
+    "id": "N4-MT-387",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA24",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Temperaturas da semana em Maceió:\n\nDia | Máxima | Mínima\nSegunda | 30 °C | 22 °C\nTerça | 31 °C | 23 °C\nQuarta | 28 °C | 21 °C\nQuinta | 29 °C | 24 °C\nSexta | 32 °C | 22 °C",
+    "enunciado": "Bia fez o gráfico de colunas das mínimas da semana, mas errou a altura de uma coluna. Qual dia está errado no gráfico?",
+    "alternativas": [
+      "Quinta",
+      "Segunda",
+      "Quarta",
+      "Sexta"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA24 (nível 3). Na tabela, a mínima de quinta é 24 graus, mas no gráfico a coluna marca 21 graus (A). B, C e D estão iguais à tabela.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 436 284\"><rect x=\"0\" y=\"0\" width=\"436\" height=\"284\" fill=\"#fff\"/><text x=\"231.0\" y=\"22.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Mínimas da semana (gráfico de Bia)</text><line x1=\"56.0\" y1=\"248.0\" x2=\"416.0\" y2=\"248.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"253.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0 °C</text><line x1=\"56.0\" y1=\"232.0\" x2=\"416.0\" y2=\"232.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"237.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2 °C</text><line x1=\"56.0\" y1=\"216.0\" x2=\"416.0\" y2=\"216.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"221.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4 °C</text><line x1=\"56.0\" y1=\"200.0\" x2=\"416.0\" y2=\"200.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"205.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6 °C</text><line x1=\"56.0\" y1=\"184.0\" x2=\"416.0\" y2=\"184.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"189.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">8 °C</text><line x1=\"56.0\" y1=\"168.0\" x2=\"416.0\" y2=\"168.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"173.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10 °C</text><line x1=\"56.0\" y1=\"152.0\" x2=\"416.0\" y2=\"152.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"157.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">12 °C</text><line x1=\"56.0\" y1=\"136.0\" x2=\"416.0\" y2=\"136.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"141.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">14 °C</text><line x1=\"56.0\" y1=\"120.0\" x2=\"416.0\" y2=\"120.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"125.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">16 °C</text><line x1=\"56.0\" y1=\"104.0\" x2=\"416.0\" y2=\"104.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"109.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">18 °C</text><line x1=\"56.0\" y1=\"88.0\" x2=\"416.0\" y2=\"88.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20 °C</text><line x1=\"56.0\" y1=\"72.0\" x2=\"416.0\" y2=\"72.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">22 °C</text><line x1=\"56.0\" y1=\"56.0\" x2=\"416.0\" y2=\"56.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"61.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">24 °C</text><line x1=\"56.0\" y1=\"40.0\" x2=\"416.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"45.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">26 °C</text><line x1=\"56.0\" y1=\"40.0\" x2=\"56.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"248.0\" x2=\"416.0\" y2=\"248.0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"68.0,72.0 114.0,72.0 114.0,248.0 68.0,248.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91.0\" y=\"268.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Seg</text><polygon points=\"138.0,64.0 184.0,64.0 184.0,248.0 138.0,248.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"161.0\" y=\"268.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Ter</text><polygon points=\"208.0,80.0 254.0,80.0 254.0,248.0 208.0,248.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"231.0\" y=\"268.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Qua</text><polygon points=\"278.0,80.0 324.0,80.0 324.0,248.0 278.0,248.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"301.0\" y=\"268.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Qui</text><polygon points=\"348.0,72.0 394.0,72.0 394.0,248.0 348.0,248.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"371.0\" y=\"268.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Sex</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Mínimas da semana (gráfico de Bia)\", com escala de 0 a 26 °C. Segunda: 22. Terça: 23. Quarta: 21. Quinta: 21. Sexta: 22."
+  },
+  {
+    "chave": "q388",
+    "id": "N4-MT-388",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA25",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na papelaria, cada caderno custa R$ 7. Lia comprou 3 cadernos.",
+    "enunciado": "Quanto Lia gastou?",
+    "alternativas": [
+      "R$ 14",
+      "R$ 10",
+      "R$ 37",
+      "R$ 21"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA25 (nível 1). 3 × 7 = 21 (D). B soma 3 + 7. C junta os algarismos. A conta só 2 cadernos."
+  },
+  {
+    "chave": "q389",
+    "id": "N4-MT-389",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma camiseta custa R$ 32. Na promoção, a loja dá R$ 5 de desconto. Rui pagou a camiseta com uma nota de R$ 50.",
+    "enunciado": "Quanto Rui recebeu de troco?",
+    "alternativas": [
+      "R$ 23",
+      "R$ 18",
+      "R$ 27",
+      "R$ 13"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA25 (nível 2). Com desconto, 32 − 5 = 27; troco: 50 − 27 = 23 (A). B esquece o desconto. C dá o preço com desconto. D tira o desconto do troco."
+  },
+  {
+    "chave": "q390",
+    "id": "N4-MT-390",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA25",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A família quer comprar 1 litro de suco. Uma garrafa de 1 litro custa R$ 6. Uma caixinha de 200 mililitros custa R$ 2. Um litro tem 1 000 mililitros.",
+    "enunciado": "Qual compra é mais econômica, e quanto se economiza?",
+    "alternativas": [
+      "As duas custam o mesmo valor",
+      "As caixinhas, economizando R$ 4",
+      "A garrafa, economizando R$ 2",
+      "A garrafa, economizando R$ 4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA25 (nível 3). São 5 caixinhas para 1 litro: 5 × 2 = R$ 10; a garrafa custa R$ 6: economiza R$ 4 (D). B inverte. C compara a garrafa com 4 caixinhas. A não converte."
+  },
+  {
+    "chave": "q391",
+    "id": "N4-MT-391",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA26",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa caixa há 9 bombons de chocolate e 1 bombom de coco, todos embrulhados iguais. Davi vai pegar um sem olhar.",
+    "enunciado": "Qual sabor tem mais chance de sair?",
+    "alternativas": [
+      "Nenhum dos dois",
+      "Coco",
+      "Os dois têm a mesma chance",
+      "Chocolate"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA26 (nível 1). Há muito mais bombons de chocolate (D). B tem só 1. C ignora as quantidades. A: sempre sai algum."
+  },
+  {
+    "chave": "q392",
+    "id": "N4-MT-392",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA26",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora pediu para classificar o evento: \"Amanhã o sol vai nascer.\"",
+    "enunciado": "Como esse evento se classifica?",
+    "alternativas": [
+      "Pouco provável",
+      "Provável",
+      "Certo",
+      "Impossível"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA26 (nível 1). O sol nasce todo dia: é certo (C). B e A dão chance de não acontecer. D é o contrário."
+  },
+  {
+    "chave": "q393",
+    "id": "N4-MT-393",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma roleta tem 8 partes iguais: 5 azuis, 2 amarelas e 1 verde.",
+    "enunciado": "Em qual cor é menos provável o ponteiro parar?",
+    "alternativas": [
+      "As três têm a mesma chance",
+      "Azul",
+      "Amarela",
+      "Verde"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA26 (nível 2). O verde ocupa só 1 parte das 8 (D). B é a mais provável. C tem 2 partes. A ignora as quantidades."
+  },
+  {
+    "chave": "q394",
+    "id": "N4-MT-394",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA26",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma classificou alguns eventos em certo, provável, pouco provável e impossível.",
+    "enunciado": "Qual destes eventos é impossível?",
+    "alternativas": [
+      "Sair 6 ao jogar um dado comum",
+      "Chover num dia de céu bem nublado",
+      "Sair cara ao jogar uma moeda",
+      "Tirar bola vermelha de um saco só de azuis"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA26 (nível 2). Se só há bolas azuis, não pode sair vermelha (D). B é provável. C e A são possíveis."
+  },
+  {
+    "chave": "q395",
+    "id": "N4-MT-395",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA26",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num saco há 6 tampinhas azuis e 4 vermelhas. Bia quer que as duas cores tenham a mesma chance de sair.",
+    "enunciado": "O que Bia pode fazer?",
+    "alternativas": [
+      "Colocar 2 azuis",
+      "Colocar 2 vermelhas",
+      "Tirar 2 vermelhas",
+      "Colocar 6 vermelhas"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA26 (nível 3). Com 6 azuis e 6 vermelhas, as chances ficam iguais (B). A e C aumentam a diferença. D deixa mais vermelhas que azuis."
+  },
+  {
+    "chave": "q396",
+    "id": "N4-MT-396",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O gráfico mostra quantos livros a turma do 4º ano leu em cada mês.",
+    "enunciado": "Em que mês a turma leu mais livros?",
+    "alternativas": [
+      "Abril",
+      "Junho",
+      "Março",
+      "Maio"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA27 (nível 1). A coluna mais alta é a de abril, com 18 (A). B é a segunda maior. C e D são menores.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 276\"><rect x=\"0\" y=\"0\" width=\"430\" height=\"276\" fill=\"#fff\"/><text x=\"228.0\" y=\"22.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Livros lidos pela turma</text><line x1=\"56.0\" y1=\"240.0\" x2=\"410.0\" y2=\"240.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"245.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"56.0\" y1=\"220.0\" x2=\"410.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"225.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"56.0\" y1=\"200.0\" x2=\"410.0\" y2=\"200.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"205.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"56.0\" y1=\"180.0\" x2=\"410.0\" y2=\"180.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"185.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><line x1=\"56.0\" y1=\"160.0\" x2=\"410.0\" y2=\"160.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"165.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">8</text><line x1=\"56.0\" y1=\"140.0\" x2=\"410.0\" y2=\"140.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"145.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"56.0\" y1=\"120.0\" x2=\"410.0\" y2=\"120.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"125.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">12</text><line x1=\"56.0\" y1=\"100.0\" x2=\"410.0\" y2=\"100.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"105.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">14</text><line x1=\"56.0\" y1=\"80.0\" x2=\"410.0\" y2=\"80.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"85.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">16</text><line x1=\"56.0\" y1=\"60.0\" x2=\"410.0\" y2=\"60.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"65.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">18</text><line x1=\"56.0\" y1=\"40.0\" x2=\"410.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"45.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"56.0\" y1=\"40.0\" x2=\"56.0\" y2=\"240.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"240.0\" x2=\"410.0\" y2=\"240.0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"71.0,120.0 127.0,120.0 127.0,240.0 71.0,240.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Março</text><polygon points=\"157.0,60.0 213.0,60.0 213.0,240.0 157.0,240.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"185.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Abril</text><polygon points=\"243.0,150.0 299.0,150.0 299.0,240.0 243.0,240.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"271.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Maio</text><polygon points=\"329.0,90.0 385.0,90.0 385.0,240.0 329.0,240.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Junho</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Livros lidos pela turma\", com escala de 0 a 20. Março: 12. Abril: 18. Maio: 9. Junho: 15."
+  },
+  {
+    "chave": "q397",
+    "id": "N4-MT-397",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA27",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Tabela: alunos do 4º ano\n\nTurma | Meninos | Meninas\n4º A | 14 | 12\n4º B | 11 | 16",
+    "enunciado": "Quantas meninas há nas duas turmas juntas?",
+    "alternativas": [
+      "25",
+      "28",
+      "27",
+      "53"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA27 (nível 2). Meninas: 12 + 16 = 28 (B). A soma os meninos. C soma meninos e meninas da segunda turma (11 + 16). D soma tudo."
+  },
+  {
+    "chave": "q398",
+    "id": "N4-MT-398",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA27",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O gráfico mostra quantas garrafas cada turma recolheu na campanha de reciclagem.",
+    "enunciado": "Qual frase resume corretamente o gráfico?",
+    "alternativas": [
+      "As quatro turmas recolheram o mesmo.",
+      "O 4º C recolheu mais, e o 4º B, menos.",
+      "O 4º B recolheu mais, e o 4º C, menos.",
+      "O 4º D recolheu mais que todas."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA27 (nível 3). A maior coluna vale 40 e a menor, 15; a frase certa liga cada turma à sua coluna (C). B inverte. A ignora as diferenças. D: 30 é menor que 40.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 301\"><rect x=\"0\" y=\"0\" width=\"430\" height=\"301\" fill=\"#fff\"/><text x=\"228.0\" y=\"22.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Garrafas recolhidas na campanha</text><line x1=\"56.0\" y1=\"265.0\" x2=\"410.0\" y2=\"265.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"270.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"56.0\" y1=\"240.0\" x2=\"410.0\" y2=\"240.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"245.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"56.0\" y1=\"215.0\" x2=\"410.0\" y2=\"215.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"220.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"56.0\" y1=\"190.0\" x2=\"410.0\" y2=\"190.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"195.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">15</text><line x1=\"56.0\" y1=\"165.0\" x2=\"410.0\" y2=\"165.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"170.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"56.0\" y1=\"140.0\" x2=\"410.0\" y2=\"140.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"145.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">25</text><line x1=\"56.0\" y1=\"115.0\" x2=\"410.0\" y2=\"115.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"56.0\" y1=\"90.0\" x2=\"410.0\" y2=\"90.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">35</text><line x1=\"56.0\" y1=\"65.0\" x2=\"410.0\" y2=\"65.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"70.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"56.0\" y1=\"40.0\" x2=\"410.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"48.0\" y=\"45.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">45</text><line x1=\"56.0\" y1=\"40.0\" x2=\"56.0\" y2=\"265.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"265.0\" x2=\"410.0\" y2=\"265.0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"71.0,140.0 127.0,140.0 127.0,265.0 71.0,265.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"285.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">4º A</text><polygon points=\"157.0,65.0 213.0,65.0 213.0,265.0 157.0,265.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"185.0\" y=\"285.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">4º B</text><polygon points=\"243.0,190.0 299.0,190.0 299.0,265.0 243.0,265.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"271.0\" y=\"285.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">4º C</text><polygon points=\"329.0,115.0 385.0,115.0 385.0,265.0 329.0,265.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.0\" y=\"285.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">4º D</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Garrafas recolhidas na campanha\", com escala de 0 a 45, de 5 em 5. 4º A: 25. 4º B: 40. 4º C: 15. 4º D: 30."
+  },
+  {
+    "chave": "q399",
+    "id": "N4-MT-399",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma quer descobrir de que jeito os alunos da escola chegam à escola.",
+    "enunciado": "Qual pergunta a turma deve fazer na pesquisa?",
+    "alternativas": [
+      "Qual é a sua cor preferida?",
+      "Como você chega à escola?",
+      "Quantos anos você tem?",
+      "Qual é o nome da sua rua?"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA28 (nível 1). A pergunta precisa ser sobre o meio de chegar à escola (B). A, C e D pesquisam outra coisa."
+  },
+  {
+    "chave": "q400",
+    "id": "N4-MT-400",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na contagem da pesquisa, Ana anotou: a pé, 8 respostas; de ônibus, 5; de carro, 3.",
+    "enunciado": "Quantos alunos responderam à pesquisa?",
+    "alternativas": [
+      "8",
+      "16",
+      "15",
+      "3"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA28 (nível 1). 8 + 5 + 3 = 16 (B). A dá só a pé. C erra a soma. D dá só carro."
+  },
+  {
+    "chave": "q401",
+    "id": "N4-MT-401",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Rafa perguntou a 30 alunos o esporte preferido e montou a tabela:\n\nEsporte | Votos\nFutebol | 12\nVôlei | 10\nNatação | ___",
+    "enunciado": "Quantos alunos escolheram natação?",
+    "alternativas": [
+      "8",
+      "22",
+      "30",
+      "12"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA28 (nível 1). 12 + 10 = 22; 30 − 22 = 8 (A). B é a soma de futebol e vôlei. C é o total. D repete o futebol."
+  },
+  {
+    "chave": "q402",
+    "id": "N4-MT-402",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma vai desenhar o gráfico de colunas da pesquisa \"Como você chega à escola?\".",
+    "enunciado": "O que vai na linha de baixo do gráfico e o que vai na linha do lado?",
+    "alternativas": [
+      "Embaixo, os nomes dos alunos; do lado, as idades",
+      "Embaixo, os votos; do lado, as datas da pesquisa",
+      "Embaixo, os jeitos de chegar; do lado, os votos",
+      "Embaixo, as cores; do lado, os nomes dos alunos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA28 (nível 2). Cada coluna é uma resposta, e a altura mostra quantos votos teve (C). B, A e D não organizam as respostas da pesquisa."
+  },
+  {
+    "chave": "q403",
+    "id": "N4-MT-403",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Tabela da pesquisa \"Como você chega à escola?\":\n\nJeito | Votos\nA pé (P) | 8\nÔnibus (O) | 5\nCarro (C) | 3\nBicicleta (B) | 6",
+    "enunciado": "Qual gráfico de colunas representa a tabela?",
+    "alternativas": [
+      "Gráfico 4",
+      "Gráfico 1",
+      "Gráfico 3",
+      "Gráfico 2"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA28 (nível 2). O gráfico 2 tem P 8, O 5, C 3 e bicicleta 6 (D). B troca a pé e ônibus. C troca carro e bicicleta. A troca ônibus e carro.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 156\"><rect x=\"0\" y=\"0\" width=\"580\" height=\"156\" fill=\"#fff\"/><g transform=\"translate(20 10)\"><line x1=\"8.0\" y1=\"96.0\" x2=\"120.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"20.0\" x2=\"8.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">2</text><line x1=\"8.0\" y1=\"64.0\" x2=\"120.0\" y2=\"64.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"68.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">4</text><line x1=\"8.0\" y1=\"48.0\" x2=\"120.0\" y2=\"48.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">6</text><line x1=\"8.0\" y1=\"32.0\" x2=\"120.0\" y2=\"32.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"36.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">8</text><polygon points=\"14.0,56.0 34.0,56.0 34.0,96.0 14.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,32.0 60.0,32.0 60.0,96.0 40.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"66.0,72.0 86.0,72.0 86.0,96.0 66.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"92.0,48.0 112.0,48.0 112.0,96.0 92.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"24.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">P</text><text x=\"50.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">O</text><text x=\"76.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">C</text><text x=\"102.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">B</text></g><text x=\"84.0\" y=\"146.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Gráfico 1</text><g transform=\"translate(160 10)\"><line x1=\"8.0\" y1=\"96.0\" x2=\"120.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"20.0\" x2=\"8.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">2</text><line x1=\"8.0\" y1=\"64.0\" x2=\"120.0\" y2=\"64.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"68.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">4</text><line x1=\"8.0\" y1=\"48.0\" x2=\"120.0\" y2=\"48.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">6</text><line x1=\"8.0\" y1=\"32.0\" x2=\"120.0\" y2=\"32.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"36.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">8</text><polygon points=\"14.0,32.0 34.0,32.0 34.0,96.0 14.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,56.0 60.0,56.0 60.0,96.0 40.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"66.0,72.0 86.0,72.0 86.0,96.0 66.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"92.0,48.0 112.0,48.0 112.0,96.0 92.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"24.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">P</text><text x=\"50.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">O</text><text x=\"76.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">C</text><text x=\"102.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">B</text></g><text x=\"224.0\" y=\"146.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Gráfico 2</text><g transform=\"translate(300 10)\"><line x1=\"8.0\" y1=\"96.0\" x2=\"120.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"20.0\" x2=\"8.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">2</text><line x1=\"8.0\" y1=\"64.0\" x2=\"120.0\" y2=\"64.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"68.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">4</text><line x1=\"8.0\" y1=\"48.0\" x2=\"120.0\" y2=\"48.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">6</text><line x1=\"8.0\" y1=\"32.0\" x2=\"120.0\" y2=\"32.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"36.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">8</text><polygon points=\"14.0,32.0 34.0,32.0 34.0,96.0 14.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,56.0 60.0,56.0 60.0,96.0 40.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"66.0,48.0 86.0,48.0 86.0,96.0 66.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"92.0,72.0 112.0,72.0 112.0,96.0 92.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"24.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">P</text><text x=\"50.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">O</text><text x=\"76.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">C</text><text x=\"102.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">B</text></g><text x=\"364.0\" y=\"146.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Gráfico 3</text><g transform=\"translate(440 10)\"><line x1=\"8.0\" y1=\"96.0\" x2=\"120.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"20.0\" x2=\"8.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">2</text><line x1=\"8.0\" y1=\"64.0\" x2=\"120.0\" y2=\"64.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"68.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">4</text><line x1=\"8.0\" y1=\"48.0\" x2=\"120.0\" y2=\"48.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">6</text><line x1=\"8.0\" y1=\"32.0\" x2=\"120.0\" y2=\"32.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"4.0\" y=\"36.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\">8</text><polygon points=\"14.0,32.0 34.0,32.0 34.0,96.0 14.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,72.0 60.0,72.0 60.0,96.0 40.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"66.0,56.0 86.0,56.0 86.0,96.0 66.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"92.0,48.0 112.0,48.0 112.0,96.0 92.0,96.0\" fill=\"#7fb3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"24.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">P</text><text x=\"50.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">O</text><text x=\"76.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">C</text><text x=\"102.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">B</text></g><text x=\"504.0\" y=\"146.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Gráfico 4</text></svg>",
+    "figura_descricao": "Quatro gráficos de colunas pequenos, com colunas P, O, C e B e escala de 0 a 8. Gráfico 1: P 5, O 8, C 3, B 6. Gráfico 2: P 8, O 5, C 3, B 6. Gráfico 3: P 8, O 5, C 6, B 3. Gráfico 4: P 8, O 3, C 5, B 6."
+  },
+  {
+    "chave": "q404",
+    "id": "N4-MT-404",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na pesquisa, 14 alunos disseram que vão de ônibus. No gráfico de colunas que a turma está montando, cada quadradinho da coluna vale 2 alunos.",
+    "enunciado": "Quantos quadradinhos a coluna do ônibus deve ter?",
+    "alternativas": [
+      "28",
+      "14",
+      "12",
+      "7"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA28 (nível 2). 14 alunos ÷ 2 alunos por quadradinho = 7 quadradinhos (D). B põe 1 quadradinho por aluno. C tira 2 de 14. A multiplica 14 × 2."
+  },
+  {
+    "chave": "q405",
+    "id": "N4-MT-405",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "A pesquisa \"Como você chega à escola?\" foi feita só com os alunos do 4º A. Mas o título do gráfico ficou \"Como chegam os alunos de toda a escola\".",
+    "enunciado": "O que está errado?",
+    "alternativas": [
+      "Nada: o 4º A mostra como é a escola toda.",
+      "Faltou pintar as colunas com cores diferentes.",
+      "O gráfico devia ser de linha, e não de colunas.",
+      "O título diz mais do que a pesquisa mostra."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA28 (nível 3). Só uma turma foi ouvida; o título não pode falar da escola toda (D). B e C são detalhes de desenho. A generaliza sem dados."
+  },
+  {
+    "chave": "q406",
+    "id": "N4-MT-406",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA28",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Davi perguntou a 25 colegas a fruta preferida, mas, sem perceber, anotou duas vezes a resposta de Bia.",
+    "enunciado": "O que acontece com a tabela da pesquisa?",
+    "alternativas": [
+      "Os votos de Bia somem da tabela.",
+      "O total fica com um voto a menos.",
+      "A tabela não muda em nada.",
+      "O total fica com um voto a mais."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA28 (nível 3). A resposta repetida soma 26 votos para 25 colegas: um a mais (D). B inverte. C ignora o erro. A: o voto foi contado duas vezes, não sumiu."
+  }
+]

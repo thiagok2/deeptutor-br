@@ -1,0 +1,324 @@
+[
+ {
+  "chave": "q072",
+  "texto_base": null,
+  "enunciado": "Usando √5 ≈ 2,24, qual é o valor aproximado de √45 − √20?",
+  "alternativas": [
+   "11,20",
+   "5,00",
+   "6,72",
+   "2,24"
+  ]
+ },
+ {
+  "chave": "q073",
+  "texto_base": null,
+  "enunciado": "Quanto vale o produto dos três números −3, 2 e −5?",
+  "alternativas": [
+   "30",
+   "−30",
+   "−6",
+   "−10"
+  ]
+ },
+ {
+  "chave": "q074",
+  "texto_base": "Na figura, o ponteiro do relógio estava apontando para o 12 (linha tracejada) e girou, no sentido horário, até apontar para o 3.",
+  "enunciado": "De quantos graus foi o giro do ponteiro?",
+  "alternativas": [
+   "90°",
+   "180°",
+   "45°",
+   "3°"
+  ],
+  "figura": "figura-q074.png"
+ },
+ {
+  "chave": "q075",
+  "texto_base": "Marina estava de frente para a porta da escola. Ela deu meia-volta e ficou de costas para a porta.",
+  "enunciado": "De quantos graus foi o giro que Marina fez?",
+  "alternativas": [
+   "45°",
+   "90°",
+   "360°",
+   "180°"
+  ]
+ },
+ {
+  "chave": "q076",
+  "texto_base": "Um robô anda 3 metros em linha reta, gira 90° para a esquerda, anda mais 3 metros, gira 90° para a esquerda, anda 3 metros, gira 90° para a esquerda e anda mais 3 metros.",
+  "enunciado": "Que figura o caminho do robô desenha no chão?",
+  "alternativas": [
+   "Um quadrado.",
+   "Um triângulo.",
+   "Uma linha reta.",
+   "Um hexágono."
+  ]
+ },
+ {
+  "chave": "q077",
+  "texto_base": "Num campeonato de skate, Téo deu uma volta e meia no ar, girando sempre no mesmo sentido.",
+  "enunciado": "De quantos graus foi o giro de Téo?",
+  "alternativas": [
+   "720°",
+   "180°",
+   "360°",
+   "540°"
+  ]
+ },
+ {
+  "chave": "q078",
+  "texto_base": "O ponteiro dos minutos de um relógio estava no 12 e andou, no sentido horário, até o 4.",
+  "enunciado": "De quantos graus foi o giro do ponteiro?",
+  "alternativas": [
+   "90°",
+   "120°",
+   "80°",
+   "240°"
+  ]
+ },
+ {
+  "chave": "q079",
+  "texto_base": "Um navio navegava rumo ao norte (N). O comandante mudou o rumo e o navio passou a seguir para o sudeste (SE), girando pelo lado do leste. A rosa dos ventos da figura mostra as direções.",
+  "enunciado": "De quantos graus foi a mudança de direção do navio?",
+  "alternativas": [
+   "90°",
+   "45°",
+   "135°",
+   "225°"
+  ],
+  "figura": "figura-q079.png"
+ },
+ {
+  "chave": "q080",
+  "texto_base": "Uma seta desenhada num cartão aponta para cima. Lucas gira o cartão 180° no sentido horário e, depois, 90° no sentido anti-horário.",
+  "enunciado": "Para onde a seta aponta no final?",
+  "alternativas": [
+   "Para a direita.",
+   "Para a esquerda.",
+   "Para baixo.",
+   "Para cima."
+  ]
+ },
+ {
+  "chave": "q081",
+  "texto_base": "No plano cartesiano da figura estão marcados os pontos P, Q, R e S.",
+  "enunciado": "Qual desses pontos tem coordenadas (5, 2)?",
+  "alternativas": [
+   "S",
+   "P",
+   "R",
+   "Q"
+  ],
+  "figura": "figura-q081.png"
+ },
+ {
+  "chave": "q082",
+  "texto_base": "Num jogo de caça ao tesouro, o mapa foi desenhado sobre um plano cartesiano e o tesouro foi escondido no ponto marcado na figura.",
+  "enunciado": "Qual par ordenado indica o lugar do tesouro?",
+  "alternativas": [
+   "(4, 4)",
+   "(7, 4)",
+   "(4, 7)",
+   "(7, 7)"
+  ],
+  "figura": "figura-q082.png"
+ },
+ {
+  "chave": "q083",
+  "texto_base": "Os pontos P, Q e R da figura são três vértices de um retângulo com lados paralelos aos eixos.",
+  "enunciado": "Quais são as coordenadas do quarto vértice desse retângulo?",
+  "alternativas": [
+   "(1, 4)",
+   "(4, 1)",
+   "(4, 5)",
+   "(1, 5)"
+  ],
+  "figura": "figura-q083.png"
+ },
+ {
+  "chave": "q084",
+  "texto_base": "Num plano cartesiano, uma formiga está no ponto (1, 2). Ela anda 3 unidades para a direita e, depois, 4 unidades para cima.",
+  "enunciado": "Em que ponto a formiga chega?",
+  "alternativas": [
+   "(3, 4)",
+   "(5, 5)",
+   "(4, 2)",
+   "(4, 6)"
+  ]
+ },
+ {
+  "chave": "q085",
+  "texto_base": "Na figura, um ciclista vai do ponto M ao ponto N e, depois, do ponto N ao ponto T, sempre pelas linhas destacadas. Cada unidade do plano vale 1 km.",
+  "enunciado": "Quantos quilômetros o ciclista percorre ao todo?",
+  "alternativas": [
+   "9 km",
+   "5 km",
+   "4 km",
+   "20 km"
+  ],
+  "figura": "figura-q085.png"
+ },
+ {
+  "chave": "q086",
+  "texto_base": "No plano cartesiano da figura, os eixos estão marcados de 2 em 2.",
+  "enunciado": "Quais são as coordenadas do ponto P?",
+  "alternativas": [
+   "(6, 8)",
+   "(8, 6)",
+   "(4, 3)",
+   "(8, 8)"
+  ],
+  "figura": "figura-q086.png"
+ },
+ {
+  "chave": "q087",
+  "texto_base": "O ponto P está marcado no plano cartesiano da figura.",
+  "enunciado": "Quais são as coordenadas do ponto P?",
+  "alternativas": [
+   "(3, 2)",
+   "(3, −2)",
+   "(2, −3)",
+   "(−3, 2)"
+  ],
+  "figura": "figura-q087.png"
+ },
+ {
+  "chave": "q088",
+  "texto_base": "Lara montou um bloco maciço, sem buracos, com cubinhos iguais, como mostra a figura.",
+  "enunciado": "Quantos cubinhos Lara usou?",
+  "alternativas": [
+   "10",
+   "12",
+   "7",
+   "6"
+  ],
+  "figura": "figura-q088.png"
+ },
+ {
+  "chave": "q089",
+  "texto_base": "Um cubo grande foi montado com 8 cubinhos iguais. Depois, Caio tirou um cubinho de um dos cantos de cima, e a peça ficou como na figura.",
+  "enunciado": "Quantos cubinhos formam a peça agora?",
+  "alternativas": [
+   "7",
+   "8",
+   "6",
+   "9"
+  ],
+  "figura": "figura-q089.png"
+ },
+ {
+  "chave": "q090",
+  "texto_base": "Uma caixa foi completamente preenchida com cubinhos iguais: cabem 5 cubinhos no comprimento, 3 na largura e 2 na altura.",
+  "enunciado": "Quantos cubinhos há na caixa?",
+  "alternativas": [
+   "15",
+   "10",
+   "30",
+   "60"
+  ]
+ },
+ {
+  "chave": "q091",
+  "texto_base": "A figura mostra uma caixa em forma de bloco retangular, com as medidas indicadas.",
+  "enunciado": "Qual é o volume dessa caixa?",
+  "alternativas": [
+   "220 cm³",
+   "19 cm³",
+   "200 cm³",
+   "100 cm³"
+  ],
+  "figura": "figura-q091.png"
+ },
+ {
+  "chave": "q092",
+  "texto_base": "As caixas P e Q da figura têm as medidas indicadas.",
+  "enunciado": "Qual afirmação sobre o volume das caixas é verdadeira?",
+  "alternativas": [
+   "P tem 4 cm³ a mais que Q.",
+   "Q tem 4 cm³ a mais que P.",
+   "As duas têm o mesmo volume.",
+   "P tem mais volume, porque é mais comprida."
+  ],
+  "figura": "figura-q092.png"
+ },
+ {
+  "chave": "q093",
+  "texto_base": "Uma caixa de 8 cm de comprimento, 5 cm de largura e 3 cm de altura está cheia de areia. Toda a areia foi despejada numa segunda caixa, vazia, com fundo retangular de 10 cm por 6 cm.",
+  "enunciado": "Que altura a areia atinge na segunda caixa?",
+  "alternativas": [
+   "2 cm",
+   "3 cm",
+   "12 cm",
+   "20 cm"
+  ]
+ },
+ {
+  "chave": "q094",
+  "texto_base": "Uma piscina tem forma de bloco retangular, com 5 m de comprimento, 3 m de largura e 1,2 m de profundidade. Sabe-se que 1 m³ corresponde a 1 000 litros.",
+  "enunciado": "Quantos litros de água cabem nessa piscina cheia?",
+  "alternativas": [
+   "18 000 litros",
+   "1 800 litros",
+   "9 200 litros",
+   "180 000 litros"
+  ]
+ },
+ {
+  "chave": "q095",
+  "texto_base": "A figura mostra um prisma de base triangular. As linhas tracejadas são arestas escondidas.",
+  "enunciado": "Quantas faces, quantos vértices e quantas arestas tem esse prisma?",
+  "alternativas": [
+   "5 faces, 6 vértices e 9 arestas",
+   "6 faces, 5 vértices e 9 arestas",
+   "5 faces, 9 vértices e 6 arestas",
+   "3 faces, 6 vértices e 6 arestas"
+  ],
+  "figura": "figura-q095.png"
+ },
+ {
+  "chave": "q096",
+  "texto_base": "Pedro comparou um quadrado desenhado no caderno com um dado em forma de cubo.",
+  "enunciado": "Qual afirmação indica uma diferença correta entre essas duas figuras?",
+  "alternativas": [
+   "O quadrado tem vértices, e o cubo não tem.",
+   "O quadrado tem mais lados do que o cubo tem faces.",
+   "O cubo não tem ângulos retos, e o quadrado tem.",
+   "O cubo tem três dimensões, e o quadrado é uma figura plana."
+  ]
+ },
+ {
+  "chave": "q097",
+  "texto_base": "Uma pirâmide tem a base em forma de quadrado.",
+  "enunciado": "Quantas faces triangulares e quantas faces, ao todo, tem essa pirâmide?",
+  "alternativas": [
+   "4 triangulares e 5 ao todo",
+   "4 triangulares e 4 ao todo",
+   "5 triangulares e 6 ao todo",
+   "3 triangulares e 4 ao todo"
+  ]
+ },
+ {
+  "chave": "q098",
+  "texto_base": "A planificação de um sólido é formada por um hexágono e seis triângulos iguais, cada triângulo ligado a um lado do hexágono.",
+  "enunciado": "Que sólido se forma ao montar essa planificação?",
+  "alternativas": [
+   "Um prisma de base hexagonal.",
+   "Uma pirâmide de base hexagonal.",
+   "Um prisma de base triangular.",
+   "Uma pirâmide de base triangular."
+  ]
+ },
+ {
+  "chave": "q099",
+  "texto_base": "A figura mostra a planificação de um cubo, com as faces numeradas de 1 a 6.",
+  "enunciado": "Depois de montado o cubo, qual face fica oposta à face 1?",
+  "alternativas": [
+   "6",
+   "2",
+   "4",
+   "3"
+  ],
+  "figura": "figura-q099.png"
+ }
+]

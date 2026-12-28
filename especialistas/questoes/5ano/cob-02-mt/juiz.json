@@ -1,0 +1,226 @@
+{
+ "q033": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "731 correto; distratores conferidos (menor número, troca D/U, começa pelo 3)."
+ },
+ "q034": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 350 correto, mas D (365) não sai de 'somar 15 como unidades' (isso dá 215, que é A). Trocar D por 17 (soma 2 + 15 fichas)."
+ },
+ "q035": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "25 000 = 25 milhares (nível 6, agrupamentos de 1 000); distratores conferidos."
+ },
+ "q036": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Aumento de 500 (nível 6, alteração de algarismo); distratores por ordem errada."
+ },
+ "q037": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3 000 + 1 200 + 5 = 4 205; 3 125, 31 205 e 4 025 conferidos."
+ },
+ "q038": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3 725 correto; B=menor do maior, A=soma, D=empréstimo sem descontar (3 835) conferidos."
+ },
+ "q039": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "256 + 148 = 404; A=6 sem a reserva confere."
+ },
+ "q040": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "20 421; A 19 321 (2 reservas), C 19 421, D 20 411 conferidos."
+ },
+ "q041": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "21 543; B, C (soma) e D (sem descontar nos milhares) conferidos; nível 7 plausível por haver vários zeros."
+ },
+ "q042": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Contas certas (5 211; C e D conferidos), mas é subtração direta com zeros (escala: completar nível 4, recursos até 5 ordens nível 5): nível 6 e APLICAR."
+ },
+ "q043": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "368 + 475 = 843; 107, 733 (sem reservas), 833 (sem reserva das unidades) conferidos; nível 9 exato na escala."
+ },
+ "q044": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "1 180; 1 050 (sem reservas), 241 (soma), 1 150 (sem reserva das unidades) conferidos; nível 4 exato."
+ },
+ "q045": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "7 r 5; distratores conferidos; nível 5 (divisão com resto por uma ordem)."
+ },
+ "q046": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "714; distratores conferidos; nível 6 exato (divisor até 4)."
+ },
+ "q047": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3 000; 750 (×6), 2 500 (×20), 300 conferidos."
+ },
+ "q048": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "144; distratores conferidos."
+ },
+ "q049": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 27 736 e B conferidos, mas C (27 636) não sai de esquecer a reserva das dezenas (isso dá 27 236). Trocar C por 27 236."
+ },
+ "q050": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3 × 14 = 42; soma, metade e dobro conferidos; nível 5 (triplo)."
+ },
+ "q051": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "48; 14 (soma), 54 (9×6), 42 (7×6) conferidos."
+ },
+ "q052": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "432; 42 (soma), 422, 342 conferidos."
+ },
+ "q053": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "18 × 5 = 90; nível 8 exato (proporcionalidade com mais de uma operação)."
+ },
+ "q054": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "12 r 4; 13/0, 12/8, 11/12 (8×11=88) conferidos; nível 8 (divisão com resto)."
+ },
+ "q055": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Metade = 50%; nível 4 exato."
+ },
+ "q056": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "2/4 = meia pizza; distratores fracos mas aceitáveis."
+ },
+ "q057": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 1/2 correto, distratores ok; mas a escala põe 'associar 50% à forma de fração' no nível 8 (nível 6 é metade ↔ fração/porcentagem). Nível 8."
+ },
+ "q058": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "0,3; distratores conferidos; nível 7 plausível (perto do nível 8, ½ em decimal)."
+ },
+ "q059": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 1/4 correto, distratores ok; 25% como fração é mais difícil que 50% como fração (nível 8 na escala). Nível 8."
+ },
+ "q060": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 4/8 correto, nível 9 exato (frações equivalentes); reconhecer equivalente é ENTENDER, como os outros D21. Texto-base repete o enunciado."
+ }
+}

@@ -135,6 +135,53 @@ def candidatas(
         return [_para_questao(r) for r in cur.fetchall()]
 
 
+def do_descritor(componente: str, ano_avaliado: str, descritor_codigo: str) -> list[Questao]:
+    """Todas as questões ativas de um descritor (spec 20261228-1400, D4): a questão nova é comparada com elas."""
+    with _cursor() as cur:
+        cur.execute(
+            f"""select {', '.join(_COLUNAS)} from tutor.questoes
+                where componente = %s and ano_avaliado = %s and descritor_codigo = %s and removido_em is null order by id""",
+            (componente, ano_avaliado, descritor_codigo),
+        )
+        return [_para_questao(r) for r in cur.fetchall()]
+
+
+def ativas(componente: str, ano_avaliado: str) -> list[Questao]:
+    """Questões em uso de um ano e componente (as mesmas que a Prática e o quiz podem sortear)."""
+    with _cursor() as cur:
+        cur.execute(
+            f"""select {', '.join(_COLUNAS)} from tutor.questoes where componente = %s and ano_avaliado = %s
+                and removido_em is null and situacao_revisao <> 'APOSENTADO' order by id""",
+            (componente, ano_avaliado),
+        )
+        return [_para_questao(r) for r in cur.fetchall()]
+
+
+HOSTS_LOCAIS = {"", "localhost", "127.0.0.1", "::1"}
+
+
+def host_do_banco() -> str:
+    """O host do banco configurado (vazio = socket local)."""
+    destino = fonte.conexao()
+    if isinstance(destino, dict):
+        return destino.get("host", "")
+    from psycopg.conninfo import conninfo_to_dict
+
+    return str(conninfo_to_dict(destino).get("host") or "") if destino else ""
+
+
+def exigir_banco_local() -> None:
+    """Recusa banco que não seja local (spec 20261228-1400, P4). Mais hosts locais em ``EDUTRILHA_HOSTS_LOCAIS``."""
+    import os
+
+    extras = {h.strip() for h in os.environ.get("EDUTRILHA_HOSTS_LOCAIS", "").split(",") if h.strip()}
+    host = host_do_banco()
+    if not fonte.conexao():
+        raise RuntimeError("Banco do EduTrilha não configurado")
+    if host not in HOSTS_LOCAIS | extras:
+        raise RuntimeError(f"Banco não local ({host}): este script só roda no banco local")
+
+
 def variantes_de(semente_id: str) -> list[Questao]:
     with _cursor() as cur:
         cur.execute(

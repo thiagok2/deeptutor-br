@@ -1,0 +1,874 @@
+{
+ "descritores": [
+  {
+   "codigo": "EF07MA01",
+   "texto": "Resolver problemas com múltiplos e divisores (MMC e MDC).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA02",
+   "texto": "Resolver problemas de porcentagem, com acréscimos e decréscimos simples.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA03",
+   "texto": "Comparar e ordenar números inteiros e associá-los a pontos da reta numérica.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA04",
+   "texto": "Resolver problemas com operações de números inteiros.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA08",
+   "texto": "Comparar e ordenar frações como parte, quociente, razão e operador.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA09",
+   "texto": "Usar a associação entre razão e fração para resolver problemas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA10",
+   "texto": "Comparar e ordenar números racionais e localizá-los na reta.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA11",
+   "texto": "Compreender e usar a multiplicação e a divisão de racionais.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA12",
+   "texto": "Resolver problemas com as operações de números racionais.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA13",
+   "texto": "Usar letras para representar números: variável e incógnita.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA14",
+   "texto": "Classificar sequências em recursivas e não recursivas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA15",
+   "texto": "Usar expressões algébricas para descrever a regularidade de uma sequência.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA16",
+   "texto": "Reconhecer se duas expressões algébricas são equivalentes.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA17",
+   "texto": "Resolver problemas com grandezas direta ou inversamente proporcionais.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA18",
+   "texto": "Resolver e elaborar problemas que levem a equações do 1º grau (ax + b = c).",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 4,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": [
+    [
+     "N7-MT-113",
+     "N7-MT-358"
+    ]
+   ]
+  },
+  {
+   "codigo": "EF07MA19",
+   "texto": "Multiplicar as coordenadas dos vértices de um polígono por um número e ver o que acontece com a figura.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA20",
+   "texto": "Reconhecer e representar figuras simétricas por reflexão em relação aos eixos e à origem.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA21",
+   "texto": "Reconhecer e construir figuras por translação, rotação e reflexão em obras de arte e mosaicos.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA22",
+   "texto": "Construir circunferências e usá-las para resolver problemas (pontos à mesma distância de um centro).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA23",
+   "texto": "Verificar relações entre ângulos formados por retas paralelas cortadas por uma transversal.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA24",
+   "texto": "Construir triângulos, saber quando existem e que a soma dos ângulos internos é 180°.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA25",
+   "texto": "Reconhecer a rigidez do triângulo e suas aplicações.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA26",
+   "texto": "Descrever o algoritmo de construção de um triângulo dadas as medidas dos lados.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA27",
+   "texto": "Calcular medidas de ângulos internos de polígonos regulares.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA28",
+   "texto": "Descrever por fluxograma a construção de um polígono regular.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA29",
+   "texto": "Resolver problemas com medidas de comprimento, massa, capacidade, tempo, temperatura, área.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA30",
+   "texto": "Resolver problemas de volume de blocos retangulares (cm³, dm³, m³).",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA31",
+   "texto": "Usar expressões para calcular a área de triângulos e quadriláteros.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA32",
+   "texto": "Calcular áreas de figuras planas por decomposição em triângulos e quadriláteros.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA33",
+   "texto": "Reconhecer o número π como a razão entre o comprimento da circunferência e o diâmetro.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA34",
+   "texto": "Planejar experimentos aleatórios e estimar a probabilidade pela frequência.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA35",
+   "texto": "Compreender a média como indicador e saber quando ela representa bem os dados.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA36",
+   "texto": "Planejar pesquisa amostral e comunicar o resultado em relatório.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07MA37",
+   "texto": "Interpretar e construir gráficos de setores.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 0
+}

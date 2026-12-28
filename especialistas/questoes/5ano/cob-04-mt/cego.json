@@ -1,0 +1,331 @@
+[
+ {
+  "chave": "q088",
+  "texto_base": "O jogo de vôlei da escola começou na hora mostrada no relógio digital e durou 2 horas.",
+  "enunciado": "A que horas o jogo terminou?",
+  "alternativas": [
+   "12h00",
+   "16h00",
+   "14h02",
+   "15h00"
+  ],
+  "figura": "figura-q088.png"
+ },
+ {
+  "chave": "q089",
+  "texto_base": "A feira do bairro abriu na hora mostrada no relógio da praça e ficou aberta durante 4 horas.",
+  "enunciado": "A que horas a feira fechou?",
+  "alternativas": [
+   "12h00",
+   "4h00",
+   "8h04",
+   "11h00"
+  ],
+  "figura": "figura-q089.png"
+ },
+ {
+  "chave": "q090",
+  "texto_base": "A gincana começou na hora mostrada no relógio e durou 90 minutos.",
+  "enunciado": "A que horas a gincana terminou?",
+  "alternativas": [
+   "9h45",
+   "10h15",
+   "10h45",
+   "18h15"
+  ],
+  "figura": "figura-q090.png"
+ },
+ {
+  "chave": "q091",
+  "texto_base": "A aula de capoeira dura 1 hora. Lucas já fez 20 minutos de aula.",
+  "enunciado": "Quantos minutos de aula ainda faltam?",
+  "alternativas": [
+   "21",
+   "80",
+   "40",
+   "60"
+  ]
+ },
+ {
+  "chave": "q092",
+  "texto_base": "O passeio de barco pelas lagoas dura 3 horas.",
+  "enunciado": "Quantos minutos dura o passeio?",
+  "alternativas": [
+   "300",
+   "180",
+   "63",
+   "90"
+  ]
+ },
+ {
+  "chave": "q093",
+  "texto_base": "Dona Lúcia correu a meia maratona da cidade em 2 horas e 15 minutos.",
+  "enunciado": "Quantos minutos Dona Lúcia levou para correr a prova?",
+  "alternativas": [
+   "135",
+   "215",
+   "75",
+   "17"
+  ]
+ },
+ {
+  "chave": "q094",
+  "texto_base": "As férias de julho de Pedro duraram 3 semanas e 4 dias.",
+  "enunciado": "Quantos dias duraram as férias?",
+  "alternativas": [
+   "25",
+   "34",
+   "7",
+   "19"
+  ]
+ },
+ {
+  "chave": "q095",
+  "texto_base": "Mila tem uma cédula de R$ 2,00 e uma moeda de 50 centavos.",
+  "enunciado": "Como se escreve a quantia que Mila tem?",
+  "alternativas": [
+   "R$ 2,50",
+   "R$ 2,05",
+   "R$ 52,00",
+   "R$ 250,00"
+  ]
+ },
+ {
+  "chave": "q096",
+  "texto_base": "Na sorveteria, o picolé de coco custa três reais e vinte e cinco centavos.",
+  "enunciado": "Como esse preço aparece na plaquinha?",
+  "alternativas": [
+   "R$ 25,03",
+   "R$ 325,00",
+   "R$ 3,025",
+   "R$ 3,25"
+  ]
+ },
+ {
+  "chave": "q097",
+  "texto_base": "Gabi tem 4 moedas de R$ 1,00 e 1 moeda de 10 centavos.",
+  "enunciado": "Quanto dinheiro Gabi tem?",
+  "alternativas": [
+   "R$ 4,10",
+   "R$ 4,01",
+   "R$ 5,00",
+   "R$ 14,00"
+  ]
+ },
+ {
+  "chave": "q098",
+  "texto_base": "Lia tem a cédula mostrada na figura e quer trocá-la por cédulas de R$ 2,00, sem sobrar dinheiro.",
+  "enunciado": "Quantas cédulas de R$ 2,00 ela vai receber?",
+  "alternativas": [
+   "2",
+   "5",
+   "8",
+   "20"
+  ],
+  "figura": "figura-q098.png"
+ },
+ {
+  "chave": "q099",
+  "texto_base": "Tiago juntou as moedas mostradas na figura.",
+  "enunciado": "Quanto dinheiro Tiago juntou?",
+  "alternativas": [
+   "R$ 2,50",
+   "R$ 5,00",
+   "R$ 1,75",
+   "R$ 2,00"
+  ],
+  "figura": "figura-q099.png"
+ },
+ {
+  "chave": "q100",
+  "texto_base": "Rita quer trocar a cédula da figura por moedas de 25 centavos, sem sobrar dinheiro.",
+  "enunciado": "Quantas moedas de 25 centavos ela vai receber?",
+  "alternativas": [
+   "2",
+   "4",
+   "8",
+   "50"
+  ],
+  "figura": "figura-q100.png"
+ },
+ {
+  "chave": "q101",
+  "texto_base": "Léo esvaziou o cofrinho e encontrou as moedas da figura. Ele quer trocar todas por uma ou mais cédulas, sem sobrar nem faltar dinheiro.",
+  "enunciado": "Que troca Léo pode fazer?",
+  "alternativas": [
+   "1 cédula de R$ 5,00",
+   "1 cédula de R$ 10,00",
+   "2 cédulas de R$ 2,00",
+   "1 cédula de R$ 2,00"
+  ],
+  "figura": "figura-q101.png"
+ },
+ {
+  "chave": "q102",
+  "texto_base": "Ana tem as cédulas da figura. Ela quer trocar todo esse dinheiro por cédulas de R$ 2,00.",
+  "enunciado": "Quantas cédulas de R$ 2,00 Ana vai receber?",
+  "alternativas": [
+   "3",
+   "10",
+   "5",
+   "40"
+  ],
+  "figura": "figura-q102.png"
+ },
+ {
+  "chave": "q103",
+  "texto_base": "O dono da padaria precisa de moedas de 50 centavos para o troco. Ele vai trocar no banco as cédulas da figura.",
+  "enunciado": "Quantas moedas de 50 centavos ele vai receber?",
+  "alternativas": [
+   "15",
+   "60",
+   "30",
+   "1 500"
+  ],
+  "figura": "figura-q103.png"
+ },
+ {
+  "chave": "q104",
+  "texto_base": "Observe a reta numérica. Entre dois números escritos, há uma marquinha bem no meio.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "150",
+   "11",
+   "25",
+   "15"
+  ],
+  "figura": "figura-q104.png"
+ },
+ {
+  "chave": "q105",
+  "texto_base": "A reta mostra os anos de 2000 a 2010. Cada marquinha é um ano. A letra P marca o ano em que a escola de Davi foi inaugurada.",
+  "enunciado": "Em que ano a escola foi inaugurada?",
+  "alternativas": [
+   "2008",
+   "2070",
+   "2003",
+   "2007"
+  ],
+  "figura": "figura-q105.png"
+ },
+ {
+  "chave": "q106",
+  "texto_base": "A reta mostra os anos de 1990 a 2000, com uma marquinha para cada ano. A letra Q marca o ano em que a mãe de Bia nasceu.",
+  "enunciado": "Em que ano a mãe de Bia nasceu?",
+  "alternativas": [
+   "1940",
+   "1904",
+   "1996",
+   "1994"
+  ],
+  "figura": "figura-q106.png"
+ },
+ {
+  "chave": "q107",
+  "texto_base": "A reta numérica vai de 100 a 200 e está dividida em 10 partes iguais.",
+  "enunciado": "Qual número está no lugar da letra R?",
+  "alternativas": [
+   "106",
+   "160",
+   "170",
+   "600"
+  ],
+  "figura": "figura-q107.png"
+ },
+ {
+  "chave": "q108",
+  "texto_base": "Na reta numérica, os números escritos vão de 100 em 100, e há uma marquinha no meio de cada intervalo. As letras estão nessas marquinhas.",
+  "enunciado": "Qual letra marca o número 450?",
+  "alternativas": [
+   "S",
+   "P",
+   "Q",
+   "R"
+  ],
+  "figura": "figura-q108.png"
+ },
+ {
+  "chave": "q109",
+  "texto_base": "Na reta numérica, os números escritos vão de 2 000 em 2 000, e há uma marquinha no meio de cada intervalo.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "7 000",
+   "5 500",
+   "5 001",
+   "6 000"
+  ],
+  "figura": "figura-q109.png"
+ },
+ {
+  "chave": "q110",
+  "texto_base": "Na reta numérica, há uma marquinha bem no meio entre dois números naturais seguidos.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "3,1",
+   "3,5",
+   "4,5",
+   "35"
+  ],
+  "figura": "figura-q110.png"
+ },
+ {
+  "chave": "q111",
+  "texto_base": "A professora marcou na reta numérica o ponto Q, bem no meio entre 0 e 1.",
+  "enunciado": "Qual número está no lugar da letra Q?",
+  "alternativas": [
+   "0,1",
+   "5",
+   "1,5",
+   "0,5"
+  ],
+  "figura": "figura-q111.png"
+ },
+ {
+  "chave": "q112",
+  "texto_base": "Observe a reta numérica. Entre dois números naturais seguidos há uma marquinha no meio.",
+  "enunciado": "Qual número está no lugar da letra R?",
+  "alternativas": [
+   "7,5",
+   "8,5",
+   "7,05",
+   "6,5"
+  ],
+  "figura": "figura-q112.png"
+ },
+ {
+  "chave": "q113",
+  "texto_base": "Na reta numérica, o espaço entre dois números naturais seguidos está dividido em 10 partes iguais.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "2,4",
+   "2,04",
+   "1,4",
+   "24"
+  ],
+  "figura": "figura-q113.png"
+ },
+ {
+  "chave": "q114",
+  "texto_base": "A reta numérica vai de 0 a 1 e está dividida em 10 partes iguais. Só estão escritos o 0, o 0,5 e o 1.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "1,3",
+   "0,3",
+   "8",
+   "0,8"
+  ],
+  "figura": "figura-q114.png"
+ },
+ {
+  "chave": "q115",
+  "texto_base": "Na reta numérica, o espaço entre 2 e 3 está dividido em 5 partes iguais.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "2,3",
+   "2,6",
+   "2,5",
+   "2,03"
+  ],
+  "figura": "figura-q115.png"
+ }
+]

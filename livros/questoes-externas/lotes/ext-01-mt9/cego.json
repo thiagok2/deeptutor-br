@@ -1,0 +1,101 @@
+[
+ {
+  "chave": "it_029654",
+  "texto_base": "As armações tipo tesouras correspondem ao sistema de vigas estruturais  que sustentam os telhados das casas e são, geralmente, executadas com barras situadas num plano e ligadas umas ao outras em forma de triângulos interligados apoiadas nas extremidades. Fabrício percebeu que as tesouras das vigas do telhado da sua casa formavam um triângulo retângulo que tinha um ângulo de 68°.",
+  "enunciado": "Quanto mede o terceiro ângulo?",
+  "alternativas": [
+   "22°",
+   "45°",
+   "56°",
+   "158°"
+  ]
+ },
+ {
+  "chave": "it_029667",
+  "texto_base": "Exatamente no centro de uma mesa redonda de 1 m de raio, foi colocado um prato de 30 cm de diâmetro, com doces e salgados para uma festa de final de ano.",
+  "enunciado": "Qual a distância entre a borda desse prato e a borda da mesa?",
+  "alternativas": [
+   "115 cm.",
+   "85 cm.",
+   "70 cm.",
+   "20 cm."
+  ]
+ },
+ {
+  "chave": "it_023548",
+  "texto_base": null,
+  "enunciado": "Sendo N = (-3)² - 3², então, o valor de N é",
+  "alternativas": [
+   "–18.",
+   "0.",
+   "12.",
+   "18."
+  ]
+ },
+ {
+  "chave": "it_036299",
+  "texto_base": "Em uma loja de informática, Pedro comprou: um computador no valor de R$ 2200,00, uma impressora por R$ 800,00 e três cartuchos de tinta que custam R$ 90,00 cada um. Essas mercadorias foram pagas em cinco parcelas de mesmo valor.",
+  "enunciado": "O valor de cada parcela, em reais, foi igual a",
+  "alternativas": [
+   "414.",
+   "494.",
+   "600.",
+   "654."
+  ]
+ },
+ {
+  "chave": "it_025570",
+  "texto_base": null,
+  "enunciado": "Fazendo-se as operações indicadas em 0,74 + 0,5 – 1,5 obtém-se",
+  "alternativas": [
+   "– 0,64.",
+   "– 0,26.",
+   "0,26.",
+   "0,64."
+  ]
+ },
+ {
+  "chave": "it_043535",
+  "texto_base": "Uma casa tem 3,88 metros de altura. Um engenheiro foi contratado para projetar um segundo andar e foi informado que a prefeitura só permite construir casas de dois andares com altura de até 7,80 metros.",
+  "enunciado": "Qual deve ser a altura máxima, em metros, do segundo andar?",
+  "alternativas": [
+   "3,92",
+   "4,00",
+   "4,92",
+   "11,68"
+  ]
+ },
+ {
+  "chave": "it_042450",
+  "texto_base": null,
+  "enunciado": "Quantos quilogramas de sementes são necessários para semear uma área de 10 m x 24 m, observando a recomendação de aplicar 1 kg de semente por 16 m² de terreno?",
+  "alternativas": [
+   "1/15",
+   "1,5",
+   "2,125",
+   "15"
+  ]
+ },
+ {
+  "chave": "it_037263",
+  "texto_base": "Para ligar a energia elétrica em seu apartamento, Felipe contratou um eletricista que mediu a distância do poste da rede elétrica até seu imóvel. Essa distância é representada pela expressão (2√50 + 6√12)m. Para fazer a ligação, será necessário o dobro da medida fornecida pela expressão, já que serão necessários dois fios.",
+  "enunciado": "Nessas condições, a quantidade aproximada de fio, em metros, que Felipe terá que comprar é de",
+  "alternativas": [
+   "18,48.",
+   "32,00.",
+   "34,86.",
+   "38,00."
+  ]
+ },
+ {
+  "chave": "it_023008",
+  "texto_base": "João e Pedro foram a um restaurante almoçar e a conta deles foi de R$ 28,00. A conta de Pedro foi o triplo do valor de seu amigo.",
+  "enunciado": "O sistema de equações do 1º grau que melhor traduz o problema é",
+  "alternativas": [
+   "{x + y = 28; x − y = 7}",
+   "{x + 3y = 28; x = y}",
+   "{x + y = 28; x = 3y}",
+   "{x + y = 28; x = y + 3}"
+  ]
+ }
+]

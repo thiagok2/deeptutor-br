@@ -1,0 +1,365 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "No placar do ginásio apareceu o público do jogo: 70 208 pessoas.",
+  "enunciado": "Como se escreve esse número por extenso?",
+  "alternativas": [
+   "setenta mil, duzentos e oito",
+   "setenta mil e vinte e oito",
+   "sete mil, duzentos e oito",
+   "setecentos e dois mil e oito"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "Três cidades vizinhas têm estes números de habitantes: cidade A, 52 310; cidade B, 52 130; cidade C, 53 001.",
+  "enunciado": "Qual é a ordem do menor para o maior?",
+  "alternativas": [
+   "52 130, 53 001, 52 310",
+   "52 310, 52 130, 53 001",
+   "53 001, 52 310, 52 130",
+   "52 130, 52 310, 53 001"
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Pensei num número entre 68 950 e 69 050. Ele é um número redondo: termina em 000.",
+  "enunciado": "Em que número pensei?",
+  "alternativas": [
+   "68 900",
+   "68 000",
+   "70 000",
+   "69 000"
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "Na decomposição de 8 635, faltou uma parte: 8 000 + ___ + 30 + 5",
+  "enunciado": "Que número falta?",
+  "alternativas": [
+   "6",
+   "600",
+   "60",
+   "6 000"
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "A gráfica imprimiu 2 400 folhetos e vai empacotá-los em pacotes de 100.",
+  "enunciado": "Quantos pacotes de 100 dá para fazer?",
+  "alternativas": [
+   "4",
+   "24",
+   "240",
+   "2"
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Rui escreveu 6 × 10 000 + 3 × 100 + 4 e disse que o número é 6 304.",
+  "enunciado": "A resposta de Rui está certa? Qual é o número?",
+  "alternativas": [
+   "Não; o número é 63 004.",
+   "Não; o número é 60 304.",
+   "Não; o número é 6 034.",
+   "Sim; o número é 6 304."
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "A biblioteca da escola tinha 1 340 livros e recebeu uma doação de 225 livros.",
+  "enunciado": "Com quantos livros a biblioteca ficou?",
+  "alternativas": [
+   "1 565",
+   "1 555",
+   "1 115",
+   "3 590"
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "Na loja, uma televisão custa R$ 1 890 e um sofá custa R$ 2 120. Ana quer saber, antes de fazer a conta, mais ou menos quanto vai gastar com os dois.",
+  "enunciado": "Qual é a melhor estimativa?",
+  "alternativas": [
+   "Cerca de R$ 3 000",
+   "Cerca de R$ 4 000",
+   "Cerca de R$ 5 000",
+   "Cerca de R$ 2 000"
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "No jogo, Ana fez 2 450 pontos. Bia fez 380 pontos a menos que Ana. Caio fez 500 pontos a mais que Bia.",
+  "enunciado": "Quantos pontos Caio fez?",
+  "alternativas": [
+   "2 570",
+   "2 070",
+   "3 330",
+   "1 570"
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "Lia fez a conta 250 + 175 = 425.",
+  "enunciado": "Sem fazer outra conta, quanto é 425 − 175?",
+  "alternativas": [
+   "175",
+   "250",
+   "600",
+   "425"
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "A professora mostrou no quadro que 16 × 5 = 80.",
+  "enunciado": "Usando essa conta, quanto é 80 ÷ 16?",
+  "alternativas": [
+   "16",
+   "5",
+   "64",
+   "96"
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Davi fez a conta 72 ÷ 8 e achou 9. Ele quer conferir com outra conta.",
+  "enunciado": "Que conta Davi pode fazer, e quanto ela deve dar?",
+  "alternativas": [
+   "9 × 8, que deve dar 72",
+   "72 × 8, que deve dar 9",
+   "72 − 8, que deve dar 9",
+   "9 + 8, que deve dar 72"
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "Para calcular 4 × 7 × 5 de cabeça, Ana trocou a ordem e fez 4 × 5 × 7.",
+  "enunciado": "Quanto deu a conta?",
+  "alternativas": [
+   "35",
+   "16",
+   "28",
+   "140"
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "A professora pediu para calcular de cabeça: 25 + 38 + 75.",
+  "enunciado": "Qual jeito deixa a conta mais fácil?",
+  "alternativas": [
+   "Juntar 38 e 75 primeiro",
+   "Juntar 25 e 75 primeiro",
+   "Fazer 25 × 38 primeiro",
+   "Tirar 25 de 75 primeiro"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Bia calculou 5 × 48 assim: fez 10 × 48 = 480 e depois dividiu 480 por 2.",
+  "enunciado": "O jeito de Bia está certo?",
+  "alternativas": [
+   "Não: devia dividir por 5, e dá 96.",
+   "Sim: 5 é metade de 10, e dá 240.",
+   "Sim: dá 480, o mesmo que 10 × 48.",
+   "Não: devia somar 5, e dá 485."
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "Uma caixa de bombons tem 6 fileiras, com 4 bombons em cada fileira.",
+  "enunciado": "Quantos bombons há na caixa?",
+  "alternativas": [
+   "64",
+   "10",
+   "20",
+   "24"
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Uma torneira enche 3 baldes em 2 minutos, sempre no mesmo ritmo.",
+  "enunciado": "Quantos baldes ela enche em 10 minutos?",
+  "alternativas": [
+   "13",
+   "15",
+   "6",
+   "30"
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "No auditório há 12 fileiras com 15 cadeiras em cada uma. Na hora da peça, 40 cadeiras estavam ocupadas.",
+  "enunciado": "Quantas cadeiras ficaram vazias?",
+  "alternativas": [
+   "180",
+   "140",
+   "220",
+   "120"
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Quatro irmãos vão repartir igualmente 84 figurinhas.",
+  "enunciado": "Quantas figurinhas cada irmão vai receber?",
+  "alternativas": [
+   "24",
+   "80",
+   "88",
+   "21"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Dona Cida tem um rolo de fita com 91 centímetros. Ela vai cortar pedaços de 13 centímetros para os laços.",
+  "enunciado": "Quantos pedaços ela consegue cortar?",
+  "alternativas": [
+   "104",
+   "78",
+   "7",
+   "6"
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Seu Tonho colheu 100 mangas e vai vender em sacolas com 12 mangas cada.",
+  "enunciado": "Quantas sacolas ficam cheias e quantas mangas sobram?",
+  "alternativas": [
+   "12 sacolas, e sobram 4",
+   "9 sacolas, e sobram 8",
+   "8 sacolas, e sobram 2",
+   "8 sacolas, e sobram 4"
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Uma pizzaria tem 4 sabores de pizza, e cada pizza pode ser pequena ou grande.",
+  "enunciado": "Quantas pizzas diferentes dá para pedir?",
+  "alternativas": [
+   "2",
+   "6",
+   "8",
+   "16"
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Com os cartões 1, 2 e 3, Caio vai formar números de dois algarismos, sem repetir o cartão no mesmo número.",
+  "enunciado": "Quantos números diferentes ele pode formar?",
+  "alternativas": [
+   "5",
+   "3",
+   "9",
+   "6"
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Lia tem 3 blusas e algumas saias. Combinando uma blusa com uma saia, ela consegue se vestir de 12 jeitos diferentes.",
+  "enunciado": "Quantas saias Lia tem?",
+  "alternativas": [
+   "15",
+   "9",
+   "4",
+   "36"
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "Uma barra de chocolate foi dividida em 10 pedaços iguais. Caio comeu 1 pedaço.",
+  "enunciado": "Que fração da barra Caio comeu?",
+  "alternativas": [
+   "1/9",
+   "1/2",
+   "10",
+   "1/10"
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Quatro bolos iguais foram cortados: um em 2 partes, outro em 3, outro em 4 e outro em 10 partes iguais. Cada criança pegou uma parte de um bolo.",
+  "enunciado": "Quem pegou o maior pedaço?",
+  "alternativas": [
+   "Quem pegou 1/2",
+   "Quem pegou 1/10",
+   "Quem pegou 1/4",
+   "Quem pegou 1/3"
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Bia disse: \"1/10 é maior que 1/5, porque 10 é maior que 5.\"",
+  "enunciado": "Bia está certa?",
+  "alternativas": [
+   "Sim: as duas frações têm o mesmo valor.",
+   "Sim: 10 é maior, então 1/10 é maior.",
+   "Não: em 10 partes, cada uma fica menor.",
+   "Não: 1/5 e 1/10 não podem ser comparadas."
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "No cofrinho de Davi há 7 moedas de 10 centavos.",
+  "enunciado": "Quanto Davi tem, em reais?",
+  "alternativas": [
+   "R$ 0,07",
+   "R$ 7,00",
+   "R$ 0,70",
+   "R$ 70,00"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Na papelaria, um lápis custa R$ 1,25 e uma borracha custa R$ 0,80.",
+  "enunciado": "Quanto custam os dois juntos?",
+  "alternativas": [
+   "R$ 1,05",
+   "R$ 1,33",
+   "R$ 2,05",
+   "R$ 20,50"
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Um caderno custa R$ 4,36.",
+  "enunciado": "Quanto vale o algarismo 3 nesse preço?",
+  "alternativas": [
+   "3 centésimos de real, ou R$ 0,03",
+   "3 décimos de real, ou R$ 0,30",
+   "3 reais inteiros, ou R$ 3,00",
+   "30 reais inteiros, ou R$ 30,00"
+  ]
+ },
+ {
+  "chave": "q331",
+  "texto_base": "A turma contou de 5 em 5 a partir do 0: 0, 5, 10, 15, 20...",
+  "enunciado": "Quais números aparecem nessa contagem?",
+  "alternativas": [
+   "33 e 41",
+   "32 e 50",
+   "35 e 52",
+   "35 e 50"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Na tabela de 100, Lia pintou os números de 9 em 9, começando no 9.",
+  "enunciado": "Qual destes números Lia pintou?",
+  "alternativas": [
+   "60",
+   "56",
+   "49",
+   "54"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Rafa contou de 7 em 7, começando no 0: 0, 7, 14, 21...",
+  "enunciado": "Rafa vai falar o número 50?",
+  "alternativas": [
+   "Não: depois do 49 vem o 56.",
+   "Sim: o 50 está na contagem.",
+   "Não: depois do 42 vem o 50.",
+   "Sim: todo número par aparece."
+  ]
+ }
+]

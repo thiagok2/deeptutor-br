@@ -1,0 +1,576 @@
+[
+  {
+    "chave": "q088",
+    "id": "N5-MT-088",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "O jogo de vôlei da escola começou na hora mostrada no relógio digital e durou 2 horas.",
+    "enunciado": "A que horas o jogo terminou?",
+    "alternativas": [
+      "12h00",
+      "16h00",
+      "14h02",
+      "15h00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D9 (nível 3). 14h00 + 2 horas = 16h00 (B). A tira 2 horas. C soma 2 nos minutos. D soma só 1 hora.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"110\" fill=\"#fff\"/><rect x=\"75\" y=\"25\" width=\"150\" height=\"64\" rx=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"150.0\" y=\"69.0\" font-family=\"Arial\" font-size=\"34\" text-anchor=\"middle\">14:00</text></svg>",
+    "figura_descricao": "Relógio digital marcando 14:00."
+  },
+  {
+    "chave": "q089",
+    "id": "N5-MT-089",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "A feira do bairro abriu na hora mostrada no relógio da praça e ficou aberta durante 4 horas.",
+    "enunciado": "A que horas a feira fechou?",
+    "alternativas": [
+      "12h00",
+      "4h00",
+      "8h04",
+      "11h00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 3). O relógio marca 8h00; 8 + 4 = 12h00 (A). B dá só a duração. C soma 4 nos minutos. D conta 8, 9, 10, 11 como as quatro horas.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"240\" fill=\"#fff\"/><circle cx=\"120.0\" cy=\"120.0\" r=\"100.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"129.9\" y1=\"25.5\" x2=\"130.5\" y2=\"20.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"139.8\" y1=\"27.1\" x2=\"140.8\" y2=\"22.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"149.4\" y1=\"29.6\" x2=\"150.9\" y2=\"24.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"158.6\" y1=\"33.2\" x2=\"160.7\" y2=\"28.6\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"165.0\" y1=\"42.1\" x2=\"170.0\" y2=\"33.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175.8\" y1=\"43.1\" x2=\"178.8\" y2=\"39.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"183.6\" y1=\"49.4\" x2=\"186.9\" y2=\"45.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"190.6\" y1=\"56.4\" x2=\"194.3\" y2=\"53.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"196.9\" y1=\"64.2\" x2=\"200.9\" y2=\"61.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"75.0\" x2=\"206.6\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"206.8\" y1=\"81.4\" x2=\"211.4\" y2=\"79.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"210.4\" y1=\"90.6\" x2=\"215.1\" y2=\"89.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"212.9\" y1=\"100.2\" x2=\"217.8\" y2=\"99.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"214.5\" y1=\"110.1\" x2=\"219.5\" y2=\"109.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"120.0\" x2=\"220.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"214.5\" y1=\"129.9\" x2=\"219.5\" y2=\"130.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"212.9\" y1=\"139.8\" x2=\"217.8\" y2=\"140.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"210.4\" y1=\"149.4\" x2=\"215.1\" y2=\"150.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"206.8\" y1=\"158.6\" x2=\"211.4\" y2=\"160.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"165.0\" x2=\"206.6\" y2=\"170.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"196.9\" y1=\"175.8\" x2=\"200.9\" y2=\"178.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"190.6\" y1=\"183.6\" x2=\"194.3\" y2=\"186.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"183.6\" y1=\"190.6\" x2=\"186.9\" y2=\"194.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"175.8\" y1=\"196.9\" x2=\"178.8\" y2=\"200.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"165.0\" y1=\"197.9\" x2=\"170.0\" y2=\"206.6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.6\" y1=\"206.8\" x2=\"160.7\" y2=\"211.4\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"149.4\" y1=\"210.4\" x2=\"150.9\" y2=\"215.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"139.8\" y1=\"212.9\" x2=\"140.8\" y2=\"217.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"129.9\" y1=\"214.5\" x2=\"130.5\" y2=\"219.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"210.0\" x2=\"120.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"110.1\" y1=\"214.5\" x2=\"109.5\" y2=\"219.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"100.2\" y1=\"212.9\" x2=\"99.2\" y2=\"217.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"90.6\" y1=\"210.4\" x2=\"89.1\" y2=\"215.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"81.4\" y1=\"206.8\" x2=\"79.3\" y2=\"211.4\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"75.0\" y1=\"197.9\" x2=\"70.0\" y2=\"206.6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"64.2\" y1=\"196.9\" x2=\"61.2\" y2=\"200.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.4\" y1=\"190.6\" x2=\"53.1\" y2=\"194.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"49.4\" y1=\"183.6\" x2=\"45.7\" y2=\"186.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"43.1\" y1=\"175.8\" x2=\"39.1\" y2=\"178.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"165.0\" x2=\"33.4\" y2=\"170.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"33.2\" y1=\"158.6\" x2=\"28.6\" y2=\"160.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.6\" y1=\"149.4\" x2=\"24.9\" y2=\"150.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.1\" y1=\"139.8\" x2=\"22.2\" y2=\"140.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"25.5\" y1=\"129.9\" x2=\"20.5\" y2=\"130.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"120.0\" x2=\"20.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"25.5\" y1=\"110.1\" x2=\"20.5\" y2=\"109.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.1\" y1=\"100.2\" x2=\"22.2\" y2=\"99.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.6\" y1=\"90.6\" x2=\"24.9\" y2=\"89.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"33.2\" y1=\"81.4\" x2=\"28.6\" y2=\"79.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"75.0\" x2=\"33.4\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43.1\" y1=\"64.2\" x2=\"39.1\" y2=\"61.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"49.4\" y1=\"56.4\" x2=\"45.7\" y2=\"53.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.4\" y1=\"49.4\" x2=\"53.1\" y2=\"45.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.2\" y1=\"43.1\" x2=\"61.2\" y2=\"39.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"75.0\" y1=\"42.1\" x2=\"70.0\" y2=\"33.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"81.4\" y1=\"33.2\" x2=\"79.3\" y2=\"28.6\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"90.6\" y1=\"29.6\" x2=\"89.1\" y2=\"24.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"100.2\" y1=\"27.1\" x2=\"99.2\" y2=\"22.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"110.1\" y1=\"25.5\" x2=\"109.5\" y2=\"20.5\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"158.0\" y=\"60.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">1</text><text x=\"185.8\" y=\"88.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">2</text><text x=\"196.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">3</text><text x=\"185.8\" y=\"164.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">4</text><text x=\"158.0\" y=\"191.8\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">5</text><text x=\"120.0\" y=\"202.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">6</text><text x=\"82.0\" y=\"191.8\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">7</text><text x=\"54.2\" y=\"164.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">8</text><text x=\"44.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">9</text><text x=\"54.2\" y=\"88.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">10</text><text x=\"82.0\" y=\"60.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">11</text><text x=\"120.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">12</text><line x1=\"120.0\" y1=\"120.0\" x2=\"76.7\" y2=\"145.0\" stroke=\"#000\" stroke-width=\"6\"/><line x1=\"120.0\" y1=\"120.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"120.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Relógio de ponteiros: o ponteiro pequeno aponta para o 8 e o grande para o 12 (8 horas)."
+  },
+  {
+    "chave": "q090",
+    "id": "N5-MT-090",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "A gincana começou na hora mostrada no relógio e durou 90 minutos.",
+    "enunciado": "A que horas a gincana terminou?",
+    "alternativas": [
+      "9h45",
+      "10h15",
+      "10h45",
+      "18h15"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D9 (nível 5). O relógio marca 9h15; 90 minutos = 1 hora e 30 minutos; 9h15 + 1h30 = 10h45 (C). B soma só 1 hora. A soma só 30 minutos. D lê 90 como 9 horas.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"240\" fill=\"#fff\"/><circle cx=\"120.0\" cy=\"120.0\" r=\"100.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"129.9\" y1=\"25.5\" x2=\"130.5\" y2=\"20.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"139.8\" y1=\"27.1\" x2=\"140.8\" y2=\"22.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"149.4\" y1=\"29.6\" x2=\"150.9\" y2=\"24.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"158.6\" y1=\"33.2\" x2=\"160.7\" y2=\"28.6\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"165.0\" y1=\"42.1\" x2=\"170.0\" y2=\"33.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175.8\" y1=\"43.1\" x2=\"178.8\" y2=\"39.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"183.6\" y1=\"49.4\" x2=\"186.9\" y2=\"45.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"190.6\" y1=\"56.4\" x2=\"194.3\" y2=\"53.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"196.9\" y1=\"64.2\" x2=\"200.9\" y2=\"61.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"75.0\" x2=\"206.6\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"206.8\" y1=\"81.4\" x2=\"211.4\" y2=\"79.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"210.4\" y1=\"90.6\" x2=\"215.1\" y2=\"89.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"212.9\" y1=\"100.2\" x2=\"217.8\" y2=\"99.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"214.5\" y1=\"110.1\" x2=\"219.5\" y2=\"109.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"120.0\" x2=\"220.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"214.5\" y1=\"129.9\" x2=\"219.5\" y2=\"130.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"212.9\" y1=\"139.8\" x2=\"217.8\" y2=\"140.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"210.4\" y1=\"149.4\" x2=\"215.1\" y2=\"150.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"206.8\" y1=\"158.6\" x2=\"211.4\" y2=\"160.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"197.9\" y1=\"165.0\" x2=\"206.6\" y2=\"170.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"196.9\" y1=\"175.8\" x2=\"200.9\" y2=\"178.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"190.6\" y1=\"183.6\" x2=\"194.3\" y2=\"186.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"183.6\" y1=\"190.6\" x2=\"186.9\" y2=\"194.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"175.8\" y1=\"196.9\" x2=\"178.8\" y2=\"200.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"165.0\" y1=\"197.9\" x2=\"170.0\" y2=\"206.6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.6\" y1=\"206.8\" x2=\"160.7\" y2=\"211.4\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"149.4\" y1=\"210.4\" x2=\"150.9\" y2=\"215.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"139.8\" y1=\"212.9\" x2=\"140.8\" y2=\"217.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"129.9\" y1=\"214.5\" x2=\"130.5\" y2=\"219.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"210.0\" x2=\"120.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"110.1\" y1=\"214.5\" x2=\"109.5\" y2=\"219.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"100.2\" y1=\"212.9\" x2=\"99.2\" y2=\"217.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"90.6\" y1=\"210.4\" x2=\"89.1\" y2=\"215.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"81.4\" y1=\"206.8\" x2=\"79.3\" y2=\"211.4\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"75.0\" y1=\"197.9\" x2=\"70.0\" y2=\"206.6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"64.2\" y1=\"196.9\" x2=\"61.2\" y2=\"200.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.4\" y1=\"190.6\" x2=\"53.1\" y2=\"194.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"49.4\" y1=\"183.6\" x2=\"45.7\" y2=\"186.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"43.1\" y1=\"175.8\" x2=\"39.1\" y2=\"178.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"165.0\" x2=\"33.4\" y2=\"170.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"33.2\" y1=\"158.6\" x2=\"28.6\" y2=\"160.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.6\" y1=\"149.4\" x2=\"24.9\" y2=\"150.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.1\" y1=\"139.8\" x2=\"22.2\" y2=\"140.8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"25.5\" y1=\"129.9\" x2=\"20.5\" y2=\"130.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"120.0\" x2=\"20.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"25.5\" y1=\"110.1\" x2=\"20.5\" y2=\"109.5\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.1\" y1=\"100.2\" x2=\"22.2\" y2=\"99.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.6\" y1=\"90.6\" x2=\"24.9\" y2=\"89.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"33.2\" y1=\"81.4\" x2=\"28.6\" y2=\"79.3\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"42.1\" y1=\"75.0\" x2=\"33.4\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43.1\" y1=\"64.2\" x2=\"39.1\" y2=\"61.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"49.4\" y1=\"56.4\" x2=\"45.7\" y2=\"53.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.4\" y1=\"49.4\" x2=\"53.1\" y2=\"45.7\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.2\" y1=\"43.1\" x2=\"61.2\" y2=\"39.1\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"75.0\" y1=\"42.1\" x2=\"70.0\" y2=\"33.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"81.4\" y1=\"33.2\" x2=\"79.3\" y2=\"28.6\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"90.6\" y1=\"29.6\" x2=\"89.1\" y2=\"24.9\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"100.2\" y1=\"27.1\" x2=\"99.2\" y2=\"22.2\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"110.1\" y1=\"25.5\" x2=\"109.5\" y2=\"20.5\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"158.0\" y=\"60.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">1</text><text x=\"185.8\" y=\"88.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">2</text><text x=\"196.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">3</text><text x=\"185.8\" y=\"164.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">4</text><text x=\"158.0\" y=\"191.8\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">5</text><text x=\"120.0\" y=\"202.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">6</text><text x=\"82.0\" y=\"191.8\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">7</text><text x=\"54.2\" y=\"164.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">8</text><text x=\"44.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">9</text><text x=\"54.2\" y=\"88.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">10</text><text x=\"82.0\" y=\"60.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">11</text><text x=\"120.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">12</text><line x1=\"120.0\" y1=\"120.0\" x2=\"70.4\" y2=\"113.5\" stroke=\"#000\" stroke-width=\"6\"/><line x1=\"120.0\" y1=\"120.0\" x2=\"200.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"120.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Relógio de ponteiros: o ponteiro grande aponta para o 3 e o pequeno está logo depois do 9 (9 horas e 15 minutos)."
+  },
+  {
+    "chave": "q091",
+    "id": "N5-MT-091",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A aula de capoeira dura 1 hora. Lucas já fez 20 minutos de aula.",
+    "enunciado": "Quantos minutos de aula ainda faltam?",
+    "alternativas": [
+      "21",
+      "80",
+      "40",
+      "60"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D8 (nível 4). 1 hora = 60 minutos; 60 − 20 = 40 (C). B usa 1 hora = 100 minutos. A soma 1 + 20. D dá a hora inteira em minutos sem descontar o que já passou."
+  },
+  {
+    "chave": "q092",
+    "id": "N5-MT-092",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "O passeio de barco pelas lagoas dura 3 horas.",
+    "enunciado": "Quantos minutos dura o passeio?",
+    "alternativas": [
+      "300",
+      "180",
+      "63",
+      "90"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 5). 3 × 60 = 180 minutos (B). A usa 1 hora = 100 minutos. C soma 3 + 60. D usa 1 hora = 30 minutos."
+  },
+  {
+    "chave": "q093",
+    "id": "N5-MT-093",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Dona Lúcia correu a meia maratona da cidade em 2 horas e 15 minutos.",
+    "enunciado": "Quantos minutos Dona Lúcia levou para correr a prova?",
+    "alternativas": [
+      "135",
+      "215",
+      "75",
+      "17"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D8 (nível 6). 2 horas = 120 minutos; 120 + 15 = 135 (A). B junta os números 2 e 15. C conta só 1 hora (60 + 15). D soma 2 + 15."
+  },
+  {
+    "chave": "q094",
+    "id": "N5-MT-094",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "As férias de julho de Pedro duraram 3 semanas e 4 dias.",
+    "enunciado": "Quantos dias duraram as férias?",
+    "alternativas": [
+      "25",
+      "34",
+      "7",
+      "19"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D8 (nível 6). 1 semana = 7 dias; 3 × 7 + 4 = 25 (A). B junta os números 3 e 4. C soma 3 + 4. D usa semanas de 5 dias (3 × 5 + 4)."
+  },
+  {
+    "chave": "q095",
+    "id": "N5-MT-095",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Mila tem uma cédula de R$ 2,00 e uma moeda de 50 centavos.",
+    "enunciado": "Como se escreve a quantia que Mila tem?",
+    "alternativas": [
+      "R$ 2,50",
+      "R$ 2,05",
+      "R$ 52,00",
+      "R$ 250,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 3). 2 reais e 50 centavos: R$ 2,50 (A). B escreve 50 centavos como 05. C junta 50 e 2 como reais. D esquece a vírgula."
+  },
+  {
+    "chave": "q096",
+    "id": "N5-MT-096",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Na sorveteria, o picolé de coco custa três reais e vinte e cinco centavos.",
+    "enunciado": "Como esse preço aparece na plaquinha?",
+    "alternativas": [
+      "R$ 25,03",
+      "R$ 325,00",
+      "R$ 3,025",
+      "R$ 3,25"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D23 (nível 3). Três reais e vinte e cinco centavos: R$ 3,25 (D). B esquece a vírgula. C põe um zero a mais nos centavos. A troca os reais pelos centavos."
+  },
+  {
+    "chave": "q097",
+    "id": "N5-MT-097",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D23",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Gabi tem 4 moedas de R$ 1,00 e 1 moeda de 10 centavos.",
+    "enunciado": "Quanto dinheiro Gabi tem?",
+    "alternativas": [
+      "R$ 4,10",
+      "R$ 4,01",
+      "R$ 5,00",
+      "R$ 14,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 3). 4 reais e 10 centavos: R$ 4,10 (A). B escreve 10 centavos como 01. C conta cada moeda como R$ 1,00. D junta o 10 com o 4 como reais."
+  },
+  {
+    "chave": "q098",
+    "id": "N5-MT-098",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Lia tem a cédula mostrada na figura e quer trocá-la por cédulas de R$ 2,00, sem sobrar dinheiro.",
+    "enunciado": "Quantas cédulas de R$ 2,00 ela vai receber?",
+    "alternativas": [
+      "2",
+      "5",
+      "8",
+      "20"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D10 (nível 3). 10 ÷ 2 = 5 cédulas (B). A usa o valor da cédula nova. C faz 10 − 2. D multiplica 10 × 2.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 100\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"100\" fill=\"#fff\"/><rect x=\"50\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 10,00</text></svg>",
+    "figura_descricao": "Uma cédula de R$ 10,00."
+  },
+  {
+    "chave": "q099",
+    "id": "N5-MT-099",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Tiago juntou as moedas mostradas na figura.",
+    "enunciado": "Quanto dinheiro Tiago juntou?",
+    "alternativas": [
+      "R$ 2,50",
+      "R$ 5,00",
+      "R$ 1,75",
+      "R$ 2,00"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D10 (nível 4). 3 × 0,50 = 1,50; 2 × 0,25 = 0,50; 1,50 + 0,50 = R$ 2,00 (D). B conta a quantidade de moedas como reais. C conta só uma moeda de 25 centavos. A conta todas as moedas como de 50 centavos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"90\" fill=\"#fff\"/><circle cx=\"45.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"45.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"113.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"113.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"181.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"181.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"249.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"249.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text><circle cx=\"317.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"317.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text></svg>",
+    "figura_descricao": "Cinco moedas: três de 50 centavos e duas de 25 centavos."
+  },
+  {
+    "chave": "q100",
+    "id": "N5-MT-100",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Rita quer trocar a cédula da figura por moedas de 25 centavos, sem sobrar dinheiro.",
+    "enunciado": "Quantas moedas de 25 centavos ela vai receber?",
+    "alternativas": [
+      "2",
+      "4",
+      "8",
+      "50"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D10 (nível 4). R$ 1,00 = 4 moedas de 25 centavos; para R$ 2,00 são 2 × 4 = 8 (C). B troca como se fossem moedas de 50 centavos. A pensa uma moeda por real. D soma 25 + 25.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 100\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"100\" fill=\"#fff\"/><rect x=\"30\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"90.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 2,00</text><text x=\"190.0\" y=\"55.0\" font-family=\"Arial\" font-size=\"28\" text-anchor=\"middle\">→</text><circle cx=\"260.0\" cy=\"50.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"260.0\" y=\"55.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text></svg>",
+    "figura_descricao": "Uma cédula de R$ 2,00, uma seta e uma moeda de 25 centavos."
+  },
+  {
+    "chave": "q101",
+    "id": "N5-MT-101",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Léo esvaziou o cofrinho e encontrou as moedas da figura. Ele quer trocar todas por uma ou mais cédulas, sem sobrar nem faltar dinheiro.",
+    "enunciado": "Que troca Léo pode fazer?",
+    "alternativas": [
+      "1 cédula de R$ 5,00",
+      "1 cédula de R$ 10,00",
+      "2 cédulas de R$ 2,00",
+      "1 cédula de R$ 2,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D10 (nível 5). 2 × 1,00 + 4 × 0,50 + 4 × 0,25 = 2 + 2 + 1 = R$ 5,00 (A). B conta cada moeda como R$ 1,00 (10 moedas). C esquece as moedas de 25 centavos (R$ 4,00). D conta só as moedas de R$ 1,00.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"160\" fill=\"#fff\"/><circle cx=\"45.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"45.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">R$ 1</text><circle cx=\"113.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"113.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">R$ 1</text><circle cx=\"181.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"181.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"249.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"249.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"317.0\" cy=\"45.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"317.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"45.0\" cy=\"115.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"45.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">50 cent.</text><circle cx=\"113.0\" cy=\"115.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"113.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text><circle cx=\"181.0\" cy=\"115.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"181.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text><circle cx=\"249.0\" cy=\"115.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"249.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text><circle cx=\"317.0\" cy=\"115.0\" r=\"27.0\" fill=\"#f3ead2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"317.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">25 cent.</text></svg>",
+    "figura_descricao": "Dez moedas: duas de R$ 1,00, quatro de 50 centavos e quatro de 25 centavos."
+  },
+  {
+    "chave": "q102",
+    "id": "N5-MT-102",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Ana tem as cédulas da figura. Ela quer trocar todo esse dinheiro por cédulas de R$ 2,00.",
+    "enunciado": "Quantas cédulas de R$ 2,00 Ana vai receber?",
+    "alternativas": [
+      "3",
+      "10",
+      "5",
+      "40"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D10 (nível 6). 10 + 5 + 5 = R$ 20,00; 20 ÷ 2 = 10 cédulas (B). A conta as cédulas que ela já tem. C troca só a cédula de R$ 10,00. D multiplica 20 × 2.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 100\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"100\" fill=\"#fff\"/><rect x=\"20\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"80.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 10,00</text><rect x=\"160\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"220.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 5,00</text><rect x=\"300\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"360.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 5,00</text></svg>",
+    "figura_descricao": "Três cédulas: uma de R$ 10,00 e duas de R$ 5,00."
+  },
+  {
+    "chave": "q103",
+    "id": "N5-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D10",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "O dono da padaria precisa de moedas de 50 centavos para o troco. Ele vai trocar no banco as cédulas da figura.",
+    "enunciado": "Quantas moedas de 50 centavos ele vai receber?",
+    "alternativas": [
+      "15",
+      "60",
+      "30",
+      "1 500"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D10 (nível 7). 20 + 10 = R$ 30,00; cada real vale 2 moedas de 50 centavos: 30 × 2 = 60 (B). A divide 30 por 2. C pensa uma moeda por real. D multiplica 30 × 50.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"100\" fill=\"#fff\"/><rect x=\"20\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"80.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 20,00</text><rect x=\"160\" y=\"20\" width=\"120\" height=\"58\" rx=\"4\" fill=\"#eef7ee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"220.0\" y=\"57.0\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\">R$ 10,00</text></svg>",
+    "figura_descricao": "Duas cédulas: uma de R$ 20,00 e uma de R$ 10,00."
+  },
+  {
+    "chave": "q104",
+    "id": "N5-MT-104",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe a reta numérica. Entre dois números escritos, há uma marquinha bem no meio.",
+    "enunciado": "Qual número está no lugar da letra P?",
+    "alternativas": [
+      "150",
+      "11",
+      "25",
+      "15"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 6). Entre 10 e 20, a marca do meio é 15 (D). B anda só 1 depois do 10. C usa a marca do meio entre 20 e 30. A junta os algarismos 1 e 5 com um zero.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"35.0\" y1=\"45.0\" x2=\"425.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"37.0\" x2=\"50.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"110.0\" y1=\"37.0\" x2=\"110.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"37.0\" x2=\"170.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"290.0\" y1=\"37.0\" x2=\"290.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"350.0\" y1=\"37.0\" x2=\"350.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"410.0\" y1=\"37.0\" x2=\"410.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"33.0\" x2=\"50.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"50.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"170.0\" y1=\"33.0\" x2=\"170.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"170.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">10</text><line x1=\"290.0\" y1=\"33.0\" x2=\"290.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"290.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">20</text><line x1=\"410.0\" y1=\"33.0\" x2=\"410.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"410.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">30</text><circle cx=\"230.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"230.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica com 0, 10, 20 e 30 escritos e uma marca no meio de cada intervalo; a letra P está na marca entre 10 e 20."
+  },
+  {
+    "chave": "q105",
+    "id": "N5-MT-105",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "A reta mostra os anos de 2000 a 2010. Cada marquinha é um ano. A letra P marca o ano em que a escola de Davi foi inaugurada.",
+    "enunciado": "Em que ano a escola foi inaugurada?",
+    "alternativas": [
+      "2008",
+      "2070",
+      "2003",
+      "2007"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 5). P está 7 marcas depois de 2000: 2007 (D). B escreve o 7 nas dezenas. C conta de trás para frente, a partir de 2010. A conta uma marca a mais.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"435.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"78.0\" y1=\"37.0\" x2=\"78.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.0\" y1=\"37.0\" x2=\"116.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"154.0\" y1=\"37.0\" x2=\"154.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"192.0\" y1=\"37.0\" x2=\"192.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268.0\" y1=\"37.0\" x2=\"268.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"306.0\" y1=\"37.0\" x2=\"306.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"344.0\" y1=\"37.0\" x2=\"344.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"382.0\" y1=\"37.0\" x2=\"382.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"420.0\" y1=\"37.0\" x2=\"420.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2000</text><line x1=\"420.0\" y1=\"33.0\" x2=\"420.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"420.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2010</text><circle cx=\"306.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"306.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica de 2000 a 2010 com dez intervalos iguais; a letra P está na sétima marca depois de 2000."
+  },
+  {
+    "chave": "q106",
+    "id": "N5-MT-106",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "A reta mostra os anos de 1990 a 2000, com uma marquinha para cada ano. A letra Q marca o ano em que a mãe de Bia nasceu.",
+    "enunciado": "Em que ano a mãe de Bia nasceu?",
+    "alternativas": [
+      "1940",
+      "1904",
+      "1996",
+      "1994"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 5). Q está 4 marcas depois de 1990: 1994 (D). B troca o 9 das dezenas por 0. C conta a partir de 2000 para trás. A escreve o 4 nas dezenas.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"435.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"78.0\" y1=\"37.0\" x2=\"78.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.0\" y1=\"37.0\" x2=\"116.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"154.0\" y1=\"37.0\" x2=\"154.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"192.0\" y1=\"37.0\" x2=\"192.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268.0\" y1=\"37.0\" x2=\"268.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"306.0\" y1=\"37.0\" x2=\"306.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"344.0\" y1=\"37.0\" x2=\"344.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"382.0\" y1=\"37.0\" x2=\"382.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"420.0\" y1=\"37.0\" x2=\"420.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1990</text><line x1=\"420.0\" y1=\"33.0\" x2=\"420.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"420.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2000</text><circle cx=\"192.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"192.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">Q</text></svg>",
+    "figura_descricao": "Reta numérica de 1990 a 2000 com dez intervalos iguais; a letra Q está na quarta marca depois de 1990."
+  },
+  {
+    "chave": "q107",
+    "id": "N5-MT-107",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "A reta numérica vai de 100 a 200 e está dividida em 10 partes iguais.",
+    "enunciado": "Qual número está no lugar da letra R?",
+    "alternativas": [
+      "106",
+      "160",
+      "170",
+      "600"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D14 (nível 5). Cada parte vale 10; R está 6 partes depois de 100: 160 (B). A soma 6 como se cada parte valesse 1. C conta uma parte a mais. D escreve o 6 como centena.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"435.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"78.0\" y1=\"37.0\" x2=\"78.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.0\" y1=\"37.0\" x2=\"116.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"154.0\" y1=\"37.0\" x2=\"154.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"192.0\" y1=\"37.0\" x2=\"192.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268.0\" y1=\"37.0\" x2=\"268.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"306.0\" y1=\"37.0\" x2=\"306.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"344.0\" y1=\"37.0\" x2=\"344.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"382.0\" y1=\"37.0\" x2=\"382.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"420.0\" y1=\"37.0\" x2=\"420.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">100</text><line x1=\"420.0\" y1=\"33.0\" x2=\"420.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"420.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">200</text><circle cx=\"268.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"268.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">R</text></svg>",
+    "figura_descricao": "Reta numérica de 100 a 200 com dez intervalos iguais; a letra R está na sexta marca depois de 100."
+  },
+  {
+    "chave": "q108",
+    "id": "N5-MT-108",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica, os números escritos vão de 100 em 100, e há uma marquinha no meio de cada intervalo. As letras estão nessas marquinhas.",
+    "enunciado": "Qual letra marca o número 450?",
+    "alternativas": [
+      "S",
+      "P",
+      "Q",
+      "R"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 6). Entre 400 e 500, a marca do meio é 450, onde está a letra R (D). B marca 250. C marca 350. A marca 550.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 90\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"455.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"37.0\" x2=\"90.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"140.0\" y1=\"37.0\" x2=\"140.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"37.0\" x2=\"190.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"240.0\" y1=\"37.0\" x2=\"240.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"290.0\" y1=\"37.0\" x2=\"290.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"340.0\" y1=\"37.0\" x2=\"340.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"37.0\" x2=\"390.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"440.0\" y1=\"37.0\" x2=\"440.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">200</text><line x1=\"140.0\" y1=\"33.0\" x2=\"140.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"140.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">300</text><line x1=\"240.0\" y1=\"33.0\" x2=\"240.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"240.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">400</text><line x1=\"340.0\" y1=\"33.0\" x2=\"340.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"340.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">500</text><line x1=\"440.0\" y1=\"33.0\" x2=\"440.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"440.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">600</text><circle cx=\"90.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"90.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text><circle cx=\"190.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"190.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">Q</text><circle cx=\"290.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"290.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">R</text><circle cx=\"390.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"390.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">S</text></svg>",
+    "figura_descricao": "Reta numérica com 200, 300, 400, 500 e 600 escritos e uma marca no meio de cada intervalo; P entre 200 e 300, Q entre 300 e 400, R entre 400 e 500, S entre 500 e 600."
+  },
+  {
+    "chave": "q109",
+    "id": "N5-MT-109",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica, os números escritos vão de 2 000 em 2 000, e há uma marquinha no meio de cada intervalo.",
+    "enunciado": "Qual número está no lugar da letra P?",
+    "alternativas": [
+      "7 000",
+      "5 500",
+      "5 001",
+      "6 000"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 6). O meio entre 5 000 e 7 000 é 6 000 (D). B pensa que cada meio vale 500. C escreve o número seguinte a 5 000. A confunde com a marca seguinte.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 90\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"455.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"37.0\" x2=\"90.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"140.0\" y1=\"37.0\" x2=\"140.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"37.0\" x2=\"190.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"240.0\" y1=\"37.0\" x2=\"240.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"290.0\" y1=\"37.0\" x2=\"290.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"340.0\" y1=\"37.0\" x2=\"340.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"37.0\" x2=\"390.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"440.0\" y1=\"37.0\" x2=\"440.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1 000</text><line x1=\"140.0\" y1=\"33.0\" x2=\"140.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"140.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3 000</text><line x1=\"240.0\" y1=\"33.0\" x2=\"240.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"240.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">5 000</text><line x1=\"340.0\" y1=\"33.0\" x2=\"340.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"340.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">7 000</text><line x1=\"440.0\" y1=\"33.0\" x2=\"440.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"440.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">9 000</text><circle cx=\"290.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"290.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica com 1 000, 3 000, 5 000, 7 000 e 9 000 escritos e uma marca no meio de cada intervalo; a letra P está na marca entre 5 000 e 7 000."
+  },
+  {
+    "chave": "q110",
+    "id": "N5-MT-110",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D22",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica, há uma marquinha bem no meio entre dois números naturais seguidos.",
+    "enunciado": "Qual número está no lugar da letra P?",
+    "alternativas": [
+      "3,1",
+      "3,5",
+      "4,5",
+      "35"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D22 (nível 4). O meio entre 3 e 4 é 3,5 (B). A anda um décimo depois do 3. C usa o meio entre 4 e 5. D esquece a vírgula.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"45.0\" y1=\"45.0\" x2=\"415.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"37.0\" x2=\"60.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.7\" y1=\"37.0\" x2=\"116.7\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"173.3\" y1=\"37.0\" x2=\"173.3\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"286.7\" y1=\"37.0\" x2=\"286.7\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"343.3\" y1=\"37.0\" x2=\"343.3\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"400.0\" y1=\"37.0\" x2=\"400.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"33.0\" x2=\"60.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"60.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><line x1=\"173.3\" y1=\"33.0\" x2=\"173.3\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"173.3\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3</text><line x1=\"286.7\" y1=\"33.0\" x2=\"286.7\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"286.7\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">4</text><line x1=\"400.0\" y1=\"33.0\" x2=\"400.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"400.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">5</text><circle cx=\"230.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"230.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica com 2, 3, 4 e 5 escritos e uma marca no meio de cada intervalo; a letra P está na marca entre 3 e 4."
+  },
+  {
+    "chave": "q111",
+    "id": "N5-MT-111",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D22",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora marcou na reta numérica o ponto Q, bem no meio entre 0 e 1.",
+    "enunciado": "Qual número está no lugar da letra Q?",
+    "alternativas": [
+      "0,1",
+      "5",
+      "1,5",
+      "0,5"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D22 (nível 4). O meio entre 0 e 1 é 0,5 (D). B esquece a vírgula. C usa o meio entre 1 e 2. A pensa que a primeira marca depois do 0 é 0,1.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"45.0\" y1=\"45.0\" x2=\"415.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"37.0\" x2=\"60.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.7\" y1=\"37.0\" x2=\"116.7\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"173.3\" y1=\"37.0\" x2=\"173.3\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"286.7\" y1=\"37.0\" x2=\"286.7\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"343.3\" y1=\"37.0\" x2=\"343.3\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"400.0\" y1=\"37.0\" x2=\"400.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"33.0\" x2=\"60.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"60.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"173.3\" y1=\"33.0\" x2=\"173.3\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"173.3\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1</text><line x1=\"286.7\" y1=\"33.0\" x2=\"286.7\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"286.7\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><line x1=\"400.0\" y1=\"33.0\" x2=\"400.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"400.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3</text><circle cx=\"116.7\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"116.7\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">Q</text></svg>",
+    "figura_descricao": "Reta numérica com 0, 1, 2 e 3 escritos e uma marca no meio de cada intervalo; a letra Q está na marca entre 0 e 1."
+  },
+  {
+    "chave": "q112",
+    "id": "N5-MT-112",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D22",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe a reta numérica. Entre dois números naturais seguidos há uma marquinha no meio.",
+    "enunciado": "Qual número está no lugar da letra R?",
+    "alternativas": [
+      "7,5",
+      "8,5",
+      "7,05",
+      "6,5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D22 (nível 4). R está no meio entre 7 e 8: 7,5 (A). B usa o meio entre 8 e 9. C escreve o 5 nos centésimos. D usa o meio entre 6 e 7.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"45.0\" y1=\"45.0\" x2=\"415.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"37.0\" x2=\"60.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.7\" y1=\"37.0\" x2=\"116.7\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"173.3\" y1=\"37.0\" x2=\"173.3\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"286.7\" y1=\"37.0\" x2=\"286.7\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"343.3\" y1=\"37.0\" x2=\"343.3\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"400.0\" y1=\"37.0\" x2=\"400.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"33.0\" x2=\"60.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"60.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">6</text><line x1=\"173.3\" y1=\"33.0\" x2=\"173.3\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"173.3\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">7</text><line x1=\"286.7\" y1=\"33.0\" x2=\"286.7\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"286.7\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">8</text><line x1=\"400.0\" y1=\"33.0\" x2=\"400.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"400.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">9</text><circle cx=\"230.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"230.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">R</text></svg>",
+    "figura_descricao": "Reta numérica com 6, 7, 8 e 9 escritos e uma marca no meio de cada intervalo; a letra R está na marca entre 7 e 8."
+  },
+  {
+    "chave": "q113",
+    "id": "N5-MT-113",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D22",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica, o espaço entre dois números naturais seguidos está dividido em 10 partes iguais.",
+    "enunciado": "Qual número está no lugar da letra P?",
+    "alternativas": [
+      "2,4",
+      "2,04",
+      "1,4",
+      "24"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D22 (nível 5). Cada parte vale 0,1; P está 4 partes depois do 2: 2,4 (A). B escreve o 4 nos centésimos. C conta a partir do 1. D esquece a vírgula.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"435.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"59.0\" y1=\"37.0\" x2=\"59.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"78.0\" y1=\"37.0\" x2=\"78.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"97.0\" y1=\"37.0\" x2=\"97.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.0\" y1=\"37.0\" x2=\"116.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"135.0\" y1=\"37.0\" x2=\"135.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"154.0\" y1=\"37.0\" x2=\"154.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"173.0\" y1=\"37.0\" x2=\"173.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"192.0\" y1=\"37.0\" x2=\"192.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"211.0\" y1=\"37.0\" x2=\"211.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"249.0\" y1=\"37.0\" x2=\"249.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268.0\" y1=\"37.0\" x2=\"268.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"287.0\" y1=\"37.0\" x2=\"287.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"306.0\" y1=\"37.0\" x2=\"306.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"325.0\" y1=\"37.0\" x2=\"325.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"344.0\" y1=\"37.0\" x2=\"344.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"363.0\" y1=\"37.0\" x2=\"363.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"382.0\" y1=\"37.0\" x2=\"382.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"401.0\" y1=\"37.0\" x2=\"401.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"420.0\" y1=\"37.0\" x2=\"420.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1</text><line x1=\"230.0\" y1=\"33.0\" x2=\"230.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"230.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><line x1=\"420.0\" y1=\"33.0\" x2=\"420.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"420.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3</text><circle cx=\"306.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"306.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica com 1, 2 e 3 escritos; cada intervalo entre eles está dividido em dez partes iguais; a letra P está na quarta marca depois do 2."
+  },
+  {
+    "chave": "q114",
+    "id": "N5-MT-114",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D22",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "A reta numérica vai de 0 a 1 e está dividida em 10 partes iguais. Só estão escritos o 0, o 0,5 e o 1.",
+    "enunciado": "Qual número está no lugar da letra P?",
+    "alternativas": [
+      "1,3",
+      "0,3",
+      "8",
+      "0,8"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D22 (nível 6). Cada parte vale 0,1; P está 8 partes depois do 0 (3 depois do 0,5): 0,8 (D). B conta as partes a partir do 0,5 e esquece o 0,5. C esquece a vírgula. A soma 0,5 + 0,8.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"435.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"37.0\" x2=\"40.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"78.0\" y1=\"37.0\" x2=\"78.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.0\" y1=\"37.0\" x2=\"116.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"154.0\" y1=\"37.0\" x2=\"154.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"192.0\" y1=\"37.0\" x2=\"192.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"37.0\" x2=\"230.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268.0\" y1=\"37.0\" x2=\"268.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"306.0\" y1=\"37.0\" x2=\"306.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"344.0\" y1=\"37.0\" x2=\"344.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"382.0\" y1=\"37.0\" x2=\"382.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"420.0\" y1=\"37.0\" x2=\"420.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"33.0\" x2=\"40.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"230.0\" y1=\"33.0\" x2=\"230.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"230.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0,5</text><line x1=\"420.0\" y1=\"33.0\" x2=\"420.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"420.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1</text><circle cx=\"344.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"344.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica de 0 a 1 dividida em dez partes iguais, com 0, 0,5 e 1 escritos; a letra P está na oitava marca depois do 0."
+  },
+  {
+    "chave": "q115",
+    "id": "N5-MT-115",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D22",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Na reta numérica, o espaço entre 2 e 3 está dividido em 5 partes iguais.",
+    "enunciado": "Qual número está no lugar da letra P?",
+    "alternativas": [
+      "2,3",
+      "2,6",
+      "2,5",
+      "2,03"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D22 (nível 6). Cada uma das 5 partes vale 0,2; P está na terceira marca: 2,2; 2,4; 2,6 (B). A conta cada marca como 0,1. C pensa que P está no meio. D escreve a posição da marca nos centésimos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"45.0\" y1=\"45.0\" x2=\"415.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"37.0\" x2=\"60.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"128.0\" y1=\"37.0\" x2=\"128.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"196.0\" y1=\"37.0\" x2=\"196.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"264.0\" y1=\"37.0\" x2=\"264.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"332.0\" y1=\"37.0\" x2=\"332.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"400.0\" y1=\"37.0\" x2=\"400.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"33.0\" x2=\"60.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"60.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><line x1=\"400.0\" y1=\"33.0\" x2=\"400.0\" y2=\"57.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"400.0\" y=\"77.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3</text><circle cx=\"264.0\" cy=\"45.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"264.0\" y=\"27.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica de 2 a 3 dividida em cinco partes iguais, com só o 2 e o 3 escritos; a letra P está na terceira marca depois do 2."
+  }
+]

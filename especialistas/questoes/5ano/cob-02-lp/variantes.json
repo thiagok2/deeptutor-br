@@ -1,0 +1,515 @@
+[
+  {
+    "chave": "q029",
+    "id": "N5-LP-029",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 3,
+    "bloom": "LEMBRAR",
+    "texto_base": "Filhotes de tartaruga voltam ao mar\n\nNa madrugada de domingo, 87 filhotes de tartaruga-de-pente nasceram na Praia de Ipioca, em Maceió. Voluntários do projeto Biota acompanharam os pequenos até a água, para que nenhum fosse levado por aves ou cachorros.",
+    "enunciado": "Quantos filhotes de tartaruga nasceram na praia?",
+    "alternativas": [
+      "7",
+      "8",
+      "78",
+      "87"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D1 (nível 3). O texto informa 87 filhotes (D). B e A cortam um algarismo de 87; C troca a ordem dos algarismos."
+  },
+  {
+    "chave": "q030",
+    "id": "N5-LP-030",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "LEMBRAR",
+    "texto_base": "Cuscuz de milho\n\nIngredientes: 2 xícaras de flocão de milho, 1 xícara de água, sal a gosto.\nModo de fazer: Misture o flocão com a água e o sal e deixe descansar por 10 minutos. Coloque na cuscuzeira e cozinhe no vapor por 15 minutos. Sirva com manteiga ou com ovo.",
+    "enunciado": "Segundo a receita, por quanto tempo o cuscuz deve cozinhar no vapor?",
+    "alternativas": [
+      "15 minutos",
+      "10 minutos",
+      "25 minutos",
+      "2 minutos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 4). O modo de fazer diz “cozinhe no vapor por 15 minutos” (A). B é o tempo de descanso. C soma os dois tempos. D usa a quantidade de flocão."
+  },
+  {
+    "chave": "q031",
+    "id": "N5-LP-031",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 3,
+    "bloom": "LEMBRAR",
+    "texto_base": "A bicicleta azul\n\nRafa juntou moedas por um ano inteiro dentro de um pote de vidro. No dia em que o pote ficou cheio, foi com o pai até a loja da esquina. Escolheu uma bicicleta azul, com cestinha na frente e buzina de pato. Na volta, deu três voltas no quarteirão antes de entrar em casa.",
+    "enunciado": "Onde Rafa guardava as moedas?",
+    "alternativas": [
+      "Numa cestinha",
+      "Num pote de vidro",
+      "Num cofrinho de porquinho",
+      "Na loja da esquina"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D1 (nível 3). O texto diz que as moedas ficavam “dentro de um pote de vidro” (B). A é um detalhe da bicicleta. C não aparece no texto. D é onde ele comprou a bicicleta."
+  },
+  {
+    "chave": "q032",
+    "id": "N5-LP-032",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 6,
+    "bloom": "LEMBRAR",
+    "texto_base": "Mutirão limpa o Rio Mundaú\n\nCerca de 200 voluntários participaram, no sábado, de um mutirão de limpeza no Rio Mundaú. Foram retiradas 3 toneladas de lixo, a maior parte garrafas plásticas e pneus. Segundo os organizadores, o próximo mutirão será em agosto, no Riacho do Silva. Quem quiser participar deve se inscrever na escola do bairro.",
+    "enunciado": "Segundo a notícia, onde será o próximo mutirão?",
+    "alternativas": [
+      "No Riacho do Silva",
+      "No Rio Mundaú",
+      "Na escola do bairro",
+      "Na praia de Ipioca"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 6). A notícia informa que o próximo mutirão será no Riacho do Silva (A). B é onde aconteceu o mutirão de sábado. C é onde se faz a inscrição. D não aparece no texto."
+  },
+  {
+    "chave": "q033",
+    "id": "N5-LP-033",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 7,
+    "bloom": "LEMBRAR",
+    "texto_base": "Cantiga do pescador\n\nSaio cedo, antes do galo,\ncom a rede e o samburá.\nVolto quando o sol se deita,\ncom peixe para o jantar.\nA jangada é minha casa,\no vento é meu patrão,\ne a lua me ensina o caminho\nde volta para o meu chão.",
+    "enunciado": "Segundo o poema, o que ensina o caminho de volta ao pescador?",
+    "alternativas": [
+      "A lua",
+      "O vento",
+      "O galo",
+      "O sol"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 7). O verso diz “a lua me ensina o caminho” (A). B é chamado de patrão. C marca a hora da saída. D marca a hora da volta."
+  },
+  {
+    "chave": "q034",
+    "id": "N5-LP-034",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A gata Mimi subiu no telhado da casa. Lá de cima, ela ficou olhando os passarinhos.",
+    "enunciado": "Na segunda frase, a palavra “ela” se refere a",
+    "alternativas": [
+      "a casa",
+      "Mimi",
+      "os passarinhos",
+      "o telhado"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D2 (nível 2). “Ela” retoma a gata Mimi, que ficou olhando os passarinhos (B). A e D são lugares. C está no plural e é o que a gata olha."
+  },
+  {
+    "chave": "q035",
+    "id": "N5-LP-035",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "O macaco e a banana\n\nO macaco encontrou uma banana bem madura no chão da mata. Antes de comê-la, olhou para os lados, com medo de que o tucano quisesse dividir.",
+    "enunciado": "No texto, em “Antes de comê-la”, a palavra “la” se refere",
+    "alternativas": [
+      "à mata",
+      "à banana",
+      "ao macaco",
+      "ao tucano"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D2 (nível 3). O macaco vai comer a banana: “-la” retoma a banana (B). A é o lugar. C e D são personagens, e não o que vai ser comido."
+  },
+  {
+    "chave": "q036",
+    "id": "N5-LP-036",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma sanfona na feira\n\nTodo sábado, Seu Benedito toca sanfona na feira de Arapiraca. O sanfoneiro começou a tocar aos oito anos, com o avô. Hoje, os feirantes param de trabalhar só para ouvi-lo.",
+    "enunciado": "No texto, a expressão “O sanfoneiro” se refere a",
+    "alternativas": [
+      "um visitante da feira",
+      "o avô",
+      "os feirantes",
+      "Seu Benedito"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D2 (nível 5). “O sanfoneiro” é outro jeito de chamar Seu Benedito, que toca sanfona (D). B é quem ensinou. C são os que param para ouvir. A não aparece no texto."
+  },
+  {
+    "chave": "q037",
+    "id": "N5-LP-037",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "O cajueiro\n\nNo quintal da escola tem um cajueiro\nque dá sombra, dá fruta e dá abrigo.\nNos dias quentes, debaixo dele,\na turma faz roda com o amigo.\nEle não fala, mas escuta tudo:\nsegredo, risada e castigo.",
+    "enunciado": "No poema, a palavra “Ele”, no verso “Ele não fala, mas escuta tudo”, refere-se",
+    "alternativas": [
+      "à turma",
+      "ao amigo",
+      "ao quintal",
+      "ao cajueiro"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D2 (nível 6). É o cajueiro que dá sombra e que, como uma pessoa, “escuta tudo” (D). B e A são os que fazem a roda. C é o lugar onde está a árvore."
+  },
+  {
+    "chave": "q038",
+    "id": "N5-LP-038",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "O guarda-chuva\n\nVovó tem um guarda-chuva preto, enorme, que era do vovô. Ela nunca sai sem ele, nem em dia de sol. Quando pergunto o porquê, ela sorri: “Esse velho companheiro já me salvou de muita chuva e de muita saudade.”",
+    "enunciado": "Na fala da avó, a expressão “Esse velho companheiro” se refere",
+    "alternativas": [
+      "ao dia de sol",
+      "ao vovô",
+      "ao guarda-chuva",
+      "ao neto"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D2 (nível 7). A avó fala do guarda-chuva, que a protege da chuva e lembra o vovô (C). B é o antigo dono, mas não é ele que a salva da chuva. A não combina com “salvou de muita chuva”. D é quem pergunta."
+  },
+  {
+    "chave": "q039",
+    "id": "N5-LP-039",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Peixe-boi volta para casa\n\nDepois de dois anos de tratamento, o peixe-boi Tico foi devolvido ao mar em Porto de Pedras. O animal tinha sido encontrado ainda filhote, preso numa rede de pesca. Os biólogos que cuidaram dele vão acompanhar o mamífero por meio de um rastreador preso à cauda.",
+    "enunciado": "Na notícia, as expressões “O animal” e “o mamífero” se referem",
+    "alternativas": [
+      "aos biólogos",
+      "ao peixe-boi Tico",
+      "à rede de pesca",
+      "ao rastreador"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D2 (nível 8). As duas expressões substituem “o peixe-boi Tico”, evitando repetir o nome (B). A são os que cuidaram dele. C é onde ele foi achado. D é o aparelho preso à cauda."
+  },
+  {
+    "chave": "q040",
+    "id": "N5-LP-040",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição)\n\nQuadrinho 1: Nina sai de casa com o guarda-chuva fechado. O céu está cheio de nuvens escuras.\nQuadrinho 2: Nina chega à escola com o cabelo e a roupa pingando, segurando o guarda-chuva ainda fechado.",
+    "enunciado": "Pela tirinha, pode-se concluir que Nina",
+    "alternativas": [
+      "não levou o guarda-chuva",
+      "esqueceu de abrir o guarda-chuva",
+      "chegou seca à escola",
+      "foi para a escola de carro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 3). Ela leva o guarda-chuva fechado e chega molhada: esqueceu de abri-lo (B). A contradiz o desenho. C contradiz a roupa pingando. D não tem apoio na tirinha."
+  },
+  {
+    "chave": "q041",
+    "id": "N5-LP-041",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A raposa e o queijo novo\n\nO corvo pousou no galho com um queijo no bico. A raposa, lá embaixo, começou a elogiar:\n— Que penas lindas! Aposto que sua voz é ainda mais bonita!\nO corvo, todo vaidoso, abriu o bico para cantar. O queijo caiu, e a raposa saiu correndo com ele.",
+    "enunciado": "Pelo jeito como agiu, pode-se concluir que a raposa era",
+    "alternativas": [
+      "esperta",
+      "generosa",
+      "medrosa",
+      "distraída"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D4 (nível 2). Ela elogia o corvo de propósito para que ele abra o bico e solte o queijo: é esperta (A). B contradiz o roubo do queijo. C e D não combinam com o plano bem feito."
+  },
+  {
+    "chave": "q042",
+    "id": "N5-LP-042",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Penedo, 5 de julho.\n\nQuerida madrinha,\n\nObrigada pelo presente! Já li o livro duas vezes e agora estou lendo para meu irmãozinho dormir. Ele pede a história do dragão todas as noites. Acho que vou precisar de outro livro logo, logo!\n\nBeijos, Júlia",
+    "enunciado": "Pela carta, pode-se concluir que a madrinha deu a Júlia",
+    "alternativas": [
+      "um dragão de brinquedo",
+      "um livro de histórias",
+      "uma cama nova",
+      "um irmãozinho"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 5). Júlia agradece o presente e conta que leu o livro duas vezes (B). A confunde o personagem da história com o presente. C e D não têm apoio na carta."
+  },
+  {
+    "chave": "q043",
+    "id": "N5-LP-043",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Fila do posto\n\nÀs seis da manhã, a fila do posto de saúde já dobrava a esquina. Dona Rita trouxe uma cadeira de praia, uma garrafa de café e um livro grosso. Sentou, abriu o livro na primeira página e suspirou.",
+    "enunciado": "Pelos objetos que Dona Rita levou, pode-se concluir que ela",
+    "alternativas": [
+      "ia para a praia depois do posto",
+      "esperava ficar muito tempo na fila",
+      "era a primeira da fila",
+      "trabalhava no posto de saúde"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 7). Cadeira, café e livro grosso mostram que ela se preparou para uma longa espera (B). A se prende à “cadeira de praia”. C contradiz a fila que dobrava a esquina. D não tem apoio no texto."
+  },
+  {
+    "chave": "q044",
+    "id": "N5-LP-044",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "O leão e o ratinho do sertão\n\nUm ratinho acordou o leão sem querer e implorou para não ser comido. O leão riu e o soltou:\n— Que ajuda um bicho tão pequeno pode dar a mim?\nDias depois, o leão caiu numa rede de caçadores. Rugiu, rugiu, mas não conseguiu sair. De madrugada, ouviu um barulhinho: era o ratinho, roendo a corda, fio por fio.",
+    "enunciado": "Pelo final da fábula, pode-se concluir que",
+    "alternativas": [
+      "os caçadores soltaram o leão",
+      "o ratinho queria se vingar do leão",
+      "o leão estava errado ao achar que o ratinho não podia ajudar",
+      "o leão comeu o ratinho no fim"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D4 (nível 6). O ratinho rói a rede e salva o leão, mostrando que até um bicho pequeno pode ajudar (C). B contradiz a ajuda. A contradiz quem rói a corda. D não acontece na fábula."
+  },
+  {
+    "chave": "q045",
+    "id": "N5-LP-045",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O sapo cantor\n\nNa lagoa do sítio vivia Bento, um sapo que queria cantar no coral dos passarinhos. Todas as noites ele treinava: “Croac! Croac!”. Os passarinhos riam, mas Bento não desistia. Um dia, o maestro sabiá ouviu sua voz grave e o convidou para fazer o som do trovão na canção da chuva.",
+    "enunciado": "Quem é o personagem principal dessa história?",
+    "alternativas": [
+      "O dono do sítio",
+      "O maestro sabiá",
+      "Os passarinhos",
+      "O sapo Bento"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D7 (nível 2). A história gira em torno de Bento e do seu desejo de cantar (D). B aparece só no final. C são personagens secundários. A não aparece no texto."
+  },
+  {
+    "chave": "q046",
+    "id": "N5-LP-046",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "A pipa presa\n\nNo fim da tarde, no campinho do bairro, Caio soltava sua pipa vermelha. De repente, o vento mudou e a pipa enroscou no galho mais alto da mangueira. Caio olhou, pensou, e correu para chamar o irmão mais velho.",
+    "enunciado": "Onde se passa essa história?",
+    "alternativas": [
+      "No campinho do bairro",
+      "Na escola de Caio",
+      "Na casa do irmão",
+      "Na praia"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D7 (nível 3). O texto diz que Caio soltava pipa “no campinho do bairro” (A). B, C e D não são citados como lugar da história."
+  },
+  {
+    "chave": "q047",
+    "id": "N5-LP-047",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "O sumiço do caderno\n\nNa véspera da prova, Ana procurou o caderno de Ciências por toda a casa: debaixo da cama, na estante, até dentro da geladeira. Nada. Já ia chorar quando o cachorro Totó apareceu no quintal, abanando o rabo, com o caderno na boca e algumas folhas mordidas.",
+    "enunciado": "Qual é o problema que dá início à história?",
+    "alternativas": [
+      "Ana tira nota baixa na prova",
+      "Totó morde as folhas do caderno",
+      "Ana não encontra o caderno na véspera da prova",
+      "A geladeira de Ana quebra"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D7 (nível 4). Tudo começa com o sumiço do caderno antes da prova (C). B é o desfecho, não o início do problema. A não acontece no texto. D confunde um lugar onde ela procurou com um problema."
+  },
+  {
+    "chave": "q048",
+    "id": "N5-LP-048",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Eu e o mar\n\nEu tinha sete anos quando vi o mar pela primeira vez. Meu pai me levou nos ombros até a areia molhada. Quando a primeira onda chegou, gritei e corri. Hoje sou pescador e ainda lembro daquele susto toda vez que entro na água.",
+    "enunciado": "Quem conta essa história?",
+    "alternativas": [
+      "Uma pessoa que nunca viu o mar",
+      "O pai do menino",
+      "Um pescador que lembra da infância",
+      "Um menino de sete anos, no mesmo dia"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D7 (nível 5). O narrador fala em primeira pessoa e diz “Hoje sou pescador” (C). B é personagem da lembrança. A contradiz o texto. D ignora que ele conta a história muito tempo depois."
+  },
+  {
+    "chave": "q049",
+    "id": "N5-LP-049",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A cerca do vizinho\n\nSeu Tonho e Seu Zeca brigavam havia anos por causa de uma cerca torta entre os quintais. Numa noite de chuva forte, a cerca caiu inteira. De manhã, os dois saíram de casa ao mesmo tempo, olharam os destroços e começaram a rir. Naquele mesmo dia, levantaram juntos uma cerca nova e tomaram um café para comemorar.",
+    "enunciado": "Como o conflito entre os vizinhos foi resolvido?",
+    "alternativas": [
+      "Os dois fizeram juntos uma cerca nova e ficaram amigos",
+      "A chuva levou a casa de um deles",
+      "Um deles se mudou do bairro",
+      "Eles chamaram a polícia para decidir"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D7 (nível 6). A cerca cai, os dois riem, constroem outra juntos e comemoram (A). B exagera o que a chuva fez. C e D não acontecem no texto."
+  },
+  {
+    "chave": "q050",
+    "id": "N5-LP-050",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D7",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "A formiga e a cigarra do Agreste\n\nNo verão, a cigarra cantava na sombra do umbuzeiro, enquanto a formiga carregava folhas para o formigueiro. Quando chegou o tempo da seca, a cigarra, com fome, bateu à porta da formiga. A formiga abriu, deu comida e disse:\n— Entre. Mas, no próximo verão, você canta e trabalha.",
+    "enunciado": "Nessa fábula, o que muda de uma época para a outra e provoca o encontro das personagens?",
+    "alternativas": [
+      "A chegada da seca deixa a cigarra sem comida",
+      "A formiga para de trabalhar no verão",
+      "O umbuzeiro é cortado",
+      "A cigarra muda de formigueiro"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D7 (nível 7). A passagem do verão para a seca deixa a cigarra com fome e a leva à porta da formiga (A). B contradiz o texto. C e D não acontecem na fábula."
+  },
+  {
+    "chave": "q051",
+    "id": "N5-LP-051",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D11",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Feira de ciências\n\nA Escola Municipal Santa Luzia fez, na quinta-feira, sua feira de ciências. Os estudantes apresentaram 15 trabalhos. O vulcão de argila do 5º ano foi o trabalho mais bonito da feira.",
+    "enunciado": "Qual trecho apresenta uma opinião?",
+    "alternativas": [
+      "“sua feira de ciências”",
+      "“A Escola Municipal Santa Luzia fez, na quinta-feira, sua feira de ciências.”",
+      "“Os estudantes apresentaram 15 trabalhos.”",
+      "“O vulcão de argila do 5º ano foi o trabalho mais bonito da feira.”"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D11 (nível 4). Dizer que o vulcão foi “o mais bonito” é um julgamento de quem escreve (D). B e C informam fatos que podem ser conferidos. A é só parte de um fato."
+  },
+  {
+    "chave": "q052",
+    "id": "N5-LP-052",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D11",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Dia de São João\n\nNa noite de São João, a rua de Maria ganhou bandeirinhas e uma fogueira. A rua ficou linda! Os vizinhos dançaram quadrilha até a meia-noite. Foi a festa mais divertida do ano, e a fogueira era a mais bonita do bairro.",
+    "enunciado": "Qual trecho apresenta um fato?",
+    "alternativas": [
+      "“A rua ficou linda!”",
+      "“Os vizinhos dançaram quadrilha até a meia-noite.”",
+      "“Foi a festa mais divertida do ano”",
+      "“a fogueira era a mais bonita do bairro”"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D11 (nível 4). Que os vizinhos dançaram até a meia-noite é um acontecimento que pode ser comprovado (B). A, C e D são julgamentos de quem escreve (linda, mais divertida, mais bonita)."
+  },
+  {
+    "chave": "q053",
+    "id": "N5-LP-053",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D11",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "O beija-flor e o incêndio\n\nA mata pegava fogo, e todos os bichos fugiam. Só o beija-flor ia e voltava do rio, levando gotas de água no bico. O tatu, rindo, disse:\n— Você acha que vai apagar o fogo sozinho? Que bobagem!\n— Eu só estou fazendo a minha parte — respondeu o beija-flor.",
+    "enunciado": "Qual trecho é uma opinião do tatu?",
+    "alternativas": [
+      "“todos os bichos fugiam”",
+      "“A mata pegava fogo”",
+      "“Que bobagem!”",
+      "“levando gotas de água no bico”"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D11 (nível 6). “Que bobagem!” é o julgamento do tatu sobre a atitude do beija-flor (C). B, A e D narram fatos da história."
+  },
+  {
+    "chave": "q054",
+    "id": "N5-LP-054",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D11",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Minha rua\n\nMinha rua não tem asfalto,\ntem poeira e tem buraco.\nMas é a rua mais bonita do mundo,\nporque nela moro com meu gato.",
+    "enunciado": "Qual verso expressa uma opinião?",
+    "alternativas": [
+      "“Mas é a rua mais bonita do mundo”",
+      "“Minha rua não tem asfalto”",
+      "“tem poeira e tem buraco”",
+      "“nela moro com meu gato”"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D11 (nível 7). Achar a rua “a mais bonita do mundo” é uma opinião de quem fala no poema (A). B, C e D descrevem como a rua é e quem mora nela, fatos."
+  },
+  {
+    "chave": "q055",
+    "id": "N5-LP-055",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D11",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Carta do leitor\n\nNa semana passada, a prefeitura instalou três brinquedos novos na Praça do Centenário. Fui com meus filhos no domingo e havia mais de cinquenta crianças brincando. Na minha opinião, foi a melhor coisa que a prefeitura fez este ano. Com bancos, a praça ficaria perfeita.\nMarta, moradora do bairro",
+    "enunciado": "Qual trecho da carta é um fato, e não uma opinião?",
+    "alternativas": [
+      "“Na minha opinião”",
+      "“foi a melhor coisa que a prefeitura fez este ano”",
+      "“a prefeitura instalou três brinquedos novos na Praça do Centenário”",
+      "“com bancos, a praça ficaria perfeita”"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D11 (nível 8). A instalação de três brinquedos é um acontecimento que pode ser conferido (C). B é o julgamento da leitora. A anuncia a opinião. D é o que a leitora imagina e julga sobre a praça."
+  }
+]

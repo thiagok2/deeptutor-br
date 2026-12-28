@@ -1,0 +1,250 @@
+{
+ "q211": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "equilátero → 60°; contas e distratores certos; nível 6 no piso da faixa"
+ },
+ "q212": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "maior ângulo oposto ao maior lado (nível 6 citado); triângulo 3-4-6 existe"
+ },
+ "q213": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "soma dos ângulos internos (nível 7, Lei angular de Tales); 55° certo"
+ },
+ "q214": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "desigualdade triangular; só 4-5-7 forma triângulo; nível alto plausível"
+ },
+ "q215": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "relação raio-diâmetro é citada no nível 6 (com figura); sem figura não é mais fácil → nível 6 Ajustado como o juiz sugeriu."
+ },
+ "q216": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "nomear o segmento a partir da definição é recordar termo → LEMBRAR; nível 5 ok (mais fácil que corda, nível 6) Ajustado como o juiz sugeriu."
+ },
+ "q217": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3 < 5 → dentro; distratores coerentes"
+ },
+ "q218": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "tangentes externas: 4 + 6 = 10; figura coerente (raios alinhados)"
+ },
+ "q219": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "trapézio (16×4)/2 = 32; nível 8 citado"
+ },
+ "q220": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "triângulo 12×5/2 = 30; nível 8 citado"
+ },
+ "q221": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "lado dobra → área quadruplica (nível 8 citado)"
+ },
+ "q222": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "48 − 6 = 42; figura coerente com rótulos 4+4 e 3+3"
+ },
+ "q223": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "figura e gabarito certos, mas o enunciado fala em 'tabela' e o texto traz só um registro em frase Ajustado como o juiz sugeriu."
+ },
+ "q224": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "conferidos ângulos dos 4 setores (1/2, 1/3, 1/6 no Gráfico I); nota certa"
+ },
+ "q225": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "metade/quarto/quarto de 40 = 20/10/10; D (porcentagens) bom distrator"
+ },
+ "q226": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "associar lista a gráfico de colunas é citado no nível 2; tarefa de tradução direta → ENTENDER; figura e gabarito certos Ajustado como o juiz sugeriu."
+ },
+ "q227": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "metade de um círculo, parte-todo bem simples → nível 1 aceitável; figura coerente"
+ },
+ "q228": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "'um terço' → 1/3"
+ },
+ "q229": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "1/4; C (1 para 3) e D (o que sobrou) bons distratores"
+ },
+ "q230": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "associar problema a sistema é citado no nível 5; a relação 'dobro' (c = 2m vs m = 2c) é a armadilha clássica → nível 5 Ajustado como o juiz sugeriu."
+ },
+ "q231": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "B {x+y=8; 2x+y=5} e D {2x+y=5; x+y=8} são o mesmo sistema (só muda a ordem) → dois distratores equivalentes Ajustado como o juiz sugeriu."
+ },
+ "q232": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "exige montar a equação dos pés (2g + 4p), item típico do nível 5 citado → nível 5 Ajustado como o juiz sugeriu."
+ },
+ "q233": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "−0,4 entre −1 e 0; nível 6 plausível"
+ },
+ "q235": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "divisão por decimal (4,5 ÷ 0,25) em problema é citada no nível 7; distrator D (0,5 ÷ 0,25 = 2) não corresponde a erro plausível Ajustado como o juiz sugeriu."
+ },
+ "q236": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "grandezas inversamente proporcionais são citadas no nível 8; 120 ÷ 15 = 8 certo Ajustado como o juiz sugeriu."
+ },
+ "q237": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x+y=3 e x+y=5 paralelas; C coincidentes, D perpendiculares; sem gráfico → nível 8 plausível"
+ },
+ "q238": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "hipotenusa 13 (nível 6 citado)"
+ },
+ "q239": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "volume do cubo sem apoio de figura é citado no nível 7 Ajustado como o juiz sugeriu."
+ },
+ "q240": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "2,5 h = 150 min; distratores plausíveis"
+ },
+ "q241": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "gabarito 43 certo, mas a nota de C (3 × 12 − 5 = 31) não descreve erro real; 31 = 2 cadernos + 2 canetas Ajustado como o juiz sugeriu."
+ },
+ "q234": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "D25 subtração de decimais com casas diferentes e dois empréstimos; nível 5 plausível (acima da soma monetária do nível 4) e na faixa 4–8; APLICAR ok; gabarito C=1,75 certo; A=soma, B=esquece o 2º empréstimo (1,85), D=vírgula deslocada, todos conferem"
+ }
+}

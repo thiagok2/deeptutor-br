@@ -1,0 +1,497 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "Aviso\n\nAtenção, pais! A reunião de pais será na quinta-feira, às 19h, no pátio da escola. Tragam o boletim do seu filho.",
+  "enunciado": "Onde será a reunião?",
+  "alternativas": [
+   "No pátio da escola",
+   "Na sala do 4º ano",
+   "Na quadra coberta",
+   "Na sala da diretora"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "O caranguejo-uçá\n\nO caranguejo-uçá vive no mangue. Na época da andada, ele sai da toca para se reproduzir. Por isso, a pesca do caranguejo fica proibida nesse período.",
+  "enunciado": "Por que a pesca do caranguejo-uçá fica proibida em um período do ano?",
+  "alternativas": [
+   "Porque ele fica venenoso nessa época.",
+   "Porque ele some do mangue nessa época.",
+   "Porque o mangue fica alagado nessa época.",
+   "Porque é a época em que ele se reproduz."
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Regras do campeonato de pipas\n\n1. Cada equipe tem 3 pessoas.\n2. A pipa deve ser feita pela própria equipe.\n3. Linha com cerol é proibida e elimina a equipe.\n4. Vence a pipa que ficar mais tempo no ar.",
+  "enunciado": "A equipe de Davi comprou a pipa pronta, e ela ficou mais tempo no ar que todas. O que acontece?",
+  "alternativas": [
+   "Precisa chamar mais 3 pessoas.",
+   "Vence, porque ficou mais tempo no ar.",
+   "É eliminada por usar linha com cerol.",
+   "Não pode vencer: quebrou a regra 2."
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "A tartaruga-de-pente vive no mar e bota os ovos na areia da praia. Ela está ameaçada, porque muita gente usa o casco dela para fazer enfeites.",
+  "enunciado": "O texto fala principalmente:",
+  "alternativas": [
+   "dos enfeites feitos com casco de bicho.",
+   "da tartaruga e da ameaça que ela sofre.",
+   "da praia onde as tartarugas botam ovos.",
+   "do mar onde vivem os bichos marinhos."
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "Todo domingo, a família de Nina vai à feira do bairro. Lá, eles compram frutas, conversam com os vizinhos e comem tapioca. Para Nina, a feira é o melhor passeio da semana.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "alternativas": [
+   "A tapioca da feira",
+   "O domingo de feira de Nina",
+   "Os vizinhos de Nina",
+   "As frutas da estação"
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Muita gente acha que as abelhas só fazem mel. Mas elas fazem muito mais: ao voar de flor em flor, levam o pólen e ajudam as plantas a dar frutos. Sem abelhas, faltariam muitas frutas na nossa mesa.",
+  "enunciado": "Qual frase resume melhor o texto?",
+  "alternativas": [
+   "As abelhas fazem o mel que comemos sempre.",
+   "Além do mel, as abelhas ajudam a dar frutos.",
+   "As abelhas voam de flor em flor o dia todo.",
+   "Sem abelhas, faltaria mel na nossa mesa."
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "Quando Lia chegou à cozinha, o bolo já estava pela metade e o irmão dela tinha farelo de bolo na boca.",
+  "enunciado": "O que aconteceu antes de Lia chegar?",
+  "alternativas": [
+   "O irmão comeu parte do bolo.",
+   "Lia comeu metade do bolo.",
+   "O bolo caiu no chão.",
+   "A mãe guardou o bolo."
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "O motorista olhou o ponteiro do painel, suspirou e entrou no primeiro posto que apareceu.",
+  "enunciado": "O que provavelmente estava acontecendo?",
+  "alternativas": [
+   "Um pneu do carro tinha furado.",
+   "A gasolina estava acabando.",
+   "O motorista estava com fome.",
+   "A viagem tinha chegado ao fim."
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Rita olhou o relógio: 7h20. Pegou a mochila, deu um gole no café e saiu correndo, sem amarrar o tênis. A aula começava às 7h30.",
+  "enunciado": "O que se pode concluir sobre Rita?",
+  "alternativas": [
+   "Ela estava atrasada para a aula.",
+   "Ela não gostava de tomar café.",
+   "Ela acordou bem cedo naquele dia.",
+   "Ela ia faltar à aula naquele dia."
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "A sopa estava tão insossa que o vovô pediu o saleiro.",
+  "enunciado": "Nesse texto, \"insossa\" quer dizer:",
+  "alternativas": [
+   "muito quente.",
+   "sem sal.",
+   "muito salgada.",
+   "sem caldo."
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "Os torcedores ficaram eufóricos com o gol: pulavam, gritavam e se abraçavam.",
+  "enunciado": "Nesse texto, \"eufóricos\" quer dizer:",
+  "alternativas": [
+   "muito tristes e calados.",
+   "muito alegres e agitados.",
+   "muito cansados e com sono.",
+   "muito bravos e com raiva."
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Bia ficou com a pulga atrás da orelha quando viu a porta de casa aberta, já que tinha certeza de que a tinha trancado.",
+  "enunciado": "Nesse texto, \"ficar com a pulga atrás da orelha\" quer dizer:",
+  "alternativas": [
+   "ficar desconfiada.",
+   "sentir coceira na orelha.",
+   "ter medo de pulgas.",
+   "ficar muito feliz."
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "O menino perdeu o boné no parque. Ele procurou em todo lugar.",
+  "enunciado": "No texto, \"Ele\" se refere a:",
+  "alternativas": [
+   "o lugar.",
+   "o boné.",
+   "o parque.",
+   "o menino."
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "Vovó fez cocada para a festa. O doce acabou em um minuto.",
+  "enunciado": "No texto, \"O doce\" se refere a:",
+  "alternativas": [
+   "a vovó.",
+   "a cocada.",
+   "a festa.",
+   "o minuto."
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Rui e Caio jogavam bola quando o cachorro de Caio fugiu. O dono correu atrás dele, e o amigo ficou guardando a bola.",
+  "enunciado": "No texto, quem são \"o dono\" e \"o amigo\"?",
+  "alternativas": [
+   "Rui e Caio",
+   "Caio e Rui",
+   "O cachorro e Rui",
+   "Caio e o cachorro"
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "Texto 1: \"O peixe-boi come capim-agulha no fundo do mar.\"\nTexto 2: \"O peixe-boi pode viver mais de 50 anos.\"",
+  "enunciado": "Qual informação aparece no texto 2?",
+  "alternativas": [
+   "Quanto ele pesa",
+   "O que ele come",
+   "Onde ele dorme",
+   "Quanto tempo ele vive"
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Cartaz da Defesa Civil\n\nEm dias de chuva forte:\n• não atravesse ruas alagadas;\n• fique longe de encostas e barrancos;\n• em emergência, ligue 199.",
+  "enunciado": "A família de Rafa mora perto de um barranco e começou a chover forte. O que o cartaz recomenda?",
+  "alternativas": [
+   "Atravessar a rua alagada",
+   "Ficar longe do barranco",
+   "Subir no barranco",
+   "Esperar perto do barranco"
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Texto 1 (site da prefeitura, de 2025): \"A vacinação contra a gripe vai até 30 de maio.\"\nTexto 2 (cartaz do posto, de 2026): \"Vacinação contra a gripe: de 1º de abril a 15 de junho.\"",
+  "enunciado": "Hoje é 5 de junho de 2026. Qual texto informa melhor se ainda dá para se vacinar?",
+  "alternativas": [
+   "O texto 1, que é da prefeitura",
+   "O texto 2, que é deste ano",
+   "Os dois, pois dizem o mesmo",
+   "Nenhum dos dois textos"
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Lucas não regou a planta durante as férias. Quando voltou, ela estava seca.",
+  "enunciado": "Por que a planta secou?",
+  "alternativas": [
+   "Porque era de plástico",
+   "Porque choveu demais",
+   "Porque ficou na sombra",
+   "Porque Lucas não a regou"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Primeiro, o vento forte derrubou o ninho. Depois, a menina achou os filhotes no chão. Por fim, o pai dela ajudou a pôr o ninho de volta na árvore.",
+  "enunciado": "O que aconteceu logo depois de o ninho cair?",
+  "alternativas": [
+   "O vento derrubou o ninho.",
+   "O pai pôs o ninho na árvore.",
+   "A menina achou os filhotes.",
+   "Os filhotes saíram voando."
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Como a ponte caiu, o ônibus não passou. Sem ônibus, a professora chegou tarde, e a prova foi adiada.",
+  "enunciado": "Qual é a relação entre a ponte e a prova?",
+  "alternativas": [
+   "Um ônibus novo fez a prova ser adiada.",
+   "A prova adiada fez a ponte cair.",
+   "A ponte e a prova não têm relação.",
+   "A queda da ponte levou ao adiamento."
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "O tesouro do quintal\n\nNina e Theo acharam um mapa velho no sótão. O mapa mostrava um X debaixo do pé de jaca. Eles cavaram e acharam uma caixa com fotos antigas do avô.",
+  "enunciado": "Quem são os personagens principais da história?",
+  "alternativas": [
+   "O pé de jaca",
+   "O avô",
+   "Nina e Theo",
+   "O mapa velho"
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "A chuva no dia da festa\n\nA turma preparou a festa junina no pátio. No dia, começou a chover forte. A diretora liberou o ginásio, e a festa aconteceu lá, com quadrilha e tudo.",
+  "enunciado": "Como o problema da história foi resolvido?",
+  "alternativas": [
+   "A turma dançou na chuva.",
+   "A festa foi cancelada.",
+   "A chuva parou na hora.",
+   "A festa foi para o ginásio."
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "O caderno trocado\n\nAna e Bia têm cadernos iguais. Na saída, Ana levou o de Bia por engano. Em casa, Bia não conseguiu fazer o dever. No dia seguinte, as duas riram, destrocaram os cadernos, e cada uma colou uma figurinha diferente na capa.",
+  "enunciado": "Qual é o conflito, e o que as meninas fazem para ele não se repetir?",
+  "alternativas": [
+   "A briga; param de falar.",
+   "O dever; estudam juntas.",
+   "A troca; marcam as capas.",
+   "A perda; compram outro."
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "— Onde está o meu boné? — perguntou Caio.",
+  "enunciado": "Qual palavra mostra que Caio fez uma pergunta?",
+  "alternativas": [
+   "meu",
+   "está",
+   "boné",
+   "perguntou"
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Caio perguntou à mãe onde estava o boné dele.",
+  "enunciado": "Como fica esse trecho com a fala de Caio, usando travessão?",
+  "alternativas": [
+   "— Mãe, onde está meu boné? — perguntou Caio.",
+   "— Caio perguntou à mãe onde estava o boné.",
+   "Mãe, onde está meu boné, perguntou Caio.",
+   "— Onde está o boné dele? — disse a mãe."
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "— Eu não quebrei o vaso! — ___ Tom, vermelho, olhando para o chão.",
+  "enunciado": "Qual verbo de dizer combina melhor com a cena?",
+  "alternativas": [
+   "perguntou",
+   "cantou",
+   "gaguejou",
+   "mandou"
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "Poema\n\nMinha gata Lili\ndorme o dia inteiro,\ne à noite, ali,\nmia no terreiro.",
+  "enunciado": "Qual palavra rima com \"Lili\"?",
+  "alternativas": [
+   "noite",
+   "dia",
+   "ali",
+   "inteiro"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Poema\n\nO menino corre como o vento,\nsobe a ladeira num momento.",
+  "enunciado": "Ao dizer que o menino \"corre como o vento\", o poema quer mostrar que ele:",
+  "alternativas": [
+   "sente muito frio.",
+   "faz muito barulho.",
+   "corre muito rápido.",
+   "é invisível."
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Poema\n\nPlim, plim, plim,\ncai a chuva no jardim;\nplim, plim, plom,\ncada gota faz um som.",
+  "enunciado": "Para que servem \"plim\" e \"plom\" no poema?",
+  "alternativas": [
+   "Mostram que a chuva parou de cair.",
+   "Imitam o som das gotas e dão ritmo.",
+   "São os nomes das flores do jardim.",
+   "Mostram que o jardim está bem seco."
+  ]
+ },
+ {
+  "chave": "q331",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Zé olha para o céu cheio de nuvens escuras.\nQuadrinho 2: Zé abre o guarda-chuva.\nQuadrinho 3: as nuvens vão embora, e Zé fica no sol forte, ainda com o guarda-chuva aberto.",
+  "enunciado": "O que Zé esperava que acontecesse?",
+  "alternativas": [
+   "Que anoitecesse",
+   "Que fizesse sol",
+   "Que ventasse forte",
+   "Que fosse chover"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nO avô está deitado na rede, de olhos fechados. Saem dele as letras \"ZZZ\".",
+  "enunciado": "O que as letras \"ZZZ\" indicam?",
+  "alternativas": [
+   "Que a rede está rangendo",
+   "Que há uma abelha ali",
+   "Que o avô está cantando",
+   "Que o avô está dormindo"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: a mãe diz: \"Arrume o quarto antes de jogar!\"\nQuadrinho 2: Leo empurra tudo para debaixo da cama.\nQuadrinho 3: a mãe olha o quarto e sorri.\nQuadrinho 4: o gato sai de debaixo da cama coberto de meias.",
+  "enunciado": "Por que a tirinha é engraçada?",
+  "alternativas": [
+   "O gato revela a bagunça escondida.",
+   "A mãe arruma o quarto sozinha.",
+   "Leo joga sem arrumar o quarto.",
+   "O gato bagunça o quarto arrumado."
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "Ao Supermercado Bom Preço,\n\ncomprei um pacote de biscoito no dia 2 de maio, e ele estava vencido. Peço a troca do produto.\n\nAtenciosamente,\nJoana Lima",
+  "enunciado": "O que Joana pede na carta?",
+  "alternativas": [
+   "Um presente da loja",
+   "A troca do biscoito",
+   "Um desconto na compra",
+   "Que o mercado feche"
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "Senhor síndico,\n\no elevador do prédio está parado há duas semanas, e os moradores idosos não conseguem sair de casa. Pedimos o conserto com urgência.\n\nOs moradores do Edifício Mar Azul",
+  "enunciado": "Qual é o problema que motivou a carta?",
+  "alternativas": [
+   "A escada quebrada",
+   "Os moradores idosos",
+   "O síndico ausente",
+   "O elevador parado"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "A turma vai escrever uma carta de reclamação à empresa de ônibus sobre os atrasos.",
+  "enunciado": "Qual frase deixa a reclamação mais convincente?",
+  "alternativas": [
+   "Acho que o ônibus podia ser mais bonito.",
+   "O ônibus é muito ruim, e eu não gosto dele.",
+   "Todo mundo sabe que o ônibus é horrível.",
+   "O ônibus atrasou 40 minutos em 5 dias da semana."
+  ]
+ },
+ {
+  "chave": "q337",
+  "texto_base": "Alunos plantam 50 mudas de ipê\n\nNa manhã de sexta-feira, alunos do 4º ano da Escola Rosa Maria, em Penedo, plantaram 50 mudas de ipê na margem do rio São Francisco.",
+  "enunciado": "Quem plantou as mudas?",
+  "alternativas": [
+   "Os pescadores do rio",
+   "Os moradores de Penedo",
+   "A prefeitura da cidade",
+   "Alunos do 4º ano"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Biblioteca itinerante chega ao sertão\n\nDesde segunda-feira, um ônibus com 2 mil livros percorre as cidades do sertão de Alagoas, emprestando livros às crianças.",
+  "enunciado": "Que pergunta da notícia o trecho \"desde segunda-feira\" responde?",
+  "alternativas": [
+   "Quem?",
+   "Onde?",
+   "Quando?",
+   "O quê?"
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Uma notícia precisa dizer o quê aconteceu, quem participou, onde e quando.",
+  "enunciado": "Qual frase traz as quatro informações?",
+  "alternativas": [
+   "Um incêndio no mercado assustou muitas pessoas da cidade.",
+   "Bombeiros apagaram ontem um incêndio que foi muito perigoso.",
+   "No sábado, bombeiros apagaram um incêndio no mercado de Arapiraca.",
+   "No sábado, houve muita fumaça perto do centro de Arapiraca."
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "A turma leu frases sobre a sorveteria da praça.",
+  "enunciado": "Qual frase é uma opinião?",
+  "alternativas": [
+   "A sorveteria abre às 9 horas da manhã.",
+   "O sorvete de coco é o melhor da cidade.",
+   "Cada bola de sorvete custa R$ 5,00.",
+   "A sorveteria fica ao lado da igreja."
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Anúncio\n\nTênis Pulo Alto: o mais confortável do Brasil! Você vai voar com ele! Tamanhos do 28 ao 40.",
+  "enunciado": "Qual informação do anúncio é um fato que pode ser conferido?",
+  "alternativas": [
+   "É o mais confortável do Brasil.",
+   "Há tamanhos do 28 ao 40.",
+   "Você vai voar com esse tênis.",
+   "Nenhum tênis é tão bonito."
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "A praça do bairro foi reformada e ganhou 10 bancos novos. Para o morador Zeca, agora ela é a praça mais bonita da cidade. A prefeitura sugere que os moradores ajudem a manter a praça limpa.",
+  "enunciado": "Quais trechos são, nesta ordem, um fato, uma opinião e uma sugestão?",
+  "alternativas": [
+   "10 bancos novos; a mais bonita; ajudem na limpeza",
+   "a mais bonita; 10 bancos novos; ajudem na limpeza",
+   "ajudem na limpeza; a mais bonita; 10 bancos novos",
+   "10 bancos novos; ajudem na limpeza; a mais bonita"
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "JOÃO — (abrindo a janela) Que dia lindo para ir à praia!",
+  "enunciado": "O que João faz enquanto fala?",
+  "alternativas": [
+   "Fecha a porta",
+   "Abre a janela",
+   "Olha o relógio",
+   "Sai de casa"
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "MÃE — (baixinho, para não acordar o bebê) Feche a porta bem devagar.",
+  "enunciado": "Como a atriz deve dizer essa fala?",
+  "alternativas": [
+   "Baixinho",
+   "Gritando",
+   "Cantando",
+   "Chorando"
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Num conto está escrito: \"Pedro, assustado, perguntou ao pai se o trovão ia demorar.\" A turma vai transformar o trecho numa cena de teatro.",
+  "enunciado": "Como fica a fala na peça?",
+  "alternativas": [
+   "PAI — (assustado) Pedro, o trovão vai demorar?",
+   "PEDRO — Pedro, assustado, perguntou ao pai.",
+   "PEDRO — (assustado) Pai, o trovão vai demorar?",
+   "PEDRO perguntou ao pai se o trovão ia demorar."
+  ]
+ }
+]

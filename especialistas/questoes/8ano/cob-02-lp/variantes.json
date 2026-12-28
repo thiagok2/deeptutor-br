@@ -1,0 +1,572 @@
+[
+  {
+    "chave": "q331",
+    "id": "N8-LP-331",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio de uma loja de colchões, com o desenho de uma menina dormindo ao lado de sete anõezinhos: \"Durma como uma princesa de conto de fadas.\"",
+    "enunciado": "A que o anúncio faz alusão?",
+    "alternativas": [
+      "A uma regra de trânsito",
+      "A uma notícia de jornal",
+      "A uma receita de bolo",
+      "A um conto de fadas conhecido"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF89LP32 (nível 1). A princesa e os sete anões remetem a um conto de fadas (D). B, C e A não têm relação com a imagem."
+  },
+  {
+    "chave": "q332",
+    "id": "N8-LP-332",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Ditado popular: \"Quem espera sempre alcança.\"\nVersão numa charge sobre a fila do posto de saúde: \"Quem espera sempre... continua esperando.\"",
+    "enunciado": "Que efeito a mudança no ditado produz?",
+    "alternativas": [
+      "Um conselho para chegar mais cedo",
+      "Um elogio à paciência dos pacientes",
+      "Uma explicação sobre o significado do ditado",
+      "Uma crítica bem-humorada à demora no atendimento"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF89LP32 (nível 2). A paródia vira o ditado ao contrário para criticar a espera (D). B mantém o sentido original. C e A não correspondem à mudança."
+  },
+  {
+    "chave": "q333",
+    "id": "N8-LP-333",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Texto 1 (Carlos Drummond de Andrade): \"No meio do caminho tinha uma pedra / tinha uma pedra no meio do caminho.\"\nTexto 2 (post de um aluno): \"No meio do caminho tinha um buraco / tinha um buraco no meio do caminho / e a prefeitura não viu.\"",
+    "enunciado": "Como o texto 2 dialoga com o texto 1?",
+    "alternativas": [
+      "Imita a forma do poema para fazer uma crítica sobre a cidade.",
+      "Copia o poema sem mudar o sentido.",
+      "Explica o que o poema de Drummond quer dizer.",
+      "Contradiz o poema, dizendo que não havia pedra."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF89LP32 (nível 3). A repetição e o ritmo são mantidos, e o buraco e a prefeitura dão um novo sentido crítico (A). B ignora as mudanças. C confunde paródia com explicação. D lê ao pé da letra."
+  },
+  {
+    "chave": "q334",
+    "id": "N8-LP-334",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Estou morrendo de fome!\"",
+    "enunciado": "Que figura de linguagem aparece na frase?",
+    "alternativas": [
+      "Eufemismo",
+      "Hipérbole",
+      "Antítese",
+      "Metáfora"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF89LP37 (nível 1). \"Morrendo\" exagera a fome (B). A suavizaria. C oporia ideias. D faria comparação implícita."
+  },
+  {
+    "chave": "q335",
+    "id": "N8-LP-335",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Verso de uma canção: \"Meu coração é um balão que sobe quando você chega.\"",
+    "enunciado": "Que sentido a metáfora do balão cria?",
+    "alternativas": [
+      "Que a pessoa tem medo de altura",
+      "Que o coração da pessoa está doente",
+      "Que a pessoa vai viajar de balão",
+      "A alegria que a chegada da pessoa traz"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF89LP37 (nível 2). O balão subindo representa leveza e alegria (D). B, C e A leem a metáfora ao pé da letra ou mudam o sentido."
+  },
+  {
+    "chave": "q336",
+    "id": "N8-LP-336",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Manchete de um site de humor: \"Prefeitura conclui obra em tempo recorde: só 12 anos.\"",
+    "enunciado": "Que figura de linguagem sustenta o humor da manchete?",
+    "alternativas": [
+      "Hipérbole: exagera o número de obras",
+      "Eufemismo: suaviza uma notícia triste",
+      "Antítese: opõe a prefeitura à obra",
+      "Ironia: elogia a rapidez para criticar a demora"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF89LP37 (nível 3). \"Tempo recorde\" diz o contrário do que se pensa sobre 12 anos (D). B não suaviza nada. C não há oposição de ideias. A: não há exagero no número de obras."
+  },
+  {
+    "chave": "q337",
+    "id": "N8-LP-337",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Infográfico \"O caminho da água até a sua casa\": 1. captação no rio → 2. estação de tratamento → 3. reservatório → 4. canos da rua → 5. torneira.",
+    "enunciado": "Que informação o infográfico apresenta?",
+    "alternativas": [
+      "As doenças transmitidas pela água",
+      "A quantidade de água gasta por pessoa",
+      "O preço da conta de água",
+      "As etapas que a água percorre do rio até a casa"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP42 (nível 1). Os números e as setas mostram as etapas (D). B, C e A não aparecem no infográfico."
+  },
+  {
+    "chave": "q338",
+    "id": "N8-LP-338",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Reportagem de ciência: \"As abelhas são essenciais para a produção de alimentos. Cerca de 75% das culturas agrícolas dependem, em alguma medida, da polinização. Sem elas, frutas como a maçã e o caju ficariam raras.\"",
+    "enunciado": "Qual é o papel da frase sobre a maçã e o caju?",
+    "alternativas": [
+      "Contradizer o dado de 75%",
+      "Apresentar a ideia principal do texto",
+      "Dar exemplos da ideia principal",
+      "Contar a história das abelhas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP42 (nível 2). A frase exemplifica o que a falta de polinização causaria (C). B é a primeira frase. A e D não correspondem ao trecho."
+  },
+  {
+    "chave": "q339",
+    "id": "N8-LP-339",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Dois textos sobre o mesmo assunto:\nI. \"Um estudo com 2 mil adolescentes, publicado por uma universidade, indica que dormir menos de 7 horas reduz a atenção nas aulas.\"\nII. \"Meu primo dorme pouco e é o melhor aluno da sala, então dormir pouco não atrapalha.\"",
+    "enunciado": "Qual texto tem as características de divulgação científica, e por quê?",
+    "alternativas": [
+      "O II, porque fala de forma mais simples.",
+      "O II, porque traz um exemplo real.",
+      "O I, porque apresenta estudo e fonte verificáveis.",
+      "Os dois, porque falam de sono."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP42 (nível 3). A divulgação científica se apoia em pesquisa e fonte (C). B confunde caso isolado com evidência. A confunde linguagem simples com divulgação científica. D ignora a diferença."
+  },
+  {
+    "chave": "q340",
+    "id": "N8-LP-340",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Frase incompleta de um aviso: \"___ muitos alunos na fila da merenda hoje.\"",
+    "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+    "alternativas": [
+      "Haviam",
+      "Havia",
+      "Houveram",
+      "Tinham havido"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP04 (nível 1). \"Haver\" no sentido de existir fica no singular (B). A, C e D põem o verbo no plural."
+  },
+  {
+    "chave": "q341",
+    "id": "N8-LP-341",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um aluno escreveu: \"Prefiro mais futebol do que vôlei.\"",
+    "enunciado": "Como fica a frase de acordo com a regência da norma-padrão?",
+    "alternativas": [
+      "\"Prefiro mais futebol que vôlei.\"",
+      "\"Prefiro futebol a vôlei.\"",
+      "\"Prefiro futebol do que vôlei.\"",
+      "A frase já está de acordo com a norma-padrão."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP04 (nível 2). \"Preferir\" pede \"a\" e dispensa \"mais\" (B). A e C mantêm parte do problema. D não percebe o desvio."
+  },
+  {
+    "chave": "q342",
+    "id": "N8-LP-342",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas frases:\n1. \"Vamos comer, crianças!\"\n2. \"Vamos comer crianças!\"",
+    "enunciado": "Que efeito a vírgula produz na frase 1?",
+    "alternativas": [
+      "Marca que as crianças são chamadas a comer.",
+      "Não muda nada; a vírgula é opcional.",
+      "Indica uma pausa para respirar, sem mudar o sentido.",
+      "Mostra que a frase é uma pergunta."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08LP04 (nível 3). A vírgula separa o vocativo; sem ela, \"crianças\" vira o complemento de \"comer\" (A). B e C ignoram a mudança de sentido. D: não há interrogação."
+  },
+  {
+    "chave": "q343",
+    "id": "N8-LP-343",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"O muro da escola foi pintado pelos alunos.\"",
+    "enunciado": "Em que voz está a frase?",
+    "alternativas": [
+      "Voz ativa",
+      "Voz passiva",
+      "Voz reflexiva",
+      "Não tem voz verbal"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP08 (nível 1). \"Foi pintado pelos alunos\": o sujeito sofre a ação (B). A teria \"os alunos pintaram\". C teria \"se\" com ação sobre si. D não faz sentido."
+  },
+  {
+    "chave": "q344",
+    "id": "N8-LP-344",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase na voz ativa: \"Os bombeiros resgataram o gato do telhado.\"",
+    "enunciado": "Qual é a versão na voz passiva, com o mesmo sentido?",
+    "alternativas": [
+      "\"O gato foi resgatado do telhado pelos bombeiros.\"",
+      "\"O gato resgatou os bombeiros do telhado.\"",
+      "\"Os bombeiros foram resgatados pelo gato.\"",
+      "\"O telhado resgatou o gato e os bombeiros.\""
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08LP08 (nível 2). O objeto vira sujeito e o agente vem com \"pelos\" (A). B, C e D trocam quem faz a ação."
+  },
+  {
+    "chave": "q345",
+    "id": "N8-LP-345",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Comunicado de uma empresa de ônibus: \"Foi decidido que a linha 12 deixará de circular aos domingos.\"",
+    "enunciado": "Que efeito a voz passiva sem agente produz no comunicado?",
+    "alternativas": [
+      "Mostra que a decisão foi dos passageiros.",
+      "Destaca o nome do diretor que decidiu.",
+      "Esconde quem decidiu, sem apontar um responsável.",
+      "Deixa claro o motivo da decisão."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08LP08 (nível 3). Sem o agente, não se sabe quem decidiu (C). B, A e D atribuem ao texto informações que ele não traz."
+  },
+  {
+    "chave": "q346",
+    "id": "N8-LP-346",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Estudei bastante; por isso, fui bem na prova.\"",
+    "enunciado": "A expressão \"por isso\" indica:",
+    "alternativas": [
+      "Oposição",
+      "Conclusão",
+      "Tempo",
+      "Condição"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP13 (nível 1). Ir bem é consequência de estudar (B). A seria \"mas\". C seria \"quando\". D seria \"se\"."
+  },
+  {
+    "chave": "q347",
+    "id": "N8-LP-347",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"Mesmo que chova, a feira vai acontecer.\"",
+    "enunciado": "Qual frase mantém o mesmo sentido?",
+    "alternativas": [
+      "\"Porque chove, a feira vai acontecer.\"",
+      "\"Ainda que chova, a feira vai acontecer.\"",
+      "\"Se chover, a feira vai acontecer.\"",
+      "\"Quando chover, a feira vai acontecer.\""
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP13 (nível 2). \"Mesmo que\" e \"ainda que\" são concessivas (B). A indica causa. C, condição. D, tempo."
+  },
+  {
+    "chave": "q348",
+    "id": "N8-LP-348",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Trecho de um artigo: \"A escola nova tem quadra e laboratório. ______, ainda não tem professores suficientes.\"",
+    "enunciado": "Qual conector completa o trecho e por quê?",
+    "alternativas": [
+      "\"Entretanto\", porque a segunda frase contrasta com a primeira.",
+      "\"Por isso\", porque a segunda frase é consequência da primeira.",
+      "\"Além disso\", porque a segunda frase soma vantagens.",
+      "\"Ou seja\", porque a segunda frase explica a primeira."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08LP13 (nível 3). A estrutura boa contrasta com a falta de professores (A). B, C e D atribuem relações que o trecho não tem."
+  },
+  {
+    "chave": "q349",
+    "id": "N8-LP-349",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto: \"Maria comprou uma bicicleta nova. Ela vai usá-la para ir à escola.\"",
+    "enunciado": "A palavra \"la\", em \"usá-la\", retoma:",
+    "alternativas": [
+      "a escola",
+      "Maria",
+      "a bicicleta",
+      "uma pessoa que não aparece no texto"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF08LP14 (nível 1). Usar a bicicleta para ir à escola (C). B é retomada por \"Ela\". A vem depois. D não tem base."
+  },
+  {
+    "chave": "q350",
+    "id": "N8-LP-350",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto: \"O Velho Chico nasce em Minas Gerais e deságua entre Alagoas e Sergipe. O rio da integração nacional banha cinco estados.\"",
+    "enunciado": "As expressões \"O Velho Chico\" e \"O rio da integração nacional\" se referem a:",
+    "alternativas": [
+      "dois rios diferentes",
+      "o rio São Francisco",
+      "Minas Gerais e Alagoas",
+      "um morador antigo e um rio"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP14 (nível 2). As duas são formas de nomear o rio São Francisco (B). A não percebe a retomada. C confunde com os estados. D lê \"Velho\" ao pé da letra."
+  },
+  {
+    "chave": "q351",
+    "id": "N8-LP-351",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Texto de um aluno: \"A diretora conversou com a professora. Ela disse que a reunião foi adiada.\"",
+    "enunciado": "Qual reescrita resolve a ambiguidade de \"Ela\"?",
+    "alternativas": [
+      "\"A diretora conversou com a professora. Ela disse que a reunião foi adiada para ela.\"",
+      "\"A diretora conversou com a professora e disse a ela que a reunião foi adiada.\"",
+      "\"Ela conversou com ela. Ela disse que a reunião foi adiada.\"",
+      "\"A diretora conversou com a professora. Disseram que a reunião foi adiada.\""
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP14 (nível 3). A deixa claro que quem disse foi a diretora (B). A mantém a dúvida. C a aumenta. D muda quem falou."
+  },
+  {
+    "chave": "q352",
+    "id": "N8-LP-352",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"A música que tocou na festa é de um cantor de Penedo.\"",
+    "enunciado": "A palavra \"que\" retoma:",
+    "alternativas": [
+      "a música",
+      "a festa",
+      "o cantor",
+      "Penedo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08LP15 (nível 1). Foi a música que tocou (A). B, C e D são outras palavras da frase."
+  },
+  {
+    "chave": "q353",
+    "id": "N8-LP-353",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"O professor cujo livro ganhou o prêmio dá aula na nossa escola.\"",
+    "enunciado": "O que a palavra \"cujo\" indica?",
+    "alternativas": [
+      "Que o professor ganhou um livro de presente",
+      "Que o livro pertence ao professor",
+      "Que o livro dá aula na escola",
+      "Que o prêmio pertence à escola"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP15 (nível 2). \"Cujo\" indica posse: o livro do professor (B). A inverte a relação. C e D erram o antecedente."
+  },
+  {
+    "chave": "q354",
+    "id": "N8-LP-354",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase de uma notícia: \"A diretora recebeu os pais dos alunos que fizeram a reclamação.\"",
+    "enunciado": "Por que a frase é ambígua?",
+    "alternativas": [
+      "Porque \"que\" pode retomar \"os pais\" ou \"os alunos\".",
+      "Porque não se sabe quem é a diretora.",
+      "Porque \"recebeu\" pode significar ganhar um presente.",
+      "Porque falta dizer qual foi a reclamação."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08LP15 (nível 3). Não fica claro se reclamaram os pais ou os alunos (A). B, C e D não são a causa da ambiguidade."
+  },
+  {
+    "chave": "q355",
+    "id": "N8-LP-355",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase de um aviso: \"É obrigatório o uso de crachá na escola.\"",
+    "enunciado": "A expressão \"É obrigatório\" indica:",
+    "alternativas": [
+      "Opinião sobre o crachá",
+      "Dúvida",
+      "Possibilidade",
+      "Obrigação"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08LP16 (nível 1). Indica algo que precisa ser feito (D). B e C indicam incerteza. A não aparece."
+  },
+  {
+    "chave": "q356",
+    "id": "N8-LP-356",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de reportagem: \"A nova ponte tem 300 metros. É, sem dúvida, a obra mais bonita da cidade.\"",
+    "enunciado": "Qual parte do trecho é opinião?",
+    "alternativas": [
+      "As duas partes são opiniões.",
+      "\"A nova ponte tem 300 metros.\"",
+      "As duas partes são fatos.",
+      "\"É, sem dúvida, a obra mais bonita da cidade.\""
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF08LP16 (nível 2). \"Mais bonita\" é avaliação, mesmo com \"sem dúvida\" (D). B pode ser medido. C e A não distinguem fato de opinião."
+  },
+  {
+    "chave": "q357",
+    "id": "N8-LP-357",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas frases de um texto sobre um novo remédio:\n1. \"O remédio pode reduzir a febre em algumas pessoas.\"\n2. \"O remédio certamente acaba com qualquer febre.\"",
+    "enunciado": "Por que a frase 1 é mais adequada num texto informativo?",
+    "alternativas": [
+      "Porque é mais curta que a frase 2.",
+      "Porque usa \"pode\" e \"algumas\", sem afirmar mais do que se sabe.",
+      "Porque a frase 2 está errada gramaticalmente.",
+      "Porque \"certamente\" é uma palavra difícil."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF08LP16 (nível 3). A modalização evita prometer resultado garantido (B). A, C e D não explicam a diferença de cuidado."
+  },
+  {
+    "chave": "q358",
+    "id": "N8-LP-358",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase dita por um avô: \"Quando eu era moço, ia ao cinema de terno e chapéu.\" Frase de um neto: \"Fui no cinema de bermuda, de boa.\"",
+    "enunciado": "O que as falas mostram?",
+    "alternativas": [
+      "Que o neto fala errado",
+      "Que o avô fala errado",
+      "Que a língua varia com a época e a idade",
+      "Que as duas falas são iguais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP55 (nível 1). Há variação entre gerações (C). B e A são preconceito linguístico. D ignora as diferenças."
+  },
+  {
+    "chave": "q359",
+    "id": "N8-LP-359",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa entrevista de emprego, um jovem disse: \"E aí, véi, beleza? Tô na pegada pra essa vaga.\"",
+    "enunciado": "Por que essa fala pode não ser a mais adequada à situação?",
+    "alternativas": [
+      "Porque entrevistas só aceitam respostas escritas.",
+      "Porque gíria é sempre errada.",
+      "Porque o jovem não sabe falar português.",
+      "Porque a situação pede uma linguagem mais formal."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF69LP55 (nível 2). A adequação depende da situação (D). B e C são preconceito linguístico. A não tem base."
+  },
+  {
+    "chave": "q360",
+    "id": "N8-LP-360",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Um apresentador de TV corrigiu, rindo, o sotaque de um entrevistado do Sertão: \"Não é 'oxe', é 'nossa'!\"",
+    "enunciado": "Qual avaliação é mais adequada?",
+    "alternativas": [
+      "O apresentador ensinou a norma-padrão de forma correta.",
+      "O apresentador estava certo, porque \"oxe\" não existe.",
+      "Foi preconceito linguístico: \"oxe\" é uma forma legítima da fala regional.",
+      "Foi adequado, porque na TV só se pode falar \"nossa\"."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF69LP55 (nível 3). As variedades regionais são legítimas (C). B, A e D reforçam o preconceito."
+  }
+]

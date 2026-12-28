@@ -1,0 +1,218 @@
+{
+  "q301": {
+    "resposta": "A",
+    "justificativa": "O texto diz que a escola é do centro histórico de Marechal Deodoro.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q302": {
+    "resposta": "D",
+    "justificativa": "'Como' pede o modo/circunstância: divididos em grupos, com luvas e sacos.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q303": {
+    "resposta": "D",
+    "justificativa": "A pintura da escola é detalhe irrelevante ao fato central (medalha).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q304": {
+    "resposta": "B",
+    "justificativa": "Palavras diferentes para o mesmo fato revelam ponto de vista.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q305": {
+    "resposta": "B",
+    "justificativa": "Ambas verdadeiras; diferem pelo recorte (mês x ano).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q306": {
+    "resposta": "B",
+    "justificativa": "Nenhum relato é neutro; recorte e comparação de fontes.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q307": {
+    "resposta": "A",
+    "justificativa": "Perguntas e respostas entre jornal e entrevistado: entrevista.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q308": {
+    "resposta": "B",
+    "justificativa": "A charge dialoga com a notícia sobre o aumento da conta.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q309": {
+    "resposta": "A",
+    "justificativa": "Editorial expressa a opinião do jornal.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q310": {
+    "resposta": "B",
+    "justificativa": "Humor na quebra de expectativa do último quadro.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q311": {
+    "resposta": "B",
+    "justificativa": "Promessa de 2015 não cumprida: crítica à demora.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q312": {
+    "resposta": "A",
+    "justificativa": "Contraste entre o slogan e o lixão.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q313": {
+    "resposta": "D",
+    "justificativa": "Imperativo + 'já' convoca à ação imediata.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q314": {
+    "resposta": "B",
+    "justificativa": "Argumento de autoridade (dentistas, jaleco).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q315": {
+    "resposta": "B",
+    "justificativa": "Campanha muda atitude, não vende produto.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q316": {
+    "resposta": "D",
+    "justificativa": "Só '12 salas' é verificável.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q317": {
+    "resposta": "B",
+    "justificativa": "'Emocionante' é juízo de valor.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q319": {
+    "resposta": "D",
+    "justificativa": "Texto cita Pão de Açúcar, beira do rio São Francisco.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q320": {
+    "resposta": "C",
+    "justificativa": "Narrador 3ª pessoa onisciente: sabe o que o pescador não sabe.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q321": {
+    "resposta": "D",
+    "justificativa": "Mudaria o foco narrativo/ponto de vista.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q322": {
+    "resposta": "C",
+    "justificativa": "Moral: preparar-se para o futuro.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q323": {
+    "resposta": "D",
+    "justificativa": "Avó guarda sementes e beneficia todos: pensar no futuro coletivo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q324": {
+    "resposta": "C",
+    "justificativa": "Versão moderna valoriza arte e partilha.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q325": {
+    "resposta": "D",
+    "justificativa": "Encadeamento: palavra final inicia o verso seguinte.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q326": {
+    "resposta": "A",
+    "justificativa": "Rimas dão ritmo e memorização.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q327": {
+    "resposta": "C",
+    "justificativa": "Repetição sugere chuva contínua.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q328": {
+    "resposta": "C",
+    "justificativa": "'Forte como um touro': comparação explícita.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q329": {
+    "resposta": "C",
+    "justificativa": "Hipérbole: exagero da demora.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q330": {
+    "resposta": "B",
+    "justificativa": "'é uma nuvem' sem 'como': metáfora; a alternativa A está errada por exigir 'como'.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q331": {
+    "resposta": "D",
+    "justificativa": "Pergunta ao leitor cria interlocução e atenção.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q332": {
+    "resposta": "D",
+    "justificativa": "Subtítulos organizam por assunto.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q333": {
+    "resposta": "A",
+    "justificativa": "Metáfora/analogia didática com algo conhecido.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q334": {
+    "resposta": "B",
+    "justificativa": "Variação regional.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q335": {
+    "resposta": "D",
+    "justificativa": "Adequação à situação de formalidade.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q336": {
+    "resposta": "D",
+    "justificativa": "Respeito às variedades linguísticas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q318": {
+    "resposta": "B",
+    "justificativa": "Só B traz fato verificável (350 participantes, com fonte); A, C e D mantêm opinião (incrível, demais, mais animada).",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

@@ -1,0 +1,284 @@
+{
+ "q364": {
+  "resposta": "A",
+  "justificativa": "15 min = 1/4 da volta = 90° em torno do centro.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q365": {
+  "resposta": "B",
+  "justificativa": "Rotação de 180° troca (x,y) por (−x,−y): (−2,−1).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q366": {
+  "resposta": "C",
+  "justificativa": "Duas translações somam-se numa só, na diagonal (3 dir, 3 baixo).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q367": {
+  "resposta": "D",
+  "justificativa": "3 × 2,5 = 7,5 m².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q368": {
+  "resposta": "C",
+  "justificativa": "π·r² = 3,14·100 = 314 cm².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q369": {
+  "resposta": "C",
+  "justificativa": "400 − 3,14·25 = 400 − 78,5 = 321,5 cm².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q370": {
+  "resposta": "A",
+  "justificativa": "1 L = 1 dm³; 1,5 L = 1,5 dm³.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q371": {
+  "resposta": "B",
+  "justificativa": "1 000 cm³ = 1 litro.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q372": {
+  "resposta": "A",
+  "justificativa": "2 L = 2 000 cm³; 2 000 ÷ 250 = 8.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q373": {
+  "resposta": "A",
+  "justificativa": "1 m³ = 1 000 L; 1 000 ÷ 125 = 8 dias.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q374": {
+  "resposta": "D",
+  "justificativa": "10·10·10 = 1 000 cm³ = 1 litro.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q375": {
+  "resposta": "B",
+  "justificativa": "20·10·5 = 1 000 cm³.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q376": {
+  "resposta": "B",
+  "justificativa": "1·0,5·0,4 = 0,2 m³.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q377": {
+  "resposta": "B",
+  "justificativa": "4·3·0,5 = 6 m³ = 6 000 L.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q378": {
+  "resposta": "D",
+  "justificativa": "30·20·10 = 6 000 cubinhos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q379": {
+  "resposta": "C",
+  "justificativa": "4,2 m³ ÷ (2·3 = 6 m²) = 0,7 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q380": {
+  "resposta": "C",
+  "justificativa": "1ª: 2·2·1 = 4 m³; 2ª: 1·1·3 = 3 m³.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q381": {
+  "resposta": "A",
+  "justificativa": "3 de 8 = 3/8.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q382": {
+  "resposta": "D",
+  "justificativa": "Meninas 0,6·30 = 18; meninos 30 − 18 = 12.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q383": {
+  "resposta": "C",
+  "justificativa": "1/2 · 3/6 = 1/4.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q384": {
+  "resposta": "D",
+  "justificativa": "Variação no tempo: gráfico de linhas.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q385": {
+  "resposta": "C",
+  "justificativa": "Comparar categorias: colunas.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q386": {
+  "resposta": "A",
+  "justificativa": "Respostas excludentes formam partes de um total.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q387": {
+  "resposta": "A",
+  "justificativa": "Com múltiplas respostas a soma passa de 100%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q389": {
+  "resposta": "A",
+  "justificativa": "9 + 15 + 6 = 30.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q390": {
+  "resposta": "D",
+  "justificativa": "15 entra em [15, 20).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q391": {
+  "resposta": "D",
+  "justificativa": "15, 18, 19, 16 estão em [15,20): 4.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q392": {
+  "resposta": "C",
+  "justificativa": "(10+6)/20 = 80%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q393": {
+  "resposta": "D",
+  "justificativa": "Perdem-se os valores exatos de cada aluno.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q395": {
+  "resposta": "B",
+  "justificativa": "9 − 4 = 5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q396": {
+  "resposta": "A",
+  "justificativa": "Ordenado 8, 9, 10, 12, 15: mediana 10.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q397": {
+  "resposta": "B",
+  "justificativa": "Médias iguais (49/7=7), turma 1 varia menos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q398": {
+  "resposta": "C",
+  "justificativa": "Censo consulta toda a população.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q399": {
+  "resposta": "B",
+  "justificativa": "Testar até queimar destruiria todo o lote.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q400": {
+  "resposta": "B",
+  "justificativa": "São só 32 alunos e precisa de cada idade: censitária.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q401": {
+  "resposta": "A",
+  "justificativa": "A amostra são os 1 000 entrevistados.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q402": {
+  "resposta": "C",
+  "justificativa": "Sorteio dentro de cada turma (estrato).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q403": {
+  "resposta": "D",
+  "justificativa": "600 ÷ 20 = 30.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q404": {
+  "resposta": "D",
+  "justificativa": "Só ciclistas na praça: amostra enviesada.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q405": {
+  "resposta": "D",
+  "justificativa": "80% de 50 = 40 e 20% = 10.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q406": {
+  "resposta": "D",
+  "justificativa": "Primeiro definir pergunta e população.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q407": {
+  "resposta": "B",
+  "justificativa": "Minutos são número: quantitativa.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q408": {
+  "resposta": "C",
+  "justificativa": "9/60 = 15%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q409": {
+  "resposta": "A",
+  "justificativa": "Sorteio dá a mesma chance a todos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q388": {
+  "resposta": "D",
+  "justificativa": "Gráfico de setores mostra partes de um todo, não evolução no tempo; para evolução mês a mês o gráfico de linhas é o mais adequado.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q394": {
+  "resposta": "D",
+  "justificativa": "Os limites 30 e 60 aparecem em duas classes ao mesmo tempo, então não se sabe onde colocar quem tem 30 ou 60 anos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q410": {
+  "resposta": "A",
+  "justificativa": "20 alunos do 8º ano não permitem concluir sobre todos os alunos do Brasil: a generalização é excessiva.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

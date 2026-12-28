@@ -1,0 +1,366 @@
+[
+ {
+  "chave": "q116",
+  "texto_base": "A figura mostra uma pizza dividida em partes iguais. Juliana comeu a parte pintada de cinza.",
+  "enunciado": "Que fração da pizza Juliana comeu?",
+  "alternativas": [
+   "1/3",
+   "1/4",
+   "4/1",
+   "3/4"
+  ],
+  "figura": "figura-q116.png"
+ },
+ {
+  "chave": "q117",
+  "texto_base": "Para a festa da turma, Bia encheu os balões da figura. Alguns são cinza e os outros são brancos.",
+  "enunciado": "Que fração dos balões é cinza?",
+  "alternativas": [
+   "3/5",
+   "2/3",
+   "2/5",
+   "5/2"
+  ],
+  "figura": "figura-q117.png"
+ },
+ {
+  "chave": "q118",
+  "texto_base": "Na mesa do lanche há os copos da figura. Os copos pintados de cinza estão cheios de suco e o outro está vazio.",
+  "enunciado": "Que fração dos copos está cheia de suco?",
+  "alternativas": [
+   "3/4",
+   "1/4",
+   "3/1",
+   "4/3"
+  ],
+  "figura": "figura-q118.png"
+ },
+ {
+  "chave": "q119",
+  "texto_base": "Seu Raimundo dividiu a cerca do quintal em partes iguais e já pintou as partes cinza.",
+  "enunciado": "Que fração da cerca Seu Raimundo já pintou?",
+  "alternativas": [
+   "3/8",
+   "5/8",
+   "5/3",
+   "8/5"
+  ],
+  "figura": "figura-q119.png"
+ },
+ {
+  "chave": "q120",
+  "texto_base": "Num saquinho há 9 balas: 4 são de morango e as outras são de uva.",
+  "enunciado": "Que fração das balas do saquinho é de uva?",
+  "alternativas": [
+   "4/9",
+   "5/9",
+   "5/4",
+   "4/5"
+  ]
+ },
+ {
+  "chave": "q121",
+  "texto_base": "Três barras de cereal iguais vão ser divididas igualmente entre 4 crianças, sem sobrar nada.",
+  "enunciado": "Que fração de uma barra cada criança vai receber?",
+  "alternativas": [
+   "1/3",
+   "4/3",
+   "1/4",
+   "3/4"
+  ]
+ },
+ {
+  "chave": "q122",
+  "texto_base": "A turma vai pôr uma cerca em volta do canteiro retangular desenhado na malha. As medidas dos lados estão na figura.",
+  "enunciado": "Quantos metros de cerca serão usados?",
+  "alternativas": [
+   "20 m",
+   "10 m",
+   "21 m",
+   "17 m"
+  ],
+  "figura": "figura-q122.png"
+ },
+ {
+  "chave": "q123",
+  "texto_base": "A professora desenhou na malha a quadra de areia da escola, que é retangular. As medidas dos lados estão na figura.",
+  "enunciado": "Qual é o perímetro da quadra?",
+  "alternativas": [
+   "14 m",
+   "7 m",
+   "10 m",
+   "12 m"
+  ],
+  "figura": "figura-q123.png"
+ },
+ {
+  "chave": "q124",
+  "texto_base": "Na malha, o lado de cada quadradinho representa 2 metros. Seu Zé vai cercar o terreno retangular desenhado.",
+  "enunciado": "Quantos metros de cerca ele vai usar?",
+  "alternativas": [
+   "24 m",
+   "14 m",
+   "28 m",
+   "12 m"
+  ],
+  "figura": "figura-q124.png"
+ },
+ {
+  "chave": "q125",
+  "texto_base": "Na malha, o lado de cada quadradinho representa 1 metro. A escola tem dois canteiros: um retangular e um quadrado.",
+  "enunciado": "Quantos metros de cerca o canteiro quadrado precisa a mais que o retangular para ser todo contornado?",
+  "alternativas": [
+   "30 m",
+   "6 m",
+   "2 m",
+   "1 m"
+  ],
+  "figura": "figura-q125.png"
+ },
+ {
+  "chave": "q126",
+  "texto_base": "Na malha, o lado de cada quadradinho representa 1 metro. Ana vai colocar uma fita em toda a volta do tapete retangular desenhado.",
+  "enunciado": "Quantos metros de fita Ana vai usar?",
+  "alternativas": [
+   "14 m",
+   "12 m",
+   "8 m",
+   "16 m"
+  ],
+  "figura": "figura-q126.png"
+ },
+ {
+  "chave": "q127",
+  "texto_base": "Na malha, o lado de cada quadradinho representa 1 metro. A figura mostra o desenho de uma sala em forma de L.",
+  "enunciado": "Qual é o perímetro da sala?",
+  "alternativas": [
+   "18 m",
+   "14 m",
+   "15 m",
+   "9 m"
+  ],
+  "figura": "figura-q127.png"
+ },
+ {
+  "chave": "q128",
+  "texto_base": "Lia pintou alguns quadradinhos da malha formando uma escada.",
+  "enunciado": "Quantos quadradinhos Lia pintou?",
+  "alternativas": [
+   "10",
+   "8",
+   "9",
+   "3"
+  ],
+  "figura": "figura-q128.png"
+ },
+ {
+  "chave": "q129",
+  "texto_base": "Na malha, a figura pintada tem quadradinhos inteiros e metades de quadradinho.",
+  "enunciado": "Juntando as metades, quantos quadradinhos de área tem a figura pintada?",
+  "alternativas": [
+   "6",
+   "5",
+   "4",
+   "8"
+  ],
+  "figura": "figura-q129.png"
+ },
+ {
+  "chave": "q130",
+  "texto_base": "Na malha, Caio e Rui desenharam suas hortas. Cada quadradinho é um canteiro.",
+  "enunciado": "Quantos canteiros a horta de Caio tem a mais que a de Rui?",
+  "alternativas": [
+   "12",
+   "3",
+   "9",
+   "21"
+  ],
+  "figura": "figura-q130.png"
+ },
+ {
+  "chave": "q131",
+  "texto_base": "O terreno da nova quadra da escola foi desenhado na malha. Cada quadradinho representa 1 metro quadrado (1 m²).",
+  "enunciado": "Qual é a área do terreno?",
+  "alternativas": [
+   "26 m²",
+   "40 m²",
+   "13 m²",
+   "35 m²"
+  ],
+  "figura": "figura-q131.png"
+ },
+ {
+  "chave": "q132",
+  "texto_base": "A escola vai trocar o piso da biblioteca e precisa saber o tamanho da superfície do chão.",
+  "enunciado": "Qual unidade de medida é mais adequada para indicar a área do piso?",
+  "alternativas": [
+   "Litro (L)",
+   "Metro (m)",
+   "Quilograma (kg)",
+   "Metro quadrado (m²)"
+  ]
+ },
+ {
+  "chave": "q133",
+  "texto_base": "Na malha, cada quadradinho representa um pedaço de chão de 4 m². A figura mostra o pátio da escola.",
+  "enunciado": "Qual é a área do pátio?",
+  "alternativas": [
+   "12 m²",
+   "6 m²",
+   "24 m²",
+   "10 m²"
+  ],
+  "figura": "figura-q133.png"
+ },
+ {
+  "chave": "q134",
+  "texto_base": "Na malha, a professora desenhou um retângulo de 4 quadradinhos de comprimento por 3 de largura. Depois, ela vai dobrar a largura e manter o comprimento.",
+  "enunciado": "Quantos quadradinhos terá o novo retângulo?",
+  "alternativas": [
+   "24",
+   "12",
+   "15",
+   "48"
+  ],
+  "figura": "figura-q134.png"
+ },
+ {
+  "chave": "q135",
+  "texto_base": "O gráfico mostra quantos livros os meninos e as meninas do 5º ano leram em cada mês.",
+  "enunciado": "Em que mês as meninas leram mais livros?",
+  "alternativas": [
+   "Março",
+   "Abril",
+   "Junho",
+   "Maio"
+  ],
+  "figura": "figura-q135.png"
+ },
+ {
+  "chave": "q136",
+  "texto_base": "O gráfico mostra quantas pessoas visitaram a biblioteca do bairro em cada dia da semana.",
+  "enunciado": "Quantas pessoas visitaram a biblioteca na quarta-feira?",
+  "alternativas": [
+   "45",
+   "50",
+   "6",
+   "60"
+  ],
+  "figura": "figura-q136.png"
+ },
+ {
+  "chave": "q137",
+  "texto_base": "O gráfico mostra quantas garrafas cada turma juntou na campanha de reciclagem.",
+  "enunciado": "Quantas garrafas as turmas Azul e Verde juntaram, ao todo?",
+  "alternativas": [
+   "150",
+   "15",
+   "40",
+   "65"
+  ],
+  "figura": "figura-q137.png"
+ },
+ {
+  "chave": "q138",
+  "texto_base": "O gráfico mostra os votos da turma na fruta preferida para o suco da merenda.",
+  "enunciado": "Quantos votos a fruta mais votada teve a mais que a fruta menos votada?",
+  "alternativas": [
+   "18",
+   "12",
+   "6",
+   "4"
+  ],
+  "figura": "figura-q138.png"
+ },
+ {
+  "chave": "q139",
+  "texto_base": "Os 40 estudantes do 5º ano escolheram o esporte preferido. O gráfico de setores mostra o resultado.",
+  "enunciado": "Quantos estudantes escolheram vôlei?",
+  "alternativas": [
+   "10",
+   "20",
+   "5",
+   "4"
+  ],
+  "figura": "figura-q139.png"
+ },
+ {
+  "chave": "q140",
+  "texto_base": "O gráfico mostra os gols que os times Leão e Tubarão fizeram em cada um dos 4 jogos que disputaram um contra o outro.",
+  "enunciado": "Em quantos jogos o Leão fez mais gols que o Tubarão?",
+  "alternativas": [
+   "2",
+   "11",
+   "4",
+   "1"
+  ],
+  "figura": "figura-q140.png"
+ },
+ {
+  "chave": "q141",
+  "texto_base": "Numa cidade da serra, a temperatura foi anotada a cada 2 horas, numa manhã de inverno:\n\n4h: −2 °C\n6h: 0 °C\n8h: 3 °C\n10h: 5 °C\n12h: 1 °C",
+  "enunciado": "Qual gráfico de linhas representa essas temperaturas?",
+  "alternativas": [
+   "Gráfico IV",
+   "Gráfico I",
+   "Gráfico III",
+   "Gráfico II"
+  ],
+  "figura": "figura-q141.png"
+ },
+ {
+  "chave": "q142",
+  "texto_base": "A biblioteca municipal tinha 12 050 livros. Doou 3 875 livros para escolas do interior e depois recebeu 1 200 livros novos.",
+  "enunciado": "Quantos livros a biblioteca tem agora?",
+  "alternativas": [
+   "17 125",
+   "6 975",
+   "9 375",
+   "8 175"
+  ]
+ },
+ {
+  "chave": "q143",
+  "texto_base": "Os 36 estudantes do 5º ano vão ser divididos igualmente em 4 equipes para a gincana.",
+  "enunciado": "Quantos estudantes vai ter cada equipe?",
+  "alternativas": [
+   "32",
+   "9",
+   "40",
+   "144"
+  ]
+ },
+ {
+  "chave": "q144",
+  "texto_base": "Seu Zé dividiu a melancia em duas partes iguais e deu uma das partes para a vizinha.",
+  "enunciado": "Que fração da melancia a vizinha recebeu?",
+  "alternativas": [
+   "2/1",
+   "1/2",
+   "1/3",
+   "2/2"
+  ]
+ },
+ {
+  "chave": "q145",
+  "texto_base": "No jogo do celular, a barra de energia de Davi mostra o número 0,5.",
+  "enunciado": "Que fração da barra de energia está cheia?",
+  "alternativas": [
+   "1/50",
+   "1/5",
+   "5/1",
+   "1/2"
+  ]
+ },
+ {
+  "chave": "q146",
+  "texto_base": "A turma do 5º ano tem 25 estudantes. Na excursão ao museu, foram 100% dos estudantes da turma.",
+  "enunciado": "Quantos estudantes da turma não foram à excursão?",
+  "alternativas": [
+   "25",
+   "0",
+   "100",
+   "75"
+  ]
+ }
+]

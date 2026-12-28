@@ -1,0 +1,819 @@
+[
+  {
+    "chave": "q301",
+    "id": "N3-LP-301",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Bilhete\n\nPedro, fui à casa da vovó levar o bolo. A chave está debaixo do vaso.\nMamãe",
+    "enunciado": "Onde está a chave?",
+    "alternativas": [
+      "Debaixo do vaso",
+      "Na casa da vovó",
+      "Junto com o bolo",
+      "No bolso da mamãe"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF35LP01 (nível 1). O bilhete diz que a chave está debaixo do vaso (A). B é para onde a mãe foi. C e D não aparecem no bilhete."
+  },
+  {
+    "chave": "q302",
+    "id": "N3-LP-302",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A pipa de Nando\n\nNando fez uma pipa vermelha com papel de seda. No domingo, o vento estava forte, e a pipa subiu alto. De repente, a linha arrebentou e a pipa caiu no telhado da vizinha.",
+    "enunciado": "Por que a pipa caiu no telhado?",
+    "alternativas": [
+      "Porque Nando soltou a linha.",
+      "Porque o vento parou.",
+      "Porque o papel rasgou.",
+      "Porque a linha arrebentou."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF35LP01 (nível 2). O texto liga a queda à linha que arrebentou (D). B contradiz o vento forte. C e A não aparecem no texto."
+  },
+  {
+    "chave": "q303",
+    "id": "N3-LP-303",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Aviso\n\nAtenção, 3º ano! Amanhã não haverá aula de Educação Física na quadra, porque ela será pintada. A aula será no pátio, no mesmo horário. Tragam garrafinha de água.",
+    "enunciado": "O que vai mudar na aula de Educação Física amanhã?",
+    "alternativas": [
+      "O dia da aula",
+      "O horário da aula",
+      "O professor da aula",
+      "O lugar da aula"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF35LP01 (nível 3). A aula sai da quadra e vai para o pátio; o horário continua o mesmo (D). B contradiz o aviso. C e A não são citados."
+  },
+  {
+    "chave": "q304",
+    "id": "N3-LP-304",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O tamanduá tem a língua comprida e grudenta. Com ela, pega formigas e cupins dentro dos buracos. Ele come milhares de formigas por dia.",
+    "enunciado": "O texto fala principalmente sobre:",
+    "alternativas": [
+      "onde vivem os cupins.",
+      "como o tamanduá se alimenta.",
+      "o tamanho das formigas.",
+      "os buracos da floresta."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP03 (nível 1). Todas as frases falam de como o tamanduá come (B). A, C e D são detalhes ou nem aparecem."
+  },
+  {
+    "chave": "q305",
+    "id": "N3-LP-305",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na Lagoa Mundaú, muitas famílias vivem da pesca do sururu. Logo cedo, os pescadores entram na lagoa e tiram o sururu da lama. Depois, as mulheres limpam e vendem o marisco na feira.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "alternativas": [
+      "A feira da cidade",
+      "O sururu da Lagoa Mundaú",
+      "As mulheres da feira",
+      "A lama da lagoa"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP03 (nível 2). O texto todo trata da pesca e venda do sururu na lagoa (B). A, C e D pegam só um detalhe."
+  },
+  {
+    "chave": "q306",
+    "id": "N3-LP-306",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Leo achou que não ia gostar da escola nova. No primeiro dia, ficou sozinho no recreio. Mas, na aula de música, Bia emprestou a flauta e os dois tocaram juntos. No fim da semana, Leo já tinha três amigos.",
+    "enunciado": "Qual frase resume melhor o texto?",
+    "alternativas": [
+      "Leo aprendeu a tocar flauta na escola.",
+      "Leo temia a escola nova, mas fez amigos.",
+      "Leo ficou sozinho no recreio do 1º dia.",
+      "Bia emprestou a flauta para Leo tocar."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP03 (nível 3). O resumo junta o começo (medo) e o fim (amigos) (B). A, C e D contam só uma parte."
+  },
+  {
+    "chave": "q307",
+    "id": "N3-LP-307",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Ana pôs o casaco, as luvas e o gorro antes de sair de casa.",
+    "enunciado": "Como provavelmente estava o tempo?",
+    "alternativas": [
+      "Muito frio",
+      "Muito calor",
+      "Sol forte",
+      "Abafado"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF35LP04 (nível 1). Casaco, luvas e gorro são roupas de frio (A). B, C e D pediriam roupas leves."
+  },
+  {
+    "chave": "q308",
+    "id": "N3-LP-308",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Quando o cheiro de bolo chegou ao quarto, Caio largou o videogame e desceu a escada correndo.",
+    "enunciado": "Por que Caio desceu correndo?",
+    "alternativas": [
+      "O videogame quebrou.",
+      "Queria comer o bolo.",
+      "A mãe chamou para o banho.",
+      "Estava atrasado para a aula."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP04 (nível 2). A pista é o cheiro de bolo, que fez Caio largar o jogo (B). A, C e D não têm pista no texto."
+  },
+  {
+    "chave": "q309",
+    "id": "N3-LP-309",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rui chegou em casa com o joelho ralado, a bola debaixo do braço e um sorriso enorme.\n— Ganhamos! — gritou.",
+    "enunciado": "O que se pode concluir sobre Rui?",
+    "alternativas": [
+      "Ele se ralou no jogo, e o time venceu.",
+      "Ele perdeu a bola e ficou bem triste.",
+      "Ele caiu na escola e não jogou bola.",
+      "Ele jogou bola, e o time dele perdeu."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF35LP04 (nível 3). Joelho ralado, bola e \"Ganhamos!\" juntos mostram que ele jogou, se machucou e venceu (A). B contradiz o sorriso. C contradiz a bola e o grito. D contradiz \"Ganhamos!\"."
+  },
+  {
+    "chave": "q310",
+    "id": "N3-LP-310",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Rita voltou da rua encharcada: estava molhada do cabelo até o sapato.",
+    "enunciado": "Nesse texto, \"encharcada\" quer dizer:",
+    "alternativas": [
+      "muito suja.",
+      "muito molhada.",
+      "muito cansada.",
+      "muito brava."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP05 (nível 1). O próprio texto explica: molhada do cabelo ao sapato (B). A, C e D não combinam com a explicação."
+  },
+  {
+    "chave": "q311",
+    "id": "N3-LP-311",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O cachorro de Tiago é muito arteiro: rói chinelos, espalha o lixo e cava buracos no jardim.",
+    "enunciado": "Nesse texto, \"arteiro\" quer dizer:",
+    "alternativas": [
+      "que pinta quadros.",
+      "que faz muita bagunça.",
+      "que dorme muito.",
+      "que tem medo de tudo."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP05 (nível 2). As ações depois dos dois-pontos mostram um cachorro bagunceiro (B). A pensa na palavra \"arte\" fora do contexto. C e D não combinam com as ações."
+  },
+  {
+    "chave": "q312",
+    "id": "N3-LP-312",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na hora de apresentar o trabalho, Nina sentiu um frio na barriga, mas respirou fundo e falou bem alto.",
+    "enunciado": "Nesse texto, \"frio na barriga\" quer dizer que Nina:",
+    "alternativas": [
+      "ficou nervosa.",
+      "ficou com fome.",
+      "teve dor de barriga.",
+      "sentiu muito frio."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF35LP05 (nível 3). A expressão mostra nervosismo, confirmado pelo \"respirou fundo\" (A). B, C e D leem a expressão ao pé da letra."
+  },
+  {
+    "chave": "q313",
+    "id": "N3-LP-313",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Os meninos jogaram bola na rua e sujaram os chinelos. Depois, eles tomaram banho.",
+    "enunciado": "No texto, a palavra \"eles\" se refere a:",
+    "alternativas": [
+      "o banho.",
+      "os chinelos.",
+      "a rua.",
+      "os meninos."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF35LP06 (nível 1). Quem tomou banho foram os meninos (D). B também está no plural, mas chinelo não toma banho. C e A não podem tomar banho."
+  },
+  {
+    "chave": "q314",
+    "id": "N3-LP-314",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Vovó plantou um pé de acerola no quintal. A árvore cresceu e agora dá frutinhas vermelhas o ano todo.",
+    "enunciado": "No texto, \"A árvore\" se refere a:",
+    "alternativas": [
+      "o quintal.",
+      "o pé de acerola.",
+      "a vovó.",
+      "as frutinhas."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP06 (nível 2). \"A árvore\" retoma o pé de acerola plantado (B). A é o lugar. C é quem plantou. D é o que a árvore dá."
+  },
+  {
+    "chave": "q315",
+    "id": "N3-LP-315",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Caio pediu a bicicleta de Davi emprestada. Ele disse que sim, mas pediu que Caio a devolvesse antes do jantar.",
+    "enunciado": "Quem disse que sim, e o que \"a\" retoma em \"a devolvesse\"?",
+    "alternativas": [
+      "Caio; a bicicleta",
+      "Davi; a bicicleta",
+      "Davi; o jantar",
+      "Caio; o jantar"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP06 (nível 3). Quem empresta é o dono, Davi, e o que se devolve é a bicicleta (B). A troca quem responde. C e D ligam \"a\" ao jantar."
+  },
+  {
+    "chave": "q316",
+    "id": "N3-LP-316",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Texto 1: \"O caju é a fruta do cajueiro.\"\nTexto 2: \"A castanha do caju fica pendurada do lado de fora da fruta.\"",
+    "enunciado": "Qual informação aparece só no texto 2?",
+    "alternativas": [
+      "Quanto custa o caju",
+      "Qual árvore dá o caju",
+      "Qual é a cor do caju",
+      "Onde fica a castanha"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF35LP17 (nível 1). Só o texto 2 fala da castanha (D). B está no texto 1. C e A não aparecem."
+  },
+  {
+    "chave": "q317",
+    "id": "N3-LP-317",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Cartaz da biblioteca\n\nHorário: de segunda a sexta, das 8h às 11h.\nEmpréstimo: até 2 livros por semana.\nDevolução: em 7 dias.",
+    "enunciado": "Nina foi à biblioteca no sábado de manhã. Segundo o cartaz, o que aconteceu?",
+    "alternativas": [
+      "Pegou dois livros emprestados.",
+      "Achou a biblioteca fechada.",
+      "Devolveu os livros em 7 dias.",
+      "Achou a biblioteca aberta."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP17 (nível 2). O cartaz mostra que a biblioteca só abre de segunda a sexta (B). A e C ignoram o dia. D contradiz o horário."
+  },
+  {
+    "chave": "q318",
+    "id": "N3-LP-318",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto 1 (livro de Ciências): \"O beija-flor bate as asas muito rápido e consegue voar parado no ar.\"\nTexto 2 (diário de Rita): \"Hoje vi um beija-flor parado na frente da flor do hibisco. Ele ficou ali enquanto bebia o néctar.\"",
+    "enunciado": "Para um trabalho sobre o que o beija-flor come, qual texto ajuda mais?",
+    "alternativas": [
+      "O texto 1, que fala das asas.",
+      "O texto 2, que fala do néctar.",
+      "Nenhum dos dois ajuda.",
+      "Os dois, pois falam das asas."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF35LP17 (nível 3). Só o texto 2 diz o que o beija-flor come: o néctar (B). A fala do voo. C ignora o texto 2. D erra: o texto 2 não fala das asas."
+  },
+  {
+    "chave": "q319",
+    "id": "N3-LP-319",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O peixinho Lulu\n\nNo aquário da sala do 3º ano morava o peixinho Lulu. Um dia, a água ficou suja e Lulu parou de nadar. A turma trocou a água, e Lulu voltou a nadar feliz.",
+    "enunciado": "Onde a história acontece?",
+    "alternativas": [
+      "No mar de Maceió",
+      "No rio da cidade",
+      "Na casa da professora",
+      "No aquário da sala"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF35LP29 (nível 1). O texto diz que Lulu morava no aquário da sala do 3º ano (D). B, C e A não aparecem."
+  },
+  {
+    "chave": "q320",
+    "id": "N3-LP-320",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O balão de Teca\n\nNa festa de aniversário, o balão de Teca escapou e ficou preso no galho da mangueira. Teca começou a chorar. O irmão dela pegou a escada e trouxe o balão de volta.",
+    "enunciado": "Qual é o problema da história?",
+    "alternativas": [
+      "A escada estava quebrada.",
+      "Teca não ganhou presente.",
+      "O balão ficou preso na árvore.",
+      "A festa foi cancelada."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF35LP29 (nível 2). O conflito é o balão preso na mangueira (C). B, A e D não acontecem na história."
+  },
+  {
+    "chave": "q321",
+    "id": "N3-LP-321",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A bola no telhado\n\nNa rua do Mercado, em Penedo, a turma jogava futebol. Juca chutou forte, e a bola foi parar no telhado de Dona Zefa. Ninguém tinha coragem de pedir. Então Mila bateu na porta, explicou tudo, e Dona Zefa pegou a bola com uma vassoura.",
+    "enunciado": "Qual é o papel de Mila na história?",
+    "alternativas": [
+      "Ela não deixa a turma jogar.",
+      "Ela chuta a bola no telhado.",
+      "Ela é a dona da casa.",
+      "Ela ajuda a resolver o problema."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF35LP29 (nível 3). Mila tem coragem de pedir, e isso leva à resolução (D). B é o que Juca fez. C confunde com Dona Zefa. A não acontece."
+  },
+  {
+    "chave": "q322",
+    "id": "N3-LP-322",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Nico vê um bolo na mesa e lambe os beiços.\nQuadrinho 2: Nico estica a mão para o bolo.\nQuadrinho 3: a avó aparece na porta com o dedo erguido, e Nico esconde a mão atrás das costas.",
+    "enunciado": "O que Nico queria fazer?",
+    "alternativas": [
+      "Chamar a avó para o lanche",
+      "Arrumar a mesa da cozinha",
+      "Pegar um pedaço do bolo",
+      "Lavar as mãos antes de comer"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF15LP14 (nível 1). Lamber os beiços e esticar a mão mostram que ele queria o bolo (C). B, A e D não combinam com as imagens."
+  },
+  {
+    "chave": "q323",
+    "id": "N3-LP-323",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Lia fala dentro de um balão com contorno em zigue-zague, com letras grandes: \"SOCORRO, UMA BARATA!\"\nQuadrinho 2: o gato chega correndo.\nQuadrinho 3: a barata foge, e o gato fica olhando.",
+    "enunciado": "O balão em zigue-zague e as letras grandes mostram que Lia:",
+    "alternativas": [
+      "estava sonhando.",
+      "estava pensando.",
+      "estava cochichando.",
+      "estava gritando."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF15LP14 (nível 2). Balão em zigue-zague e letras grandes indicam grito (D). B e A usariam balão de nuvem. C usaria letras pequenas ou balão tracejado."
+  },
+  {
+    "chave": "q324",
+    "id": "N3-LP-324",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: o pai pergunta: \"Quem comeu todos os biscoitos?\"\nQuadrinho 2: Tom, com a boca cheia de farelos, responde: \"Não fui eu!\"\nQuadrinho 3: o cachorro olha para Tom com cara de espanto.",
+    "enunciado": "Por que a tirinha é engraçada?",
+    "alternativas": [
+      "O pai comeu e esqueceu.",
+      "O cachorro comeu e culpou o Tom.",
+      "Tom nega, mas os farelos o entregam.",
+      "Tom deu biscoito ao cachorro."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF15LP14 (nível 3). O humor vem da fala de Tom, desmentida pelos farelos na boca (C). B, A e D não têm apoio nos quadrinhos."
+  },
+  {
+    "chave": "q325",
+    "id": "N3-LP-325",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP11",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Regras da amarelinha\n\n1. Desenhe as casas no chão, de 1 a 10.\n2. Jogue a pedrinha na casa 1.\n3. Pule as casas num pé só, sem pisar na casa da pedrinha.\n4. Na volta, pegue a pedrinha.\n5. Quem pisar na linha passa a vez.",
+    "enunciado": "O que acontece com quem pisa na linha?",
+    "alternativas": [
+      "Pula num pé só",
+      "Ganha o jogo",
+      "Volta para a casa 1",
+      "Passa a vez"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03LP11 (nível 1). A regra 5 diz que quem pisa na linha passa a vez (D). B não está nas regras. C e A misturam outras regras."
+  },
+  {
+    "chave": "q326",
+    "id": "N3-LP-326",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Os passos do suco de limão ficaram fora de ordem:\n\n• Esprema os limões na jarra.\n• Lave os limões.\n• Junte água e açúcar e mexa.\n• Corte os limões ao meio.",
+    "enunciado": "Qual deve ser o primeiro passo?",
+    "alternativas": [
+      "Lave os limões.",
+      "Esprema os limões na jarra.",
+      "Junte água e açúcar e mexa.",
+      "Corte os limões ao meio."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03LP11 (nível 2). Primeiro se lava, depois se corta, espreme e mistura (A). B e D vêm depois de lavar. C é o último passo."
+  },
+  {
+    "chave": "q327",
+    "id": "N3-LP-327",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP11",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Como regar a horta\n\n• Encha o regador só até a metade.\n• Regue a terra perto da raiz, nunca as folhas.\n• Regue cedo ou no fim da tarde.\n\nBia encheu o regador até a boca e molhou as folhas ao meio-dia.",
+    "enunciado": "Quantas regras Bia deixou de seguir?",
+    "alternativas": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03LP11 (nível 3). Bia encheu demais, molhou as folhas e regou ao meio-dia: errou as 3 regras (C). B e A deixam de ver algum erro. D não compara."
+  },
+  {
+    "chave": "q328",
+    "id": "N3-LP-328",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP12",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Diário de Rafa\n\nSábado, 10 de junho.\nHoje fui à praia de Pajuçara com meu tio. Vi as jangadas e comi tapioca. Foi o melhor dia das férias!",
+    "enunciado": "Com quem Rafa foi à praia?",
+    "alternativas": [
+      "Com a turma",
+      "Com a mãe",
+      "Com o tio",
+      "Sozinho"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03LP12 (nível 1). Rafa escreve que foi com o tio (C). B, A e D não aparecem no diário."
+  },
+  {
+    "chave": "q329",
+    "id": "N3-LP-329",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP12",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Penedo, 2 de setembro.\n\nQuerido vovô,\nobrigada pela bicicleta! Já aprendi a andar sem rodinha, mas levei dois tombos. Quando você vier, vamos passear juntos na praça?\n\nBeijos da sua neta,\nClara",
+    "enunciado": "Para que Clara escreveu a carta?",
+    "alternativas": [
+      "Para pedir outra bicicleta",
+      "Para contar que se machucou",
+      "Para agradecer e convidar o avô",
+      "Para reclamar dos tombos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03LP12 (nível 2). Clara agradece o presente e convida o avô para passear (C). B é um detalhe. A não aparece. D confunde contar com reclamar."
+  },
+  {
+    "chave": "q330",
+    "id": "N3-LP-330",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Diário de Bia\n\nSegunda: meu cachorro Pipoca sumiu. Procurei a tarde toda e chorei.\nTerça: fizemos cartazes e colamos na rua. Quem sabe alguém viu?\nQuarta: uma vizinha ligou. Pipoca estava na casa dela! Dormi abraçada com ele.",
+    "enunciado": "Como os sentimentos de Bia mudam do primeiro ao último dia?",
+    "alternativas": [
+      "Alegria, tristeza e medo",
+      "Tristeza, esperança e alegria",
+      "Raiva, alegria e tristeza",
+      "Medo, raiva e saudade"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03LP12 (nível 3). Ela chora (tristeza), faz cartazes com \"quem sabe\" (esperança) e dorme abraçada ao cachorro (alegria) (B). A, C e D não seguem a ordem dos dias."
+  },
+  {
+    "chave": "q331",
+    "id": "N3-LP-331",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Biblioteca do bairro ganha livros novos\n\nNa segunda-feira, a biblioteca do bairro Tabuleiro recebeu 500 livros doados pelos moradores. Os livros podem ser emprestados a partir de hoje.",
+    "enunciado": "Quem doou os livros?",
+    "alternativas": [
+      "Os professores",
+      "A prefeitura",
+      "A escola",
+      "Os moradores"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03LP18 (nível 1). A notícia diz que os livros foram doados pelos moradores (D). B, C e A não aparecem."
+  },
+  {
+    "chave": "q332",
+    "id": "N3-LP-332",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Senhor prefeito,\n\na Rua das Palmeiras, onde fica a nossa escola, está cheia de buracos. Quando chove, os alunos chegam com os pés molhados. Pedimos que a rua seja consertada.\n\nAlunos do 3º ano",
+    "enunciado": "O que os alunos pedem na carta?",
+    "alternativas": [
+      "Sapatos novos",
+      "Mais livros na escola",
+      "Uma escola nova",
+      "O conserto da rua"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03LP18 (nível 2). A carta de reclamação pede que a rua seja consertada (D). B e C não aparecem. A pega o detalhe dos pés molhados."
+  },
+  {
+    "chave": "q333",
+    "id": "N3-LP-333",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto 1: \"Chuva forte alaga ruas do centro na terça-feira.\"\nTexto 2: \"Senhor editor, as ruas do centro alagam toda vez que chove. Até quando vamos esperar uma solução?\"",
+    "enunciado": "O que o texto 2 faz que o texto 1 não faz?",
+    "alternativas": [
+      "Dá uma opinião e cobra solução.",
+      "Informa o dia em que choveu.",
+      "Diz o nome das ruas alagadas.",
+      "Conta que a chuva foi forte."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03LP18 (nível 3). O texto 2 é carta de leitor: reclama e cobra solução; o texto 1 só informa (A). B e D estão no texto 1. C não está em nenhum."
+  },
+  {
+    "chave": "q334",
+    "id": "N3-LP-334",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\n(Desenho de um menino sorrindo numa bicicleta azul.)\nBICICLETAS VELOZ — a mais rápida do bairro!\nPague em 10 vezes.\nLoja do Seu Tonho, Rua Nova, 25.",
+    "enunciado": "Que parte do anúncio tenta convencer você de que a bicicleta é boa?",
+    "alternativas": [
+      "\"Rua Nova, 25\"",
+      "\"a mais rápida do bairro!\"",
+      "\"Loja do Seu Tonho\"",
+      "\"Bicicletas Veloz\""
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03LP19 (nível 1). O elogio \"a mais rápida do bairro!\" é o que tenta convencer (B). A e C só informam onde comprar. D é o nome do produto."
+  },
+  {
+    "chave": "q335",
+    "id": "N3-LP-335",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\n(Desenho de um menino sorrindo numa bicicleta azul.)\nBICICLETAS VELOZ — a mais rápida do bairro!\nPague em 10 vezes.",
+    "enunciado": "Por que o anúncio mostra um menino sorrindo?",
+    "alternativas": [
+      "Porque o menino ganhou um prêmio",
+      "Porque o menino é o dono da loja",
+      "Para ensinar a andar de bicicleta",
+      "Para mostrar que andar nela é bom"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03LP19 (nível 2). A imagem alegre faz o leitor ligar a bicicleta a diversão e querer comprar (D). B, C e A não têm apoio no anúncio."
+  },
+  {
+    "chave": "q336",
+    "id": "N3-LP-336",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Anúncio 1: \"Picolé Gelinho. Sabor manga.\"\nAnúncio 2: (Desenho de um picolé com gotinhas, letras grandes e coloridas.) \"GELINHO: o picolé mais refrescante do verão! Experimente!\"",
+    "enunciado": "Qual anúncio convence mais, e por quê?",
+    "alternativas": [
+      "O 1, por não ter desenho nenhum.",
+      "O 1, por ser curto e dizer o sabor.",
+      "O 2, por trazer o nome do picolé.",
+      "O 2, por usar cores, desenho e convite."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03LP19 (nível 3). O anúncio 2 usa imagem, cores, elogio e chamada (\"Experimente!\") (D). B e A não usam recursos de convencimento. C: o nome está nos dois."
+  },
+  {
+    "chave": "q337",
+    "id": "N3-LP-337",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Relato: os ovos da galinha\n\nDia 1: a galinha Pintada botou 5 ovos e começou a chocar.\nDia 21: nasceram 4 pintinhos. Um ovo não chocou.",
+    "enunciado": "Quantos pintinhos nasceram?",
+    "alternativas": [
+      "1",
+      "5",
+      "21",
+      "4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF03LP24 (nível 1). O relato diz que nasceram 4 pintinhos (D). B é o número de ovos. C é o dia. A é o ovo que não chocou."
+  },
+  {
+    "chave": "q338",
+    "id": "N3-LP-338",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Relato: as nuvens da semana\n\nA turma olhou o céu toda manhã.\nSegunda: céu azul, sem nuvens.\nTerça: nuvens brancas e pequenas.\nQuarta: nuvens cinza e grandes.\nQuinta: choveu de manhã.",
+    "enunciado": "O que a turma observou um dia antes da chuva?",
+    "alternativas": [
+      "Nuvens brancas e pequenas",
+      "Céu azul e sem nuvens",
+      "Nuvens cinza e grandes",
+      "Sol forte o dia todo"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03LP24 (nível 2). Na quarta, véspera da chuva, havia nuvens cinza e grandes (C). B é de segunda. A é de terça. D não aparece."
+  },
+  {
+    "chave": "q339",
+    "id": "N3-LP-339",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Relato de pesquisa\n\nPerguntamos a 20 alunos qual fruta eles mais comem. Resultado: banana, 9; maçã, 6; manga, 5. Concluímos que a banana é a fruta mais comida pela turma.",
+    "enunciado": "Por que a turma concluiu que a banana é a mais comida?",
+    "alternativas": [
+      "Os 20 alunos escolheram a banana.",
+      "Banana é a fruta mais barata da feira.",
+      "Banana teve 9 votos, mais que as outras.",
+      "A professora prefere comer banana."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF03LP24 (nível 2). A conclusão vem do resultado: banana 9, mais que maçã 6 e manga 5 (C). B e D não aparecem no relato. A confunde o total de alunos com os votos da banana."
+  },
+  {
+    "chave": "q340",
+    "id": "N3-LP-340",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Relato: a lagarta da horta\n\nSemana 1: achamos uma lagarta verde comendo a couve.\nSemana 2: ela ficou parada e virou um casulo marrom preso na folha.\nSemana 3: o casulo abriu e saiu uma borboleta amarela.\nConclusão: a lagarta se transforma em borboleta.",
+    "enunciado": "Qual informação do relato confirma a conclusão?",
+    "alternativas": [
+      "A lagarta comia a couve.",
+      "Do casulo saiu uma borboleta.",
+      "O casulo era de cor marrom.",
+      "A borboleta era amarela."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03LP24 (nível 3). Ver a borboleta sair do casulo da lagarta comprova a transformação (B). A, C e D são detalhes que não provam a conclusão."
+  },
+  {
+    "chave": "q341",
+    "id": "N3-LP-341",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Cordel\n\nLá na praia de Pajuçara\nmora um siri dançador,\nque de noite faz um baile\ne convida o pescador.",
+    "enunciado": "Qual palavra do cordel rima com \"pescador\"?",
+    "alternativas": [
+      "Pajuçara",
+      "dançador",
+      "baile",
+      "noite"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03LP27 (nível 1). Pescador e dançador terminam com o mesmo som, \"-ador\" (B). A, C e D não rimam."
+  },
+  {
+    "chave": "q342",
+    "id": "N3-LP-342",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Cordel\n\nO jumento de Seu Zé\ncome capim no quintal,\ntoma banho no açude\ne canta no carnaval.",
+    "enunciado": "Que palavra poderia ficar no lugar de \"carnaval\" e manter a rima?",
+    "alternativas": [
+      "varal",
+      "feira",
+      "sertão",
+      "praia"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF03LP27 (nível 2). Varal termina com \"-al\", como quintal (A). B, C e D quebram a rima."
+  },
+  {
+    "chave": "q343",
+    "id": "N3-LP-343",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Cordel\n\n(1) Meu avô conta histórias\n(2) de vaqueiro e de sertão,\n(3) de onça que vira gente\n(4) e de bicho assombração.",
+    "enunciado": "Quais versos rimam entre si?",
+    "alternativas": [
+      "O 1 e o 3",
+      "O 2 e o 4",
+      "O 1 e o 2",
+      "O 3 e o 4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF03LP27 (nível 3). Sertão e assombração terminam em \"-ão\": versos 2 e 4 (B). A, C e D juntam versos que não rimam."
+  }
+]

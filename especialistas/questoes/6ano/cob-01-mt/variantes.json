@@ -1,0 +1,648 @@
+[
+ {
+  "chave": "q301",
+  "id": "N6-MT-301",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Na reportagem sobre o estádio, o repórter disse: \"Doze mil e quarenta e cinco torcedores foram ao jogo.\"",
+  "enunciado": "Como se escreve esse número com algarismos?",
+  "alternativas": [
+   "12 045",
+   "12 450",
+   "1 245",
+   "120 045"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA01 (nível 1). Doze mil (12 000) e quarenta e cinco (45): 12 045 (A). B põe 45 nas centenas. C esquece o mil. D escreve 120 mil."
+ },
+ {
+  "chave": "q302",
+  "id": "N6-MT-302",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na papelaria, o mesmo caderno aparece com quatro preços em lojas diferentes: R$ 12,90; R$ 12,09; R$ 12,99; R$ 12,50.",
+  "enunciado": "Qual é o preço mais baixo?",
+  "alternativas": [
+   "R$ 12,99",
+   "R$ 12,90",
+   "R$ 12,50",
+   "R$ 12,09"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA01 (nível 1). Os reais são iguais; nos centavos, 09 é o menor (D). B lê 09 e 90 como iguais. C é o segundo menor. A é o maior."
+ },
+ {
+  "chave": "q303",
+  "id": "N6-MT-303",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Quatro garrafas de água têm 3,5 litros; 3,05 litros; 3,45 litros e 3,4 litros.",
+  "enunciado": "Qual é a ordem do menor para o maior?",
+  "alternativas": [
+   "3,05 < 3,45 < 3,4 < 3,5",
+   "3,5 < 3,4 < 3,45 < 3,05",
+   "3,4 < 3,5 < 3,05 < 3,45",
+   "3,05 < 3,4 < 3,45 < 3,5"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA01 (nível 2). Comparando os décimos: 0, 4, 4 e 5; entre 3,4 e 3,45, o 3,45 tem 5 centésimos a mais (D). B inverte. C compara pelo número de algarismos. A acha 3,45 menor que 3,4."
+ },
+ {
+  "chave": "q304",
+  "id": "N6-MT-304",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Rafa disse: \"2,40 é maior que 2,4, porque tem mais algarismos.\"",
+  "enunciado": "O que se pode dizer sobre a fala de Rafa?",
+  "alternativas": [
+   "Está certa: 2,40 tem um algarismo a mais.",
+   "Está errada: o zero no fim não muda o valor.",
+   "Está errada: 2,4 é maior que 2,40.",
+   "Está certa: 40 é maior que 4."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA01 (nível 3). 2,40 são 2 inteiros e 40 centésimos, que é o mesmo que 4 décimos: os números são iguais (B). A e D comparam como se fossem números naturais. C troca um erro por outro."
+ },
+ {
+  "chave": "q305",
+  "id": "N6-MT-305",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "O número de alunos de uma escola é 4 572.",
+  "enunciado": "Qual é o valor do algarismo 5 nesse número?",
+  "alternativas": [
+   "5",
+   "500",
+   "50",
+   "5 000"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA02 (nível 1). O 5 está na casa das centenas: vale 500 (B). A lê só o algarismo. C e D erram a casa."
+ },
+ {
+  "chave": "q306",
+  "id": "N6-MT-306",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "No livro de histórias, o último capítulo está numerado em algarismos romanos: XIV.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "16",
+   "14",
+   "6",
+   "114"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA02 (nível 1). X = 10 e IV = 4 (o I antes do V tira 1): 14 (B). A soma I e V. C ignora o X e soma 5 + 1. D junta os símbolos como algarismos."
+ },
+ {
+  "chave": "q307",
+  "id": "N6-MT-307",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "O carro de Seu João já rodou 70 307 quilômetros.",
+  "enunciado": "Quanto vale cada algarismo 7 nesse número?",
+  "alternativas": [
+   "70 000 e 7",
+   "7 e 7",
+   "700 e 7",
+   "70 000 e 70"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA02 (nível 2). O primeiro 7 está nas dezenas de milhar (70 000) e o último nas unidades (7) (A). B ignora a posição. C e D erram a casa de um dos dois."
+ },
+ {
+  "chave": "q308",
+  "id": "N6-MT-308",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na placa de inauguração da biblioteca está escrito o ano em algarismos romanos: MMXXVI.",
+  "enunciado": "Em que ano a biblioteca foi inaugurada?",
+  "alternativas": [
+   "2016",
+   "2026",
+   "2024",
+   "1026"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA02 (nível 2). MM = 2 000, XX = 20 e VI = 6: 2026 (B). A conta um X só. C lê VI como 4. D conta um M só."
+ },
+ {
+  "chave": "q309",
+  "id": "N6-MT-309",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um número tem 25 centenas e 3 unidades, e nada mais.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "2 503",
+   "253",
+   "25 003",
+   "2 530"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA02 (nível 2). 25 centenas são 2 500; mais 3 unidades: 2 503 (A). B junta os algarismos. C toma 25 centenas por 25 mil. D põe o 3 nas dezenas."
+ },
+ {
+  "chave": "q310",
+  "id": "N6-MT-310",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 3,
+  "bloom": "APLICAR",
+  "texto_base": "Os antigos egípcios escreviam números repetindo símbolos: um bastão valia 1, um calcanhar valia 10 e uma corda enrolada valia 100. Não havia zero nem valor por posição.",
+  "enunciado": "Quantos símbolos eles usavam para escrever 325?",
+  "alternativas": [
+   "3",
+   "10",
+   "325",
+   "8"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA02 (nível 3). 3 cordas, 2 calcanhares e 5 bastões: 10 símbolos (B). A conta os algarismos do nosso sistema. C acha que é um símbolo por unidade. D erra a soma."
+ },
+ {
+  "chave": "q311",
+  "id": "N6-MT-311",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Lia disse: \"No nosso sistema, com só dez algarismos, de 0 a 9, dá para escrever qualquer número natural.\"",
+  "enunciado": "Por que isso é possível?",
+  "alternativas": [
+   "Os números grandes são escritos com letras.",
+   "O valor do algarismo muda com a posição.",
+   "Cada número tem um símbolo só dele.",
+   "Só se escrevem números até 9 999."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA02 (nível 3). Por ser posicional, o mesmo 3 vale 3, 30 ou 300 conforme a casa (B). A lembra o sistema romano. C exigiria infinitos símbolos. D é falso."
+ },
+ {
+  "chave": "q312",
+  "id": "N6-MT-312",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Para a reforma da escola, um caminhão entregou 1 250 tijolos de manhã e 875 tijolos à tarde.",
+  "enunciado": "Quantos tijolos foram entregues no dia?",
+  "alternativas": [
+   "2 125",
+   "1 125",
+   "2 025",
+   "375"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA03 (nível 1). 1 250 + 875 = 2 125 (A). B esquece o \"vai um\" da centena. C erra uma reserva. D subtrai."
+ },
+ {
+  "chave": "q313",
+  "id": "N6-MT-313",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A biblioteca recebeu 144 livros novos e vai guardá-los em 6 caixas, com a mesma quantidade em cada uma.",
+  "enunciado": "Quantos livros vão em cada caixa?",
+  "alternativas": [
+   "864",
+   "138",
+   "150",
+   "24"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA03 (nível 1). 144 ÷ 6 = 24 (D). B subtrai. C soma. A multiplica."
+ },
+ {
+  "chave": "q314",
+  "id": "N6-MT-314",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "De Maceió a Recife, o ônibus percorre 255 km. Ele já andou 98 km e vai andar mais 60 km até a próxima parada.",
+  "enunciado": "Depois dessa parada, quantos quilômetros ainda faltarão?",
+  "alternativas": [
+   "157",
+   "97",
+   "217",
+   "37"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA03 (nível 2). 98 + 60 = 158; 255 − 158 = 97 (B). A esquece os 60 km. C soma os 60 em vez de tirar. D erra a subtração."
+ },
+ {
+  "chave": "q315",
+  "id": "N6-MT-315",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Para calcular 25 × 36 de cabeça, Bia pensou: \"25 × 4 = 100, e depois faço 100 × 9.\"",
+  "enunciado": "Qual é o resultado, e por que o jeito de Bia funciona?",
+  "alternativas": [
+   "900, porque 36 é igual a 4 + 9",
+   "900, porque 36 é igual a 4 × 9",
+   "225, porque 25 × 9 é igual a 225",
+   "3 600, porque 100 × 36 é 3 600"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA03 (nível 3). Como 36 = 4 × 9, 25 × 36 = (25 × 4) × 9 = 900 (B). A acerta o número, mas a razão é falsa. C esquece o fator 4. D usa o 36 inteiro de novo."
+ },
+ {
+  "chave": "q316",
+  "id": "N6-MT-316",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Fluxograma \"Par ou ímpar?\"\n1. Leia um número natural.\n2. Pergunta: o último algarismo é 0, 2, 4, 6 ou 8?\n3. Se a resposta for sim, escreva PAR. Se for não, escreva ÍMPAR.\n4. Fim.",
+  "enunciado": "Seguindo o fluxograma com o número 347, o que se escreve?",
+  "alternativas": [
+   "ÍMPAR, porque o número é maior que 100",
+   "PAR, porque o primeiro algarismo é 3",
+   "PAR, porque o número tem 4 no meio",
+   "ÍMPAR, porque o último algarismo é 7"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA04 (nível 1). O fluxograma olha só o último algarismo, que é 7: ímpar (D). B e C olham o algarismo errado. A usa um critério que não está no fluxograma."
+ },
+ {
+  "chave": "q317",
+  "id": "N6-MT-317",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Fluxograma da professora:\n1. Divida o número por 2.\n2. Pergunta: o resto deu 0?\n3. Sim: o número é PAR. Não: o número é ÍMPAR.",
+  "enunciado": "Que caminho se segue com o número 58?",
+  "alternativas": [
+   "Resto 1, então ÍMPAR",
+   "Resto 0, então PAR",
+   "Resto 0, então ÍMPAR",
+   "Resto 8, então PAR"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA04 (nível 1). 58 ÷ 2 = 29, resto 0: par (B). A erra o resto. C troca a saída do sim. D confunde o resto com o último algarismo."
+ },
+ {
+  "chave": "q318",
+  "id": "N6-MT-318",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Num fluxograma, a caixa em forma de losango traz uma pergunta que só pode ser respondida com sim ou não.",
+  "enunciado": "Qual pergunta pode estar no losango de um fluxograma que decide se o número é par?",
+  "alternativas": [
+   "O número é maior que 100?",
+   "O número termina em 0, 2, 4, 6 ou 8?",
+   "O número tem dois algarismos?",
+   "O número é um número primo?"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA04 (nível 1). Só o último algarismo decide se o número é par (B). A, C e D são perguntas de sim ou não, mas não decidem a paridade."
+ },
+ {
+  "chave": "q319",
+  "id": "N6-MT-319",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Caio escreveu os passos de um fluxograma, mas eles ficaram fora de ordem:\n(I) Escreva PAR ou ÍMPAR.\n(II) Leia o número.\n(III) Veja se o resto da divisão por 2 é zero.",
+  "enunciado": "Qual é a ordem certa dos passos?",
+  "alternativas": [
+   "II, I, III",
+   "I, II, III",
+   "III, II, I",
+   "II, III, I"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA04 (nível 2). Primeiro se lê o número, depois se divide por 2 e só então se escreve a resposta (D). B escreve antes de ler. C divide antes de ler. A responde antes de dividir."
+ },
+ {
+  "chave": "q320",
+  "id": "N6-MT-320",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 2,
+  "bloom": "AVALIAR",
+  "texto_base": "Rui fez este fluxograma:\n1. Leia o número.\n2. Pergunta: o número termina em 0?\n3. Sim: PAR. Não: ÍMPAR.",
+  "enunciado": "Com qual número o fluxograma de Rui dá a resposta errada?",
+  "alternativas": [
+   "35",
+   "20",
+   "14",
+   "7"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA04 (nível 2). 14 é par, mas não termina em 0: o fluxograma diz ímpar (C). B termina em 0 e é par. A e D são ímpares e saem como ímpares."
+ },
+ {
+  "chave": "q321",
+  "id": "N6-MT-321",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Fluxograma da tia de Duda:\n1. Leia o número.\n2. Tire 2 dele, de novo e de novo, até sobrar 0 ou 1.\n3. Se sobrar 0: PAR. Se sobrar 1: ÍMPAR.",
+  "enunciado": "Começando com 9, quantas vezes se tira 2, e qual é a resposta?",
+  "alternativas": [
+   "9 vezes; ÍMPAR",
+   "4 vezes; PAR",
+   "5 vezes; ÍMPAR",
+   "4 vezes; ÍMPAR"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA04 (nível 2). 9, 7, 5, 3, 1: são 4 subtrações e sobra 1, então ímpar (D). B erra a saída. C conta uma subtração a mais. A conta de 1 em 1."
+ },
+ {
+  "chave": "q322",
+  "id": "N6-MT-322",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Ana tem um fluxograma que decide se um número é par, com a pergunta \"o último algarismo é 0, 2, 4, 6 ou 8?\". Ela quer adaptá-lo para decidir se o número é múltiplo de 5.",
+  "enunciado": "Que pergunta deve ficar no lugar da antiga?",
+  "alternativas": [
+   "O número tem cinco algarismos?",
+   "O número termina em 0, 2, 4, 6 ou 8?",
+   "O número termina em 0 ou em 5?",
+   "A soma dos algarismos dá 5?"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA04 (nível 3). Múltiplos de 5 terminam em 0 ou 5 (C). B é a pergunta antiga, de par. A e D não decidem se o número é múltiplo de 5."
+ },
+ {
+  "chave": "q323",
+  "id": "N6-MT-323",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA04",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Dois alunos fizeram fluxogramas para decidir se um número é par.\nFluxograma 1: pergunta \"o último algarismo é par?\"\nFluxograma 2: pergunta \"o primeiro algarismo é par?\"",
+  "enunciado": "Qual deles funciona para qualquer número?",
+  "alternativas": [
+   "Nenhum, pois é preciso dividir por 2",
+   "Só o 2, pois o primeiro algarismo vale mais",
+   "Os dois, pois olham algarismos do número",
+   "Só o 1, pois o último algarismo decide"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA04 (nível 3). A paridade depende só do algarismo das unidades; o Fluxograma 2 erra com 21, por exemplo (D). B olha a casa errada. C ignora o contraexemplo. A: olhar o último algarismo já basta."
+ },
+ {
+  "chave": "q324",
+  "id": "N6-MT-324",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Um número é divisível por 5 quando termina em 0 ou em 5.",
+  "enunciado": "Qual destes números é divisível por 5?",
+  "alternativas": [
+   "251",
+   "152",
+   "135",
+   "523"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA05 (nível 1). 135 termina em 5 (C). B, A e D têm o 5, mas não no fim."
+ },
+ {
+  "chave": "q325",
+  "id": "N6-MT-325",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A escola vai levar 132 alunos à olimpíada e quer formar grupos de 4, sem sobrar ninguém. Um número é divisível por 4 quando os dois últimos algarismos formam um número divisível por 4.",
+  "enunciado": "Dá para formar os grupos? Quantos?",
+  "alternativas": [
+   "Não, sobra 1 aluno",
+   "Sim, 32 grupos",
+   "Não, sobram 2 alunos",
+   "Sim, 33 grupos"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA05 (nível 2). 32 é divisível por 4, então 132 também; 132 ÷ 4 = 33 (D). B confunde os grupos com o 32 do critério. C e A acham que sobra aluno."
+ },
+ {
+  "chave": "q326",
+  "id": "N6-MT-326",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Um número composto tem mais de dois divisores.",
+  "enunciado": "Qual destes números é composto?",
+  "alternativas": [
+   "21",
+   "13",
+   "29",
+   "2"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA05 (nível 2). 21 tem os divisores 1, 3, 7 e 21 (A). B, C e D são primos: só têm 1 e eles mesmos."
+ },
+ {
+  "chave": "q327",
+  "id": "N6-MT-327",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Decompor um número em fatores primos é escrevê-lo como produto só de números primos.",
+  "enunciado": "Qual é a decomposição de 36 em fatores primos?",
+  "alternativas": [
+   "6 × 6",
+   "4 × 9",
+   "2 × 2 × 3 × 3",
+   "2 × 18"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA05 (nível 2). 36 = 2 × 2 × 3 × 3, e todos esses fatores são primos (C). B, A e D dão 36, mas usam fatores que não são primos (4, 9, 6, 18)."
+ },
+ {
+  "chave": "q328",
+  "id": "N6-MT-328",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "No número 4_2 falta o algarismo das dezenas. O número completo deve ser divisível por 2 e por 3.",
+  "enunciado": "Qual algarismo pode ocupar o espaço?",
+  "alternativas": [
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA05 (nível 3). Termina em 2, então é par; 4 + 3 + 2 = 9, divisível por 3: 432 (C). B, A e D dão somas 7, 10 e 11, que não são divisíveis por 3."
+ },
+ {
+  "chave": "q329",
+  "id": "N6-MT-329",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Os múltiplos de um número são os resultados da tabuada dele.",
+  "enunciado": "Quais são os quatro primeiros múltiplos de 6, sem contar o zero?",
+  "alternativas": [
+   "6, 16, 26 e 36",
+   "1, 2, 3 e 6",
+   "6, 12, 18 e 24",
+   "12, 24, 36 e 48"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA06 (nível 1). 6 × 1, 6 × 2, 6 × 3 e 6 × 4 (C). B são os divisores de 6. A soma 10 em vez de 6. D pula o próprio 6 e conta de 12 em 12."
+ },
+ {
+  "chave": "q330",
+  "id": "N6-MT-330",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Os divisores de um número são os números que o dividem sem deixar resto.",
+  "enunciado": "Quais são todos os divisores de 12?",
+  "alternativas": [
+   "1, 2, 3, 4, 5 e 6",
+   "1, 2, 3, 4, 6 e 12",
+   "2, 4, 6, 8, 10 e 12",
+   "12, 24, 36, 48, 60 e 72"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA06 (nível 1). 12 se divide sem resto por 1, 2, 3, 4, 6 e 12 (B). A inclui o 5 e esquece o 12. C são números pares até 12. D são múltiplos de 12."
+ },
+ {
+  "chave": "q331",
+  "id": "N6-MT-331",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na granja, os ovos são vendidos em caixas de 12. Hoje foram recolhidos 60 ovos.",
+  "enunciado": "Dá para encher caixas sem sobrar ovo? Quantas?",
+  "alternativas": [
+   "Não, sobram 2 ovos",
+   "Sim, 6 caixas",
+   "Não, sobram 6 ovos",
+   "Sim, 5 caixas"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA06 (nível 1). 60 é múltiplo de 12: 12 × 5 = 60 (D). B erra a conta. C e A acham que 60 não é múltiplo de 12."
+ },
+ {
+  "chave": "q332",
+  "id": "N6-MT-332",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "A professora quer um número que esteja tanto na tabuada do 4 quanto na tabuada do 6.",
+  "enunciado": "Qual destes números serve?",
+  "alternativas": [
+   "10",
+   "18",
+   "16",
+   "36"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA06 (nível 2). 36 = 4 × 9 = 6 × 6 (D). B só é múltiplo de 6. C só é múltiplo de 4. A não é múltiplo de nenhum dos dois."
+ },
+ {
+  "chave": "q333",
+  "id": "N6-MT-333",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Tiago disse: \"Todo múltiplo de 6 também é múltiplo de 3.\"",
+  "enunciado": "Tiago está certo?",
+  "alternativas": [
+   "Sim, porque 6 = 2 × 3",
+   "Não, porque 6 é par e 3 é ímpar",
+   "Sim, mas só para números pares",
+   "Não, porque 15 não é múltiplo de 6"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA06 (nível 3). Se o número é 6 × algo, ele é 3 × (2 × algo) (A). B: ser par ou ímpar não decide. C: todo múltiplo de 6 já é par. D fala da ideia contrária, que não está em jogo."
+ },
+ {
+  "chave": "q334",
+  "id": "N6-MT-334",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "O auditório tem 30 cadeiras. A professora quer arrumá-las em filas com a mesma quantidade de cadeiras, com mais de uma fila e mais de uma cadeira por fila.",
+  "enunciado": "Quais quantidades de filas ela pode formar?",
+  "alternativas": [
+   "2, 3, 4, 5 ou 6",
+   "2, 3, 5, 6, 10 ou 15",
+   "3, 5 ou 10",
+   "2, 4, 6, 8 ou 10"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA06 (nível 3). As filas devem ser divisores de 30, tirando 1 e 30 (B). A inclui 4, que não divide 30. C esquece divisores. D lista números pares."
+ }
+]

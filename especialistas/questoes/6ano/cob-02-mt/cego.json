@@ -1,0 +1,343 @@
+[
+ {
+  "chave": "q335",
+  "texto_base": "Três pizzas iguais foram divididas igualmente entre 4 amigos.",
+  "enunciado": "Que parte de uma pizza cada amigo recebeu?",
+  "alternativas": [
+   "1/3",
+   "4/3",
+   "1/4",
+   "3/4"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "Na gincana, a equipe azul completou 5/6 da trilha e a equipe verde completou 7/12 da mesma trilha.",
+  "enunciado": "Qual equipe andou mais, e por quê?",
+  "alternativas": [
+   "Empate, pois as duas estão perto de 1",
+   "A verde, pois 7 é maior que 5",
+   "A verde, pois 12 é maior que 6",
+   "A azul, pois 5/6 é igual a 10/12"
+  ]
+ },
+ {
+  "chave": "q337",
+  "texto_base": "No treino de pênaltis, Ana acertou 6 de 8 cobranças. Lia acertou 9 de 12 cobranças.",
+  "enunciado": "Quem teve o melhor aproveitamento?",
+  "alternativas": [
+   "Lia, porque 9/12 é maior que 6/8",
+   "Lia, porque acertou mais cobranças",
+   "Ana, porque errou menos cobranças",
+   "Empate: as duas frações valem 3/4"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Um décimo é uma das 10 partes iguais de um inteiro, e se escreve 0,1.",
+  "enunciado": "Qual é a forma decimal de 7/10?",
+  "alternativas": [
+   "0,07",
+   "7,10",
+   "0,7",
+   "1,7"
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Rui tinha uma fita de 1 metro e cortou um pedaço de 0,2 metro.",
+  "enunciado": "Que fração da fita é esse pedaço?",
+  "alternativas": [
+   "2/5",
+   "1/2",
+   "1/5",
+   "1/20"
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "Três amigas anotaram quanto de uma garrafa de suco cada uma bebeu: Duda, 0,3; Gabi, 1/4; Rita, 2/5.",
+  "enunciado": "Qual é a ordem da que bebeu menos para a que bebeu mais?",
+  "alternativas": [
+   "Duda, Gabi, Rita",
+   "Gabi, Duda, Rita",
+   "Rita, Duda, Gabi",
+   "Gabi, Rita, Duda"
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Um pacote tem 24 balas, e 1/6 delas é de morango.",
+  "enunciado": "Quantas balas de morango há no pacote?",
+  "alternativas": [
+   "6",
+   "4",
+   "18",
+   "144"
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "O ônibus da excursão tem 45 lugares, e 3/5 deles já estão ocupados.",
+  "enunciado": "Quantos lugares ainda estão vazios?",
+  "alternativas": [
+   "18",
+   "27",
+   "9",
+   "15"
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "Rafa já leu 2/7 de um livro, o que dá 40 páginas.",
+  "enunciado": "Quantas páginas tem o livro?",
+  "alternativas": [
+   "80",
+   "140",
+   "280",
+   "20"
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Pedro foi à escola: fez 3/5 do caminho de bicicleta e o resto a pé.",
+  "enunciado": "Que fração do caminho ele fez a pé?",
+  "alternativas": [
+   "2/5",
+   "3/5",
+   "1/5",
+   "5/3"
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Uma jarra tinha 3/4 de litro de suco. Lia bebeu 1/2 litro.",
+  "enunciado": "Quanto suco sobrou na jarra?",
+  "alternativas": [
+   "1/2 litro",
+   "2/2 de litro",
+   "1/4 de litro",
+   "5/4 de litro"
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "No terreno da escola, 1/3 é horta, 1/4 é jardim e o resto é pátio.",
+  "enunciado": "Que fração do terreno é pátio?",
+  "alternativas": [
+   "7/12",
+   "5/12",
+   "2/7",
+   "1/12"
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Rita tinha R$ 20,00 e gastou R$ 13,65 na farmácia.",
+  "enunciado": "Quanto sobrou?",
+  "alternativas": [
+   "R$ 7,35",
+   "R$ 6,35",
+   "R$ 6,45",
+   "R$ 33,65"
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "O litro do combustível custa R$ 6,20. Seu Zé colocou 2,5 litros no cortador de grama.",
+  "enunciado": "Quanto ele pagou?",
+  "alternativas": [
+   "R$ 15,50",
+   "R$ 12,40",
+   "R$ 8,70",
+   "R$ 155,00"
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Um ladrilho quadrado tem 0,5 m de lado. A área é 0,5 × 0,5, ou seja, 0,5². Rui disse que a área é 2,5 m².",
+  "enunciado": "Rui está certo?",
+  "alternativas": [
+   "Não; a área é 1 m².",
+   "Sim; 0,5 × 0,5 dá 2,5.",
+   "Não; a área é 0,25 m².",
+   "Não; a área é 0,025 m²."
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Um estádio recebeu 3 482 torcedores.",
+  "enunciado": "Arredondando para a centena mais próxima, quantos torcedores foram?",
+  "alternativas": [
+   "3 400",
+   "3 500",
+   "3 000",
+   "3 480"
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Uma cidade do sertão tem 18 760 habitantes.",
+  "enunciado": "Arredondando para o milhar mais próximo, quantos são?",
+  "alternativas": [
+   "18 000",
+   "19 000",
+   "18 800",
+   "20 000"
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Para a festa da escola, a direção gastou R$ 298,00 em comida, R$ 403,00 em som e R$ 197,00 em enfeites.",
+  "enunciado": "Arredondando cada valor para a centena, mais ou menos quanto foi gasto?",
+  "alternativas": [
+   "R$ 900,00",
+   "R$ 800,00",
+   "R$ 1 000,00",
+   "R$ 700,00"
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "A secretaria vai dar 3 cadernos para cada um dos 412 alunos da escola.",
+  "enunciado": "Mais ou menos quantos cadernos serão necessários?",
+  "alternativas": [
+   "Uns 400",
+   "Uns 1 200",
+   "Uns 4 000",
+   "Uns 120"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "No jogo da final, foram 21 435 torcedores. O jornal escreveu: \"cerca de 21 mil torcedores\".",
+  "enunciado": "Para qual ordem o jornal arredondou?",
+  "alternativas": [
+   "Para o milhar mais próximo",
+   "Para a dezena mais próxima",
+   "Para a centena mais próxima",
+   "Para a unidade mais próxima"
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Ana tem R$ 50,00 e quer comprar três itens: R$ 12,80, R$ 17,90 e R$ 18,70. Ela arredondou cada preço para cima, até o real inteiro, somou 13 + 18 + 19 = 50 e concluiu que o dinheiro dá.",
+  "enunciado": "A conclusão de Ana está certa?",
+  "alternativas": [
+   "Não, pois arredondar sempre muda a resposta.",
+   "Não, pois a soma de verdade passa de 50.",
+   "Sim, pois arredondou tudo para baixo e deu 50.",
+   "Sim, pois arredondou tudo para cima e deu 50."
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Lia quer saber, sem fazer a conta exata, se 4 pacotes de R$ 2,95 cabem em R$ 12,00.",
+  "enunciado": "Qual estimativa responde à pergunta?",
+  "alternativas": [
+   "Não cabem: 4 × 3 = 12 e não sobra nada.",
+   "Não cabem: 2,95 é quase 3, então passa de 12.",
+   "Cabem: 4 × 2 = 8, que é bem menos que 12.",
+   "Cabem: cada pacote custa menos de 3, e 4 × 3 = 12."
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Uma mochila custa R$ 70,00. A loja dá 10% de desconto no pagamento à vista.",
+  "enunciado": "Qual é o valor do desconto?",
+  "alternativas": [
+   "R$ 10,00",
+   "R$ 7,00",
+   "R$ 63,00",
+   "R$ 0,70"
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "Uma bicicleta custava R$ 400,00 e o preço aumentou 5%.",
+  "enunciado": "Qual é o novo preço?",
+  "alternativas": [
+   "R$ 20,00",
+   "R$ 405,00",
+   "R$ 420,00",
+   "R$ 380,00"
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Uma loja deu 10% de desconto numa camisa de R$ 100,00 e, depois, mais 10% de desconto sobre o novo preço. Duda disse que é o mesmo que um desconto de 20%.",
+  "enunciado": "Duda está certa?",
+  "alternativas": [
+   "Sim; paga R$ 90,00 nos dois casos.",
+   "Sim; paga R$ 80,00 nos dois casos.",
+   "Não; paga R$ 79,00, e não R$ 80,00.",
+   "Não; paga R$ 81,00, e não R$ 80,00."
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "A igualdade 3 × 4 = 12 é verdadeira. Lia multiplicou os dois lados por 2.",
+  "enunciado": "Que igualdade Lia obteve?",
+  "alternativas": [
+   "3 × 4 = 12 × 2",
+   "3 × 4 × 2 = 12",
+   "3 × 4 × 2 = 12 × 2",
+   "3 × 4 × 2 = 12 + 2"
+  ]
+ },
+ {
+  "chave": "q361",
+  "texto_base": "Numa balança de pratos equilibrada, há uma melancia num prato e pesos de 5 kg no outro. Rafa colocou mais 2 kg no prato da melancia.",
+  "enunciado": "O que ele deve fazer para a balança voltar a ficar equilibrada?",
+  "alternativas": [
+   "Pôr 5 kg no prato dos pesos",
+   "Tirar 2 kg do prato dos pesos",
+   "Pôr 2 kg no prato dos pesos",
+   "Não precisa fazer nada"
+  ]
+ },
+ {
+  "chave": "q362",
+  "texto_base": "Para achar o número que falta em ___ × 3 = 27 + 6, Rui dividiu só o 27 por 3 e escreveu: ___ = 9 + 6 = 15.",
+  "enunciado": "Qual foi o erro de Rui, e qual é o número certo?",
+  "alternativas": [
+   "Não errou; o número é mesmo 15.",
+   "Dividiu só o 27; o certo é 11.",
+   "Devia multiplicar; o certo é 99.",
+   "Devia tirar o 6; o certo é 9."
+  ]
+ },
+ {
+  "chave": "q363",
+  "texto_base": "Davi e Rui juntaram 20 figurinhas. Para cada 3 figurinhas de Davi, Rui tem 1.",
+  "enunciado": "Quantas figurinhas Davi tem?",
+  "alternativas": [
+   "15",
+   "5",
+   "3",
+   "17"
+  ]
+ },
+ {
+  "chave": "q364",
+  "texto_base": "Para fazer o suco, a receita manda usar 1 copo de concentrado para cada 3 copos de água.",
+  "enunciado": "Que fração da jarra de suco é concentrado?",
+  "alternativas": [
+   "1/4",
+   "1/3",
+   "3/4",
+   "3/1"
+  ]
+ },
+ {
+  "chave": "q365",
+  "texto_base": "Dois sócios dividiram um lucro de R$ 900,00, e um deles recebeu o dobro do outro.",
+  "enunciado": "Quanto recebeu cada sócio?",
+  "alternativas": [
+   "R$ 450,00 e R$ 450,00",
+   "R$ 300,00 e R$ 600,00",
+   "R$ 450,00 e R$ 900,00",
+   "R$ 200,00 e R$ 400,00"
+  ]
+ }
+]

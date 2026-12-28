@@ -1,0 +1,610 @@
+[
+  {
+    "chave": "q346",
+    "id": "N4-LP-346",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Pedro vai procurar no dicionário estas palavras: tatu, bode, gato, macaco.",
+    "enunciado": "Qual delas aparece por último no dicionário?",
+    "alternativas": [
+      "macaco",
+      "tatu",
+      "gato",
+      "bode"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP03 (nível 1). Pela ordem alfabética das primeiras letras (b, g, m, t), tatu vem por último (B). A, C e D vêm antes de tatu."
+  },
+  {
+    "chave": "q347",
+    "id": "N4-LP-347",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No alto de cada página do dicionário aparecem duas palavras-guia. Numa página, elas são: bola — bolso.",
+    "enunciado": "Qual palavra pode estar nessa página?",
+    "alternativas": [
+      "boca",
+      "bolo",
+      "bote",
+      "bico"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP03 (nível 1). Bolo fica entre bola e bolso na ordem alfabética (B). A e D vêm antes de bola. C vem depois de bolso."
+  },
+  {
+    "chave": "q348",
+    "id": "N4-LP-348",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No dicionário, a palavra \"cravar\" aparece assim: cravar (cra.var) verbo. 1. Enfiar com força: Cravou o prego na tábua. 2. Fixar o olhar: Cravou os olhos no palco.",
+    "enunciado": "Na frase \"A menina cravou os olhos no mágico\", qual sentido foi usado?",
+    "alternativas": [
+      "O sentido 2, de fixar o olhar",
+      "O sentido 1, de enfiar com força",
+      "Os dois sentidos ao mesmo tempo",
+      "Nenhum dos sentidos do verbete"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP03 (nível 2). Cravar os olhos é fixar o olhar (A). B não cabe: ninguém enfia os olhos. C e D não combinam com a frase."
+  },
+  {
+    "chave": "q349",
+    "id": "N4-LP-349",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia leu: \"O pescador puxou a rede cheia de peixes.\" Ela achou no dicionário: rede (re.de) substantivo feminino. 1. Tecido de fios para pescar. 2. Peça de pano para deitar e balançar. 3. Conjunto de computadores ligados.",
+    "enunciado": "Qual sentido de \"rede\" combina com a frase de Lia?",
+    "alternativas": [
+      "O sentido 3",
+      "O sentido 2",
+      "O sentido 1",
+      "Os sentidos 2 e 3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP03 (nível 2). A rede do pescador, cheia de peixes, é o tecido de fios para pescar (C). B é a rede de deitar. A é a de computadores. D junta dois sentidos que não cabem."
+  },
+  {
+    "chave": "q350",
+    "id": "N4-LP-350",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Davi não achou no dicionário a palavra \"correram\", da frase \"Os cavalos correram pelo campo\".",
+    "enunciado": "Que palavra Davi deve procurar no dicionário?",
+    "alternativas": [
+      "corrida",
+      "correr",
+      "corredor",
+      "correu"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP03 (nível 2). O dicionário traz os verbos na forma que termina em -r, como correr (B). A e C são outras palavras da mesma família. D é outra forma do verbo, que também não aparece como verbete."
+  },
+  {
+    "chave": "q351",
+    "id": "N4-LP-351",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Verbete: banco (ban.co) substantivo masculino. 1. Assento comprido. 2. Lugar onde se guarda dinheiro. 3. Monte de areia no fundo do mar ou do rio.",
+    "enunciado": "Em qual frase \"banco\" tem o sentido 3?",
+    "alternativas": [
+      "Vovó sentou no banco da praça.",
+      "O barco encalhou num banco perto da praia.",
+      "Mamãe foi ao banco pagar a conta.",
+      "O banco da igreja era de madeira."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP03 (nível 3). Barco encalha em monte de areia no fundo da água (B). A e D usam o sentido 1, de assento. C usa o sentido 2, de lugar do dinheiro."
+  },
+  {
+    "chave": "q352",
+    "id": "N4-LP-352",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma vai escrever uma carta à Companhia de Limpeza, porque há três semanas o lixo não é recolhido na Rua do Sol.",
+    "enunciado": "Qual frase deve abrir a carta, mostrando a quem ela se dirige?",
+    "alternativas": [
+      "Senhor diretor da Companhia de Limpeza,",
+      "Atenciosamente, turma do 4º ano.",
+      "Pedimos que o caminhão volte a passar.",
+      "Há três semanas o lixo não é recolhido."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP11 (nível 1). A carta começa pela saudação a quem vai recebê-la (A). B é a despedida e a assinatura. C é o pedido. D é o problema."
+  },
+  {
+    "chave": "q353",
+    "id": "N4-LP-353",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Ao planejar a carta de reclamação, a turma escreveu a frase: \"Há três semanas o lixo não é recolhido na nossa rua.\"",
+    "enunciado": "Em que parte da carta essa frase deve ficar?",
+    "alternativas": [
+      "Na parte que faz o pedido",
+      "Na parte que apresenta o problema",
+      "Na despedida, antes da assinatura",
+      "No local e na data, bem no começo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP11 (nível 1). A frase conta o que está errado: é o problema (B). A diria o que a turma quer. C e D são partes que não explicam o problema."
+  },
+  {
+    "chave": "q354",
+    "id": "N4-LP-354",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP11",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma vai escrever uma carta ao prefeito sobre o parquinho quebrado da praça.",
+    "enunciado": "Qual frase deve aparecer na parte do pedido?",
+    "alternativas": [
+      "Pedimos que os brinquedos sejam consertados.",
+      "O balanço está quebrado há dois meses.",
+      "Maceió, 12 de abril.",
+      "Atenciosamente, turma do 4º ano."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP11 (nível 2). O pedido diz o que a turma quer que seja feito (A). B conta o problema. C é o local e a data. D é a despedida e a assinatura."
+  },
+  {
+    "chave": "q355",
+    "id": "N4-LP-355",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP11",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Rascunho de carta: \"Senhora secretária, o ônibus escolar sempre chega atrasado e perdemos a primeira aula. Atenciosamente, alunos do 4º ano.\"",
+    "enunciado": "O que falta nesse rascunho de carta de reclamação?",
+    "alternativas": [
+      "A despedida e a assinatura",
+      "O problema que a turma enfrenta",
+      "A pessoa a quem a carta se dirige",
+      "O pedido do que deve ser feito"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP11 (nível 2). O rascunho tem destinatário, problema e despedida, mas não pede nada (D). B, C e A já estão no rascunho."
+  },
+  {
+    "chave": "q356",
+    "id": "N4-LP-356",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP11",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas turmas escreveram ao prefeito sobre a falta de água no bebedouro da escola.\n\nCarta 1: \"Prefeito, vocês nunca fazem nada! Queremos água já!\"\nCarta 2: \"Senhor prefeito, há um mês o bebedouro está sem água e os alunos passam sede. Pedimos que o conserto seja feito logo.\"",
+    "enunciado": "Qual carta tem mais chance de ser atendida, e por quê?",
+    "alternativas": [
+      "As duas, porque falam do mesmo problema.",
+      "A Carta 1, porque mostra que a turma está com raiva.",
+      "A Carta 1, porque é mais curta e vai direto ao ponto.",
+      "A Carta 2, porque explica o problema e pede com respeito."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP11 (nível 3). A Carta 2 explica o problema, dá detalhes e faz o pedido com respeito (D). B e C defendem a carta que acusa sem explicar. A ignora a diferença no jeito de escrever."
+  },
+  {
+    "chave": "q357",
+    "id": "N4-LP-357",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP16",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "A turma vai escrever uma notícia para o jornal mural sobre a feira de ciências.",
+    "enunciado": "Qual título combina com uma notícia?",
+    "alternativas": [
+      "Era uma vez uma feira de ciências",
+      "Feira de ciências reúne 200 visitantes na escola",
+      "Como montar um vulcão de bicarbonato",
+      "Venha para a feira! Você vai adorar!"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP16 (nível 1). O título de notícia conta o fato de forma curta (B). A começa como conto. C é título de texto que ensina a fazer. D é convite ou anúncio."
+  },
+  {
+    "chave": "q358",
+    "id": "N4-LP-358",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP16",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Lia vai escrever a notícia: na sexta-feira, o 4º ano plantou mudas de ipê no pátio da escola.",
+    "enunciado": "Qual começo de notícia diz quem, quando e onde?",
+    "alternativas": [
+      "Na sexta, alguém plantou umas árvores em algum lugar.",
+      "Os ipês são árvores bonitas que dão flores amarelas.",
+      "Na sexta, o 4º ano plantou ipês no pátio da escola.",
+      "O 4º ano gosta muito de plantar e de cuidar de árvores."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP16 (nível 1). O começo da notícia conta o fato com quem, quando e onde (C). B fala dos ipês, não do fato. A esconde quem e onde. D dá uma opinião sobre a turma."
+  },
+  {
+    "chave": "q359",
+    "id": "N4-LP-359",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP16",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Lia anotou o fato para a notícia: \"Amanhã a turma vai visitar o museu.\" Mas a visita já aconteceu na terça.",
+    "enunciado": "Como a frase deve ficar na notícia?",
+    "alternativas": [
+      "Na terça, a turma visitará o museu.",
+      "Na terça, a turma vai visitar o museu.",
+      "Na terça, a turma visita o museu.",
+      "Na terça, a turma visitou o museu."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP16 (nível 2). A notícia conta um fato que já aconteceu, com o verbo no passado (D). B e A falam do futuro. C fala como se fosse agora."
+  },
+  {
+    "chave": "q360",
+    "id": "N4-LP-360",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP16",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho da notícia do jornal mural: \"O torneio de futsal terminou ontem. Eu achei o jogo final o mais legal de todos e fiquei muito feliz com o gol do meu amigo.\"",
+    "enunciado": "O que precisa mudar para o trecho ficar com jeito de notícia?",
+    "alternativas": [
+      "Tirar a informação de quando o torneio acabou",
+      "Trocar o verbo \"terminou\" por \"vai terminar\"",
+      "Contar o fato sem falar das impressões de quem escreve",
+      "Escrever o texto todo em forma de pergunta"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP16 (nível 2). Notícia informa o fato; \"eu achei\" e \"fiquei feliz\" são impressões de quem escreve (C). B põe o fato no futuro. A tira uma informação importante. D muda o tipo de texto."
+  },
+  {
+    "chave": "q361",
+    "id": "N4-LP-361",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP16",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas versões do primeiro parágrafo de uma notícia:\n\nVersão 1: \"A escola ficou muito animada. Todo mundo gostou. Foi um dia diferente.\"\nVersão 2: \"Na quarta-feira, 120 alunos da Escola Rosa Maria participaram da gincana do Dia da Água, no pátio.\"",
+    "enunciado": "Qual versão é melhor para abrir a notícia, e por quê?",
+    "alternativas": [
+      "A 1, porque é mais curta e fácil.",
+      "A 1, porque mostra a animação de todos.",
+      "A 2, porque conta o fato com dados.",
+      "As duas, porque falam do mesmo dia."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP16 (nível 3). A abertura da notícia responde o quê, quem, quando e onde, como faz a Versão 2 (C). B e A defendem a versão sem informação nenhuma do fato. D ignora a diferença entre as versões."
+  },
+  {
+    "chave": "q362",
+    "id": "N4-LP-362",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP19",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O cavalo-marinho\n\nO cavalo-marinho é um peixe pequeno. Ele se prende às plantas do fundo do mar com a cauda. Uma curiosidade: é o macho que carrega os ovos numa bolsa na barriga, até os filhotes nascerem.",
+    "enunciado": "Segundo o texto, quem carrega os ovos do cavalo-marinho?",
+    "alternativas": [
+      "A fêmea",
+      "O macho",
+      "As plantas do fundo do mar",
+      "Os filhotes mais velhos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP19 (nível 1). O texto diz que é o macho que carrega os ovos (B). A é o que muitos imaginam, mas o texto diz o contrário. C e D não aparecem."
+  },
+  {
+    "chave": "q363",
+    "id": "N4-LP-363",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Por que a gente boceja?\n\nCientistas ainda estudam o bocejo. Uma das ideias é que ele ajuda a esfriar o cérebro. Outra é que ele nos deixa mais despertos quando estamos com sono ou cansados.",
+    "enunciado": "Qual é o assunto do texto?",
+    "alternativas": [
+      "O bocejo e as ideias que explicam por que ele acontece",
+      "O sono dos cientistas depois de muito estudo",
+      "O jeito certo de esfriar o corpo no calor",
+      "As doenças que deixam a gente cansado"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP19 (nível 1). O texto inteiro fala do bocejo e das ideias sobre a causa dele (A). B, C e D pegam palavras soltas do texto."
+  },
+  {
+    "chave": "q364",
+    "id": "N4-LP-364",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP19",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "As formigas conversam?\n\nAs formigas não falam, mas trocam mensagens. Quando acha comida, a formiga deixa no chão um cheiro especial. As outras seguem esse cheiro e chegam até a comida. É por isso que vemos formigas andando em fila.",
+    "enunciado": "Por que as formigas andam em fila?",
+    "alternativas": [
+      "Porque seguem o cheiro deixado por outra formiga.",
+      "Porque falam umas com as outras pelo caminho.",
+      "Porque não enxergam a comida de longe.",
+      "Porque a mais velha vai sempre na frente."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP19 (nível 2). O texto liga a fila ao cheiro deixado no chão (A). B contradiz o texto: elas não falam. C e D não aparecem no texto."
+  },
+  {
+    "chave": "q365",
+    "id": "N4-LP-365",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP19",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "O mandacaru\n\nO mandacaru é um cacto da caatinga. Ele guarda água no caule grosso. Seus espinhos são folhas modificadas: como são finos, o cacto perde menos água pelo calor do sol.",
+    "enunciado": "No texto, a palavra \"modificadas\" quer dizer:",
+    "alternativas": [
+      "que caíram da planta",
+      "que mudaram de forma",
+      "que guardam água",
+      "que ficaram secas"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP19 (nível 2). As folhas do mandacaru mudaram de forma e viraram espinhos (B). A, C e D não combinam com a explicação do texto."
+  },
+  {
+    "chave": "q366",
+    "id": "N4-LP-366",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Os morcegos e a escuridão\n\nOs morcegos voam à noite sem bater nas coisas. Eles soltam sons muito agudos, que a gente não escuta. O som bate nos objetos e volta. Pelo eco, o morcego sabe onde está cada coisa.",
+    "enunciado": "O que aconteceria, provavelmente, com um morcego que não conseguisse escutar?",
+    "alternativas": [
+      "Voaria só de dia, quando há luz.",
+      "Passaria a enxergar melhor no escuro.",
+      "Teria dificuldade para voar sem bater nas coisas.",
+      "Soltaria sons mais agudos que os outros."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP19 (nível 3). O morcego se guia pelo eco; sem escutar, não saberia onde estão as coisas (C). B, A e D não decorrem do que o texto explica."
+  },
+  {
+    "chave": "q367",
+    "id": "N4-LP-367",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Quanto tempo vivem alguns animais\n\nAnimal | Tempo de vida\nCachorro | 13 anos\nPapagaio | 50 anos\nTartaruga marinha | 80 anos\nCoelho | 9 anos",
+    "enunciado": "De acordo com a tabela, quanto tempo vive um papagaio?",
+    "alternativas": [
+      "9 anos",
+      "80 anos",
+      "13 anos",
+      "50 anos"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP20 (nível 1). Na linha do papagaio está 50 anos (D). B é da tartaruga. C é do cachorro. A é do coelho."
+  },
+  {
+    "chave": "q368",
+    "id": "N4-LP-368",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Água no corpo\n\nO nosso corpo tem muita água. A tabela mostra quanto de água há em algumas partes do corpo.\n\nParte do corpo | Água\nSangue | 9 em cada 10 partes\nMúsculos | 7 em cada 10 partes\nOssos | 2 em cada 10 partes",
+    "enunciado": "Para que serve a tabela nesse texto?",
+    "alternativas": [
+      "Para contar a história de quem descobriu a água",
+      "Para ensinar quanta água devemos beber por dia",
+      "Para mostrar quanta água há em cada parte do corpo",
+      "Para mostrar os nomes de todos os ossos do corpo"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP20 (nível 1). A tabela organiza a quantidade de água em cada parte do corpo (C). B, A e D não aparecem na tabela."
+  },
+  {
+    "chave": "q369",
+    "id": "N4-LP-369",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Planetas e luas\n\nAlguns planetas têm luas que giram em volta deles. A Terra tem só uma.\n\nPlaneta | Luas conhecidas\nMercúrio | 0\nTerra | 1\nMarte | 2\nNetuno | 16",
+    "enunciado": "Que informação a tabela traz e o texto não diz?",
+    "alternativas": [
+      "Alguns planetas têm luas.",
+      "A Terra tem uma lua só.",
+      "Marte tem 2 luas conhecidas.",
+      "As luas giram em volta dos planetas."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP20 (nível 2). Só a tabela diz quantas luas tem Marte (C). B, A e D já estão escritas no texto."
+  },
+  {
+    "chave": "q370",
+    "id": "N4-LP-370",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A chuva em Maceió\n\nMês | Chuva (em milímetros)\nJaneiro | 70\nMaio | 340\nSetembro | 110\nNovembro | 50",
+    "enunciado": "Pela tabela, qual frase está correta?",
+    "alternativas": [
+      "Choveu mais em maio do que em setembro.",
+      "Choveu mais em novembro do que em janeiro.",
+      "Setembro foi o mês com menos chuva.",
+      "Em janeiro choveu mais do que em maio."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP20 (nível 2). Maio tem 340 e setembro, 110 (A). B: 50 é menos que 70. C: o menor valor é o de novembro. D: 70 é menos que 340."
+  },
+  {
+    "chave": "q371",
+    "id": "N4-LP-371",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Velocidade de alguns animais\n\nO guepardo é o animal terrestre mais rápido. Veja outros na tabela.\n\nAnimal | Velocidade máxima (km por hora)\nGuepardo | 110\nCavalo | 70\nCachorro | 50\nGente correndo | 40",
+    "enunciado": "Usando a tabela, quantos quilômetros por hora o guepardo corre a mais que o cavalo?",
+    "alternativas": [
+      "70",
+      "40",
+      "110",
+      "180"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP20 (nível 2). 110 − 70 = 40 (B). A é a velocidade do cavalo. C é a do guepardo. D soma as duas."
+  },
+  {
+    "chave": "q372",
+    "id": "N4-LP-372",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Texto: \"O lixo que vai para o mar\n\nMuito do lixo que vai para o mar é de plástico. Ele demora muito para se desfazer e pode machucar tartarugas e peixes.\"\n\nA turma quer mostrar, ao lado do texto, quanto tempo cada tipo de lixo leva para se desfazer na natureza.",
+    "enunciado": "Qual recurso é o mais adequado para isso?",
+    "alternativas": [
+      "Uma tabela com o tipo de lixo e o tempo para se desfazer",
+      "Um mapa com o caminho que o caminhão de lixo faz na cidade",
+      "Uma foto bem bonita de uma praia limpa num dia de verão",
+      "Uma lista com os nomes dos peixes que vivem no mar"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP20 (nível 3). Para comparar tipo de lixo e tempo, a tabela organiza bem os dados (A). B, C e D não mostram o tempo de cada lixo."
+  },
+  {
+    "chave": "q373",
+    "id": "N4-LP-373",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP25",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Verbete\n\ntapioca (ta.pi.o.ca) substantivo feminino. Comida feita com a goma da mandioca, assada na frigideira e recheada. Ex.: Comi tapioca com coco no café da manhã.",
+    "enunciado": "Para que serve \"(ta.pi.o.ca)\" no verbete?",
+    "alternativas": [
+      "Para mostrar a separação das sílabas",
+      "Para dar um exemplo de uso da palavra",
+      "Para dizer que a palavra é feminina",
+      "Para explicar o que é tapioca"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP25 (nível 1). Os pontos separam as sílabas da palavra (A). B é o papel do \"Ex.\". C é o papel de \"substantivo feminino\". D é a definição."
+  },
+  {
+    "chave": "q374",
+    "id": "N4-LP-374",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma está fazendo o dicionário de palavras de Alagoas. Ela escreveu: \"maceioense (ma.cei.o.en.se) ______. Pessoa que nasceu em Maceió.\"",
+    "enunciado": "O que deve ir no espaço em branco?",
+    "alternativas": [
+      "Um exemplo de uso",
+      "Um desenho de Maceió",
+      "O nome do autor",
+      "A classe da palavra"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP25 (nível 1). Depois das sílabas, o verbete diz a classe da palavra, como substantivo ou adjetivo (D). B e C não fazem parte do verbete. A vem no fim, depois da definição."
+  },
+  {
+    "chave": "q375",
+    "id": "N4-LP-375",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Rafa está escrevendo o verbete da palavra \"cuscuz\" para o dicionário da turma.",
+    "enunciado": "Qual definição é a mais adequada?",
+    "alternativas": [
+      "Eu gosto muito de cuscuz com ovo e leite.",
+      "Comida feita com flocos de milho cozidos no vapor.",
+      "Comida gostosa que a vovó faz todo domingo.",
+      "Palavra com duas letras u e três letras c e z."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP25 (nível 2). A definição explica o que a coisa é, sem opinião (B). A é um gosto pessoal. C mistura opinião com um caso particular. D fala só das letras da palavra."
+  },
+  {
+    "chave": "q376",
+    "id": "N4-LP-376",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP25",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Verbete da turma:\n\nsiri (si.ri) substantivo masculino. Ex.: Na praia, o siri entrou correndo na toca.",
+    "enunciado": "O que falta nesse verbete?",
+    "alternativas": [
+      "A separação das sílabas",
+      "A definição da palavra",
+      "A classe da palavra",
+      "O exemplo de uso"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP25 (nível 2). O verbete não diz o que é um siri (B). A, C e D já estão no verbete."
+  },
+  {
+    "chave": "q377",
+    "id": "N4-LP-377",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP25",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas turmas fizeram o verbete de \"jangadeiro\":\n\nVerbete 1: jangadeiro (jan.ga.dei.ro) substantivo masculino. Pescador que trabalha numa jangada. Ex.: O jangadeiro saiu cedo para o mar.\nVerbete 2: jangadeiro. É quem anda de jangada e é muito corajoso.",
+    "enunciado": "Qual verbete segue o jeito de um dicionário, e por quê?",
+    "alternativas": [
+      "O 2, porque usa poucas palavras e é fácil de ler.",
+      "O 1, porque tem sílabas, classe, definição e exemplo.",
+      "O 2, porque mostra que o jangadeiro é corajoso.",
+      "Os dois, porque explicam a mesma palavra do mar."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP25 (nível 3). O Verbete 1 traz todas as partes de um verbete (B). A e C defendem o verbete incompleto, com opinião. D ignora o que falta no segundo."
+  }
+]

@@ -1,0 +1,164 @@
+{
+ "q301": {
+  "resposta": "A",
+  "justificativa": "2⁶ = 2·2·2·2·2·2 = 64.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q302": {
+  "resposta": "D",
+  "justificativa": "10⁻⁷ = 0,0000001 (7 casas decimais, 1 na sétima).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q303": {
+  "resposta": "D",
+  "justificativa": "(2×10¹²)÷(4×10⁶) = 0,5×10⁶ = 5×10⁵.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q304": {
+  "resposta": "B",
+  "justificativa": "√64 = 8, pois 8×8 = 64.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q305": {
+  "resposta": "B",
+  "justificativa": "A raiz quadrada desfaz o quadrado: √(5²)=5. A: √25=5, não 12,5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q306": {
+  "resposta": "B",
+  "justificativa": "14²=196 e 15²=225; 200 está logo acima de 196, então √200 ≈ 14,1: pouco mais de 14.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q307": {
+  "resposta": "A",
+  "justificativa": "5 sabores × 2 casquinhas = 10.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q308": {
+  "resposta": "B",
+  "justificativa": "6 opções de presidente × 5 de vice = 30.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q309": {
+  "resposta": "A",
+  "justificativa": "Ida: 3×4=12. Volta sem repetir: 3 (escola→praça, restam 3 de 4) × 2 (praça→casa, restam 2 de 3) = 6. 12×6 = 72.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q310": {
+  "resposta": "B",
+  "justificativa": "20% de 5 = 1; 5+1 = R$ 6,00.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q311": {
+  "resposta": "B",
+  "justificativa": "À prazo: 10×230 = 2 300; diferença 300; 300/2000 = 15%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q312": {
+  "resposta": "A",
+  "justificativa": "0,8×0,9 = 0,72; desconto total 28%.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q313": {
+  "resposta": "D",
+  "justificativa": "Só 0,121212… repete o período \"12\" sem fim; 0,5, 0,75 e 0,2 são exatos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q314": {
+  "resposta": "B",
+  "justificativa": "Período de dois algarismos: 45/99.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q316": {
+  "resposta": "D",
+  "justificativa": "1,5×1,5 = 2,25 m².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q317": {
+  "resposta": "B",
+  "justificativa": "T = 3·4 − 2·(−5) = 12 + 10 = 22.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q318": {
+  "resposta": "B",
+  "justificativa": "4(x+3) com x=5: 4×8 = 32 (Lia). Rui multiplicou só o 5 e esqueceu o 3.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q319": {
+  "resposta": "D",
+  "justificativa": "2x+y=7: D 4+3=7. A 8+1=9, B 6+2=8, C 2+6=8.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q322": {
+  "resposta": "C",
+  "justificativa": "2a+m=14 e a+m=10.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q323": {
+  "resposta": "D",
+  "justificativa": "Subtraindo: 2 pastéis = 19−11 = 8; pastel = R$ 4,00 (e suco 3,50).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q324": {
+  "resposta": "C",
+  "justificativa": "a+e=20; 5a−2e=58 → 7a=98 → a=14.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q325": {
+  "resposta": "D",
+  "justificativa": "x²=400 → x=20 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q326": {
+  "resposta": "A",
+  "justificativa": "3x²=75 → x²=25 → x=5 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q327": {
+  "resposta": "C",
+  "justificativa": "Área maior = 100 cm²; x²=100 → x=10 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q315": {
+  "resposta": "B",
+  "justificativa": "2÷3 = 0,666… (dízima periódica); o visor tem número finito de casas e arredonda o último 6 para 7.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q320": {
+  "resposta": "C",
+  "justificativa": "Em todos os pontos x+y=4 (0+4, 1+3, 2+2, 3+1), logo estão alinhados na reta x+y=4. y=x+4 daria (0,4) mas não (1,3).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q321": {
+  "resposta": "D",
+  "justificativa": "2a−e=10 tem várias soluções: (5,0), (6,2), (7,4)... 5 acertos e 5 erros daria 5 pontos, não 10.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "q331": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B re-, C -inho, A lugar). Nível 1; EF07LP03 coberto."
+ },
+ "q332": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B -eiro, C -ista, A des-). Ressalva leve: \"carinheiro\" e \"carinhista\" não existem, o que ajuda a eliminá-las; \"descarinho\" também. Nível 2 APLICAR coerente."
+ },
+ "q333": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B e D atribuem repetição a \"im-\" (é de \"re-\"), C erra os dois. Nível 3 coerente."
+ },
+ "q334": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A e D: sujeito é \"o carteiro\"; C tempo não incompleta). Nível 1."
+ },
+ "q335": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B só a 1, C só a 3, A todas). Gramática escolar confere: \"precisa de\" é transitivo indireto."
+ },
+ "q337": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B singular, A e C erram gênero. Nível 1."
+ },
+ "q338": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B piora, A muda \"nas aulas\", D não vê erro). Gramática escolar confere."
+ },
+ "q339": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: A (\"refrigerante\" errado) corrige só o verbo, B (\"vamos\") só o substantivo, D mantém ambos erros. Gramática escolar confere."
+ },
+ "q340": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A sujeito, C parte, D mistura). Nível 1."
+ },
+ "q341": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A tempo, C lugar, D verbo). Nível 2 coerente."
+ },
+ "q342": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras de B, C e D erram uma ou as duas frases. Gramática escolar confere. Ressalva: voz passiva sintética e oração sem sujeito aparecem em geral mais no 8º ano, mas cabem em sujeito/predicado de nível 3."
+ },
+ "q343": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A substantivos, C verbo+substantivo, D substantivo+adjetivo). Nível 1."
+ },
+ "q344": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B tempo, C ação, D repetem). Nível 2 coerente."
+ },
+ "q345": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras da nota certas (B afasta, A tempo, D destinatário). Correta única com adjetivos positivos, sem destoar em tamanho."
+ },
+ "q346": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A tempo, C modo, D intensidade). Nível 1; EF07LP09."
+ },
+ "q347": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A, C, D trocam as circunstâncias). Nível 2 coerente."
+ },
+ "q348": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B só onde, C e D adjetivam alunos. Correta A é a única com advérbios, óbvio, mas faz parte do objetivo da questão."
+ },
+ "q349": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B passado, A futuro, D dúvida). Nível 1."
+ },
+ "q350": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: A e D passado, C subjuntivo. Nível 2."
+ },
+ "q351": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A passado, C presente, D). Nível 3 coerente."
+ },
+ "q352": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B \"mas\", C \"porque\", D \"portanto\". Nível 1."
+ },
+ "q354": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B e D distorcem, C ignora a ordem). Nível 3 AVALIAR coerente."
+ },
+ "q355": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A, B, C). Nível 1."
+ },
+ "q356": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B inverte (\"Ele levou ela\"), C apaga o sujeito, A repete \"Ana\". Gramática escolar confere (o/lhe)."
+ },
+ "q357": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A troca pessoas, C e D erram referentes). Nível 3 coerente."
+ },
+ "q358": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A e B preconceito, D engano). Nível 1."
+ },
+ "q359": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B, C preconceito, A mesmo passeio). Nível 2."
+ },
+ "q360": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B reforça preconceito, A, D). Correta é a mais longa e a única normativa, o que facilita acertar por tom; mantida pois o valor é o objetivo do item."
+ },
+ "q336": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A sujeito, B nega uso, C circunstância). Cobre transitividade (sem × com complemento). Ressalva na nota: \"com outro sentido\" não aparece no item; trocar por \"sem complemento na 1 e com complemento na 2\"."
+ },
+ "q353": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A pois explicação, C também soma, D então conclusão). Cobre \"mas\" em oposição; nível 2 APLICAR coerente; sem erro de português."
+ }
+}

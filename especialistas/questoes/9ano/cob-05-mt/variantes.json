@@ -1,0 +1,577 @@
+[
+  {
+    "chave": "q100",
+    "id": "N9-MT-100",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Ao descrever um terreno, um engenheiro disse que ele tem a forma de um quadrilátero com apenas um par de lados paralelos.",
+    "enunciado": "Que nome recebe esse quadrilátero?",
+    "alternativas": [
+      "Retângulo",
+      "Paralelogramo",
+      "Trapézio",
+      "Losango"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D4 (nível 6). O quadrilátero com exatamente um par de lados paralelos é o trapézio (C). B, A e D têm dois pares de lados paralelos."
+  },
+  {
+    "chave": "q101",
+    "id": "N9-MT-101",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Um quadrilátero tem os quatro lados com a mesma medida, mas nenhum de seus ângulos é reto.",
+    "enunciado": "Esse quadrilátero é um",
+    "alternativas": [
+      "losango.",
+      "quadrado.",
+      "retângulo.",
+      "trapézio."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D4 (nível 6). Quatro lados iguais sem ângulo reto: losango (A). B exige ângulos retos. C exige ângulos retos e não exige lados iguais. D tem só um par de lados paralelos e, em geral, lados diferentes."
+  },
+  {
+    "chave": "q102",
+    "id": "N9-MT-102",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Paralelogramos, retângulos, losangos e quadrados têm algumas propriedades em comum e outras não.",
+    "enunciado": "Qual propriedade vale para todo retângulo, mas não vale para todo paralelogramo?",
+    "alternativas": [
+      "Os lados opostos são paralelos.",
+      "As diagonais têm a mesma medida.",
+      "Os lados opostos têm a mesma medida.",
+      "Os ângulos opostos têm a mesma medida."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 7). Todo paralelogramo tem lados opostos paralelos e iguais e ângulos opostos iguais (A, C e D valem para os dois). Só no retângulo as diagonais são sempre iguais (B)."
+  },
+  {
+    "chave": "q103",
+    "id": "N9-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia desenhou um quadrilátero cujas diagonais se cortam ao meio e são perpendiculares entre si, mas têm medidas diferentes.",
+    "enunciado": "Que quadrilátero Lia desenhou?",
+    "alternativas": [
+      "Um retângulo que não é quadrado.",
+      "Um losango que não é quadrado.",
+      "Um quadrado.",
+      "Um trapézio."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 7). Diagonais que se cortam ao meio formam um paralelogramo; se são perpendiculares, é losango; como têm medidas diferentes, não é quadrado (B). A tem diagonais iguais e, em geral, não perpendiculares. C teria diagonais iguais. D não tem diagonais que se cortam ao meio."
+  },
+  {
+    "chave": "q104",
+    "id": "N9-MT-104",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "O quadrilátero PQRS da figura é um trapézio isósceles: os lados SR e PQ são paralelos, e os lados PS e QR têm a mesma medida. O ângulo do vértice P mede 65°.",
+    "enunciado": "Quanto mede o ângulo do vértice S?",
+    "alternativas": [
+      "130°",
+      "65°",
+      "25°",
+      "115°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D4 (nível 8). Como SR é paralelo a PQ, os ângulos de P e S, do mesmo lado não paralelo, somam 180°: 180° − 65° = 115° (D). B acha que todos os ângulos são iguais. C calcula o complemento (90° − 65°). A dobra o ângulo de P.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"230\" fill=\"#fff\"/><polygon points=\"60.0,190.0 300.0,190.0 240.0,60.0 120.0,60.0\" fill=\"#eef5ff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"48.0\" y=\"210.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">P</text><text x=\"312.0\" y=\"210.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Q</text><text x=\"252.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">R</text><text x=\"108.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">S</text><text x=\"95.0\" y=\"180.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">65°</text></svg>",
+    "figura_descricao": "Trapézio isósceles PQRS com a base maior PQ embaixo e a base menor SR em cima. O ângulo do vértice P está marcado com 65°."
+  },
+  {
+    "chave": "q105",
+    "id": "N9-MT-105",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Num paralelogramo, um dos ângulos mede o dobro do ângulo vizinho a ele.",
+    "enunciado": "Quais são as medidas dos ângulos desse paralelogramo?",
+    "alternativas": [
+      "90°, 180°, 90° e 180°",
+      "45°, 90°, 45° e 90°",
+      "30°, 60°, 30° e 60°",
+      "60°, 120°, 60° e 120°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D4 (nível 8). Ângulos vizinhos do paralelogramo somam 180°: x + 2x = 180°, x = 60°; os ângulos são 60° e 120°, repetidos nos opostos (D). B e C não somam 180° nos vizinhos. A usa 180°, que não é ângulo de quadrilátero."
+  },
+  {
+    "chave": "q106",
+    "id": "N9-MT-106",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Um sistema com duas equações do 1º grau com duas incógnitas não tem nenhuma solução.",
+    "enunciado": "Como ficam as retas que representam essas equações no plano cartesiano?",
+    "alternativas": [
+      "Perpendiculares.",
+      "Concorrentes num só ponto.",
+      "Coincidentes.",
+      "Paralelas e distintas."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D35 (nível 6). A solução é o ponto comum às retas; sem solução, as retas não se encontram: são paralelas e distintas (D). B dá uma solução. C dá infinitas soluções. A é um caso de retas concorrentes, com uma solução."
+  },
+  {
+    "chave": "q107",
+    "id": "N9-MT-107",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Considere o sistema formado pelas equações x + y = 5 e x − y = 1.",
+    "enunciado": "Qual ponto pertence às duas retas que representam esse sistema?",
+    "alternativas": [
+      "(2, 3)",
+      "(3, 2)",
+      "(5, 1)",
+      "(1, 5)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D35 (nível 6). O ponto comum é a solução: 3 + 2 = 5 e 3 − 2 = 1 (B). A satisfaz a primeira, mas dá 2 − 3 = −1 na segunda. C e D usam os números das equações como coordenadas."
+  },
+  {
+    "chave": "q108",
+    "id": "N9-MT-108",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "As retas r e s da figura representam as equações de um sistema do 1º grau. A reta r passa pelos pontos (0, 4) e (4, 0); a reta s passa pela origem e pelo ponto (2, 2).",
+    "enunciado": "Qual sistema está representado na figura?",
+    "alternativas": [
+      "{x + y = 0; y = 4}",
+      "{x − y = 4; y = x}",
+      "{x + y = 4; y = −x}",
+      "{x + y = 4; y = x}"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D35 (nível 7). Em r, os pontos (0, 4) e (4, 0) têm soma 4: x + y = 4. Em s, x e y são iguais: y = x (D). B dá −4 em (0, 4). C descreve uma reta que cai, e s sobe. A troca as equações por números soltos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 298\"><rect x=\"0\" y=\"0\" width=\"318\" height=\"298\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"74.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"108.0\" y1=\"20.0\" x2=\"108.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"20.0\" x2=\"142.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"20.0\" x2=\"176.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"20.0\" x2=\"210.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"278.0\" y1=\"20.0\" x2=\"278.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"278.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"54.0\" x2=\"278.0\" y2=\"54.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"88.0\" x2=\"278.0\" y2=\"88.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"122.0\" x2=\"278.0\" y2=\"122.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"156.0\" x2=\"278.0\" y2=\"156.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"278.0\" y2=\"190.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"278.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"258.0\" x2=\"278.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"290.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"74.0\" y1=\"258.0\" x2=\"74.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"296.0\" y=\"229.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"74.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"40.0\" y1=\"220.0\" x2=\"40.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−1</text><line x1=\"108.0\" y1=\"220.0\" x2=\"108.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"108.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"142.0\" y1=\"220.0\" x2=\"142.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"176.0\" y1=\"220.0\" x2=\"176.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"176.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"210.0\" y1=\"220.0\" x2=\"210.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"210.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"244.0\" y1=\"220.0\" x2=\"244.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"244.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"278.0\" y1=\"220.0\" x2=\"278.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"278.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"70.0\" y1=\"258.0\" x2=\"78.0\" y2=\"258.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−1</text><line x1=\"70.0\" y1=\"190.0\" x2=\"78.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"194.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"70.0\" y1=\"156.0\" x2=\"78.0\" y2=\"156.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"160.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"70.0\" y1=\"122.0\" x2=\"78.0\" y2=\"122.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"70.0\" y1=\"88.0\" x2=\"78.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"92.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"70.0\" y1=\"54.0\" x2=\"78.0\" y2=\"54.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"70.0\" y1=\"20.0\" x2=\"78.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><text x=\"66.0\" y=\"240.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"40.0\" y1=\"54.0\" x2=\"244.0\" y2=\"258.0\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><line x1=\"40.0\" y1=\"258.0\" x2=\"264.4\" y2=\"33.6\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"248.0\" y=\"260.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\">r</text><text x=\"268.4\" y=\"37.6\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\">s</text><circle cx=\"142.0\" cy=\"156.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Plano cartesiano com malha. A reta r desce passando por (0, 4) e (4, 0); a reta s sobe passando pela origem e por (2, 2). As retas se cruzam em (2, 2)."
+  },
+  {
+    "chave": "q109",
+    "id": "N9-MT-109",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "As equações y = 2x + 1 e y = 2x − 3 formam um sistema do 1º grau.",
+    "enunciado": "O que se pode afirmar sobre as retas e o sistema?",
+    "alternativas": [
+      "As retas se cruzam na origem, e a solução é (0, 0).",
+      "As retas se cruzam num ponto, e o sistema tem uma solução.",
+      "As retas coincidem, e o sistema tem infinitas soluções.",
+      "As retas são paralelas, e o sistema não tem solução."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D35 (nível 7). As duas retas têm a mesma inclinação (2) e cortam o eixo y em pontos diferentes (1 e −3): são paralelas e o sistema não tem solução (D). B esquece que a inclinação é a mesma. C confunde mesma inclinação com mesma reta. A: (0, 0) não satisfaz nenhuma das equações."
+  },
+  {
+    "chave": "q110",
+    "id": "N9-MT-110",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Considere o sistema formado pelas equações 2x + 4y = 8 e x + 2y = 4.",
+    "enunciado": "Como são as retas desse sistema e quantas soluções ele tem?",
+    "alternativas": [
+      "Paralelas; nenhuma solução.",
+      "Coincidentes; infinitas soluções.",
+      "Concorrentes; uma solução.",
+      "Perpendiculares; uma solução."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D35 (nível 8). Dividindo a primeira equação por 2, obtém-se x + 2y = 4, a mesma da segunda: as retas coincidem e todo ponto delas é solução (B). A vê a mesma inclinação, mas não percebe que o termo independente também é proporcional. C e D supõem retas diferentes."
+  },
+  {
+    "chave": "q111",
+    "id": "N9-MT-111",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Na figura, a reta r representa a equação y = x + 1 e a reta s representa a equação y = −x + 5.",
+    "enunciado": "Qual afirmação sobre o sistema formado por essas equações é correta?",
+    "alternativas": [
+      "O sistema tem infinitas soluções, porque as retas se cruzam.",
+      "A solução é (3, 2), o ponto onde as retas se cruzam.",
+      "O sistema não tem solução, porque as retas têm inclinações diferentes.",
+      "A solução é (2, 3), o ponto onde as retas se cruzam."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D35 (nível 7). As retas se cruzam em x = 2 e y = 3; conferindo: 3 = 2 + 1 e 3 = −2 + 5 (D). B inverte as coordenadas. C confunde: inclinações diferentes dão exatamente uma solução. A confunde retas que se cruzam com retas coincidentes.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 298\"><rect x=\"0\" y=\"0\" width=\"318\" height=\"298\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"74.0\" y1=\"20.0\" x2=\"74.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"108.0\" y1=\"20.0\" x2=\"108.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"20.0\" x2=\"142.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"20.0\" x2=\"176.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"20.0\" x2=\"210.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"278.0\" y1=\"20.0\" x2=\"278.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"278.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"54.0\" x2=\"278.0\" y2=\"54.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"88.0\" x2=\"278.0\" y2=\"88.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"122.0\" x2=\"278.0\" y2=\"122.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"156.0\" x2=\"278.0\" y2=\"156.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"278.0\" y2=\"190.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"278.0\" y2=\"224.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"258.0\" x2=\"278.0\" y2=\"258.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"224.0\" x2=\"290.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"74.0\" y1=\"258.0\" x2=\"74.0\" y2=\"8.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"296.0\" y=\"229.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">x</text><text x=\"74.0\" y=\"4.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">y</text><line x1=\"40.0\" y1=\"220.0\" x2=\"40.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">−1</text><line x1=\"108.0\" y1=\"220.0\" x2=\"108.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"108.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><line x1=\"142.0\" y1=\"220.0\" x2=\"142.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"176.0\" y1=\"220.0\" x2=\"176.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"176.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><line x1=\"210.0\" y1=\"220.0\" x2=\"210.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"210.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"244.0\" y1=\"220.0\" x2=\"244.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"244.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><line x1=\"278.0\" y1=\"220.0\" x2=\"278.0\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"278.0\" y=\"242.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"70.0\" y1=\"258.0\" x2=\"78.0\" y2=\"258.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"262.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">−1</text><line x1=\"70.0\" y1=\"190.0\" x2=\"78.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"194.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">1</text><line x1=\"70.0\" y1=\"156.0\" x2=\"78.0\" y2=\"156.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"160.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"70.0\" y1=\"122.0\" x2=\"78.0\" y2=\"122.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"126.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">3</text><line x1=\"70.0\" y1=\"88.0\" x2=\"78.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"92.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"70.0\" y1=\"54.0\" x2=\"78.0\" y2=\"54.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"70.0\" y1=\"20.0\" x2=\"78.0\" y2=\"20.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"24.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><text x=\"66.0\" y=\"240.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"40.0\" y1=\"224.0\" x2=\"244.0\" y2=\"20.0\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><line x1=\"74.0\" y1=\"54.0\" x2=\"271.2\" y2=\"251.2\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"250.0\" y=\"26.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\">r</text><text x=\"277.2\" y=\"255.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\">s</text><circle cx=\"142.0\" cy=\"122.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Plano cartesiano com malha. A reta r sobe, passando por (0, 1) e (4, 5); a reta s desce, passando por (0, 5) e (5, 0). As retas se cruzam no ponto (2, 3), marcado."
+  },
+  {
+    "chave": "q112",
+    "id": "N9-MT-112",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Paulo comprou 2,5 kg de carne no açougue. O quilo custava R$ 38,00.",
+    "enunciado": "Quanto Paulo pagou?",
+    "alternativas": [
+      "R$ 95,00",
+      "R$ 76,00",
+      "R$ 40,50",
+      "R$ 950,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D26 (nível 5). 2,5 × 38 = 76 + 19 = 95 reais (A). B multiplica só por 2. C soma 38 + 2,5. D erra a vírgula."
+  },
+  {
+    "chave": "q113",
+    "id": "N9-MT-113",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Uma receita de pão leva 3/4 de xícara de leite. Rita vai fazer só metade da receita.",
+    "enunciado": "Quanto de leite ela vai usar?",
+    "alternativas": [
+      "3/8 de xícara",
+      "3/2 de xícara",
+      "1/4 de xícara",
+      "6/8 de xícara"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D26 (nível 6). Metade de 3/4 é 3/4 × 1/2 = 3/8 (A). B divide por 1/2, dobrando. C subtrai 1/2 de 3/4. D multiplica numerador e denominador por 2, obtendo uma fração equivalente a 3/4, e não a metade."
+  },
+  {
+    "chave": "q114",
+    "id": "N9-MT-114",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Uma corda de 12,6 m foi cortada em 3 pedaços iguais. Depois, de cada pedaço, Tito cortou 0,8 m para fazer um laço.",
+    "enunciado": "Quanto mede cada pedaço depois do corte do laço?",
+    "alternativas": [
+      "3,6 m",
+      "4,2 m",
+      "11,8 m",
+      "3,4 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D26 (nível 6). 12,6 ÷ 3 = 4,2 m; 4,2 − 0,8 = 3,4 m (D). B esquece o corte do laço. C tira o laço da corda inteira e não divide. A erra a subtração com vírgula."
+  },
+  {
+    "chave": "q115",
+    "id": "N9-MT-115",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa pesquisa sobre o esporte preferido, 2/5 dos estudantes escolheram futebol, 1/4 escolheu vôlei e os demais escolheram outros esportes.",
+    "enunciado": "Que fração dos estudantes escolheu outros esportes?",
+    "alternativas": [
+      "13/20",
+      "7/20",
+      "3/9",
+      "3/20"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D26 (nível 7). Futebol e vôlei: 2/5 + 1/4 = 8/20 + 5/20 = 13/20; os demais: 1 − 13/20 = 7/20 (B). A é a fração de futebol e vôlei. C soma numeradores e denominadores (3/9). D subtrai as frações (2/5 − 1/4) em vez de somar e tirar de 1."
+  },
+  {
+    "chave": "q116",
+    "id": "N9-MT-116",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Lúcia gastou 1/3 do salário com o aluguel e 1/4 do que restou com o mercado. Ainda sobraram R$ 1 200,00.",
+    "enunciado": "Qual é o salário de Lúcia?",
+    "alternativas": [
+      "R$ 2 880,00",
+      "R$ 2 400,00",
+      "R$ 1 800,00",
+      "R$ 4 800,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D26 (nível 7). Depois do aluguel restam 2/3 do salário; o mercado leva 1/4 disso (1/6 do salário); sobra 2/3 − 1/6 = 1/2 do salário = 1 200, logo o salário é 2 400 (B). A calcula 1/4 do salário inteiro, e não do resto (sobraria 5/12). C soma a metade de 1 200. D dobra a resposta certa."
+  },
+  {
+    "chave": "q117",
+    "id": "N9-MT-117",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Um tanque estava com 0,6 de sua capacidade ocupada com água. Depois que foram usados 45 litros, a água passou a ocupar 0,35 da capacidade.",
+    "enunciado": "Qual é a capacidade do tanque?",
+    "alternativas": [
+      "11,25 litros",
+      "75 litros",
+      "180 litros",
+      "225 litros"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D26 (nível 7). Os 45 litros correspondem a 0,6 − 0,35 = 0,25 da capacidade; 45 ÷ 0,25 = 180 litros (C). B divide 45 por 0,6. A multiplica 45 por 0,25. D erra a subtração (0,2) e faz 45 ÷ 0,2."
+  },
+  {
+    "chave": "q118",
+    "id": "N9-MT-118",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D36",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O gráfico mostra a temperatura máxima, em graus Celsius, em cada dia de uma semana numa cidade.",
+    "enunciado": "Em que dia a temperatura máxima foi mais alta?",
+    "alternativas": [
+      "Quarta-feira",
+      "Quinta-feira",
+      "Segunda-feira",
+      "Sexta-feira"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D36 (nível 2). O ponto mais alto da linha está na quarta-feira, com 31 °C (A). B é o segundo maior valor (29 °C). C é o menor valor. D é o último dia, não o maior.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"260\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"70.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"400.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66.0\" y1=\"220.0\" x2=\"70.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"224.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"66.0\" y1=\"194.3\" x2=\"400.0\" y2=\"194.3\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"194.3\" x2=\"70.0\" y2=\"194.3\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"198.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"66.0\" y1=\"168.6\" x2=\"400.0\" y2=\"168.6\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"168.6\" x2=\"70.0\" y2=\"168.6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"172.6\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"66.0\" y1=\"142.9\" x2=\"400.0\" y2=\"142.9\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"142.9\" x2=\"70.0\" y2=\"142.9\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"146.9\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">15</text><line x1=\"66.0\" y1=\"117.1\" x2=\"400.0\" y2=\"117.1\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"117.1\" x2=\"70.0\" y2=\"117.1\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"121.1\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"66.0\" y1=\"91.4\" x2=\"400.0\" y2=\"91.4\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"91.4\" x2=\"70.0\" y2=\"91.4\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"95.4\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">25</text><line x1=\"66.0\" y1=\"65.7\" x2=\"400.0\" y2=\"65.7\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"65.7\" x2=\"70.0\" y2=\"65.7\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"69.7\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"66.0\" y1=\"40.0\" x2=\"400.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"40.0\" x2=\"70.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">35</text><text x=\"36.0\" y=\"130.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 36.0 130.0)\">Temperatura (°C)</text><text x=\"103.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Seg</text><text x=\"169.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Ter</text><text x=\"235.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Qua</text><text x=\"301.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Qui</text><text x=\"367.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Sex</text><line x1=\"103.0\" y1=\"96.6\" x2=\"169.0\" y2=\"81.1\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"169.0\" y1=\"81.1\" x2=\"235.0\" y2=\"60.6\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"235.0\" y1=\"60.6\" x2=\"301.0\" y2=\"70.9\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"301.0\" y1=\"70.9\" x2=\"367.0\" y2=\"86.3\" stroke=\"#c0392b\" stroke-width=\"3\"/><circle cx=\"103.0\" cy=\"96.6\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"169.0\" cy=\"81.1\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"235.0\" cy=\"60.6\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"301.0\" cy=\"70.9\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"367.0\" cy=\"86.3\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/></svg>",
+    "figura_descricao": "Gráfico de linha da temperatura máxima: segunda 24 °C, terça 27 °C, quarta 31 °C, quinta 29 °C e sexta 26 °C."
+  },
+  {
+    "chave": "q119",
+    "id": "N9-MT-119",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D36",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "A tabela mostra quantos estudantes há em cada turma do 9º ano de uma escola.",
+    "enunciado": "Quantos estudantes a turma maior tem a mais que a turma menor?",
+    "alternativas": [
+      "3",
+      "7",
+      "35",
+      "4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D36 (nível 3). A maior é a Amarela (35) e a menor é a Verde (28): 35 − 28 = 7 (B). A compara a Amarela com a Azul. C dá só o maior valor. D compara a Verde com a Azul.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"210\" fill=\"#fff\"/><rect x=\"20\" y=\"20\" width=\"140\" height=\"34\" fill=\"#e8eef7\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"42.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Turma</text><rect x=\"160\" y=\"20\" width=\"110\" height=\"34\" fill=\"#e8eef7\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"42.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Estudantes</text><rect x=\"20\" y=\"54\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Azul</text><rect x=\"160\" y=\"54\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">32</text><rect x=\"20\" y=\"88\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Verde</text><rect x=\"160\" y=\"88\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">28</text><rect x=\"20\" y=\"122\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"144.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Amarela</text><rect x=\"160\" y=\"122\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"144.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">35</text><rect x=\"20\" y=\"156\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"178.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Lilás</text><rect x=\"160\" y=\"156\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"178.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">30</text></svg>",
+    "figura_descricao": "Tabela com o número de estudantes por turma: Azul 32, Verde 28, Amarela 35 e Lilás 30."
+  },
+  {
+    "chave": "q120",
+    "id": "N9-MT-120",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D36",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A tabela mostra o esporte preferido dos estudantes de uma escola, separados pelo turno em que estudam.",
+    "enunciado": "Quantos estudantes, ao todo, preferem vôlei?",
+    "alternativas": [
+      "18",
+      "32",
+      "14",
+      "44"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D36 (nível 4). Numa tabela de dupla entrada, o total do vôlei soma os dois turnos: 18 + 14 = 32 (B). A usa só a manhã. C usa só a tarde. D soma a tarde do futebol com a tarde do vôlei.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 176\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"176\" fill=\"#fff\"/><rect x=\"20\" y=\"20\" width=\"140\" height=\"34\" fill=\"#e8eef7\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"42.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Esporte</text><rect x=\"160\" y=\"20\" width=\"110\" height=\"34\" fill=\"#e8eef7\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"42.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Manhã</text><rect x=\"270\" y=\"20\" width=\"110\" height=\"34\" fill=\"#e8eef7\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"325.0\" y=\"42.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Tarde</text><rect x=\"20\" y=\"54\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Futebol</text><rect x=\"160\" y=\"54\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">25</text><rect x=\"270\" y=\"54\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"325.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">30</text><rect x=\"20\" y=\"88\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Vôlei</text><rect x=\"160\" y=\"88\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">18</text><rect x=\"270\" y=\"88\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"325.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">14</text><rect x=\"20\" y=\"122\" width=\"140\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"144.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Basquete</text><rect x=\"160\" y=\"122\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"144.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">12</text><rect x=\"270\" y=\"122\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"325.0\" y=\"144.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">9</text></svg>",
+    "figura_descricao": "Tabela de dupla entrada. Futebol: manhã 25, tarde 30. Vôlei: manhã 18, tarde 14. Basquete: manhã 12, tarde 9."
+  },
+  {
+    "chave": "q121",
+    "id": "N9-MT-121",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D36",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "O gráfico mostra quantos livros Davi leu em cada mês, de janeiro a abril.",
+    "enunciado": "Quantos livros Davi leu, em média, por mês?",
+    "alternativas": [
+      "5",
+      "28",
+      "9",
+      "7"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D36 (nível 7). Total: 6 + 9 + 5 + 8 = 28; média: 28 ÷ 4 = 7 (D). B para no total. C é o maior valor. A é o menor valor.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"250\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"210.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"210.0\" x2=\"370.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66.0\" y1=\"210.0\" x2=\"70.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"214.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"66.0\" y1=\"174.0\" x2=\"370.0\" y2=\"174.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"174.0\" x2=\"70.0\" y2=\"174.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"178.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">2</text><line x1=\"66.0\" y1=\"138.0\" x2=\"370.0\" y2=\"138.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"138.0\" x2=\"70.0\" y2=\"138.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">4</text><line x1=\"66.0\" y1=\"102.0\" x2=\"370.0\" y2=\"102.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"102.0\" x2=\"70.0\" y2=\"102.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"106.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">6</text><line x1=\"66.0\" y1=\"66.0\" x2=\"370.0\" y2=\"66.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"66.0\" x2=\"70.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"70.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">8</text><line x1=\"66.0\" y1=\"30.0\" x2=\"370.0\" y2=\"30.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"30.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"34.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><text x=\"36.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 36.0 120.0)\">Livros lidos</text><rect x=\"85.0\" y=\"102.0\" width=\"45.0\" height=\"108.0\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"107.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Jan</text><rect x=\"160.0\" y=\"48.0\" width=\"45.0\" height=\"162.0\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"182.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Fev</text><rect x=\"235.0\" y=\"120.0\" width=\"45.0\" height=\"90.0\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"257.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Mar</text><rect x=\"310.0\" y=\"66.0\" width=\"45.0\" height=\"144.0\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"332.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Abr</text></svg>",
+    "figura_descricao": "Gráfico de colunas dos livros lidos: janeiro 6, fevereiro 9, março 5 e abril 8."
+  },
+  {
+    "chave": "q122",
+    "id": "N9-MT-122",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D36",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Os gráficos mostram quantas bicicletas uma loja vendeu de janeiro a abril, em 2025 e em 2026.",
+    "enunciado": "Em que mês as vendas mais aumentaram de 2025 para 2026?",
+    "alternativas": [
+      "Fevereiro",
+      "Março",
+      "Abril",
+      "Janeiro"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D36 (nível 6). Diferenças de 2025 para 2026: janeiro +2, fevereiro +10, março −2, abril +5. O maior aumento foi em fevereiro (A). B é o mês de maior venda em 2025, mas lá as vendas caíram. C tem o segundo maior aumento. D tem o menor aumento.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 260\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"260\" fill=\"#fff\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"210.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"214.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"56.0\" y1=\"187.5\" x2=\"360.0\" y2=\"187.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"187.5\" x2=\"60.0\" y2=\"187.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"191.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"56.0\" y1=\"165.0\" x2=\"360.0\" y2=\"165.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"165.0\" x2=\"60.0\" y2=\"165.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"169.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"56.0\" y1=\"142.5\" x2=\"360.0\" y2=\"142.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"142.5\" x2=\"60.0\" y2=\"142.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"146.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">15</text><line x1=\"56.0\" y1=\"120.0\" x2=\"360.0\" y2=\"120.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"120.0\" x2=\"60.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"124.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"56.0\" y1=\"97.5\" x2=\"360.0\" y2=\"97.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"97.5\" x2=\"60.0\" y2=\"97.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"101.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">25</text><line x1=\"56.0\" y1=\"75.0\" x2=\"360.0\" y2=\"75.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"75.0\" x2=\"60.0\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"79.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"56.0\" y1=\"52.5\" x2=\"360.0\" y2=\"52.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"52.5\" x2=\"60.0\" y2=\"52.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"56.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">35</text><line x1=\"56.0\" y1=\"30.0\" x2=\"360.0\" y2=\"30.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"30.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52.0\" y=\"34.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">40</text><text x=\"26.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 26.0 120.0)\">Vendas</text><rect x=\"75.0\" y=\"120.0\" width=\"45.0\" height=\"90.0\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"97.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Jan</text><rect x=\"150.0\" y=\"97.5\" width=\"45.0\" height=\"112.5\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"172.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Fev</text><rect x=\"225.0\" y=\"75.0\" width=\"45.0\" height=\"135.0\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"247.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Mar</text><rect x=\"300.0\" y=\"142.5\" width=\"45.0\" height=\"67.5\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"322.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Abr</text><text x=\"210.0\" y=\"18.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2025</text><line x1=\"440.0\" y1=\"210.0\" x2=\"440.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"440.0\" y1=\"210.0\" x2=\"740.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"436.0\" y1=\"210.0\" x2=\"440.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"214.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"436.0\" y1=\"187.5\" x2=\"740.0\" y2=\"187.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"187.5\" x2=\"440.0\" y2=\"187.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"191.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"436.0\" y1=\"165.0\" x2=\"740.0\" y2=\"165.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"165.0\" x2=\"440.0\" y2=\"165.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"169.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"436.0\" y1=\"142.5\" x2=\"740.0\" y2=\"142.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"142.5\" x2=\"440.0\" y2=\"142.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"146.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">15</text><line x1=\"436.0\" y1=\"120.0\" x2=\"740.0\" y2=\"120.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"120.0\" x2=\"440.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"124.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"436.0\" y1=\"97.5\" x2=\"740.0\" y2=\"97.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"97.5\" x2=\"440.0\" y2=\"97.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"101.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">25</text><line x1=\"436.0\" y1=\"75.0\" x2=\"740.0\" y2=\"75.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"75.0\" x2=\"440.0\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"79.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"436.0\" y1=\"52.5\" x2=\"740.0\" y2=\"52.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"52.5\" x2=\"440.0\" y2=\"52.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"56.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">35</text><line x1=\"436.0\" y1=\"30.0\" x2=\"740.0\" y2=\"30.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"436.0\" y1=\"30.0\" x2=\"440.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"432.0\" y=\"34.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">40</text><text x=\"406.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 406.0 120.0)\">Vendas</text><rect x=\"455.0\" y=\"111.0\" width=\"45.0\" height=\"99.0\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"477.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Jan</text><rect x=\"530.0\" y=\"52.5\" width=\"45.0\" height=\"157.5\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"552.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Fev</text><rect x=\"605.0\" y=\"84.0\" width=\"45.0\" height=\"126.0\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"627.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Mar</text><rect x=\"680.0\" y=\"120.0\" width=\"45.0\" height=\"90.0\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"702.5\" y=\"228.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Abr</text><text x=\"590.0\" y=\"18.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2026</text></svg>",
+    "figura_descricao": "Dois gráficos de colunas lado a lado. 2025: janeiro 20, fevereiro 25, março 30, abril 15. 2026: janeiro 22, fevereiro 35, março 28, abril 20."
+  },
+  {
+    "chave": "q123",
+    "id": "N9-MT-123",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D36",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "O gráfico mostra a receita (o que entrou) e a despesa (o que saiu) de uma cooperativa, em mil reais, de janeiro a maio.",
+    "enunciado": "Em quantos desses meses a despesa foi maior que a receita?",
+    "alternativas": [
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D36 (nível 7). A linha da despesa fica acima da linha da receita só em fevereiro (66 contra 60) e em maio (70 contra 62): 2 meses (A). B nota só um deles. C conta também março, em que as linhas ficam próximas, mas a receita é maior. D conta todos os meses.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 260\"><rect x=\"0\" y=\"0\" width=\"540\" height=\"260\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"70.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"400.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66.0\" y1=\"220.0\" x2=\"70.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"224.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"66.0\" y1=\"197.5\" x2=\"400.0\" y2=\"197.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"197.5\" x2=\"70.0\" y2=\"197.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"201.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"66.0\" y1=\"175.0\" x2=\"400.0\" y2=\"175.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"175.0\" x2=\"70.0\" y2=\"175.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"179.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"66.0\" y1=\"152.5\" x2=\"400.0\" y2=\"152.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"152.5\" x2=\"70.0\" y2=\"152.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"156.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"66.0\" y1=\"130.0\" x2=\"400.0\" y2=\"130.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"130.0\" x2=\"70.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"134.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"66.0\" y1=\"107.5\" x2=\"400.0\" y2=\"107.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"107.5\" x2=\"70.0\" y2=\"107.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"111.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">50</text><line x1=\"66.0\" y1=\"85.0\" x2=\"400.0\" y2=\"85.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"85.0\" x2=\"70.0\" y2=\"85.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"89.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"66.0\" y1=\"62.5\" x2=\"400.0\" y2=\"62.5\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"62.5\" x2=\"70.0\" y2=\"62.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"66.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">70</text><line x1=\"66.0\" y1=\"40.0\" x2=\"400.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"66.0\" y1=\"40.0\" x2=\"70.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\">80</text><text x=\"36.0\" y=\"130.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 36.0 130.0)\">Mil reais</text><text x=\"103.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Jan</text><text x=\"169.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Fev</text><text x=\"235.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Mar</text><text x=\"301.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Abr</text><text x=\"367.0\" y=\"238.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">Mai</text><line x1=\"103.0\" y1=\"107.5\" x2=\"169.0\" y2=\"85.0\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><line x1=\"169.0\" y1=\"85.0\" x2=\"235.0\" y2=\"96.2\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><line x1=\"235.0\" y1=\"96.2\" x2=\"301.0\" y2=\"62.5\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><line x1=\"301.0\" y1=\"62.5\" x2=\"367.0\" y2=\"80.5\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><circle cx=\"103.0\" cy=\"107.5\" r=\"4.5\" fill=\"#1f5fa8\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"169.0\" cy=\"85.0\" r=\"4.5\" fill=\"#1f5fa8\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"235.0\" cy=\"96.2\" r=\"4.5\" fill=\"#1f5fa8\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"301.0\" cy=\"62.5\" r=\"4.5\" fill=\"#1f5fa8\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"367.0\" cy=\"80.5\" r=\"4.5\" fill=\"#1f5fa8\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"103.0\" y1=\"118.8\" x2=\"109.5\" y2=\"114.1\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"113.6\" y1=\"111.2\" x2=\"120.1\" y2=\"106.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"124.1\" y1=\"103.6\" x2=\"130.6\" y2=\"99.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"134.7\" y1=\"96.0\" x2=\"141.2\" y2=\"91.4\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"145.3\" y1=\"88.5\" x2=\"151.8\" y2=\"83.8\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"155.9\" y1=\"80.9\" x2=\"162.4\" y2=\"76.3\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"166.4\" y1=\"73.3\" x2=\"169.0\" y2=\"71.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"169.0\" y1=\"71.5\" x2=\"176.0\" y2=\"75.3\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"180.4\" y1=\"77.7\" x2=\"187.4\" y2=\"81.6\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"191.8\" y1=\"84.0\" x2=\"198.8\" y2=\"87.8\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"203.2\" y1=\"90.2\" x2=\"210.3\" y2=\"94.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"214.7\" y1=\"96.4\" x2=\"221.7\" y2=\"100.2\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"226.1\" y1=\"102.6\" x2=\"233.1\" y2=\"106.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"235.0\" y1=\"107.5\" x2=\"242.7\" y2=\"105.4\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"247.5\" y1=\"104.1\" x2=\"255.3\" y2=\"102.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"260.1\" y1=\"100.7\" x2=\"267.8\" y2=\"98.6\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"272.6\" y1=\"97.2\" x2=\"280.3\" y2=\"95.1\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"285.2\" y1=\"93.8\" x2=\"292.9\" y2=\"91.7\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"297.7\" y1=\"90.4\" x2=\"301.0\" y2=\"89.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"301.0\" y1=\"89.5\" x2=\"308.4\" y2=\"86.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"313.0\" y1=\"84.6\" x2=\"320.4\" y2=\"81.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"325.1\" y1=\"79.7\" x2=\"332.5\" y2=\"76.6\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"337.1\" y1=\"74.7\" x2=\"344.5\" y2=\"71.7\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"349.1\" y1=\"69.8\" x2=\"356.5\" y2=\"66.8\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"361.2\" y1=\"64.9\" x2=\"367.0\" y2=\"62.5\" stroke=\"#c0392b\" stroke-width=\"3\"/><circle cx=\"103.0\" cy=\"118.8\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"169.0\" cy=\"71.5\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"235.0\" cy=\"107.5\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"301.0\" cy=\"89.5\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"367.0\" cy=\"62.5\" r=\"4.5\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"420.0\" y1=\"60.0\" x2=\"450.0\" y2=\"60.0\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"458.0\" y=\"65.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Receita</text><line x1=\"420.0\" y1=\"90.0\" x2=\"428.0\" y2=\"90.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"433.0\" y1=\"90.0\" x2=\"441.0\" y2=\"90.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"446.0\" y1=\"90.0\" x2=\"450.0\" y2=\"90.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"458.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Despesa</text></svg>",
+    "figura_descricao": "Gráfico com duas linhas. Receita (linha contínua): janeiro 50, fevereiro 60, março 55, abril 70, maio 62. Despesa (linha tracejada): janeiro 45, fevereiro 66, março 50, abril 58, maio 70."
+  },
+  {
+    "chave": "q124",
+    "id": "N9-MT-124",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, cada unidade foi dividida ao meio.",
+    "enunciado": "Que número o ponto P representa?",
+    "alternativas": [
+      "2,5",
+      "1,2",
+      "1,5",
+      "0,5"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D17 (nível 4). P fica na marca do meio entre 1 e 2: 1 + 0,5 = 1,5 (C). B lê a marca como décimos. A conta uma unidade a mais. D esquece a parte inteira.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 120\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"120\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"70.0\" x2=\"460.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"60.0\" x2=\"30.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"100.0\" y1=\"64.0\" x2=\"100.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"170.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1</text><line x1=\"240.0\" y1=\"64.0\" x2=\"240.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"310.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><line x1=\"380.0\" y1=\"64.0\" x2=\"380.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"450.0\" y1=\"60.0\" x2=\"450.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"450.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3</text><circle cx=\"240.0\" cy=\"70.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"240.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica de 0 a 3, com cada unidade dividida em 2 partes iguais. O ponto P está na marca do meio entre 1 e 2."
+  },
+  {
+    "chave": "q125",
+    "id": "N9-MT-125",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, cada unidade foi dividida em 4 partes iguais, e estão marcados os pontos M, N, T e R.",
+    "enunciado": "Qual ponto representa o número 0,25?",
+    "alternativas": [
+      "T",
+      "N",
+      "M",
+      "R"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D17 (nível 5). 0,25 = 1/4: a primeira marca depois do 0 (C). B é 0,5. A é 0,75. D é 1,25, que tem o mesmo 25 depois da vírgula.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 120\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"120\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"70.0\" x2=\"460.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"60.0\" x2=\"30.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"82.5\" y1=\"64.0\" x2=\"82.5\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"135.0\" y1=\"64.0\" x2=\"135.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"187.5\" y1=\"64.0\" x2=\"187.5\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"240.0\" y1=\"60.0\" x2=\"240.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"240.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1</text><line x1=\"292.5\" y1=\"64.0\" x2=\"292.5\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"345.0\" y1=\"64.0\" x2=\"345.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"397.5\" y1=\"64.0\" x2=\"397.5\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"450.0\" y1=\"60.0\" x2=\"450.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"450.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2</text><circle cx=\"82.5\" cy=\"70.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"82.5\" y=\"52.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">M</text><circle cx=\"135.0\" cy=\"70.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"135.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">N</text><circle cx=\"187.5\" cy=\"70.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"187.5\" y=\"52.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">T</text><circle cx=\"292.5\" cy=\"70.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"292.5\" y=\"52.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">R</text></svg>",
+    "figura_descricao": "Reta numérica de 0 a 2, com cada unidade dividida em 4 partes iguais. Pontos: M em 0,25, N em 0,5, T em 0,75 e R em 1,25."
+  },
+  {
+    "chave": "q126",
+    "id": "N9-MT-126",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Os números −1,2; 0,8; −0,3 e 1,5 foram marcados numa reta numérica.",
+    "enunciado": "Qual deles fica mais perto do zero?",
+    "alternativas": [
+      "1,5",
+      "0,8",
+      "−1,2",
+      "−0,3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D17 (nível 6). A distância até o zero não depende do sinal: 0,3 é a menor (D). B é o positivo mais perto, mas está a 0,8. C é o menor número, não o mais perto. A é o maior."
+  },
+  {
+    "chave": "q127",
+    "id": "N9-MT-127",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "O número −7/3 vai ser marcado numa reta numérica.",
+    "enunciado": "Entre quais números inteiros ele fica?",
+    "alternativas": [
+      "Entre −3 e −2",
+      "Entre −2 e −1",
+      "Entre 2 e 3",
+      "Entre −7 e −3"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D17 (nível 7). −7/3 = −2,33…, que fica à esquerda de −2 e à direita de −3 (A). B arredonda para o lado errado. C esquece o sinal. D usa os números da fração."
+  },
+  {
+    "chave": "q128",
+    "id": "N9-MT-128",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 7,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, cada unidade foi dividida em 4 partes iguais.",
+    "enunciado": "Que fração o ponto Q representa?",
+    "alternativas": [
+      "−5/4",
+      "−1/4",
+      "−3/4",
+      "3/4"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D17 (nível 7). Q está na primeira marca depois do −1, indo para a direita: −1 + 1/4 = −3/4 (C). B conta as marcas a partir do 0 de forma errada. A conta para a esquerda do −1. D esquece o sinal.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 120\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"120\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"70.0\" x2=\"460.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"60.0\" x2=\"30.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"30.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">−2</text><line x1=\"65.0\" y1=\"64.0\" x2=\"65.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"64.0\" x2=\"100.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"135.0\" y1=\"64.0\" x2=\"135.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"170.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">−1</text><line x1=\"205.0\" y1=\"64.0\" x2=\"205.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"240.0\" y1=\"64.0\" x2=\"240.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"275.0\" y1=\"64.0\" x2=\"275.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"310.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">0</text><line x1=\"345.0\" y1=\"64.0\" x2=\"345.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"380.0\" y1=\"64.0\" x2=\"380.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"415.0\" y1=\"64.0\" x2=\"415.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"450.0\" y1=\"60.0\" x2=\"450.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"450.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">1</text><circle cx=\"205.0\" cy=\"70.0\" r=\"6.0\" fill=\"#c0392b\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"205.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Q</text></svg>",
+    "figura_descricao": "Reta numérica de −2 a 1, com cada unidade dividida em 4 partes iguais. O ponto Q está na primeira marca à direita do −1."
+  }
+]

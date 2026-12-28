@@ -94,8 +94,13 @@ def avaliar(
     variantes_da_semente: Callable[[str], list[Questao]],
     *,
     renderizar: bool = True,
+    questoes_do_descritor: Callable[[str, str, str], list[Questao]] | None = None,
 ) -> tuple[list[Questao], Relatorio]:
-    """Aplica o portão completo da sessão; não grava. Devolve as questões aprovadas e o relatório."""
+    """Aplica o portão completo da sessão; não grava. Devolve as questões aprovadas e o relatório.
+
+    A questão nova (sem semente) é comparada com as aceitas do lote e, com ``questoes_do_descritor``, com todas as
+    questões ativas do mesmo componente, ano e descritor no banco (spec 20261228-1400, D4).
+    """
     resolucao = _ler(pasta, "resolucao.json") or {}
     juiz = _ler(pasta, "juiz.json") or {}
     rel = Relatorio()
@@ -113,7 +118,14 @@ def avaliar(
             continue
         grupo = s.id if s is not None else f"{v['componente']}|{v['ano_avaliado']}|{v['descritor_codigo']}"
         if grupo not in aceitas_por_semente:
-            aceitas_por_semente[grupo] = list(variantes_da_semente(s.id)) if s is not None else []
+            if s is not None:
+                aceitas_por_semente[grupo] = list(variantes_da_semente(s.id))
+            elif questoes_do_descritor is not None:
+                aceitas_por_semente[grupo] = list(
+                    questoes_do_descritor(v["componente"], v["ano_avaliado"], v["descritor_codigo"])
+                )
+            else:
+                aceitas_por_semente[grupo] = []
         anteriores = aceitas_por_semente[grupo]
         ok, motivo, info, _ = portao_local(s, v, anteriores, renderizar=renderizar)
         if not ok:
@@ -150,6 +162,9 @@ def avaliar(
             if qid in usados:
                 rel.reprovadas[chave] = "id repetido no lote"
                 continue
+            if any(q.id == qid for q in anteriores):
+                rel.reprovadas[chave] = "id já existe no banco"
+                continue
         info.update({"modo": "sessao", "revisao": "sessao-claude", "resolver": r, "fidelidade": j})
         q = _questao(v, s, qid, info)
         usados.add(qid)
@@ -163,7 +178,16 @@ def carregar(pasta: Path, *, gravar: bool = True) -> Relatorio:
     """Avalia o lote contra o banco e grava as aprovadas em ``tutor.questoes`` (ids existentes não são sobrescritos)."""
     from deeptutor.edutrilha.banco_questoes import repositorio
 
-    aprovadas, rel = avaliar(pasta, repositorio.ver, repositorio.variantes_de)
+    from deeptutor.edutrilha.banco_questoes import cobertura
+
+    repositorio.exigir_banco_local()
+
+    def do_descritor(componente: str, ano: str, descritor: str) -> list[Questao]:
+        # banco + itens externos aprovados (livros/questoes-externas): a questão nova não repete nenhum deles
+        externas = [q for q in cobertura.externas(componente, ano) if q.descritor_codigo == descritor]
+        return repositorio.do_descritor(componente, ano, descritor) + externas
+
+    aprovadas, rel = avaliar(pasta, repositorio.ver, repositorio.variantes_de, questoes_do_descritor=do_descritor)
     if gravar and aprovadas:
         rel.gravadas = repositorio.gravar_varias(aprovadas)
     return rel

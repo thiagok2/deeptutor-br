@@ -1,0 +1,230 @@
+{
+ "q361": {
+  "resposta": "C",
+  "justificativa": "(2·2, 2·3)=(4,6).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q362": {
+  "resposta": "B",
+  "justificativa": "Novo segmento (0,0)-(9,0): 9 unidades.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q363": {
+  "resposta": "A",
+  "justificativa": "Multiplicar coordenadas por 2 amplia mantendo a forma.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q364": {
+  "resposta": "A",
+  "justificativa": "Metade de cada coordenada: (0,0),(2,0),(2,1),(0,1).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q365": {
+  "resposta": "B",
+  "justificativa": "(4·3, 1·3)=(12,3).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q366": {
+  "resposta": "C",
+  "justificativa": "(x,y)→(−x,−y): simetria em relação à origem, mesmo tamanho.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q367": {
+  "resposta": "D",
+  "justificativa": "Eixo x: (5,−2)→(5,2).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q368": {
+  "resposta": "C",
+  "justificativa": "Eixo y: (4,1); eixo x: (4,−1).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q369": {
+  "resposta": "C",
+  "justificativa": "Ponto com y=0: (3,0) não muda ao trocar o sinal do y.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q370": {
+  "resposta": "A",
+  "justificativa": "(2,3)→(−2,−3): troca os dois sinais, simetria na origem.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q371": {
+  "resposta": "B",
+  "justificativa": "Trocar só o sinal do x é reflexão no eixo y; no eixo x seria (3,−4).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q372": {
+  "resposta": "A",
+  "justificativa": "Deslizar sem girar nem virar: translação.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q373": {
+  "resposta": "A",
+  "justificativa": "Girar em torno do centro: rotação.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q374": {
+  "resposta": "D",
+  "justificativa": "Espelho: reflexão; forma e tamanho se mantêm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q375": {
+  "resposta": "B",
+  "justificativa": "(1+3, 2−2)=(4,0).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q376": {
+  "resposta": "B",
+  "justificativa": "Cada parte é a anterior girada 90°: 3 giros para as outras 3 partes.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q377": {
+  "resposta": "B",
+  "justificativa": "Raio=35/2=17,5 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q378": {
+  "resposta": "D",
+  "justificativa": "Circunferência: pontos à mesma distância do centro.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q379": {
+  "resposta": "C",
+  "justificativa": "Corda 3 m: círculo de raio 3 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q380": {
+  "resposta": "C",
+  "justificativa": "4 cm < 5 cm de raio: dentro.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q381": {
+  "resposta": "A",
+  "justificativa": "Compasso abre o raio: 10/2=5 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q382": {
+  "resposta": "D",
+  "justificativa": "Distância 10 < 6+6=12: as circunferências se cortam, há região comum.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q383": {
+  "resposta": "C",
+  "justificativa": "Alternos internos entre paralelas são congruentes.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q384": {
+  "resposta": "D",
+  "justificativa": "Meia volta: 180−70=110°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q385": {
+  "resposta": "C",
+  "justificativa": "Com paralelas, correspondentes seriam iguais; 72≠75, logo não paralelas.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q386": {
+  "resposta": "A",
+  "justificativa": "180/3=60°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q387": {
+  "resposta": "A",
+  "justificativa": "4+5=9<10, não fecha triângulo.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q388": {
+  "resposta": "D",
+  "justificativa": "x+2x+60=180 → x=40; 40° e 80°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q389": {
+  "resposta": "A",
+  "justificativa": "Diagonal forma triângulos, indeformáveis.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q390": {
+  "resposta": "D",
+  "justificativa": "Só o triângulo é rígido.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q391": {
+  "resposta": "D",
+  "justificativa": "Ripa na diagonal cria dois triângulos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q392": {
+  "resposta": "C",
+  "justificativa": "Pentágono: n−3=2 diagonais a partir de um vértice dividem em 3 triângulos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q393": {
+  "resposta": "D",
+  "justificativa": "Triângulo com lados fixos é único: rigidez.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q394": {
+  "resposta": "D",
+  "justificativa": "Primeiro passo: traçar a base, um dos lados, de 5 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q395": {
+  "resposta": "B",
+  "justificativa": "O arco marca os pontos a 4 cm daquela ponta.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q396": {
+  "resposta": "A",
+  "justificativa": "Base (II), arcos (III), ligar (I).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q397": {
+  "resposta": "B",
+  "justificativa": "O cruzamento dos arcos dista dos extremos os outros dois lados: terceiro vértice.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q398": {
+  "resposta": "C",
+  "justificativa": "2+3=5<7: os arcos não se alcançam.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

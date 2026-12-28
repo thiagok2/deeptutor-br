@@ -1,0 +1,442 @@
+[
+ {
+  "chave": "q366",
+  "texto_base": "No plano cartesiano, o primeiro número do par diz quanto andar para a direita e o segundo, quanto andar para cima, saindo da origem (0, 0).",
+  "enunciado": "Qual destes pontos fica sobre o eixo horizontal?",
+  "alternativas": [
+   "(6, 6)",
+   "(0, 6)",
+   "(6, 0)",
+   "(1, 6)"
+  ]
+ },
+ {
+  "chave": "q367",
+  "texto_base": "No mapa do bairro desenhado no plano cartesiano, a padaria está no ponto (2, 5) e a farmácia no ponto (7, 5). Cada unidade vale um quarteirão.",
+  "enunciado": "Quantos quarteirões separam a padaria da farmácia?",
+  "alternativas": [
+   "10",
+   "7",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "chave": "q368",
+  "texto_base": "Lia devia marcar o ponto (2, 5), mas trocou a ordem e marcou (5, 2).",
+  "enunciado": "Onde ficou o ponto de Lia em relação ao ponto certo?",
+  "alternativas": [
+   "No mesmo lugar do ponto certo",
+   "3 unidades à esquerda e 3 acima",
+   "3 unidades à direita e 3 abaixo",
+   "5 unidades à direita e 2 abaixo"
+  ]
+ },
+ {
+  "chave": "q369",
+  "texto_base": "Uma caixa de sapato tem a forma de um paralelepípedo, que é um prisma de base retangular.",
+  "enunciado": "Quantas faces tem essa caixa?",
+  "alternativas": [
+   "8",
+   "4",
+   "6",
+   "12"
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "Uma pirâmide tem a base em forma de pentágono, com 5 lados.",
+  "enunciado": "Quantas arestas tem essa pirâmide?",
+  "alternativas": [
+   "10",
+   "5",
+   "6",
+   "15"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "Em prismas e pirâmides vale a relação: vértices + faces = arestas + 2. Um prisma tem 10 vértices e 7 faces.",
+  "enunciado": "Quantas arestas tem esse prisma?",
+  "alternativas": [
+   "17",
+   "15",
+   "12",
+   "5"
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "A placa de trânsito de PARE tem a forma de um polígono de 8 lados.",
+  "enunciado": "Como se chama esse polígono?",
+  "alternativas": [
+   "Octógono",
+   "Hexágono",
+   "Pentágono",
+   "Decágono"
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "Os favos de mel das abelhas têm a forma de hexágonos.",
+  "enunciado": "Quantos vértices tem um hexágono?",
+  "alternativas": [
+   "6",
+   "5",
+   "8",
+   "7"
+  ]
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Um polígono é regular quando tem todos os lados iguais e todos os ângulos iguais.",
+  "enunciado": "Qual destes polígonos é regular?",
+  "alternativas": [
+   "Triângulo de lados 3, 4 e 5 cm",
+   "Retângulo de 2 cm por 5 cm",
+   "Losango de ângulos 60° e 120°",
+   "Quadrado de lado 3 cm"
+  ]
+ },
+ {
+  "chave": "q375",
+  "texto_base": "Um polígono regular tem perímetro de 42 cm, e cada lado mede 7 cm.",
+  "enunciado": "Quantos lados ele tem e qual é o seu nome?",
+  "alternativas": [
+   "7 lados: heptágono",
+   "6 lados: hexágono",
+   "5 lados: pentágono",
+   "8 lados: octógono"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "Rui disse: \"Todo polígono que tem os lados iguais também tem os ângulos iguais.\"",
+  "enunciado": "Qual figura mostra que Rui está errado?",
+  "alternativas": [
+   "Um quadrado de lado 4 cm",
+   "Um losango que não é quadrado",
+   "Um triângulo equilátero",
+   "Um hexágono regular"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "Traçando todas as diagonais que saem de um mesmo vértice, um quadrilátero fica dividido em 2 triângulos e um pentágono, em 3 triângulos.",
+  "enunciado": "Em quantos triângulos fica dividido um hexágono?",
+  "alternativas": [
+   "6",
+   "4",
+   "3",
+   "5"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "As bandeirinhas da festa junina da escola são triângulos com os três lados medindo 20 cm.",
+  "enunciado": "Como esse triângulo se classifica quanto aos lados?",
+  "alternativas": [
+   "Obtusângulo",
+   "Escaleno",
+   "Retângulo",
+   "Equilátero"
+  ]
+ },
+ {
+  "chave": "q379",
+  "texto_base": "No projeto de artes, Gabi recortou de papel colorido uma figura de três pontas, medindo 4 cm, 6 cm e 7 cm de lado.",
+  "enunciado": "Que nome recebe a figura de Gabi, olhando só para as medidas dos lados?",
+  "alternativas": [
+   "Isósceles",
+   "Equilátero",
+   "Escaleno",
+   "Retângulo"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "Os ângulos de um triângulo medem 50°, 60° e 70°.",
+  "enunciado": "Como ele se classifica quanto aos ângulos?",
+  "alternativas": [
+   "Obtusângulo",
+   "Retângulo",
+   "Acutângulo",
+   "Equilátero"
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "A frente do telhado de uma casa forma um triângulo com dois lados de 5 m, base de 8 m e um ângulo de 106° no topo.",
+  "enunciado": "Como esse triângulo se classifica pelos lados e pelos ângulos?",
+  "alternativas": [
+   "Isósceles e obtusângulo",
+   "Escaleno e obtusângulo",
+   "Isósceles e acutângulo",
+   "Equilátero e retângulo"
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Lia quis desenhar um triângulo com dois ângulos retos. Ela traçou um segmento e, em cada ponta, uma linha formando ângulo reto com ele, as duas para o mesmo lado.",
+  "enunciado": "O que acontece com as duas linhas?",
+  "alternativas": [
+   "Se cruzam bem no meio do segmento.",
+   "Se encontram e formam um triângulo retângulo.",
+   "Se encontram e formam um triângulo isósceles.",
+   "Ficam paralelas e nunca se encontram."
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Um quadrilátero tem quatro ângulos retos, dois lados de 3 cm e dois lados de 5 cm.",
+  "enunciado": "Que quadrilátero é esse?",
+  "alternativas": [
+   "Losango",
+   "Quadrado",
+   "Retângulo",
+   "Trapézio"
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "Paralelogramo é o quadrilátero que tem os lados opostos paralelos.",
+  "enunciado": "Quantos pares de lados paralelos tem um paralelogramo?",
+  "alternativas": [
+   "4",
+   "1",
+   "0",
+   "2"
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "Quadrados e retângulos têm muitas propriedades em comum.",
+  "enunciado": "Qual propriedade todo quadrado tem, mas nem todo retângulo tem?",
+  "alternativas": [
+   "Lados opostos paralelos",
+   "Quatro ângulos retos",
+   "Quatro lados iguais",
+   "Duas diagonais"
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "Na aula, Caio afirmou: \"Todo losango é um paralelogramo.\"",
+  "enunciado": "A afirmação de Caio é verdadeira?",
+  "alternativas": [
+   "Sim, pois o losango tem os lados opostos paralelos.",
+   "Não, pois o losango não tem ângulos retos.",
+   "Sim, pois o losango tem quatro ângulos retos.",
+   "Não, pois só o quadrado é paralelogramo."
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Na malha quadriculada, um retângulo tem 2 quadradinhos de largura e 3 de altura. Ele vai ser ampliado com o dobro de cada medida.",
+  "enunciado": "Quais serão as novas medidas?",
+  "alternativas": [
+   "4 por 6",
+   "4 por 5",
+   "2 por 6",
+   "3 por 4"
+  ]
+ },
+ {
+  "chave": "q388",
+  "texto_base": "Um quadrado desenhado na malha tem 8 quadradinhos de lado. Davi vai reduzi-lo à metade.",
+  "enunciado": "Quantos quadradinhos de lado terá o quadrado reduzido?",
+  "alternativas": [
+   "2",
+   "6",
+   "16",
+   "4"
+  ]
+ },
+ {
+  "chave": "q389",
+  "texto_base": "Bia ampliou um desenho na malha. Um lado que media 3 quadradinhos passou a medir 9.",
+  "enunciado": "Quantas vezes o desenho foi ampliado?",
+  "alternativas": [
+   "3 vezes",
+   "6 vezes",
+   "9 vezes",
+   "2 vezes"
+  ]
+ },
+ {
+  "chave": "q390",
+  "texto_base": "Na malha, um triângulo tem base de 2 quadradinhos e altura de 3 quadradinhos. Ele vai ser ampliado 3 vezes.",
+  "enunciado": "Quais serão a base e a altura do triângulo ampliado?",
+  "alternativas": [
+   "Base 2 e altura 9",
+   "Base 5 e altura 6",
+   "Base 6 e altura 3",
+   "Base 6 e altura 9"
+  ]
+ },
+ {
+  "chave": "q391",
+  "texto_base": "Rafa ampliou um desenho na malha, dobrando todas as medidas dos lados.",
+  "enunciado": "O que acontece com os ângulos da figura?",
+  "alternativas": [
+   "Viram ângulos retos",
+   "Ficam com o dobro",
+   "Ficam com a metade",
+   "Continuam iguais"
+  ]
+ },
+ {
+  "chave": "q392",
+  "texto_base": "Um desenho de 4 por 6 quadradinhos foi transformado em outro de 8 por 9 quadradinhos.",
+  "enunciado": "Essa mudança é uma ampliação que mantém a forma do desenho?",
+  "alternativas": [
+   "Sim; a figura toda ficou maior.",
+   "Sim; as duas medidas aumentaram.",
+   "Não; a largura dobrou, e a altura não.",
+   "Não; a figura deveria diminuir."
+  ]
+ },
+ {
+  "chave": "q393",
+  "texto_base": "Para ampliar um desenho de 2 por 4 quadradinhos, Rafa somou 2 quadradinhos a cada medida e obteve 4 por 6. O desenho ficou deformado.",
+  "enunciado": "Por que o desenho ficou deformado?",
+  "alternativas": [
+   "A malha tinha quadradinhos pequenos.",
+   "Ampliar sempre deforma um desenho.",
+   "Devia ter somado 4 a cada medida.",
+   "Somou 2: a medida 2 dobrou, e a 4 não."
+  ]
+ },
+ {
+  "chave": "q394",
+  "texto_base": "Na aula de geometria, a turma usou régua e esquadro para traçar retas perpendiculares.",
+  "enunciado": "Que parte do esquadro garante o ângulo reto entre as retas?",
+  "alternativas": [
+   "As marcas de centímetro",
+   "A ponta mais fina",
+   "O lado mais comprido",
+   "O canto de ângulo reto"
+  ]
+ },
+ {
+  "chave": "q395",
+  "texto_base": "Os dois trilhos de uma linha de trem seguem lado a lado e nunca se encontram.",
+  "enunciado": "Os trilhos dão ideia de retas:",
+  "alternativas": [
+   "Perpendiculares",
+   "Paralelas",
+   "Que se cruzam inclinadas",
+   "Que formam ângulo reto"
+  ]
+ },
+ {
+  "chave": "q396",
+  "texto_base": "Para traçar uma reta paralela, Bia apoiou o esquadro na régua, traçou uma reta, deslizou o esquadro ao longo da régua e traçou outra.",
+  "enunciado": "Por que as duas retas ficam paralelas?",
+  "alternativas": [
+   "O esquadro desliza sem mudar a inclinação.",
+   "A régua é mais comprida que o esquadro.",
+   "O esquadro tem um ângulo de 90 graus.",
+   "A régua tem marcas de centímetro."
+  ]
+ },
+ {
+  "chave": "q397",
+  "texto_base": "Davi vai construir um retângulo de 5 cm por 3 cm com régua e esquadro. Ele já traçou a base de 5 cm.",
+  "enunciado": "Qual deve ser o próximo passo?",
+  "alternativas": [
+   "Traçar paralelas de 5 cm acima da base",
+   "Traçar perpendiculares de 3 cm nas duas pontas",
+   "Traçar uma diagonal de 8 cm na ponta",
+   "Traçar lados de 3 cm bem inclinados"
+  ]
+ },
+ {
+  "chave": "q398",
+  "texto_base": "No mapa, a Rua das Flores é paralela à Rua do Sol, e a Avenida Brasil é perpendicular à Rua do Sol.",
+  "enunciado": "Como é a Avenida Brasil em relação à Rua das Flores?",
+  "alternativas": [
+   "Inclinada, sem ângulo reto",
+   "Paralela",
+   "Perpendicular",
+   "Não dá para saber"
+  ]
+ },
+ {
+  "chave": "q399",
+  "texto_base": "Para construir um quadrado de 4 cm de lado, Rui traçou um lado, usou o esquadro para traçar dois lados perpendiculares de 4 cm nas pontas e fechou a figura. Lia traçou quatro lados de 4 cm sem usar o esquadro.",
+  "enunciado": "Qual construção pode não dar um quadrado?",
+  "alternativas": [
+   "A de Rui, pois pode sair um retângulo.",
+   "A de Lia, pois pode sair um losango.",
+   "Nenhuma, as duas sempre dão quadrado.",
+   "A de Rui, pois pode sair um trapézio."
+  ]
+ },
+ {
+  "chave": "q400",
+  "texto_base": "Com o esquadro, Duda traçou duas retas perpendiculares à mesma reta, passando por pontos diferentes dela.",
+  "enunciado": "Como são essas duas retas entre si?",
+  "alternativas": [
+   "Perpendiculares",
+   "Paralelas",
+   "Inclinadas uma para a outra",
+   "A mesma reta"
+  ]
+ },
+ {
+  "chave": "q401",
+  "texto_base": "Comandos para o robô, que começa na casa (0, 0) da malha:\n1. Ande 2 casas para a direita.\n2. Ande 3 casas para cima.",
+  "enunciado": "Em que casa o robô termina?",
+  "alternativas": [
+   "(2, 3)",
+   "(3, 2)",
+   "(5, 0)",
+   "(2, 0)"
+  ]
+ },
+ {
+  "chave": "q402",
+  "texto_base": "Para ir da porta até a mesa da professora, Lia escreveu o passo a passo:\n1. Ande 4 passos em frente.\n2. Vire à esquerda.\n3. Ande 2 passos.",
+  "enunciado": "Quantos passos Lia anda ao todo?",
+  "alternativas": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "chave": "q403",
+  "texto_base": "O robô começa na casa (1, 1), virado para a direita. Comandos:\n1. Ande 3 casas.\n2. Vire para cima e ande 2 casas.\n3. Vire para a esquerda e ande 1 casa.",
+  "enunciado": "Em que casa o robô termina?",
+  "alternativas": [
+   "(3, 2)",
+   "(4, 3)",
+   "(5, 3)",
+   "(3, 3)"
+  ]
+ },
+ {
+  "chave": "q404",
+  "texto_base": "O robô está na casa (0, 0) e precisa chegar à casa (2, 4). Há uma pedra na casa (0, 2), e o robô não pode passar por ela.",
+  "enunciado": "Qual sequência de comandos funciona?",
+  "alternativas": [
+   "Direita 4, depois cima 2",
+   "Cima 4, depois direita 2",
+   "Cima 2, direita 2, cima 2",
+   "Direita 2, depois cima 4"
+  ]
+ },
+ {
+  "chave": "q405",
+  "texto_base": "Davi escreveu um algoritmo para levar o robô de (0, 0) até (3, 2):\n1. Repita 3 vezes: ande 1 casa para a direita.\n2. Repita 3 vezes: ande 1 casa para cima.",
+  "enunciado": "Onde está o erro do algoritmo?",
+  "alternativas": [
+   "Não há erro: chega a (3, 2).",
+   "No passo 1: devia repetir 2 vezes.",
+   "Na ordem: devia subir antes.",
+   "No passo 2: devia repetir 2 vezes."
+  ]
+ }
+]

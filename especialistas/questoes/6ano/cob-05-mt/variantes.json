@@ -1,0 +1,458 @@
+[
+ {
+  "chave": "q437",
+  "id": "N6-MT-437",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Numa caixa há 10 cartões iguais, numerados de 1 a 10. Um cartão será sorteado sem olhar.",
+  "enunciado": "Qual é a probabilidade de sair um número par?",
+  "alternativas": [
+   "1/10",
+   "1/2",
+   "1/5",
+   "2"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA30 (nível 1). São 5 pares em 10 cartões: 5/10 = 1/2 (B). A é a chance de um número só. C conta 2 casos. D não é probabilidade, que nunca passa de 1."
+ },
+ {
+  "chave": "q438",
+  "id": "N6-MT-438",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "A turma lançou um dado comum 60 vezes e anotou: o número 3 saiu 14 vezes.",
+  "enunciado": "O que se pode dizer sobre o número 3?",
+  "alternativas": [
+   "Saiu 1/6 das vezes, como sempre acontece.",
+   "Saiu 14/60 das vezes; então a chance dele é 14/60.",
+   "Saiu 14/60 das vezes; o esperado era perto de 10/60.",
+   "Saiu mais vezes, então o dado é viciado."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA30 (nível 2). A frequência foi 14/60, e a probabilidade é 1/6, que em 60 lançamentos dá cerca de 10 (C). B confunde frequência com probabilidade. A ignora o resultado. D tira conclusão forte de poucas jogadas."
+ },
+ {
+  "chave": "q439",
+  "id": "N6-MT-439",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Num saco há 4 bolas verdes e algumas bolas amarelas, todas iguais ao toque. A probabilidade de sortear uma verde é 1/3.",
+  "enunciado": "Quantas bolas amarelas há no saco?",
+  "alternativas": [
+   "8",
+   "4",
+   "12",
+   "3"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA30 (nível 3). Se 4 é um terço do total, o total é 12, e as amarelas são 12 − 4 = 8 (A). B acha que as cores estão empatadas. C é o total. D usa o denominador."
+ },
+ {
+  "chave": "q440",
+  "id": "N6-MT-440",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Um gráfico de colunas tem o título \"Esporte preferido dos alunos do 6º ano\". No eixo horizontal estão os esportes e, no vertical, o número de alunos. Embaixo está escrito: \"Fonte: pesquisa da turma, março\".",
+  "enunciado": "Qual é a variável estudada na pesquisa?",
+  "alternativas": [
+   "O número de alunos",
+   "O esporte preferido",
+   "O mês da pesquisa",
+   "A turma do 6º ano"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA31 (nível 1). A pesquisa quer saber o esporte preferido (B). A é a frequência de cada resposta. C é a data. D é o grupo pesquisado."
+ },
+ {
+  "chave": "q441",
+  "id": "N6-MT-441",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Embaixo de um gráfico do jornal sobre o consumo de água está escrito: \"Fonte: companhia de saneamento, 2025\".",
+  "enunciado": "Para que serve essa informação?",
+  "alternativas": [
+   "Mostrar de onde vieram os dados",
+   "Dizer o assunto do gráfico",
+   "Explicar as cores das colunas",
+   "Mostrar a unidade do eixo vertical"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA31 (nível 2). A fonte diz quem produziu os dados (A). B é o título. C é a legenda. D é o nome do eixo."
+ },
+ {
+  "chave": "q442",
+  "id": "N6-MT-442",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Resultado da pesquisa do esporte preferido, com 30 alunos:\n\nEsporte | Alunos\nFutebol | 12\nVôlei | 8\nBasquete | 5\nNatação | 5",
+  "enunciado": "Que fração da turma prefere vôlei?",
+  "alternativas": [
+   "8/12",
+   "8/30",
+   "1/8",
+   "8/22"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA31 (nível 2). A frequência do vôlei é 8, num total de 30 (B). A compara com o futebol. C confunde com 1 em 8. D tira o vôlei do total."
+ },
+ {
+  "chave": "q443",
+  "id": "N6-MT-443",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Um gráfico mostra, em cada mês, uma coluna azul e uma coluna laranja, lado a lado. Uma é dos meninos e a outra, das meninas.",
+  "enunciado": "Que parte do gráfico diz qual cor é de quem?",
+  "alternativas": [
+   "A legenda",
+   "O título",
+   "A fonte",
+   "O eixo vertical"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA31 (nível 2). A legenda explica as cores (A). B diz o assunto. C diz de onde vêm os dados. D mostra os valores."
+ },
+ {
+  "chave": "q444",
+  "id": "N6-MT-444",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Rui recebeu um gráfico com três colunas, de alturas 10, 25 e 15. O gráfico não tem título, e os eixos não têm nome. Ele disse: \"Entendi tudo.\"",
+  "enunciado": "O que falta para saber o que o gráfico mostra?",
+  "alternativas": [
+   "Números maiores no eixo",
+   "Mais colunas no gráfico",
+   "Cores diferentes nas colunas",
+   "O título e os nomes dos eixos"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA31 (nível 3). Sem título e sem nome nos eixos não se sabe o que foi medido nem de quê (D). B, C e A não dizem o que os números significam."
+ },
+ {
+  "chave": "q445",
+  "id": "N6-MT-445",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Num gráfico de colunas do jornal, o eixo vertical começa em 50, e não em 0. A coluna de uma loja marca 55, e a de outra, 60. A segunda coluna parece ter o dobro da altura da primeira.",
+  "enunciado": "O que está acontecendo com o gráfico?",
+  "alternativas": [
+   "A segunda loja vendeu o dobro.",
+   "O eixo cortado aumenta a diferença.",
+   "A primeira loja vendeu mais.",
+   "As colunas estão com a cor trocada."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA31 (nível 3). Começando em 50, as colunas mostram só 5 e 10, e a diferença de 55 para 60 parece enorme (B). A acredita na aparência. C inverte os valores. D não explica a altura."
+ },
+ {
+  "chave": "q446",
+  "id": "N6-MT-446",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Consumo de água da escola, em metros cúbicos:\n\nMês | Consumo\nJaneiro | 40\nFevereiro | 55\nMarço | 50\nAbril | 35",
+  "enunciado": "Em que mês a escola gastou mais água?",
+  "alternativas": [
+   "Fevereiro",
+   "Março",
+   "Janeiro",
+   "Abril"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA32 (nível 1). O maior valor é 55, em fevereiro (A). B é o segundo maior. C e D são menores."
+ },
+ {
+  "chave": "q447",
+  "id": "N6-MT-447",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Material reciclável recolhido na campanha da escola, em quilos:\n\nMaterial | Quilos\nPapel | 30\nPlástico | 45\nVidro | 15\nMetal | 10",
+  "enunciado": "Que material foi mais recolhido?",
+  "alternativas": [
+   "Papel",
+   "Plástico",
+   "Vidro",
+   "Metal"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA32 (nível 1). Plástico, com 45 kg (B). A é o segundo. C e D são os menores."
+ },
+ {
+  "chave": "q448",
+  "id": "N6-MT-448",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Consumo de energia na casa de Lia, em quilowatts-hora:\n\nMês | Consumo\nMaio | 120\nJunho | 150\nJulho | 160",
+  "enunciado": "O que aconteceu com o consumo nesses meses?",
+  "alternativas": [
+   "Diminuiu a cada mês",
+   "Aumentou a cada mês",
+   "Ficou sempre igual",
+   "Subiu e depois caiu"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA32 (nível 1). 120, 150, 160: sempre maior (B). A inverte. C ignora os valores. D não confere com julho."
+ },
+ {
+  "chave": "q449",
+  "id": "N6-MT-449",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Garrafas PET recolhidas pelo 6º ano:\n\nTurno | Garrafas\nManhã | 120\nTarde | 80",
+  "enunciado": "Quantas garrafas a turma da manhã recolheu a mais que a da tarde?",
+  "alternativas": [
+   "40",
+   "200",
+   "120",
+   "80"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA32 (nível 2). 120 − 80 = 40 (A). B soma. C e D são os valores da tabela."
+ },
+ {
+  "chave": "q450",
+  "id": "N6-MT-450",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Árvores plantadas no bairro:\n\nAno | Árvores\n2023 | 50\n2024 | 80\n2025 | 110",
+  "enunciado": "Qual conclusão está de acordo com a tabela?",
+  "alternativas": [
+   "Em 2025 plantaram o dobro de 2023.",
+   "O plantio dobrou a cada ano.",
+   "O plantio cresceu 30 árvores por ano.",
+   "O plantio vai parar em 2026."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA32 (nível 3). 50 → 80 → 110: mais 30 a cada ano (C). B: 80 não é o dobro de 50. A: o dobro de 50 seria 100, e foram 110. D não tem base na tabela."
+ },
+ {
+  "chave": "q451",
+  "id": "N6-MT-451",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA33",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A turma quer descobrir qual é a fruta preferida dos alunos do 6º ano.",
+  "enunciado": "Qual pergunta deve estar no questionário?",
+  "alternativas": [
+   "Qual é a fruta mais cara?",
+   "Você come frutas na escola?",
+   "Quantas frutas tem na feira?",
+   "Qual é a sua fruta preferida?"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA33 (nível 1). A pergunta deve tratar da preferência de cada aluno (D). B só admite sim ou não. C e A não são sobre a preferência dos alunos."
+ },
+ {
+  "chave": "q452",
+  "id": "N6-MT-452",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA33",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na planilha da pesquisa, cada linha é um aluno e cada coluna é uma informação: Nome, Idade e Esporte.",
+  "enunciado": "Onde se anota a idade de Rui?",
+  "alternativas": [
+   "Na coluna Nome, linha de cima",
+   "Na linha Idade, coluna Rui",
+   "Na linha de Rui, coluna Idade",
+   "Numa linha nova, sem nome"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA33 (nível 1). A informação de Rui fica na linha dele, na coluna da idade (C). B inverte linha e coluna. A e D perdem a ligação entre aluno e idade."
+ },
+ {
+  "chave": "q453",
+  "id": "N6-MT-453",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA33",
+  "nivel": 2,
+  "bloom": "AVALIAR",
+  "texto_base": "A turma quer saber quanto tempo os alunos do 6º ano passam no celular por dia. Duda sugeriu perguntar só aos seus amigos.",
+  "enunciado": "Qual é o melhor jeito de coletar os dados?",
+  "alternativas": [
+   "Perguntar só aos amigos de Duda",
+   "Perguntar a todos os alunos do 6º ano",
+   "Perguntar só a quem tem celular novo",
+   "Perguntar aos professores da escola"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA33 (nível 2). Para falar do 6º ano, é preciso ouvir todos os alunos do 6º ano (B). A e C escolhem só uma parte, que pode não representar a turma. D pergunta a outro grupo."
+ },
+ {
+  "chave": "q454",
+  "id": "N6-MT-454",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA33",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na planilha, a coluna Votos tem os valores 12, 8 e 5. A última célula da coluna deve mostrar o total de votos.",
+  "enunciado": "O que deve aparecer nessa célula?",
+  "alternativas": [
+   "A diferença: 7",
+   "O maior valor: 12",
+   "O menor valor: 5",
+   "A soma da coluna: 25"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA33 (nível 2). Total é a soma: 12 + 8 + 5 = 25 (D). B e C pegam um só valor. A subtrai."
+ },
+ {
+  "chave": "q455",
+  "id": "N6-MT-455",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA33",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "A turma quer saber se os alunos dormem o suficiente antes da aula.",
+  "enunciado": "Qual plano de pesquisa é o melhor?",
+  "alternativas": [
+   "Perguntar a cada um a hora de dormir e de acordar",
+   "Perguntar quem gosta de dormir até mais tarde",
+   "Contar quantos alunos bocejam na primeira aula",
+   "Perguntar a hora de dormir só aos atrasados"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA33 (nível 3). Com a hora de dormir e de acordar de todos, dá para calcular as horas de sono (A). B mede gosto, não sono. C é uma pista fraca. D ouve só um grupo."
+ },
+ {
+  "chave": "q456",
+  "id": "N6-MT-456",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA34",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Fluxograma \"Lavar as mãos\":\n1. Abra a torneira.\n2. Molhe as mãos.\n3. Passe sabão e esfregue.\n4. Enxágue.\n5. Feche a torneira e seque as mãos.",
+  "enunciado": "Qual passo vem logo depois de \"Molhe as mãos\"?",
+  "alternativas": [
+   "Feche a torneira e seque as mãos.",
+   "Abra a torneira.",
+   "Enxágue.",
+   "Passe sabão e esfregue."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF06MA34 (nível 1). Depois do passo 2 vem o 3 (D). B vem antes. C e A vêm depois do passo 3."
+ },
+ {
+  "chave": "q457",
+  "id": "N6-MT-457",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA34",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Fluxograma da cantina:\n1. Pergunta: você tem dinheiro para o lanche?\n2. Se sim, compre o lanche na cantina.\n3. Se não, coma o lanche que trouxe de casa.",
+  "enunciado": "Rui está sem dinheiro. O que ele faz, seguindo o fluxograma?",
+  "alternativas": [
+   "Compra o lanche na cantina.",
+   "Come o lanche que trouxe de casa.",
+   "Pede dinheiro emprestado.",
+   "Fica sem lanche nesse dia."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA34 (nível 1). A resposta é não, então segue o caminho do passo 3 (B). A é o caminho do sim. C e D não estão no fluxograma."
+ },
+ {
+  "chave": "q458",
+  "id": "N6-MT-458",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA34",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Fluxograma da escola:\n1. Leia a nota do bimestre.\n2. Pergunta: a nota é maior ou igual a 6?\n3. Se sim: APROVADO no bimestre. Se não: RECUPERAÇÃO.",
+  "enunciado": "Para a nota 5,5, que resultado sai?",
+  "alternativas": [
+   "Depende do aluno",
+   "APROVADO",
+   "RECUPERAÇÃO",
+   "Nenhum dos dois"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF06MA34 (nível 2). 5,5 é menor que 6: o caminho é o do não (C). B arredonda a nota. A e D fogem do fluxograma."
+ },
+ {
+  "chave": "q459",
+  "id": "N6-MT-459",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA34",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Fluxograma:\n1. Comece com o número 1.\n2. Some 3.\n3. Pergunta: o resultado passou de 10?\n4. Se não, volte ao passo 2. Se sim, escreva o resultado.",
+  "enunciado": "Que número é escrito no fim?",
+  "alternativas": [
+   "13",
+   "10",
+   "12",
+   "16"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF06MA34 (nível 2). 1, 4, 7, 10 (ainda não passou de 10), 13 (A). B para no 10, que não passa de 10. C erra a soma. D soma uma vez a mais."
+ },
+ {
+  "chave": "q460",
+  "id": "N6-MT-460",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA34",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Fluxograma para atravessar a rua:\n1. Pergunta: o sinal está verde para o pedestre?\n2. Se não, espere e volte ao passo 1.\n3. Se sim, atravesse.\nLia disse que falta um cuidado importante.",
+  "enunciado": "Que mudança deixa o fluxograma mais seguro?",
+  "alternativas": [
+   "Tirar a pergunta sobre o sinal",
+   "Perguntar \"vem carro?\" antes de atravessar",
+   "Atravessar logo, sem esperar",
+   "Esperar o sinal ficar vermelho"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF06MA34 (nível 3). Mesmo com o sinal verde, é preciso conferir se vem carro antes de atravessar (B). A e C tiram cuidados. D inverte o sinal do pedestre."
+ }
+]

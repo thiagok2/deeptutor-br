@@ -1,0 +1,332 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "CORURIPE. Um grupo de voluntários plantou 500 mudas de árvores nativas às margens do rio, no sábado, para proteger a nascente que abastece a cidade.",
+  "enunciado": "Onde as mudas foram plantadas?",
+  "alternativas": [
+   "Às margens do rio",
+   "Na praça da cidade",
+   "No pátio da escola",
+   "Dentro da nascente"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "A ponte que liga dois bairros de uma cidade do litoral foi interditada ontem pela Defesa Civil, depois que moradores notaram rachaduras na estrutura. Os ônibus estão fazendo um desvio de 4 km. A prefeitura promete uma vistoria até sexta-feira.",
+  "enunciado": "Por que a ponte foi interditada?",
+  "alternativas": [
+   "Porque a ponte liga dois bairros.",
+   "Porque os ônibus passaram a fazer um desvio.",
+   "Porque a prefeitura marcou uma vistoria.",
+   "Porque moradores notaram rachaduras na estrutura."
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Lide de uma notícia: \"Na madrugada de terça-feira, um caminhão carregado de laranjas tombou na rodovia que liga Arapiraca a Palmeira dos Índios. O motorista não se feriu.\"",
+  "enunciado": "Que pergunta do lide a notícia ainda não respondeu?",
+  "alternativas": [
+   "O que o caminhão levava?",
+   "Quando o caminhão tombou?",
+   "Onde o caminhão tombou?",
+   "Por que o caminhão tombou?"
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "Manchete: \"INACREDITÁVEL! Gato de rua invade loja e CAUSA CAOS no centro!\"",
+  "enunciado": "Qual é o objetivo principal dessa manchete?",
+  "alternativas": [
+   "Informar o fato com precisão e calma",
+   "Chamar a atenção do leitor com exagero",
+   "Explicar as causas do problema",
+   "Apresentar dados de uma pesquisa"
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "Dois jornais sobre o mesmo fato:\nJornal 1: \"Escola municipal tem telhado danificado após chuva; aulas seguem em outro prédio.\"\nJornal 2: \"DESCASO TOTAL: telhado DESABA e crianças ficam ao relento!\"",
+  "enunciado": "O que distingue a proposta do jornal 2?",
+  "alternativas": [
+   "Ele dá mais informações que o jornal 1.",
+   "Ele exagera o fato para provocar indignação.",
+   "Ele é mais imparcial que o jornal 1.",
+   "Ele informa onde as aulas vão continuar."
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Sobre a mesma obra, dois veículos publicaram:\nJornal: \"Obra da creche custou o dobro do previsto, segundo contratos obtidos pela reportagem; moradores contam que ela está parada há um ano.\"\nSite: \"ESCÂNDALO! Dinheiro da creche SUMIU!\"",
+  "enunciado": "Qual comparação entre as duas publicações é mais adequada?",
+  "alternativas": [
+   "O site é mais completo, porque vai direto ao ponto.",
+   "O jornal cita suas fontes; o site acusa sem provas.",
+   "Os dois são confiáveis, porque tratam da mesma obra.",
+   "O jornal é sensacionalista, porque fala em dobro."
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "Texto 1: \"Biblioteca do bairro recebe 2 mil livros doados.\"\nTexto 2: \"Em quatro páginas, com entrevistas de leitores, bibliotecários e números do município, a revista mostra como as bibliotecas de bairro estão mudando a rotina dos jovens.\"",
+  "enunciado": "Qual dos textos descreve uma reportagem?",
+  "alternativas": [
+   "O texto 2, porque aprofunda o tema com entrevistas e dados.",
+   "O texto 1, porque informa um fato recente.",
+   "O texto 1, porque é curto e direto.",
+   "Os dois, porque falam de bibliotecas."
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "O mesmo fato foi publicado de dois jeitos:\nNo rádio: \"Atenção, ouvinte: a feira livre deste domingo muda de lugar e vai para a praça da matriz.\"\nNo site: o mesmo aviso, com um mapa do novo local e a lista das ruas fechadas.",
+  "enunciado": "O que o site oferece que o rádio não oferece?",
+  "alternativas": [
+   "A informação mais rápida, no momento em que acontece.",
+   "Recursos visuais, como mapa e lista, para consultar com calma.",
+   "Uma voz que conversa diretamente com o ouvinte.",
+   "Uma opinião sobre a mudança da feira."
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Um aluno quer entender por que tantos jovens da cidade deixam de estudar. Ele encontrou:\nI. Uma notícia de 5 linhas: \"Evasão escolar cresce 8% no município\".\nII. Uma reportagem com depoimentos de alunos, de professores e dados de cinco anos.",
+  "enunciado": "Qual texto atende melhor ao objetivo dele, e por quê?",
+  "alternativas": [
+   "O II, porque explica causas e mostra diferentes pontos de vista.",
+   "O I, porque é mais curto e vai direto ao número.",
+   "O I, porque notícias são mais confiáveis que reportagens.",
+   "Os dois atendem igualmente, porque tratam do mesmo tema."
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "Cartaz: \"Vacina é proteção. Leve seu filho ao posto de saúde até o dia 30.\" Abaixo, o brasão da prefeitura.",
+  "enunciado": "Quem é o responsável pela campanha?",
+  "alternativas": [
+   "Uma fábrica de vacinas",
+   "A prefeitura",
+   "Um posto de saúde particular",
+   "Os pais dos alunos"
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "A mesma campanha contra a dengue foi feita em duas peças:\nCartaz: \"Sem água parada, sem mosquito.\"\nVídeo: uma família vira os vasos, tampa a caixa d'água e, no fim, aparece a mesma frase do cartaz.",
+  "enunciado": "O que as duas peças têm em comum?",
+  "alternativas": [
+   "O mesmo jeito de mostrar a mensagem, só com texto.",
+   "O mesmo slogan e o mesmo objetivo: evitar água parada.",
+   "A venda de um produto contra o mosquito.",
+   "O mesmo público-alvo: só crianças."
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Dois anúncios de tênis:\nAnúncio 1: \"9 em cada 10 adolescentes já escolheram o Tênis Raio. Só falta você!\"\nAnúncio 2: \"Tênis Trilha: solado testado por 500 km em laboratório.\"",
+  "enunciado": "Qual afirmação avalia corretamente as estratégias dos dois anúncios?",
+  "alternativas": [
+   "O 1 apela ao desejo de seguir o grupo; o 2 usa um dado sobre o produto.",
+   "O 1 usa um dado técnico; o 2 apela ao desejo de seguir o grupo.",
+   "Os dois usam só dados técnicos sobre o produto.",
+   "Os dois usam a fala de um atleta famoso."
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "Tirinha: o pai pergunta ao filho se ele arrumou o quarto. O filho responde: \"Arrumei!\". No último quadro, ele empurra a bagunça para baixo da cama.",
+  "enunciado": "Onde está o humor da tirinha?",
+  "alternativas": [
+   "O filho não entende a pergunta do pai.",
+   "O pai não sabe o que é um quarto arrumado.",
+   "O quarto já estava arrumado desde o início.",
+   "O filho diz que arrumou, mas só escondeu a bagunça."
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "Charge: um rio cheio de garrafas e sacolas. Um peixe, com um cartaz, diz: \"Procura-se: água.\"",
+  "enunciado": "Qual é a crítica da charge?",
+  "alternativas": [
+   "A falta de chuva na região",
+   "A poluição dos rios pelo lixo",
+   "A pesca proibida no rio",
+   "O excesso de peixes no rio"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Meme: foto de um aluno sorrindo, com a legenda: \"Eu quando o professor diz que a prova vai ser em dupla\". Abaixo, outra foto do mesmo aluno, assustado: \"Eu quando ele sorteia as duplas\".",
+  "enunciado": "O humor do meme depende de o leitor perceber que:",
+  "alternativas": [
+   "O aluno não gosta de fazer provas.",
+   "O aluno contava escolher um colega que o ajudasse.",
+   "O professor sorteia as notas da prova.",
+   "O aluno prefere fazer a prova sozinho."
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "Frase: \"Provavelmente vai chover no fim de semana.\"",
+  "enunciado": "A palavra \"provavelmente\" indica:",
+  "alternativas": [
+   "Tempo passado",
+   "Certeza absoluta",
+   "Ordem",
+   "Possibilidade"
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Duas frases de um comentário sobre o novo ginásio:\n1. \"O ginásio tem 500 lugares.\"\n2. \"Felizmente, o ginásio finalmente ficou pronto.\"",
+  "enunciado": "O que as palavras \"felizmente\" e \"finalmente\" mostram na frase 2?",
+  "alternativas": [
+   "Uma informação sobre o tamanho do ginásio.",
+   "A satisfação de quem escreve e a ideia de que a obra demorou.",
+   "Uma dúvida sobre a data de inauguração.",
+   "Que o ginásio é o maior da cidade."
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Um aluno escreveu num artigo de opinião: \"É óbvio que todos os jovens odeiam ler.\" A professora sugeriu reescrever.",
+  "enunciado": "Qual reescrita é mais adequada para um texto argumentativo cuidadoso?",
+  "alternativas": [
+   "\"É claro que todos os jovens odeiam ler.\"",
+   "\"Muitos jovens parecem ler pouco, segundo algumas pesquisas.\"",
+   "\"Com certeza nenhum jovem gosta de ler.\"",
+   "\"Todo mundo sabe que jovem não lê.\""
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Trecho: \"Naquela noite de São João, enquanto as fogueiras estalavam no terreiro, Zeca decidiu contar o segredo ao avô.\"",
+  "enunciado": "Quando acontece a cena?",
+  "alternativas": [
+   "Numa tarde de chuva",
+   "Numa manhã de domingo",
+   "No dia do aniversário do avô",
+   "Numa noite de São João"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Resumo de um conto: Lia quer participar do concurso de dança, mas a mãe proíbe, com medo de que ela se machuque. Lia treina escondida. No dia do concurso, a mãe aparece na plateia e aplaude.",
+  "enunciado": "Qual é o conflito do conto?",
+  "alternativas": [
+   "A falta de vagas no concurso de dança",
+   "O medo de Lia de se machucar",
+   "O desejo de Lia de dançar contra a proibição da mãe",
+   "A briga de Lia com as colegas de dança"
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Trecho: \"Marta abriu a porta devagar. Ela não sabia, mas o irmão estava escondido atrás do sofá, segurando o riso, pronto para dar o susto.\"",
+  "enunciado": "Que tipo de narrador conta a história?",
+  "alternativas": [
+   "Um narrador que só vê o que Marta vê",
+   "Marta, narrando em 1ª pessoa",
+   "O irmão, narrando em 1ª pessoa",
+   "Um narrador em 3ª pessoa que sabe o que a personagem ignora"
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Fábula (Esopo, recontada): o leão poupou um ratinho que o tinha acordado. Dias depois, preso numa rede, o leão foi salvo pelo ratinho, que roeu as cordas.",
+  "enunciado": "Que valor a fábula transmite?",
+  "alternativas": [
+   "Os animais pequenos devem fugir dos grandes.",
+   "Quem é forte não precisa de ninguém.",
+   "Uma boa ação pode ser retribuída, até por quem parece fraco.",
+   "É melhor não acordar quem está dormindo."
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Conto: Juca achou uma carteira com dinheiro no ônibus. Os amigos disseram para ele ficar com tudo. Juca procurou o dono pelo documento e devolveu a carteira. O dono ofereceu uma recompensa, mas Juca recusou.",
+  "enunciado": "Que valor o conto destaca?",
+  "alternativas": [
+   "A coragem de andar de ônibus sozinho",
+   "A amizade, porque Juca ouviu os amigos",
+   "A esperteza, porque Juca achou o dono",
+   "A honestidade, mesmo sem ganhar nada em troca"
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Crônica: no ponto de ônibus, uma senhora reclama dos jovens \"que só olham o celular\". Minutos depois, ela se atrapalha com o aplicativo do ônibus e um rapaz, de fone no ouvido, a ajuda com paciência. Ela agradece e guarda o celular em silêncio.",
+  "enunciado": "Que visão a crônica propõe sobre os jovens?",
+  "alternativas": [
+   "Que os mais velhos sempre têm razão sobre os jovens.",
+   "Que os jovens de fato só se interessam pelo celular.",
+   "Que um julgamento apressado pode ser desmentido pela convivência.",
+   "Que é falta de educação usar fone de ouvido em público."
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "Versos:\n\"Lá vem o vento ventando,\ncarregando a folha a voar.\"",
+  "enunciado": "Que som se repete no começo de várias palavras?",
+  "alternativas": [
+   "O som de \"r\"",
+   "O som de \"l\"",
+   "O som de \"f\"",
+   "O som de \"v\""
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Poema:\n\"Trem de ferro, trem de ferro,\ncorre, corre sem parar,\npassa ponte, passa serra,\nvai chegando devagar.\"",
+  "enunciado": "Que efeito a repetição de palavras produz no poema?",
+  "alternativas": [
+   "Imita o ritmo do trem andando nos trilhos.",
+   "Mostra que o trem está parado na estação.",
+   "Indica que o poeta esqueceu o que ia dizer.",
+   "Cria um clima de silêncio e tristeza."
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Poema visual: a palavra \"chuva\" aparece escrita várias vezes, de cima para baixo, em colunas, com as letras se espalhando na parte de baixo da página.",
+  "enunciado": "Qual é o efeito da forma desse poema?",
+  "alternativas": [
+   "As colunas servem só para economizar espaço na página.",
+   "A repetição mostra que o poeta não sabia outras palavras.",
+   "A disposição das palavras desenha a chuva caindo e molhando o chão.",
+   "A forma não tem relação com o sentido do poema."
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "Verbete: \"Jangada: embarcação de pesca feita de troncos ou tábuas, com vela triangular, usada no litoral do Nordeste.\"",
+  "enunciado": "Qual informação o verbete dá sobre a jangada?",
+  "alternativas": [
+   "Quanto custa uma jangada",
+   "Quem inventou a jangada",
+   "Do que ela é feita e onde é usada",
+   "Como se pesca em alto-mar"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Reportagem de ciência: \"O coração de um beija-flor pode bater mais de mil vezes por minuto. Para comparar, o coração de uma pessoa adulta em repouso bate cerca de 70 vezes.\"",
+  "enunciado": "Por que o texto compara com o coração humano?",
+  "alternativas": [
+   "Para ensinar a medir os batimentos do leitor.",
+   "Para mostrar que o beija-flor é doente.",
+   "Para ajudar o leitor a perceber como mil batidas é muito.",
+   "Para provar que as pessoas são mais fortes."
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Dois textos sobre o mesmo animal:\nI. \"A tartaruga-verde pode viver mais de 80 anos e volta à praia onde nasceu para pôr seus ovos.\"\nII. \"A tartaruga-verde é o bicho mais incrível do planeta e todo mundo devia amá-la!\"",
+  "enunciado": "Qual texto segue as características da divulgação científica, e por quê?",
+  "alternativas": [
+   "O II, porque desperta o interesse do leitor.",
+   "O I, porque traz informações que podem ser verificadas.",
+   "O II, porque fala diretamente com todo mundo.",
+   "Os dois, porque falam do mesmo animal."
+  ]
+ }
+]

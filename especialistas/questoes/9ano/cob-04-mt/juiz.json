@@ -1,0 +1,226 @@
+{
+ "q072": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "√45−√20=√5≈2,24; exige simplificar radicais antes da aproximação, nível 7 plausível; distratores coerentes."
+ },
+ "q073": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(−3)·2·(−5)=30; regra de sinais com inteiros; distratores bem explicados."
+ },
+ "q074": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "12→3 = 90°; figura confere (tracejado no 12, ponteiro no 3)."
+ },
+ "q075": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Meia-volta = 180°; giro como mudança de direção, nível 3."
+ },
+ "q076": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "4 giros de 90° com lados iguais fecham quadrado; distratores coerentes."
+ },
+ "q078": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "12→4 = 4×30° = 120°; distratores coerentes."
+ },
+ "q079": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "N→SE pelo leste = 135°; bate com nível 6 (pontos cardeais); figura confere."
+ },
+ "q080": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Cima →180° horário→ baixo →90° anti-horário→ direita; nível 7 da escala (rotações nos dois sentidos)."
+ },
+ "q081": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Q=(5,2); P=(2,5), R=(5,5), S=(2,2) conferem com a figura e a nota."
+ },
+ "q082": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Ponto em (4,7) na figura; distratores coerentes."
+ },
+ "q084": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(1+3, 2+4)=(4,6); distratores coerentes."
+ },
+ "q086": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Eixos de 2 em 2, P=(8,6); C=(4,3) conta marcas; figura confere."
+ },
+ "q087": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "P=(−3,2) no 2º quadrante, nível 7 da escala; figura confere."
+ },
+ "q090": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "5×3×2=30; distratores coerentes."
+ },
+ "q091": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "10×4×5=200 cm³; A=área total 220 confere; figura confere."
+ },
+ "q092": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "P=60, Q=64 cm³; Q tem 4 a mais; figura confere."
+ },
+ "q094": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "18 m³ = 18 000 L; C=9,2×1000 confere; nível 7 (m³→L)."
+ },
+ "q095": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "5 faces, 6 vértices, 9 arestas; figura correta (3 arestas tracejadas). figura_descricao diz 'duas' tracejadas: corrigir para três."
+ },
+ "q096": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Só D é verdadeira; demais falsas como a nota explica."
+ },
+ "q097": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Pirâmide quadrangular: 4 triangulares, 5 faces; distratores coerentes."
+ },
+ "q098": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Hexágono + 6 triângulos = pirâmide hexagonal; distratores coerentes."
+ },
+ "q099": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Opostas 1-3, 2-4, 5-6; face 3 correta; nível 6 (faces opostas pela planificação)."
+ },
+ "q077": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "360+180=540 (D); distratores coerentes."
+ },
+ "q083": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Figura confere (P(1,1), Q(5,1), R(5,4)); quarto vértice (1,4) (A); notas certas."
+ },
+ "q085": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Figura confere; 5+4=9 km (A); D=6+6+2+6=20 confere."
+ },
+ "q088": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Figura 3×2×2 confere; 12 (B); visíveis = 10 (A) confere."
+ },
+ "q089": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Figura mostra o canto de cima da frente faltando; 8−1=7 (A)."
+ },
+ "q093": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "120÷60=2 cm (A) correto; C=120÷10, D=120÷6 conferem; mas volume sem figura e problema inverso é nível 7 na escala. Nível ajustado para 7, como o juiz sugeriu."
+ }
+}

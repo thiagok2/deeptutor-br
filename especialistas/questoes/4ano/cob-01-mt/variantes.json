@@ -1,0 +1,629 @@
+[
+  {
+    "chave": "q301",
+    "id": "N4-MT-301",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "No placar do ginásio apareceu o público do jogo: 70 208 pessoas.",
+    "enunciado": "Como se escreve esse número por extenso?",
+    "alternativas": [
+      "setenta mil, duzentos e oito",
+      "setenta mil e vinte e oito",
+      "sete mil, duzentos e oito",
+      "setecentos e dois mil e oito"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA01 (nível 1). 7 dezenas de milhar, 2 centenas e 8 unidades: setenta mil, duzentos e oito (A). B lê o 2 como dezena. C esquece uma ordem. D junta os algarismos de outro jeito."
+  },
+  {
+    "chave": "q302",
+    "id": "N4-MT-302",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Três cidades vizinhas têm estes números de habitantes: cidade A, 52 310; cidade B, 52 130; cidade C, 53 001.",
+    "enunciado": "Qual é a ordem do menor para o maior?",
+    "alternativas": [
+      "52 130, 53 001, 52 310",
+      "52 310, 52 130, 53 001",
+      "53 001, 52 310, 52 130",
+      "52 130, 52 310, 53 001"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA01 (nível 2). Mesmas dezenas de milhar; 52 130 < 52 310 < 53 001 (D). B troca os dois primeiros. C está do maior para o menor. A põe 53 001 no meio."
+  },
+  {
+    "chave": "q303",
+    "id": "N4-MT-303",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Pensei num número entre 68 950 e 69 050. Ele é um número redondo: termina em 000.",
+    "enunciado": "Em que número pensei?",
+    "alternativas": [
+      "68 900",
+      "68 000",
+      "70 000",
+      "69 000"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA01 (nível 3). O único número terminado em 000 entre 68 950 e 69 050 é 69 000 (D). B e A são menores que 68 950. C é maior que 69 050."
+  },
+  {
+    "chave": "q304",
+    "id": "N4-MT-304",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA02",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na decomposição de 8 635, faltou uma parte: 8 000 + ___ + 30 + 5",
+    "enunciado": "Que número falta?",
+    "alternativas": [
+      "6",
+      "600",
+      "60",
+      "6 000"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA02 (nível 1). O 6 está nas centenas e vale 600 (B). A, C e D põem o 6 em outra ordem."
+  },
+  {
+    "chave": "q305",
+    "id": "N4-MT-305",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A gráfica imprimiu 2 400 folhetos e vai empacotá-los em pacotes de 100.",
+    "enunciado": "Quantos pacotes de 100 dá para fazer?",
+    "alternativas": [
+      "4",
+      "24",
+      "240",
+      "2"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA02 (nível 2). 2 400 tem 24 centenas (B). A conta só o algarismo das centenas. C divide por 10. D conta só os milhares."
+  },
+  {
+    "chave": "q306",
+    "id": "N4-MT-306",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rui escreveu 6 × 10 000 + 3 × 100 + 4 e disse que o número é 6 304.",
+    "enunciado": "A resposta de Rui está certa? Qual é o número?",
+    "alternativas": [
+      "Não; o número é 63 004.",
+      "Não; o número é 60 304.",
+      "Não; o número é 6 034.",
+      "Sim; o número é 6 304."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA02 (nível 3). 6 × 10 000 = 60 000, mais 300 e 4: 60 304 (B). A põe o 3 nos milhares. C troca as ordens. D aceita a resposta de Rui, que lê 6 × 10 000 como 6 000."
+  },
+  {
+    "chave": "q307",
+    "id": "N4-MT-307",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA03",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A biblioteca da escola tinha 1 340 livros e recebeu uma doação de 225 livros.",
+    "enunciado": "Com quantos livros a biblioteca ficou?",
+    "alternativas": [
+      "1 565",
+      "1 555",
+      "1 115",
+      "3 590"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA03 (nível 1). 1 340 + 225 = 1 565 (A). B erra a soma das dezenas. C subtrai. D soma 225 como se fosse 2 250."
+  },
+  {
+    "chave": "q308",
+    "id": "N4-MT-308",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na loja, uma televisão custa R$ 1 890 e um sofá custa R$ 2 120. Ana quer saber, antes de fazer a conta, mais ou menos quanto vai gastar com os dois.",
+    "enunciado": "Qual é a melhor estimativa?",
+    "alternativas": [
+      "Cerca de R$ 3 000",
+      "Cerca de R$ 4 000",
+      "Cerca de R$ 5 000",
+      "Cerca de R$ 2 000"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA03 (nível 2). 1 890 é quase 2 000 e 2 120 é quase 2 000: cerca de 4 000 (B). A arredonda os dois para baixo demais. C arredonda para cima demais. D pensa em um só produto."
+  },
+  {
+    "chave": "q309",
+    "id": "N4-MT-309",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No jogo, Ana fez 2 450 pontos. Bia fez 380 pontos a menos que Ana. Caio fez 500 pontos a mais que Bia.",
+    "enunciado": "Quantos pontos Caio fez?",
+    "alternativas": [
+      "2 570",
+      "2 070",
+      "3 330",
+      "1 570"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA03 (nível 3). Bia: 2 450 − 380 = 2 070. Caio: 2 070 + 500 = 2 570 (A). B para em Bia. C soma tudo a Ana. D subtrai os 500."
+  },
+  {
+    "chave": "q310",
+    "id": "N4-MT-310",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia fez a conta 250 + 175 = 425.",
+    "enunciado": "Sem fazer outra conta, quanto é 425 − 175?",
+    "alternativas": [
+      "175",
+      "250",
+      "600",
+      "425"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA04 (nível 1). A subtração desfaz a adição: tirando 175 de 425, volta-se ao 250 (B). A repete o número tirado. C soma. D repete o total."
+  },
+  {
+    "chave": "q311",
+    "id": "N4-MT-311",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora mostrou no quadro que 16 × 5 = 80.",
+    "enunciado": "Usando essa conta, quanto é 80 ÷ 16?",
+    "alternativas": [
+      "16",
+      "5",
+      "64",
+      "96"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA04 (nível 2). Se 16 × 5 = 80, então 80 ÷ 16 = 5 (B). A repete o divisor. C faz 80 − 16. D faz 80 + 16."
+  },
+  {
+    "chave": "q312",
+    "id": "N4-MT-312",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Davi fez a conta 72 ÷ 8 e achou 9. Ele quer conferir com outra conta.",
+    "enunciado": "Que conta Davi pode fazer, e quanto ela deve dar?",
+    "alternativas": [
+      "9 × 8, que deve dar 72",
+      "72 × 8, que deve dar 9",
+      "72 − 8, que deve dar 9",
+      "9 + 8, que deve dar 72"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA04 (nível 3). A multiplicação é a operação inversa da divisão: 9 × 8 = 72 (A). B multiplica pelo divisor. C e D usam operações que não desfazem a divisão."
+  },
+  {
+    "chave": "q313",
+    "id": "N4-MT-313",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA05",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Para calcular 4 × 7 × 5 de cabeça, Ana trocou a ordem e fez 4 × 5 × 7.",
+    "enunciado": "Quanto deu a conta?",
+    "alternativas": [
+      "35",
+      "16",
+      "28",
+      "140"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA05 (nível 1). 4 × 5 = 20 e 20 × 7 = 140 (D). B soma os três números. C faz só 4 × 7. A faz só 5 × 7."
+  },
+  {
+    "chave": "q314",
+    "id": "N4-MT-314",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora pediu para calcular de cabeça: 25 + 38 + 75.",
+    "enunciado": "Qual jeito deixa a conta mais fácil?",
+    "alternativas": [
+      "Juntar 38 e 75 primeiro",
+      "Juntar 25 e 75 primeiro",
+      "Fazer 25 × 38 primeiro",
+      "Tirar 25 de 75 primeiro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA05 (nível 2). 25 + 75 = 100, e 100 + 38 é fácil: agrupar muda a ordem sem mudar o resultado (B). A não forma número redondo. C e D usam outras operações e mudam o resultado."
+  },
+  {
+    "chave": "q315",
+    "id": "N4-MT-315",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA05",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Bia calculou 5 × 48 assim: fez 10 × 48 = 480 e depois dividiu 480 por 2.",
+    "enunciado": "O jeito de Bia está certo?",
+    "alternativas": [
+      "Não: devia dividir por 5, e dá 96.",
+      "Sim: 5 é metade de 10, e dá 240.",
+      "Sim: dá 480, o mesmo que 10 × 48.",
+      "Não: devia somar 5, e dá 485."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA05 (nível 3). 5 é a metade de 10, então 5 × 48 é a metade de 10 × 48: 240 (B). A divide pelo número errado. C esquece de dividir. D usa a adição."
+  },
+  {
+    "chave": "q316",
+    "id": "N4-MT-316",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma caixa de bombons tem 6 fileiras, com 4 bombons em cada fileira.",
+    "enunciado": "Quantos bombons há na caixa?",
+    "alternativas": [
+      "64",
+      "10",
+      "20",
+      "24"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA06 (nível 1). 6 × 4 = 24 (D). B soma 6 + 4. C erra a tabuada. A junta os algarismos."
+  },
+  {
+    "chave": "q317",
+    "id": "N4-MT-317",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma torneira enche 3 baldes em 2 minutos, sempre no mesmo ritmo.",
+    "enunciado": "Quantos baldes ela enche em 10 minutos?",
+    "alternativas": [
+      "13",
+      "15",
+      "6",
+      "30"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA06 (nível 2). 10 minutos são 5 vezes 2 minutos: 5 × 3 = 15 baldes (B). A soma 3 + 10. C dobra o 3. D faz 3 × 10."
+  },
+  {
+    "chave": "q318",
+    "id": "N4-MT-318",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No auditório há 12 fileiras com 15 cadeiras em cada uma. Na hora da peça, 40 cadeiras estavam ocupadas.",
+    "enunciado": "Quantas cadeiras ficaram vazias?",
+    "alternativas": [
+      "180",
+      "140",
+      "220",
+      "120"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA06 (nível 3). 12 × 15 = 180 cadeiras; 180 − 40 = 140 (B). A esquece as ocupadas. C soma as ocupadas. D faz 12 × 10."
+  },
+  {
+    "chave": "q319",
+    "id": "N4-MT-319",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Quatro irmãos vão repartir igualmente 84 figurinhas.",
+    "enunciado": "Quantas figurinhas cada irmão vai receber?",
+    "alternativas": [
+      "24",
+      "80",
+      "88",
+      "21"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA07 (nível 1). 84 ÷ 4 = 21 (D). B subtrai. C soma. A erra a divisão."
+  },
+  {
+    "chave": "q320",
+    "id": "N4-MT-320",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Dona Cida tem um rolo de fita com 91 centímetros. Ela vai cortar pedaços de 13 centímetros para os laços.",
+    "enunciado": "Quantos pedaços ela consegue cortar?",
+    "alternativas": [
+      "104",
+      "78",
+      "7",
+      "6"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA07 (nível 2). Quantos 13 cabem em 91: 7 × 13 = 91 (C). B subtrai. A soma. D erra por um."
+  },
+  {
+    "chave": "q321",
+    "id": "N4-MT-321",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Seu Tonho colheu 100 mangas e vai vender em sacolas com 12 mangas cada.",
+    "enunciado": "Quantas sacolas ficam cheias e quantas mangas sobram?",
+    "alternativas": [
+      "12 sacolas, e sobram 4",
+      "9 sacolas, e sobram 8",
+      "8 sacolas, e sobram 2",
+      "8 sacolas, e sobram 4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA07 (nível 3). 8 × 12 = 96; 100 − 96 = 4 (D). B passa do total (9 × 12 = 108). C erra o resto. A troca o número de sacolas pelo tamanho da sacola."
+  },
+  {
+    "chave": "q322",
+    "id": "N4-MT-322",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA08",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma pizzaria tem 4 sabores de pizza, e cada pizza pode ser pequena ou grande.",
+    "enunciado": "Quantas pizzas diferentes dá para pedir?",
+    "alternativas": [
+      "2",
+      "6",
+      "8",
+      "16"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA08 (nível 1). Cada um dos 4 sabores combina com os 2 tamanhos: 4 × 2 = 8 (C). B soma. A conta só os tamanhos. D faz 4 × 4."
+  },
+  {
+    "chave": "q323",
+    "id": "N4-MT-323",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Com os cartões 1, 2 e 3, Caio vai formar números de dois algarismos, sem repetir o cartão no mesmo número.",
+    "enunciado": "Quantos números diferentes ele pode formar?",
+    "alternativas": [
+      "5",
+      "3",
+      "9",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA08 (nível 2). 12, 13, 21, 23, 31 e 32: cada um dos 3 primeiros com 2 segundos, 3 × 2 = 6 (D). B conta só os cartões. C repete cartões (11, 22, 33). A esquece um caso."
+  },
+  {
+    "chave": "q324",
+    "id": "N4-MT-324",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia tem 3 blusas e algumas saias. Combinando uma blusa com uma saia, ela consegue se vestir de 12 jeitos diferentes.",
+    "enunciado": "Quantas saias Lia tem?",
+    "alternativas": [
+      "15",
+      "9",
+      "4",
+      "36"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA08 (nível 3). 3 × ___ = 12, então são 4 saias (C). B subtrai. A soma. D multiplica 3 × 12."
+  },
+  {
+    "chave": "q325",
+    "id": "N4-MT-325",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma barra de chocolate foi dividida em 10 pedaços iguais. Caio comeu 1 pedaço.",
+    "enunciado": "Que fração da barra Caio comeu?",
+    "alternativas": [
+      "1/9",
+      "1/2",
+      "10",
+      "1/10"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA09 (nível 1). Um pedaço de 10 iguais é 1/10 (D). B é metade. C é o número de pedaços. A conta os pedaços que sobraram."
+  },
+  {
+    "chave": "q326",
+    "id": "N4-MT-326",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA09",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Quatro bolos iguais foram cortados: um em 2 partes, outro em 3, outro em 4 e outro em 10 partes iguais. Cada criança pegou uma parte de um bolo.",
+    "enunciado": "Quem pegou o maior pedaço?",
+    "alternativas": [
+      "Quem pegou 1/2",
+      "Quem pegou 1/10",
+      "Quem pegou 1/4",
+      "Quem pegou 1/3"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA09 (nível 2). Quanto menos partes, maior cada parte: 1/2 é o maior pedaço (A). B acha que o 10 maior quer dizer pedaço maior. C e D ficam no meio."
+  },
+  {
+    "chave": "q327",
+    "id": "N4-MT-327",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA09",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Bia disse: \"1/10 é maior que 1/5, porque 10 é maior que 5.\"",
+    "enunciado": "Bia está certa?",
+    "alternativas": [
+      "Sim: as duas frações têm o mesmo valor.",
+      "Sim: 10 é maior, então 1/10 é maior.",
+      "Não: em 10 partes, cada uma fica menor.",
+      "Não: 1/5 e 1/10 não podem ser comparadas."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA09 (nível 3). Dividindo o mesmo inteiro em mais partes, cada parte fica menor: 1/10 < 1/5 (C). B é o erro de Bia. A e D não comparam as partes."
+  },
+  {
+    "chave": "q328",
+    "id": "N4-MT-328",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA10",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No cofrinho de Davi há 7 moedas de 10 centavos.",
+    "enunciado": "Quanto Davi tem, em reais?",
+    "alternativas": [
+      "R$ 0,07",
+      "R$ 7,00",
+      "R$ 0,70",
+      "R$ 70,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA10 (nível 1). 7 × 10 centavos = 70 centavos = R$ 0,70 (C). B lê cada moeda como 1 real. A lê como 1 centavo. D multiplica demais."
+  },
+  {
+    "chave": "q329",
+    "id": "N4-MT-329",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na papelaria, um lápis custa R$ 1,25 e uma borracha custa R$ 0,80.",
+    "enunciado": "Quanto custam os dois juntos?",
+    "alternativas": [
+      "R$ 1,05",
+      "R$ 1,33",
+      "R$ 2,05",
+      "R$ 20,50"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04MA10 (nível 2). 1,25 + 0,80 = 2,05 (C). B soma 0,08 em vez de 0,80. A esquece de levar os 100 centavos para o real. D erra a posição da vírgula."
+  },
+  {
+    "chave": "q330",
+    "id": "N4-MT-330",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um caderno custa R$ 4,36.",
+    "enunciado": "Quanto vale o algarismo 3 nesse preço?",
+    "alternativas": [
+      "3 centésimos de real, ou R$ 0,03",
+      "3 décimos de real, ou R$ 0,30",
+      "3 reais inteiros, ou R$ 3,00",
+      "30 reais inteiros, ou R$ 30,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04MA10 (nível 3). O primeiro algarismo depois da vírgula é dos décimos: R$ 0,30 (B). A confunde com os centésimos. C e D põem o 3 antes da vírgula."
+  },
+  {
+    "chave": "q331",
+    "id": "N4-MT-331",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma contou de 5 em 5 a partir do 0: 0, 5, 10, 15, 20...",
+    "enunciado": "Quais números aparecem nessa contagem?",
+    "alternativas": [
+      "33 e 41",
+      "32 e 50",
+      "35 e 52",
+      "35 e 50"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA11 (nível 1). Na contagem de 5 em 5, todos terminam em 0 ou 5: 35 e 50 (D). B, C e A têm números que não terminam em 0 ou 5."
+  },
+  {
+    "chave": "q332",
+    "id": "N4-MT-332",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na tabela de 100, Lia pintou os números de 9 em 9, começando no 9.",
+    "enunciado": "Qual destes números Lia pintou?",
+    "alternativas": [
+      "60",
+      "56",
+      "49",
+      "54"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04MA11 (nível 2). 9, 18, 27, 36, 45, 54: 54 está na sequência (D). B, C e A não são múltiplos de 9."
+  },
+  {
+    "chave": "q333",
+    "id": "N4-MT-333",
+    "componente": "MT",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04MA11",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa contou de 7 em 7, começando no 0: 0, 7, 14, 21...",
+    "enunciado": "Rafa vai falar o número 50?",
+    "alternativas": [
+      "Não: depois do 49 vem o 56.",
+      "Sim: o 50 está na contagem.",
+      "Não: depois do 42 vem o 50.",
+      "Sim: todo número par aparece."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04MA11 (nível 3). 49 = 7 × 7 e o seguinte é 56; o 50 fica de fora (A). B não confere. C erra a sequência. D generaliza errado."
+  }
+]

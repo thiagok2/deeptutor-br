@@ -1,0 +1,218 @@
+{
+ "q328": {
+  "resposta": "C",
+  "justificativa": "2, 2×3=6, 6×3=18, 18×3=54.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q329": {
+  "resposta": "C",
+  "justificativa": "100, 93, 86, 79, 72: 5º termo = 72.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q330": {
+  "resposta": "B",
+  "justificativa": "Fibonacci: 5+8 = 13.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q332": {
+  "resposta": "D",
+  "justificativa": "5 → 16 → 8 → 4; o 4º termo é 4.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q333": {
+  "resposta": "A",
+  "justificativa": "4n gera 4, 8, 12, 16; \"anterior+4\" gera a mesma. Uma é recursiva e a outra dá o termo pela posição.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q334": {
+  "resposta": "B",
+  "justificativa": "2·1+3 = 5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q335": {
+  "resposta": "D",
+  "justificativa": "Posição 1→2, 2→4, 3→6: termo = 2n.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q337": {
+  "resposta": "D",
+  "justificativa": "Termo = n²; 15² = 225.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q338": {
+  "resposta": "C",
+  "justificativa": "3n−1 = 59 → n = 20.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q339": {
+  "resposta": "C",
+  "justificativa": "Dobrando os dias, dobram as camisas: razão constante 4 → diretamente proporcionais.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q340": {
+  "resposta": "B",
+  "justificativa": "85/2=42,5; 100/4=25; 125/8=15,6: razão não é constante → não proporcionais.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q341": {
+  "resposta": "B",
+  "justificativa": "n·v = 600: mais alunos, menos por aluno; inversamente proporcionais.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q342": {
+  "resposta": "A",
+  "justificativa": "3 cm × 2 m = 6 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q343": {
+  "resposta": "B",
+  "justificativa": "250÷10 = 25 m² por lata; 400÷25 = 16.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q344": {
+  "resposta": "A",
+  "justificativa": "30×4 = 120 dias-cachorro; 120÷6 = 20 dias.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q345": {
+  "resposta": "C",
+  "justificativa": "Dois ângulos e o lado entre eles: ALA.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q346": {
+  "resposta": "B",
+  "justificativa": "Triângulos congruentes → lados correspondentes iguais: as diagonais têm a mesma medida.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q347": {
+  "resposta": "B",
+  "justificativa": "AAA dá semelhança, não congruência; podem ter tamanhos diferentes.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q348": {
+  "resposta": "A",
+  "justificativa": "Bissetriz divide 90° em dois de 45°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q349": {
+  "resposta": "C",
+  "justificativa": "PQ=PR=QR: triângulo equilátero, ângulos de 60°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q350": {
+  "resposta": "B",
+  "justificativa": "Bissetriz de 60° dá 2 ângulos de 30°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q351": {
+  "resposta": "B",
+  "justificativa": "A perpendicular à reta forma 90° com ela.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q353": {
+  "resposta": "B",
+  "justificativa": "Rafa usa perpendicular e bissetriz (régua e compasso); Duda usa transferidor.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q354": {
+  "resposta": "A",
+  "justificativa": "P + 5 marcas = 6 pontos, o último volta a P.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q357": {
+  "resposta": "B",
+  "justificativa": "Pulando um ponto, sobram 3 vértices: triângulo equilátero.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q358": {
+  "resposta": "C",
+  "justificativa": "Seis giros de 60° fecham 360°; o raio cabe 6 vezes na circunferência.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q359": {
+  "resposta": "D",
+  "justificativa": "Todo ponto da mediatriz equidista de P e Q.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q361": {
+  "resposta": "C",
+  "justificativa": "Na mediatriz de PQ, 2 pontos a 3 km da estrada (um de cada lado).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q362": {
+  "resposta": "B",
+  "justificativa": "Circuncentro: encontro das mediatrizes de PQ e QR.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q331": {
+  "resposta": "D",
+  "justificativa": "3×2+1=7; 7×2+1=15; 15×2+1=31. Somar 8 ou 4 não vale (7→15 soma 8, mas 3→7 soma 4).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q336": {
+  "resposta": "D",
+  "justificativa": "4×12+6 = 48+6 = 54.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q352": {
+  "resposta": "A",
+  "justificativa": "Diâmetros perpendiculares geram quatro pontas que formam um quadrado; outros ângulos dão retângulo ou paralelogramo.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q355": {
+  "resposta": "D",
+  "justificativa": "Triângulos formados com o centro são equiláteros: lado = raio.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q356": {
+  "resposta": "D",
+  "justificativa": "Falta marcar cada ponto a partir do anterior (6 marcas) até fechar; raio 3 e abertura 3 já estão certos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q360": {
+  "resposta": "C",
+  "justificativa": "Pontos equidistantes de duas retas concorrentes estão na bissetriz do ângulo.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q363": {
+  "resposta": "A",
+  "justificativa": "Equidistância das duas cercas é bissetriz; mediatriz é de um segmento. Depois marca-se 10 m do canto sobre a bissetriz.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "q129": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Ângulos invariantes na ampliação (D7, nível 5 pela escala); distratores coerentes."
+ },
+ "q130": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Gabarito 70° confere; figura coerente (ampliado = 2× original), embora o ângulo de cima não esteja em escala (~79°)."
+ },
+ "q131": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "10÷2=5 e 15÷2=7,5; distratores com erros típicos."
+ },
+ "q132": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Razão das áreas = 3² → 90 cm²; relação entre áreas de figuras semelhantes é nível 7."
+ },
+ "q133": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(1/2)²=1/4; distratores bem explicados (ângulos, razão linear, cubo)."
+ },
+ "q134": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Gabarito 75° confere, mas B (105°) não sai de 'usar 180°' (180−285 é negativo); nota de B incoerente. Distrator B e nota trocados como o juiz sugeriu; nova resolução cega."
+ },
+ "q136": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(6−2)×180=720; 720÷6=120°; distratores típicos."
+ },
+ "q137": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "6×3÷2=9; A=diagonais de um vértice, B sem ÷2, C lados."
+ },
+ "q138": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "n(n−3)/2=20 → n=8; nenhum outro distrator dá 20 diagonais."
+ },
+ "q139": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Conta certa (4 m) e figura coerente (3-4-5), mas calcular cateto dada a hipotenusa é nível 7 na escala, não 6. Nível ajustado para 7, como o juiz sugeriu."
+ },
+ "q140": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "60²+80²=10 000 → 100 cm; hipotenusa dados catetos = nível 6."
+ },
+ "q141": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "81+144=225 → 15 cm; A=√63≈7,9 confere."
+ },
+ "q142": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "h²=36 → 6 cm; figura coerente (ângulo reto no topo, segmentos 4:9, h=√(4·9)). Relação dada no texto facilita, ainda aceitável no 7."
+ },
+ "q143": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "cateto²=25×9=225 → 15 cm; A=25−9 confere."
+ },
+ "q144": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Contorno 5+2+3+2+2+4=18 m confere com a malha; área=14 (A) confere."
+ },
+ "q145": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "2×(25+12)=74; ×3=222 m; distratores coerentes."
+ },
+ "q146": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "36÷4=9 cm; C=√36 bom distrator."
+ },
+ "q147": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "6x=48 → 8 e 16; C (32 e 16) é na verdade 3x=48 (soma dos lados = 48), nota diz só 'dobra a resposta' — aceitável."
+ },
+ "q148": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "8×6 → 28 cm; A=16×3 → 38, B=22+22, D=22; nível 7 exato da escala."
+ },
+ "q149": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "5 000−3 200=1 800 m; C (2 800) é distrator fraco, mas aceitável."
+ },
+ "q150": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Gabarito D confere (120 mL > 100 mL), mas conversão L↔mL é nível 8 na escala; B ('sobram 20 mL') não decorre do erro descrito na nota. Nível 8 e distrator B trocados como o juiz sugeriu; nova resolução cega."
+ },
+ "q151": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "19h40+2h35=21h75=22h15; distratores típicos."
+ },
+ "q152": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "1 500 L ÷ 25 = 60 min = 1 h; B, C e D conferem; m³→L é nível 7."
+ },
+ "q153": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,5 ha=5 000 m²; ÷250=20; A/C fator 10, D usa 1 ha (40)."
+ },
+ "q135": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "8−3 = 5 diagonais por vértice; figura sem diagonais, vértice marcado, coerente com texto e descrição; D8 nível 7 na faixa."
+ }
+}

@@ -1,0 +1,934 @@
+[
+ {
+  "chave": "q331",
+  "id": "N3-MT-331",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA11",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Joana fez a conta 4 + 4 no caderno. Ela quer escrever outra conta que dê o mesmo resultado.",
+  "enunciado": "Qual conta Joana pode escrever?",
+  "alternativas": [
+   "3 + 3",
+   "4 + 5",
+   "6 + 4",
+   "5 + 3"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA11 (nível 1). 4 + 4 = 8 e 5 + 3 = 8 (D). B dá 9. C dá 10. A dá 6."
+ },
+ {
+  "chave": "q332",
+  "id": "N3-MT-332",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA11",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Gabi tinha 10 figurinhas e deu 3 para a prima. Léo tem 4 figurinhas.",
+  "enunciado": "Quantas figurinhas Léo precisa ganhar para ficar com o mesmo tanto que Gabi?",
+  "alternativas": [
+   "1",
+   "7",
+   "6",
+   "3"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA11 (nível 2). Gabi ficou com 10 − 3 = 7; 4 + 3 = 7, então Léo precisa de 3 (D). B dá o total de Gabi. C faz 10 − 4. A faz 4 − 3."
+ },
+ {
+  "chave": "q333",
+  "id": "N3-MT-333",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA11",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na balança de dois pratos, de um lado estão 2 + 9 bolinhas. Do outro lado estão 5 bolinhas.",
+  "enunciado": "Quantas bolinhas é preciso pôr no segundo prato para a balança ficar equilibrada?",
+  "alternativas": [
+   "6",
+   "11",
+   "4",
+   "7"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA11 (nível 2). 2 + 9 = 11; 11 − 5 = 6 (A). B dá o total do primeiro prato. C faz 9 − 5. D faz 2 + 5."
+ },
+ {
+  "chave": "q334",
+  "id": "N3-MT-334",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA11",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Rafa escreveu quatro igualdades no caderno, mas só uma está certa.",
+  "enunciado": "Qual igualdade está certa?",
+  "alternativas": [
+   "8 + 7 = 10 + 7",
+   "8 + 7 = 10 + 5",
+   "6 + 6 = 10 + 3",
+   "9 + 4 = 10 + 4"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA11 (nível 3). 8 + 7 = 15 e 10 + 5 = 15 (B). A: 15 e 17. C: 12 e 13. D: 13 e 14."
+ },
+ {
+  "chave": "q335",
+  "id": "N3-MT-335",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA12",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Lia explicou onde mora: \"Moro na casa amarela, ao lado da farmácia e em frente à praça.\"",
+  "enunciado": "Qual lugar fica em frente à casa de Lia?",
+  "alternativas": [
+   "A escola",
+   "A farmácia",
+   "A casa amarela",
+   "A praça"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA12 (nível 1). Lia diz que mora em frente à praça (D). B é o que fica ao lado. C é a própria casa. A não aparece na fala."
+ },
+ {
+  "chave": "q336",
+  "id": "N3-MT-336",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA12",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "No croqui, cada lado de quadradinho é um quarteirão. Davi sai de casa, anda 3 quarteirões para a direita e depois 2 quarteirões para cima.",
+  "enunciado": "Aonde Davi chega?",
+  "alternativas": [
+   "Igreja",
+   "Praça",
+   "Mercado",
+   "Escola"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA12 (nível 2). 3 para a direita e 2 para cima leva ao ponto da escola (D). B troca: 2 para a direita e 3 para cima. C anda só 2 para a direita. A anda só 1 para a direita.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\"><rect x=\"0\" y=\"0\" width=\"330\" height=\"250\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"90.0\" y1=\"20.0\" x2=\"90.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"20.0\" x2=\"140.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"190.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"240.0\" y1=\"20.0\" x2=\"240.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"290.0\" y1=\"20.0\" x2=\"290.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"290.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"290.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"120.0\" x2=\"290.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"290.0\" y2=\"170.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"290.0\" y2=\"220.0\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"40.0\" cy=\"220.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"46.0\" y=\"212.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Casa</text><circle cx=\"190.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"196.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Escola</text><circle cx=\"140.0\" cy=\"70.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"146.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\">Praça</text><circle cx=\"140.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Mercado</text><circle cx=\"90.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"84.0\" y=\"112.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\">Igreja</text></svg>",
+  "figura_descricao": "Malha de 5 por 4 quadradinhos. A casa fica no canto de baixo, à esquerda. Contando a partir da casa: escola 3 para a direita e 2 para cima; praça 2 para a direita e 3 para cima; mercado 2 para a direita e 2 para cima; igreja 1 para a direita e 2 para cima."
+ },
+ {
+  "chave": "q337",
+  "id": "N3-MT-337",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA12",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Bia está na porta da escola, olhando para a rua. A padaria fica à direita dela. Então Bia dá meia-volta e fica de costas para a rua.",
+  "enunciado": "Agora a padaria fica de que lado de Bia?",
+  "alternativas": [
+   "Atrás",
+   "À direita",
+   "À frente",
+   "À esquerda"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA12 (nível 3). Ao dar meia-volta, direita e esquerda se trocam: a padaria passa a ficar à esquerda (D). B não percebe a troca. C e A confundem frente e trás com os lados."
+ },
+ {
+  "chave": "q338",
+  "id": "N3-MT-338",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA13",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Na caixa de embalagens há uma lata, uma bola, um dado e um funil.",
+  "enunciado": "Qual objeto tem a forma de um cubo?",
+  "alternativas": [
+   "A bola",
+   "A lata",
+   "O dado",
+   "O funil"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA13 (nível 1). O dado tem 6 faces quadradas iguais: é um cubo (C). B lembra um cilindro. A lembra uma esfera. D lembra um cone."
+ },
+ {
+  "chave": "q339",
+  "id": "N3-MT-339",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA13",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Joana separou uma caixa de creme dental, um tijolo e uma caixa de sapato.",
+  "enunciado": "Com qual figura os três objetos se parecem?",
+  "alternativas": [
+   "Pirâmide",
+   "Cilindro",
+   "Bloco retangular",
+   "Esfera"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA13 (nível 2). Os três têm 6 faces retangulares: bloco retangular (C). B tem faces redondas. A tem ponta. D não tem faces planas."
+ },
+ {
+  "chave": "q340",
+  "id": "N3-MT-340",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA13",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Na aula, a professora pôs quatro objetos no chão para ver qual rola.",
+  "enunciado": "Qual objeto rola para qualquer lado?",
+  "alternativas": [
+   "Uma lata de óleo",
+   "Uma bola de gude",
+   "Um dado",
+   "Uma caixa de suco"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA13 (nível 2). A bola de gude é uma esfera e rola para qualquer lado (B). A é um cilindro: rola só para um lado. C e D têm faces planas e não rolam."
+ },
+ {
+  "chave": "q341",
+  "id": "N3-MT-341",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA13",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Caio diz que a lata de milho e o chapéu de festa se parecem, porque os dois têm uma face redonda.",
+  "enunciado": "O que diferencia a lata do chapéu?",
+  "alternativas": [
+   "A lata tem 1 face redonda; o chapéu tem 2 e um bico.",
+   "A lata tem 2 faces redondas; o chapéu tem 1 e um bico.",
+   "A lata não tem face redonda; o chapéu tem 1 e um bico.",
+   "As duas têm 2 faces redondas, e nenhuma tem bico."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA13 (nível 3). A lata (cilindro) tem duas faces redondas; o chapéu (cone) tem uma e um bico (B). A inverte. C esquece as faces da lata. D ignora o bico do cone."
+ },
+ {
+  "chave": "q342",
+  "id": "N3-MT-342",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA13",
+  "nivel": 3,
+  "bloom": "ENTENDER",
+  "texto_base": "Rafa descreveu uma figura: \"Ela tem a base quadrada e 4 faces de triângulo que se encontram numa ponta.\"",
+  "enunciado": "Que figura Rafa descreveu?",
+  "alternativas": [
+   "Pirâmide",
+   "Cone",
+   "Cubo",
+   "Bloco retangular"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA13 (nível 3). Base quadrada e faces triangulares que se juntam numa ponta: pirâmide (A). B tem base redonda. C e D não têm faces de triângulo."
+ },
+ {
+  "chave": "q343",
+  "id": "N3-MT-343",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA14",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora desenhou esta planificação na malha. Ela vai recortar e dobrar nas linhas.",
+  "enunciado": "Que figura vai ser montada?",
+  "alternativas": [
+   "Cilindro",
+   "Cubo",
+   "Cone",
+   "Pirâmide"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA14 (nível 1). São 6 quadrados iguais: ao dobrar, formam um cubo (B). A precisaria de círculos e um retângulo. C precisaria de um círculo e uma parte curva. D precisaria de triângulos.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"160\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"20.0\" x2=\"140.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"20.0\" x2=\"180.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"180.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"180.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"180.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"180.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"60.0,20.0 100.0,20.0 100.0,60.0 60.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"20.0,60.0 60.0,60.0 60.0,100.0 20.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,60.0 100.0,60.0 100.0,100.0 60.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"100.0,60.0 140.0,60.0 140.0,100.0 100.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"140.0,60.0 180.0,60.0 180.0,100.0 140.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,100.0 100.0,100.0 100.0,140.0 60.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>",
+  "figura_descricao": "Planificação em forma de cruz com 6 quadrados iguais: uma fileira de 4 quadrados, com um quadrado em cima e outro embaixo do segundo quadrado."
+ },
+ {
+  "chave": "q344",
+  "id": "N3-MT-344",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA14",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na aula, a turma desmontou o rótulo e as tampas de uma lata de milho e abriu tudo no papel.",
+  "enunciado": "Que figuras apareceram no papel?",
+  "alternativas": [
+   "2 círculos e 1 retângulo",
+   "1 círculo e 1 triângulo",
+   "2 quadrados e 1 círculo",
+   "3 círculos e nenhum retângulo"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA14 (nível 1). A lata é um cilindro: duas tampas redondas e a lateral que abre num retângulo (A). B é parecido com o cone. C mistura faces de caixa. D esquece a lateral."
+ },
+ {
+  "chave": "q345",
+  "id": "N3-MT-345",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA14",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora desmontou uma pirâmide de papel com base quadrada.",
+  "enunciado": "Que figuras aparecem na planificação?",
+  "alternativas": [
+   "2 quadrados e 4 retângulos",
+   "4 quadrados e 1 triângulo",
+   "1 quadrado e 4 triângulos",
+   "6 quadrados e nenhum triângulo"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA14 (nível 2). A base é um quadrado e as faces laterais são 4 triângulos (C). B inverte. A é a planificação de um bloco retangular. D é a de um cubo."
+ },
+ {
+  "chave": "q346",
+  "id": "N3-MT-346",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA14",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Esta planificação tem uma parte em forma de leque e um círculo.",
+  "enunciado": "Ao recortar e montar, que figura se forma?",
+  "alternativas": [
+   "Cilindro",
+   "Cone",
+   "Pirâmide",
+   "Esfera"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA14 (nível 2). O leque vira a parte curva com bico e o círculo vira a base: cone (B). A teria 2 círculos e um retângulo. C teria triângulos e base de lados retos. D não tem planificação.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 190\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"190\" fill=\"#fff\"/><polygon points=\"200.0,20.0 277.9,65.0 272.8,72.9 266.9,80.2 260.2,86.9 252.9,92.8 245.0,97.9 236.6,102.2 227.8,105.6 218.7,108.0 209.4,109.5 200.0,110.0 190.6,109.5 181.3,108.0 172.2,105.6 163.4,102.2 155.0,97.9 147.1,92.8 139.8,86.9 133.1,80.2 127.2,72.9 122.1,65.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"200.0\" cy=\"140.0\" r=\"30.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+  "figura_descricao": "Uma figura em forma de leque, com o bico para cima, e logo abaixo, encostado na parte curva do leque, um círculo."
+ },
+ {
+  "chave": "q347",
+  "id": "N3-MT-347",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA14",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Caio tentou desmontar uma bola de plástico para desenhar a planificação, como fez com a caixa.",
+  "enunciado": "Por que a bola não tem planificação como a da caixa?",
+  "alternativas": [
+   "Ela tem faces demais para caber no papel.",
+   "Ela não tem faces planas para abrir no papel.",
+   "Ela tem só uma face, que é um quadrado.",
+   "Ela tem bicos que não deixam dobrar o papel."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA14 (nível 3). A esfera só tem superfície curva, sem faces planas, por isso não abre em figuras planas (B). A, C e D descrevem faces ou bicos que a esfera não tem."
+ },
+ {
+  "chave": "q348",
+  "id": "N3-MT-348",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA14",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Lia desenhou quatro planificações, cada uma com 6 quadrados iguais. Ela quer montar um cubo.",
+  "enunciado": "Qual planificação NÃO forma um cubo?",
+  "alternativas": [
+   "Figura 2",
+   "Figura 1",
+   "Figura 3",
+   "Figura 4"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA14 (nível 3). Na figura 2, os 6 quadrados estão em 2 fileiras de 3: ao dobrar, faces ficam uma sobre a outra e falta fechar a caixa (A). As figuras 1, 3 e 4 (B, C, D) dobram e formam o cubo.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 126\"><rect x=\"0\" y=\"0\" width=\"468\" height=\"126\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"20.0\" x2=\"42.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"64.0\" y1=\"20.0\" x2=\"64.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"86.0\" y1=\"20.0\" x2=\"86.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"108.0\" y1=\"20.0\" x2=\"108.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"108.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"42.0\" x2=\"108.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"64.0\" x2=\"108.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"86.0\" x2=\"108.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"42.0,20.0 64.0,20.0 64.0,42.0 42.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"20.0,42.0 42.0,42.0 42.0,64.0 20.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"42.0,42.0 64.0,42.0 64.0,64.0 42.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"64.0,42.0 86.0,42.0 86.0,64.0 64.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"86.0,42.0 108.0,42.0 108.0,64.0 86.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"42.0,64.0 64.0,64.0 64.0,86.0 42.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"64.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><line x1=\"132.0\" y1=\"20.0\" x2=\"132.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"20.0\" x2=\"154.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"20.0\" x2=\"176.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"198.0\" y1=\"20.0\" x2=\"198.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"20.0\" x2=\"220.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"132.0\" y1=\"20.0\" x2=\"220.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"132.0\" y1=\"42.0\" x2=\"220.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"132.0\" y1=\"64.0\" x2=\"220.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"132.0\" y1=\"86.0\" x2=\"220.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"132.0,20.0 154.0,20.0 154.0,42.0 132.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"154.0,20.0 176.0,20.0 176.0,42.0 154.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"176.0,20.0 198.0,20.0 198.0,42.0 176.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"132.0,42.0 154.0,42.0 154.0,64.0 132.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"154.0,42.0 176.0,42.0 176.0,64.0 154.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"176.0,42.0 198.0,42.0 198.0,64.0 176.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"176.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"266.0\" y1=\"20.0\" x2=\"266.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"288.0\" y1=\"20.0\" x2=\"288.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"310.0\" y1=\"20.0\" x2=\"310.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"332.0\" y1=\"20.0\" x2=\"332.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"332.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"42.0\" x2=\"332.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"64.0\" x2=\"332.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"86.0\" x2=\"332.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"244.0,20.0 266.0,20.0 266.0,42.0 244.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"266.0,20.0 288.0,20.0 288.0,42.0 266.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"266.0,42.0 288.0,42.0 288.0,64.0 266.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"288.0,42.0 310.0,42.0 310.0,64.0 288.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"288.0,64.0 310.0,64.0 310.0,86.0 288.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"310.0,64.0 332.0,64.0 332.0,86.0 310.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"288.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><line x1=\"356.0\" y1=\"20.0\" x2=\"356.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"20.0\" x2=\"378.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"400.0\" y1=\"20.0\" x2=\"400.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"422.0\" y1=\"20.0\" x2=\"422.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"444.0\" y1=\"20.0\" x2=\"444.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"356.0\" y1=\"20.0\" x2=\"444.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"356.0\" y1=\"42.0\" x2=\"444.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"356.0\" y1=\"64.0\" x2=\"444.0\" y2=\"64.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"356.0\" y1=\"86.0\" x2=\"444.0\" y2=\"86.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"356.0,20.0 378.0,20.0 378.0,42.0 356.0,42.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"356.0,42.0 378.0,42.0 378.0,64.0 356.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"378.0,42.0 400.0,42.0 400.0,64.0 378.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"400.0,42.0 422.0,42.0 422.0,64.0 400.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"422.0,42.0 444.0,42.0 444.0,64.0 422.0,64.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"422.0,64.0 444.0,64.0 444.0,86.0 422.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"400.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+  "figura_descricao": "Quatro planificações de 6 quadrados. Figura 1: cruz, fileira de 4 com um quadrado em cima e outro embaixo do segundo. Figura 2: retângulo com 2 fileiras de 3 quadrados. Figura 3: escada, dois quadrados, depois dois mais à direita e abaixo, depois mais dois. Figura 4: fileira de 4 com um quadrado em cima do primeiro e outro embaixo do último."
+ },
+ {
+  "chave": "q349",
+  "id": "N3-MT-349",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA15",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "No geoplano, Bia montou um triângulo com o elástico.",
+  "enunciado": "Quantos vértices (cantos) tem o triângulo?",
+  "alternativas": [
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA15 (nível 1). O triângulo tem 3 lados e 3 vértices (C). B é do quadrado. A não forma figura fechada. D soma lados e vértices."
+ },
+ {
+  "chave": "q350",
+  "id": "N3-MT-350",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA15",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Na malha, Caio desenhou uma figura de 4 lados. O lado de baixo é maior que o lado de cima, e os lados da direita e da esquerda são inclinados.",
+  "enunciado": "Que figura Caio desenhou?",
+  "alternativas": [
+   "Quadrado",
+   "Trapézio",
+   "Retângulo",
+   "Triângulo"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA15 (nível 2). Quatro lados, os de cima e de baixo com tamanhos diferentes e os outros inclinados: trapézio (B). A e C têm os cantos retos. D tem 3 lados.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"160\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"20.0\" x2=\"50.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"20.0\" x2=\"80.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"20.0\" x2=\"110.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"20.0\" x2=\"140.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"20.0\" x2=\"200.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"50.0\" x2=\"200.0\" y2=\"50.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"200.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"110.0\" x2=\"200.0\" y2=\"110.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"200.0\" y2=\"140.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"50.0,110.0 170.0,110.0 140.0,50.0 80.0,50.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/></svg>",
+  "figura_descricao": "Malha de 6 por 4 quadradinhos com uma figura de 4 lados: o lado de baixo mede 4 quadradinhos, o de cima mede 2, e os dois lados dos cantos são inclinados."
+ },
+ {
+  "chave": "q351",
+  "id": "N3-MT-351",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA15",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Caio disse: \"Todo quadrado é também um retângulo.\" Bia disse: \"Todo retângulo é também um quadrado.\"",
+  "enunciado": "Quem tem razão?",
+  "alternativas": [
+   "Só Bia",
+   "Só Caio",
+   "Os dois",
+   "Nenhum dos dois"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA15 (nível 3). O quadrado tem 4 lados e 4 cantos retos, como o retângulo, então é um retângulo; mas um retângulo pode ter lados de tamanhos diferentes e não ser quadrado (B). A inverte. C e D não comparam os lados."
+ },
+ {
+  "chave": "q352",
+  "id": "N3-MT-352",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora desenhou um modelo na malha e outras quatro figuras.",
+  "enunciado": "Qual figura tem a mesma forma e o mesmo tamanho do modelo?",
+  "alternativas": [
+   "Figura 1",
+   "Figura 2",
+   "Figura 3",
+   "Figura 4"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA16 (nível 1). A figura 1 é um retângulo de 3 por 2 quadradinhos, igual ao modelo (A). B tem 4 por 2. C tem 3 por 3. D tem 2 por 2.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 140\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"140\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"20.0\" x2=\"80.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"120.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"40.0,40.0 60.0,40.0 60.0,60.0 40.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,60.0 60.0,60.0 60.0,80.0 40.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,40.0 80.0,40.0 80.0,60.0 60.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,60.0 80.0,60.0 80.0,80.0 60.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"80.0,40.0 100.0,40.0 100.0,60.0 80.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"80.0,60.0 100.0,60.0 100.0,80.0 80.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Modelo</text><line x1=\"144.0\" y1=\"20.0\" x2=\"144.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"164.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"184.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"204.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"224.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"244.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"40.0\" x2=\"244.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"60.0\" x2=\"244.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"80.0\" x2=\"244.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"100.0\" x2=\"244.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"184.0,20.0 204.0,20.0 204.0,40.0 184.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"184.0,40.0 204.0,40.0 204.0,60.0 184.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"204.0,20.0 224.0,20.0 224.0,40.0 204.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"204.0,40.0 224.0,40.0 224.0,60.0 204.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"224.0,20.0 244.0,20.0 244.0,40.0 224.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"224.0,40.0 244.0,40.0 244.0,60.0 224.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"194.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><line x1=\"268.0\" y1=\"20.0\" x2=\"268.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"288.0\" y1=\"20.0\" x2=\"288.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"308.0\" y1=\"20.0\" x2=\"308.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"328.0\" y1=\"20.0\" x2=\"328.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"348.0\" y1=\"20.0\" x2=\"348.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"368.0\" y1=\"20.0\" x2=\"368.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"20.0\" x2=\"368.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"40.0\" x2=\"368.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"60.0\" x2=\"368.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"80.0\" x2=\"368.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"100.0\" x2=\"368.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"268.0,40.0 288.0,40.0 288.0,60.0 268.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"268.0,60.0 288.0,60.0 288.0,80.0 268.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"288.0,40.0 308.0,40.0 308.0,60.0 288.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"288.0,60.0 308.0,60.0 308.0,80.0 288.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"308.0,40.0 328.0,40.0 328.0,60.0 308.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"308.0,60.0 328.0,60.0 328.0,80.0 308.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"328.0,40.0 348.0,40.0 348.0,60.0 328.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"328.0,60.0 348.0,60.0 348.0,80.0 328.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"318.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><line x1=\"392.0\" y1=\"20.0\" x2=\"392.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"20.0\" x2=\"412.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"432.0\" y1=\"20.0\" x2=\"432.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"452.0\" y1=\"20.0\" x2=\"452.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"472.0\" y1=\"20.0\" x2=\"472.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"492.0\" y1=\"20.0\" x2=\"492.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"20.0\" x2=\"492.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"40.0\" x2=\"492.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"60.0\" x2=\"492.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"80.0\" x2=\"492.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"100.0\" x2=\"492.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"412.0,20.0 432.0,20.0 432.0,40.0 412.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"412.0,40.0 432.0,40.0 432.0,60.0 412.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"412.0,60.0 432.0,60.0 432.0,80.0 412.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,20.0 452.0,20.0 452.0,40.0 432.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,40.0 452.0,40.0 452.0,60.0 432.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,60.0 452.0,60.0 452.0,80.0 432.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"452.0,20.0 472.0,20.0 472.0,40.0 452.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"452.0,40.0 472.0,40.0 472.0,60.0 452.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"452.0,60.0 472.0,60.0 472.0,80.0 452.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"442.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><line x1=\"516.0\" y1=\"20.0\" x2=\"516.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"536.0\" y1=\"20.0\" x2=\"536.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"556.0\" y1=\"20.0\" x2=\"556.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"576.0\" y1=\"20.0\" x2=\"576.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"596.0\" y1=\"20.0\" x2=\"596.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"616.0\" y1=\"20.0\" x2=\"616.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"20.0\" x2=\"616.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"40.0\" x2=\"616.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"60.0\" x2=\"616.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"80.0\" x2=\"616.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"100.0\" x2=\"616.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"536.0,40.0 556.0,40.0 556.0,60.0 536.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"536.0,60.0 556.0,60.0 556.0,80.0 536.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"556.0,40.0 576.0,40.0 576.0,60.0 556.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"556.0,60.0 576.0,60.0 576.0,80.0 556.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"566.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+  "figura_descricao": "Malhas lado a lado. Modelo: retângulo de 3 quadradinhos de comprimento por 2 de altura. Figura 1: retângulo de 3 por 2. Figura 2: retângulo de 4 por 2. Figura 3: quadrado de 3 por 3. Figura 4: quadrado de 2 por 2."
+ },
+ {
+  "chave": "q353",
+  "id": "N3-MT-353",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Lia recortou dois quadrados de papel. Pôs um em cima do outro, e eles se cobriram certinho, sem sobrar papel.",
+  "enunciado": "O que Lia pode dizer dos dois quadrados?",
+  "alternativas": [
+   "Têm a mesma forma e tamanhos diferentes.",
+   "Têm a mesma forma e o mesmo tamanho.",
+   "Têm a mesma cor e o mesmo tipo de papel.",
+   "Têm o mesmo tamanho e formas diferentes."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA16 (nível 1). Se um cobre o outro sem sobrar, são iguais em forma e tamanho, ou seja, congruentes (B). A contradiz o 'sem sobrar'. C fala de cor, que não importa. D contradiz: os dois são quadrados."
+ },
+ {
+  "chave": "q354",
+  "id": "N3-MT-354",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Bia tem um quadrado de papel com 4 centímetros de lado. Ela quer recortar outro quadrado que, colocado em cima, cubra o primeiro certinho.",
+  "enunciado": "Quanto deve medir o lado do novo quadrado?",
+  "alternativas": [
+   "4 centímetros",
+   "8 centímetros",
+   "2 centímetros",
+   "5 centímetros"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA16 (nível 1). Para cobrir certinho, o novo quadrado precisa ter o mesmo tamanho: 4 cm de lado (A). B dobra a medida. C pega a metade. D sobra papel."
+ },
+ {
+  "chave": "q355",
+  "id": "N3-MT-355",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Caio desenhou quatro figuras na malha. Duas delas são congruentes, isto é, iguais em forma e tamanho.",
+  "enunciado": "Quais são as duas figuras congruentes?",
+  "alternativas": [
+   "Figura 3 e Figura 4",
+   "Figura 1 e Figura 2",
+   "Figura 2 e Figura 4",
+   "Figura 1 e Figura 3"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA16 (nível 2). As figuras 1 e 3 são o mesmo L de 4 quadradinhos, só em outro lugar da malha (D). B: a figura 2 tem um quadradinho a mais no pé. C e A: a figura 4 tem forma de escada.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516 140\"><rect x=\"0\" y=\"0\" width=\"516\" height=\"140\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"20.0\" x2=\"80.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"120.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"40.0,20.0 60.0,20.0 60.0,40.0 40.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,40.0 60.0,40.0 60.0,60.0 40.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,60.0 60.0,60.0 60.0,80.0 40.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,60.0 80.0,60.0 80.0,80.0 60.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><line x1=\"144.0\" y1=\"20.0\" x2=\"144.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"164.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"184.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"204.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"224.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"244.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"40.0\" x2=\"244.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"60.0\" x2=\"244.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"80.0\" x2=\"244.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"100.0\" x2=\"244.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"164.0,20.0 184.0,20.0 184.0,40.0 164.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,40.0 184.0,40.0 184.0,60.0 164.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,60.0 184.0,60.0 184.0,80.0 164.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"184.0,60.0 204.0,60.0 204.0,80.0 184.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"204.0,60.0 224.0,60.0 224.0,80.0 204.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"194.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><line x1=\"268.0\" y1=\"20.0\" x2=\"268.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"288.0\" y1=\"20.0\" x2=\"288.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"308.0\" y1=\"20.0\" x2=\"308.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"328.0\" y1=\"20.0\" x2=\"328.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"348.0\" y1=\"20.0\" x2=\"348.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"368.0\" y1=\"20.0\" x2=\"368.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"20.0\" x2=\"368.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"40.0\" x2=\"368.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"60.0\" x2=\"368.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"80.0\" x2=\"368.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"100.0\" x2=\"368.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"308.0,40.0 328.0,40.0 328.0,60.0 308.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"308.0,60.0 328.0,60.0 328.0,80.0 308.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"308.0,80.0 328.0,80.0 328.0,100.0 308.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"328.0,80.0 348.0,80.0 348.0,100.0 328.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"318.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><line x1=\"392.0\" y1=\"20.0\" x2=\"392.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"20.0\" x2=\"412.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"432.0\" y1=\"20.0\" x2=\"432.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"452.0\" y1=\"20.0\" x2=\"452.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"472.0\" y1=\"20.0\" x2=\"472.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"492.0\" y1=\"20.0\" x2=\"492.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"20.0\" x2=\"492.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"40.0\" x2=\"492.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"60.0\" x2=\"492.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"80.0\" x2=\"492.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"100.0\" x2=\"492.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"412.0,20.0 432.0,20.0 432.0,40.0 412.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"412.0,40.0 432.0,40.0 432.0,60.0 412.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,40.0 452.0,40.0 452.0,60.0 432.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,60.0 452.0,60.0 452.0,80.0 432.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"442.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+  "figura_descricao": "Quatro malhas. Figura 1: um L com 3 quadradinhos em pé e 1 no pé, à direita. Figura 2: o mesmo L, mas com 2 quadradinhos no pé. Figura 3: o mesmo L da figura 1, em outra posição da malha. Figura 4: 4 quadradinhos em forma de escada."
+ },
+ {
+  "chave": "q356",
+  "id": "N3-MT-356",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Ana e Davi desenharam, cada um, uma figura com 6 quadradinhos na malha. A de Ana é um retângulo comprido e a de Davi tem forma de L.",
+  "enunciado": "As duas figuras são congruentes?",
+  "alternativas": [
+   "Não, porque foram feitas por duas crianças.",
+   "Sim, porque têm 6 quadradinhos cada.",
+   "Sim, porque as duas estão na malha.",
+   "Não, porque as formas são diferentes."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA16 (nível 2). Ser congruente pede a mesma forma e o mesmo tamanho; aqui as formas são diferentes (D). B olha só o tamanho. C e A usam razões que não importam."
+ },
+ {
+  "chave": "q357",
+  "id": "N3-MT-357",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na malha há um retângulo de 5 quadradinhos de comprimento por 2 de altura. Lia quer recortar um retângulo que cubra esse certinho, mesmo que ela tenha de girar o papel.",
+  "enunciado": "Qual retângulo serve?",
+  "alternativas": [
+   "Um de 5 por 3 quadradinhos",
+   "Um de 2 por 5 quadradinhos",
+   "Um de 5 por 5 quadradinhos",
+   "Um de 4 por 2 quadradinhos"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA16 (nível 2). O retângulo de 2 por 5 é o mesmo retângulo em pé; girado, cobre o outro certinho (B). A e C são maiores. D é menor."
+ },
+ {
+  "chave": "q358",
+  "id": "N3-MT-358",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Na malha há um modelo e quatro figuras. Uma delas é congruente ao modelo, mas foi desenhada girada.",
+  "enunciado": "Qual figura é congruente ao modelo?",
+  "alternativas": [
+   "Figura 3",
+   "Figura 1",
+   "Figura 2",
+   "Figura 4"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA16 (nível 3). A figura 2 é o mesmo L de 4 quadradinhos, deitado: girado, cobre o modelo (C). B tem 5 quadradinhos. A é um quadrado. D tem forma de T.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 140\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"140\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"20.0\" x2=\"40.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"20.0\" x2=\"80.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"20.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"20.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"120.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"120.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"40.0,20.0 60.0,20.0 60.0,40.0 40.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,40.0 60.0,40.0 60.0,60.0 40.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"40.0,60.0 60.0,60.0 60.0,80.0 40.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,60.0 80.0,60.0 80.0,80.0 60.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Modelo</text><line x1=\"144.0\" y1=\"20.0\" x2=\"144.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"20.0\" x2=\"164.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"184.0\" y1=\"20.0\" x2=\"184.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"20.0\" x2=\"204.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"20.0\" x2=\"224.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"20.0\" x2=\"244.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"40.0\" x2=\"244.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"60.0\" x2=\"244.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"80.0\" x2=\"244.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"144.0\" y1=\"100.0\" x2=\"244.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"164.0,20.0 184.0,20.0 184.0,40.0 164.0,40.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,40.0 184.0,40.0 184.0,60.0 164.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,60.0 184.0,60.0 184.0,80.0 164.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"184.0,60.0 204.0,60.0 204.0,80.0 184.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,80.0 184.0,80.0 184.0,100.0 164.0,100.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"194.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 1</text><line x1=\"268.0\" y1=\"20.0\" x2=\"268.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"288.0\" y1=\"20.0\" x2=\"288.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"308.0\" y1=\"20.0\" x2=\"308.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"328.0\" y1=\"20.0\" x2=\"328.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"348.0\" y1=\"20.0\" x2=\"348.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"368.0\" y1=\"20.0\" x2=\"368.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"20.0\" x2=\"368.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"40.0\" x2=\"368.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"60.0\" x2=\"368.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"80.0\" x2=\"368.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"100.0\" x2=\"368.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"288.0,40.0 308.0,40.0 308.0,60.0 288.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"308.0,40.0 328.0,40.0 328.0,60.0 308.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"328.0,40.0 348.0,40.0 348.0,60.0 328.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"288.0,60.0 308.0,60.0 308.0,80.0 288.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"318.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 2</text><line x1=\"392.0\" y1=\"20.0\" x2=\"392.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"20.0\" x2=\"412.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"432.0\" y1=\"20.0\" x2=\"432.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"452.0\" y1=\"20.0\" x2=\"452.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"472.0\" y1=\"20.0\" x2=\"472.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"492.0\" y1=\"20.0\" x2=\"492.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"20.0\" x2=\"492.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"40.0\" x2=\"492.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"60.0\" x2=\"492.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"80.0\" x2=\"492.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"392.0\" y1=\"100.0\" x2=\"492.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"412.0,40.0 432.0,40.0 432.0,60.0 412.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,40.0 452.0,40.0 452.0,60.0 432.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"412.0,60.0 432.0,60.0 432.0,80.0 412.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"432.0,60.0 452.0,60.0 452.0,80.0 432.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"442.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 3</text><line x1=\"516.0\" y1=\"20.0\" x2=\"516.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"536.0\" y1=\"20.0\" x2=\"536.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"556.0\" y1=\"20.0\" x2=\"556.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"576.0\" y1=\"20.0\" x2=\"576.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"596.0\" y1=\"20.0\" x2=\"596.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"616.0\" y1=\"20.0\" x2=\"616.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"20.0\" x2=\"616.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"40.0\" x2=\"616.0\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"60.0\" x2=\"616.0\" y2=\"60.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"80.0\" x2=\"616.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"516.0\" y1=\"100.0\" x2=\"616.0\" y2=\"100.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"536.0,40.0 556.0,40.0 556.0,60.0 536.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"556.0,40.0 576.0,40.0 576.0,60.0 556.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"576.0,40.0 596.0,40.0 596.0,60.0 576.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"556.0,60.0 576.0,60.0 576.0,80.0 556.0,80.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"566.0\" y=\"122.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Figura 4</text></svg>",
+  "figura_descricao": "Modelo: um L com 3 quadradinhos em pé e 1 no pé, à direita. Figura 1: L com 4 quadradinhos em pé e 1 no pé. Figura 2: o L do modelo deitado, com 3 quadradinhos em fila e 1 embaixo do primeiro. Figura 3: quadrado de 2 por 2. Figura 4: 3 quadradinhos em fila e 1 embaixo do quadradinho do meio, em forma de T."
+ },
+ {
+  "chave": "q359",
+  "id": "N3-MT-359",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA16",
+  "nivel": 3,
+  "bloom": "APLICAR",
+  "texto_base": "Um quadrado na malha tem lados de 3 quadradinhos. Rafa desenhou outro quadrado congruente a ele, mas girado.",
+  "enunciado": "Quantos quadradinhos o quadrado de Rafa cobre?",
+  "alternativas": [
+   "6",
+   "3",
+   "12",
+   "9"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA16 (nível 3). Girar não muda o tamanho: são 3 fileiras de 3, ou 9 quadradinhos (D). B conta só um lado. C conta os quadradinhos da borda de fora. A soma 3 + 3."
+ },
+ {
+  "chave": "q360",
+  "id": "N3-MT-360",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Lia mediu a mesa com o palmo e achou 6 palmos. Depois mediu a mesma mesa com um lápis e achou 4 lápis.",
+  "enunciado": "Por que deu números diferentes?",
+  "alternativas": [
+   "Ela errou uma das duas medidas.",
+   "A mesa mudou de tamanho no meio.",
+   "O lápis é maior que o palmo dela.",
+   "O palmo é maior que o lápis dela."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA17 (nível 2). Com a unidade maior, cabem menos vezes: deu menos lápis porque o lápis é maior (C). B: a mesa é a mesma. A: nada indica erro. D inverte a relação."
+ },
+ {
+  "chave": "q361",
+  "id": "N3-MT-361",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Caio e o pai mediram o corredor da casa com passos. O passo do pai é bem maior que o de Caio.",
+  "enunciado": "Quem vai contar mais passos?",
+  "alternativas": [
+   "Os dois contam igual",
+   "O pai",
+   "Caio",
+   "Depende de quem começa"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA17 (nível 1). O passo de Caio é menor, então cabe mais vezes no corredor (C). B inverte. A acha que a medida não depende da unidade. D não tem relação."
+ },
+ {
+  "chave": "q362",
+  "id": "N3-MT-362",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A turma mediu a mesma fita duas vezes: uma vez com clipes e outra vez com cubinhos, como no desenho.",
+  "enunciado": "Quantos cubinhos mede a fita?",
+  "alternativas": [
+   "4 cubinhos",
+   "8 cubinhos",
+   "12 cubinhos",
+   "6 cubinhos"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA17 (nível 1). Embaixo da fita cabem 8 cubinhos (B). A é a medida em clipes. C soma clipes e cubinhos. D conta errado.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 160\"><rect x=\"0\" y=\"0\" width=\"370\" height=\"160\" fill=\"#fff\"/><polygon points=\"100.0,30.0 340.0,30.0 340.0,50.0 100.0,50.0\" fill=\"#ffd27f\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"90.0\" y=\"45.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\">fita</text><polygon points=\"102.0,75.0 158.0,75.0 158.0,91.0 102.0,91.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"110.0\" y1=\"83.0\" x2=\"150.0\" y2=\"83.0\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"162.0,75.0 218.0,75.0 218.0,91.0 162.0,91.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"83.0\" x2=\"210.0\" y2=\"83.0\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"222.0,75.0 278.0,75.0 278.0,91.0 222.0,91.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"83.0\" x2=\"270.0\" y2=\"83.0\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"282.0,75.0 338.0,75.0 338.0,91.0 282.0,91.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"290.0\" y1=\"83.0\" x2=\"330.0\" y2=\"83.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"88.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\">clipes</text><polygon points=\"100.0,110.0 130.0,110.0 130.0,140.0 100.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"130.0,110.0 160.0,110.0 160.0,140.0 130.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"160.0,110.0 190.0,110.0 190.0,140.0 160.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"190.0,110.0 220.0,110.0 220.0,140.0 190.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"220.0,110.0 250.0,110.0 250.0,140.0 220.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"250.0,110.0 280.0,110.0 280.0,140.0 250.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"280.0,110.0 310.0,110.0 310.0,140.0 280.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"310.0,110.0 340.0,110.0 340.0,140.0 310.0,140.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"130.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\">cubinhos</text></svg>",
+  "figura_descricao": "Uma fita comprida. Embaixo dela, 4 clipes enfileirados ocupam todo o comprimento da fita. Mais embaixo, 8 cubinhos enfileirados também ocupam todo o comprimento da fita."
+ },
+ {
+  "chave": "q363",
+  "id": "N3-MT-363",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "O mesmo livro mede 5 borrachas de comprimento ou 10 tampinhas de comprimento.",
+  "enunciado": "O que é maior: a borracha ou a tampinha?",
+  "alternativas": [
+   "A borracha",
+   "A tampinha",
+   "As duas são do mesmo tamanho",
+   "Não dá para saber"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA17 (nível 2). Cabem menos borrachas que tampinhas no livro, então a borracha é maior (A). B acha que número maior quer dizer unidade maior. C e D não usam a relação entre unidade e medida."
+ },
+ {
+  "chave": "q364",
+  "id": "N3-MT-364",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A professora mediu a lousa com um barbante de 1 metro e achou 3 barbantes. Joana vai medir a mesma lousa com uma régua de 50 centímetros, que é a metade do barbante.",
+  "enunciado": "Quantas réguas Joana vai contar?",
+  "alternativas": [
+   "6 réguas",
+   "3 réguas",
+   "50 réguas",
+   "150 réguas"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA17 (nível 2). Cada barbante vale 2 réguas: 3 × 2 = 6 (A). B acha que a medida não muda. C repete o tamanho da régua. D multiplica 3 por 50."
+ },
+ {
+  "chave": "q365",
+  "id": "N3-MT-365",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma corda mede 8 palmos de Rafa. O palmo do irmão de Rafa é o dobro do palmo dele.",
+  "enunciado": "Quantos palmos do irmão mede a corda?",
+  "alternativas": [
+   "16 palmos",
+   "4 palmos",
+   "8 palmos",
+   "10 palmos"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA17 (nível 2). Com um palmo do dobro do tamanho, cabe a metade: 8 ÷ 2 = 4 (B). A dobra a medida. C não muda. D soma 2."
+ },
+ {
+  "chave": "q366",
+  "id": "N3-MT-366",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Quatro crianças mediram a mesma mesa com o próprio palmo. Ana achou 10 palmos, Bia achou 8, Caio achou 12 e Davi achou 9.",
+  "enunciado": "Quem tem o maior palmo?",
+  "alternativas": [
+   "Ana",
+   "Caio",
+   "Bia",
+   "Davi"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA17 (nível 3). Quem contou menos palmos tem o palmo maior: Bia, com 8 (C). B escolhe o maior número. A e D não comparam."
+ },
+ {
+  "chave": "q367",
+  "id": "N3-MT-367",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA17",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Cada criança da turma mediu a quadra com os próprios passos, e cada uma achou um número diferente.",
+  "enunciado": "O que a turma deve fazer para todos acharem a mesma medida?",
+  "alternativas": [
+   "Medir só a metade da quadra e dobrar.",
+   "Medir de novo, cada um com o seu passo.",
+   "Medir a quadra muitas vezes seguidas.",
+   "Usar todos a mesma unidade, como o metro."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA17 (nível 3). A medida muda com a unidade; com uma unidade padronizada, como o metro, todos acham o mesmo valor (D). B repete o problema. C não muda a unidade. A também usa passos diferentes."
+ },
+ {
+  "chave": "q368",
+  "id": "N3-MT-368",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA18",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "A turma quer saber quanto tempo dura o recreio.",
+  "enunciado": "Qual instrumento a turma deve usar?",
+  "alternativas": [
+   "Balança",
+   "Régua",
+   "Relógio",
+   "Copo medidor"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA18 (nível 1). Tempo se mede com relógio (C). B mede comprimento. A mede massa. D mede capacidade."
+ },
+ {
+  "chave": "q369",
+  "id": "N3-MT-369",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA18",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O professor de Educação Física quer medir o comprimento da quadra da escola.",
+  "enunciado": "Qual instrumento é o mais adequado?",
+  "alternativas": [
+   "Copo medidor",
+   "Régua de 15 centímetros",
+   "Fita métrica",
+   "Relógio de parede"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "EF03MA18 (nível 1). A quadra é comprida: a fita métrica é a mais adequada (C). B é curta demais para medir a quadra. A mede capacidade. D mede tempo."
+ },
+ {
+  "chave": "q370",
+  "id": "N3-MT-370",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA18",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A mãe de Lia vai fazer suco e precisa de meio litro de água.",
+  "enunciado": "O que ela deve usar para medir a água?",
+  "alternativas": [
+   "Um copo medidor",
+   "Uma fita métrica",
+   "Uma balança",
+   "Um termômetro"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA18 (nível 2). Capacidade, em litros e mililitros, se mede com copo medidor (A). B mede comprimento. C mede massa. D mede temperatura."
+ },
+ {
+  "chave": "q371",
+  "id": "N3-MT-371",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA18",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora perguntou em qual situação é melhor medir em metros, e não em centímetros.",
+  "enunciado": "Em qual situação o metro é a melhor unidade?",
+  "alternativas": [
+   "Medir uma borracha",
+   "Medir o muro da escola",
+   "Medir um lápis",
+   "Medir uma tampinha"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA18 (nível 2). O muro é comprido: o metro é mais adequado (B). A, C e D são objetos pequenos, melhor medidos em centímetros."
+ },
+ {
+  "chave": "q372",
+  "id": "N3-MT-372",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA18",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Pedro quer saber quantos minutos ele leva de casa até a escola. Ele vai usar o calendário da cozinha.",
+  "enunciado": "Pedro escolheu bem o instrumento?",
+  "alternativas": [
+   "Não: o calendário mostra dias, e o relógio mostra minutos.",
+   "Sim: o calendário mostra o tempo, e isso já basta.",
+   "Não: ele deveria usar a régua para medir o caminho.",
+   "Sim: o calendário da cozinha mostra os minutos."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA18 (nível 3). Para contar minutos é preciso um relógio; o calendário serve para dias, semanas e meses (A). B confunde as unidades de tempo. C mede comprimento, não tempo. D é falso."
+ },
+ {
+  "chave": "q373",
+  "id": "N3-MT-373",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA19",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora pediu que a turma pensasse no tamanho de alguns objetos.",
+  "enunciado": "Qual objeto mede mais ou menos 20 centímetros?",
+  "alternativas": [
+   "Um lápis novo",
+   "Uma porta",
+   "Um ônibus",
+   "Uma formiga"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "EF03MA19 (nível 1). Um lápis novo tem cerca de 20 cm (A). B mede cerca de 2 metros. C mede muitos metros. D mede poucos milímetros."
+ },
+ {
+  "chave": "q374",
+  "id": "N3-MT-374",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA19",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Gabi mediu um chaveiro com a régua, em centímetros, mas o chaveiro não ficou encostado no zero.",
+  "enunciado": "Quanto mede o chaveiro?",
+  "alternativas": [
+   "2 centímetros",
+   "9 centímetros",
+   "11 centímetros",
+   "7 centímetros"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA19 (nível 2). O chaveiro vai do 2 ao 9: 9 − 2 = 7 cm (D). B lê só o fim. C soma 2 + 9. A lê só o começo.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 120\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"120\" fill=\"#fff\"/><polygon points=\"25.0,70.0 415.0,70.0 415.0,110.0 25.0,110.0\" fill=\"#fff6d6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"40.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"70.0\" y1=\"70.0\" x2=\"70.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"100.0\" y1=\"70.0\" x2=\"100.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"100.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"130.0\" y1=\"70.0\" x2=\"130.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"130.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"160.0\" y1=\"70.0\" x2=\"160.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"190.0\" y1=\"70.0\" x2=\"190.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"220.0\" y1=\"70.0\" x2=\"220.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"220.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"250.0\" y1=\"70.0\" x2=\"250.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"250.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">7</text><line x1=\"280.0\" y1=\"70.0\" x2=\"280.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"280.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"310.0\" y1=\"70.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"310.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">9</text><line x1=\"340.0\" y1=\"70.0\" x2=\"340.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"340.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"370.0\" y1=\"70.0\" x2=\"370.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"370.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">11</text><line x1=\"400.0\" y1=\"70.0\" x2=\"400.0\" y2=\"84.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"400.0\" y=\"102.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\">12</text><polygon points=\"100.0,30.0 310.0,30.0 310.0,60.0 100.0,60.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100.0\" y1=\"60.0\" x2=\"100.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"205.0\" y=\"50.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">chaveiro</text></svg>",
+  "figura_descricao": "Régua marcada de 0 a 12 centímetros. Acima dela, um chaveiro começa na marca 2 e termina na marca 9."
+ },
+ {
+  "chave": "q375",
+  "id": "N3-MT-375",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA19",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Três fitas foram medidas: a azul tem 1 metro, a verde tem 85 centímetros e a rosa tem 110 centímetros. Um metro tem 100 centímetros.",
+  "enunciado": "Qual fita é a mais comprida?",
+  "alternativas": [
+   "A azul",
+   "A rosa",
+   "A verde",
+   "As três têm o mesmo tamanho"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA19 (nível 3). A azul tem 100 cm; 110 cm é mais que 100 e mais que 85: a rosa é a maior (B). A acha que metro é sempre maior. C escolhe pelo número 85 sem comparar. D não compara."
+ },
+ {
+  "chave": "q376",
+  "id": "N3-MT-376",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA20",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na cozinha da escola há uma colher, uma caixa de leite, uma piscina de plástico e um copinho de café.",
+  "enunciado": "Em qual cabe mais ou menos 1 litro?",
+  "alternativas": [
+   "Na colher",
+   "Na caixa de leite",
+   "Na piscina",
+   "No copinho de café"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA20 (nível 1). A caixa de leite comum tem 1 litro (B). A e D cabem bem menos. C cabe muitos litros."
+ },
+ {
+  "chave": "q377",
+  "id": "N3-MT-377",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA20",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Na feira, Seu Tonho pôs num saco 1 quilograma de algodão e, em outro saco, 1 quilograma de pedras.",
+  "enunciado": "Qual saco é mais pesado?",
+  "alternativas": [
+   "O saco de pedras",
+   "Os dois pesam o mesmo",
+   "O saco de algodão",
+   "O saco maior"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "EF03MA20 (nível 2). Os dois têm 1 quilograma: pesam o mesmo (B). A acha que pedra sempre pesa mais. C e D confundem tamanho com massa."
+ },
+ {
+  "chave": "q378",
+  "id": "N3-MT-378",
+  "componente": "MT",
+  "ano_avaliado": "3º ano",
+  "descritor_codigo": "EF03MA20",
+  "nivel": 3,
+  "bloom": "APLICAR",
+  "texto_base": "Uma caixa tem 3 pacotes de café. Cada pacote tem 500 gramas. Um quilograma tem 1 000 gramas.",
+  "enunciado": "Quanto pesa o café da caixa ao todo?",
+  "alternativas": [
+   "1 500 quilogramas",
+   "1 quilograma",
+   "3 quilogramas",
+   "1 quilograma e meio"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "EF03MA20 (nível 3). 3 × 500 = 1 500 gramas, que é 1 quilograma e meio (D). B conta só 2 pacotes. C acha que cada pacote tem 1 quilograma. A troca gramas por quilogramas."
+ }
+]

@@ -1,0 +1,572 @@
+[
+  {
+    "chave": "q378",
+    "id": "N4-LP-378",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lista da mãe de Rafa: \"Para o piquenique, leve: toalha, frutas, suco e protetor solar.\"",
+    "enunciado": "Para que servem os dois-pontos depois de \"leve\"?",
+    "alternativas": [
+      "Para mostrar surpresa de quem escreve",
+      "Para mostrar que a frase é uma pergunta",
+      "Para separar a fala de um personagem",
+      "Para anunciar a lista do que levar"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP05 (nível 1). Os dois-pontos anunciam a lista que vem em seguida (D). B é papel do ponto de interrogação. C é papel do travessão. A é papel do ponto de exclamação."
+  },
+  {
+    "chave": "q379",
+    "id": "N4-LP-379",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Trecho de conto:\n\nO menino chegou ao rio e perguntou ao pescador:\n— O peixe está mordendo hoje?\n— Hoje não, só o sol está mordendo — riu o velho.",
+    "enunciado": "O que o travessão (—) indica no trecho?",
+    "alternativas": [
+      "Uma palavra que foi cortada ao meio",
+      "O fim de cada parágrafo do conto",
+      "O começo da fala de cada personagem",
+      "Uma lista de coisas que o menino viu"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP05 (nível 2). No diálogo, o travessão marca o começo da fala de cada personagem (C). B, A e D não são funções do travessão nesse trecho."
+  },
+  {
+    "chave": "q380",
+    "id": "N4-LP-380",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bilhete 1: \"Mãe, a professora vai sair mais cedo.\"\nBilhete 2: \"Mãe, a professora vai sair mais cedo?\"",
+    "enunciado": "Qual é a diferença de sentido entre os bilhetes?",
+    "alternativas": [
+      "O 1 mostra alegria; o 2 mostra tristeza.",
+      "O 1 faz uma pergunta; o 2 dá uma notícia.",
+      "O 1 dá uma notícia; o 2 faz uma pergunta.",
+      "Não há diferença: as palavras são iguais."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP05 (nível 3). O ponto final informa e o de interrogação pergunta (C). B inverte. A confunde com o efeito da exclamação. D ignora a pontuação."
+  },
+  {
+    "chave": "q381",
+    "id": "N4-LP-381",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "A turma aprendeu que antes de P e de B se escreve M, e não N.",
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "alternativas": [
+      "tambor",
+      "tanbor",
+      "tãbor",
+      "tamnbor"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP01 (nível 1). Antes de B se usa M: tambor (A). B usa N antes de B. C e D trocam o som nasal por outra marca."
+  },
+  {
+    "chave": "q382",
+    "id": "N4-LP-382",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase do ditado: \"Na festa junina, o ______ comeu canjica e pamonha.\"",
+    "enunciado": "Qual palavra completa corretamente a frase?",
+    "alternativas": [
+      "caçadôr",
+      "cassador",
+      "casador",
+      "caçador"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP01 (nível 2). Caçador vem de caça, com Ç (D). B e C trocam o Ç por SS e por S. A coloca acento onde não há."
+  },
+  {
+    "chave": "q383",
+    "id": "N4-LP-383",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: \"Ontem os meninos cantaram na festa.\"\nFrase 2: \"Amanhã os meninos cantarão na festa.\"",
+    "enunciado": "Por que \"cantaram\" termina em -am e \"cantarão\" termina em -ão?",
+    "alternativas": [
+      "As duas formas estão certas nas duas frases.",
+      "-am indica futuro; -ão indica passado.",
+      "-am indica passado; -ão indica futuro.",
+      "-ão só se usa em palavras com acento."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP01 (nível 2). No passado, -am (cantaram); no futuro, -ão (cantarão) (C). B inverte. A ignora a diferença de tempo. D não explica a escrita."
+  },
+  {
+    "chave": "q384",
+    "id": "N4-LP-384",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Grupo 1: guerra, guitarra, foguete\nGrupo 2: gato, gota, lago",
+    "enunciado": "Por que só as palavras do Grupo 1 têm U depois do G?",
+    "alternativas": [
+      "O U aparece só em palavras que têm a letra R.",
+      "O U aparece só em palavras com mais de duas sílabas.",
+      "O U mostra que a sílaba é a mais forte da palavra.",
+      "Antes de E e I, o U mantém o som de G de gato."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP01 (nível 3). Antes de E e I, sem o U, o G teria som de J (D). B: o número de sílabas não decide, pois gato e guerra têm duas. C e A não explicam o uso do U."
+  },
+  {
+    "chave": "q385",
+    "id": "N4-LP-385",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na fala, muita gente diz \"ropa\". Na escrita, a palavra é outra.",
+    "enunciado": "Como se escreve a palavra?",
+    "alternativas": [
+      "roupra",
+      "rôpa",
+      "roupa",
+      "rouba"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP02 (nível 1). A escrita mantém o OU: roupa (C). B é como se fala, com acento. A acrescenta R. D é outra palavra."
+  },
+  {
+    "chave": "q386",
+    "id": "N4-LP-386",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Rui escreveu no caderno: \"Sentei na cadera da sala.\"",
+    "enunciado": "Como se escreve a palavra errada?",
+    "alternativas": [
+      "cadeira",
+      "cadêra",
+      "cadeyra",
+      "caideira"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP02 (nível 1). Na escrita, a palavra tem o EI: cadeira (A). B escreve como se fala. C usa Y. D coloca I em lugar errado."
+  },
+  {
+    "chave": "q387",
+    "id": "N4-LP-387",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Lista de compras da vovó: arroz, feijão, mantega, café.",
+    "enunciado": "Qual palavra da lista está escrita errada?",
+    "alternativas": [
+      "mantega",
+      "arroz",
+      "feijão",
+      "café"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP02 (nível 1). O certo é manteiga, com EI (A). B, C e D estão escritas corretamente."
+  },
+  {
+    "chave": "q388",
+    "id": "N4-LP-388",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"A professora ______ o livro na mesa.\" (verbo deixar, no passado)",
+    "enunciado": "Qual palavra completa corretamente a frase?",
+    "alternativas": [
+      "deixo",
+      "deixô",
+      "dexou",
+      "deixou"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP02 (nível 2). No passado, a palavra é deixou, com EI e com OU no fim (D). B escreve o fim como se fala. C tira o I. A é outro tempo: eu deixo."
+  },
+  {
+    "chave": "q389",
+    "id": "N4-LP-389",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Bilhete: \"Mãe, peguei dinhero na carteira para comprar pão. Beijo!\"",
+    "enunciado": "Qual palavra do bilhete foi escrita como se fala?",
+    "alternativas": [
+      "dinhero",
+      "carteira",
+      "comprar",
+      "beijo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP02 (nível 2). O certo é dinheiro, com EI (A). B e D têm EI e estão certas. C está certa."
+  },
+  {
+    "chave": "q390",
+    "id": "N4-LP-390",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A turma fez uma lista de palavras da cozinha.",
+    "enunciado": "Em qual opção todas as palavras estão escritas corretamente?",
+    "alternativas": [
+      "biscoito, feira, lôça",
+      "biscoto, feira, louça",
+      "biscoito, fêra, louça",
+      "biscoito, feira, louça"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP02 (nível 2). Biscoito, feira e louça mantêm o ditongo na escrita (D). B, C e A têm uma palavra escrita como se fala."
+  },
+  {
+    "chave": "q391",
+    "id": "N4-LP-391",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Palavras faladas: \"vassora\", \"travessero\", \"tesora\".",
+    "enunciado": "O que essas palavras têm em comum na escrita correta?",
+    "alternativas": [
+      "Na escrita, todas ficam iguais à fala.",
+      "Na escrita, todas perdem a última vogal.",
+      "Na escrita, todas trocam o S por Z.",
+      "Na escrita, todas têm uma vogal que a fala apaga."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP02 (nível 3). Vassoura, travesseiro e tesoura têm um U ou um I que some na fala (D). B, C e A não correspondem à escrita dessas palavras."
+  },
+  {
+    "chave": "q392",
+    "id": "N4-LP-392",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Complete: \"Lia e Rui ______ o mural da sala.\"",
+    "enunciado": "Qual palavra completa a frase corretamente?",
+    "alternativas": [
+      "pinta",
+      "pintou",
+      "pintaram",
+      "pintei"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP06 (nível 1). São duas pessoas, Lia e Rui: pintaram (C). B e A combinam com uma pessoa só. D combina com eu."
+  },
+  {
+    "chave": "q393",
+    "id": "N4-LP-393",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Complete: \"Cada aluno ______ uma fruta para o lanche coletivo.\"",
+    "enunciado": "Qual palavra completa a frase corretamente?",
+    "alternativas": [
+      "trouxeste",
+      "trouxeram",
+      "trouxemos",
+      "trouxe"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP06 (nível 1). \"Cada aluno\" fala de um de cada vez: trouxe (D). B fala de vários. C combina com nós. A combina com tu."
+  },
+  {
+    "chave": "q394",
+    "id": "N4-LP-394",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP06",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase de um aluno: \"Os alunos do 4º ano ganhou o concurso de desenho.\"",
+    "enunciado": "Por que a frase está errada?",
+    "alternativas": [
+      "Faltou vírgula depois de \"alunos\".",
+      "O verbo devia concordar com \"4º ano\": ganharia.",
+      "Faltou acento na palavra \"concurso\".",
+      "O verbo devia concordar com \"os alunos\": ganharam."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP06 (nível 2). Quem ganhou foram os alunos, então o verbo fica no plural (D). B toma \"4º ano\" como sujeito. C e A não são erros da frase."
+  },
+  {
+    "chave": "q395",
+    "id": "N4-LP-395",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"Chegou os convidados da festa.\"",
+    "enunciado": "Como fica a frase com a concordância correta?",
+    "alternativas": [
+      "Chegou o convidados da festa.",
+      "Chegaram os convidados da festa.",
+      "Chegou os convidado da festa.",
+      "Chegaram o convidado da festa."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP06 (nível 2). Os convidados chegaram: o verbo concorda com eles mesmo vindo antes (B). A e C erram o plural do nome. D deixa o verbo no plural com um convidado só."
+  },
+  {
+    "chave": "q396",
+    "id": "N4-LP-396",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP06",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Trecho de notícia do jornal mural: \"Os meninos e as meninas da escola participou da corrida. A diretora entregou as medalhas. Todos ficaram felizes.\"",
+    "enunciado": "Qual verbo do trecho precisa ser corrigido?",
+    "alternativas": [
+      "participou, que deve ser participaram",
+      "entregou, que deve ser entregaram",
+      "ficaram, que deve ser ficou",
+      "nenhum, o trecho está correto"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP06 (nível 3). Meninos e meninas são vários: participaram (A). B: quem entregou foi a diretora, uma só. C: \"todos\" pede plural. D não vê o erro."
+  },
+  {
+    "chave": "q397",
+    "id": "N4-LP-397",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Complete: \"Mamãe comprou duas blusas ______.\"",
+    "enunciado": "Qual palavra completa a frase corretamente?",
+    "alternativas": [
+      "amarelo",
+      "amarelas",
+      "amarela",
+      "amarelos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP07 (nível 1). Blusas é feminino e plural: amarelas (B). A, C e D erram o gênero, o número ou os dois."
+  },
+  {
+    "chave": "q398",
+    "id": "N4-LP-398",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Complete: \"No quintal da vovó há uma casa ______.\"",
+    "enunciado": "Qual palavra completa a frase corretamente?",
+    "alternativas": [
+      "pequenas",
+      "pequeno",
+      "pequena",
+      "pequenos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP07 (nível 1). Casa é feminino e singular: pequena (C). B e D estão no masculino. A está no plural."
+  },
+  {
+    "chave": "q399",
+    "id": "N4-LP-399",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"O pão quentinho saiu do forno.\"",
+    "enunciado": "Passando \"o pão\" para o plural, como fica a frase?",
+    "alternativas": [
+      "Os pães quentinho saíram do forno.",
+      "Os pães quentinhos saíram do forno.",
+      "Os pão quentinhos saíram do forno.",
+      "O pães quentinhos saiu do forno."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP07 (nível 2). Artigo, nome e adjetivo vão para o plural: os pães quentinhos (B). A esquece o adjetivo. C esquece o nome. D esquece o artigo e o verbo."
+  },
+  {
+    "chave": "q400",
+    "id": "N4-LP-400",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Cartaz da feira: \"Vendem-se bananas maduro e laranjas doces.\"",
+    "enunciado": "Qual palavra do cartaz está com a concordância errada?",
+    "alternativas": [
+      "bananas",
+      "maduro",
+      "laranjas",
+      "doces"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP07 (nível 2). Bananas é feminino plural, então o certo é maduras (B). A, C e D estão corretas."
+  },
+  {
+    "chave": "q401",
+    "id": "N4-LP-401",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"A menina alegre ganhou um presente bonito.\"",
+    "enunciado": "Passando a frase para \"as meninas\", como fica?",
+    "alternativas": [
+      "As meninas alegres ganharam um presente bonito.",
+      "As meninas alegre ganharam um presente bonito.",
+      "As meninas alegres ganhou um presente bonito.",
+      "As meninas alegres ganharam uns presente bonitos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF04LP07 (nível 2). Só muda o que se liga a meninas: alegres e ganharam (A). B esquece o adjetivo. C esquece o verbo. D muda o presente sem necessidade e erra o plural."
+  },
+  {
+    "chave": "q402",
+    "id": "N4-LP-402",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP07",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Texto de aluno: \"Na praia, vi umas conchas branca, um barco azul e duas gaivotas cinzentas.\"",
+    "enunciado": "Qual correção deixa o texto com a concordância certa?",
+    "alternativas": [
+      "Trocar \"cinzentas\" por \"cinzenta\".",
+      "Trocar \"azul\" por \"azuis\".",
+      "Trocar \"branca\" por \"brancas\".",
+      "Trocar \"umas\" por \"uma\"."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF04LP07 (nível 3). Conchas pede brancas (C). B: barco é um só. A: gaivotas pede cinzentas, que já está certo. D criaria outro erro com conchas."
+  },
+  {
+    "chave": "q403",
+    "id": "N4-LP-403",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP08",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Família de palavras: belo, beleza.",
+    "enunciado": "Qual palavra se forma do mesmo jeito, com -eza, a partir de \"triste\"?",
+    "alternativas": [
+      "tristagem",
+      "tristesa",
+      "tristoso",
+      "tristeza"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP08 (nível 1). Belo, beleza; triste, tristeza, com Z (D). B usa S. C e A usam outras terminações que não formam palavra."
+  },
+  {
+    "chave": "q404",
+    "id": "N4-LP-404",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP08",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Quem tem muito carinho é...",
+    "enunciado": "Qual palavra completa corretamente?",
+    "alternativas": [
+      "carinhagem",
+      "carinhozo",
+      "carinheza",
+      "carinhoso"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP08 (nível 1). De carinho se forma carinhoso, com -oso e S (D). B usa Z. C e A usam terminações que não formam palavra."
+  },
+  {
+    "chave": "q405",
+    "id": "N4-LP-405",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase: \"Depois do jogo, a ______ dos uniformes ficou por conta da mãe de Rafa.\" (do verbo lavar)",
+    "enunciado": "Qual palavra completa corretamente a frase?",
+    "alternativas": [
+      "lavoso",
+      "lavajem",
+      "laveza",
+      "lavagem"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP08 (nível 2). De lavar se forma lavagem, com -agem e G (D). B usa J. C e A usam terminações erradas."
+  },
+  {
+    "chave": "q406",
+    "id": "N4-LP-406",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Palavras: pobreza, riqueza, franqueza.",
+    "enunciado": "De que palavras elas vêm?",
+    "alternativas": [
+      "pobremente, ricamente, francamente",
+      "pobrinho, ricaço, francês",
+      "pobres, ricos, francas",
+      "pobre, rico, franco"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF04LP08 (nível 2). Pobreza vem de pobre, riqueza de rico e franqueza de franco (D). B, C e A são outras palavras da família ou formas no plural."
+  },
+  {
+    "chave": "q407",
+    "id": "N4-LP-407",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A turma separou palavras terminadas em -izar e em -isar:\n\nreal → realizar\nanálise → analisar\nfinal → finalizar\npesquisa → pesquisar",
+    "enunciado": "Quando a palavra termina em -isar, com S?",
+    "alternativas": [
+      "Quando a palavra de origem termina com a letra L.",
+      "Quando a palavra de origem já tem S, como análise e pesquisa.",
+      "Quando a palavra de origem tem mais de três sílabas.",
+      "Sempre que a palavra for um verbo terminado em R."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF04LP08 (nível 3). Análise e pesquisa já têm S, que fica no verbo (B). A descreve o grupo de -izar. C e D não explicam a regra."
+  }
+]

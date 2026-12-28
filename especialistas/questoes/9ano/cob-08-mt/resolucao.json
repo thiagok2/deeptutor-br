@@ -1,0 +1,146 @@
+{
+ "q187": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "passo 10; P na 5ª marca (índice 4) = 40"
+ },
+ "q188": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "passo 5; M no índice 5 = 25"
+ },
+ "q190": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "P=6, Q=10, R=12, S=16"
+ },
+ "q191": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50−80 = −30"
+ },
+ "q192": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−4+9 = 5"
+ },
+ "q193": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6·(−3) = −18"
+ },
+ "q194": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "400 − 4·150 = −200"
+ },
+ "q195": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1200·1,15 = 1380"
+ },
+ "q196": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "18/0,45 = 40"
+ },
+ "q197": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50/250 = 20%"
+ },
+ "q198": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2000·1,1·1,1 = 2420"
+ },
+ "q199": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4,7,10 → 3n+1"
+ },
+ "q200": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "razão 4, n=1→5: 4n+1"
+ },
+ "q201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1,4,9 → n²"
+ },
+ "q202": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4,6,8 → 2n+2"
+ },
+ "q203": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3x − 7 = 20"
+ },
+ "q204": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x + (x+5) = 31"
+ },
+ "q205": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x + x/2 = 45"
+ },
+ "q206": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5 + 3x ≤ 50"
+ },
+ "q207": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Escola (col1,linha base) → 2 N → 3 L = Praça; norte para cima"
+ },
+ "q208": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Casa → 1 N → direita=leste 2 → esquerda=norte 1 = Escola"
+ },
+ "q210": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "virado ao norte, esquerda = oeste"
+ },
+ "q189": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "marcas de 25 em 25 (100→200 em 4 intervalos); T na 3ª marca = 175"
+ },
+ "q209": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "frente a frente: direita de Ana fica à esquerda de Lia"
+ }
+}

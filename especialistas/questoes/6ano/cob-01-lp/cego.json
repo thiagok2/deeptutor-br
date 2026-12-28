@@ -1,0 +1,398 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "MARECHAL DEODORO. A escola estadual do centro histórico inaugurou, na segunda-feira, um laboratório de ciências montado com doações de ex-alunos.",
+  "enunciado": "Onde fica a escola que inaugurou o laboratório?",
+  "alternativas": [
+   "No centro histórico de Marechal Deodoro",
+   "Na casa de um dos ex-alunos",
+   "No bairro vizinho ao centro",
+   "Na capital do estado"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "SÃO MIGUEL DOS CAMPOS. Os moradores do bairro Hélio Jatobá limparam, no domingo, o córrego que passa atrás da escola. Divididos em grupos, eles retiraram 2 toneladas de lixo usando luvas e sacos doados pela prefeitura.",
+  "enunciado": "Qual trecho mostra como o fato aconteceu?",
+  "alternativas": [
+   "Duas toneladas de lixo retiradas do córrego.",
+   "No domingo, atrás da escola do bairro.",
+   "Os moradores do bairro Hélio Jatobá.",
+   "Divididos em grupos, com luvas e sacos doados."
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "PALMEIRA DOS ÍNDIOS. Uma estudante do 9º ano ganhou, na sexta-feira, a medalha de ouro na Olimpíada de Matemática. Ela estuda numa escola municipal da zona rural. No ano passado, a escola foi pintada de azul. A aluna conta que treinava com provas antigas todas as noites.",
+  "enunciado": "Qual informação pode ser retirada sem prejudicar o fato central?",
+  "alternativas": [
+   "Ela treinava com provas antigas à noite.",
+   "A estudante ganhou a medalha de ouro.",
+   "Ela estuda numa escola da zona rural.",
+   "A escola foi pintada de azul no ano passado."
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "Dois jornais falaram do mesmo grupo de famílias que passou a morar num prédio abandonado. Um escreveu \"ocupação\"; o outro escreveu \"invasão\".",
+  "enunciado": "O que a escolha dessas palavras mostra?",
+  "alternativas": [
+   "Os dois jornais contaram fatos diferentes.",
+   "Cada jornal olha o fato de um ponto de vista.",
+   "Um dos jornais inventou a notícia.",
+   "As duas palavras têm o mesmo efeito."
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "Manchete 1: \"Preço do feijão sobe 10% em um mês\"\nManchete 2: \"Feijão segue mais barato que no ano passado\"\nAs duas informações são verdadeiras.",
+  "enunciado": "O que explica a diferença entre as manchetes?",
+  "alternativas": [
+   "Uma das manchetes está mentindo.",
+   "Cada uma escolheu um recorte dos dados.",
+   "Elas falam de dois tipos de feijão.",
+   "Os jornais são de cidades diferentes."
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Na aula, um aluno disse: \"Notícia boa é a que não tem nenhum ponto de vista.\"",
+  "enunciado": "Qual resposta da professora é a mais adequada?",
+  "alternativas": [
+   "Isso mesmo: boas notícias não têm ponto de vista.",
+   "Todo relato escolhe o que contar; vale comparar fontes.",
+   "Só as notícias de televisão têm ponto de vista.",
+   "Ponto de vista só aparece em textos de ficção."
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "Trecho do jornal:\nJornal: Quando o cinema volta a funcionar?\nDono do cinema: Em março, com três sessões por dia.\nJornal: E o preço do ingresso?\nDono do cinema: Vai continuar o mesmo.",
+  "enunciado": "Que gênero é esse texto?",
+  "alternativas": [
+   "Entrevista",
+   "Notícia",
+   "Charge",
+   "Carta do leitor"
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "Ao lado da notícia sobre o aumento da conta de luz, o jornal publicou uma charge: um homem lê a conta à luz de vela.",
+  "enunciado": "O que o leitor precisa saber para entender a charge?",
+  "alternativas": [
+   "O nome do desenhista da charge",
+   "O fato contado na notícia ao lado",
+   "A cor da conta de luz da cidade",
+   "O dia em que a charge foi feita"
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Sobre a enchente na cidade, o jornal publicou no mesmo dia: uma notícia, um editorial, uma charge e uma carta do leitor.",
+  "enunciado": "O que o editorial faz?",
+  "alternativas": [
+   "Apresenta a opinião do próprio jornal sobre o fato",
+   "Conta o fato com o quê, quem, quando e onde",
+   "Faz humor com um desenho sobre o fato",
+   "Traz a opinião de um leitor sobre o fato"
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "Tirinha em três quadros. 1: o professor anuncia: \"Hoje tem prova surpresa!\" 2: a turma inteira faz cara de pavor. 3: o professor sorri: \"A surpresa é que não tem prova!\"",
+  "enunciado": "Onde está o humor da tirinha?",
+  "alternativas": [
+   "Na cara de pavor dos alunos",
+   "Na virada inesperada do último quadro",
+   "No desenho da sala de aula",
+   "Na palavra \"prova\" repetida"
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "Charge: uma família está dentro de casa com guarda-chuvas abertos, por causa das goteiras. Na parede, um cartaz antigo: \"Reforma das casas do conjunto: prometida para 2015\".",
+  "enunciado": "O que a charge critica?",
+  "alternativas": [
+   "O costume de usar guarda-chuva em casa",
+   "A demora em cumprir a promessa de reforma",
+   "A falta de chuva na região do conjunto",
+   "O preço alto dos guarda-chuvas"
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Charge: ao lado de um lixão a céu aberto, cheio de urubus, está uma placa nova da prefeitura: \"Cidade limpa, cidade feliz!\"",
+  "enunciado": "De onde vem o efeito crítico da charge?",
+  "alternativas": [
+   "Do contraste entre a placa e a cena",
+   "Do tamanho grande da placa nova",
+   "Da quantidade de urubus no lixão",
+   "Das cores usadas pelo desenhista"
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "Anúncio: \"Pizzaria Forno Quente. Peça já pelo telefone e receba em 30 minutos!\"",
+  "enunciado": "Para que serve a expressão \"Peça já\"?",
+  "alternativas": [
+   "Mostrar o endereço da loja",
+   "Informar o preço da pizza",
+   "Contar a história da pizzaria",
+   "Chamar o leitor a agir na hora"
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "Anúncio: \"Creme dental Sorriso: o mais recomendado pelos dentistas.\" Na imagem, uma pessoa de jaleco segura o produto.",
+  "enunciado": "Que estratégia o anúncio usa para convencer?",
+  "alternativas": [
+   "Oferecer um desconto por tempo curto",
+   "Usar a autoridade de especialistas",
+   "Mostrar uma pessoa famosa do esporte",
+   "Contar uma história engraçada"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Cartaz da campanha de vacinação: \"Vacine seu filho. Proteger é um gesto de amor.\" Ao lado, a foto de uma mãe abraçando o bebê.",
+  "enunciado": "Em que esse cartaz difere de um anúncio de loja?",
+  "alternativas": [
+   "Não usa imagem para convencer o leitor.",
+   "Quer mudar uma atitude, não vender um produto.",
+   "Não usa verbo no imperativo para chamar o leitor.",
+   "Quer vender a vacina mais barata da cidade."
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "Frases de um texto sobre a escola nova do bairro.",
+  "enunciado": "Qual frase é um fato?",
+  "alternativas": [
+   "A escola é a melhor coisa do bairro.",
+   "A escola é a mais bonita da cidade.",
+   "A escola parece um castelo moderno.",
+   "A escola tem 12 salas de aula."
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Trecho de uma resenha: \"O filme tem duas horas de duração e se passa em Penedo. A trilha sonora é emocionante.\"",
+  "enunciado": "Qual palavra marca a opinião do autor?",
+  "alternativas": [
+   "duração",
+   "emocionante",
+   "Penedo",
+   "trilha"
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Num relatório da gincana, um aluno escreveu: \"A gincana foi incrível e teve gente demais.\" A professora pediu um relato só com fatos.",
+  "enunciado": "Qual reescrita atende ao pedido?",
+  "alternativas": [
+   "A gincana foi incrível, com uns 350 participantes.",
+   "A gincana teve 350 participantes, segundo a portaria.",
+   "A gincana teve 350 pessoas, gente demais, infelizmente.",
+   "A gincana, a mais animada do ano, teve 350 pessoas."
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Começo de conto: \"Na beira do rio São Francisco, em Pão de Açúcar, morava Iara, uma menina que conhecia cada canoa do porto.\"",
+  "enunciado": "Onde se passa a história?",
+  "alternativas": [
+   "Numa fazenda longe do rio",
+   "Numa canoa no meio do mar",
+   "Na escola da cidade grande",
+   "Em Pão de Açúcar, à beira do rio"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Trecho: \"O pescador acordou antes do sol e preparou a rede, cantarolando. Ele não sabia que, naquela manhã, o mar traria a maior surpresa de sua vida.\"",
+  "enunciado": "Como é o narrador desse trecho?",
+  "alternativas": [
+   "Conta em 3ª pessoa e só vê o que acontece por fora.",
+   "Conta em 1ª pessoa, porque é o próprio pescador.",
+   "Conta em 3ª pessoa e sabe mais que o personagem.",
+   "Conta em 1ª pessoa, como um amigo do pescador."
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Conto: um menino perde o cachorro na feira, procura o dia inteiro e o encontra à noite dormindo na porta de casa. A história é contada por um narrador de fora.",
+  "enunciado": "O que mudaria se a mesma história fosse contada pelo cachorro?",
+  "alternativas": [
+   "Os personagens da história seriam outros.",
+   "O conflito da história deixaria de existir.",
+   "A história passaria a ser uma notícia.",
+   "Os fatos seriam vistos por outro ponto de vista."
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Fábula: Durante o verão, a formiga trabalhou guardando comida, enquanto a cigarra só cantava. Quando chegou o inverno, a cigarra passou fome e foi pedir ajuda à formiga.",
+  "enunciado": "Qual é a lição da fábula?",
+  "alternativas": [
+   "O inverno é a melhor estação do ano.",
+   "Cantar é mais importante que trabalhar.",
+   "É preciso se preparar para o futuro.",
+   "As formigas são mais fortes que as cigarras."
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Na seca, todo mundo do povoado comia as sementes de feijão que restavam. Só a avó de Zeca guardava um punhado numa lata, dizendo: \"Essas são da chuva que vem.\" Quando a chuva chegou, foi com as sementes dela que o povoado plantou.",
+  "enunciado": "Que valor o texto destaca, sem dizê-lo diretamente?",
+  "alternativas": [
+   "Desconfiar da chuva",
+   "Esconder comida dos vizinhos",
+   "Comer tudo enquanto há",
+   "Pensar no futuro de todos"
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Na fábula clássica, a formiga nega comida à cigarra no inverno. Numa versão moderna, a formiga divide a comida, e a cigarra passa o inverno cantando para alegrar o formigueiro.",
+  "enunciado": "Que mudança de valor a versão moderna mostra?",
+  "alternativas": [
+   "Ensina que não se deve ajudar quem pede.",
+   "Mostra que só o trabalho tem valor na vida.",
+   "Valoriza a arte e a partilha, não só o trabalho.",
+   "Defende que é melhor não trabalhar nunca."
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "Poema:\nSabiá cantou no galho,\ngalho balançou também,\nbalançou a folha verde,\nfolha verde vai e vem.",
+  "enunciado": "Como os versos se ligam uns aos outros?",
+  "alternativas": [
+   "Cada verso tem uma rima com \"sabiá\".",
+   "Todos os versos começam com a mesma letra.",
+   "Todos os versos terminam com a mesma palavra.",
+   "Uma palavra do fim de um verso abre o seguinte."
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Parlenda:\nHoje é domingo,\npede cachimbo,\no cachimbo é de barro,\nbate no jarro.",
+  "enunciado": "Que efeito os sons parecidos (domingo e cachimbo; barro e jarro) produzem?",
+  "alternativas": [
+   "Dão ritmo e facilitam decorar o texto.",
+   "Deixam o texto triste e silencioso.",
+   "Mostram que o texto é uma notícia.",
+   "Servem para explicar o que é um cachimbo."
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Versão 1:\nA chuva caiu na serra,\nmolhou o chão do sertão.\n\nVersão 2:\nChove, chove, chove na serra,\nchove no chão do sertão.",
+  "enunciado": "Que efeito a repetição de \"chove\" cria na versão 2?",
+  "alternativas": [
+   "Deixa o poema mais curto que o primeiro.",
+   "Mostra que a chuva já tinha parado.",
+   "Dá a ideia de chuva longa e insistente.",
+   "Troca o assunto da chuva pelo da serra."
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "Frase: \"O lutador é forte como um touro.\"",
+  "enunciado": "Que figura de linguagem aparece na frase?",
+  "alternativas": [
+   "Hipérbole",
+   "Personificação",
+   "Comparação",
+   "Onomatopeia"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Frase: \"Esperei uma eternidade na fila do posto de saúde.\"",
+  "enunciado": "Que efeito a expressão \"uma eternidade\" produz?",
+  "alternativas": [
+   "Compara a fila a um relógio.",
+   "Informa o tempo exato da espera.",
+   "Exagera para mostrar a demora.",
+   "Dá vida humana à fila do posto."
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Anúncio de colchão: \"Este colchão é uma nuvem.\"",
+  "enunciado": "Que figura aparece e que efeito ela busca?",
+  "alternativas": [
+   "Comparação, usando a palavra \"como\"",
+   "Metáfora, sugerindo maciez extrema",
+   "Personificação, dando vida ao colchão",
+   "Onomatopeia, imitando um som macio"
+  ]
+ },
+ {
+  "chave": "q331",
+  "texto_base": "Texto: \"Você sabia? O beija-flor bate as asas até 80 vezes por segundo. É por isso que ele consegue ficar parado no ar.\"",
+  "enunciado": "Para que serve a pergunta \"Você sabia?\" no começo?",
+  "alternativas": [
+   "Indicar que o texto é uma notícia policial",
+   "Mostrar que o autor não sabe a resposta",
+   "Pedir ao leitor que responda por carta",
+   "Chamar a atenção e conversar com o leitor"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Um texto sobre o peixe-boi-marinho é dividido em partes com os subtítulos \"O que é\", \"Onde vive\" e \"Por que está ameaçado\".",
+  "enunciado": "Para que servem os subtítulos?",
+  "alternativas": [
+   "Indicar o nome dos cientistas citados",
+   "Mostrar a opinião do autor sobre o animal",
+   "Contar a história de um peixe-boi",
+   "Organizar as informações por assunto"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Texto: \"O mangue funciona como um berçário do mar: muitos peixes e caranguejos nascem e crescem protegidos entre as raízes, antes de ir para o mar aberto.\"",
+  "enunciado": "Por que o autor usa a expressão \"berçário do mar\"?",
+  "alternativas": [
+   "Para explicar a ideia com algo conhecido",
+   "Para mostrar que o mangue tem bebês humanos",
+   "Para dizer que o mangue fica num hospital",
+   "Para fazer o leitor rir com uma piada"
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "Em Alagoas, muita gente diz \"macaxeira\". Em outros estados, diz-se \"aipim\" ou \"mandioca\".",
+  "enunciado": "O que essas palavras mostram?",
+  "alternativas": [
+   "Erro de quem diz \"macaxeira\"",
+   "Variação da língua entre as regiões",
+   "Que são três alimentos diferentes",
+   "Que só uma das palavras é certa"
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "Numa entrevista de emprego, Rafa cumprimentou o entrevistador: \"E aí, beleza? Tô de boa pra vaga!\"",
+  "enunciado": "Qual comentário sobre a fala de Rafa é o mais adequado?",
+  "alternativas": [
+   "Está errada, porque mistura duas línguas.",
+   "Está errada, porque gíria nunca deve ser usada.",
+   "Está perfeita para qualquer situação de fala.",
+   "É comum entre amigos, mas não cabe nessa situação."
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "Na visita ao sítio, um colega riu do avô de Caio, que diz \"pranta\" em vez de \"planta\".",
+  "enunciado": "Qual atitude é a mais adequada diante do riso do colega?",
+  "alternativas": [
+   "Corrigir o avô na frente de todos os colegas.",
+   "Concordar, porque o avô fala de um jeito errado.",
+   "Pedir ao avô que não fale mais com os visitantes.",
+   "Explicar que é uma variedade da língua, sem deboche."
+  ]
+ }
+]

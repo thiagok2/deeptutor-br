@@ -1,0 +1,591 @@
+[
+  {
+    "chave": "q406",
+    "id": "N6-MT-406",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA24",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma jarra de suco tem 2 litros. Um litro tem 1 000 mililitros.",
+    "enunciado": "Quantos mililitros cabem na jarra?",
+    "alternativas": [
+      "20 000",
+      "200",
+      "20",
+      "2 000"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA24 (nível 1). 2 × 1 000 = 2 000 mL (D). B, C e A erram a quantidade de zeros."
+  },
+  {
+    "chave": "q407",
+    "id": "N6-MT-407",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Em Maceió, de manhã o termômetro marcava 22 °C. À tarde, a temperatura subiu 9 graus e, à noite, caiu 5 graus em relação à tarde.",
+    "enunciado": "Qual era a temperatura à noite?",
+    "alternativas": [
+      "36 °C",
+      "26 °C",
+      "31 °C",
+      "18 °C"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA24 (nível 2). 22 + 9 = 31; 31 − 5 = 26 (B). A soma as duas variações. C para na temperatura da tarde. D tira a subida e soma a queda, ao contrário: 22 − 9 + 5."
+  },
+  {
+    "chave": "q408",
+    "id": "N6-MT-408",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA24",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma caixa d'água tem a forma de um bloco com 2 m de comprimento, 3 m de largura e 2 m de altura. Ela vai ser preenchida, sem sobrar espaço, com cubos imaginários de 1 m de lado.",
+    "enunciado": "Quantos cubos de 1 m de lado cabem na caixa?",
+    "alternativas": [
+      "6",
+      "7",
+      "12",
+      "24"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06MA24 (nível 3). No fundo cabem 2 × 3 = 6 cubos; com 2 camadas, 12 (C). B soma as medidas. A conta só uma camada. D dobra de novo."
+  },
+  {
+    "chave": "q409",
+    "id": "N6-MT-409",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Ana abriu a tesoura formando um ângulo de 30°, e Bia abriu a dela formando um ângulo de 45°.",
+    "enunciado": "Qual tesoura está mais aberta?",
+    "alternativas": [
+      "A de Bia",
+      "A de Ana",
+      "As duas igualmente",
+      "Não dá para saber"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA25 (nível 1). 45 graus é uma abertura maior que 30 graus (A). B inverte. C e D ignoram as medidas."
+  },
+  {
+    "chave": "q410",
+    "id": "N6-MT-410",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Os ângulos recebem nomes de acordo com a abertura, comparada com o ângulo reto, de 90°.",
+    "enunciado": "Como se chama um ângulo menor que o ângulo reto?",
+    "alternativas": [
+      "Agudo",
+      "Obtuso",
+      "Raso",
+      "Completo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA25 (nível 1). Menor que 90 graus é agudo (A). B é maior que 90 graus. C mede 180 graus. D mede 360 graus."
+  },
+  {
+    "chave": "q411",
+    "id": "N6-MT-411",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Rui desenhou um ângulo no caderno. Depois, com a régua, prolongou os dois lados do ângulo, deixando-os bem mais compridos.",
+    "enunciado": "O que aconteceu com a medida do ângulo?",
+    "alternativas": [
+      "Não mudou",
+      "Aumentou",
+      "Diminuiu",
+      "Dobrou"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA25 (nível 2). A medida do ângulo é a abertura, não o tamanho dos lados (A). B, C e D confundem abertura com comprimento."
+  },
+  {
+    "chave": "q412",
+    "id": "N6-MT-412",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora escreveu no quadro quatro ângulos: 95°, 15°, 180° e 60°.",
+    "enunciado": "Qual é a ordem do menor para o maior?",
+    "alternativas": [
+      "15°, 60°, 95°, 180°",
+      "180°, 95°, 60°, 15°",
+      "15°, 95°, 60°, 180°",
+      "60°, 15°, 95°, 180°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA25 (nível 2). Comparando as aberturas: 15 < 60 < 95 < 180 (A). B está do maior para o menor. C e D trocam a posição de dois ângulos."
+  },
+  {
+    "chave": "q413",
+    "id": "N6-MT-413",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Davi foi abrindo o compasso até as duas pernas ficarem formando uma linha reta.",
+    "enunciado": "Que ângulo as pernas do compasso formam?",
+    "alternativas": [
+      "Reto, de 90°",
+      "Raso, de 180°",
+      "Agudo, de 45°",
+      "Completo, de 360°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA25 (nível 2). Pernas em linha reta formam meia volta: ângulo raso de 180 graus (B). A é o canto de uma folha. C é menor que o reto. D é uma volta inteira."
+  },
+  {
+    "chave": "q414",
+    "id": "N6-MT-414",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Léo desenhou no quadro um ângulo de 40° com lados de 50 cm. No caderno, desenhou um ângulo de 40° com lados de 5 cm. Ele disse: \"O ângulo do quadro é maior.\"",
+    "enunciado": "Léo está certo?",
+    "alternativas": [
+      "Não; os dois têm a mesma abertura.",
+      "Sim; os lados do quadro são maiores.",
+      "Sim; ele é dez vezes maior.",
+      "Não; o do caderno é o maior."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA25 (nível 3). A medida do ângulo não depende do comprimento dos lados: os dois medem 40 graus (A). B e C confundem lado com abertura. D inverte o mesmo erro."
+  },
+  {
+    "chave": "q415",
+    "id": "N6-MT-415",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA25",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na escola há duas rampas de acesso. Uma faz um ângulo de 10° com o chão, e a outra faz um ângulo de 25°.",
+    "enunciado": "Qual rampa é mais inclinada, e quantos graus a mais?",
+    "alternativas": [
+      "A de 10°, com 15° a mais",
+      "A de 25°, com 15° a mais",
+      "A de 25°, com 35° a mais",
+      "São iguais, pois as duas sobem"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA25 (nível 3). Abertura maior com o chão é inclinação maior: 25 − 10 = 15 (B). A inverte. C soma os ângulos. D ignora as medidas."
+  },
+  {
+    "chave": "q416",
+    "id": "N6-MT-416",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA26",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Uma volta completa tem 360°.",
+    "enunciado": "Quantos graus tem um quarto de volta?",
+    "alternativas": [
+      "180°",
+      "45°",
+      "90°",
+      "25°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06MA26 (nível 1). 360 ÷ 4 = 90 (C). B é a metade disso. A é meia volta. D confunde com 25 centavos."
+  },
+  {
+    "chave": "q417",
+    "id": "N6-MT-417",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA26",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia está de frente para o norte. Ela gira meia volta.",
+    "enunciado": "Para onde Lia fica de frente?",
+    "alternativas": [
+      "Leste",
+      "Sul",
+      "Oeste",
+      "Norte"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA26 (nível 1). Meia volta inverte a direção: do norte para o sul (B). A e C seriam um quarto de volta. D seria uma volta inteira."
+  },
+  {
+    "chave": "q418",
+    "id": "N6-MT-418",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A roda-gigante do parque deu 3/4 de volta e parou.",
+    "enunciado": "Quantos graus a roda girou?",
+    "alternativas": [
+      "300°",
+      "180°",
+      "270°",
+      "75°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06MA26 (nível 2). Um quarto é 90 graus; três quartos, 270 graus (C). B é meia volta. A erra a conta. D lê 3/4 como 75."
+  },
+  {
+    "chave": "q419",
+    "id": "N6-MT-419",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No relógio, o ponteiro das horas estava apontando para o 12 e andou até apontar para o 4. Entre dois números seguidos do relógio há 30°.",
+    "enunciado": "Quantos graus o ponteiro girou?",
+    "alternativas": [
+      "120°",
+      "4°",
+      "40°",
+      "90°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA26 (nível 2). Do 12 ao 4 são 4 espaços de 30 graus: 120 graus (A). B conta os números. C multiplica por 10. D é um quarto de volta."
+  },
+  {
+    "chave": "q420",
+    "id": "N6-MT-420",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA26",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No skate, a manobra \"540\" recebe esse nome porque o skatista gira 540° no ar.",
+    "enunciado": "Quantas voltas o skatista dá nessa manobra?",
+    "alternativas": [
+      "Duas voltas inteiras",
+      "Cinco voltas e meia",
+      "Uma volta e meia",
+      "Uma volta e um quarto"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06MA26 (nível 3). 540 = 360 + 180: uma volta inteira e mais meia (C). B lê 540 como 5 voltas e 40. A seria 720 graus. D seria 450 graus."
+  },
+  {
+    "chave": "q421",
+    "id": "N6-MT-421",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O transferidor comum, em forma de meia-lua, mede ângulos.",
+    "enunciado": "Até quantos graus vai a escala do transferidor comum?",
+    "alternativas": [
+      "90°",
+      "180°",
+      "360°",
+      "100°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA27 (nível 1). O transferidor de meia-lua mede de 0 graus a 180 graus (B). A é só um quarto. C é o transferidor de volta inteira. D confunde com a régua."
+  },
+  {
+    "chave": "q422",
+    "id": "N6-MT-422",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Para medir um ângulo com o transferidor, é preciso posicioná-lo de um jeito certo.",
+    "enunciado": "Onde se coloca o centro do transferidor?",
+    "alternativas": [
+      "Em qualquer ponto",
+      "Na ponta de um lado",
+      "No meio de um lado",
+      "No vértice do ângulo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA27 (nível 1). O centro fica no vértice, e um lado sobre o zero (D). B, C e A dão medidas erradas."
+  },
+  {
+    "chave": "q423",
+    "id": "N6-MT-423",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Com o centro do transferidor no vértice, um lado do ângulo ficou sobre o 0 e o outro passou pela marca 65.",
+    "enunciado": "Quanto mede o ângulo?",
+    "alternativas": [
+      "180°",
+      "115°",
+      "0°",
+      "65°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA27 (nível 1). Lê-se a marca por onde passa o segundo lado: 65 graus (D). B lê a outra escala. C e A são as pontas da escala."
+  },
+  {
+    "chave": "q424",
+    "id": "N6-MT-424",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "O transferidor tem duas escalas. Um lado de um ângulo agudo está sobre o 0 da escala de fora. O outro lado passa pela marca que mostra 40 na escala de fora e 140 na de dentro.",
+    "enunciado": "Quanto mede o ângulo?",
+    "alternativas": [
+      "40°",
+      "140°",
+      "100°",
+      "180°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA27 (nível 2). O ângulo é agudo e a leitura começa no 0 da escala de fora: 40 graus (A). B lê a escala errada. C subtrai as duas leituras. D soma."
+  },
+  {
+    "chave": "q425",
+    "id": "N6-MT-425",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Duda colocou o transferidor no vértice, mas nenhum dos lados ficou sobre o 0: um lado passa pela marca 20 e o outro pela marca 75, na mesma escala.",
+    "enunciado": "Quanto mede o ângulo?",
+    "alternativas": [
+      "95°",
+      "55°",
+      "75°",
+      "20°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA27 (nível 2). A abertura é a diferença: 75 − 20 = 55 (B). A soma. C e D leem só um dos lados."
+  },
+  {
+    "chave": "q426",
+    "id": "N6-MT-426",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Gabi precisa medir um ângulo de mais de 180°, mas o transferidor dela só vai até 180°. Ela mediu a parte que falta para completar a volta e achou 130°.",
+    "enunciado": "Quanto mede o ângulo de Gabi?",
+    "alternativas": [
+      "50°",
+      "130°",
+      "310°",
+      "230°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA27 (nível 3). A volta tem 360 graus: 360 − 130 = 230 (D). B é a parte de fora. C soma 180. A faz 180 − 130."
+  },
+  {
+    "chave": "q427",
+    "id": "N6-MT-427",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA27",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "O esquadro da turma tem ângulos de 90°, 60° e 30°. Rafa juntou, lado a lado, o canto de 60° de um esquadro e o canto de 90° de outro, com o mesmo vértice.",
+    "enunciado": "Que ângulo se forma juntando os dois cantos?",
+    "alternativas": [
+      "150°",
+      "30°",
+      "120°",
+      "180°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA27 (nível 3). Ângulos lado a lado se somam: 60 + 90 = 150 (A). B subtrai. C dobra o 60. D soma 90 + 90."
+  },
+  {
+    "chave": "q428",
+    "id": "N6-MT-428",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA28",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A planta baixa é o desenho de uma casa usado por pedreiros e arquitetos.",
+    "enunciado": "De que posição a casa é vista na planta baixa?",
+    "alternativas": [
+      "De lado, como no quintal",
+      "De frente, como na rua",
+      "De cima, sem o telhado",
+      "De baixo, como do chão"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF06MA28 (nível 1). A planta baixa mostra a casa vista de cima, como se o telhado fosse tirado (C). B e A são vistas de fachada. D não é usada."
+  },
+  {
+    "chave": "q429",
+    "id": "N6-MT-429",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA28",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na planta da casa, cada 1 cm do desenho vale 1 m de verdade. A sala aparece no desenho com 4 cm por 3 cm.",
+    "enunciado": "Quais são as medidas reais da sala?",
+    "alternativas": [
+      "4 m por 3 m",
+      "40 m por 30 m",
+      "4 cm por 3 cm",
+      "1 m por 1 m"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA28 (nível 1). Cada centímetro vale 1 metro: 4 m por 3 m (A). B erra a escala. C repete o desenho. D usa só a escala."
+  },
+  {
+    "chave": "q430",
+    "id": "N6-MT-430",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA28",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na planta de um apartamento, cada 1 cm do desenho vale 2 m. O quarto aparece com 3 cm por 2 cm.",
+    "enunciado": "Qual é a área real do quarto?",
+    "alternativas": [
+      "24 m²",
+      "6 m²",
+      "12 m²",
+      "10 m²"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA28 (nível 2). Medidas reais: 6 m por 4 m; área 24 m² (A). B usa as medidas do desenho. C dobra a área do desenho em vez das medidas. D soma os lados reais."
+  },
+  {
+    "chave": "q431",
+    "id": "N6-MT-431",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA28",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Nas plantas baixas, as portas aparecem desenhadas com um quarto de círculo saindo da parede.",
+    "enunciado": "O que esse quarto de círculo mostra?",
+    "alternativas": [
+      "Para que lado a porta abre",
+      "A altura da porta",
+      "O tamanho da maçaneta",
+      "O material da porta"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA28 (nível 2). O arco mostra o giro da folha da porta ao abrir (A). B, C e D não aparecem numa vista de cima nem são indicados pelo arco."
+  },
+  {
+    "chave": "q432",
+    "id": "N6-MT-432",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA28",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na planta de uma casa, cada 1 cm vale 1 m. Um quarto aparece com 3 cm por 4 cm. Nele vão ficar uma cama de 2 m por 1 m e um guarda-roupa de 2 m por 0,6 m.",
+    "enunciado": "Quanto de piso fica livre no quarto?",
+    "alternativas": [
+      "8,8 m²",
+      "9 m²",
+      "12 m²",
+      "10,8 m²"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF06MA28 (nível 3). Quarto: 12 m²; cama: 2 m²; guarda-roupa: 1,2 m²; livre: 12 − 3,2 = 8,8 (A). B arredonda o guarda-roupa para 1. C esquece os móveis. D tira só o guarda-roupa."
+  },
+  {
+    "chave": "q433",
+    "id": "N6-MT-433",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA29",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um canteiro quadrado tem 10 m de lado. A escola vai fazer outro canteiro quadrado com o lado reduzido à metade.",
+    "enunciado": "O que acontece com o perímetro do novo canteiro?",
+    "alternativas": [
+      "Continua igual",
+      "Fica com a metade",
+      "Fica 4 vezes menor",
+      "Fica com o dobro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF06MA29 (nível 1). O perímetro é 4 vezes o lado: lado pela metade, perímetro pela metade (B). A ignora a mudança. C confunde com a área. D inverte."
+  },
+  {
+    "chave": "q434",
+    "id": "N6-MT-434",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA29",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um quadrado tem 4 m de lado e 16 m² de área. O lado vai passar a medir o triplo.",
+    "enunciado": "Qual será a nova área?",
+    "alternativas": [
+      "64 m²",
+      "48 m²",
+      "36 m²",
+      "144 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA29 (nível 2). Novo lado: 12 m; área 12 × 12 = 144 (D). B triplica a área. C usa lado 6. A usa lado 8."
+  },
+  {
+    "chave": "q435",
+    "id": "N6-MT-435",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O tapete quadrado da sala tem lado de 2 m. A loja vende um tapete quadrado menor, com a metade do lado.",
+    "enunciado": "Como fica a área do tapete menor, comparada à do maior?",
+    "alternativas": [
+      "Fica 4 vezes maior",
+      "Fica 2 vezes menor",
+      "Continua igual",
+      "Fica 4 vezes menor"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA29 (nível 2). Área de 4 m² passa a 1 m²: 4 vezes menor (D). B aplica à área o que vale para o lado. C ignora a mudança. A inverte."
+  },
+  {
+    "chave": "q436",
+    "id": "N6-MT-436",
+    "componente": "MT",
+    "ano_avaliado": "6º ano",
+    "descritor_codigo": "EF06MA29",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A escola vai cercar com tela e cobrir de grama um canteiro quadrado. O projeto mudou: o lado passou de 3 m para 4 m.",
+    "enunciado": "Quanto aumentam a tela e a grama?",
+    "alternativas": [
+      "Tela: 16 m a mais; grama: 16 m² a mais",
+      "Tela: 1 m a mais; grama: 1 m² a mais",
+      "Tela: 4 m a mais; grama: 4 m² a mais",
+      "Tela: 4 m a mais; grama: 7 m² a mais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF06MA29 (nível 3). Perímetro: 12 → 16 m (4 a mais); área: 9 → 16 m² (7 a mais) (D). B soma só 1. C acha que área e perímetro crescem igual. A usa os valores novos como aumento."
+  }
+]

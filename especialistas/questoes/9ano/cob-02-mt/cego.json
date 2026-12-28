@@ -1,0 +1,293 @@
+[
+ {
+  "chave": "q021",
+  "texto_base": "Sem usar calculadora, Bia quer saber onde fica √50 entre os números inteiros.",
+  "enunciado": "Entre quais números inteiros consecutivos está √50?",
+  "alternativas": [
+   "8 e 9",
+   "6 e 7",
+   "7 e 8",
+   "25 e 26"
+  ]
+ },
+ {
+  "chave": "q022",
+  "texto_base": "Num exercício, a professora informou que √2 ≈ 1,41.",
+  "enunciado": "Qual é o valor aproximado de 3√2?",
+  "alternativas": [
+   "2,82",
+   "4,41",
+   "1,73",
+   "4,23"
+  ]
+ },
+ {
+  "chave": "q023",
+  "texto_base": "Dona Lúcia quer cercar um canteiro quadrado que tem 20 m² de área e precisa saber, mais ou menos, quanto mede cada lado.",
+  "enunciado": "Qual é a medida aproximada do lado desse canteiro?",
+  "alternativas": [
+   "Cerca de 10 m",
+   "Cerca de 4,5 m",
+   "Cerca de 80 m",
+   "Cerca de 2,2 m"
+  ]
+ },
+ {
+  "chave": "q024",
+  "texto_base": "Use √3 ≈ 1,73.",
+  "enunciado": "Qual é o valor aproximado de √12 + √27?",
+  "alternativas": [
+   "8,65",
+   "6,24",
+   "5,19",
+   "10,38"
+  ]
+ },
+ {
+  "chave": "q025",
+  "texto_base": "Um portão quadrado tem 5 m de lado e vai receber uma barra de ferro na diagonal. Use √2 ≈ 1,41.",
+  "enunciado": "Qual é o comprimento aproximado dessa barra?",
+  "alternativas": [
+   "3,55 m",
+   "10 m",
+   "6,41 m",
+   "7,05 m"
+  ]
+ },
+ {
+  "chave": "q026",
+  "texto_base": "Num cálculo de área, apareceu a expressão 2√5 + √5. Use √5 ≈ 2,24.",
+  "enunciado": "Qual é o valor aproximado dessa expressão?",
+  "alternativas": [
+   "5,24",
+   "3,87",
+   "4,48",
+   "6,72"
+  ]
+ },
+ {
+  "chave": "q027",
+  "texto_base": "Uma praça retangular mede 4 m por 2 m. Um caminho reto vai de um canto ao canto oposto. Use √5 ≈ 2,24.",
+  "enunciado": "Qual é o comprimento aproximado desse caminho?",
+  "alternativas": [
+   "20 m",
+   "6 m",
+   "4,48 m",
+   "2,24 m"
+  ]
+ },
+ {
+  "chave": "q028",
+  "texto_base": "Sem calculadora, Caio quer estimar o valor de √30 + √10.",
+  "enunciado": "Qual destes números está mais próximo de √30 + √10?",
+  "alternativas": [
+   "6,3",
+   "8,6",
+   "20",
+   "40"
+  ]
+ },
+ {
+  "chave": "q029",
+  "texto_base": "Na malha quadriculada, Pedro desenhou um retângulo e depois uma ampliação dele, com os lados dobrados.",
+  "enunciado": "O que aconteceu com o perímetro do retângulo ampliado, em relação ao original?",
+  "alternativas": [
+   "Aumentou 2 quadradinhos.",
+   "Quadruplicou.",
+   "Ficou igual.",
+   "Dobrou."
+  ],
+  "figura": "figura-q029.png"
+ },
+ {
+  "chave": "q030",
+  "texto_base": "Na malha, um trapézio foi reduzido: todos os lados da nova figura têm a metade da medida dos lados do original.",
+  "enunciado": "O que aconteceu com os ângulos do trapézio reduzido?",
+  "alternativas": [
+   "Ficaram com as mesmas medidas.",
+   "Ficaram com a metade da medida.",
+   "Ficaram com o dobro da medida.",
+   "Só os ângulos da base mudaram."
+  ],
+  "figura": "figura-q030.png"
+ },
+ {
+  "chave": "q031",
+  "texto_base": "Uma foto mede 10 cm por 15 cm. Ela será ampliada de modo que cada lado fique 3 vezes maior.",
+  "enunciado": "Quais serão as medidas da foto ampliada?",
+  "alternativas": [
+   "13 cm por 18 cm",
+   "30 cm por 45 cm",
+   "30 cm por 15 cm",
+   "90 cm por 135 cm"
+  ]
+ },
+ {
+  "chave": "q032",
+  "texto_base": "Na malha, um quadrado de lado 2 foi ampliado para um quadrado de lado 4, como na figura.",
+  "enunciado": "A área do quadrado ampliado é quantas vezes a área do original?",
+  "alternativas": [
+   "4 vezes",
+   "2 vezes",
+   "8 vezes",
+   "16 vezes"
+  ],
+  "figura": "figura-q032.png"
+ },
+ {
+  "chave": "q033",
+  "texto_base": "O desenho de um terreno retangular foi reduzido para caber num caderno: cada lado do desenho ficou com a terça parte da medida do lado anterior.",
+  "enunciado": "O que aconteceu com o perímetro do desenho?",
+  "alternativas": [
+   "Ficou com a terça parte do anterior.",
+   "Ficou com a nona parte do anterior.",
+   "Ficou com o triplo do anterior.",
+   "Ficou igual ao anterior."
+  ]
+ },
+ {
+  "chave": "q034",
+  "texto_base": "Na malha, um retângulo de 2 por 3 quadradinhos foi ampliado com os lados multiplicados por 3.",
+  "enunciado": "Quantos quadradinhos cabem no retângulo ampliado?",
+  "alternativas": [
+   "18",
+   "54",
+   "36",
+   "12"
+  ],
+  "figura": "figura-q034.png"
+ },
+ {
+  "chave": "q035",
+  "texto_base": "O logotipo de uma escola ocupa 12 cm² numa folha. Para fazer um cartaz, ele foi ampliado com todas as medidas de comprimento multiplicadas por 2.",
+  "enunciado": "Qual é a área do logotipo no cartaz?",
+  "alternativas": [
+   "24 cm²",
+   "48 cm²",
+   "14 cm²",
+   "144 cm²"
+  ]
+ },
+ {
+  "chave": "q036",
+  "texto_base": "Na malha, o triângulo original tem base 6 e altura 4. O triângulo reduzido tem base 3 e altura 2.",
+  "enunciado": "A área do triângulo reduzido corresponde a que parte da área do original?",
+  "alternativas": [
+   "O dobro",
+   "A metade",
+   "A mesma área",
+   "A quarta parte"
+  ],
+  "figura": "figura-q036.png"
+ },
+ {
+  "chave": "q037",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de (−8) + 5?",
+  "alternativas": [
+   "13",
+   "3",
+   "−13",
+   "−3"
+  ]
+ },
+ {
+  "chave": "q038",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de (−6) × (−4)?",
+  "alternativas": [
+   "−10",
+   "−24",
+   "24",
+   "10"
+  ]
+ },
+ {
+  "chave": "q039",
+  "texto_base": "Numa câmara fria, a temperatura caiu 36 °C em 9 horas, sempre o mesmo tanto por hora. A variação total foi registrada como −36 °C.",
+  "enunciado": "Qual foi a variação de temperatura por hora?",
+  "alternativas": [
+   "4 °C",
+   "−4 °C",
+   "−27 °C",
+   "−45 °C"
+  ]
+ },
+ {
+  "chave": "q040",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 7 − (−5)?",
+  "alternativas": [
+   "2",
+   "12",
+   "−12",
+   "−2"
+  ]
+ },
+ {
+  "chave": "q041",
+  "texto_base": null,
+  "enunciado": "Qual é o valor de (−2)³?",
+  "alternativas": [
+   "−8",
+   "8",
+   "−6",
+   "6"
+  ]
+ },
+ {
+  "chave": "q042",
+  "texto_base": null,
+  "enunciado": "Qual é o valor da expressão −3 × (4 − 9) + (−2)?",
+  "alternativas": [
+   "−17",
+   "13",
+   "17",
+   "−13"
+  ]
+ },
+ {
+  "chave": "q043",
+  "texto_base": null,
+  "enunciado": "Qual é o valor da expressão (−5)² − 4 × (−3)?",
+  "alternativas": [
+   "13",
+   "37",
+   "−13",
+   "−37"
+  ]
+ },
+ {
+  "chave": "q044",
+  "texto_base": "Uma escola comprou 12 caixas de lápis. Cada caixa tem 24 lápis.",
+  "enunciado": "Quantos lápis a escola comprou?",
+  "alternativas": [
+   "248",
+   "36",
+   "288",
+   "268"
+  ]
+ },
+ {
+  "chave": "q045",
+  "texto_base": "Um ônibus saiu do terminal com 45 passageiros. No primeiro ponto, desceram 12 pessoas e subiram 8.",
+  "enunciado": "Quantos passageiros ficaram no ônibus depois desse ponto?",
+  "alternativas": [
+   "25",
+   "49",
+   "65",
+   "41"
+  ]
+ },
+ {
+  "chave": "q046",
+  "texto_base": "Na festa da escola, 150 balas foram divididas igualmente entre 6 crianças, sem sobrar nenhuma.",
+  "enunciado": "Quantas balas cada criança recebeu?",
+  "alternativas": [
+   "25",
+   "144",
+   "156",
+   "900"
+  ]
+ }
+]

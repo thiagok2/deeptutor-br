@@ -1,0 +1,629 @@
+[
+  {
+    "chave": "q154",
+    "id": "N9-MT-154",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D21",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma loja anunciou: \"Tudo pela metade do preço!\".",
+    "enunciado": "Esse anúncio corresponde a um desconto de",
+    "alternativas": [
+      "2%.",
+      "50%.",
+      "12%.",
+      "25%."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D21 (nível 3). Metade é 1/2 = 50/100 = 50% (B). A lê o 2 de 1/2 como porcentagem. C junta os algarismos de 1/2. D é a quarta parte (1/4)."
+  },
+  {
+    "chave": "q155",
+    "id": "N9-MT-155",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D21",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma garrafa de suco tem 0,5 litro.",
+    "enunciado": "Que fração do litro cabe nessa garrafa?",
+    "alternativas": [
+      "5/1",
+      "1/5",
+      "1/2",
+      "5/100"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D21 (nível 3). 0,5 = 5/10 = 1/2 (C). B lê o 5 como denominador. A inverte. D confunde décimos com centésimos."
+  },
+  {
+    "chave": "q156",
+    "id": "N9-MT-156",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D21",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na receita, vão 3/4 de xícara de leite.",
+    "enunciado": "Qual número decimal representa 3/4?",
+    "alternativas": [
+      "0,34",
+      "3,4",
+      "0,75",
+      "0,43"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D21 (nível 4). 3/4 = 3 ÷ 4 = 0,75 (C). B e A juntam o numerador e o denominador como se fossem algarismos do número. D inverte a ordem."
+  },
+  {
+    "chave": "q157",
+    "id": "N9-MT-157",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D21",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa turma, 25% dos estudantes vão de bicicleta para a escola.",
+    "enunciado": "Que fração dos estudantes vai de bicicleta?",
+    "alternativas": [
+      "2/5",
+      "1/25",
+      "25/10",
+      "1/4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D21 (nível 5). 25% = 25/100 = 1/4 (D). B põe o 25 no denominador. C usa denominador 10 em vez de 100. A junta os algarismos de 25 como fração."
+  },
+  {
+    "chave": "q158",
+    "id": "N9-MT-158",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D21",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Na prova de salto, a marca de Rui foi anotada por extenso: três inteiros e oito centésimos de metro.",
+    "enunciado": "Como se escreve essa marca com algarismos?",
+    "alternativas": [
+      "3,008 m",
+      "3,8 m",
+      "3,08 m",
+      "308 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D21 (nível 6). Oito centésimos ocupam a segunda casa depois da vírgula: 3,08 (C). B põe o 8 nos décimos. A põe o 8 nos milésimos. D esquece a vírgula."
+  },
+  {
+    "chave": "q159",
+    "id": "N9-MT-159",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D21",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Numa pesquisa, 5/8 dos moradores aprovaram a reforma da praça.",
+    "enunciado": "Qual é a representação decimal de 5/8?",
+    "alternativas": [
+      "1,6",
+      "0,58",
+      "0,625",
+      "0,85"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D21 (nível 7). 5 ÷ 8 = 0,625 (C). B junta o numerador e o denominador. A divide 8 por 5. D inverte os algarismos de 0,58."
+  },
+  {
+    "chave": "q160",
+    "id": "N9-MT-160",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D24",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Quatro garrafas de água têm estas capacidades, em litros: 2,5; 2,45; 2,099 e 2,48.",
+    "enunciado": "Qual garrafa tem a maior capacidade?",
+    "alternativas": [
+      "A de 2,45 litros.",
+      "A de 2,099 litros.",
+      "A de 2,48 litros.",
+      "A de 2,5 litros."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D24 (nível 2). Com a mesma parte inteira, comparam-se os décimos: 5 décimos é mais que 4 e mais que 0 (D). B escolhe o número com mais algarismos. C e A comparam 48 e 45 com 5, como se fossem números inteiros."
+  },
+  {
+    "chave": "q161",
+    "id": "N9-MT-161",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D24",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "No número 4,37, cada algarismo ocupa uma ordem.",
+    "enunciado": "Em que ordem está o algarismo 3?",
+    "alternativas": [
+      "Unidades",
+      "Centésimos",
+      "Décimos",
+      "Dezenas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D24 (nível 3). A primeira casa depois da vírgula é a dos décimos (C). B é a ordem do 7. A é a ordem do 4. D confunde a parte decimal com a parte inteira."
+  },
+  {
+    "chave": "q162",
+    "id": "N9-MT-162",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D24",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Num exercício, a professora perguntou quantos centésimos há em 0,4.",
+    "enunciado": "Qual é a resposta correta?",
+    "alternativas": [
+      "4",
+      "40",
+      "400",
+      "0,04"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D24 (nível 4). 0,4 = 4 décimos = 40 centésimos (B). A confunde décimos com centésimos. C conta milésimos. D escreve 4 centésimos."
+  },
+  {
+    "chave": "q163",
+    "id": "N9-MT-163",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D24",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia já percorreu 7/10 do caminho até a escola.",
+    "enunciado": "Qual número decimal representa a parte do caminho que ela percorreu?",
+    "alternativas": [
+      "7,10",
+      "0,7",
+      "0,07",
+      "1,7"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D24 (nível 5). 7/10 são 7 décimos: 0,7 (B). A separa numerador e denominador com vírgula. C escreve 7 centésimos. D soma 1 inteiro."
+  },
+  {
+    "chave": "q164",
+    "id": "N9-MT-164",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D24",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Os números abaixo têm os mesmos algarismos em posições diferentes.",
+    "enunciado": "Em qual deles o algarismo 5 vale 5 milésimos?",
+    "alternativas": [
+      "5,032",
+      "2,350",
+      "2,503",
+      "2,035"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D24 (nível 6). Os milésimos são a terceira casa depois da vírgula, que em 2,035 é o 5 (D). B tem o 5 nos centésimos. C tem o 5 nos décimos. A tem o 5 nas unidades."
+  },
+  {
+    "chave": "q165",
+    "id": "N9-MT-165",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D24",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Quatro estudantes mediram a espessura de folhas de papel, em milímetros: 0,3; 0,25; 0,305 e 0,029.",
+    "enunciado": "Qual alternativa mostra esses números em ordem crescente?",
+    "alternativas": [
+      "0,029 < 0,3 < 0,25 < 0,305",
+      "0,3 < 0,25 < 0,029 < 0,305",
+      "0,029 < 0,25 < 0,3 < 0,305",
+      "0,25 < 0,029 < 0,3 < 0,305"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D24 (nível 7). Comparando décimos: 0,0… é o menor; depois 0,2…; 0,3 = 0,300 é menor que 0,305 (C). B ordena pela quantidade de algarismos. A acha que 0,3 é menor que 0,25 porque 3 é menor que 25. D erra a posição do 0,029."
+  },
+  {
+    "chave": "q166",
+    "id": "N9-MT-166",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Na papelaria, 3 cadernos iguais custam R$ 24,00.",
+    "enunciado": "Quanto custam 5 desses cadernos?",
+    "alternativas": [
+      "R$ 120,00",
+      "R$ 26,00",
+      "R$ 40,00",
+      "R$ 15,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D29 (nível 3). Cada caderno custa 24 ÷ 3 = 8 reais; 5 cadernos custam 5 × 8 = 40 reais (C). B soma 2 ao preço (2 cadernos a mais). A multiplica 24 por 5. D multiplica 3 por 5."
+  },
+  {
+    "chave": "q167",
+    "id": "N9-MT-167",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Para fazer 12 biscoitos, uma receita usa 2 xícaras de farinha.",
+    "enunciado": "Quantas xícaras de farinha são necessárias para fazer 30 biscoitos?",
+    "alternativas": [
+      "5",
+      "20",
+      "6",
+      "15"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D29 (nível 4). Cada xícara rende 12 ÷ 2 = 6 biscoitos; 30 ÷ 6 = 5 xícaras (A). B soma a diferença de biscoitos às xícaras. C é o número de biscoitos por xícara. D divide 30 por 2."
+  },
+  {
+    "chave": "q168",
+    "id": "N9-MT-168",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "No mercado, 1,5 kg de queijo custa R$ 45,00.",
+    "enunciado": "Quanto custam 2,5 kg desse queijo?",
+    "alternativas": [
+      "R$ 112,50",
+      "R$ 46,00",
+      "R$ 75,00",
+      "R$ 30,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D29 (nível 5). O quilo custa 45 ÷ 1,5 = 30 reais; 2,5 kg custam 2,5 × 30 = 75 reais (C). B soma a diferença de peso ao preço. A multiplica 45 por 2,5. D é o preço de 1 kg."
+  },
+  {
+    "chave": "q169",
+    "id": "N9-MT-169",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Um carro percorre 150 km gastando 12 litros de combustível, sempre no mesmo ritmo.",
+    "enunciado": "Quantos quilômetros ele percorre com 20 litros?",
+    "alternativas": [
+      "250 km",
+      "158 km",
+      "240 km",
+      "180 km"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D29 (nível 6). São 150 ÷ 12 = 12,5 km por litro; 20 × 12,5 = 250 km (A). B soma a diferença de litros aos quilômetros. C usa 12 km por litro. D usa 9 km por litro, errando a divisão."
+  },
+  {
+    "chave": "q170",
+    "id": "N9-MT-170",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Num mapa, a escala é 1 : 50 000, ou seja, 1 cm no mapa corresponde a 50 000 cm na realidade.",
+    "enunciado": "Duas cidades estão a 4 cm de distância no mapa. Qual é a distância real entre elas?",
+    "alternativas": [
+      "2 km",
+      "200 km",
+      "20 km",
+      "12,5 km"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D29 (nível 7). 4 × 50 000 = 200 000 cm = 2 000 m = 2 km (A). B e C erram a conversão de centímetros para quilômetros. D divide 50 000 por 4."
+  },
+  {
+    "chave": "q171",
+    "id": "N9-MT-171",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa fábrica, 4 máquinas iguais produzem 600 peças em 3 dias.",
+    "enunciado": "Quantas peças 6 dessas máquinas produzem nos mesmos 3 dias?",
+    "alternativas": [
+      "200",
+      "400",
+      "1 800",
+      "900"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D29 (nível 5). Mantidos os dias, as peças são proporcionais às máquinas: cada máquina faz 600 ÷ 4 = 150 peças; 6 × 150 = 900 (D). B trata como inversamente proporcional. C multiplica 600 por 3 (os dias). A é a produção por dia das 4 máquinas."
+  },
+  {
+    "chave": "q172",
+    "id": "N9-MT-172",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D23",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Numa turma de 21 estudantes, 14 fizeram a tarefa de casa.",
+    "enunciado": "Qual fração irredutível é equivalente a 14/21?",
+    "alternativas": [
+      "1/7",
+      "7/14",
+      "3/2",
+      "2/3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D23 (nível 3). Dividindo 14 e 21 por 7: 14/21 = 2/3 (D). B subtrai 7 dos dois termos. C inverte a fração. A usa o divisor 7 como resposta."
+  },
+  {
+    "chave": "q173",
+    "id": "N9-MT-173",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D23",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora escreveu a fração 3/5 no quadro.",
+    "enunciado": "Qual fração é equivalente a 3/5?",
+    "alternativas": [
+      "6/5",
+      "5/3",
+      "3/10",
+      "6/10"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D23 (nível 3). Multiplicando numerador e denominador por 2: 6/10 (D). B inverte. C multiplica só o denominador. A multiplica só o numerador."
+  },
+  {
+    "chave": "q174",
+    "id": "N9-MT-174",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D23",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Duas frações equivalentes foram escritas assim: 4/9 = ?/27.",
+    "enunciado": "Que número deve ficar no lugar do ponto de interrogação?",
+    "alternativas": [
+      "12",
+      "22",
+      "4",
+      "36"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 4). De 9 para 27, o denominador foi multiplicado por 3; o numerador também: 4 × 3 = 12 (A). B soma 18, a diferença dos denominadores. C repete o numerador. D multiplica 4 por 9."
+  },
+  {
+    "chave": "q175",
+    "id": "N9-MT-175",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D23",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa disse que todas as frações de um grupo representam metade de um inteiro.",
+    "enunciado": "Em qual grupo todas as frações são equivalentes a 1/2?",
+    "alternativas": [
+      "1/3, 2/6 e 3/9",
+      "2/4, 3/5 e 4/8",
+      "2/4, 5/10 e 50/100",
+      "2/1, 4/2 e 6/3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D23 (nível 5). Em 2/4, 5/10 e 50/100, o denominador é sempre o dobro do numerador (C). B tem 3/5, que não é metade. A são frações equivalentes a 1/3. D são equivalentes a 2, a fração invertida."
+  },
+  {
+    "chave": "q176",
+    "id": "N9-MT-176",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D23",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Ana comeu 3/8 de uma pizza, e Bia comeu 6/16 de outra pizza do mesmo tamanho.",
+    "enunciado": "Quem comeu mais pizza?",
+    "alternativas": [
+      "As duas comeram a mesma quantidade.",
+      "Bia, porque 6 é maior que 3.",
+      "Ana, porque 8 é menor que 16.",
+      "Não é possível comparar frações com denominadores diferentes."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D23 (nível 6). 6/16 = 3/8 (dividindo por 2): as frações são equivalentes, e as duas comeram o mesmo (A). B compara só os numeradores. C compara só os denominadores. D ignora que dá para simplificar ou achar um denominador comum."
+  },
+  {
+    "chave": "q177",
+    "id": "N9-MT-177",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D30",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Uma locadora de bicicletas cobra R$ 30,00 fixos mais R$ 5,00 por hora de uso. O valor a pagar por x horas é dado por 30 + 5x.",
+    "enunciado": "Quanto paga quem usa a bicicleta por 4 horas?",
+    "alternativas": [
+      "R$ 140,00",
+      "R$ 50,00",
+      "R$ 39,00",
+      "R$ 35,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D30 (nível 4). Para x = 4: 30 + 5 × 4 = 30 + 20 = 50 reais (B). A soma 30 + 5 antes de multiplicar por 4. C soma 30 + 5 + 4. D esquece de multiplicar pelas horas."
+  },
+  {
+    "chave": "q178",
+    "id": "N9-MT-178",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D30",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor da expressão 3a + 2b para a = 4 e b = 5?",
+    "alternativas": [
+      "120",
+      "14",
+      "17",
+      "22"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D30 (nível 5). 3 × 4 + 2 × 5 = 12 + 10 = 22 (D). B soma todos os números (3 + 4 + 2 + 5). C esquece de multiplicar o b por 2. A multiplica todos os números."
+  },
+  {
+    "chave": "q179",
+    "id": "N9-MT-179",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D30",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor da expressão 2(x + 3) − x para x = 5?",
+    "alternativas": [
+      "16",
+      "8",
+      "11",
+      "21"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D30 (nível 6). 2 × (5 + 3) − 5 = 2 × 8 − 5 = 16 − 5 = 11 (C). B multiplica só o x por 2 (2 × 5 + 3 − 5). A esquece de subtrair o x. D soma o x em vez de subtrair."
+  },
+  {
+    "chave": "q180",
+    "id": "N9-MT-180",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D30",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o valor da expressão x² − 3x + 2 para x = −2?",
+    "alternativas": [
+      "−8",
+      "0",
+      "4",
+      "12"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D30 (nível 7). (−2)² − 3 × (−2) + 2 = 4 + 6 + 2 = 12 (D). B erra o sinal de −3 × (−2). C calcula (−2)² como −4. A erra os dois sinais."
+  },
+  {
+    "chave": "q181",
+    "id": "N9-MT-181",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D30",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "A área de um retângulo, em metros quadrados, é dada pela expressão x(x + 2), em que x é a largura em metros.",
+    "enunciado": "Qual é a área quando a largura mede 6 m?",
+    "alternativas": [
+      "14 m²",
+      "38 m²",
+      "48 m²",
+      "96 m²"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D30 (nível 7). 6 × (6 + 2) = 6 × 8 = 48 m² (C). B faz 6 × 6 + 2, sem os parênteses. A soma a largura e o comprimento (6 + 8). D dobra a área."
+  },
+  {
+    "chave": "q182",
+    "id": "N9-MT-182",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D31",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "O quadrado de um número inteiro é 49.",
+    "enunciado": "Quais números inteiros têm essa propriedade?",
+    "alternativas": [
+      "Somente 7",
+      "7 e −7",
+      "24,5 e −24,5",
+      "7 e 0"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D31 (nível 6). x² = 49 tem duas soluções: 7 e −7, pois 7² = 49 e (−7)² = 49 (B). A esquece a raiz negativa. C divide 49 por 2. D inclui o zero sem motivo."
+  },
+  {
+    "chave": "q183",
+    "id": "N9-MT-183",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D31",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Um terreno quadrado tem 144 m² de área.",
+    "enunciado": "Quanto mede o lado desse terreno?",
+    "alternativas": [
+      "14 m",
+      "36 m",
+      "72 m",
+      "12 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D31 (nível 6). Lado x com x² = 144, então x = 12 m (só vale a raiz positiva, pois é uma medida) (D). B divide 144 por 4, como se fosse perímetro. C divide por 2. A erra a raiz."
+  },
+  {
+    "chave": "q184",
+    "id": "N9-MT-184",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D31",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Quais são as raízes da equação x² − 5x = 0?",
+    "alternativas": [
+      "−5 e 5",
+      "Somente 5",
+      "0 e 5",
+      "0 e −5"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D31 (nível 6). Colocando x em evidência: x(x − 5) = 0, logo x = 0 ou x = 5 (C). B divide por x e perde a raiz 0. A trata como x² = 25. D erra o sinal."
+  },
+  {
+    "chave": "q185",
+    "id": "N9-MT-185",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D31",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Somando um número positivo com o seu quadrado, obtém-se 30.",
+    "enunciado": "Que número é esse?",
+    "alternativas": [
+      "5",
+      "6",
+      "15",
+      "30"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D31 (nível 8). x² + x = 30, ou x² + x − 30 = 0, que tem raízes 5 e −6; o positivo é 5 (conferindo: 25 + 5 = 30) (A). B troca o sinal da raiz −6. C divide 30 por 2. D repete o resultado."
+  },
+  {
+    "chave": "q186",
+    "id": "N9-MT-186",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D31",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "As idades, em anos, de dois irmãos são as raízes da equação x² − 6x + 8 = 0.",
+    "enunciado": "Quais são essas idades?",
+    "alternativas": [
+      "2 e 4 anos",
+      "−2 e −4 anos",
+      "1 e 8 anos",
+      "6 e 8 anos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D31 (nível 8). Duas raízes com soma 6 e produto 8: 2 e 4 (conferindo: 4 − 12 + 8 = 0 e 16 − 24 + 8 = 0) (A). B erra os sinais. C tem produto 8, mas soma 9. D usa os coeficientes como respostas."
+  }
+]

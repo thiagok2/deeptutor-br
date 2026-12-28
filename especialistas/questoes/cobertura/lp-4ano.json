@@ -1,0 +1,699 @@
+{
+ "descritores": [
+  {
+   "codigo": "EF35LP01",
+   "texto": "Ler e compreender, em silêncio e depois em voz alta, com autonomia e fluência, textos curtos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP03",
+   "texto": "Identificar a ideia central do texto.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP04",
+   "texto": "Inferir informações implícitas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP05",
+   "texto": "Inferir o sentido de palavras ou expressões pelo contexto.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP06",
+   "texto": "Recuperar relações entre partes do texto: sinônimos e pronomes que retomam o que já foi dito.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP17",
+   "texto": "Buscar e selecionar informações sobre fenômenos sociais e naturais em textos impressos ou digitais.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP26",
+   "texto": "Ler e compreender narrativas ficcionais, com a sequência dos fatos e a relação entre eles.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP29",
+   "texto": "Identificar, em narrativas, cenário, personagem central, conflito gerador e resolução.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP30",
+   "texto": "Diferenciar discurso direto e indireto, com os verbos de dizer (disse, perguntou, gritou).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF35LP31",
+   "texto": "Identificar efeitos de sentido de rima, ritmo e comparação em poemas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF15LP14",
+   "texto": "Construir o sentido de quadrinhos e tirinhas, relacionando imagem e palavra e recursos gráficos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP03",
+   "texto": "Localizar palavras no dicionário e escolher o sentido mais adequado ao contexto.",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 4,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP10",
+   "texto": "Ler e compreender cartas de reclamação e outros textos da vida cotidiana.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP11",
+   "texto": "Planejar e produzir cartas de reclamação, com o problema e o pedido.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP14",
+   "texto": "Identificar, em notícias, o fato, os participantes, o lugar e o tempo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP15",
+   "texto": "Distinguir fatos de opiniões e sugestões em textos informativos, jornalísticos e publicitários.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP16",
+   "texto": "Produzir notícias sobre fatos do universo escolar.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP19",
+   "texto": "Ler e compreender textos de divulgação científica para crianças.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 4,
+    "2": 2,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP20",
+   "texto": "Reconhecer a função de gráficos, diagramas e tabelas nesses textos.",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 4,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP25",
+   "texto": "Planejar e produzir verbetes de dicionário.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP27",
+   "texto": "Identificar, em textos dramáticos, as marcas das falas e as rubricas de cena.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP01",
+   "texto": "Grafar palavras com as regras de correspondência entre som e letra (regulares, contextuais e morfológicas).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 4,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP02",
+   "texto": "Ler e escrever palavras com ditongos que a fala reduz (caixa/caxa, peixe/pexe, roupa/ropa).",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "1": 4,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP05",
+   "texto": "Usar e entender a pontuação: ponto final, de interrogação e de exclamação, dois-pontos e travessão no diálogo, vírgula em enumeração e vocativo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP06",
+   "texto": "Usar a concordância entre sujeito e verbo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP07",
+   "texto": "Usar a concordância entre artigo, substantivo e adjetivo.",
+   "total": 9,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 4,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04LP08",
+   "texto": "Escrever palavras derivadas com -agem, -oso, -eza, -izar/-isar.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 0
+}

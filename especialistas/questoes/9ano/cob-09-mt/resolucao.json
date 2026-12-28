@@ -1,0 +1,188 @@
+{
+ "q211": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "equilátero: 180/3=60°"
+ },
+ "q212": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "maior ângulo opõe-se ao maior lado (6 cm)"
+ },
+ "q213": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "90-35=55°"
+ },
+ "q214": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4+5>7; demais violam desigualdade triangular"
+ },
+ "q215": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60/2=30"
+ },
+ "q216": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "corda pelo centro = diâmetro"
+ },
+ "q217": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3<5, interior"
+ },
+ "q218": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "tangentes externas: 4+6=10; figura coerente"
+ },
+ "q219": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(10+6)·4/2=32"
+ },
+ "q220": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12·5/2=30"
+ },
+ "q221": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "400/100=4"
+ },
+ "q222": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "48-4·3/2=42; figura coerente"
+ },
+ "q224": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ônibus 1/2, a pé 1/3, bicicleta 1/6 → Gráfico I (III tem bicicleta>a pé; IV ônibus>1/2; II ônibus<1/2)"
+ },
+ "q225": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "arroz 1/2 de 40=20, feijão e macarrão 1/4=10"
+ },
+ "q226": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gráfico I: Seg 3, Ter 5, Qua 2"
+ },
+ "q227": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 de 2 partes = 1/2"
+ },
+ "q228": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/3"
+ },
+ "q229": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/4"
+ },
+ "q230": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "c+m=12; c=2m"
+ },
+ "q232": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "g+p=10; 2g+4p=28"
+ },
+ "q233": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "-1<-0,4<0"
+ },
+ "q236": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10·12=120; 120/15=8"
+ },
+ "q237": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mesmos coeficientes, termos diferentes"
+ },
+ "q238": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "√(25+144)=13"
+ },
+ "q239": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5³=125"
+ },
+ "q240": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2,5·60=150"
+ },
+ "q223": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gráfico I: futebol meia pizza, vôlei e basquete 1/4 cada; II tem vôlei 50%, III terços, IV basquete menor que vôlei"
+ },
+ "q231": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x+y=5; 2x+y=8 (x=3, y=2)"
+ },
+ "q235": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×1,5=4,5 L; 4,5/0,25=18"
+ },
+ "q241": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×12=36 + 2×3,50=7 → R$ 43,00"
+ },
+ "q234": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2,40 − 0,65 = 1,75"
+ }
+}

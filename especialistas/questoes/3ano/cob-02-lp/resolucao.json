@@ -1,0 +1,266 @@
+{
+ "q344": {
+  "resposta": "A",
+  "justificativa": "carro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q345": {
+  "resposta": "C",
+  "justificativa": "queijo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q347": {
+  "resposta": "B",
+  "justificativa": "pra-to",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q348": {
+  "resposta": "A",
+  "justificativa": "bo+la",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q349": {
+  "resposta": "C",
+  "justificativa": "blusa (BLU, encontro consonantal)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q350": {
+  "resposta": "B",
+  "justificativa": "car-ta (CVC)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q351": {
+  "resposta": "B",
+  "justificativa": "sílaba l sem vogal",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q352": {
+  "resposta": "A",
+  "justificativa": "galinha",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q353": {
+  "resposta": "B",
+  "justificativa": "filha",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q354": {
+  "resposta": "A",
+  "justificativa": "aranha e ninho",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q355": {
+  "resposta": "D",
+  "justificativa": "bebê",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q356": {
+  "resposta": "D",
+  "justificativa": "jiló e maracujá",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q357": {
+  "resposta": "B",
+  "justificativa": "avó oxítona",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q358": {
+  "resposta": "C",
+  "justificativa": "goi-a-ba",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q359": {
+  "resposta": "D",
+  "justificativa": "ga-to",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q360": {
+  "resposta": "C",
+  "justificativa": "te-le-fo-ne",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q361": {
+  "resposta": "C",
+  "justificativa": "todas trissílabas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q362": {
+  "resposta": "B",
+  "justificativa": "boi 1, pul-ga 2",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q363": {
+  "resposta": "A",
+  "justificativa": "ja-ca-RÉ",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q365": {
+  "resposta": "B",
+  "justificativa": "café",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q367": {
+  "resposta": "D",
+  "justificativa": "todas proparoxítonas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q368": {
+  "resposta": "C",
+  "justificativa": "SÁ-ba-do / sa-PA-to",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q369": {
+  "resposta": "C",
+  "justificativa": "exclamação",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q370": {
+  "resposta": "A",
+  "justificativa": "anuncia fala",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q371": {
+  "resposta": "B",
+  "justificativa": "travessão e interrogação",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q372": {
+  "resposta": "A",
+  "justificativa": "pular",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q373": {
+  "resposta": "A",
+  "justificativa": "as flores",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q374": {
+  "resposta": "D",
+  "justificativa": "cachorro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q375": {
+  "resposta": "B",
+  "justificativa": "inverteu agente e paciente",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q376": {
+  "resposta": "B",
+  "justificativa": "vovó, costurou, vestido",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q377": {
+  "resposta": "B",
+  "justificativa": "quente",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q378": {
+  "resposta": "D",
+  "justificativa": "macio",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q379": {
+  "resposta": "C",
+  "justificativa": "comprido",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q380": {
+  "resposta": "C",
+  "justificativa": "limpa",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q381": {
+  "resposta": "A",
+  "justificativa": "adjetivos afetivos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q382": {
+  "resposta": "D",
+  "justificativa": "corajosa-menina, escura-caverna",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q383": {
+  "resposta": "C",
+  "justificativa": "diminutivo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q384": {
+  "resposta": "D",
+  "justificativa": "padeiro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q387": {
+  "resposta": "A",
+  "justificativa": "aumentativo, diminutivo, profissão",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q346": {
+  "resposta": "B",
+  "justificativa": "RR entre vogais = som forte (carro); R entre vogais = som fraco (caro)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q364": {
+  "resposta": "A",
+  "justificativa": "sa-PA-to: tônica na penúltima, pa",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q366": {
+  "resposta": "C",
+  "justificativa": "Ma-ri-A-na? não: ma-ri-a-na, tônica NA (penúltima); Ângela proparoxítona, Davi e José oxítonas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q386": {
+  "resposta": "A",
+  "justificativa": "in- + feliz = infeliz, antônimo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q385": {
+  "resposta": "C",
+  "justificativa": "O prefixo des- indica o contrário: desarrumar é o oposto de arrumar, ou seja, deixar fora do lugar.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

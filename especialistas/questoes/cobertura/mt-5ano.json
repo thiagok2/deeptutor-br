@@ -1,0 +1,982 @@
+{
+ "descritores": [
+  {
+   "codigo": "D13",
+   "texto": "Reconhecer e utilizar características do sistema de numeração decimal, tais como agrupamentos e trocas na base 10 e princípio do valor posicional.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 3,
+    "7": 3
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-A125A2",
+     "P-MT5-20"
+    ]
+   ]
+  },
+  {
+   "codigo": "D14",
+   "texto": "Identificar a localização de números naturais na reta numérica.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 9,
+   "niveis": {
+    "3": 1,
+    "5": 3,
+    "6": 5
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "faltam_niveis": {
+    "4": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-24F68B",
+     "P-MT5-17"
+    ]
+   ]
+  },
+  {
+   "codigo": "D15",
+   "texto": "Reconhecer a decomposição de números naturais nas suas diversas ordens.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "4": 4,
+    "5": 4
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D16",
+   "texto": "Reconhecer a composição e a decomposição de números naturais em sua forma polinomial.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "6": 3,
+    "7": 3,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D17",
+   "texto": "Calcular o resultado de uma adição ou subtração de números naturais.",
+   "total": 11,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "4": 3,
+    "5": 3,
+    "6": 2,
+    "7": 1,
+    "9": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "faltam_niveis": {
+    "8": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-51E4DA",
+     "P-MT5-13"
+    ]
+   ]
+  },
+  {
+   "codigo": "D18",
+   "texto": "Calcular o resultado de uma multiplicação ou divisão de números naturais.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    7,
+    7,
+    8,
+    8,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-559E80",
+     "P-MT5-22"
+    ]
+   ]
+  },
+  {
+   "codigo": "D19",
+   "texto": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração: alteração de um estado inicial (positiva ou negativa), comparação e mais de uma transformação (positiva ou negativa).",
+   "total": 10,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6
+   ],
+   "faltam_niveis": {
+    "4": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D20",
+   "texto": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão: multiplicação comparativa, idéia de proporcionalidade, configuração retangular e combinatória.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 2,
+    "9": 3
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    6,
+    7,
+    8,
+    8,
+    9,
+    9,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-57BFC0",
+     "P-MT5-23"
+    ]
+   ]
+  },
+  {
+   "codigo": "D21",
+   "texto": "Identificar diferentes representações de um mesmo número racional.",
+   "total": 13,
+   "distintas": 12,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 2,
+    "8": 6,
+    "9": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    7,
+    7,
+    8,
+    8,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-A4BC3D",
+     "P-MT5-21"
+    ]
+   ]
+  },
+  {
+   "codigo": "D22",
+   "texto": "Identificar a localização de números racionais representados na forma decimal na reta numérica.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 8,
+   "niveis": {
+    "4": 3,
+    "5": 3,
+    "6": 2
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-A81425",
+     "P-MT5-14"
+    ]
+   ]
+  },
+  {
+   "codigo": "D23",
+   "texto": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro.",
+   "total": 11,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "2": 5,
+    "3": 3,
+    "4": 1,
+    "5": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    5
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-FA9E4B",
+     "P-MT5-05"
+    ]
+   ]
+  },
+  {
+   "codigo": "D24",
+   "texto": "Identificar fração como representação que pode estar associada a diferentes significados.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 6,
+   "niveis": {
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "6": 3
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-413CF3",
+     "P-MT5-16"
+    ]
+   ]
+  },
+  {
+   "codigo": "D25",
+   "texto": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "6": 2
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "D26",
+   "texto": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%).",
+   "total": 11,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 4,
+    "7": 2,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-6E7892",
+     "P-MT5-18"
+    ]
+   ]
+  },
+  {
+   "codigo": "D1",
+   "texto": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 8,
+   "niveis": {
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "4": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-6288DE",
+     "P-MT5-08"
+    ]
+   ]
+  },
+  {
+   "codigo": "D2",
+   "texto": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 7,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 2,
+    "9": 1
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "faltam_niveis": {
+    "4": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-D3D5AF",
+     "P-MT5-11"
+    ]
+   ]
+  },
+  {
+   "codigo": "D3",
+   "texto": "Identificar propriedades comuns e diferenças entre figuras bidimensionais pelo número de lados, pelos tipos de ângulos.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 8,
+   "niveis": {
+    "3": 3,
+    "4": 3,
+    "5": 1,
+    "6": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-76D2D9",
+     "P-MT5-09"
+    ]
+   ]
+  },
+  {
+   "codigo": "D4",
+   "texto": "Identificar quadriláteros observando as posições relativas entre seus lados (paralelos, concorrentes, perpendiculares).",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 7,
+   "niveis": {
+    "8": 1,
+    "9": 3,
+    "10": 4
+   },
+   "meta": 8,
+   "alvo": [
+    8,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-FCFA2B",
+     "P-MT5-25"
+    ]
+   ]
+  },
+  {
+   "codigo": "D5",
+   "texto": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro, da área em ampliação e/ou redução de figuras poligonais usando malhas quadriculadas.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 8,
+   "niveis": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "6": 1,
+    "7": 1,
+    "8": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {
+    "5": 1
+   },
+   "faltam": 1,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-B587FC",
+     "P-MT5-04"
+    ]
+   ]
+  },
+  {
+   "codigo": "D6",
+   "texto": "Estimar a medida de grandezas utilizando unidades de medida convencionais ou não.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 5,
+   "niveis": {
+    "5": 3,
+    "6": 3,
+    "7": 1,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-D06A0D",
+     "P-MT5-15"
+    ]
+   ]
+  },
+  {
+   "codigo": "D7",
+   "texto": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, l/ml.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "7": 1,
+    "8": 1,
+    "9": 3,
+    "10": 3
+   },
+   "meta": 8,
+   "alvo": [
+    7,
+    8,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-36597A",
+     "P-MT5-26"
+    ]
+   ]
+  },
+  {
+   "codigo": "D8",
+   "texto": "Estabelecer relações entre unidades de medida de tempo.",
+   "total": 11,
+   "distintas": 10,
+   "com_figura": 0,
+   "niveis": {
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "8": 2,
+    "9": 3
+   },
+   "meta": 8,
+   "alvo": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    8,
+    9,
+    9
+   ],
+   "faltam_niveis": {
+    "7": 1
+   },
+   "faltam": 1,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-AF440F",
+     "P-MT5-24"
+    ]
+   ]
+  },
+  {
+   "codigo": "D9",
+   "texto": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 5,
+   "niveis": {
+    "3": 2,
+    "4": 3,
+    "5": 2,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-BB0186",
+     "P-MT5-12"
+    ]
+   ]
+  },
+  {
+   "codigo": "D10",
+   "texto": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores.",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 8,
+   "niveis": {
+    "3": 4,
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "meta": 8,
+   "alvo": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-F497F1",
+     "P-MT5-10"
+    ]
+   ]
+  },
+  {
+   "codigo": "D11",
+   "texto": "Resolver problema envolvendo o cálculo do perímetro de figuras planas, desenhadas em malhas quadriculadas.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 8,
+   "niveis": {
+    "7": 4,
+    "8": 3,
+    "9": 1
+   },
+   "meta": 8,
+   "alvo": [
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-5AFADC",
+     "P-MT5-19"
+    ]
+   ]
+  },
+  {
+   "codigo": "D12",
+   "texto": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas.",
+   "total": 16,
+   "distintas": 13,
+   "com_figura": 12,
+   "niveis": {
+    "1": 6,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-214B36",
+     "P-MT5-01"
+    ],
+    [
+     "MT5-6E2208",
+     "P-MT5-02"
+    ],
+    [
+     "MT5-D0DE5A",
+     "P-MT5-03"
+    ]
+   ]
+  },
+  {
+   "codigo": "D27",
+   "texto": "Ler informações e dados apresentados em tabelas.",
+   "total": 9,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "2": 3,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": false,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-DD2EAD",
+     "P-MT5-06"
+    ]
+   ]
+  },
+  {
+   "codigo": "D28",
+   "texto": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas).",
+   "total": 10,
+   "distintas": 9,
+   "com_figura": 9,
+   "niveis": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1
+   },
+   "meta": 8,
+   "alvo": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": true,
+   "na_quinzena": false,
+   "repetidas": [
+    [
+     "MT5-64B0C1",
+     "P-MT5-07"
+    ]
+   ]
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 7
+}

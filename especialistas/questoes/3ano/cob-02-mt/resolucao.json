@@ -1,0 +1,290 @@
+{
+ "q331": {
+  "resposta": "D",
+  "justificativa": "4+4=8; 5+3=8",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q332": {
+  "resposta": "D",
+  "justificativa": "Gabi ficou com 7; 7−4=3",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q333": {
+  "resposta": "A",
+  "justificativa": "2+9=11; 11−5=6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q334": {
+  "resposta": "B",
+  "justificativa": "8+7=15 e 10+5=15",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q335": {
+  "resposta": "D",
+  "justificativa": "em frente à praça",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q336": {
+  "resposta": "D",
+  "justificativa": "da casa 3 à direita e 2 para cima chega na Escola",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q337": {
+  "resposta": "D",
+  "justificativa": "ao dar meia-volta, a direita vira esquerda",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q338": {
+  "resposta": "C",
+  "justificativa": "dado tem forma de cubo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q339": {
+  "resposta": "C",
+  "justificativa": "caixas e tijolo parecem bloco retangular",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q340": {
+  "resposta": "B",
+  "justificativa": "bola de gude (esfera) rola para qualquer lado",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q341": {
+  "resposta": "B",
+  "justificativa": "cilindro tem 2 bases redondas; cone 1 e um vértice",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q342": {
+  "resposta": "A",
+  "justificativa": "base quadrada e 4 faces triangulares: pirâmide",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q343": {
+  "resposta": "B",
+  "justificativa": "cruz com 6 quadrados forma cubo",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q344": {
+  "resposta": "A",
+  "justificativa": "cilindro: 2 círculos e 1 retângulo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q345": {
+  "resposta": "C",
+  "justificativa": "pirâmide de base quadrada: 1 quadrado e 4 triângulos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q346": {
+  "resposta": "B",
+  "justificativa": "setor circular + círculo forma cone",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q347": {
+  "resposta": "B",
+  "justificativa": "esfera não tem faces planas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q348": {
+  "resposta": "A",
+  "justificativa": "Figura 2 (bloco 2×3) não fecha um cubo; 1, 3 e 4 formam",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q349": {
+  "resposta": "C",
+  "justificativa": "triângulo tem 3 vértices",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q350": {
+  "resposta": "B",
+  "justificativa": "4 lados, base maior que topo, laterais inclinadas: trapézio",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q351": {
+  "resposta": "B",
+  "justificativa": "todo quadrado é retângulo, mas não o contrário",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q352": {
+  "resposta": "A",
+  "justificativa": "Figura 1 é 3×2 como o modelo",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q353": {
+  "resposta": "B",
+  "justificativa": "se cobrem certinho: mesma forma e tamanho",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q354": {
+  "resposta": "A",
+  "justificativa": "mesmo lado: 4 cm",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q355": {
+  "resposta": "D",
+  "justificativa": "Figuras 1 e 3 são o mesmo L de 4 quadradinhos",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q356": {
+  "resposta": "D",
+  "justificativa": "mesma área mas formas diferentes",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q357": {
+  "resposta": "B",
+  "justificativa": "2 por 5 é o mesmo retângulo girado",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q358": {
+  "resposta": "C",
+  "justificativa": "Figura 2 é o L do modelo girado 90°",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q359": {
+  "resposta": "D",
+  "justificativa": "3×3=9 quadradinhos, girar não muda",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q360": {
+  "resposta": "C",
+  "justificativa": "menos lápis que palmos: lápis maior",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q361": {
+  "resposta": "C",
+  "justificativa": "passo menor conta mais passos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q362": {
+  "resposta": "B",
+  "justificativa": "a fita cobre 8 cubinhos",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q363": {
+  "resposta": "A",
+  "justificativa": "menos borrachas cabem: borracha é maior",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q364": {
+  "resposta": "A",
+  "justificativa": "metade do barbante: dobro de vezes, 6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q365": {
+  "resposta": "B",
+  "justificativa": "palmo dobrado: metade das vezes, 4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q366": {
+  "resposta": "C",
+  "justificativa": "Bia contou menos palmos: palmo maior",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q367": {
+  "resposta": "D",
+  "justificativa": "unidade padronizada, como o metro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q368": {
+  "resposta": "C",
+  "justificativa": "tempo se mede com relógio",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q369": {
+  "resposta": "C",
+  "justificativa": "fita métrica para comprimento grande",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q370": {
+  "resposta": "A",
+  "justificativa": "volume: copo medidor",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q371": {
+  "resposta": "B",
+  "justificativa": "muro é grande: metro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q372": {
+  "resposta": "A",
+  "justificativa": "calendário mostra dias; minutos com relógio",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q373": {
+  "resposta": "A",
+  "justificativa": "lápis novo tem cerca de 20 cm",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q374": {
+  "resposta": "D",
+  "justificativa": "de 2 a 9: 7 cm",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q375": {
+  "resposta": "B",
+  "justificativa": "110 cm > 100 cm > 85 cm",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q376": {
+  "resposta": "B",
+  "justificativa": "caixa de leite tem 1 litro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q377": {
+  "resposta": "B",
+  "justificativa": "1 kg = 1 kg",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q378": {
+  "resposta": "D",
+  "justificativa": "3×500=1500 g = 1 kg e meio",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

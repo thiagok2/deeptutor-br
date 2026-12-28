@@ -1,0 +1,226 @@
+{
+ "q088": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "14h + 2h = 16h; distratores 12h00, 14h02, 15h00 batem com a nota; figura 14:00 confere."
+ },
+ "q089": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Relógio marca 8h (conferido); 8 + 4 = 12h; distratores conferem. Leitura de ponteiro em hora exata mantém nível 3 plausível."
+ },
+ "q090": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Relógio marca 9h15 (conferido); 9h15 + 1h30 = 10h45; distratores conferem; nível 5 é exatamente a habilidade da escala."
+ },
+ "q091": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "60 − 20 = 40; 21, 80 e 60 saem dos erros da nota; nível 4 (converter uma hora em minutos)."
+ },
+ "q092": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3 × 60 = 180; 300, 63 e 90 batem com a nota; nível 5 (mais de uma hora em minutos)."
+ },
+ "q093": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "120 + 15 = 135; 215, 75 e 17 conferem; nível 6 é a habilidade exata da escala."
+ },
+ "q094": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Contas certas (3 × 7 + 4 = 25; 34, 7, 19 conferem). Mas semanas→dias com resto tem a mesma estrutura de 2h15→minutos (nível 6) e usa um fator mais familiar (7); a escala não põe isso no nível 7. Correção: nivel 6 e nota 'Descritor D8 (nível 6). ...'."
+ },
+ "q095": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R$ 2,50; 2,05, 52,00 e 250,00 saem dos erros da nota."
+ },
+ "q096": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R$ 3,25; 25,03, 325,00 e 3,025 conferem com a nota."
+ },
+ "q097": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R$ 4,10; 4,01, 5,00 (5 moedas como R$ 1) e 14,00 conferem."
+ },
+ "q098": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Figura R$ 10,00; 10 ÷ 2 = 5; 2, 8 e 20 conferem; nível 3 (quantia em unidades de real trocada)."
+ },
+ "q099": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Figura 3×50 + 2×25 = R$ 2,00; 5,00, 1,75 (1,50 + 0,25) e 2,50 conferem; nível 4 exato."
+ },
+ "q100": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R$ 2,00 = 8 moedas de 25; 4, 2 e 50 conferem; nível 4 (vice-versa)."
+ },
+ "q101": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Figura 2×1 + 4×0,50 + 4×0,25 = R$ 5,00; só A fecha; 10, 4 e 2 reais conferem; nível 5 exato."
+ },
+ "q102": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "10 + 5 + 5 = 20; 20 ÷ 2 = 10; 3, 5 e 40 conferem; nível 6 plausível (entre 5 e 7)."
+ },
+ "q103": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R$ 30,00 = 60 moedas de 50; 15, 30 e 1 500 conferem; nível 7 exato."
+ },
+ "q104": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. P = 15 confere na figura; distratores ok. Porém a reta tem 0, 10, 20, 30 (naturais não consecutivos com uma subdivisão), que é exatamente a habilidade do nível 6 (mesma estrutura de q108); nível 4 é com naturais consecutivos e o meio. Correção: nivel 6 e nota 'Descritor D14 (nível 6). ...'."
+ },
+ "q105": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "P na 7ª marca: 2007 (conferido na figura); 2070, 2003, 2008 conferem; nível 5 exato."
+ },
+ "q106": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Q na 4ª marca: 1994 (conferido); 1904, 1996, 1940 conferem; nível 5 exato."
+ },
+ "q107": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R na 6ª marca, cada parte 10: 160 (conferido); 106, 170, 600 conferem; nível 5 plausível."
+ },
+ "q108": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R entre 400 e 500 = 450 (conferido); P 250, Q 350, S 550 conferem; nível 6 exato."
+ },
+ "q109": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. P = 6 000 confere; 5 500, 5 001, 7 000 conferem; nível 6 exato. Mesma tarefa de q108 (achar o meio entre marcas não consecutivas), que é localizar/identificar. Correção: bloom ENTENDER."
+ },
+ "q110": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "P entre 3 e 4 = 3,5 (conferido); 3,1, 4,5, 35 conferem; nível 4 exato."
+ },
+ "q111": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Q entre 0 e 1 = 0,5 (conferido); 0,1, 5, 1,5 conferem; nível 4."
+ },
+ "q112": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "R entre 7 e 8 = 7,5 (conferido); 8,5, 7,05, 6,5 conferem; nível 4."
+ },
+ "q113": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "P na 4ª marca após o 2 = 2,4 (conferido); 2,04, 1,4, 24 conferem; nível 5 exato."
+ },
+ "q114": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. P na 8ª marca = 0,8 (conferido); 0,3, 8, 1,3 conferem; nível 6 plausível. O texto já diz que são 10 partes (cada uma 0,1), então é localizar, como q113. Correção: bloom ENTENDER."
+ },
+ "q115": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "5 partes de 0,2; P na 3ª marca = 2,6 (conferido); 2,3, 2,5, 2,03 conferem; deduzir o valor da parte justifica ANALISAR e nível 6."
+ }
+}

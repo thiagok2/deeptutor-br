@@ -1,0 +1,386 @@
+{
+ "q331": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Igualdade entre contas, nível 1 direto; distratores são somas próximas."
+ },
+ "q332": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Igualar quantidades (4 + ? = 7) cabe na igualdade; duas etapas, nível 2 coerente."
+ },
+ "q333": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Balança de dois pratos é exatamente o exemplo da base; distratores coerentes com a nota."
+ },
+ "q334": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Julgar igualdades com resultados diferentes dos dois lados: análise, nível 3."
+ },
+ "q335": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Ponto de referência na fala; leitura literal, nível 1. A (escola) é o distrator mais fraco, mas aceitável."
+ },
+ "q336": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Croqui confere com o texto: (3,2) = Escola; Praça = troca 2/3, Mercado = só 2 à direita."
+ },
+ "q337": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Mudança de orientação (meia-volta) é desafio de nível 3; um só certo."
+ },
+ "q338": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Reconhecer cubo em objeto, nível 1."
+ },
+ "q339": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Associar objetos ao bloco retangular; distratores são outros sólidos."
+ },
+ "q340": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Esfera rola para todo lado; lata (cilindro) é distrator plausível."
+ },
+ "q341": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Comparar cilindro e cone pelas faces; A inverte, C e D plausíveis; tamanhos parecidos."
+ },
+ "q342": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Bloom: reconhecer o sólido por uma descrição verbal é ENTENDER, não ANALISAR. Correção: bloom ENTENDER (manter nível 3 pela representação verbal) ou pedir algo a mais, ex. 'quantas faces tem ao todo?'."
+ },
+ "q343": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Planificação em cruz do cubo; figura confere."
+ },
+ "q344": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Planificação do cilindro; distratores ligados a outros sólidos."
+ },
+ "q345": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Planificação da pirâmide de base quadrada; B inverte, A e D de outros sólidos."
+ },
+ "q346": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Leque + círculo = cone; figura confere. O texto já diz 'leque e círculo', o que facilita, mas segue nível 2."
+ },
+ "q347": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Explicar por que a esfera não planifica: nível 3 coerente."
+ },
+ "q348": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Figura confere: 1 (cruz), 3 (escada 2-2-2) e 4 (1-4-1) formam cubo; 2 (2×3) não. Sugestão: pôr as letras na ordem das figuras (A=Figura 1...) para não confundir a criança."
+ },
+ "q349": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Vértices do triângulo, nível 1."
+ },
+ "q350": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Trapézio na malha confere com o texto."
+ },
+ "q351": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Inclusão quadrado/retângulo, avaliar afirmações; nível 3 exigente mas cabível para quem está avançando."
+ },
+ "q352": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Figura confere: Fig. 1 = 3×2; demais 4×2, 3×3, 2×2."
+ },
+ "q353": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Sobreposição → congruência; nível 1 conforme a base."
+ },
+ "q354": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Mesmo lado para cobrir; distratores dobro, metade, +1."
+ },
+ "q355": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Figura confere: 1 e 3 são o mesmo L de 4 quadradinhos. Sugestão menor: alternativas em ordem crescente de figuras."
+ },
+ "q356": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Mesma área, formas diferentes; distrator B é o erro típico."
+ },
+ "q357": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Retângulo girado (2 por 5); distratores maiores e menor."
+ },
+ "q358": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Figura confere: Fig. 2 é o L girado 90°; par girado = avançando, como na base. Sugestão: letras na ordem das figuras."
+ },
+ "q359": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Congruente girado mantém 9 quadradinhos; C=12 é a contagem da borda, distrator bom."
+ },
+ "q360": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Nível: deduzir o tamanho da unidade a partir da contagem (relação inversa) é o mesmo raciocínio do q363 (nível 2). Correção: nível 2, ou para manter nível 1 perguntar 'o lápis é maior que o palmo; qual medida deu mais?'."
+ },
+ "q361": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Dado o tamanho do passo, prever quem conta mais: nível 1 aceitável."
+ },
+ "q362": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Figura confere: fita = 8 cubinhos = 4 clipes; A é a medida em clipes."
+ },
+ "q363": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Relação inversa unidade/medida, nível 2."
+ },
+ "q364": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Troca de unidade com metade; D (150) é distrator bom."
+ },
+ "q365": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Unidade dobrada → metade da contagem."
+ },
+ "q366": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Comparar quatro contagens e inverter: nível 3, como 'Avançando' da base."
+ },
+ "q367": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Necessidade de unidade padronizada; correta pouco mais longa que as outras, aceitável."
+ },
+ "q368": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Relógio para tempo, nível 1."
+ },
+ "q369": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Fita métrica; régua de 15 cm é distrator plausível."
+ },
+ "q370": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Instrumento para capacidade, como o 'No caminho' da base."
+ },
+ "q371": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Escolha metro x centímetro."
+ },
+ "q372": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Avaliar escolha de instrumento; alternativas com tamanho parecido."
+ },
+ "q373": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Estimativa de 20 cm."
+ },
+ "q374": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Figura confere: chaveiro de 2 a 9 = 7 cm; distratores 2, 9, 11 são erros típicos."
+ },
+ "q375": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Comparar 1 m com cm: nível 3 coerente."
+ },
+ "q376": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Estimativa de 1 litro."
+ },
+ "q377": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Pegadinha clássica massa x volume; nível 2 ANALISAR ok."
+ },
+ "q378": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gramas → quilograma e meio; A troca a unidade, distrator bom."
+ }
+}

@@ -1,0 +1,604 @@
+{
+ "descritores": [
+  {
+   "codigo": "EF69LP03",
+   "texto": "Identificar, em notícias, o fato central, suas circunstâncias e decorrências.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP01",
+   "texto": "Reconhecer que nenhum relato é totalmente neutro: o recorte e as escolhas mostram um ponto de vista.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP02",
+   "texto": "Relacionar os gêneros do jornal e perceber que a notícia é o centro deles.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP05",
+   "texto": "Inferir o efeito de humor, ironia ou crítica em charges, memes e tirinhas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP04",
+   "texto": "Identificar os recursos que reforçam a persuasão nos textos publicitários.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF67LP04",
+   "texto": "Distinguir fato de opinião num texto.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP47",
+   "texto": "Analisar a narrativa: narrador, personagens, tempo, espaço, conflito.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP44",
+   "texto": "Inferir valores e visões de mundo em textos literários.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP54",
+   "texto": "Analisar efeitos de sentido de rimas, ritmo, repetições e sons em poemas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF67LP38",
+   "texto": "Analisar o efeito de figuras de linguagem (comparação, metáfora, personificação, hipérbole).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP42",
+   "texto": "Analisar a construção de textos de divulgação científica.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP03",
+   "texto": "Analisar diferenças de sentido entre palavras de uma série de sinônimos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP04",
+   "texto": "Analisar a função e as flexões de substantivos, adjetivos e verbos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP05",
+   "texto": "Identificar os efeitos de sentido dos modos verbais (indicativo, subjuntivo, imperativo).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP06",
+   "texto": "Empregar as regras de concordância nominal e verbal.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP07",
+   "texto": "Identificar períodos compostos por orações separadas por vírgula, sem conectivo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP08",
+   "texto": "Identificar a oração como unidade em torno de um verbo e o período como conjunto de orações.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP09",
+   "texto": "Classificar períodos em simples e compostos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF06LP12",
+   "texto": "Usar retomadas por nomes e pronomes, sinônimos e antônimos, e o discurso direto e indireto.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF67LP33",
+   "texto": "Pontuar textos adequadamente.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF67LP34",
+   "texto": "Formar antônimos com prefixos.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF67LP35",
+   "texto": "Distinguir palavras derivadas e palavras compostas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP55",
+   "texto": "Reconhecer as variedades da língua e a norma-padrão, sem preconceito linguístico.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 0
+}

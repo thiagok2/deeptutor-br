@@ -1,0 +1,310 @@
+[
+ {
+  "chave": "q033",
+  "texto_base": "Lia tem três fichas com os algarismos 3, 7 e 1. Ela quer formar um número de três algarismos usando cada ficha uma vez.",
+  "enunciado": "Qual é o maior número que Lia pode formar?",
+  "alternativas": [
+   "731",
+   "137",
+   "713",
+   "317"
+  ]
+ },
+ {
+  "chave": "q034",
+  "texto_base": "Num jogo de trocas, 10 dezenas valem 1 centena. Caio tem 2 fichas de centena e 15 fichas de dezena.",
+  "enunciado": "Que número Caio tem ao todo?",
+  "alternativas": [
+   "215",
+   "350",
+   "2 150",
+   "17"
+  ]
+ },
+ {
+  "chave": "q035",
+  "texto_base": "Uma gráfica imprime folhetos em pacotes de 1 000. Ela imprimiu 25 000 folhetos.",
+  "enunciado": "Quantos pacotes de 1 000 folhetos foram formados?",
+  "alternativas": [
+   "250",
+   "25",
+   "2 500",
+   "5"
+  ]
+ },
+ {
+  "chave": "q036",
+  "texto_base": "No número 6 427, Ana trocou o algarismo 4 por 9 e obteve 6 927.",
+  "enunciado": "Quanto o número aumentou?",
+  "alternativas": [
+   "5 000",
+   "5",
+   "50",
+   "500"
+  ]
+ },
+ {
+  "chave": "q037",
+  "texto_base": "Um número tem 3 milhares, 12 centenas e 5 unidades.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "4 025",
+   "3 125",
+   "31 205",
+   "4 205"
+  ]
+ },
+ {
+  "chave": "q038",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 5 003 − 1 278?",
+  "alternativas": [
+   "6 281",
+   "4 275",
+   "3 725",
+   "3 835"
+  ]
+ },
+ {
+  "chave": "q039",
+  "texto_base": "Na conta armada 2 ? 6 + 148 = 404, um algarismo do primeiro número foi apagado.",
+  "enunciado": "Qual é o algarismo apagado?",
+  "alternativas": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ]
+ },
+ {
+  "chave": "q040",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 12 485 + 7 936?",
+  "alternativas": [
+   "19 321",
+   "20 421",
+   "19 421",
+   "20 411"
+  ]
+ },
+ {
+  "chave": "q041",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 30 000 − 8 457?",
+  "alternativas": [
+   "21 543",
+   "22 457",
+   "38 457",
+   "22 543"
+  ]
+ },
+ {
+  "chave": "q042",
+  "texto_base": "Faltam alguns reais para Rui completar R$ 10 000,00 no caixa da associação. Ele já tem R$ 4 789,00.",
+  "enunciado": "Quantos reais faltam?",
+  "alternativas": [
+   "R$ 14 789,00",
+   "R$ 5 211,00",
+   "R$ 6 211,00",
+   "R$ 5 221,00"
+  ]
+ },
+ {
+  "chave": "q043",
+  "texto_base": "Numa subtração, o número que se tira (subtraendo) é 368 e o resultado (diferença) é 475.",
+  "enunciado": "Qual é o número do qual se tirou 368 (minuendo)?",
+  "alternativas": [
+   "107",
+   "843",
+   "733",
+   "833"
+  ]
+ },
+ {
+  "chave": "q044",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 236 × 5?",
+  "alternativas": [
+   "241",
+   "1 050",
+   "1 180",
+   "1 150"
+  ]
+ },
+ {
+  "chave": "q045",
+  "texto_base": null,
+  "enunciado": "Ao dividir 47 por 6, quais são o quociente e o resto?",
+  "alternativas": [
+   "Quociente 6 e resto 11",
+   "Quociente 8 e resto 1",
+   "Quociente 7 e resto 6",
+   "Quociente 7 e resto 5"
+  ]
+ },
+ {
+  "chave": "q046",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 2 856 ÷ 4?",
+  "alternativas": [
+   "714",
+   "704",
+   "7 014",
+   "741"
+  ]
+ },
+ {
+  "chave": "q047",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 125 × 24?",
+  "alternativas": [
+   "2 500",
+   "750",
+   "3 000",
+   "300"
+  ]
+ },
+ {
+  "chave": "q048",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 1 728 ÷ 12?",
+  "alternativas": [
+   "1 440",
+   "124",
+   "144",
+   "14"
+  ]
+ },
+ {
+  "chave": "q049",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 8 × 3 467?",
+  "alternativas": [
+   "27 736",
+   "24 736",
+   "27 236",
+   "3 475"
+  ]
+ },
+ {
+  "chave": "q050",
+  "texto_base": "Rita tem 14 anos. O pai dela tem o triplo da idade de Rita.",
+  "enunciado": "Quantos anos tem o pai de Rita?",
+  "alternativas": [
+   "42",
+   "17",
+   "7",
+   "28"
+  ]
+ },
+ {
+  "chave": "q051",
+  "texto_base": "Cada pacote de biscoito tem 6 biscoitos. A professora comprou 8 pacotes para a turma.",
+  "enunciado": "Quantos biscoitos a professora comprou?",
+  "alternativas": [
+   "42",
+   "14",
+   "54",
+   "48"
+  ]
+ },
+ {
+  "chave": "q052",
+  "texto_base": "O auditório da escola tem 18 fileiras, cada uma com 24 cadeiras.",
+  "enunciado": "Quantas cadeiras há no auditório?",
+  "alternativas": [
+   "42",
+   "432",
+   "422",
+   "342"
+  ]
+ },
+ {
+  "chave": "q053",
+  "texto_base": "Numa loja, 3 camisetas iguais custam R$ 54,00.",
+  "enunciado": "Quanto custam 5 dessas camisetas?",
+  "alternativas": [
+   "R$ 270,00",
+   "R$ 56,00",
+   "R$ 90,00",
+   "R$ 18,00"
+  ]
+ },
+ {
+  "chave": "q054",
+  "texto_base": "Os 100 estudantes do 5º ano vão ser organizados em grupos de 8 para uma gincana. Os que sobrarem vão ajudar a professora.",
+  "enunciado": "Quantos grupos completos serão formados e quantos estudantes vão ajudar a professora?",
+  "alternativas": [
+   "12 grupos; 4 ajudam a professora.",
+   "13 grupos; ninguém ajuda a professora.",
+   "12 grupos; 8 ajudam a professora.",
+   "11 grupos; 12 ajudam a professora."
+  ]
+ },
+ {
+  "chave": "q055",
+  "texto_base": "Numa turma de 30 estudantes, metade usa óculos.",
+  "enunciado": "Que porcentagem da turma usa óculos?",
+  "alternativas": [
+   "15%",
+   "30%",
+   "50%",
+   "2%"
+  ]
+ },
+ {
+  "chave": "q056",
+  "texto_base": "Uma pizza foi cortada em 4 pedaços iguais, e Lucas comeu 2 pedaços.",
+  "enunciado": "Quanto da pizza Lucas comeu?",
+  "alternativas": [
+   "Duas pizzas.",
+   "Meia pizza.",
+   "Um quarto de pizza.",
+   "Quatro pizzas."
+  ]
+ },
+ {
+  "chave": "q057",
+  "texto_base": "Lia comeu 50% de um bolo.",
+  "enunciado": "Que fração do bolo Lia comeu?",
+  "alternativas": [
+   "50/10",
+   "1/50",
+   "1/5",
+   "1/2"
+  ]
+ },
+ {
+  "chave": "q058",
+  "texto_base": "Numa receita, Ana usou 3/10 de um litro de leite.",
+  "enunciado": "Qual número decimal representa 3/10?",
+  "alternativas": [
+   "3,10",
+   "0,3",
+   "0,03",
+   "3,0"
+  ]
+ },
+ {
+  "chave": "q059",
+  "texto_base": "Numa pesquisa da escola, 25% dos estudantes escolheram o vôlei.",
+  "enunciado": "Que fração corresponde a 25%?",
+  "alternativas": [
+   "1/4",
+   "1/25",
+   "2/5",
+   "25/10"
+  ]
+ },
+ {
+  "chave": "q060",
+  "texto_base": null,
+  "enunciado": "Qual fração representa a mesma quantidade que 1/2?",
+  "alternativas": [
+   "4/8",
+   "1/4",
+   "2/1",
+   "3/5"
+  ]
+ }
+]

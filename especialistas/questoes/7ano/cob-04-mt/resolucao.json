@@ -1,0 +1,206 @@
+{
+ "q399": {
+  "resposta": "B",
+  "justificativa": "540−(100+110+120+90)=540−420=120°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q400": {
+  "resposta": "B",
+  "justificativa": "1 080÷8=135°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q401": {
+  "resposta": "A",
+  "justificativa": "180(n−2)=108n → 72n=360 → n=5.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q402": {
+  "resposta": "C",
+  "justificativa": "Um quadrado tem 4 lados; passo 1 feito 4 vezes.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q404": {
+  "resposta": "D",
+  "justificativa": "360÷6=60°.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q405": {
+  "resposta": "D",
+  "justificativa": "5 lados e giro 72° (360÷5): pentágono regular.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q406": {
+  "resposta": "D",
+  "justificativa": "6×90=540°: fecha o quadrado em 4 lados e 2 lados repetidos.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q407": {
+  "resposta": "B",
+  "justificativa": "2,5×1 000=2 500 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q408": {
+  "resposta": "C",
+  "justificativa": "60+15=75 min.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q409": {
+  "resposta": "A",
+  "justificativa": "3 000÷600=5 garrafas.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q410": {
+  "resposta": "A",
+  "justificativa": "2 000÷250=8 pacotes.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q412": {
+  "resposta": "A",
+  "justificativa": "10×5×4=200 cm³.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q414": {
+  "resposta": "A",
+  "justificativa": "2×1,5×1=3 m³=3 000 L.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q415": {
+  "resposta": "B",
+  "justificativa": "50×30×30=45 000 cm³=45 L.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q416": {
+  "resposta": "C",
+  "justificativa": "2×2×2=8.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q417": {
+  "resposta": "B",
+  "justificativa": "6×4÷2=12 m².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q418": {
+  "resposta": "C",
+  "justificativa": "8×5÷2=20 m².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q419": {
+  "resposta": "A",
+  "justificativa": "48÷8=6 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q420": {
+  "resposta": "C",
+  "justificativa": "Altura é 5 m: 10×5=50 m²; Rui usou o lado inclinado (6).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q421": {
+  "resposta": "B",
+  "justificativa": "Triângulo=6×4÷2=12; retângulo=24.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q422": {
+  "resposta": "D",
+  "justificativa": "10+6=16 m².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q423": {
+  "resposta": "D",
+  "justificativa": "36+6×2÷2=42 cm².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q424": {
+  "resposta": "A",
+  "justificativa": "5×4=20 cm².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q425": {
+  "resposta": "B",
+  "justificativa": "60−4=56 cm².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q426": {
+  "resposta": "D",
+  "justificativa": "24+4=28 m².",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q427": {
+  "resposta": "A",
+  "justificativa": "Lia 48−6=42; Rui 32+10=42.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q428": {
+  "resposta": "C",
+  "justificativa": "π≈3,14.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q429": {
+  "resposta": "A",
+  "justificativa": "3,14×10=31,4 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q430": {
+  "resposta": "A",
+  "justificativa": "2×3×20=120 m.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q431": {
+  "resposta": "A",
+  "justificativa": "62,8÷3,14=20 cm.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q432": {
+  "resposta": "A",
+  "justificativa": "Erro de medida; a razão é constante.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q403": {
+  "resposta": "D",
+  "justificativa": "Triângulo equilátero: 180°÷3 = 60° de ângulo interno (120° seria o giro externo).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q411": {
+  "resposta": "A",
+  "justificativa": "4 m × 3 m = 12 m²; 1 m² = 10 000 cm² → 120 000 cm² (ou 400 cm × 300 cm).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q413": {
+  "resposta": "B",
+  "justificativa": "Volume = 2×4×1 = 8 dm³ = 8 litros.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

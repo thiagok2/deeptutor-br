@@ -1,0 +1,408 @@
+[
+  {
+    "chave": "q001",
+    "id": "N9-MT-001",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A figura mostra o triângulo MNP e as medidas dos seus ângulos internos.",
+    "enunciado": "Qual é o maior lado desse triângulo?",
+    "alternativas": [
+      "MN",
+      "NP",
+      "MP",
+      "Os três lados têm a mesma medida."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D3 (nível 6). Num triângulo, o maior lado fica oposto ao maior ângulo. O maior ângulo é o de 70°, no vértice P; o lado oposto a ele é MN (A). NP fica oposto ao ângulo de 50°, o menor. MP fica oposto ao de 60°. Os lados não são iguais, porque os ângulos são diferentes.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"270\" fill=\"#fff\"/><polygon points=\"50.0,230.0 330.0,230.0 215.9,32.3\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"36.0\" y=\"248.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">M</text><text x=\"344.0\" y=\"248.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">N</text><text x=\"215.9\" y=\"22.3\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">P</text><text x=\"88.0\" y=\"220.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">50°</text><text x=\"292.0\" y=\"220.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">60°</text><text x=\"215.9\" y=\"70.3\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">70°</text></svg>",
+    "figura_descricao": "Triângulo MNP com ângulo de 50° no vértice M, 60° no vértice N e 70° no vértice P. Lado MN na base."
+  },
+  {
+    "chave": "q002",
+    "id": "N9-MT-002",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Lucas recortou um triângulo de papel e mediu com o transferidor dois de seus ângulos: os dois mediam 65°.",
+    "enunciado": "O que se pode afirmar sobre os lados desse triângulo?",
+    "alternativas": [
+      "Os três lados têm medidas diferentes.",
+      "Ele tem dois lados com a mesma medida.",
+      "Os três lados têm a mesma medida.",
+      "Um dos lados mede 65 cm."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D3 (nível 6). Ângulos iguais ficam opostos a lados iguais: com dois ângulos de 65°, o triângulo é isósceles e tem dois lados iguais (B). O terceiro ângulo mede 50°, então não é equilátero (opção C). Ângulo em graus não dá medida de lado em centímetros."
+  },
+  {
+    "chave": "q003",
+    "id": "N9-MT-003",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "A estrutura de um telhado tem a forma do triângulo da figura. Os dois lados marcados com um tracinho têm a mesma medida.",
+    "enunciado": "Quanto mede cada ângulo x da base?",
+    "alternativas": [
+      "70°",
+      "140°",
+      "40°",
+      "50°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D3 (nível 7). Os lados iguais fazem os ângulos da base iguais. A soma dos ângulos é 180°: 180° − 40° = 140°, que se divide pelos dois ângulos da base: 70° (A). B para no 140° e não divide. C supõe que todos os ângulos são iguais ao do topo. D faz 90° − 40°.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 325\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"325\" fill=\"#fff\"/><polygon points=\"90.0,305.0 290.0,305.0 190.0,30.3\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"132.5\" y1=\"164.9\" x2=\"147.5\" y2=\"170.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"232.5\" y1=\"170.4\" x2=\"247.5\" y2=\"164.9\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.0\" y=\"92.3\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">40°</text><text x=\"120.0\" y=\"295.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">x</text><text x=\"260.0\" y=\"295.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">x</text></svg>",
+    "figura_descricao": "Triângulo isósceles com ângulo de 40° no vértice de cima e os dois ângulos da base marcados com x; os dois lados inclinados têm um tracinho cada, indicando medidas iguais."
+  },
+  {
+    "chave": "q004",
+    "id": "N9-MT-004",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa aula sobre quadriláteros, a professora pediu que cada aluno escrevesse uma frase verdadeira sobre quadrados, retângulos e losangos.",
+    "enunciado": "Qual das frases é verdadeira?",
+    "alternativas": [
+      "Todo quadrado é também um retângulo e um losango.",
+      "Todo retângulo é também um quadrado.",
+      "Todo losango é também um quadrado.",
+      "Todo paralelogramo tem quatro ângulos retos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D4 (nível 6). O quadrado tem quatro ângulos retos (como o retângulo) e quatro lados iguais (como o losango), então é os dois (A). B não vale: o retângulo pode ter lados diferentes. C não vale: o losango pode não ter ângulos retos. D não vale: o paralelogramo comum tem ângulos agudos e obtusos."
+  },
+  {
+    "chave": "q005",
+    "id": "N9-MT-005",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "O quadrilátero MNPQ da figura é um paralelogramo: os lados opostos são paralelos.",
+    "enunciado": "Qual é a medida do ângulo do vértice N?",
+    "alternativas": [
+      "70°",
+      "110°",
+      "290°",
+      "20°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 7). No paralelogramo, dois ângulos vizinhos somam 180°: 180° − 70° = 110° (B). A confunde com o ângulo oposto, que é igual ao de M. C faz 360° − 70°, esquecendo os outros dois ângulos. D faz 90° − 70°.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"250\" fill=\"#fff\"/><polygon points=\"60.0,210.0 290.0,210.0 337.9,78.4 107.9,78.4\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"48.0\" y=\"230.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">M</text><text x=\"294.0\" y=\"232.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">N</text><text x=\"351.9\" y=\"74.4\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">P</text><text x=\"93.9\" y=\"74.4\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Q</text><text x=\"96.0\" y=\"200.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">70°</text><text x=\"264.0\" y=\"198.0\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\">?</text></svg>",
+    "figura_descricao": "Paralelogramo MNPQ com base MN embaixo e lados inclinados para a direita. O ângulo do vértice M mede 70° e o ângulo do vértice N está marcado com ponto de interrogação."
+  },
+  {
+    "chave": "q006",
+    "id": "N9-MT-006",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D10",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "A pipa de Carla tem a forma de um losango. As varetas são as diagonais do losango: uma mede 8 cm e a outra 6 cm, no modelo desenhado na figura.",
+    "enunciado": "Quanto mede cada lado desse losango?",
+    "alternativas": [
+      "7 cm",
+      "5 cm",
+      "10 cm",
+      "14 cm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D10 (nível 7). No losango, as diagonais se cortam ao meio e formam ângulo reto. Cada lado é a hipotenusa de um triângulo retângulo de catetos 4 cm e 3 cm (metades): 4² + 3² = 25, lado 5 cm (B). A faz a média das diagonais. C usa as diagonais inteiras (8² + 6² = 100). D soma as diagonais.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"280\" fill=\"#fff\"/><polygon points=\"60.0,140.0 180.0,50.0 300.0,140.0 180.0,230.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#444\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><line x1=\"180.0\" y1=\"50.0\" x2=\"180.0\" y2=\"230.0\" stroke=\"#444\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><polyline points=\"180,128 192,128 192,140\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"60.0\" y2=\"265.0\" stroke=\"#666\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"300.0\" y2=\"265.0\" stroke=\"#666\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/><line x1=\"60.0\" y1=\"255.0\" x2=\"300.0\" y2=\"255.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"248.0\" x2=\"60.0\" y2=\"262.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"300.0\" y1=\"248.0\" x2=\"300.0\" y2=\"262.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180.0\" y=\"248.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">8 cm</text><line x1=\"180.0\" y1=\"50.0\" x2=\"355.0\" y2=\"50.0\" stroke=\"#666\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/><line x1=\"180.0\" y1=\"230.0\" x2=\"355.0\" y2=\"230.0\" stroke=\"#666\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/><line x1=\"345.0\" y1=\"50.0\" x2=\"345.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"338.0\" y1=\"50.0\" x2=\"352.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"338.0\" y1=\"230.0\" x2=\"352.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"380.0\" y=\"145.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">6 cm</text></svg>",
+    "figura_descricao": "Losango com as duas diagonais tracejadas, que se cruzam no centro formando ângulo reto (marcado). Cotas por fora da figura: a diagonal horizontal inteira, de um vértice ao outro, mede 8 cm; a diagonal vertical inteira mede 6 cm."
+  },
+  {
+    "chave": "q007",
+    "id": "N9-MT-007",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Para calcular a soma dos ângulos internos de um polígono, Rita divide o polígono em triângulos a partir de um mesmo vértice.",
+    "enunciado": "Qual é a soma dos ângulos internos de um pentágono?",
+    "alternativas": [
+      "720°",
+      "360°",
+      "900°",
+      "540°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D8 (nível 7). De um vértice do pentágono saem 2 diagonais, que o dividem em 3 triângulos: 3 × 180° = 540° (D). B é a soma do quadrilátero. C multiplica 5 lados por 180°. A é a soma do hexágono (4 triângulos)."
+  },
+  {
+    "chave": "q008",
+    "id": "N9-MT-008",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "A figura mostra o formato de uma placa de PARE, que é um octógono regular: tem 8 lados iguais e 8 ângulos iguais.",
+    "enunciado": "Quanto mede cada ângulo interno dessa placa?",
+    "alternativas": [
+      "45°",
+      "120°",
+      "135°",
+      "1 080°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D8 (nível 8). A soma dos ângulos internos do octógono é (8 − 2) × 180° = 1 080°; dividindo pelos 8 ângulos iguais: 135° (C). D para na soma. B é o ângulo do hexágono regular. A é o ângulo externo (360° ÷ 8).",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"300\" fill=\"#fff\"/><polygon points=\"301.6,192.1 242.1,251.6 157.9,251.6 98.4,192.1 98.4,107.9 157.9,48.4 242.1,48.4 301.6,107.9\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Octógono regular (8 lados iguais), sem medidas marcadas."
+  },
+  {
+    "chave": "q009",
+    "id": "N9-MT-009",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 9,
+    "bloom": "ANALISAR",
+    "texto_base": "Um artesão quer montar uma mesa com o tampo em forma de polígono regular. Ele mediu um dos ângulos internos do molde e encontrou 150°.",
+    "enunciado": "Quantos lados tem esse polígono?",
+    "alternativas": [
+      "12",
+      "10",
+      "15",
+      "6"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D8 (nível 9). Cada ângulo externo mede 180° − 150° = 30°, e os externos somam 360°: 360° ÷ 30° = 12 lados (A). B usa ângulo externo de 36°. C divide 150 por 10. D é o hexágono, cujo ângulo interno é 120°."
+  },
+  {
+    "chave": "q010",
+    "id": "N9-MT-010",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D11",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Na figura, O é o centro da circunferência. O segmento que vai de O até a circunferência mede 6 cm, e o segmento RS passa pelo centro.",
+    "enunciado": "Quanto mede o segmento RS?",
+    "alternativas": [
+      "12 cm",
+      "6 cm",
+      "3 cm",
+      "18 cm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D11 (nível 5). O segmento de 6 cm é um raio; RS passa pelo centro, então é um diâmetro, que mede dois raios: 12 cm (A). B confunde diâmetro com raio. C divide o raio por 2. D soma três raios.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 300\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"300\" fill=\"#fff\"/><circle cx=\"160.0\" cy=\"150.0\" r=\"110.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"160.0\" cy=\"150.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"160.0\" y=\"172.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">O</text><line x1=\"50.0\" y1=\"150.0\" x2=\"270.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"150.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"270.0\" cy=\"150.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"36.0\" y=\"155.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">R</text><text x=\"286.0\" y=\"155.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">S</text><line x1=\"160.0\" y1=\"150.0\" x2=\"215.0\" y2=\"54.7\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226.0\" y=\"98.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">6 cm</text></svg>",
+    "figura_descricao": "Circunferência de centro O. Um raio inclinado para cima, à direita, com a medida 6 cm. Um segmento horizontal RS passa pelo centro O, com as pontas R e S na circunferência."
+  },
+  {
+    "chave": "q011",
+    "id": "N9-MT-011",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D11",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Na figura, O é o centro da circunferência. Os pontos T, E, F, G e H estão sobre a circunferência.",
+    "enunciado": "Qual segmento é uma corda que NÃO passa pelo centro?",
+    "alternativas": [
+      "EF",
+      "OT",
+      "GH",
+      "OT e EF"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D11 (nível 6). Corda é o segmento que liga dois pontos da circunferência. GH liga dois pontos e não passa por O (C). EF também é corda, mas passa pelo centro: é um diâmetro. OT é raio, porque começa no centro.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 300\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"300\" fill=\"#fff\"/><circle cx=\"160.0\" cy=\"150.0\" r=\"110.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"160.0\" cy=\"150.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"172.0\" y=\"170.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">O</text><line x1=\"160.0\" y1=\"150.0\" x2=\"89.3\" y2=\"65.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"270.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"250.1\" y1=\"213.1\" x2=\"69.9\" y2=\"213.1\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"89.3\" cy=\"65.7\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"50.0\" cy=\"150.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"270.0\" cy=\"150.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"250.1\" cy=\"213.1\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"69.9\" cy=\"213.1\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"77.3\" y=\"59.7\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">T</text><text x=\"36.0\" y=\"155.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">E</text><text x=\"284.0\" y=\"155.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">F</text><text x=\"264.1\" y=\"227.1\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">G</text><text x=\"55.9\" y=\"227.1\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">H</text></svg>",
+    "figura_descricao": "Circunferência de centro O. O segmento OT vai do centro até a circunferência, para cima à esquerda. O segmento horizontal EF passa pelo centro. O segmento GH, abaixo do centro, liga dois pontos da circunferência sem passar por O."
+  },
+  {
+    "chave": "q012",
+    "id": "N9-MT-012",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D11",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Uma fábrica embala três latas cilíndricas iguais, deitadas lado a lado em linha reta, numa caixa. Vista de cima, cada lata é um círculo de 4 cm de raio, e as latas encostam umas nas outras e nas paredes da caixa.",
+    "enunciado": "Qual é o comprimento interno da caixa?",
+    "alternativas": [
+      "12 cm",
+      "24 cm",
+      "16 cm",
+      "48 cm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D11 (nível 7). Cada lata ocupa um diâmetro, 2 × 4 = 8 cm; três latas: 3 × 8 = 24 cm (B). A soma três raios. C soma só dois diâmetros. D dobra o comprimento."
+  },
+  {
+    "chave": "q013",
+    "id": "N9-MT-013",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D12",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Um painel retangular foi desenhado numa malha quadriculada, como mostra a figura.",
+    "enunciado": "Qual é o perímetro desse painel?",
+    "alternativas": [
+      "7 cm",
+      "14 cm",
+      "10 cm",
+      "28 cm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D12 (nível 4). O retângulo tem 5 cm por 2 cm. Perímetro é o contorno: 5 + 2 + 5 + 2 = 14 cm (B). A soma só dois lados. C é a área (10 quadradinhos). D dobra o perímetro.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\"><rect x=\"0\" y=\"0\" width=\"330\" height=\"250\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"20.0\" x2=\"52.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"84.0\" y1=\"20.0\" x2=\"84.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"116.0\" y1=\"20.0\" x2=\"116.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"148.0\" y1=\"20.0\" x2=\"148.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"20.0\" x2=\"180.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"212.0\" y1=\"20.0\" x2=\"212.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"276.0\" y1=\"20.0\" x2=\"276.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"308.0\" y1=\"20.0\" x2=\"308.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"308.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"52.0\" x2=\"308.0\" y2=\"52.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"84.0\" x2=\"308.0\" y2=\"84.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"116.0\" x2=\"308.0\" y2=\"116.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"148.0\" x2=\"308.0\" y2=\"148.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"180.0\" x2=\"308.0\" y2=\"180.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"212.0\" x2=\"308.0\" y2=\"212.0\" stroke=\"#bbb\" stroke-width=\"1\"/><rect x=\"84\" y=\"84\" width=\"160\" height=\"64\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"165.0\" y=\"240.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Cada quadradinho tem 1 cm de lado.</text></svg>",
+    "figura_descricao": "Malha quadriculada com um retângulo pintado de 5 quadradinhos de comprimento por 2 de altura. Legenda: cada quadradinho tem 1 cm de lado."
+  },
+  {
+    "chave": "q014",
+    "id": "N9-MT-014",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D12",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A figura mostra a planta de uma horta. Ela tem a forma de um retângulo de 8 m por 6 m, do qual foi retirado um canto retangular. Algumas medidas estão indicadas.",
+    "enunciado": "Quantos metros de tela são necessários para cercar todo o contorno da horta?",
+    "alternativas": [
+      "42 m",
+      "23 m",
+      "28 m",
+      "33 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D12 (nível 6). Os lados que faltam se descobrem pelas medidas dadas: em cima, 8 − 3 = 5 m; à direita, 6 − 2 = 4 m. Contorno: 8 + 6 + 5 + 2 + 3 + 4 = 28 m, o mesmo do retângulo inteiro (C). B esquece os dois lados do canto (3 m e 2 m). A é a área (48 − 6 = 42 m²). D soma o retângulo inteiro e mais os dois lados do canto.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\"><rect x=\"0\" y=\"0\" width=\"330\" height=\"240\" fill=\"#fff\"/><polygon points=\"40.0,30.0 180.0,30.0 180.0,86.0 264.0,86.0 264.0,198.0 40.0,198.0\" fill=\"#eef\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"152.0\" y=\"218.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">8 m</text><text x=\"22.0\" y=\"114.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">6 m</text><text x=\"222.0\" y=\"78.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">3 m</text><text x=\"164.0\" y=\"63.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">2 m</text></svg>",
+    "figura_descricao": "Planta em forma de L: um retângulo de 8 m (base) por 6 m (lado esquerdo) sem o canto de cima à direita. O canto retirado tem 3 m na horizontal e 2 m na vertical, medidas marcadas nos lados do recorte."
+  },
+  {
+    "chave": "q015",
+    "id": "N9-MT-015",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D12",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Seu Jorge tem um terreno quadrado com 64 m² de área e quer cercá-lo com tela.",
+    "enunciado": "Quantos metros de tela ele vai usar para contornar o terreno?",
+    "alternativas": [
+      "256 m",
+      "16 m",
+      "64 m",
+      "32 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D12 (nível 5). O lado do quadrado é 8 m, porque 8 × 8 = 64. O contorno tem quatro lados: 4 × 8 = 32 m (D). B divide a área por 4. C confunde área com perímetro. A multiplica a área por 4."
+  },
+  {
+    "chave": "q016",
+    "id": "N9-MT-016",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, cada unidade foi dividida em partes iguais.",
+    "enunciado": "Qual número o ponto K representa?",
+    "alternativas": [
+      "1,05",
+      "1,5",
+      "1,25",
+      "0,25"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D17 (nível 5). Cada unidade tem 4 partes, então cada parte vale 0,25. K está uma parte depois do 1: 1 + 0,25 = 1,25 (C). B conta duas partes depois do 1. A lê a parte como 0,05. D esquece a unidade inteira que vem antes.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"130\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"72.0\" x2=\"40.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"75.0\" y1=\"72.0\" x2=\"75.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"110.0\" y1=\"72.0\" x2=\"110.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"145.0\" y1=\"72.0\" x2=\"145.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"180.0\" y1=\"72.0\" x2=\"180.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"215.0\" y1=\"72.0\" x2=\"215.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"250.0\" y1=\"72.0\" x2=\"250.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"285.0\" y1=\"72.0\" x2=\"285.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"320.0\" y1=\"72.0\" x2=\"320.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">0</text><text x=\"180.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">1</text><text x=\"320.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">2</text><circle cx=\"215.0\" cy=\"80.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"215.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">K</text></svg>",
+    "figura_descricao": "Reta numérica de 0 a 2, com cada unidade dividida em 4 partes iguais. O ponto K fica na primeira marca depois do 1."
+  },
+  {
+    "chave": "q017",
+    "id": "N9-MT-017",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "A reta numérica da figura vai de −2 a 2, e cada unidade está dividida em duas partes iguais.",
+    "enunciado": "Qual ponto representa o número −3/2?",
+    "alternativas": [
+      "Z",
+      "W",
+      "Y",
+      "V"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D17 (nível 6). −3/2 = −1,5, que fica entre −2 e −1, no meio: ponto V (D). W é −0,5 (−1/2). Y é 0,5. Z é 1,5, o 3/2 sem o sinal de menos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"130\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"72.0\" x2=\"40.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"75.0\" y1=\"72.0\" x2=\"75.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"110.0\" y1=\"72.0\" x2=\"110.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"145.0\" y1=\"72.0\" x2=\"145.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"180.0\" y1=\"72.0\" x2=\"180.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"215.0\" y1=\"72.0\" x2=\"215.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"250.0\" y1=\"72.0\" x2=\"250.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"285.0\" y1=\"72.0\" x2=\"285.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"320.0\" y1=\"72.0\" x2=\"320.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">−2</text><text x=\"110.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">−1</text><text x=\"180.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">0</text><text x=\"250.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">1</text><text x=\"320.0\" y=\"110.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">2</text><circle cx=\"75.0\" cy=\"80.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"75.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">V</text><circle cx=\"145.0\" cy=\"80.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"145.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">W</text><circle cx=\"215.0\" cy=\"80.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"215.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Y</text><circle cx=\"285.0\" cy=\"80.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"285.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Z</text></svg>",
+    "figura_descricao": "Reta numérica de −2 a 2 com marcas a cada meia unidade. Os pontos V, W, Y e Z estão em −1,5; −0,5; 0,5 e 1,5, da esquerda para a direita."
+  },
+  {
+    "chave": "q018",
+    "id": "N9-MT-018",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D17",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa reta numérica, o espaço entre 1 e 2 foi dividido em 5 partes iguais. Ana marcou um ponto no 3º tracinho depois do 1.",
+    "enunciado": "Que fração representa o ponto marcado por Ana?",
+    "alternativas": [
+      "4/5",
+      "3/5",
+      "8/5",
+      "13/5"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D17 (nível 7). Cada parte vale 1/5. O ponto está 3 partes depois do 1: 1 + 3/5 = 5/5 + 3/5 = 8/5 (C). B esquece a unidade antes do 1. A conta também o tracinho do 1 (4 partes) e ainda esquece o inteiro. D soma 2 inteiros em vez de 1 (10/5 + 3/5)."
+  },
+  {
+    "chave": "q019",
+    "id": "N9-MT-019",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "As retas r e s da figura são os gráficos das duas equações de um sistema do 1º grau.",
+    "enunciado": "Qual é a solução desse sistema?",
+    "alternativas": [
+      "x = 5 e y = 0",
+      "x = 3 e y = 2",
+      "x = 0 e y = 5",
+      "x = 2 e y = 3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D35 (nível 6). A solução do sistema é o ponto em que as duas retas se cruzam: (2, 3), ou seja, x = 2 e y = 3 (D). B troca x com y. C e A são pontos só da reta r, onde ela corta os eixos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 340\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"340\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"320.0\" x2=\"20.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"320.0\" x2=\"60.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"320.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"320.0\" x2=\"140.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"320.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"320.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"260.0\" y1=\"320.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"320.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"320.0\" x2=\"300.0\" y2=\"320.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"280.0\" x2=\"300.0\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"240.0\" x2=\"300.0\" y2=\"240.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"300.0\" y2=\"160.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"120.0\" x2=\"300.0\" y2=\"120.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"300.0\" y2=\"80.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"280.0\" x2=\"312.0\" y2=\"280.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"320.0\" x2=\"60.0\" y2=\"28.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"100.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"140.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"180.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"220.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><text x=\"260.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><text x=\"300.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><text x=\"50.0\" y=\"244.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"50.0\" y=\"204.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"50.0\" y=\"164.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"50.0\" y=\"124.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><text x=\"50.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><text x=\"50.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><text x=\"48.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"40.0\" y1=\"60.0\" x2=\"280.0\" y2=\"300.0\" stroke=\"#1a5fb4\" stroke-width=\"2.5\"/><line x1=\"60.0\" y1=\"320.0\" x2=\"200.0\" y2=\"40.0\" stroke=\"#c01c28\" stroke-width=\"2.5\"/><text x=\"272.0\" y=\"244.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">r</text><text x=\"196.0\" y=\"68.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">s</text></svg>",
+    "figura_descricao": "Plano cartesiano quadriculado de 0 a 6 nos dois eixos. A reta r passa por (0, 5) e (5, 0). A reta s passa por (0, −1) e (3, 5). As duas se cruzam no ponto (2, 3)."
+  },
+  {
+    "chave": "q020",
+    "id": "N9-MT-020",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D35",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "As retas r e s da figura representam as equações de um sistema do 1º grau: r é y = x + 1 e s é y = x − 2.",
+    "enunciado": "O que se pode afirmar sobre esse sistema?",
+    "alternativas": [
+      "Tem infinitas soluções, porque as retas têm a mesma inclinação.",
+      "Tem uma única solução, o ponto (0, 1).",
+      "Não tem solução, porque as retas são paralelas.",
+      "Tem uma única solução, o ponto (2, 0)."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D35 (nível 7). As retas têm a mesma inclinação e cortam o eixo y em pontos diferentes (1 e −2): são paralelas e nunca se cruzam, então o sistema não tem solução (C). B usa só um ponto da reta r. A seria o caso de retas coincidentes. D é ponto só da reta s.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 340\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"340\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"320.0\" x2=\"20.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"320.0\" x2=\"60.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"320.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"320.0\" x2=\"140.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"320.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"320.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"260.0\" y1=\"320.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"320.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"320.0\" x2=\"300.0\" y2=\"320.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"280.0\" x2=\"300.0\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"240.0\" x2=\"300.0\" y2=\"240.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"300.0\" y2=\"160.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"120.0\" x2=\"300.0\" y2=\"120.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"300.0\" y2=\"80.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"280.0\" x2=\"312.0\" y2=\"280.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"320.0\" x2=\"60.0\" y2=\"28.0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"100.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"140.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"180.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"220.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><text x=\"260.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><text x=\"300.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><text x=\"50.0\" y=\"244.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"50.0\" y=\"204.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"50.0\" y=\"164.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"50.0\" y=\"124.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">4</text><text x=\"50.0\" y=\"84.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">5</text><text x=\"50.0\" y=\"44.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">6</text><text x=\"48.0\" y=\"296.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"20.0\" y1=\"280.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#1a5fb4\" stroke-width=\"2.5\"/><line x1=\"100.0\" y1=\"320.0\" x2=\"312.0\" y2=\"108.0\" stroke=\"#c01c28\" stroke-width=\"2.5\"/><text x=\"220.0\" y=\"56.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">r</text><text x=\"292.0\" y=\"160.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">s</text></svg>",
+    "figura_descricao": "Plano cartesiano quadriculado. A reta r passa por (0, 1) e (4, 5). A reta s passa por (2, 0) e (5, 3). As duas retas são paralelas."
+  }
+]

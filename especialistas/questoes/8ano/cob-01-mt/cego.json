@@ -1,0 +1,299 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "Uma colônia de bactérias dobra a cada hora. Começou com 1 bactéria.",
+  "enunciado": "Quantas bactérias haverá depois de 6 horas, ou seja, 2⁶?",
+  "alternativas": [
+   "64",
+   "12",
+   "36",
+   "32"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "Um vírus mede cerca de 1 × 10⁻⁷ m.",
+  "enunciado": "Qual é essa medida escrita como número decimal?",
+  "alternativas": [
+   "−10 000 000 m",
+   "0,000001 m",
+   "10 000 000 m",
+   "0,0000001 m"
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Um HD guarda 2 × 10¹² bytes. Uma foto ocupa 4 × 10⁶ bytes.",
+  "enunciado": "Quantas fotos cabem no HD?",
+  "alternativas": [
+   "5 × 10⁶",
+   "8 × 10¹⁸",
+   "2 × 10⁶",
+   "5 × 10⁵"
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "Um tabuleiro quadrado de xadrez tem 64 casas iguais.",
+  "enunciado": "Quantas casas há em cada lado do tabuleiro?",
+  "alternativas": [
+   "32",
+   "8",
+   "16",
+   "6"
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "A potência 5² = 25 e a raiz √25 = 5 são operações relacionadas.",
+  "enunciado": "Que relação existe entre elas?",
+  "alternativas": [
+   "A raiz quadrada é a metade do número: √25 = 12,5.",
+   "A raiz quadrada desfaz o quadrado: √(5²) = 5.",
+   "As duas dão sempre o mesmo resultado.",
+   "O quadrado de um número é o dobro dele."
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Uma praça quadrada tem 200 m² de área. A prefeitura quer cercá-la e precisa estimar o lado, que é √200.",
+  "enunciado": "Qual é a melhor estimativa para o lado da praça?",
+  "alternativas": [
+   "100 m",
+   "Pouco mais de 14 m",
+   "Pouco menos de 14 m",
+   "50 m"
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "Uma sorveteria oferece 5 sabores de sorvete e 2 tipos de casquinha. Cada sorvete tem um sabor e uma casquinha.",
+  "enunciado": "Quantas combinações diferentes são possíveis?",
+  "alternativas": [
+   "10",
+   "7",
+   "25",
+   "3"
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "Na eleição do grêmio, 6 alunos se candidataram. Serão escolhidos um presidente e um vice, que devem ser pessoas diferentes.",
+  "enunciado": "De quantas maneiras a dupla presidente e vice pode ser formada?",
+  "alternativas": [
+   "36",
+   "30",
+   "12",
+   "11"
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Para ir de casa à escola, Lia passa pela praça. De casa à praça há 3 caminhos; da praça à escola há 4. Ela quer ir e voltar sem repetir na volta nenhum dos caminhos usados na ida.",
+  "enunciado": "Quantos trajetos de ida e volta são possíveis?",
+  "alternativas": [
+   "72",
+   "144",
+   "24",
+   "12"
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "O preço da passagem de ônibus era R$ 5,00 e subiu 20%.",
+  "enunciado": "Qual é o novo preço da passagem?",
+  "alternativas": [
+   "R$ 5,20",
+   "R$ 6,00",
+   "R$ 25,00",
+   "R$ 7,00"
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "Uma loja vende uma geladeira por R$ 2 000,00 à vista ou em 10 parcelas de R$ 230,00.",
+  "enunciado": "Quantos por cento a mais se paga comprando parcelado?",
+  "alternativas": [
+   "30%",
+   "15%",
+   "10%",
+   "23%"
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Uma loja deu dois descontos seguidos num tênis: primeiro 20% e, sobre o novo preço, mais 10%.",
+  "enunciado": "Qual foi o desconto total sobre o preço original?",
+  "alternativas": [
+   "28%",
+   "30%",
+   "20%",
+   "2%"
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "Números: 0,5; 0,121212…; 0,75; 0,2.",
+  "enunciado": "Qual deles é uma dízima periódica?",
+  "alternativas": [
+   "0,2",
+   "0,5",
+   "0,75",
+   "0,121212…"
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "A fração geratriz de uma dízima como 0,ab ab ab… é ab/99.",
+  "enunciado": "Qual fração gera a dízima 0,454545…?",
+  "alternativas": [
+   "45/100",
+   "45/99",
+   "4/9",
+   "45/90"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Bruno dividiu 2 por 3 na calculadora e o visor mostrou 0,6666667.",
+  "enunciado": "Por que o último algarismo aparece como 7?",
+  "alternativas": [
+   "Porque 2 ÷ 3 termina mesmo em 7.",
+   "Porque o visor arredonda 0,666…",
+   "Porque a calculadora errou a conta.",
+   "Porque o período de 2/3 é 67."
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "A área de um quadrado de lado ℓ é ℓ².",
+  "enunciado": "Qual é a área de um quadrado de lado 1,5 m?",
+  "alternativas": [
+   "6 m²",
+   "3 m²",
+   "1,25 m²",
+   "2,25 m²"
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Numa planilha, a coluna do total usa a fórmula T = 3a − 2b.",
+  "enunciado": "Qual é o valor de T para a = 4 e b = −5?",
+  "alternativas": [
+   "2",
+   "22",
+   "−22",
+   "−2"
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Lia e Rui calcularam 4(x + 3) para x = 5. Lia fez 4 × 8 = 32. Rui fez 4 × 5 + 3 = 23.",
+  "enunciado": "Quem acertou, e por quê?",
+  "alternativas": [
+   "Rui, porque fez a multiplicação primeiro.",
+   "Lia, porque o 4 multiplica todo o parêntese.",
+   "Os dois, porque são jeitos diferentes da mesma conta.",
+   "Nenhum; o certo é 4 + 5 + 3 = 12."
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Lia comprou canetas de R$ 2,00 e borrachas de R$ 1,00 e gastou R$ 7,00. Com x canetas e y borrachas, vale 2x + y = 7.",
+  "enunciado": "Qual compra é possível?",
+  "alternativas": [
+   "4 canetas e 1 borracha",
+   "3 canetas e 2 borrachas",
+   "1 caneta e 6 borrachas",
+   "2 canetas e 3 borrachas"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Os pares (0, 4), (1, 3), (2, 2) e (3, 1) foram marcados no plano cartesiano.",
+  "enunciado": "O que se pode afirmar sobre esses pontos?",
+  "alternativas": [
+   "Formam um quadrado.",
+   "Estão na reta de equação y = x + 4.",
+   "Estão alinhados na reta x + y = 4.",
+   "Não seguem nenhuma regra."
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Num jogo, cada acerto vale 2 pontos e cada erro tira 1 ponto. Gil fez 10 pontos. Chamando de a os acertos e de e os erros, vale 2a − e = 10.",
+  "enunciado": "Qual afirmação é correta?",
+  "alternativas": [
+   "Gil fez 5 acertos e 5 erros.",
+   "Só existe uma: 5 acertos e nenhum erro.",
+   "Não existe combinação que dê 10 pontos.",
+   "Há várias combinações, como 5 acertos e 0 erro."
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Na feira, 2 abacaxis e 1 melão custam R$ 14,00; 1 abacaxi e 1 melão custam R$ 10,00. Use a para abacaxi e m para melão.",
+  "enunciado": "Qual sistema representa a situação?",
+  "alternativas": [
+   "2a + m = 10 e a + m = 14",
+   "a + 2m = 14 e a + m = 10",
+   "2a + m = 14 e a + m = 10",
+   "2am = 14 e am = 10"
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Na cantina, 3 pastéis e 2 sucos custam R$ 19,00; 1 pastel e 2 sucos custam R$ 11,00.",
+  "enunciado": "Quanto custa um pastel?",
+  "alternativas": [
+   "R$ 2,00",
+   "R$ 8,00",
+   "R$ 3,50",
+   "R$ 4,00"
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Uma prova tem 20 questões. Cada acerto vale 5 pontos e cada erro tira 2. Toda questão foi respondida, e Rita fez 58 pontos.",
+  "enunciado": "Quantas questões Rita acertou?",
+  "alternativas": [
+   "16",
+   "12",
+   "14",
+   "10"
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "Para achar o lado de um azulejo quadrado de 400 cm² de área, resolve-se x² = 400.",
+  "enunciado": "Quanto mede o lado do azulejo?",
+  "alternativas": [
+   "100 cm",
+   "200 cm",
+   "40 cm",
+   "20 cm"
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Três canteiros quadrados iguais somam 75 m² de área. Chamando de x o lado de cada canteiro, temos 3x² = 75.",
+  "enunciado": "Quanto mede o lado de cada canteiro?",
+  "alternativas": [
+   "5 m",
+   "25 m",
+   "15 m",
+   "8 m"
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Um quadrado tem área de 50 cm². Outro quadrado tem o dobro dessa área.",
+  "enunciado": "Quanto mede o lado do quadrado maior?",
+  "alternativas": [
+   "50 cm",
+   "100 cm",
+   "10 cm",
+   "25 cm"
+  ]
+ }
+]

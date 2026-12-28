@@ -1,0 +1,519 @@
+[
+ {
+  "chave": "q364",
+  "texto_base": "Um ponteiro de relógio aponta para o 12. Depois de 15 minutos, ele aponta para o 3.",
+  "enunciado": "Que transformação o ponteiro sofreu?",
+  "alternativas": [
+   "Uma rotação de 90° em torno do centro do relógio",
+   "Uma translação para a direita",
+   "Uma reflexão em relação ao eixo do 12",
+   "Uma ampliação"
+  ]
+ },
+ {
+  "chave": "q365",
+  "texto_base": "No plano cartesiano, o ponto (2, 1) foi girado 180° em torno da origem.",
+  "enunciado": "Em que ponto ele ficou?",
+  "alternativas": [
+   "(2, −1)",
+   "(−2, −1)",
+   "(−2, 1)",
+   "(1, 2)"
+  ]
+ },
+ {
+  "chave": "q366",
+  "texto_base": "Um logotipo foi transladado 3 unidades para a direita e, depois, 3 unidades para baixo.",
+  "enunciado": "Qual transformação única leva o logotipo da posição inicial à final?",
+  "alternativas": [
+   "Uma reflexão em relação ao eixo x",
+   "Uma rotação de 90°",
+   "Uma translação na diagonal, para a direita e para baixo",
+   "Duas translações não podem ser trocadas por uma só"
+  ]
+ },
+ {
+  "chave": "q367",
+  "texto_base": "Um tapete retangular mede 3 m por 2,5 m.",
+  "enunciado": "Qual é a área do tapete?",
+  "alternativas": [
+   "6 m²",
+   "11 m²",
+   "5,5 m²",
+   "7,5 m²"
+  ]
+ },
+ {
+  "chave": "q368",
+  "texto_base": "Um relógio de parede redondo tem 10 cm de raio. Use π ≈ 3,14.",
+  "enunciado": "Qual é a área do mostrador?",
+  "alternativas": [
+   "31,4 cm²",
+   "62,8 cm²",
+   "314 cm²",
+   "628 cm²"
+  ]
+ },
+ {
+  "chave": "q369",
+  "texto_base": "Um quadrado de 20 cm de lado tem, no centro, um furo circular de 5 cm de raio. Use π ≈ 3,14.",
+  "enunciado": "Qual é a área que sobra do quadrado?",
+  "alternativas": [
+   "78,5 cm²",
+   "384,3 cm²",
+   "321,5 cm²",
+   "400 cm²"
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "Uma garrafa de água tem 1,5 litro.",
+  "enunciado": "Quantos decímetros cúbicos de água cabem na garrafa?",
+  "alternativas": [
+   "1,5 dm³",
+   "15 dm³",
+   "150 dm³",
+   "1 500 dm³"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "Uma embalagem de suco tem 1 000 cm³. Um litro tem 1 000 cm³.",
+  "enunciado": "Quanto suco cabe na embalagem?",
+  "alternativas": [
+   "10 litros",
+   "1 litro",
+   "100 mL",
+   "1 000 litros"
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "Uma jarra tem 2 litros de capacidade. Cada copo tem 250 cm³.",
+  "enunciado": "Quantos copos cheios a jarra enche?",
+  "alternativas": [
+   "8",
+   "4",
+   "80",
+   "2"
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "Um tanque com 1 m³ de capacidade está cheio de água. Uma família usa 125 litros por dia.",
+  "enunciado": "Quantos dias a água do tanque dura?",
+  "alternativas": [
+   "8",
+   "80",
+   "125",
+   "1"
+  ]
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Rafa disse: \"Uma caixa de 10 cm por 10 cm por 10 cm e uma garrafa de 1 litro têm a mesma capacidade.\"",
+  "enunciado": "Rafa está certo?",
+  "alternativas": [
+   "Não; não se pode comparar caixa e garrafa.",
+   "Não; a caixa tem 30 cm³.",
+   "Não; a caixa tem 100 litros.",
+   "Sim; a caixa tem 1 000 cm³, que é 1 litro."
+  ]
+ },
+ {
+  "chave": "q375",
+  "texto_base": "Um tijolo maciço tem a forma de bloco retangular de 20 cm por 10 cm por 5 cm.",
+  "enunciado": "Qual é o volume do tijolo?",
+  "alternativas": [
+   "35 cm³",
+   "1 000 cm³",
+   "200 cm³",
+   "700 cm³"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "Um baú tem a forma de bloco retangular de 1 m por 0,5 m por 0,4 m.",
+  "enunciado": "Qual é o volume do baú?",
+  "alternativas": [
+   "1,9 m³",
+   "0,2 m³",
+   "2 m³",
+   "0,02 m³"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "A piscina infantil da escola tem 4 m de comprimento, 3 m de largura e 0,5 m de profundidade. Cada metro cúbico tem 1 000 litros.",
+  "enunciado": "Quantos litros cabem na piscina?",
+  "alternativas": [
+   "12 000",
+   "6 000",
+   "600",
+   "60 000"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "Uma caixa de 30 cm por 20 cm por 10 cm vai ser enchida com cubinhos de 1 cm de aresta.",
+  "enunciado": "Quantos cubinhos cabem na caixa?",
+  "alternativas": [
+   "610",
+   "60",
+   "600",
+   "6 000"
+  ]
+ },
+ {
+  "chave": "q379",
+  "texto_base": "Um reservatório em forma de bloco tem base de 2 m por 3 m e está com 4 200 litros de água. Cada metro cúbico tem 1 000 litros.",
+  "enunciado": "Qual é a altura da água no reservatório?",
+  "alternativas": [
+   "1,4 m",
+   "7 m",
+   "0,7 m",
+   "0,07 m"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "Duas caixas d'água: a 1ª tem 2 m por 2 m por 1 m; a 2ª tem 1 m por 1 m por 3 m. Lia disse que a 2ª é maior porque é mais alta.",
+  "enunciado": "Lia está certa?",
+  "alternativas": [
+   "Sim; a 2ª tem 5 m³.",
+   "Sim; a mais alta sempre tem maior volume.",
+   "Não; a 1ª tem 4 m³ e a 2ª, 3 m³.",
+   "Não; as duas têm o mesmo volume."
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "Numa roleta dividida em 8 partes iguais, 3 são vermelhas.",
+  "enunciado": "Qual é a probabilidade de a roleta parar no vermelho?",
+  "alternativas": [
+   "3/8",
+   "5/8",
+   "1/3",
+   "3/5"
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Num sorteio entre os 30 alunos da turma, a probabilidade de sair uma menina é 0,6.",
+  "enunciado": "Quantos meninos há na turma?",
+  "alternativas": [
+   "24",
+   "18",
+   "6",
+   "12"
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Uma moeda e um dado comum são lançados juntos.",
+  "enunciado": "Qual é a probabilidade de sair cara e um número par?",
+  "alternativas": [
+   "1/3",
+   "1/2",
+   "1/4",
+   "2/3"
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "Um aluno anotou a temperatura do pátio a cada hora, das 7h às 17h.",
+  "enunciado": "Qual gráfico mostra melhor como a temperatura variou ao longo do dia?",
+  "alternativas": [
+   "Gráfico de barras com uma barra só",
+   "Gráfico de setores",
+   "Pictograma",
+   "Gráfico de linhas"
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "A turma quer comparar o número de livros lidos por aluno em cada uma das 5 turmas do 8º ano.",
+  "enunciado": "Qual gráfico é mais adequado para essa comparação?",
+  "alternativas": [
+   "Gráfico de setores",
+   "Gráfico de linhas",
+   "Gráfico de colunas",
+   "Nenhum gráfico serve"
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "Uma pesquisa perguntou a 200 pessoas o meio de transporte que usam para trabalhar. Cada pessoa marcou só um.",
+  "enunciado": "Por que o gráfico de setores é adequado aqui?",
+  "alternativas": [
+   "Porque as respostas formam partes de um mesmo total.",
+   "Porque os dados mudam ao longo do tempo.",
+   "Porque há muitas pessoas na pesquisa.",
+   "Porque os setores comparam valores de anos diferentes."
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Uma pesquisa perguntou aos alunos quais esportes praticam. Cada aluno podia marcar mais de um esporte.",
+  "enunciado": "Por que o gráfico de setores NÃO é o mais adequado?",
+  "alternativas": [
+   "Porque as porcentagens podem somar mais de 100%.",
+   "Porque há poucos esportes.",
+   "Porque o gráfico de setores só serve para temperaturas.",
+   "Porque esporte não é um dado que se possa contar."
+  ]
+ },
+ {
+  "chave": "q388",
+  "texto_base": "Um jornal mostrou a evolução do preço do feijão de janeiro a junho com um gráfico de setores, um setor por mês.",
+  "enunciado": "Qual crítica ao gráfico é mais adequada?",
+  "alternativas": [
+   "Para preços, só tabelas servem.",
+   "O gráfico deveria ter mais cores.",
+   "O gráfico está certo, porque mostra os seis meses.",
+   "Setores não mostram evolução; o de linhas serve melhor."
+  ]
+ },
+ {
+  "chave": "q389",
+  "texto_base": "Massa, em kg, dos alunos do 8º ano: de 40 a menos de 50, 9 alunos; de 50 a menos de 60, 15 alunos; de 60 a menos de 70, 6 alunos.",
+  "enunciado": "Quantos alunos há ao todo?",
+  "alternativas": [
+   "30",
+   "15",
+   "3",
+   "21"
+  ]
+ },
+ {
+  "chave": "q390",
+  "texto_base": "Numa tabela, as idades foram agrupadas nas classes \"de 10 a menos de 15 anos\" e \"de 15 a menos de 20 anos\".",
+  "enunciado": "Em qual classe entra uma pessoa de exatamente 15 anos?",
+  "alternativas": [
+   "Em nenhuma das classes",
+   "De 10 a menos de 15 anos",
+   "Nas duas classes",
+   "De 15 a menos de 20 anos"
+  ]
+ },
+ {
+  "chave": "q391",
+  "texto_base": "Tempos de uma corrida, em minutos: 12, 15, 18, 21, 14, 19, 22, 16, 13, 20. Serão agrupados em classes de 10 a menos de 15, de 15 a menos de 20 e de 20 a menos de 25.",
+  "enunciado": "Quantos tempos ficam na classe de 15 a menos de 20?",
+  "alternativas": [
+   "10",
+   "3",
+   "5",
+   "4"
+  ]
+ },
+ {
+  "chave": "q392",
+  "texto_base": "Num histograma de alturas, as colunas são: de 140 a menos de 150 cm, 4 alunos; de 150 a menos de 160 cm, 10 alunos; de 160 a menos de 170 cm, 6 alunos.",
+  "enunciado": "Que porcentagem dos alunos tem 150 cm ou mais?",
+  "alternativas": [
+   "30%",
+   "50%",
+   "80%",
+   "16%"
+  ]
+ },
+ {
+  "chave": "q393",
+  "texto_base": "Uma tabela agrupa as notas de 40 alunos em classes de amplitude 2: de 0 a menos de 2, de 2 a menos de 4, de 4 a menos de 6, de 6 a menos de 8 e de 8 a 10.",
+  "enunciado": "O que se perde ao agrupar as notas assim?",
+  "alternativas": [
+   "A possibilidade de fazer um histograma.",
+   "O número total de alunos.",
+   "A nota mais alta possível.",
+   "As notas exatas de cada aluno."
+  ]
+ },
+ {
+  "chave": "q394",
+  "texto_base": "Para agrupar as idades de 50 moradores, entre 0 e 90 anos, Paulo propôs as classes \"0 a 30\", \"30 a 60\" e \"60 a 90\", sem dizer onde fica quem tem 30 ou 60 anos.",
+  "enunciado": "Qual é o problema da proposta?",
+  "alternativas": [
+   "Idades não podem ser agrupadas em classes.",
+   "Há classes demais para 50 moradores.",
+   "As classes deveriam ter amplitudes diferentes.",
+   "Os limites se repetem; 30 e 60 ficam sem classe clara."
+  ]
+ },
+ {
+  "chave": "q395",
+  "texto_base": "Num campeonato de tiro ao alvo, Duda fez 7, 9, 4, 9 e 6 pontos.",
+  "enunciado": "Qual é a amplitude dos pontos?",
+  "alternativas": [
+   "9",
+   "5",
+   "7",
+   "35"
+  ]
+ },
+ {
+  "chave": "q396",
+  "texto_base": "Os preços de um caderno em cinco papelarias são: R$ 12,00; R$ 8,00; R$ 15,00; R$ 10,00 e R$ 9,00.",
+  "enunciado": "Qual é a mediana dos preços?",
+  "alternativas": [
+   "R$ 10,00",
+   "R$ 15,00",
+   "R$ 10,80",
+   "R$ 12,00"
+  ]
+ },
+ {
+  "chave": "q397",
+  "texto_base": "As notas de duas turmas numa prova:\nTurma 1: 6, 6, 7, 7, 7, 8, 8.\nTurma 2: 2, 3, 10, 10, 10, 7, 7.\nAs duas têm média 7.",
+  "enunciado": "O que se pode concluir?",
+  "alternativas": [
+   "As turmas tiveram exatamente o mesmo desempenho.",
+   "A média é igual, mas a turma 1 é mais regular: suas notas variam menos.",
+   "A turma 2 foi melhor, porque tem mais notas 10.",
+   "A turma 1 foi pior, porque não tem nenhum 10."
+  ]
+ },
+ {
+  "chave": "q398",
+  "texto_base": "A cada dez anos, o IBGE faz o Censo, visitando todos os domicílios do país.",
+  "enunciado": "Que tipo de pesquisa é o Censo?",
+  "alternativas": [
+   "De opinião, porque pergunta o que as pessoas acham",
+   "Amostral, porque consulta só uma parte",
+   "Censitária, porque consulta toda a população",
+   "Experimental, porque faz testes"
+  ]
+ },
+ {
+  "chave": "q399",
+  "texto_base": "Para saber se um lote de 10 000 lâmpadas funciona bem, a fábrica testa 100 delas até queimarem.",
+  "enunciado": "Por que a fábrica faz uma pesquisa amostral, e não censitária?",
+  "alternativas": [
+   "Porque 100 é mais que 10 000.",
+   "Porque testar todas destruiria todo o lote.",
+   "Porque as lâmpadas são todas diferentes.",
+   "Porque pesquisa amostral é sempre mais exata."
+  ]
+ },
+ {
+  "chave": "q400",
+  "texto_base": "A professora quer saber a idade de cada um dos 32 alunos da turma para fazer a lista da excursão.",
+  "enunciado": "Que tipo de pesquisa ela deve fazer?",
+  "alternativas": [
+   "Amostral, perguntando a 5 alunos",
+   "Censitária, perguntando a todos os alunos",
+   "Amostral, perguntando só às meninas",
+   "Nenhuma, porque idade não se pesquisa"
+  ]
+ },
+ {
+  "chave": "q401",
+  "texto_base": "Uma cidade tem 50 000 eleitores. Um instituto entrevistou 1 000 deles para estimar o resultado da eleição.",
+  "enunciado": "Nessa pesquisa, qual é a amostra?",
+  "alternativas": [
+   "Os 1 000 eleitores entrevistados",
+   "Os 50 000 eleitores da cidade",
+   "Os candidatos à eleição",
+   "O resultado da eleição"
+  ]
+ },
+ {
+  "chave": "q402",
+  "texto_base": "Para saber a opinião dos alunos sobre a merenda, a direção vai sortear 10 alunos de cada uma das 12 turmas da escola.",
+  "enunciado": "Que tipo de amostra é essa?",
+  "alternativas": [
+   "Sistemática, porque escolhe de 10 em 10 na lista",
+   "Casual simples, porque sorteia da escola toda de uma vez",
+   "Estratificada, porque sorteia alunos de cada turma",
+   "Censitária, porque inclui todas as turmas"
+  ]
+ },
+ {
+  "chave": "q403",
+  "texto_base": "Numa lista com os 600 alunos da escola em ordem alfabética, a coordenação vai escolher 1 aluno a cada 20 para uma pesquisa.",
+  "enunciado": "Quantos alunos vão compor a amostra?",
+  "alternativas": [
+   "12",
+   "20",
+   "600",
+   "30"
+  ]
+ },
+ {
+  "chave": "q404",
+  "texto_base": "Para saber se os moradores do bairro querem uma ciclovia, um aluno entrevistou 50 pessoas que passavam de bicicleta na praça.",
+  "enunciado": "Qual é o principal problema dessa amostra?",
+  "alternativas": [
+   "Não há problema, porque a amostra foi sorteada.",
+   "50 pessoas são sempre poucas para qualquer pesquisa.",
+   "Ele deveria ter entrevistado todos os ciclistas do país.",
+   "Ela não representa o bairro, porque só ouviu ciclistas."
+  ]
+ },
+ {
+  "chave": "q405",
+  "texto_base": "Uma escola tem 400 alunos no fundamental e 100 no médio. Para uma pesquisa com 50 alunos, a direção quer uma amostra proporcional a cada nível.",
+  "enunciado": "Quantos alunos de cada nível devem ser sorteados?",
+  "alternativas": [
+   "45 do fundamental e 5 do médio",
+   "25 do fundamental e 25 do médio",
+   "50 do fundamental e nenhum do médio",
+   "40 do fundamental e 10 do médio"
+  ]
+ },
+ {
+  "chave": "q406",
+  "texto_base": "A turma vai fazer uma pesquisa amostral sobre o tempo que os alunos da escola gastam no caminho de casa até a escola.",
+  "enunciado": "Qual deve ser a primeira etapa?",
+  "alternativas": [
+   "Calcular a média dos tempos",
+   "Fazer o gráfico dos resultados",
+   "Escrever o relatório final",
+   "Definir a pergunta e a população da pesquisa"
+  ]
+ },
+ {
+  "chave": "q407",
+  "texto_base": "Na pesquisa sobre o caminho até a escola, a turma vai perguntar: \"Quantos minutos você leva de casa até a escola?\"",
+  "enunciado": "Que tipo de variável a pesquisa vai coletar?",
+  "alternativas": [
+   "Qualitativa, porque a resposta é uma opinião",
+   "Quantitativa, porque a resposta é um número de minutos",
+   "Qualitativa, porque fala de lugares",
+   "Não é uma variável"
+  ]
+ },
+ {
+  "chave": "q408",
+  "texto_base": "Na pesquisa, 60 alunos responderam. 24 levam até 15 minutos, 27 levam de 15 a 30 minutos e 9 levam mais de 30 minutos.",
+  "enunciado": "No relatório, que porcentagem deve aparecer para \"mais de 30 minutos\"?",
+  "alternativas": [
+   "30%",
+   "9%",
+   "15%",
+   "45%"
+  ]
+ },
+ {
+  "chave": "q409",
+  "texto_base": "Para a mesma pesquisa, a turma propôs dois jeitos de escolher a amostra:\nI. Entrevistar os alunos que chegam primeiro ao portão.\nII. Sortear alunos da lista de todas as turmas.",
+  "enunciado": "Qual jeito é mais adequado, e por quê?",
+  "alternativas": [
+   "O II, porque todos os alunos têm a mesma chance de ser escolhidos.",
+   "O I, porque é mais rápido.",
+   "O I, porque os que chegam cedo moram mais perto.",
+   "Os dois são iguais, porque entrevistam alunos da escola."
+  ]
+ },
+ {
+  "chave": "q410",
+  "texto_base": "No relatório da pesquisa, um grupo escreveu: \"Entrevistamos 20 alunos do 8º ano e concluímos que todos os alunos do Brasil levam 20 minutos até a escola.\"",
+  "enunciado": "Qual crítica ao relatório é mais adequada?",
+  "alternativas": [
+   "Ela generaliza demais: vale, no máximo, para o 8º ano.",
+   "O relatório deveria ter mais gráficos.",
+   "A conclusão está certa, porque 20 é um bom número.",
+   "O grupo deveria ter entrevistado só uma turma."
+  ]
+ }
+]

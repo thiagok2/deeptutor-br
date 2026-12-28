@@ -1,0 +1,534 @@
+[
+  {
+    "chave": "q033",
+    "id": "N5-MT-033",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D13",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Lia tem três fichas com os algarismos 3, 7 e 1. Ela quer formar um número de três algarismos usando cada ficha uma vez.",
+    "enunciado": "Qual é o maior número que Lia pode formar?",
+    "alternativas": [
+      "731",
+      "137",
+      "713",
+      "317"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D13 (nível 4). Para o maior número, o maior algarismo vai na ordem de maior valor: 7 nas centenas, 3 nas dezenas, 1 nas unidades (A). B é o menor número. C troca as dezenas com as unidades. D começa pelo 3."
+  },
+  {
+    "chave": "q034",
+    "id": "N5-MT-034",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D13",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Num jogo de trocas, 10 dezenas valem 1 centena. Caio tem 2 fichas de centena e 15 fichas de dezena.",
+    "enunciado": "Que número Caio tem ao todo?",
+    "alternativas": [
+      "215",
+      "350",
+      "2 150",
+      "17"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D13 (nível 5). 2 centenas = 200; 15 dezenas = 150; 200 + 150 = 350 (B). A junta os algarismos 2 e 15. C acrescenta um zero a mais. D soma as quantidades de fichas (2 + 15)."
+  },
+  {
+    "chave": "q035",
+    "id": "N5-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D13",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Uma gráfica imprime folhetos em pacotes de 1 000. Ela imprimiu 25 000 folhetos.",
+    "enunciado": "Quantos pacotes de 1 000 folhetos foram formados?",
+    "alternativas": [
+      "250",
+      "25",
+      "2 500",
+      "5"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D13 (nível 6). 25 000 = 25 grupos de 1 000 (B). A conta grupos de 100. C conta grupos de 10. D usa só o algarismo das unidades de milhar."
+  },
+  {
+    "chave": "q036",
+    "id": "N5-MT-036",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D13",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "No número 6 427, Ana trocou o algarismo 4 por 9 e obteve 6 927.",
+    "enunciado": "Quanto o número aumentou?",
+    "alternativas": [
+      "5 000",
+      "5",
+      "50",
+      "500"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D13 (nível 6). O 4 está nas centenas: de 4 centenas para 9 centenas, aumentou 5 centenas, ou 500 (D). B usa só a diferença dos algarismos. C põe a diferença nas dezenas. A põe nos milhares."
+  },
+  {
+    "chave": "q037",
+    "id": "N5-MT-037",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D13",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Um número tem 3 milhares, 12 centenas e 5 unidades.",
+    "enunciado": "Que número é esse?",
+    "alternativas": [
+      "4 025",
+      "3 125",
+      "31 205",
+      "4 205"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D13 (nível 6). 12 centenas = 1 milhar e 2 centenas; então 3 milhares + 1 milhar + 2 centenas + 5 unidades = 4 205 (D). B escreve os números lado a lado sem trocar. C também escreve lado a lado. A faz a troca, mas põe o 2 nas dezenas."
+  },
+  {
+    "chave": "q038",
+    "id": "N5-MT-038",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 5 003 − 1 278?",
+    "alternativas": [
+      "6 281",
+      "4 275",
+      "3 725",
+      "3 835"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D17 (nível 5). Com empréstimos sucessivos (5 003 = 4 milhares, 9 centenas, 9 dezenas e 13 unidades): 3 725 (C). B subtrai sempre o menor algarismo do maior, sem empréstimo. A soma. D erra os empréstimos nas dezenas e centenas."
+  },
+  {
+    "chave": "q039",
+    "id": "N5-MT-039",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Na conta armada 2 ? 6 + 148 = 404, um algarismo do primeiro número foi apagado.",
+    "enunciado": "Qual é o algarismo apagado?",
+    "alternativas": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D17 (nível 5). 404 − 148 = 256, então o algarismo apagado é 5 (B). A esquece a reserva que vem das unidades (6 + 8 = 14). C copia o algarismo do resultado. D erra a subtração."
+  },
+  {
+    "chave": "q040",
+    "id": "N5-MT-040",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 12 485 + 7 936?",
+    "alternativas": [
+      "19 321",
+      "20 421",
+      "19 421",
+      "20 411"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D17 (nível 6). 12 485 + 7 936 = 20 421, com reservas nas unidades, dezenas, centenas e milhares (B). A esquece duas reservas. C esquece a reserva dos milhares. D esquece a reserva das unidades."
+  },
+  {
+    "chave": "q041",
+    "id": "N5-MT-041",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 30 000 − 8 457?",
+    "alternativas": [
+      "21 543",
+      "22 457",
+      "38 457",
+      "22 543"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D17 (nível 7). Com empréstimos a partir das dezenas de milhar: 30 000 − 8 457 = 21 543 (A). B subtrai só os milhares e copia o resto. C soma. D esquece o empréstimo nos milhares."
+  },
+  {
+    "chave": "q042",
+    "id": "N5-MT-042",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Faltam alguns reais para Rui completar R$ 10 000,00 no caixa da associação. Ele já tem R$ 4 789,00.",
+    "enunciado": "Quantos reais faltam?",
+    "alternativas": [
+      "R$ 14 789,00",
+      "R$ 5 211,00",
+      "R$ 6 211,00",
+      "R$ 5 221,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D17 (nível 6). Completar de 4 789 até 10 000: 10 000 − 4 789 = 5 211 (B). A soma. C erra o empréstimo dos milhares. D erra o empréstimo das dezenas."
+  },
+  {
+    "chave": "q043",
+    "id": "N5-MT-043",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 9,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa subtração, o número que se tira (subtraendo) é 368 e o resultado (diferença) é 475.",
+    "enunciado": "Qual é o número do qual se tirou 368 (minuendo)?",
+    "alternativas": [
+      "107",
+      "843",
+      "733",
+      "833"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D17 (nível 9). O minuendo é a soma do subtraendo com a diferença: 368 + 475 = 843 (B). A subtrai 475 − 368. C erra as reservas. D esquece a reserva das unidades."
+  },
+  {
+    "chave": "q044",
+    "id": "N5-MT-044",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D18",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 236 × 5?",
+    "alternativas": [
+      "241",
+      "1 050",
+      "1 180",
+      "1 150"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D18 (nível 4). 236 × 5 = 1 180, com reservas (6 × 5 = 30, vai 3) (C). B esquece todas as reservas. A soma 236 + 5. D esquece a reserva das unidades."
+  },
+  {
+    "chave": "q045",
+    "id": "N5-MT-045",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D18",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Ao dividir 47 por 6, quais são o quociente e o resto?",
+    "alternativas": [
+      "Quociente 6 e resto 11",
+      "Quociente 8 e resto 1",
+      "Quociente 7 e resto 6",
+      "Quociente 7 e resto 5"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D18 (nível 5). 6 × 7 = 42 e 47 − 42 = 5 (D). B passa do dividendo (6 × 8 = 48). C erra o resto. A para cedo demais e deixa um resto maior que o divisor."
+  },
+  {
+    "chave": "q046",
+    "id": "N5-MT-046",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D18",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 2 856 ÷ 4?",
+    "alternativas": [
+      "714",
+      "704",
+      "7 014",
+      "741"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D18 (nível 6). 28 ÷ 4 = 7; 5 ÷ 4 = 1, resto 1; 16 ÷ 4 = 4: 714 (A). B esquece o resto 1 e põe 0 nas dezenas. C acrescenta um zero. D troca os dois últimos algarismos."
+  },
+  {
+    "chave": "q047",
+    "id": "N5-MT-047",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D18",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 125 × 24?",
+    "alternativas": [
+      "2 500",
+      "750",
+      "3 000",
+      "300"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D18 (nível 7). 125 × 24 = 125 × 20 + 125 × 4 = 2 500 + 500 = 3 000 (C). B multiplica por 6 (2 + 4). A multiplica só por 20. D esquece um zero."
+  },
+  {
+    "chave": "q048",
+    "id": "N5-MT-048",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D18",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 1 728 ÷ 12?",
+    "alternativas": [
+      "1 440",
+      "124",
+      "144",
+      "14"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D18 (nível 7). 12 × 144 = 1 728 (C). B erra a divisão das dezenas. A acrescenta um zero. D para antes do último algarismo."
+  },
+  {
+    "chave": "q049",
+    "id": "N5-MT-049",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D18",
+    "nivel": 9,
+    "bloom": "APLICAR",
+    "texto_base": null,
+    "enunciado": "Qual é o resultado de 8 × 3 467?",
+    "alternativas": [
+      "27 736",
+      "24 736",
+      "27 236",
+      "3 475"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D18 (nível 9). 8 × 3 467 = 27 736, com reservas em todas as ordens (A). B esquece a reserva dos milhares. C esquece a reserva que vem das dezenas para as centenas. D soma 3 467 + 8."
+  },
+  {
+    "chave": "q050",
+    "id": "N5-MT-050",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D20",
+    "nivel": 5,
+    "bloom": "APLICAR",
+    "texto_base": "Rita tem 14 anos. O pai dela tem o triplo da idade de Rita.",
+    "enunciado": "Quantos anos tem o pai de Rita?",
+    "alternativas": [
+      "42",
+      "17",
+      "7",
+      "28"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D20 (nível 5). Triplo é 3 vezes: 3 × 14 = 42 (A). B soma 3. C calcula a metade. D calcula o dobro."
+  },
+  {
+    "chave": "q051",
+    "id": "N5-MT-051",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D20",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Cada pacote de biscoito tem 6 biscoitos. A professora comprou 8 pacotes para a turma.",
+    "enunciado": "Quantos biscoitos a professora comprou?",
+    "alternativas": [
+      "42",
+      "14",
+      "54",
+      "48"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D20 (nível 6). 8 pacotes de 6: 8 × 6 = 48 (D). B soma. C e A erram a tabuada por um pacote a mais ou a menos."
+  },
+  {
+    "chave": "q052",
+    "id": "N5-MT-052",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D20",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "O auditório da escola tem 18 fileiras, cada uma com 24 cadeiras.",
+    "enunciado": "Quantas cadeiras há no auditório?",
+    "alternativas": [
+      "42",
+      "432",
+      "422",
+      "342"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D20 (nível 7). Configuração retangular: 18 × 24 = 432 (B). A soma. C erra a reserva. D troca a ordem dos algarismos."
+  },
+  {
+    "chave": "q053",
+    "id": "N5-MT-053",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D20",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa loja, 3 camisetas iguais custam R$ 54,00.",
+    "enunciado": "Quanto custam 5 dessas camisetas?",
+    "alternativas": [
+      "R$ 270,00",
+      "R$ 56,00",
+      "R$ 90,00",
+      "R$ 18,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D20 (nível 8). Uma camiseta custa 54 ÷ 3 = 18; cinco custam 5 × 18 = 90 (C). B soma 2 ao preço. A multiplica 54 por 5. D é o preço de uma camiseta."
+  },
+  {
+    "chave": "q054",
+    "id": "N5-MT-054",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D20",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Os 100 estudantes do 5º ano vão ser organizados em grupos de 8 para uma gincana. Os que sobrarem vão ajudar a professora.",
+    "enunciado": "Quantos grupos completos serão formados e quantos estudantes vão ajudar a professora?",
+    "alternativas": [
+      "12 grupos; 4 ajudam a professora.",
+      "13 grupos; ninguém ajuda a professora.",
+      "12 grupos; 8 ajudam a professora.",
+      "11 grupos; 12 ajudam a professora."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D20 (nível 8). 100 ÷ 8 = 12, com resto 4 (8 × 12 = 96) (A). B arredonda para cima e esquece que o 13º grupo fica incompleto. C confunde o resto com o tamanho do grupo. D para cedo e deixa um resto maior que 8."
+  },
+  {
+    "chave": "q055",
+    "id": "N5-MT-055",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D21",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa turma de 30 estudantes, metade usa óculos.",
+    "enunciado": "Que porcentagem da turma usa óculos?",
+    "alternativas": [
+      "15%",
+      "30%",
+      "50%",
+      "2%"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D21 (nível 4). Metade é o mesmo que 50% (C). B usa o total de estudantes. A usa a quantidade (15), e não a porcentagem. D lê o 2 de \"dividir por 2\"."
+  },
+  {
+    "chave": "q056",
+    "id": "N5-MT-056",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D21",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma pizza foi cortada em 4 pedaços iguais, e Lucas comeu 2 pedaços.",
+    "enunciado": "Quanto da pizza Lucas comeu?",
+    "alternativas": [
+      "Duas pizzas.",
+      "Meia pizza.",
+      "Um quarto de pizza.",
+      "Quatro pizzas."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D21 (nível 5). 2 de 4 pedaços iguais, 2/4, é o mesmo que metade da pizza (B). A confunde pedaços com pizzas. C é um pedaço só. D confunde o número de pedaços com pizzas."
+  },
+  {
+    "chave": "q057",
+    "id": "N5-MT-057",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D21",
+    "nivel": 8,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia comeu 50% de um bolo.",
+    "enunciado": "Que fração do bolo Lia comeu?",
+    "alternativas": [
+      "50/10",
+      "1/50",
+      "1/5",
+      "1/2"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D21 (nível 8). 50% é a metade: 1/2 (D). B põe o 50 no denominador. C lê o 5 de 50 como denominador. A escreve 50 sobre 10."
+  },
+  {
+    "chave": "q058",
+    "id": "N5-MT-058",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D21",
+    "nivel": 7,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa receita, Ana usou 3/10 de um litro de leite.",
+    "enunciado": "Qual número decimal representa 3/10?",
+    "alternativas": [
+      "3,10",
+      "0,3",
+      "0,03",
+      "3,0"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D21 (nível 7). 3 décimos: 0,3 (B). A separa numerador e denominador com vírgula. C escreve 3 centésimos. D esquece o denominador."
+  },
+  {
+    "chave": "q059",
+    "id": "N5-MT-059",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D21",
+    "nivel": 8,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa pesquisa da escola, 25% dos estudantes escolheram o vôlei.",
+    "enunciado": "Que fração corresponde a 25%?",
+    "alternativas": [
+      "1/4",
+      "1/25",
+      "2/5",
+      "25/10"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D21 (nível 8). 25% é a quarta parte: 25/100 = 1/4 (A). B põe o 25 no denominador. C usa os algarismos de 25 como fração. D usa denominador 10."
+  },
+  {
+    "chave": "q060",
+    "id": "N5-MT-060",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D21",
+    "nivel": 9,
+    "bloom": "ENTENDER",
+    "texto_base": null,
+    "enunciado": "Qual fração representa a mesma quantidade que 1/2?",
+    "alternativas": [
+      "4/8",
+      "1/4",
+      "2/1",
+      "3/5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D21 (nível 9). 4/8: multiplicando 1 e 2 por 4, a fração continua valendo metade (A). B é a metade da metade. C é a fração invertida. D é um pouco mais que a metade."
+  }
+]

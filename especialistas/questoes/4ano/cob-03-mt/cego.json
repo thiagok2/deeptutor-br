@@ -1,0 +1,427 @@
+[
+ {
+  "chave": "q369",
+  "texto_base": "A família de Lia vai de carro de Maceió até Arapiraca, que fica a cerca de 130 de distância.",
+  "enunciado": "Qual unidade completa a frase?",
+  "alternativas": [
+   "Litros",
+   "Centímetros",
+   "Quilômetros",
+   "Gramas"
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "Um pacote de feijão tem 1 quilograma, ou 1 000 gramas. Para o almoço, Dona Rita usou 350 gramas.",
+  "enunciado": "Quantos gramas de feijão sobraram no pacote?",
+  "alternativas": [
+   "650 gramas",
+   "750 gramas",
+   "1 350 gramas",
+   "350 gramas"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "Um canteiro tem a forma de um quadrado. Para cercá-lo, foram usados 36 metros de tela, contornando os quatro lados.",
+  "enunciado": "Quanto mede cada lado do canteiro?",
+  "alternativas": [
+   "18 metros",
+   "9 metros",
+   "6 metros",
+   "144 metros"
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "Para cobrir uma mesa, Davi arrumou quadradinhos de papel iguais em 3 fileiras, com 5 quadradinhos em cada fileira, sem deixar buraco.",
+  "enunciado": "Qual é a área da mesa, em quadradinhos?",
+  "alternativas": [
+   "15",
+   "8",
+   "16",
+   "35"
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "Na malha, cada quadradinho é uma unidade de área. Caio desenhou três figuras.",
+  "enunciado": "Quais duas figuras têm a mesma área?",
+  "alternativas": [
+   "A e B",
+   "A e C",
+   "B e C",
+   "As três"
+  ],
+  "figura": "figura-q373.png"
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Na malha, cada quadradinho inteiro vale 1 unidade de área. A figura pintada tem quadradinhos inteiros e metades de quadradinho.",
+  "enunciado": "Qual é a área da figura?",
+  "alternativas": [
+   "10",
+   "8",
+   "4",
+   "6"
+  ],
+  "figura": "figura-q374.png"
+ },
+ {
+  "chave": "q375",
+  "texto_base": "O ônibus da escola saiu do bairro às 7h15 e chegou à escola 30 minutos depois.",
+  "enunciado": "A que horas o ônibus chegou?",
+  "alternativas": [
+   "7h30",
+   "7h45",
+   "8h15",
+   "8h45"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "O filme da TV começou às 19h40 e terminou às 21h15.",
+  "enunciado": "Quanto tempo durou o filme?",
+  "alternativas": [
+   "2 horas e 25 minutos",
+   "1 hora e 35 minutos",
+   "1 hora e 25 minutos",
+   "2 horas e 35 minutos"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "Na corrida da escola, Caio fez o percurso em 2 minutos e 15 segundos. Rui fez o mesmo percurso em 150 segundos. Um minuto tem 60 segundos.",
+  "enunciado": "Quem chegou primeiro, e quantos segundos antes?",
+  "alternativas": [
+   "Rui, 15 segundos antes",
+   "Caio, 15 segundos antes",
+   "Rui, 65 segundos antes",
+   "Os dois chegaram juntos"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "O termômetro da sala mostra a temperatura de hoje. Cada risquinho vale 2 graus.",
+  "enunciado": "Que temperatura o termômetro marca?",
+  "alternativas": [
+   "38 °C",
+   "30 °C",
+   "24 °C",
+   "28 °C"
+  ],
+  "figura": "figura-q378.png"
+ },
+ {
+  "chave": "q379",
+  "texto_base": "Num dia de verão, a turma foi à praia em Maceió e estava muito calor.",
+  "enunciado": "Qual temperatura combina com esse dia?",
+  "alternativas": [
+   "0 °C",
+   "5 °C",
+   "32 °C",
+   "90 °C"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "No mesmo dia, a previsão do tempo mostrou 31 °C em Maceió e 14 °C em Curitiba.",
+  "enunciado": "Quantos graus Maceió estava mais quente que Curitiba?",
+  "alternativas": [
+   "13 °C",
+   "45 °C",
+   "17 °C",
+   "27 °C"
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "Ao meio-dia, o termômetro da escola marcava 30 °C. À noite, a temperatura baixou 6 graus.",
+  "enunciado": "Qual era a temperatura à noite?",
+  "alternativas": [
+   "24 °C",
+   "36 °C",
+   "26 °C",
+   "6 °C"
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Temperaturas às 15h de um dia de julho:\n\nCidade | Temperatura\nMaceió | 29 °C\nRecife | 30 °C\nPorto Alegre | 12 °C\nSão Paulo | 18 °C",
+  "enunciado": "Qual frase está de acordo com a tabela?",
+  "alternativas": [
+   "Recife e Maceió tinham a mesma temperatura.",
+   "Maceió era a mais quente; São Paulo, a mais fria.",
+   "Porto Alegre era a mais quente; Recife, a mais fria.",
+   "Recife era a mais quente; Porto Alegre, a mais fria."
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Temperaturas do fim de semana:\n\nDia | Máxima | Mínima\nSábado | 33 °C | 24 °C\nDomingo | 30 °C | 23 °C",
+  "enunciado": "Qual foi a temperatura mínima do domingo?",
+  "alternativas": [
+   "24 °C",
+   "30 °C",
+   "23 °C",
+   "33 °C"
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "A turma vai registrar, na porta da sala, a temperatura máxima e a mínima de cada dia.",
+  "enunciado": "Qual instrumento a turma deve usar?",
+  "alternativas": [
+   "Relógio",
+   "Régua",
+   "Balança",
+   "Termômetro"
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "Temperaturas da semana em Maceió:\n\nDia | Máxima | Mínima\nSegunda | 30 °C | 22 °C\nTerça | 31 °C | 23 °C\nQuarta | 28 °C | 21 °C\nQuinta | 29 °C | 24 °C\nSexta | 32 °C | 22 °C",
+  "enunciado": "A turma vai fazer um gráfico de colunas só com as máximas. Qual coluna vai ficar mais alta?",
+  "alternativas": [
+   "A de segunda",
+   "A de terça",
+   "A de sexta",
+   "A de quinta"
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "Temperaturas de um dia de verão:\n\nCidade | Máxima | Mínima\nMaceió | 31 °C | 24 °C\nGaranhuns | 26 °C | 15 °C\nPenedo | 33 °C | 23 °C",
+  "enunciado": "Em qual cidade a diferença entre a máxima e a mínima foi maior?",
+  "alternativas": [
+   "Garanhuns",
+   "Penedo",
+   "Maceió",
+   "As três tiveram a mesma"
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Temperaturas da semana em Maceió:\n\nDia | Máxima | Mínima\nSegunda | 30 °C | 22 °C\nTerça | 31 °C | 23 °C\nQuarta | 28 °C | 21 °C\nQuinta | 29 °C | 24 °C\nSexta | 32 °C | 22 °C",
+  "enunciado": "Bia fez o gráfico de colunas das mínimas da semana, mas errou a altura de uma coluna. Qual dia está errado no gráfico?",
+  "alternativas": [
+   "Quinta",
+   "Segunda",
+   "Quarta",
+   "Sexta"
+  ],
+  "figura": "figura-q387.png"
+ },
+ {
+  "chave": "q388",
+  "texto_base": "Na papelaria, cada caderno custa R$ 7. Lia comprou 3 cadernos.",
+  "enunciado": "Quanto Lia gastou?",
+  "alternativas": [
+   "R$ 14",
+   "R$ 10",
+   "R$ 37",
+   "R$ 21"
+  ]
+ },
+ {
+  "chave": "q389",
+  "texto_base": "Uma camiseta custa R$ 32. Na promoção, a loja dá R$ 5 de desconto. Rui pagou a camiseta com uma nota de R$ 50.",
+  "enunciado": "Quanto Rui recebeu de troco?",
+  "alternativas": [
+   "R$ 23",
+   "R$ 18",
+   "R$ 27",
+   "R$ 13"
+  ]
+ },
+ {
+  "chave": "q390",
+  "texto_base": "A família quer comprar 1 litro de suco. Uma garrafa de 1 litro custa R$ 6. Uma caixinha de 200 mililitros custa R$ 2. Um litro tem 1 000 mililitros.",
+  "enunciado": "Qual compra é mais econômica, e quanto se economiza?",
+  "alternativas": [
+   "As duas custam o mesmo valor",
+   "As caixinhas, economizando R$ 4",
+   "A garrafa, economizando R$ 2",
+   "A garrafa, economizando R$ 4"
+  ]
+ },
+ {
+  "chave": "q391",
+  "texto_base": "Numa caixa há 9 bombons de chocolate e 1 bombom de coco, todos embrulhados iguais. Davi vai pegar um sem olhar.",
+  "enunciado": "Qual sabor tem mais chance de sair?",
+  "alternativas": [
+   "Nenhum dos dois",
+   "Coco",
+   "Os dois têm a mesma chance",
+   "Chocolate"
+  ]
+ },
+ {
+  "chave": "q392",
+  "texto_base": "A professora pediu para classificar o evento: \"Amanhã o sol vai nascer.\"",
+  "enunciado": "Como esse evento se classifica?",
+  "alternativas": [
+   "Pouco provável",
+   "Provável",
+   "Certo",
+   "Impossível"
+  ]
+ },
+ {
+  "chave": "q393",
+  "texto_base": "Uma roleta tem 8 partes iguais: 5 azuis, 2 amarelas e 1 verde.",
+  "enunciado": "Em qual cor é menos provável o ponteiro parar?",
+  "alternativas": [
+   "As três têm a mesma chance",
+   "Azul",
+   "Amarela",
+   "Verde"
+  ]
+ },
+ {
+  "chave": "q394",
+  "texto_base": "A turma classificou alguns eventos em certo, provável, pouco provável e impossível.",
+  "enunciado": "Qual destes eventos é impossível?",
+  "alternativas": [
+   "Sair 6 ao jogar um dado comum",
+   "Chover num dia de céu bem nublado",
+   "Sair cara ao jogar uma moeda",
+   "Tirar bola vermelha de um saco só de azuis"
+  ]
+ },
+ {
+  "chave": "q395",
+  "texto_base": "Num saco há 6 tampinhas azuis e 4 vermelhas. Bia quer que as duas cores tenham a mesma chance de sair.",
+  "enunciado": "O que Bia pode fazer?",
+  "alternativas": [
+   "Colocar 2 azuis",
+   "Colocar 2 vermelhas",
+   "Tirar 2 vermelhas",
+   "Colocar 6 vermelhas"
+  ]
+ },
+ {
+  "chave": "q396",
+  "texto_base": "O gráfico mostra quantos livros a turma do 4º ano leu em cada mês.",
+  "enunciado": "Em que mês a turma leu mais livros?",
+  "alternativas": [
+   "Abril",
+   "Junho",
+   "Março",
+   "Maio"
+  ],
+  "figura": "figura-q396.png"
+ },
+ {
+  "chave": "q397",
+  "texto_base": "Tabela: alunos do 4º ano\n\nTurma | Meninos | Meninas\n4º A | 14 | 12\n4º B | 11 | 16",
+  "enunciado": "Quantas meninas há nas duas turmas juntas?",
+  "alternativas": [
+   "25",
+   "28",
+   "27",
+   "53"
+  ]
+ },
+ {
+  "chave": "q398",
+  "texto_base": "O gráfico mostra quantas garrafas cada turma recolheu na campanha de reciclagem.",
+  "enunciado": "Qual frase resume corretamente o gráfico?",
+  "alternativas": [
+   "As quatro turmas recolheram o mesmo.",
+   "O 4º C recolheu mais, e o 4º B, menos.",
+   "O 4º B recolheu mais, e o 4º C, menos.",
+   "O 4º D recolheu mais que todas."
+  ],
+  "figura": "figura-q398.png"
+ },
+ {
+  "chave": "q399",
+  "texto_base": "A turma quer descobrir de que jeito os alunos da escola chegam à escola.",
+  "enunciado": "Qual pergunta a turma deve fazer na pesquisa?",
+  "alternativas": [
+   "Qual é a sua cor preferida?",
+   "Como você chega à escola?",
+   "Quantos anos você tem?",
+   "Qual é o nome da sua rua?"
+  ]
+ },
+ {
+  "chave": "q400",
+  "texto_base": "Na contagem da pesquisa, Ana anotou: a pé, 8 respostas; de ônibus, 5; de carro, 3.",
+  "enunciado": "Quantos alunos responderam à pesquisa?",
+  "alternativas": [
+   "8",
+   "16",
+   "15",
+   "3"
+  ]
+ },
+ {
+  "chave": "q401",
+  "texto_base": "Rafa perguntou a 30 alunos o esporte preferido e montou a tabela:\n\nEsporte | Votos\nFutebol | 12\nVôlei | 10\nNatação | ___",
+  "enunciado": "Quantos alunos escolheram natação?",
+  "alternativas": [
+   "8",
+   "22",
+   "30",
+   "12"
+  ]
+ },
+ {
+  "chave": "q402",
+  "texto_base": "A turma vai desenhar o gráfico de colunas da pesquisa \"Como você chega à escola?\".",
+  "enunciado": "O que vai na linha de baixo do gráfico e o que vai na linha do lado?",
+  "alternativas": [
+   "Embaixo, os nomes dos alunos; do lado, as idades",
+   "Embaixo, os votos; do lado, as datas da pesquisa",
+   "Embaixo, os jeitos de chegar; do lado, os votos",
+   "Embaixo, as cores; do lado, os nomes dos alunos"
+  ]
+ },
+ {
+  "chave": "q403",
+  "texto_base": "Tabela da pesquisa \"Como você chega à escola?\":\n\nJeito | Votos\nA pé (P) | 8\nÔnibus (O) | 5\nCarro (C) | 3\nBicicleta (B) | 6",
+  "enunciado": "Qual gráfico de colunas representa a tabela?",
+  "alternativas": [
+   "Gráfico 4",
+   "Gráfico 1",
+   "Gráfico 3",
+   "Gráfico 2"
+  ],
+  "figura": "figura-q403.png"
+ },
+ {
+  "chave": "q404",
+  "texto_base": "Na pesquisa, 14 alunos disseram que vão de ônibus. No gráfico de colunas que a turma está montando, cada quadradinho da coluna vale 2 alunos.",
+  "enunciado": "Quantos quadradinhos a coluna do ônibus deve ter?",
+  "alternativas": [
+   "28",
+   "14",
+   "12",
+   "7"
+  ]
+ },
+ {
+  "chave": "q405",
+  "texto_base": "A pesquisa \"Como você chega à escola?\" foi feita só com os alunos do 4º A. Mas o título do gráfico ficou \"Como chegam os alunos de toda a escola\".",
+  "enunciado": "O que está errado?",
+  "alternativas": [
+   "Nada: o 4º A mostra como é a escola toda.",
+   "Faltou pintar as colunas com cores diferentes.",
+   "O gráfico devia ser de linha, e não de colunas.",
+   "O título diz mais do que a pesquisa mostra."
+  ]
+ },
+ {
+  "chave": "q406",
+  "texto_base": "Davi perguntou a 25 colegas a fruta preferida, mas, sem perceber, anotou duas vezes a resposta de Bia.",
+  "enunciado": "O que acontece com a tabela da pesquisa?",
+  "alternativas": [
+   "Os votos de Bia somem da tabela.",
+   "O total fica com um voto a menos.",
+   "A tabela não muda em nada.",
+   "O total fica com um voto a mais."
+  ]
+ }
+]

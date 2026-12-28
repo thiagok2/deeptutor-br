@@ -1,0 +1,235 @@
+[
+ {
+  "chave": "q001",
+  "texto_base": "A figura mostra o triângulo MNP e as medidas dos seus ângulos internos.",
+  "enunciado": "Qual é o maior lado desse triângulo?",
+  "alternativas": [
+   "MN",
+   "NP",
+   "MP",
+   "Os três lados têm a mesma medida."
+  ],
+  "figura": "figura-q001.png"
+ },
+ {
+  "chave": "q002",
+  "texto_base": "Lucas recortou um triângulo de papel e mediu com o transferidor dois de seus ângulos: os dois mediam 65°.",
+  "enunciado": "O que se pode afirmar sobre os lados desse triângulo?",
+  "alternativas": [
+   "Os três lados têm medidas diferentes.",
+   "Ele tem dois lados com a mesma medida.",
+   "Os três lados têm a mesma medida.",
+   "Um dos lados mede 65 cm."
+  ]
+ },
+ {
+  "chave": "q003",
+  "texto_base": "A estrutura de um telhado tem a forma do triângulo da figura. Os dois lados marcados com um tracinho têm a mesma medida.",
+  "enunciado": "Quanto mede cada ângulo x da base?",
+  "alternativas": [
+   "70°",
+   "140°",
+   "40°",
+   "50°"
+  ],
+  "figura": "figura-q003.png"
+ },
+ {
+  "chave": "q004",
+  "texto_base": "Numa aula sobre quadriláteros, a professora pediu que cada aluno escrevesse uma frase verdadeira sobre quadrados, retângulos e losangos.",
+  "enunciado": "Qual das frases é verdadeira?",
+  "alternativas": [
+   "Todo quadrado é também um retângulo e um losango.",
+   "Todo retângulo é também um quadrado.",
+   "Todo losango é também um quadrado.",
+   "Todo paralelogramo tem quatro ângulos retos."
+  ]
+ },
+ {
+  "chave": "q005",
+  "texto_base": "O quadrilátero MNPQ da figura é um paralelogramo: os lados opostos são paralelos.",
+  "enunciado": "Qual é a medida do ângulo do vértice N?",
+  "alternativas": [
+   "70°",
+   "110°",
+   "290°",
+   "20°"
+  ],
+  "figura": "figura-q005.png"
+ },
+ {
+  "chave": "q006",
+  "texto_base": "A pipa de Carla tem a forma de um losango. As varetas são as diagonais do losango: uma mede 8 cm e a outra 6 cm, no modelo desenhado na figura.",
+  "enunciado": "Quanto mede cada lado desse losango?",
+  "alternativas": [
+   "7 cm",
+   "5 cm",
+   "10 cm",
+   "14 cm"
+  ],
+  "figura": "figura-q006.png"
+ },
+ {
+  "chave": "q007",
+  "texto_base": "Para calcular a soma dos ângulos internos de um polígono, Rita divide o polígono em triângulos a partir de um mesmo vértice.",
+  "enunciado": "Qual é a soma dos ângulos internos de um pentágono?",
+  "alternativas": [
+   "720°",
+   "360°",
+   "900°",
+   "540°"
+  ]
+ },
+ {
+  "chave": "q008",
+  "texto_base": "A figura mostra o formato de uma placa de PARE, que é um octógono regular: tem 8 lados iguais e 8 ângulos iguais.",
+  "enunciado": "Quanto mede cada ângulo interno dessa placa?",
+  "alternativas": [
+   "45°",
+   "120°",
+   "135°",
+   "1 080°"
+  ],
+  "figura": "figura-q008.png"
+ },
+ {
+  "chave": "q009",
+  "texto_base": "Um artesão quer montar uma mesa com o tampo em forma de polígono regular. Ele mediu um dos ângulos internos do molde e encontrou 150°.",
+  "enunciado": "Quantos lados tem esse polígono?",
+  "alternativas": [
+   "12",
+   "10",
+   "15",
+   "6"
+  ]
+ },
+ {
+  "chave": "q010",
+  "texto_base": "Na figura, O é o centro da circunferência. O segmento que vai de O até a circunferência mede 6 cm, e o segmento RS passa pelo centro.",
+  "enunciado": "Quanto mede o segmento RS?",
+  "alternativas": [
+   "12 cm",
+   "6 cm",
+   "3 cm",
+   "18 cm"
+  ],
+  "figura": "figura-q010.png"
+ },
+ {
+  "chave": "q011",
+  "texto_base": "Na figura, O é o centro da circunferência. Os pontos T, E, F, G e H estão sobre a circunferência.",
+  "enunciado": "Qual segmento é uma corda que NÃO passa pelo centro?",
+  "alternativas": [
+   "EF",
+   "OT",
+   "GH",
+   "OT e EF"
+  ],
+  "figura": "figura-q011.png"
+ },
+ {
+  "chave": "q012",
+  "texto_base": "Uma fábrica embala três latas cilíndricas iguais, deitadas lado a lado em linha reta, numa caixa. Vista de cima, cada lata é um círculo de 4 cm de raio, e as latas encostam umas nas outras e nas paredes da caixa.",
+  "enunciado": "Qual é o comprimento interno da caixa?",
+  "alternativas": [
+   "12 cm",
+   "24 cm",
+   "16 cm",
+   "48 cm"
+  ]
+ },
+ {
+  "chave": "q013",
+  "texto_base": "Um painel retangular foi desenhado numa malha quadriculada, como mostra a figura.",
+  "enunciado": "Qual é o perímetro desse painel?",
+  "alternativas": [
+   "7 cm",
+   "14 cm",
+   "10 cm",
+   "28 cm"
+  ],
+  "figura": "figura-q013.png"
+ },
+ {
+  "chave": "q014",
+  "texto_base": "A figura mostra a planta de uma horta. Ela tem a forma de um retângulo de 8 m por 6 m, do qual foi retirado um canto retangular. Algumas medidas estão indicadas.",
+  "enunciado": "Quantos metros de tela são necessários para cercar todo o contorno da horta?",
+  "alternativas": [
+   "42 m",
+   "23 m",
+   "28 m",
+   "33 m"
+  ],
+  "figura": "figura-q014.png"
+ },
+ {
+  "chave": "q015",
+  "texto_base": "Seu Jorge tem um terreno quadrado com 64 m² de área e quer cercá-lo com tela.",
+  "enunciado": "Quantos metros de tela ele vai usar para contornar o terreno?",
+  "alternativas": [
+   "256 m",
+   "16 m",
+   "64 m",
+   "32 m"
+  ]
+ },
+ {
+  "chave": "q016",
+  "texto_base": "Na reta numérica da figura, cada unidade foi dividida em partes iguais.",
+  "enunciado": "Qual número o ponto K representa?",
+  "alternativas": [
+   "1,05",
+   "1,5",
+   "1,25",
+   "0,25"
+  ],
+  "figura": "figura-q016.png"
+ },
+ {
+  "chave": "q017",
+  "texto_base": "A reta numérica da figura vai de −2 a 2, e cada unidade está dividida em duas partes iguais.",
+  "enunciado": "Qual ponto representa o número −3/2?",
+  "alternativas": [
+   "Z",
+   "W",
+   "Y",
+   "V"
+  ],
+  "figura": "figura-q017.png"
+ },
+ {
+  "chave": "q018",
+  "texto_base": "Numa reta numérica, o espaço entre 1 e 2 foi dividido em 5 partes iguais. Ana marcou um ponto no 3º tracinho depois do 1.",
+  "enunciado": "Que fração representa o ponto marcado por Ana?",
+  "alternativas": [
+   "4/5",
+   "3/5",
+   "8/5",
+   "13/5"
+  ]
+ },
+ {
+  "chave": "q019",
+  "texto_base": "As retas r e s da figura são os gráficos das duas equações de um sistema do 1º grau.",
+  "enunciado": "Qual é a solução desse sistema?",
+  "alternativas": [
+   "x = 5 e y = 0",
+   "x = 3 e y = 2",
+   "x = 0 e y = 5",
+   "x = 2 e y = 3"
+  ],
+  "figura": "figura-q019.png"
+ },
+ {
+  "chave": "q020",
+  "texto_base": "As retas r e s da figura representam as equações de um sistema do 1º grau: r é y = x + 1 e s é y = x − 2.",
+  "enunciado": "O que se pode afirmar sobre esse sistema?",
+  "alternativas": [
+   "Tem infinitas soluções, porque as retas têm a mesma inclinação.",
+   "Tem uma única solução, o ponto (0, 1).",
+   "Não tem solução, porque as retas são paralelas.",
+   "Tem uma única solução, o ponto (2, 0)."
+  ],
+  "figura": "figura-q020.png"
+ }
+]

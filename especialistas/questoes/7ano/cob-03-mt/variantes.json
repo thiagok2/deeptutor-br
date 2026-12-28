@@ -1,0 +1,724 @@
+[
+  {
+    "chave": "q361",
+    "id": "N7-MT-361",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No plano cartesiano, Davi multiplicou por 2 as duas coordenadas do ponto (2, 3).",
+    "enunciado": "Que ponto ele obteve?",
+    "alternativas": [
+      "(2, 6)",
+      "(4, 3)",
+      "(4, 6)",
+      "(4, 5)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA19 (nível 1). 2 × 2 = 4 e 3 × 2 = 6 (C). B e A multiplicam só uma coordenada. D soma 2 à segunda."
+  },
+  {
+    "chave": "q362",
+    "id": "N7-MT-362",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Um segmento vai do ponto (0, 0) ao ponto (3, 0) e mede 3 unidades. As coordenadas das duas pontas foram multiplicadas por 3.",
+    "enunciado": "Quanto mede o novo segmento?",
+    "alternativas": [
+      "6 unidades",
+      "9 unidades",
+      "3 unidades",
+      "27 unidades"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA19 (nível 1). As pontas vão para (0, 0) e (9, 0): 9 unidades (B). A soma 3. C ignora a mudança. D multiplica duas vezes."
+  },
+  {
+    "chave": "q363",
+    "id": "N7-MT-363",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia multiplicou por 2 as coordenadas de todos os vértices de um polígono desenhado no plano cartesiano.",
+    "enunciado": "O que acontece com o polígono?",
+    "alternativas": [
+      "Fica ampliado, com a mesma forma",
+      "Fica reduzido à metade",
+      "Fica deformado, com outra forma",
+      "Fica girado, do mesmo tamanho"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA19 (nível 1). Multiplicar todas as coordenadas por 2 amplia a figura sem mudar a forma (A). B é o efeito de multiplicar por 1/2. C e D não acontecem."
+  },
+  {
+    "chave": "q364",
+    "id": "N7-MT-364",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um retângulo tem vértices (0, 0), (4, 0), (4, 2) e (0, 2). As coordenadas de todos os vértices foram multiplicadas por 1/2.",
+    "enunciado": "Quais são os novos vértices?",
+    "alternativas": [
+      "(0, 0), (2, 0), (2, 1) e (0, 1)",
+      "(0, 0), (8, 0), (8, 4) e (0, 4)",
+      "(0, 0), (2, 0), (2, 2) e (0, 2)",
+      "(0, 0), (4, 0), (4, 1) e (0, 1)"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA19 (nível 2). Cada coordenada fica pela metade (A). B dobra. C e D reduzem só uma das coordenadas."
+  },
+  {
+    "chave": "q365",
+    "id": "N7-MT-365",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um triângulo tem vértices (1, 1), (4, 1) e (1, 3). As coordenadas de todos os vértices foram multiplicadas por 3.",
+    "enunciado": "Para onde vai o vértice (4, 1)?",
+    "alternativas": [
+      "(12, 1)",
+      "(12, 3)",
+      "(7, 4)",
+      "(4, 3)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA19 (nível 2). 4 × 3 = 12 e 1 × 3 = 3 (B). A e D multiplicam só uma coordenada. C soma 3."
+  },
+  {
+    "chave": "q366",
+    "id": "N7-MT-366",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa multiplicou por −1 as coordenadas de todos os vértices de um triângulo.",
+    "enunciado": "O que acontece com o triângulo?",
+    "alternativas": [
+      "Fica refletido só em relação ao eixo x.",
+      "Fica ampliado, com o dobro do tamanho.",
+      "Fica simétrico em relação à origem, do mesmo tamanho.",
+      "Some do plano, pois as coordenadas ficam negativas."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA19 (nível 3). Trocar o sinal das duas coordenadas leva cada ponto ao lado oposto da origem, sem mudar o tamanho (C). B confunde com multiplicar por 2. A mudaria só a segunda coordenada. D é falso."
+  },
+  {
+    "chave": "q367",
+    "id": "N7-MT-367",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na reflexão em relação ao eixo x, a primeira coordenada fica igual e a segunda troca de sinal.",
+    "enunciado": "Qual é o simétrico de (5, −2) em relação ao eixo x?",
+    "alternativas": [
+      "(−2, 5)",
+      "(−5, −2)",
+      "(−5, 2)",
+      "(5, 2)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA20 (nível 1). Troca só o sinal da segunda coordenada: (5, 2) (D). B é a reflexão no eixo y. C é a simetria pela origem. A inverte as coordenadas."
+  },
+  {
+    "chave": "q368",
+    "id": "N7-MT-368",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O ponto (−4, 1) foi refletido em relação ao eixo y e, depois, o ponto obtido foi refletido em relação ao eixo x.",
+    "enunciado": "Onde o ponto foi parar?",
+    "alternativas": [
+      "(−4, −1)",
+      "(4, 1)",
+      "(4, −1)",
+      "(1, −4)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA20 (nível 2). No eixo y vai para (4, 1); no eixo x, para (4, −1) (C). B faz só a primeira reflexão. A faz só a segunda. D troca as coordenadas."
+  },
+  {
+    "chave": "q369",
+    "id": "N7-MT-369",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Alguns pontos ficam no mesmo lugar quando são refletidos em relação ao eixo x.",
+    "enunciado": "Qual destes pontos é o seu próprio simétrico em relação ao eixo x?",
+    "alternativas": [
+      "(3, 3)",
+      "(0, 3)",
+      "(3, 0)",
+      "(−3, 3)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA20 (nível 2). Pontos sobre o eixo x não mudam: (3, 0) (C). B fica sobre o eixo y e vai para (0, −3). A e D mudam de lugar."
+  },
+  {
+    "chave": "q370",
+    "id": "N7-MT-370",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No plano cartesiano, Bia marcou os pontos (2, 3) e (−2, −3).",
+    "enunciado": "Em relação a quê esses pontos são simétricos?",
+    "alternativas": [
+      "À origem",
+      "Ao eixo x",
+      "Ao eixo y",
+      "Não são simétricos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA20 (nível 3). As duas coordenadas trocaram de sinal: simetria em relação à origem (A). B trocaria só a segunda. C trocaria só a primeira. D ignora a relação."
+  },
+  {
+    "chave": "q371",
+    "id": "N7-MT-371",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Rui refletiu o ponto (3, 4) em relação ao eixo x e escreveu (−3, 4).",
+    "enunciado": "O que Rui fez de errado?",
+    "alternativas": [
+      "Nada: (−3, 4) é a reflexão no eixo x.",
+      "Refletiu no eixo y; no eixo x seria (3, −4).",
+      "Refletiu na origem; no eixo x seria (4, 3).",
+      "Trocou a ordem; no eixo x seria (4, −3)."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA20 (nível 3). Ele trocou o sinal da primeira coordenada, o que é a reflexão no eixo y (B). A aceita o erro. C e D dão respostas erradas para o eixo x."
+  },
+  {
+    "chave": "q372",
+    "id": "N7-MT-372",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA21",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa faixa de azulejos portugueses, o mesmo desenho se repete várias vezes, deslizando para a direita, sem girar nem virar.",
+    "enunciado": "Que transformação leva um desenho no seguinte?",
+    "alternativas": [
+      "Translação",
+      "Rotação",
+      "Reflexão",
+      "Ampliação"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA21 (nível 1). Deslizar sem girar nem virar é translação (A). B gira. C espelha. D muda o tamanho."
+  },
+  {
+    "chave": "q373",
+    "id": "N7-MT-373",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA21",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "As quatro pás de um cata-vento são iguais. Cada pá é a anterior girada em torno do centro.",
+    "enunciado": "Que transformação leva uma pá na seguinte?",
+    "alternativas": [
+      "Rotação",
+      "Translação",
+      "Reflexão",
+      "Redução"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA21 (nível 1). Girar em torno de um ponto é rotação (A). B desliza. C espelha. D muda o tamanho."
+  },
+  {
+    "chave": "q374",
+    "id": "N7-MT-374",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA21",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Num bordado de borboleta, as duas asas são iguais, uma de cada lado de uma linha central, como num espelho.",
+    "enunciado": "Que transformação leva uma asa na outra, e o que se mantém?",
+    "alternativas": [
+      "Ampliação; nada se mantém",
+      "Translação; só a forma se mantém",
+      "Rotação; só o tamanho se mantém",
+      "Reflexão; a forma e o tamanho se mantêm"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA21 (nível 2). É reflexão, que mantém forma e tamanho (D). B e C erram a transformação e o que muda. A ignora a figura."
+  },
+  {
+    "chave": "q375",
+    "id": "N7-MT-375",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA21",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Num mosaico desenhado no plano, um ladrilho com um canto no ponto (1, 2) foi transladado 3 unidades para a direita e 2 para baixo.",
+    "enunciado": "Para onde foi esse canto?",
+    "alternativas": [
+      "(4, 4)",
+      "(4, 0)",
+      "(−2, 0)",
+      "(3, 0)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA21 (nível 2). 1 + 3 = 4 e 2 − 2 = 0 (B). A sobe em vez de descer. C vai para a esquerda. D esquece a primeira coordenada."
+  },
+  {
+    "chave": "q376",
+    "id": "N7-MT-376",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA21",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um logotipo tem 4 partes iguais em volta do centro. Cada parte é a anterior girada 90°.",
+    "enunciado": "Partindo da primeira parte, quantos giros de 90° são precisos para desenhar as outras três?",
+    "alternativas": [
+      "4",
+      "3",
+      "2",
+      "90"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA21 (nível 3). Cada giro desenha uma parte nova: 3 giros para 3 partes (B). A conta também a primeira. C esquece uma. D confunde com o ângulo."
+  },
+  {
+    "chave": "q377",
+    "id": "N7-MT-377",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Uma pizza grande tem 35 cm de diâmetro.",
+    "enunciado": "Quanto mede o raio da pizza?",
+    "alternativas": [
+      "70 cm",
+      "17,5 cm",
+      "35 cm",
+      "12 cm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA22 (nível 1). O raio é a metade do diâmetro (B). A dobra. C repete o diâmetro. D divide por 3."
+  },
+  {
+    "chave": "q378",
+    "id": "N7-MT-378",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na aula de geometria, a professora traçou uma circunferência com o compasso.",
+    "enunciado": "O que todos os pontos da circunferência têm em comum?",
+    "alternativas": [
+      "Estão dentro de um quadrado",
+      "Estão sobre uma linha reta",
+      "Estão a 1 cm uns dos outros",
+      "Estão à mesma distância do centro"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA22 (nível 1). Circunferência é o conjunto de pontos à mesma distância do centro (D). B, C e A não a definem."
+  },
+  {
+    "chave": "q379",
+    "id": "N7-MT-379",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma cabra está amarrada a uma estaca com uma corda de 3 m, num campo aberto.",
+    "enunciado": "Qual é a região que a cabra consegue alcançar?",
+    "alternativas": [
+      "Um círculo de raio 6 m",
+      "Um quadrado de lado 3 m",
+      "Um círculo de raio 3 m",
+      "Uma linha reta de 3 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA22 (nível 2). Todos os pontos a até 3 m da estaca formam um círculo de raio 3 m (C). B dá outra forma. A usa o diâmetro como raio. D ignora as direções."
+  },
+  {
+    "chave": "q380",
+    "id": "N7-MT-380",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma circunferência tem centro no ponto O e raio de 5 cm. O ponto P está a 4 cm de O.",
+    "enunciado": "Onde fica o ponto P?",
+    "alternativas": [
+      "Fora da circunferência",
+      "Sobre a circunferência",
+      "Dentro da circunferência",
+      "No centro da circunferência"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA22 (nível 2). 4 cm é menos que o raio de 5 cm (C). B seria a 5 cm. A, a mais de 5 cm. D, a 0 cm."
+  },
+  {
+    "chave": "q381",
+    "id": "N7-MT-381",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Rui quer desenhar uma circunferência com 10 cm de diâmetro.",
+    "enunciado": "Com que abertura ele deve deixar o compasso?",
+    "alternativas": [
+      "5 cm",
+      "10 cm",
+      "20 cm",
+      "3,14 cm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA22 (nível 2). A abertura do compasso é o raio, metade do diâmetro (A). B daria 20 cm de diâmetro. C dobra. D confunde com π."
+  },
+  {
+    "chave": "q382",
+    "id": "N7-MT-382",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas antenas de rádio estão a 10 km uma da outra. Cada uma alcança 6 km em todas as direções.",
+    "enunciado": "Há lugares alcançados pelas duas antenas?",
+    "alternativas": [
+      "Sim, mas só no ponto em cima de cada antena.",
+      "Não, pois 6 é menor que 10.",
+      "Não, pois cada antena só alcança 6 km.",
+      "Sim, pois 6 + 6 é maior que 10."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA22 (nível 3). Os dois círculos se cruzam porque a soma dos raios passa da distância entre os centros (D). B e C comparam só um raio com 10. A: as antenas ficam a 10 km uma da outra, e cada uma alcança só 6 km."
+  },
+  {
+    "chave": "q383",
+    "id": "N7-MT-383",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Duas retas paralelas foram cortadas por uma transversal. Ângulos alternos internos ficam entre as paralelas, em lados opostos da transversal.",
+    "enunciado": "Como são os ângulos alternos internos?",
+    "alternativas": [
+      "Complementares",
+      "Suplementares",
+      "Iguais",
+      "Sempre retos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA23 (nível 1). Com paralelas, os alternos internos têm a mesma medida (C). B vale para os colaterais. A e D não são regra."
+  },
+  {
+    "chave": "q384",
+    "id": "N7-MT-384",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Duas retas paralelas são cortadas por uma transversal. Num dos cruzamentos, um ângulo mede 70°.",
+    "enunciado": "Quanto mede o ângulo vizinho a ele, no mesmo cruzamento, que forma com ele uma meia volta?",
+    "alternativas": [
+      "180°",
+      "70°",
+      "20°",
+      "110°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA23 (nível 2). Juntos formam 180°: 180 − 70 = 110 (D). B repete o ângulo. C usa 90. A é a meia volta inteira."
+  },
+  {
+    "chave": "q385",
+    "id": "N7-MT-385",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Rui mediu os ângulos correspondentes formados por uma transversal que corta duas retas e achou 72° e 75°. Ele concluiu: \"Essas retas não são paralelas.\"",
+    "enunciado": "A conclusão de Rui está correta?",
+    "alternativas": [
+      "Não: 72° e 75° são quase iguais, então são paralelas.",
+      "Não: correspondentes nunca são iguais.",
+      "Sim: com paralelas, os correspondentes seriam iguais.",
+      "Sim: as retas paralelas só formam ângulos retos."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA23 (nível 3). Se fossem paralelas, os correspondentes teriam a mesma medida (C). B é falso. A aceita a diferença. D é falso."
+  },
+  {
+    "chave": "q386",
+    "id": "N7-MT-386",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No triângulo equilátero, os três ângulos internos são iguais, e a soma dos ângulos internos de um triângulo é 180°.",
+    "enunciado": "Quanto mede cada ângulo de um triângulo equilátero?",
+    "alternativas": [
+      "60°",
+      "90°",
+      "180°",
+      "45°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA24 (nível 1). 180 ÷ 3 = 60 (A). B é o ângulo reto. C é a soma. D divide por 4."
+  },
+  {
+    "chave": "q387",
+    "id": "N7-MT-387",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia tem três palitos de 4 cm, 5 cm e 10 cm.",
+    "enunciado": "Dá para formar um triângulo com eles?",
+    "alternativas": [
+      "Não, pois 4 + 5 é menor que 10.",
+      "Sim, pois os palitos são diferentes.",
+      "Sim, pois 4 + 5 + 10 dá 19.",
+      "Não, pois 10 não é múltiplo de 4."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA24 (nível 2). Os dois menores juntos precisam passar do maior, e 9 não passa de 10 (A). B e C não testam a condição. D usa critério errado."
+  },
+  {
+    "chave": "q388",
+    "id": "N7-MT-388",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num triângulo, um ângulo mede o dobro de outro, e o terceiro ângulo mede 60°.",
+    "enunciado": "Quanto medem os outros dois ângulos?",
+    "alternativas": [
+      "45° e 90°",
+      "60° e 120°",
+      "30° e 60°",
+      "40° e 80°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA24 (nível 3). Os dois somam 120°: x + 2x = 120, x = 40 (D). B passa de 180. C e A não somam 120."
+  },
+  {
+    "chave": "q389",
+    "id": "N7-MT-389",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Porteiras de fazenda e portões de madeira costumam ter uma ripa pregada na diagonal.",
+    "enunciado": "Para que serve essa ripa?",
+    "alternativas": [
+      "Formar triângulos, que não se deformam",
+      "Deixar o portão mais bonito",
+      "Deixar o portão mais leve",
+      "Mostrar onde fica a fechadura"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA25 (nível 1). A diagonal divide o retângulo em triângulos, que são rígidos (A). B, C e D não explicam a função."
+  },
+  {
+    "chave": "q390",
+    "id": "N7-MT-390",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA25",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Rafa montou figuras com varetas presas nas pontas por tachinhas e empurrou cada uma de lado.",
+    "enunciado": "Qual figura não muda de forma ao ser empurrada?",
+    "alternativas": [
+      "Hexágono",
+      "Quadrado",
+      "Pentágono",
+      "Triângulo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA25 (nível 1). Só o triângulo é rígido (D). B, C e A podem ser deformados sem trocar as varetas."
+  },
+  {
+    "chave": "q391",
+    "id": "N7-MT-391",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um porta-retratos quadrado de madeira ficou bambo: ao ser empurrado, vira um losango.",
+    "enunciado": "Qual é a melhor forma de deixá-lo firme?",
+    "alternativas": [
+      "Pendurá-lo mais alto",
+      "Pintar a moldura de novo",
+      "Trocar as quatro ripas",
+      "Pregar uma ripa na diagonal"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA25 (nível 2). A diagonal forma dois triângulos rígidos (D). B, C e A não impedem a deformação."
+  },
+  {
+    "chave": "q392",
+    "id": "N7-MT-392",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA25",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Um pentágono de varetas, preso nas pontas, se deforma quando é empurrado.",
+    "enunciado": "No mínimo, quantas varetas na diagonal são precisas para deixá-lo rígido?",
+    "alternativas": [
+      "3",
+      "1",
+      "2",
+      "5"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA25 (nível 2). Duas diagonais de um mesmo vértice dividem o pentágono em 3 triângulos (C). B ainda deixa um quadrilátero. A passa do mínimo. D conta os lados."
+  },
+  {
+    "chave": "q393",
+    "id": "N7-MT-393",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA25",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa disse: \"Com 3 varetas de tamanhos fixos, só monto um triângulo de um jeito. Com 4 varetas, monto vários quadriláteros diferentes.\"",
+    "enunciado": "O que essa observação explica?",
+    "alternativas": [
+      "O perímetro do triângulo",
+      "A soma dos ângulos internos",
+      "A área do quadrilátero",
+      "A rigidez do triângulo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA25 (nível 3). Lados fixos determinam um único triângulo: por isso ele é rígido (D). B, C e A não decorrem da observação."
+  },
+  {
+    "chave": "q394",
+    "id": "N7-MT-394",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA26",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Davi vai construir, com régua e compasso, um triângulo de lados 5 cm, 4 cm e 3 cm.",
+    "enunciado": "Qual é o primeiro passo?",
+    "alternativas": [
+      "Traçar uma circunferência de 5 cm",
+      "Abrir o compasso em 12 cm",
+      "Desenhar um ângulo reto",
+      "Traçar com a régua um dos lados, de 5 cm"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "EF07MA26 (nível 1). Começa-se traçando um dos lados, a base (D). B soma os lados. C e A não fazem parte desse começo."
+  },
+  {
+    "chave": "q395",
+    "id": "N7-MT-395",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA26",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Depois de traçar a base de 5 cm, Davi abriu o compasso em 4 cm e fez um arco com a ponta seca numa das pontas da base.",
+    "enunciado": "Para que serve esse arco?",
+    "alternativas": [
+      "Medir o ângulo da base",
+      "Marcar os pontos a 4 cm daquela ponta",
+      "Achar o meio da base",
+      "Apagar parte da base"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA26 (nível 1). O arco reúne os pontos a 4 cm da ponta, onde pode estar o terceiro vértice (B). A, C e D não são o papel do arco."
+  },
+  {
+    "chave": "q396",
+    "id": "N7-MT-396",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA26",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Passos para construir um triângulo de lados 6 cm, 5 cm e 4 cm, fora de ordem:\n(I) Ligar o ponto de cruzamento dos arcos às pontas da base.\n(II) Traçar a base de 6 cm.\n(III) Com centro numa ponta, arco de 5 cm; com centro na outra, arco de 4 cm.",
+    "enunciado": "Qual é a ordem certa?",
+    "alternativas": [
+      "II, III, I",
+      "I, II, III",
+      "III, II, I",
+      "II, I, III"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF07MA26 (nível 2). Base, depois arcos, depois ligar os pontos (A). B liga antes de ter o ponto. C faz arcos sem base. D liga antes dos arcos."
+  },
+  {
+    "chave": "q397",
+    "id": "N7-MT-397",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA26",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na construção do triângulo, os dois arcos traçados com o compasso se cruzam num ponto acima da base.",
+    "enunciado": "O que é esse ponto?",
+    "alternativas": [
+      "O centro da base",
+      "O terceiro vértice do triângulo",
+      "O ponto médio de um lado",
+      "Um ponto fora do triângulo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "EF07MA26 (nível 2). O ponto está à distância certa das duas pontas: é o terceiro vértice (B). A, C e D não correspondem ao cruzamento dos arcos."
+  },
+  {
+    "chave": "q398",
+    "id": "N7-MT-398",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA26",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bia tentou construir um triângulo de lados 2 cm, 3 cm e 7 cm. Traçou a base de 7 cm, fez os arcos de 2 cm e 3 cm, e eles não se cruzaram.",
+    "enunciado": "Por que os arcos não se cruzaram?",
+    "alternativas": [
+      "Porque a base devia ter 2 cm",
+      "Porque o compasso estava torto",
+      "Porque 2 + 3 é menor que 7",
+      "Porque 7 é um número ímpar"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "EF07MA26 (nível 3). Os arcos só se encontram se os dois lados menores somarem mais que a base (C). B culpa o instrumento. A não resolve. D não tem relação."
+  }
+]

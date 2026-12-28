@@ -1,0 +1,376 @@
+[
+ {
+  "chave": "q399",
+  "texto_base": "O tampo de uma mesa tem a forma de um pentágono. A soma dos ângulos internos de um pentágono é 540°. Quatro cantos do tampo medem 100°, 110°, 120° e 90°.",
+  "enunciado": "Quanto mede o quinto canto?",
+  "alternativas": [
+   "60°",
+   "120°",
+   "420°",
+   "140°"
+  ]
+ },
+ {
+  "chave": "q400",
+  "texto_base": "A soma dos ângulos internos de um octógono é 1 080°. A placa de PARE tem a forma de um octógono regular.",
+  "enunciado": "Quanto mede cada ângulo interno da placa?",
+  "alternativas": [
+   "1 080°",
+   "135°",
+   "145°",
+   "120°"
+  ]
+ },
+ {
+  "chave": "q401",
+  "texto_base": "Cada ângulo interno de um polígono regular mede 108°. Num polígono de n lados, a soma dos ângulos internos é (n − 2) × 180°.",
+  "enunciado": "Quantos lados tem esse polígono?",
+  "alternativas": [
+   "5",
+   "6",
+   "8",
+   "3"
+  ]
+ },
+ {
+  "chave": "q402",
+  "texto_base": "Fluxograma para desenhar um quadrado:\n1. Trace um lado de 4 cm.\n2. Gire 90° no mesmo sentido.\n3. Volte ao passo 1 até completar a figura.",
+  "enunciado": "Quantas vezes, ao todo, o passo 1 é feito?",
+  "alternativas": [
+   "2",
+   "3",
+   "4",
+   "90"
+  ]
+ },
+ {
+  "chave": "q403",
+  "texto_base": "Lia vai escrever o fluxograma para desenhar um triângulo equilátero com régua e transferidor.",
+  "enunciado": "Qual ângulo interno ela deve marcar entre um lado e o seguinte?",
+  "alternativas": [
+   "180°",
+   "90°",
+   "120°",
+   "60°"
+  ]
+ },
+ {
+  "chave": "q404",
+  "texto_base": "Fluxograma do robô para desenhar um hexágono regular:\n1. Ande 3 cm.\n2. Gire ___ graus.\n3. Repita 6 vezes.\nNo fim, o robô terá dado uma volta completa, de 360°.",
+  "enunciado": "Quantos graus o robô deve girar no passo 2?",
+  "alternativas": [
+   "360",
+   "120",
+   "6",
+   "60"
+  ]
+ },
+ {
+  "chave": "q405",
+  "texto_base": "Fluxograma: \"Repita 5 vezes: ande 5 cm e gire 72°.\"",
+  "enunciado": "Que figura o fluxograma desenha?",
+  "alternativas": [
+   "Um triângulo equilátero",
+   "Um hexágono regular",
+   "Um quadrado",
+   "Um pentágono regular"
+  ]
+ },
+ {
+  "chave": "q406",
+  "texto_base": "Rafa escreveu o fluxograma: \"Repita 6 vezes: trace 4 cm e gire 90°.\" Ele queria um quadrado.",
+  "enunciado": "O que acontece quando o fluxograma é seguido?",
+  "alternativas": [
+   "Não sai figura fechada nenhuma.",
+   "Sai um hexágono, porque há 6 repetições.",
+   "Sai um retângulo de 4 cm por 6 cm.",
+   "Sai o quadrado, e 2 lados são traçados de novo por cima."
+  ]
+ },
+ {
+  "chave": "q407",
+  "texto_base": "A corrida de rua da cidade tem 2,5 km. Um quilômetro tem 1 000 metros.",
+  "enunciado": "Quantos metros tem a corrida?",
+  "alternativas": [
+   "250",
+   "2 500",
+   "25",
+   "25 000"
+  ]
+ },
+ {
+  "chave": "q408",
+  "texto_base": "O filme durou 1 hora e 15 minutos.",
+  "enunciado": "Quantos minutos durou o filme?",
+  "alternativas": [
+   "65",
+   "115",
+   "75",
+   "90"
+  ]
+ },
+ {
+  "chave": "q409",
+  "texto_base": "Para a festa, a turma precisa de 3 litros de refrigerante. Cada garrafa tem 600 mL. Um litro tem 1 000 mL.",
+  "enunciado": "Quantas garrafas a turma precisa comprar?",
+  "alternativas": [
+   "5",
+   "3",
+   "6",
+   "2"
+  ]
+ },
+ {
+  "chave": "q410",
+  "texto_base": "Uma receita de doce para a escola pede 2 kg de açúcar. O açúcar é vendido em pacotes de 250 g.",
+  "enunciado": "Quantos pacotes são necessários?",
+  "alternativas": [
+   "8",
+   "4",
+   "2",
+   "12"
+  ]
+ },
+ {
+  "chave": "q411",
+  "texto_base": "Uma sala retangular mede 4 m por 3 m. O arquiteto precisa escrever a área dela em centímetros quadrados. Um metro tem 100 cm.",
+  "enunciado": "Qual é a área da sala em cm²?",
+  "alternativas": [
+   "120 000 cm²",
+   "1 200 cm²",
+   "12 000 cm²",
+   "1 200 000 cm²"
+  ]
+ },
+ {
+  "chave": "q412",
+  "texto_base": "Uma caixa de sapato tem a forma de bloco retangular, com 10 cm de comprimento, 5 cm de largura e 4 cm de altura.",
+  "enunciado": "Qual é o volume da caixa?",
+  "alternativas": [
+   "200 cm³",
+   "19 cm³",
+   "50 cm³",
+   "400 cm³"
+  ]
+ },
+ {
+  "chave": "q413",
+  "texto_base": "Uma caixa com 1 dm³ de volume comporta 1 litro. Um recipiente em forma de bloco mede 2 dm por 4 dm por 1 dm.",
+  "enunciado": "Quantos litros cabem no recipiente?",
+  "alternativas": [
+   "7",
+   "8",
+   "4",
+   "16"
+  ]
+ },
+ {
+  "chave": "q414",
+  "texto_base": "A caixa d'água de uma casa tem forma de bloco: 2 m de comprimento, 1,5 m de largura e 1 m de altura. Cada metro cúbico comporta 1 000 litros.",
+  "enunciado": "Quantos litros cabem na caixa d'água?",
+  "alternativas": [
+   "3 000",
+   "4 500",
+   "300",
+   "30 000"
+  ]
+ },
+ {
+  "chave": "q415",
+  "texto_base": "Um aquário tem 50 cm de comprimento, 30 cm de largura e 40 cm de altura. Ele está com água até 30 cm de altura. Um litro tem 1 000 cm³.",
+  "enunciado": "Quantos litros de água há no aquário?",
+  "alternativas": [
+   "60",
+   "45",
+   "4,5",
+   "450"
+  ]
+ },
+ {
+  "chave": "q416",
+  "texto_base": "Uma fábrica vai fazer uma caixa nova dobrando o comprimento, a largura e a altura da caixa antiga.",
+  "enunciado": "O que acontece com o volume?",
+  "alternativas": [
+   "Fica 6 vezes maior",
+   "Fica 2 vezes maior",
+   "Fica 8 vezes maior",
+   "Fica 4 vezes maior"
+  ]
+ },
+ {
+  "chave": "q417",
+  "texto_base": "A área de um losango é dada por (diagonal maior × diagonal menor) ÷ 2. Um canteiro em forma de losango tem diagonais de 6 m e 4 m.",
+  "enunciado": "Qual é a área do canteiro?",
+  "alternativas": [
+   "24 m²",
+   "12 m²",
+   "10 m²",
+   "20 m²"
+  ]
+ },
+ {
+  "chave": "q418",
+  "texto_base": "Um terreno retangular de 8 m por 5 m foi dividido por uma cerca na diagonal, formando dois triângulos iguais.",
+  "enunciado": "Qual é a área de cada triângulo?",
+  "alternativas": [
+   "13 m²",
+   "40 m²",
+   "20 m²",
+   "26 m²"
+  ]
+ },
+ {
+  "chave": "q419",
+  "texto_base": "Um paralelogramo tem 48 m² de área, e sua base mede 8 m.",
+  "enunciado": "Quanto mede a altura do paralelogramo?",
+  "alternativas": [
+   "6 m",
+   "40 m",
+   "384 m",
+   "12 m"
+  ]
+ },
+ {
+  "chave": "q420",
+  "texto_base": "Um paralelogramo tem lados de 10 m e 6 m, e a altura relativa ao lado de 10 m mede 5 m. Rui calculou a área fazendo 10 × 6 = 60 m².",
+  "enunciado": "O que está errado no cálculo de Rui?",
+  "alternativas": [
+   "Devia somar os lados; o certo é 32 m².",
+   "Nada: a área é mesmo 60 m².",
+   "Usou o lado inclinado no lugar da altura; o certo é 50 m².",
+   "Devia dividir por 2; o certo é 30 m²."
+  ]
+ },
+ {
+  "chave": "q421",
+  "texto_base": "Um triângulo e um retângulo têm a mesma base, de 6 cm, e a mesma altura, de 4 cm.",
+  "enunciado": "Qual é a relação entre as áreas deles?",
+  "alternativas": [
+   "As duas áreas são iguais.",
+   "A do triângulo é metade da do retângulo.",
+   "A do triângulo é o dobro da do retângulo.",
+   "A do triângulo é um terço da do retângulo."
+  ]
+ },
+ {
+  "chave": "q422",
+  "texto_base": "Uma figura em forma de L é formada por dois retângulos que não se sobrepõem: um de 5 m por 2 m e outro de 3 m por 2 m.",
+  "enunciado": "Qual é a área da figura?",
+  "alternativas": [
+   "24 m²",
+   "12 m²",
+   "30 m²",
+   "16 m²"
+  ]
+ },
+ {
+  "chave": "q423",
+  "texto_base": "A fachada de uma casinha de brinquedo é formada por um quadrado de 6 cm de lado e, em cima, um triângulo de base 6 cm e altura 2 cm.",
+  "enunciado": "Qual é a área da fachada?",
+  "alternativas": [
+   "38 cm²",
+   "48 cm²",
+   "36 cm²",
+   "42 cm²"
+  ]
+ },
+ {
+  "chave": "q424",
+  "texto_base": "Uma cruz foi montada com 5 quadrados iguais, de 2 cm de lado, sem sobreposição.",
+  "enunciado": "Qual é a área da cruz?",
+  "alternativas": [
+   "20 cm²",
+   "10 cm²",
+   "40 cm²",
+   "25 cm²"
+  ]
+ },
+ {
+  "chave": "q425",
+  "texto_base": "De uma placa retangular de 10 cm por 6 cm, foi recortado um furo quadrado de 2 cm de lado.",
+  "enunciado": "Qual é a área que sobrou da placa?",
+  "alternativas": [
+   "58 cm²",
+   "56 cm²",
+   "60 cm²",
+   "52 cm²"
+  ]
+ },
+ {
+  "chave": "q426",
+  "texto_base": "Um canteiro tem a forma de um trapézio que pode ser dividido em um retângulo de 6 m por 4 m e um triângulo de base 2 m e altura 4 m.",
+  "enunciado": "Qual é a área do canteiro?",
+  "alternativas": [
+   "26 m²",
+   "32 m²",
+   "24 m²",
+   "28 m²"
+  ]
+ },
+ {
+  "chave": "q427",
+  "texto_base": "A planta de uma sala em L é um retângulo de 8 m por 6 m do qual falta um canto de 3 m por 2 m. Lia calculou 8 × 6 − 3 × 2. Rui dividiu a sala em dois retângulos e calculou 8 × 4 + 5 × 2.",
+  "enunciado": "Quem chegou à área certa?",
+  "alternativas": [
+   "Os dois, pois ambos chegam a 42 m².",
+   "Só Lia, pois descontou o canto.",
+   "Só Rui, pois somou as partes.",
+   "Nenhum, pois a área é 48 m²."
+  ]
+ },
+ {
+  "chave": "q428",
+  "texto_base": "O número π é a razão entre o contorno de qualquer circunferência e o seu diâmetro.",
+  "enunciado": "Qual é o valor aproximado de π usado com mais frequência na escola?",
+  "alternativas": [
+   "31,4",
+   "2,14",
+   "3,14",
+   "1,41"
+  ]
+ },
+ {
+  "chave": "q429",
+  "texto_base": "Uma tampa de panela tem 10 cm de diâmetro. Use π ≈ 3,14.",
+  "enunciado": "Qual é, aproximadamente, o comprimento do contorno da tampa?",
+  "alternativas": [
+   "31,4 cm",
+   "13,14 cm",
+   "62,8 cm",
+   "15,7 cm"
+  ]
+ },
+ {
+  "chave": "q430",
+  "texto_base": "A roda-gigante do parque tem 20 m de raio. Use π ≈ 3.",
+  "enunciado": "Quantos metros uma cadeira percorre numa volta completa?",
+  "alternativas": [
+   "120 m",
+   "60 m",
+   "40 m",
+   "1 200 m"
+  ]
+ },
+ {
+  "chave": "q431",
+  "texto_base": "O contorno de uma lata de leite mede 62,8 cm. Use π ≈ 3,14.",
+  "enunciado": "Quanto mede o diâmetro da lata?",
+  "alternativas": [
+   "20 cm",
+   "10 cm",
+   "197,2 cm",
+   "31,4 cm"
+  ]
+ },
+ {
+  "chave": "q432",
+  "texto_base": "Pedro mediu três tampas com barbante e dividiu o contorno pelo diâmetro de cada uma. Achou 3,1; 3,2 e 3,15.",
+  "enunciado": "Por que ele não achou exatamente 3,14 nas três?",
+  "alternativas": [
+   "Por erros de medida; a razão é a mesma em toda circunferência.",
+   "Porque cada tampa tem um valor de π diferente.",
+   "Porque π só vale para circunferências grandes.",
+   "Porque ele deveria dividir o diâmetro pelo contorno."
+  ]
+ }
+]

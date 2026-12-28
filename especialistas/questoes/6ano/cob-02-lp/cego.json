@@ -1,0 +1,530 @@
+[
+ {
+  "chave": "q337",
+  "texto_base": "Frase: \"Depois do treino, o menino devorou o lanche.\"",
+  "enunciado": "O que o verbo \"devorou\" indica, em vez de \"comeu\"?",
+  "alternativas": [
+   "Que ele não gostou do lanche",
+   "Que ele comeu bem devagar",
+   "Que ele dividiu o lanche",
+   "Que ele comeu muito depressa"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "As palavras \"casa\", \"lar\", \"residência\" e \"barraco\" têm sentidos próximos, mas não são usadas nas mesmas situações.",
+  "enunciado": "Em qual frase \"residência\" é a escolha mais adequada?",
+  "alternativas": [
+   "A residência de papelão caiu com a chuva.",
+   "Depois da viagem, que bom voltar à residência!",
+   "Informe no formulário o endereço da sua residência.",
+   "Mãe, já cheguei na residência, pode abrir!"
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Num texto sobre a enchente, o jornal trocou \"muitas famílias saíram de casa\" por \"muitas famílias fugiram de casa\".",
+  "enunciado": "Que efeito a troca de \"saíram\" por \"fugiram\" produz?",
+  "alternativas": [
+   "Deixa o texto mais neutro e sem emoção.",
+   "Mostra que as famílias saíram para passear.",
+   "Reforça a ideia de perigo e de pressa.",
+   "Indica que as famílias voltaram logo."
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "Frase: \"O ator famoso chegou ao teatro.\"",
+  "enunciado": "Como fica a expressão \"o ator famoso\" no feminino?",
+  "alternativas": [
+   "a atora famosa",
+   "a atriz famosa",
+   "a ator famosa",
+   "a atriz famoso"
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Frase: \"Elas cantavam no coral da igreja.\"",
+  "enunciado": "O verbo \"cantavam\" está em que pessoa, número e tempo?",
+  "alternativas": [
+   "1ª pessoa do plural, no passado",
+   "3ª pessoa do plural, no passado",
+   "3ª pessoa do singular, no presente",
+   "3ª pessoa do plural, no futuro"
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "Mensagem da avó para a neta: \"Que vestidinho lindinho você ganhou!\"",
+  "enunciado": "O que os diminutivos indicam nessa frase?",
+  "alternativas": [
+   "Carinho e entusiasmo da avó",
+   "Que o vestido é muito pequeno",
+   "Que o vestido é feio",
+   "Que a neta é um bebê"
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "Os modos do verbo mostram se a frase expressa certeza, desejo ou ordem.",
+  "enunciado": "Qual frase expressa um desejo, com o verbo no subjuntivo?",
+  "alternativas": [
+   "Choveu muito ontem à noite.",
+   "Tomara que chova amanhã.",
+   "Chove todo dia em junho.",
+   "Leve o guarda-chuva hoje."
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Frase 1: \"Se eu tivesse dinheiro, viajaria para Maragogi.\"\nFrase 2: \"Tenho dinheiro e vou viajar para Maragogi.\"",
+  "enunciado": "Qual é a diferença de sentido entre as frases?",
+  "alternativas": [
+   "A 1 imagina uma hipótese; a 2 afirma um plano certo.",
+   "A 1 afirma um plano certo; a 2 imagina uma hipótese.",
+   "As duas dizem que a pessoa já viajou.",
+   "As duas são ordens para alguém viajar."
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Manual de um aparelho: \"Conecte o cabo e ligue o aparelho.\"\nUm aluno reescreveu: \"Você conecta o cabo e liga o aparelho.\"",
+  "enunciado": "O que muda com a reescrita?",
+  "alternativas": [
+   "As ações passam a ser do passado.",
+   "O texto passa a expressar um desejo.",
+   "A instrução direta vira uma descrição.",
+   "O sentido fica exatamente o mesmo."
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Frase: \"A turma do 6º ano ___ ao museu na sexta-feira.\" (verbo ir, no passado)",
+  "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "foram",
+   "foi",
+   "fomos",
+   "fui"
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Frase: \"Os livros e a revista ficaram ___ na mesa da varanda.\" (molhado)",
+  "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "molhada",
+   "molhados",
+   "molhado",
+   "molhadas"
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "A professora pediu que a turma escolhesse a frase escrita de acordo com a norma-padrão.",
+  "enunciado": "Qual frase segue a norma-padrão?",
+  "alternativas": [
+   "Chegaram as cartas que esperávamos.",
+   "Chegou as cartas que esperávamos.",
+   "Chegaram a carta que esperávamos.",
+   "Chegou as carta que esperávamos."
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Algumas orações são ligadas só por vírgula, sem palavra de ligação.",
+  "enunciado": "Qual período tem orações separadas apenas por vírgulas?",
+  "alternativas": [
+   "Abri a porta porque fazia calor.",
+   "Abri a porta e entrei na sala.",
+   "Abri a porta, entrei, acendi a luz.",
+   "Quando abri a porta, ele entrou."
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Período: \"O sol nasceu, os galos cantaram, a fazenda acordou.\"",
+  "enunciado": "O que separa as orações desse período?",
+  "alternativas": [
+   "A palavra \"e\"",
+   "Vírgulas",
+   "Pontos finais",
+   "A palavra \"porque\""
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Lia escreveu três frases: \"Lavei a louça. Varri a casa. Arrumei a cama.\" Ela quer juntar tudo num só período, sem usar palavra de ligação.",
+  "enunciado": "Qual reescrita faz isso?",
+  "alternativas": [
+   "Lavei a louça e varri a casa e arrumei a cama.",
+   "Lavei a louça, varri a casa, arrumei a cama.",
+   "Lavei a louça porque varri a casa e a cama.",
+   "Lavei a louça. Depois varri. Depois arrumei."
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Período: \"Faltou luz, a geladeira desligou, o sorvete derreteu.\"",
+  "enunciado": "Que relação há entre as orações, mesmo sem palavra de ligação?",
+  "alternativas": [
+   "Cada fato causa o seguinte, em sequência.",
+   "Os fatos são opostos uns aos outros.",
+   "Os fatos acontecem em lugares diferentes.",
+   "Não há nenhuma relação entre os fatos."
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Período: \"Estudei muito, tirei nota boa.\"",
+  "enunciado": "Que palavra pode ligar as orações sem mudar o sentido?",
+  "alternativas": [
+   "mas",
+   "por isso",
+   "embora",
+   "ou"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "Trecho de um conto de suspense: \"A porta rangeu, a vela apagou, alguém respirou atrás dela.\"",
+  "enunciado": "Por que o autor juntou as orações só com vírgulas?",
+  "alternativas": [
+   "Para acelerar o ritmo e aumentar a tensão",
+   "Para mostrar que os fatos não têm ligação",
+   "Para deixar a cena mais calma e lenta",
+   "Para evitar que o leitor sinta medo"
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "Frase: \"A professora explicou a matéria, e os alunos anotaram tudo.\"",
+  "enunciado": "Quantos verbos há na frase?",
+  "alternativas": [
+   "4",
+   "1",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Na gramática, a oração é um enunciado organizado de um jeito próprio.",
+  "enunciado": "A oração se organiza em torno de:",
+  "alternativas": [
+   "um ponto final",
+   "um substantivo",
+   "uma vírgula",
+   "um verbo"
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "Mensagem: \"Mãe, já arrumei a mochila, escovei os dentes e estou pronto.\"",
+  "enunciado": "Quantas orações tem esse período?",
+  "alternativas": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "A professora pediu um período com exatamente duas orações.",
+  "enunciado": "Qual período atende ao pedido?",
+  "alternativas": [
+   "Saímos, corremos, voltamos.",
+   "Saímos logo cedo.",
+   "Quando a chuva parou, saímos.",
+   "Depois da chuva, saímos para a praça."
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Lia quer escrever um período com quatro orações.",
+  "enunciado": "Qual período ela pode usar?",
+  "alternativas": [
+   "Acordei, levantei e saí.",
+   "Acordei cedo e saí de casa.",
+   "De manhã cedo, saí de casa.",
+   "Acordei, levantei, tomei café e saí."
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "Bilhete na geladeira: \"Cheguei. Fui ao mercado. Volto logo.\"",
+  "enunciado": "Quantos períodos e quantas orações tem o bilhete?",
+  "alternativas": [
+   "3 períodos e 1 oração",
+   "1 período e 3 orações",
+   "3 períodos e 3 orações",
+   "2 períodos e 3 orações"
+  ]
+ },
+ {
+  "chave": "q361",
+  "texto_base": "Frase: \"O ônibus da escola chegou atrasado.\"",
+  "enunciado": "Como se classifica esse período?",
+  "alternativas": [
+   "Simples, sem nenhum verbo",
+   "Composto, com dois verbos",
+   "Simples, com um só verbo",
+   "Composto, com três verbos"
+  ]
+ },
+ {
+  "chave": "q362",
+  "texto_base": "Período composto é o que tem duas ou mais orações.",
+  "enunciado": "Qual destes períodos é composto?",
+  "alternativas": [
+   "A sala estava cheia.",
+   "Entrei na sala e sentei.",
+   "Os alunos do 6º ano.",
+   "Na sala, todos quietos."
+  ]
+ },
+ {
+  "chave": "q363",
+  "texto_base": "Frase: \"Os alunos do 6º ano visitaram o museu da cidade no sábado.\"",
+  "enunciado": "A frase é período simples ou composto, e por quê?",
+  "alternativas": [
+   "Simples, porque tem um só verbo.",
+   "Composto, porque é uma frase longa.",
+   "Composto, porque fala de muitos alunos.",
+   "Simples, porque não tem vírgula."
+  ]
+ },
+ {
+  "chave": "q364",
+  "texto_base": "Duas frases: \"Rui estudou.\" e \"Rui passou de ano.\"",
+  "enunciado": "Qual reescrita junta as duas num período composto?",
+  "alternativas": [
+   "Rui estudou e passou de ano.",
+   "Rui, estudioso, passou de ano.",
+   "Rui passou de ano com estudo.",
+   "O estudo de Rui no ano."
+  ]
+ },
+ {
+  "chave": "q365",
+  "texto_base": "Períodos:\n1. Choveu.\n2. Choveu e esfriou.\n3. O dia amanheceu frio.\n4. Saí quando parou de chover.",
+  "enunciado": "Quantos desses períodos são simples?",
+  "alternativas": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "chave": "q366",
+  "texto_base": "Um aluno disse: \"O período 'Os meninos e as meninas da turma correram no pátio' é composto, porque tem dois sujeitos.\"",
+  "enunciado": "O aluno está certo?",
+  "alternativas": [
+   "Sim: toda frase longa é composta.",
+   "Sim: dois sujeitos formam duas orações.",
+   "Não: há um só verbo, então é simples.",
+   "Não: ele é composto por ter vírgula."
+  ]
+ },
+ {
+  "chave": "q367",
+  "texto_base": "A turma discutiu como reconhecer períodos simples e compostos.",
+  "enunciado": "Qual afirmação é verdadeira?",
+  "alternativas": [
+   "Período simples tem até cinco palavras.",
+   "Todo período longo é um período composto.",
+   "Todo período com vírgula é composto.",
+   "Todo período composto tem mais de um verbo."
+  ]
+ },
+ {
+  "chave": "q368",
+  "texto_base": "Texto: \"Ana e Bia foram à praia de Pajuçara. Elas voltaram só no fim da tarde.\"",
+  "enunciado": "A palavra \"Elas\" retoma:",
+  "alternativas": [
+   "a tarde",
+   "a praia",
+   "Ana e Bia",
+   "Pajuçara"
+  ]
+ },
+ {
+  "chave": "q369",
+  "texto_base": "Discurso direto: A diretora avisou: \"Amanhã não haverá aula.\"",
+  "enunciado": "Qual é a forma em discurso indireto?",
+  "alternativas": [
+   "A diretora avisou que amanhã não haverá aula?",
+   "A diretora avisou: amanhã não haverá aula.",
+   "A diretora avisou que no dia seguinte não haveria aula.",
+   "A diretora: \"No dia seguinte não haveria aula.\""
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "Texto: \"O cajueiro do quintal é antigo. A árvore foi plantada pelo bisavô de Caio. Hoje, o velho cajueiro dá frutos todo verão.\"",
+  "enunciado": "Por que o autor usou \"a árvore\" e \"o velho cajueiro\"?",
+  "alternativas": [
+   "Para retomar sem repetir e acrescentar informação",
+   "Para falar de três árvores diferentes",
+   "Para mostrar que o texto é uma notícia",
+   "Para esconder de que árvore se trata"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "Aviso no mural: \"Atenção: a reunião de pais começa às 8h.\"",
+  "enunciado": "Para que servem os dois-pontos depois de \"Atenção\"?",
+  "alternativas": [
+   "Marcar o fim de uma pergunta",
+   "Anunciar a informação que vem depois",
+   "Separar os itens de uma lista",
+   "Mostrar a fala de um personagem"
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "Vocativo é o nome usado para chamar alguém. Ele vem separado por vírgula.",
+  "enunciado": "Qual frase usa a vírgula corretamente com o vocativo?",
+  "alternativas": [
+   "Pedro, venha jantar agora.",
+   "Pedro venha, jantar agora.",
+   "Pedro venha jantar, agora.",
+   "Pedro venha jantar agora."
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "Frase sem pontuação: \"Maria disse a professora está atrasada\"",
+  "enunciado": "Em qual versão quem está atrasada é Maria, segundo a professora?",
+  "alternativas": [
+   "Maria, disse a professora, está atrasada.",
+   "Maria disse: a professora está atrasada.",
+   "Maria disse que a professora está atrasada.",
+   "Maria disse a professora: está atrasada?"
+  ]
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Alguns antônimos se formam com um prefixo, como em \"ligar\" e \"desligar\".",
+  "enunciado": "Qual é o antônimo de \"fazer\" formado com prefixo?",
+  "alternativas": [
+   "fazedor",
+   "refazer",
+   "perfazer",
+   "desfazer"
+  ]
+ },
+ {
+  "chave": "q375",
+  "texto_base": "O quarto de Rui está sempre organizado. O do irmão, nunca.",
+  "enunciado": "Qual palavra, formada com prefixo, descreve o quarto do irmão?",
+  "alternativas": [
+   "reorganizado",
+   "desorganizado",
+   "organizadinho",
+   "superorganizado"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "Os pares abaixo foram formados com prefixos.",
+  "enunciado": "Qual par NÃO é formado por antônimos?",
+  "alternativas": [
+   "fazer e desfazer",
+   "ler e reler",
+   "capaz e incapaz",
+   "legal e ilegal"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "Os prefixos \"im-\" e \"in-\" formam antônimos, como em \"impossível\" e \"infeliz\".",
+  "enunciado": "Por que se escreve \"impossível\" com M?",
+  "alternativas": [
+   "Porque a palavra é longa",
+   "Porque vem antes de P",
+   "Porque vem antes de vogal",
+   "Porque é palavra feminina"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "Frase: \"A letra da carta estava tão ruim que ficou ___.\" (antônimo de \"legível\")",
+  "enunciado": "Qual palavra completa a frase?",
+  "alternativas": [
+   "relegível",
+   "inlegível",
+   "deslegível",
+   "ilegível"
+  ]
+ },
+ {
+  "chave": "q379",
+  "texto_base": "Em \"desleal\" e \"desligar\", o \"des-\" é um prefixo que dá a ideia de oposição.",
+  "enunciado": "Em qual palavra o \"des\" do começo NÃO é prefixo de oposição?",
+  "alternativas": [
+   "descobrir",
+   "desarrumar",
+   "desenho",
+   "desconfiar"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "Palavra: \"irregular\", o contrário de \"regular\".",
+  "enunciado": "Como se explica o começo \"ir-\" dessa palavra?",
+  "alternativas": [
+   "É um prefixo que indica movimento para dentro.",
+   "É o prefixo \"re-\", que indica repetição.",
+   "É o prefixo \"in-\", que vira \"ir-\" antes de R.",
+   "Não tem prefixo: é uma palavra simples."
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "Palavra: \"beija-flor\".",
+  "enunciado": "Como essa palavra foi formada?",
+  "alternativas": [
+   "Por composição, juntando duas palavras",
+   "Por derivação, com um prefixo",
+   "Por derivação, com um sufixo",
+   "Ela não foi formada de outras"
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Palavra: \"sapataria\".",
+  "enunciado": "De que palavra ela se forma, e como?",
+  "alternativas": [
+   "De pata, com prefixo e sufixo",
+   "De sapato e aria, duas palavras",
+   "De sapo, com o sufixo -taria",
+   "De sapato, com o sufixo -aria"
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Grupos de palavras:",
+  "enunciado": "Qual grupo tem só palavras derivadas?",
+  "alternativas": [
+   "girassol, felizmente, desligar",
+   "leiteiro, guarda-roupa, desligar",
+   "leiteiro, felizmente, desligar",
+   "leiteiro, felizmente, pontapé"
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "A palavra \"planalto\" foi formada de \"plano\" e \"alto\".",
+  "enunciado": "Por que ela é composta, e não derivada?",
+  "alternativas": [
+   "Foi formada só pelo acréscimo de letras.",
+   "Tem um prefixo que indica posição alta.",
+   "Tem um sufixo que indica lugar plano.",
+   "Junta duas palavras que têm sentido próprio."
+  ]
+ }
+]

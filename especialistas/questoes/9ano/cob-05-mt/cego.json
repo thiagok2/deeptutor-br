@@ -1,0 +1,333 @@
+[
+ {
+  "chave": "q100",
+  "texto_base": "Ao descrever um terreno, um engenheiro disse que ele tem a forma de um quadrilátero com apenas um par de lados paralelos.",
+  "enunciado": "Que nome recebe esse quadrilátero?",
+  "alternativas": [
+   "Retângulo",
+   "Paralelogramo",
+   "Trapézio",
+   "Losango"
+  ]
+ },
+ {
+  "chave": "q101",
+  "texto_base": "Um quadrilátero tem os quatro lados com a mesma medida, mas nenhum de seus ângulos é reto.",
+  "enunciado": "Esse quadrilátero é um",
+  "alternativas": [
+   "losango.",
+   "quadrado.",
+   "retângulo.",
+   "trapézio."
+  ]
+ },
+ {
+  "chave": "q102",
+  "texto_base": "Paralelogramos, retângulos, losangos e quadrados têm algumas propriedades em comum e outras não.",
+  "enunciado": "Qual propriedade vale para todo retângulo, mas não vale para todo paralelogramo?",
+  "alternativas": [
+   "Os lados opostos são paralelos.",
+   "As diagonais têm a mesma medida.",
+   "Os lados opostos têm a mesma medida.",
+   "Os ângulos opostos têm a mesma medida."
+  ]
+ },
+ {
+  "chave": "q103",
+  "texto_base": "Lia desenhou um quadrilátero cujas diagonais se cortam ao meio e são perpendiculares entre si, mas têm medidas diferentes.",
+  "enunciado": "Que quadrilátero Lia desenhou?",
+  "alternativas": [
+   "Um retângulo que não é quadrado.",
+   "Um losango que não é quadrado.",
+   "Um quadrado.",
+   "Um trapézio."
+  ]
+ },
+ {
+  "chave": "q104",
+  "texto_base": "O quadrilátero PQRS da figura é um trapézio isósceles: os lados SR e PQ são paralelos, e os lados PS e QR têm a mesma medida. O ângulo do vértice P mede 65°.",
+  "enunciado": "Quanto mede o ângulo do vértice S?",
+  "alternativas": [
+   "130°",
+   "65°",
+   "25°",
+   "115°"
+  ],
+  "figura": "figura-q104.png"
+ },
+ {
+  "chave": "q105",
+  "texto_base": "Num paralelogramo, um dos ângulos mede o dobro do ângulo vizinho a ele.",
+  "enunciado": "Quais são as medidas dos ângulos desse paralelogramo?",
+  "alternativas": [
+   "90°, 180°, 90° e 180°",
+   "45°, 90°, 45° e 90°",
+   "30°, 60°, 30° e 60°",
+   "60°, 120°, 60° e 120°"
+  ]
+ },
+ {
+  "chave": "q106",
+  "texto_base": "Um sistema com duas equações do 1º grau com duas incógnitas não tem nenhuma solução.",
+  "enunciado": "Como ficam as retas que representam essas equações no plano cartesiano?",
+  "alternativas": [
+   "Perpendiculares.",
+   "Concorrentes num só ponto.",
+   "Coincidentes.",
+   "Paralelas e distintas."
+  ]
+ },
+ {
+  "chave": "q107",
+  "texto_base": "Considere o sistema formado pelas equações x + y = 5 e x − y = 1.",
+  "enunciado": "Qual ponto pertence às duas retas que representam esse sistema?",
+  "alternativas": [
+   "(2, 3)",
+   "(3, 2)",
+   "(5, 1)",
+   "(1, 5)"
+  ]
+ },
+ {
+  "chave": "q108",
+  "texto_base": "As retas r e s da figura representam as equações de um sistema do 1º grau. A reta r passa pelos pontos (0, 4) e (4, 0); a reta s passa pela origem e pelo ponto (2, 2).",
+  "enunciado": "Qual sistema está representado na figura?",
+  "alternativas": [
+   "{x + y = 0; y = 4}",
+   "{x − y = 4; y = x}",
+   "{x + y = 4; y = −x}",
+   "{x + y = 4; y = x}"
+  ],
+  "figura": "figura-q108.png"
+ },
+ {
+  "chave": "q109",
+  "texto_base": "As equações y = 2x + 1 e y = 2x − 3 formam um sistema do 1º grau.",
+  "enunciado": "O que se pode afirmar sobre as retas e o sistema?",
+  "alternativas": [
+   "As retas se cruzam na origem, e a solução é (0, 0).",
+   "As retas se cruzam num ponto, e o sistema tem uma solução.",
+   "As retas coincidem, e o sistema tem infinitas soluções.",
+   "As retas são paralelas, e o sistema não tem solução."
+  ]
+ },
+ {
+  "chave": "q110",
+  "texto_base": "Considere o sistema formado pelas equações 2x + 4y = 8 e x + 2y = 4.",
+  "enunciado": "Como são as retas desse sistema e quantas soluções ele tem?",
+  "alternativas": [
+   "Paralelas; nenhuma solução.",
+   "Coincidentes; infinitas soluções.",
+   "Concorrentes; uma solução.",
+   "Perpendiculares; uma solução."
+  ]
+ },
+ {
+  "chave": "q111",
+  "texto_base": "Na figura, a reta r representa a equação y = x + 1 e a reta s representa a equação y = −x + 5.",
+  "enunciado": "Qual afirmação sobre o sistema formado por essas equações é correta?",
+  "alternativas": [
+   "O sistema tem infinitas soluções, porque as retas se cruzam.",
+   "A solução é (3, 2), o ponto onde as retas se cruzam.",
+   "O sistema não tem solução, porque as retas têm inclinações diferentes.",
+   "A solução é (2, 3), o ponto onde as retas se cruzam."
+  ],
+  "figura": "figura-q111.png"
+ },
+ {
+  "chave": "q112",
+  "texto_base": "Paulo comprou 2,5 kg de carne no açougue. O quilo custava R$ 38,00.",
+  "enunciado": "Quanto Paulo pagou?",
+  "alternativas": [
+   "R$ 95,00",
+   "R$ 76,00",
+   "R$ 40,50",
+   "R$ 950,00"
+  ]
+ },
+ {
+  "chave": "q113",
+  "texto_base": "Uma receita de pão leva 3/4 de xícara de leite. Rita vai fazer só metade da receita.",
+  "enunciado": "Quanto de leite ela vai usar?",
+  "alternativas": [
+   "3/8 de xícara",
+   "3/2 de xícara",
+   "1/4 de xícara",
+   "6/8 de xícara"
+  ]
+ },
+ {
+  "chave": "q114",
+  "texto_base": "Uma corda de 12,6 m foi cortada em 3 pedaços iguais. Depois, de cada pedaço, Tito cortou 0,8 m para fazer um laço.",
+  "enunciado": "Quanto mede cada pedaço depois do corte do laço?",
+  "alternativas": [
+   "3,6 m",
+   "4,2 m",
+   "11,8 m",
+   "3,4 m"
+  ]
+ },
+ {
+  "chave": "q115",
+  "texto_base": "Numa pesquisa sobre o esporte preferido, 2/5 dos estudantes escolheram futebol, 1/4 escolheu vôlei e os demais escolheram outros esportes.",
+  "enunciado": "Que fração dos estudantes escolheu outros esportes?",
+  "alternativas": [
+   "13/20",
+   "7/20",
+   "3/9",
+   "3/20"
+  ]
+ },
+ {
+  "chave": "q116",
+  "texto_base": "Lúcia gastou 1/3 do salário com o aluguel e 1/4 do que restou com o mercado. Ainda sobraram R$ 1 200,00.",
+  "enunciado": "Qual é o salário de Lúcia?",
+  "alternativas": [
+   "R$ 2 880,00",
+   "R$ 2 400,00",
+   "R$ 1 800,00",
+   "R$ 4 800,00"
+  ]
+ },
+ {
+  "chave": "q117",
+  "texto_base": "Um tanque estava com 0,6 de sua capacidade ocupada com água. Depois que foram usados 45 litros, a água passou a ocupar 0,35 da capacidade.",
+  "enunciado": "Qual é a capacidade do tanque?",
+  "alternativas": [
+   "11,25 litros",
+   "75 litros",
+   "180 litros",
+   "225 litros"
+  ]
+ },
+ {
+  "chave": "q118",
+  "texto_base": "O gráfico mostra a temperatura máxima, em graus Celsius, em cada dia de uma semana numa cidade.",
+  "enunciado": "Em que dia a temperatura máxima foi mais alta?",
+  "alternativas": [
+   "Quarta-feira",
+   "Quinta-feira",
+   "Segunda-feira",
+   "Sexta-feira"
+  ],
+  "figura": "figura-q118.png"
+ },
+ {
+  "chave": "q119",
+  "texto_base": "A tabela mostra quantos estudantes há em cada turma do 9º ano de uma escola.",
+  "enunciado": "Quantos estudantes a turma maior tem a mais que a turma menor?",
+  "alternativas": [
+   "3",
+   "7",
+   "35",
+   "4"
+  ],
+  "figura": "figura-q119.png"
+ },
+ {
+  "chave": "q120",
+  "texto_base": "A tabela mostra o esporte preferido dos estudantes de uma escola, separados pelo turno em que estudam.",
+  "enunciado": "Quantos estudantes, ao todo, preferem vôlei?",
+  "alternativas": [
+   "18",
+   "32",
+   "14",
+   "44"
+  ],
+  "figura": "figura-q120.png"
+ },
+ {
+  "chave": "q121",
+  "texto_base": "O gráfico mostra quantos livros Davi leu em cada mês, de janeiro a abril.",
+  "enunciado": "Quantos livros Davi leu, em média, por mês?",
+  "alternativas": [
+   "5",
+   "28",
+   "9",
+   "7"
+  ],
+  "figura": "figura-q121.png"
+ },
+ {
+  "chave": "q122",
+  "texto_base": "Os gráficos mostram quantas bicicletas uma loja vendeu de janeiro a abril, em 2025 e em 2026.",
+  "enunciado": "Em que mês as vendas mais aumentaram de 2025 para 2026?",
+  "alternativas": [
+   "Fevereiro",
+   "Março",
+   "Abril",
+   "Janeiro"
+  ],
+  "figura": "figura-q122.png"
+ },
+ {
+  "chave": "q123",
+  "texto_base": "O gráfico mostra a receita (o que entrou) e a despesa (o que saiu) de uma cooperativa, em mil reais, de janeiro a maio.",
+  "enunciado": "Em quantos desses meses a despesa foi maior que a receita?",
+  "alternativas": [
+   "2",
+   "1",
+   "3",
+   "5"
+  ],
+  "figura": "figura-q123.png"
+ },
+ {
+  "chave": "q124",
+  "texto_base": "Na reta numérica da figura, cada unidade foi dividida ao meio.",
+  "enunciado": "Que número o ponto P representa?",
+  "alternativas": [
+   "2,5",
+   "1,2",
+   "1,5",
+   "0,5"
+  ],
+  "figura": "figura-q124.png"
+ },
+ {
+  "chave": "q125",
+  "texto_base": "Na reta numérica da figura, cada unidade foi dividida em 4 partes iguais, e estão marcados os pontos M, N, T e R.",
+  "enunciado": "Qual ponto representa o número 0,25?",
+  "alternativas": [
+   "T",
+   "N",
+   "M",
+   "R"
+  ],
+  "figura": "figura-q125.png"
+ },
+ {
+  "chave": "q126",
+  "texto_base": "Os números −1,2; 0,8; −0,3 e 1,5 foram marcados numa reta numérica.",
+  "enunciado": "Qual deles fica mais perto do zero?",
+  "alternativas": [
+   "1,5",
+   "0,8",
+   "−1,2",
+   "−0,3"
+  ]
+ },
+ {
+  "chave": "q127",
+  "texto_base": "O número −7/3 vai ser marcado numa reta numérica.",
+  "enunciado": "Entre quais números inteiros ele fica?",
+  "alternativas": [
+   "Entre −3 e −2",
+   "Entre −2 e −1",
+   "Entre 2 e 3",
+   "Entre −7 e −3"
+  ]
+ },
+ {
+  "chave": "q128",
+  "texto_base": "Na reta numérica da figura, cada unidade foi dividida em 4 partes iguais.",
+  "enunciado": "Que fração o ponto Q representa?",
+  "alternativas": [
+   "−5/4",
+   "−1/4",
+   "−3/4",
+   "3/4"
+  ],
+  "figura": "figura-q128.png"
+ }
+]

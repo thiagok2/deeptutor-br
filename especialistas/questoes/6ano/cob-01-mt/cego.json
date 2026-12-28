@@ -1,0 +1,376 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "Na reportagem sobre o estádio, o repórter disse: \"Doze mil e quarenta e cinco torcedores foram ao jogo.\"",
+  "enunciado": "Como se escreve esse número com algarismos?",
+  "alternativas": [
+   "12 045",
+   "12 450",
+   "1 245",
+   "120 045"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "Na papelaria, o mesmo caderno aparece com quatro preços em lojas diferentes: R$ 12,90; R$ 12,09; R$ 12,99; R$ 12,50.",
+  "enunciado": "Qual é o preço mais baixo?",
+  "alternativas": [
+   "R$ 12,99",
+   "R$ 12,90",
+   "R$ 12,50",
+   "R$ 12,09"
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Quatro garrafas de água têm 3,5 litros; 3,05 litros; 3,45 litros e 3,4 litros.",
+  "enunciado": "Qual é a ordem do menor para o maior?",
+  "alternativas": [
+   "3,05 < 3,45 < 3,4 < 3,5",
+   "3,5 < 3,4 < 3,45 < 3,05",
+   "3,4 < 3,5 < 3,05 < 3,45",
+   "3,05 < 3,4 < 3,45 < 3,5"
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "Rafa disse: \"2,40 é maior que 2,4, porque tem mais algarismos.\"",
+  "enunciado": "O que se pode dizer sobre a fala de Rafa?",
+  "alternativas": [
+   "Está certa: 2,40 tem um algarismo a mais.",
+   "Está errada: o zero no fim não muda o valor.",
+   "Está errada: 2,4 é maior que 2,40.",
+   "Está certa: 40 é maior que 4."
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "O número de alunos de uma escola é 4 572.",
+  "enunciado": "Qual é o valor do algarismo 5 nesse número?",
+  "alternativas": [
+   "5",
+   "500",
+   "50",
+   "5 000"
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "No livro de histórias, o último capítulo está numerado em algarismos romanos: XIV.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "16",
+   "14",
+   "6",
+   "114"
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "O carro de Seu João já rodou 70 307 quilômetros.",
+  "enunciado": "Quanto vale cada algarismo 7 nesse número?",
+  "alternativas": [
+   "70 000 e 7",
+   "7 e 7",
+   "700 e 7",
+   "70 000 e 70"
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "Na placa de inauguração da biblioteca está escrito o ano em algarismos romanos: MMXXVI.",
+  "enunciado": "Em que ano a biblioteca foi inaugurada?",
+  "alternativas": [
+   "2016",
+   "2026",
+   "2024",
+   "1026"
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Um número tem 25 centenas e 3 unidades, e nada mais.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "2 503",
+   "253",
+   "25 003",
+   "2 530"
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "Os antigos egípcios escreviam números repetindo símbolos: um bastão valia 1, um calcanhar valia 10 e uma corda enrolada valia 100. Não havia zero nem valor por posição.",
+  "enunciado": "Quantos símbolos eles usavam para escrever 325?",
+  "alternativas": [
+   "3",
+   "10",
+   "325",
+   "8"
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "Lia disse: \"No nosso sistema, com só dez algarismos, de 0 a 9, dá para escrever qualquer número natural.\"",
+  "enunciado": "Por que isso é possível?",
+  "alternativas": [
+   "Os números grandes são escritos com letras.",
+   "O valor do algarismo muda com a posição.",
+   "Cada número tem um símbolo só dele.",
+   "Só se escrevem números até 9 999."
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Para a reforma da escola, um caminhão entregou 1 250 tijolos de manhã e 875 tijolos à tarde.",
+  "enunciado": "Quantos tijolos foram entregues no dia?",
+  "alternativas": [
+   "2 125",
+   "1 125",
+   "2 025",
+   "375"
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "A biblioteca recebeu 144 livros novos e vai guardá-los em 6 caixas, com a mesma quantidade em cada uma.",
+  "enunciado": "Quantos livros vão em cada caixa?",
+  "alternativas": [
+   "864",
+   "138",
+   "150",
+   "24"
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "De Maceió a Recife, o ônibus percorre 255 km. Ele já andou 98 km e vai andar mais 60 km até a próxima parada.",
+  "enunciado": "Depois dessa parada, quantos quilômetros ainda faltarão?",
+  "alternativas": [
+   "157",
+   "97",
+   "217",
+   "37"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Para calcular 25 × 36 de cabeça, Bia pensou: \"25 × 4 = 100, e depois faço 100 × 9.\"",
+  "enunciado": "Qual é o resultado, e por que o jeito de Bia funciona?",
+  "alternativas": [
+   "900, porque 36 é igual a 4 + 9",
+   "900, porque 36 é igual a 4 × 9",
+   "225, porque 25 × 9 é igual a 225",
+   "3 600, porque 100 × 36 é 3 600"
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "Fluxograma \"Par ou ímpar?\"\n1. Leia um número natural.\n2. Pergunta: o último algarismo é 0, 2, 4, 6 ou 8?\n3. Se a resposta for sim, escreva PAR. Se for não, escreva ÍMPAR.\n4. Fim.",
+  "enunciado": "Seguindo o fluxograma com o número 347, o que se escreve?",
+  "alternativas": [
+   "ÍMPAR, porque o número é maior que 100",
+   "PAR, porque o primeiro algarismo é 3",
+   "PAR, porque o número tem 4 no meio",
+   "ÍMPAR, porque o último algarismo é 7"
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Fluxograma da professora:\n1. Divida o número por 2.\n2. Pergunta: o resto deu 0?\n3. Sim: o número é PAR. Não: o número é ÍMPAR.",
+  "enunciado": "Que caminho se segue com o número 58?",
+  "alternativas": [
+   "Resto 1, então ÍMPAR",
+   "Resto 0, então PAR",
+   "Resto 0, então ÍMPAR",
+   "Resto 8, então PAR"
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Num fluxograma, a caixa em forma de losango traz uma pergunta que só pode ser respondida com sim ou não.",
+  "enunciado": "Qual pergunta pode estar no losango de um fluxograma que decide se o número é par?",
+  "alternativas": [
+   "O número é maior que 100?",
+   "O número termina em 0, 2, 4, 6 ou 8?",
+   "O número tem dois algarismos?",
+   "O número é um número primo?"
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Caio escreveu os passos de um fluxograma, mas eles ficaram fora de ordem:\n(I) Escreva PAR ou ÍMPAR.\n(II) Leia o número.\n(III) Veja se o resto da divisão por 2 é zero.",
+  "enunciado": "Qual é a ordem certa dos passos?",
+  "alternativas": [
+   "II, I, III",
+   "I, II, III",
+   "III, II, I",
+   "II, III, I"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Rui fez este fluxograma:\n1. Leia o número.\n2. Pergunta: o número termina em 0?\n3. Sim: PAR. Não: ÍMPAR.",
+  "enunciado": "Com qual número o fluxograma de Rui dá a resposta errada?",
+  "alternativas": [
+   "35",
+   "20",
+   "14",
+   "7"
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Fluxograma da tia de Duda:\n1. Leia o número.\n2. Tire 2 dele, de novo e de novo, até sobrar 0 ou 1.\n3. Se sobrar 0: PAR. Se sobrar 1: ÍMPAR.",
+  "enunciado": "Começando com 9, quantas vezes se tira 2, e qual é a resposta?",
+  "alternativas": [
+   "9 vezes; ÍMPAR",
+   "4 vezes; PAR",
+   "5 vezes; ÍMPAR",
+   "4 vezes; ÍMPAR"
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Ana tem um fluxograma que decide se um número é par, com a pergunta \"o último algarismo é 0, 2, 4, 6 ou 8?\". Ela quer adaptá-lo para decidir se o número é múltiplo de 5.",
+  "enunciado": "Que pergunta deve ficar no lugar da antiga?",
+  "alternativas": [
+   "O número tem cinco algarismos?",
+   "O número termina em 0, 2, 4, 6 ou 8?",
+   "O número termina em 0 ou em 5?",
+   "A soma dos algarismos dá 5?"
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Dois alunos fizeram fluxogramas para decidir se um número é par.\nFluxograma 1: pergunta \"o último algarismo é par?\"\nFluxograma 2: pergunta \"o primeiro algarismo é par?\"",
+  "enunciado": "Qual deles funciona para qualquer número?",
+  "alternativas": [
+   "Nenhum, pois é preciso dividir por 2",
+   "Só o 2, pois o primeiro algarismo vale mais",
+   "Os dois, pois olham algarismos do número",
+   "Só o 1, pois o último algarismo decide"
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Um número é divisível por 5 quando termina em 0 ou em 5.",
+  "enunciado": "Qual destes números é divisível por 5?",
+  "alternativas": [
+   "251",
+   "152",
+   "135",
+   "523"
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "A escola vai levar 132 alunos à olimpíada e quer formar grupos de 4, sem sobrar ninguém. Um número é divisível por 4 quando os dois últimos algarismos formam um número divisível por 4.",
+  "enunciado": "Dá para formar os grupos? Quantos?",
+  "alternativas": [
+   "Não, sobra 1 aluno",
+   "Sim, 32 grupos",
+   "Não, sobram 2 alunos",
+   "Sim, 33 grupos"
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Um número composto tem mais de dois divisores.",
+  "enunciado": "Qual destes números é composto?",
+  "alternativas": [
+   "21",
+   "13",
+   "29",
+   "2"
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Decompor um número em fatores primos é escrevê-lo como produto só de números primos.",
+  "enunciado": "Qual é a decomposição de 36 em fatores primos?",
+  "alternativas": [
+   "6 × 6",
+   "4 × 9",
+   "2 × 2 × 3 × 3",
+   "2 × 18"
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "No número 4_2 falta o algarismo das dezenas. O número completo deve ser divisível por 2 e por 3.",
+  "enunciado": "Qual algarismo pode ocupar o espaço?",
+  "alternativas": [
+   "4",
+   "1",
+   "3",
+   "5"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Os múltiplos de um número são os resultados da tabuada dele.",
+  "enunciado": "Quais são os quatro primeiros múltiplos de 6, sem contar o zero?",
+  "alternativas": [
+   "6, 16, 26 e 36",
+   "1, 2, 3 e 6",
+   "6, 12, 18 e 24",
+   "12, 24, 36 e 48"
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Os divisores de um número são os números que o dividem sem deixar resto.",
+  "enunciado": "Quais são todos os divisores de 12?",
+  "alternativas": [
+   "1, 2, 3, 4, 5 e 6",
+   "1, 2, 3, 4, 6 e 12",
+   "2, 4, 6, 8, 10 e 12",
+   "12, 24, 36, 48, 60 e 72"
+  ]
+ },
+ {
+  "chave": "q331",
+  "texto_base": "Na granja, os ovos são vendidos em caixas de 12. Hoje foram recolhidos 60 ovos.",
+  "enunciado": "Dá para encher caixas sem sobrar ovo? Quantas?",
+  "alternativas": [
+   "Não, sobram 2 ovos",
+   "Sim, 6 caixas",
+   "Não, sobram 6 ovos",
+   "Sim, 5 caixas"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "A professora quer um número que esteja tanto na tabuada do 4 quanto na tabuada do 6.",
+  "enunciado": "Qual destes números serve?",
+  "alternativas": [
+   "10",
+   "18",
+   "16",
+   "36"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Tiago disse: \"Todo múltiplo de 6 também é múltiplo de 3.\"",
+  "enunciado": "Tiago está certo?",
+  "alternativas": [
+   "Sim, porque 6 = 2 × 3",
+   "Não, porque 6 é par e 3 é ímpar",
+   "Sim, mas só para números pares",
+   "Não, porque 15 não é múltiplo de 6"
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "O auditório tem 30 cadeiras. A professora quer arrumá-las em filas com a mesma quantidade de cadeiras, com mais de uma fila e mais de uma cadeira por fila.",
+  "enunciado": "Quantas filas ela pode formar?",
+  "alternativas": [
+   "2, 3, 4, 5 ou 6",
+   "2, 3, 5, 6, 10 ou 15",
+   "3, 5 ou 10",
+   "2, 4, 6, 8 ou 10"
+  ]
+ }
+]

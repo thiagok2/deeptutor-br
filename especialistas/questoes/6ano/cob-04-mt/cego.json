@@ -1,0 +1,343 @@
+[
+ {
+  "chave": "q406",
+  "texto_base": "Uma jarra de suco tem 2 litros. Um litro tem 1 000 mililitros.",
+  "enunciado": "Quantos mililitros cabem na jarra?",
+  "alternativas": [
+   "20 000",
+   "200",
+   "20",
+   "2 000"
+  ]
+ },
+ {
+  "chave": "q407",
+  "texto_base": "Em Maceió, de manhã o termômetro marcava 22 °C. À tarde, a temperatura subiu 9 graus e, à noite, caiu 5 graus em relação à tarde.",
+  "enunciado": "Qual era a temperatura à noite?",
+  "alternativas": [
+   "36 °C",
+   "26 °C",
+   "31 °C",
+   "18 °C"
+  ]
+ },
+ {
+  "chave": "q408",
+  "texto_base": "Uma caixa d'água tem a forma de um bloco com 2 m de comprimento, 3 m de largura e 2 m de altura. Ela vai ser preenchida, sem sobrar espaço, com cubos imaginários de 1 m de lado.",
+  "enunciado": "Quantos cubos de 1 m de lado cabem na caixa?",
+  "alternativas": [
+   "6",
+   "7",
+   "12",
+   "24"
+  ]
+ },
+ {
+  "chave": "q409",
+  "texto_base": "Ana abriu a tesoura formando um ângulo de 30°, e Bia abriu a dela formando um ângulo de 45°.",
+  "enunciado": "Qual tesoura está mais aberta?",
+  "alternativas": [
+   "A de Bia",
+   "A de Ana",
+   "As duas igualmente",
+   "Não dá para saber"
+  ]
+ },
+ {
+  "chave": "q410",
+  "texto_base": "Os ângulos recebem nomes de acordo com a abertura, comparada com o ângulo reto, de 90°.",
+  "enunciado": "Como se chama um ângulo menor que o ângulo reto?",
+  "alternativas": [
+   "Agudo",
+   "Obtuso",
+   "Raso",
+   "Completo"
+  ]
+ },
+ {
+  "chave": "q411",
+  "texto_base": "Rui desenhou um ângulo no caderno. Depois, com a régua, prolongou os dois lados do ângulo, deixando-os bem mais compridos.",
+  "enunciado": "O que aconteceu com a medida do ângulo?",
+  "alternativas": [
+   "Não mudou",
+   "Aumentou",
+   "Diminuiu",
+   "Dobrou"
+  ]
+ },
+ {
+  "chave": "q412",
+  "texto_base": "A professora escreveu no quadro quatro ângulos: 95°, 15°, 180° e 60°.",
+  "enunciado": "Qual é a ordem do menor para o maior?",
+  "alternativas": [
+   "15°, 60°, 95°, 180°",
+   "180°, 95°, 60°, 15°",
+   "15°, 95°, 60°, 180°",
+   "60°, 15°, 95°, 180°"
+  ]
+ },
+ {
+  "chave": "q413",
+  "texto_base": "Davi foi abrindo o compasso até as duas pernas ficarem formando uma linha reta.",
+  "enunciado": "Que ângulo as pernas do compasso formam?",
+  "alternativas": [
+   "Reto, de 90°",
+   "Raso, de 180°",
+   "Agudo, de 45°",
+   "Completo, de 360°"
+  ]
+ },
+ {
+  "chave": "q414",
+  "texto_base": "Léo desenhou no quadro um ângulo de 40° com lados de 50 cm. No caderno, desenhou um ângulo de 40° com lados de 5 cm. Ele disse: \"O ângulo do quadro é maior.\"",
+  "enunciado": "Léo está certo?",
+  "alternativas": [
+   "Não; os dois têm a mesma abertura.",
+   "Sim; os lados do quadro são maiores.",
+   "Sim; ele é dez vezes maior.",
+   "Não; o do caderno é o maior."
+  ]
+ },
+ {
+  "chave": "q415",
+  "texto_base": "Na escola há duas rampas de acesso. Uma faz um ângulo de 10° com o chão, e a outra faz um ângulo de 25°.",
+  "enunciado": "Qual rampa é mais inclinada, e quantos graus a mais?",
+  "alternativas": [
+   "A de 10°, com 15° a mais",
+   "A de 25°, com 15° a mais",
+   "A de 25°, com 35° a mais",
+   "São iguais, pois as duas sobem"
+  ]
+ },
+ {
+  "chave": "q416",
+  "texto_base": "Uma volta completa tem 360°.",
+  "enunciado": "Quantos graus tem um quarto de volta?",
+  "alternativas": [
+   "180°",
+   "45°",
+   "90°",
+   "25°"
+  ]
+ },
+ {
+  "chave": "q417",
+  "texto_base": "Lia está de frente para o norte. Ela gira meia volta.",
+  "enunciado": "Para onde Lia fica de frente?",
+  "alternativas": [
+   "Leste",
+   "Sul",
+   "Oeste",
+   "Norte"
+  ]
+ },
+ {
+  "chave": "q418",
+  "texto_base": "A roda-gigante do parque deu 3/4 de volta e parou.",
+  "enunciado": "Quantos graus a roda girou?",
+  "alternativas": [
+   "300°",
+   "180°",
+   "270°",
+   "75°"
+  ]
+ },
+ {
+  "chave": "q419",
+  "texto_base": "No relógio, o ponteiro das horas estava apontando para o 12 e andou até apontar para o 4. Entre dois números seguidos do relógio há 30°.",
+  "enunciado": "Quantos graus o ponteiro girou?",
+  "alternativas": [
+   "120°",
+   "4°",
+   "40°",
+   "90°"
+  ]
+ },
+ {
+  "chave": "q420",
+  "texto_base": "No skate, a manobra \"540\" recebe esse nome porque o skatista gira 540° no ar.",
+  "enunciado": "Quantas voltas o skatista dá nessa manobra?",
+  "alternativas": [
+   "Duas voltas inteiras",
+   "Cinco voltas e meia",
+   "Uma volta e meia",
+   "Uma volta e um quarto"
+  ]
+ },
+ {
+  "chave": "q421",
+  "texto_base": "O transferidor comum, em forma de meia-lua, mede ângulos.",
+  "enunciado": "Até quantos graus vai a escala do transferidor comum?",
+  "alternativas": [
+   "90°",
+   "180°",
+   "360°",
+   "100°"
+  ]
+ },
+ {
+  "chave": "q422",
+  "texto_base": "Para medir um ângulo com o transferidor, é preciso posicioná-lo de um jeito certo.",
+  "enunciado": "Onde se coloca o centro do transferidor?",
+  "alternativas": [
+   "Em qualquer ponto",
+   "Na ponta de um lado",
+   "No meio de um lado",
+   "No vértice do ângulo"
+  ]
+ },
+ {
+  "chave": "q423",
+  "texto_base": "Com o centro do transferidor no vértice, um lado do ângulo ficou sobre o 0 e o outro passou pela marca 65.",
+  "enunciado": "Quanto mede o ângulo?",
+  "alternativas": [
+   "180°",
+   "115°",
+   "0°",
+   "65°"
+  ]
+ },
+ {
+  "chave": "q424",
+  "texto_base": "O transferidor tem duas escalas. Um lado de um ângulo agudo está sobre o 0 da escala de fora. O outro lado passa pela marca que mostra 40 na escala de fora e 140 na de dentro.",
+  "enunciado": "Quanto mede o ângulo?",
+  "alternativas": [
+   "40°",
+   "140°",
+   "100°",
+   "180°"
+  ]
+ },
+ {
+  "chave": "q425",
+  "texto_base": "Duda colocou o transferidor no vértice, mas nenhum dos lados ficou sobre o 0: um lado passa pela marca 20 e o outro pela marca 75, na mesma escala.",
+  "enunciado": "Quanto mede o ângulo?",
+  "alternativas": [
+   "95°",
+   "55°",
+   "75°",
+   "20°"
+  ]
+ },
+ {
+  "chave": "q426",
+  "texto_base": "Gabi precisa medir um ângulo de mais de 180°, mas o transferidor dela só vai até 180°. Ela mediu a parte que falta para completar a volta e achou 130°.",
+  "enunciado": "Quanto mede o ângulo de Gabi?",
+  "alternativas": [
+   "50°",
+   "130°",
+   "310°",
+   "230°"
+  ]
+ },
+ {
+  "chave": "q427",
+  "texto_base": "O esquadro da turma tem ângulos de 90°, 60° e 30°. Rafa juntou, lado a lado, o canto de 60° de um esquadro e o canto de 90° de outro, com o mesmo vértice.",
+  "enunciado": "Que ângulo se forma juntando os dois cantos?",
+  "alternativas": [
+   "150°",
+   "30°",
+   "120°",
+   "180°"
+  ]
+ },
+ {
+  "chave": "q428",
+  "texto_base": "A planta baixa é o desenho de uma casa usado por pedreiros e arquitetos.",
+  "enunciado": "De que posição a casa é vista na planta baixa?",
+  "alternativas": [
+   "De lado, como no quintal",
+   "De frente, como na rua",
+   "De cima, sem o telhado",
+   "De baixo, como do chão"
+  ]
+ },
+ {
+  "chave": "q429",
+  "texto_base": "Na planta da casa, cada 1 cm do desenho vale 1 m de verdade. A sala aparece no desenho com 4 cm por 3 cm.",
+  "enunciado": "Quais são as medidas reais da sala?",
+  "alternativas": [
+   "4 m por 3 m",
+   "40 m por 30 m",
+   "4 cm por 3 cm",
+   "1 m por 1 m"
+  ]
+ },
+ {
+  "chave": "q430",
+  "texto_base": "Na planta de um apartamento, cada 1 cm do desenho vale 2 m. O quarto aparece com 3 cm por 2 cm.",
+  "enunciado": "Qual é a área real do quarto?",
+  "alternativas": [
+   "24 m²",
+   "6 m²",
+   "12 m²",
+   "10 m²"
+  ]
+ },
+ {
+  "chave": "q431",
+  "texto_base": "Nas plantas baixas, as portas aparecem desenhadas com um quarto de círculo saindo da parede.",
+  "enunciado": "O que esse quarto de círculo mostra?",
+  "alternativas": [
+   "Para que lado a porta abre",
+   "A altura da porta",
+   "O tamanho da maçaneta",
+   "O material da porta"
+  ]
+ },
+ {
+  "chave": "q432",
+  "texto_base": "Na planta de uma casa, cada 1 cm vale 1 m. Um quarto aparece com 3 cm por 4 cm. Nele vão ficar uma cama de 2 m por 1 m e um guarda-roupa de 2 m por 0,6 m.",
+  "enunciado": "Quanto de piso fica livre no quarto?",
+  "alternativas": [
+   "8,8 m²",
+   "9 m²",
+   "12 m²",
+   "10,8 m²"
+  ]
+ },
+ {
+  "chave": "q433",
+  "texto_base": "Um canteiro quadrado tem 10 m de lado. A escola vai fazer outro canteiro quadrado com o lado reduzido à metade.",
+  "enunciado": "O que acontece com o perímetro do novo canteiro?",
+  "alternativas": [
+   "Continua igual",
+   "Fica com a metade",
+   "Fica 4 vezes menor",
+   "Fica com o dobro"
+  ]
+ },
+ {
+  "chave": "q434",
+  "texto_base": "Um quadrado tem 4 m de lado e 16 m² de área. O lado vai passar a medir o triplo.",
+  "enunciado": "Qual será a nova área?",
+  "alternativas": [
+   "64 m²",
+   "48 m²",
+   "36 m²",
+   "144 m²"
+  ]
+ },
+ {
+  "chave": "q435",
+  "texto_base": "O tapete quadrado da sala tem lado de 2 m. A loja vende um tapete quadrado menor, com a metade do lado.",
+  "enunciado": "Como fica a área do tapete menor, comparada à do maior?",
+  "alternativas": [
+   "Fica 4 vezes maior",
+   "Fica 2 vezes menor",
+   "Continua igual",
+   "Fica 4 vezes menor"
+  ]
+ },
+ {
+  "chave": "q436",
+  "texto_base": "A escola vai cercar com tela e cobrir de grama um canteiro quadrado. O projeto mudou: o lado passou de 3 m para 4 m.",
+  "enunciado": "Quanto aumentam a tela e a grama?",
+  "alternativas": [
+   "Tela: 16 m a mais; grama: 16 m² a mais",
+   "Tela: 1 m a mais; grama: 1 m² a mais",
+   "Tela: 4 m a mais; grama: 4 m² a mais",
+   "Tela: 4 m a mais; grama: 7 m² a mais"
+  ]
+ }
+]

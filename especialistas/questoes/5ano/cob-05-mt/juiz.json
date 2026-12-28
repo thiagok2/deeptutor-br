@@ -1,0 +1,250 @@
+{
+ "q116": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "1/4 confere com a figura (4 partes, 1 cinza); nível 3 é exatamente 'associar 1/4'; distratores conferem."
+ },
+ "q117": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "2/5 confere (balões 2 e 4 cinza de 5); nível 4 = parte-todo com até 5 figuras; distratores conferem."
+ },
+ "q118": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3/4 confere (copos 1, 2 e 4 cinza); distratores 1/4, 3/1, 4/3 conferem."
+ },
+ "q119": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "5/8 confere (8 tábuas, 5 cinza); nível 5 = polígono em 8 partes ou mais; distratores conferem."
+ },
+ "q120": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "9−4=5, 5/9; nível 6 = parte-todo sem figura; distratores conferem. Bloom ANALISAR aceito pelo passo do complemento."
+ },
+ "q121": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "3÷4=3/4 (fração como quociente); nível 6 plausível; distratores plausíveis."
+ },
+ "q122": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "7+3+7+3=20; área 21, 10 e 17 conferem; nível 7 = perímetro de retângulo com medidas explícitas."
+ },
+ "q123": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "5+2+5+2=14; 7, 10, 12 conferem; figura bate."
+ },
+ "q124": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "4×3 quadradinhos, 14 lados ×2 = 28 m; 14, 24 (12×2) e 12 conferem; nível 8 plausível pela escala de 2 m."
+ },
+ "q125": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Perímetros 14 e 16, diferença 2; 6 (áreas 16−10), 30 (soma) e 1 (5−4) conferem; figura bate."
+ },
+ "q126": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "6×2: perímetro 16; 12 (área), 8 e 14 conferem; figura bate."
+ },
+ "q127": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "L: 5+2+3+2+2+4=18; área 14, 15 e 9 conferem; nível 9 = perímetro de polígono não convexo."
+ },
+ "q128": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "4+3+2=9; figura bate; distratores 8, 10, 3 plausíveis."
+ },
+ "q129": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "4 inteiros + 2 metades = 5; 6, 4 e 8 (4+2×2) conferem; figura bate."
+ },
+ "q130": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "12−9=3; 12, 9, 21 conferem; figura bate."
+ },
+ "q131": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "8×5=40 m²; perímetro 26, 13 e 35 conferem; nível 5 = área de terreno retangular na malha."
+ },
+ "q132": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "m² é a unidade de área; nível 6 = reconhecer m²; distratores de outras grandezas."
+ },
+ "q133": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "6 quadradinhos ×4 = 24 m²; 6, 12 e 10 (perímetro) conferem; figura bate."
+ },
+ "q134": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "4×6=24; 12, 15 e 48 (8×6) conferem; nível 8 = área após mudar uma dimensão."
+ },
+ "q135": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Meninas: maio 20 é o maior; abril (maior dos meninos) e junho (16) conferem; nível 3 = colunas duplas."
+ },
+ "q136": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Quarta = 60; 50, 45 e 6 conferem com a figura."
+ },
+ "q137": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "40+25=65; 15, 40 e 150 (soma de todas) conferem com a figura."
+ },
+ "q138": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "18−6=12; 18, 6 e 4 (18−14) conferem; nível 6 = comparar alturas de colunas."
+ },
+ "q139": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. O texto-base já diz 'a quarta parte escolheu vôlei', então não é preciso ler o gráfico (mede só 40÷4). Correção do texto_base: 'Os 40 estudantes do 5º ano escolheram o esporte preferido. O gráfico de setores mostra o resultado.' Nota: 'No gráfico, o vôlei ocupa a quarta parte do círculo: 40 ÷ 4 = 10 (A). ...' (resto igual). Contas e figura conferem."
+ },
+ "q140": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Leão vence jogos 1 e 3 = 2; 11 (3+2+5+1), 4 e 1 conferem; nível 8 = colunas duplas."
+ },
+ "q141": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Gráfico II = −2, 0, 3, 5, 1; I troca 8h/10h, III troca sinais, IV positivo às 4h, conforme figura; nível 9 exato."
+ },
+ "q142": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Contas conferem (12 050−3 875=8 175; +1 200=9 375; 6 975, 17 125 e 8 175 conferem), mas é problema com mais de uma transformação, não cálculo direto. Novo descritor: D19. Nota: 'Descritor D19 (nível 8). ...' (resto igual)."
+ },
+ "q143": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 36÷4=9 e distratores (32, 40, 144) conferem, mas D19 é adição/subtração; problema de divisão (repartição) é D20. Novo descritor: D20. Nota: 'Descritor D20 (nível 4). 36 ÷ 4 = 9 (B). ...' (resto igual)."
+ },
+ "q144": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Não há duas representações do mesmo número; é fração parte-todo sem figura. Novo descritor: D24 (nível 6 continua). Nota: 'Descritor D24 (nível 6). Uma de duas partes iguais é a metade: 1/2 (B). ...' (resto igual). Distratores conferem."
+ },
+ "q145": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. 0,5 = 1/2 confere e distratores conferem, mas a escala põe 'associar ½ à forma decimal' no nível 8. Novo nível: 8. Nota: 'Descritor D21 (nível 8). ...' (resto igual)."
+ },
+ "q146": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "100% = turma toda, 0 faltaram; 25, 100 e 75 conferem; nível 5 plausível (100% é mais fácil que 25%/50%)."
+ }
+}

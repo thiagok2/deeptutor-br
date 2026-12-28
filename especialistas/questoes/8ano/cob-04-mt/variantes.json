@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "q411",
+    "id": "N8-MT-411",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para traçar a mediatriz do segmento PQ, Davi abriu o compasso com mais da metade de PQ e traçou um arco com centro em P e outro, com a mesma abertura, com centro em Q. Os arcos se cruzaram em dois pontos, um acima e outro abaixo do segmento.",
+    "enunciado": "Como Davi obtém a mediatriz?",
+    "alternativas": [
+      "Ligando os dois pontos de cruzamento com a régua",
+      "Ligando P a um dos pontos onde os arcos se cruzam",
+      "Traçando um novo arco com centro no meio de PQ",
+      "Ligando os pontos em que cada arco cruza PQ"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "EF08MA15 (nível 2). A reta que passa pelos dois cruzamentos é a mediatriz (A). B dá um segmento inclinado. C não define a reta. D usa pontos sobre o próprio segmento."
+  }
+]

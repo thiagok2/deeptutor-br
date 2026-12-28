@@ -1,0 +1,194 @@
+{
+ "q001": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3428=3M4C2D8U"
+ },
+ "q003": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7254: 2 na centena=200"
+ },
+ "q004": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4091: centena=0"
+ },
+ "q005": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "36718: UM=6"
+ },
+ "q006": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6M0C5D3U=6053"
+ },
+ "q007": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2DM4UM7C0D1U=24701"
+ },
+ "q008": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50208: 5 ordens, 5 na DM"
+ },
+ "q009": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "30000+4000+200+9=34209"
+ },
+ "q010": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "52380-50000-380=2000"
+ },
+ "q011": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5000+700+3=5703"
+ },
+ "q012": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3450/10=345"
+ },
+ "q014": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4700/100=47"
+ },
+ "q015": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "405060=4x100000+5x1000+6x10"
+ },
+ "q016": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "200000+30000+800+4=230804"
+ },
+ "q017": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12+7=19"
+ },
+ "q018": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "35-12=23"
+ },
+ "q020": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "120-75=45"
+ },
+ "q021": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "80-25=55"
+ },
+ "q022": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "42500-18760=23740"
+ },
+ "q023": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "150+75-40=185"
+ },
+ "q024": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1245+380-215=1410"
+ },
+ "q025": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10-6,50=3,50"
+ },
+ "q026": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1,25+8,50=9,75"
+ },
+ "q027": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3,75+4,50=8,25"
+ },
+ "q028": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50-32,80=17,20"
+ },
+ "q029": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "15,40-9,90=5,50"
+ },
+ "q031": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2,75-1,40=1,35"
+ },
+ "q002": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2 306 = 2 000 + 300 + 6"
+ },
+ "q013": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "300 x 10 x R$ 1 = R$ 3 000"
+ },
+ "q019": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "48 - 30 = 18"
+ },
+ "q030": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2,35 + 1,80 + 0,90 = 5,05"
+ },
+ "q032": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4,15 - 3,80 = 0,35"
+ }
+}

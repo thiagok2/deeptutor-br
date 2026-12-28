@@ -1,0 +1,194 @@
+{
+  "q346": {
+    "resposta": "B",
+    "justificativa": "Em ordem alfabética: bode, gato, macaco, tatu; tatu vem por último.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q347": {
+    "resposta": "B",
+    "justificativa": "'bolo' fica entre 'bola' e 'bolso' (bola < bolo < bolso); boca vem antes e bote/bico fora do intervalo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q348": {
+    "resposta": "A",
+    "justificativa": "'Cravou os olhos no mágico' equivale a fixar o olhar, sentido 2.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q349": {
+    "resposta": "C",
+    "justificativa": "Rede cheia de peixes puxada por pescador é o tecido de fios para pescar, sentido 1.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q350": {
+    "resposta": "B",
+    "justificativa": "'Correram' é forma conjugada; a entrada do verbo no dicionário é o infinitivo 'correr'.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q351": {
+    "resposta": "B",
+    "justificativa": "Banco encalhado perto da praia é monte de areia no fundo, sentido 3.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q354": {
+    "resposta": "A",
+    "justificativa": "A parte do pedido traz o que se solicita ('Pedimos que...'); as outras são problema, data e despedida.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q355": {
+    "resposta": "D",
+    "justificativa": "O rascunho tem destinatário, problema, despedida e assinatura, mas não pede nenhuma providência.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q356": {
+    "resposta": "D",
+    "justificativa": "A Carta 2 relata o problema com dados e pede com educação; a 1 é agressiva e vaga.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q357": {
+    "resposta": "B",
+    "justificativa": "Título de notícia informa fato real e objetivo; os demais são conto, instrução e propaganda.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q359": {
+    "resposta": "D",
+    "justificativa": "O fato já aconteceu na terça, então o verbo vai ao passado: visitou.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q360": {
+    "resposta": "C",
+    "justificativa": "Notícia relata o fato sem opinião pessoal; 'eu achei' e 'meu amigo' são impressões.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q362": {
+    "resposta": "B",
+    "justificativa": "O texto diz que é o macho que carrega os ovos na bolsa.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q363": {
+    "resposta": "A",
+    "justificativa": "O texto todo trata do bocejo e das ideias de por que ele ocorre.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q364": {
+    "resposta": "A",
+    "justificativa": "O texto explica que as formigas seguem o cheiro deixado pela que achou comida.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q365": {
+    "resposta": "B",
+    "justificativa": "Espinhos que são 'folhas modificadas' = folhas que mudaram de forma (finas, em espinho).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q366": {
+    "resposta": "C",
+    "justificativa": "O morcego se orienta pelo eco; sem ouvir, não captaria o eco e bateria nas coisas.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q367": {
+    "resposta": "D",
+    "justificativa": "Na linha do papagaio a tabela mostra 50 anos.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q368": {
+    "resposta": "C",
+    "justificativa": "A tabela mostra a quantidade de água em sangue, músculos e ossos.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q369": {
+    "resposta": "C",
+    "justificativa": "Só a tabela dá o número de luas de Marte (2); as demais ideias estão no texto.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q370": {
+    "resposta": "A",
+    "justificativa": "Maio (340) tem mais chuva que setembro (110); novembro (50) é o mês mais seco, não setembro.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q371": {
+    "resposta": "B",
+    "justificativa": "110 - 70 = 40 km/h.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q373": {
+    "resposta": "A",
+    "justificativa": "Os parênteses com pontos separam as sílabas da palavra.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q374": {
+    "resposta": "D",
+    "justificativa": "Falta a classe gramatical (substantivo) antes da definição; o exemplo vem depois dela.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q375": {
+    "resposta": "B",
+    "justificativa": "Definição de verbete descreve o que é a coisa, sem opinião nem memória pessoal.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q376": {
+    "resposta": "B",
+    "justificativa": "O verbete tem sílabas, classe e exemplo, mas falta a definição.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q352": {
+    "resposta": "A",
+    "justificativa": "A abertura da carta é o vocativo que nomeia o destinatário; as demais são despedida, pedido e relato.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q353": {
+    "resposta": "B",
+    "justificativa": "A frase relata o problema (lixo sem recolhimento), que é a parte de apresentação do problema da carta de reclamação.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q358": {
+    "resposta": "C",
+    "justificativa": "Só a opção C traz quem (4º ano), quando (sexta) e onde (pátio) de forma específica.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q361": {
+    "resposta": "C",
+    "justificativa": "A versão 2 informa quando, quem, o quê e onde com dados, como a abertura de notícia pede.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q372": {
+    "resposta": "A",
+    "justificativa": "Comparar tipo de lixo com tempo de decomposição é dado em duas colunas: tabela.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q377": {
+    "resposta": "B",
+    "justificativa": "O verbete 1 tem separação silábica, classe gramatical, definição e exemplo, estrutura de dicionário.",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

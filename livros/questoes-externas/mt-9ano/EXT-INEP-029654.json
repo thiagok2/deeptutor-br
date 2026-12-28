@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-029654",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D3",
+ "nivel": 7,
+ "bloom": "APLICAR",
+ "texto_base": "As armações tipo tesouras correspondem ao sistema de vigas estruturais  que sustentam os telhados das casas e são, geralmente, executadas com barras situadas num plano e ligadas umas ao outras em forma de triângulos interligados apoiadas nas extremidades. Fabrício percebeu que as tesouras das vigas do telhado da sua casa formavam um triângulo retângulo que tinha um ângulo de 68°.",
+ "enunciado": "Quanto mede o terceiro ângulo?",
+ "alternativas": [
+  "22°",
+  "45°",
+  "56°",
+  "158°"
+ ],
+ "gabarito": "A",
+ "nota_pedagogica": "Descritor D3 (nível 7). No triângulo retângulo um ângulo é 90°; a soma é 180°: 180° − 90° − 68° = 22° (A). D soma 90° + 68° = 158° e para aí. C faz (180° − 68°) ÷ 2 = 56°, como se o triângulo fosse isósceles. B chuta a metade do ângulo reto.",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_029654. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "A",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "180−90−68 = 22°."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "180 − 90 − 68 = 22° (A); nota agora explica as três erradas (158 soma, 56 isósceles, 45 metade do reto); item do INEP mantido como veio."
+  }
+ }
+}

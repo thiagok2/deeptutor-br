@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-025570",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D25",
+ "nivel": 6,
+ "bloom": "APLICAR",
+ "texto_base": null,
+ "enunciado": "Fazendo-se as operações indicadas em 0,74 + 0,5 – 1,5 obtém-se",
+ "alternativas": [
+  "– 0,64.",
+  "– 0,26.",
+  "0,26.",
+  "0,64."
+ ],
+ "gabarito": "B",
+ "nota_pedagogica": "Descritor D25 (nível 6). 0,74 + 0,5 = 1,24; 1,24 − 1,5 = −0,26 (B). C acerta a diferença e esquece o sinal. A e D vêm de alinhar mal as vírgulas, por exemplo tratando 0,5 como 0,05 e 1,5 como 0,15 (0,74 + 0,05 − 0,15 = 0,64, em D); A ainda troca o sinal.",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_025570. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "B",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "1,24 − 1,5 = −0,26."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "0,74 + 0,5 − 1,5 = −0,26; ok (nota de A/D incompleta: 0,64 sai de 0,74 + 0,05 − 0,15)."
+  }
+ }
+}

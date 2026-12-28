@@ -1,0 +1,351 @@
+[
+ {
+  "chave": "q211",
+  "texto_base": "Um triângulo tem os três lados com a mesma medida, 5 cm.",
+  "enunciado": "Quanto mede cada ângulo interno desse triângulo?",
+  "alternativas": [
+   "180°",
+   "90°",
+   "45°",
+   "60°"
+  ]
+ },
+ {
+  "chave": "q212",
+  "texto_base": "Um triângulo tem lados de 3 cm, 4 cm e 6 cm.",
+  "enunciado": "Qual é o maior ângulo desse triângulo?",
+  "alternativas": [
+   "Os três ângulos são iguais.",
+   "O ângulo oposto ao lado de 3 cm.",
+   "O ângulo oposto ao lado de 4 cm.",
+   "O ângulo oposto ao lado de 6 cm."
+  ]
+ },
+ {
+  "chave": "q213",
+  "texto_base": "Num triângulo retângulo, um dos ângulos agudos mede 35°.",
+  "enunciado": "Quanto mede o outro ângulo agudo?",
+  "alternativas": [
+   "145°",
+   "55°",
+   "35°",
+   "65°"
+  ]
+ },
+ {
+  "chave": "q214",
+  "texto_base": "Rui tem varetas de várias medidas e quer montar triângulos encostando as pontas de três varetas.",
+  "enunciado": "Com qual trio de varetas é possível montar um triângulo?",
+  "alternativas": [
+   "1 cm, 2 cm e 3 cm",
+   "2 cm, 3 cm e 6 cm",
+   "3 cm, 4 cm e 8 cm",
+   "4 cm, 5 cm e 7 cm"
+  ]
+ },
+ {
+  "chave": "q215",
+  "texto_base": "A roda de uma bicicleta tem 60 cm de diâmetro.",
+  "enunciado": "Quanto mede o raio dessa roda?",
+  "alternativas": [
+   "30 cm",
+   "120 cm",
+   "60 cm",
+   "15 cm"
+  ]
+ },
+ {
+  "chave": "q216",
+  "texto_base": "Numa circunferência, um segmento liga dois pontos da circunferência e passa pelo centro.",
+  "enunciado": "Que nome recebe esse segmento?",
+  "alternativas": [
+   "Arco",
+   "Raio",
+   "Diâmetro",
+   "Setor"
+  ]
+ },
+ {
+  "chave": "q217",
+  "texto_base": "Uma circunferência tem centro O e raio de 5 cm. Um ponto P está a 3 cm do centro O.",
+  "enunciado": "Onde fica o ponto P em relação à circunferência?",
+  "alternativas": [
+   "Na parte de fora.",
+   "Sobre a circunferência.",
+   "Na parte de dentro.",
+   "No centro."
+  ]
+ },
+ {
+  "chave": "q218",
+  "texto_base": "Na figura, duas circunferências se tocam em um único ponto, uma por fora da outra. A menor tem raio de 4 cm e a maior, raio de 6 cm.",
+  "enunciado": "Qual é a distância entre os centros O₁ e O₂?",
+  "alternativas": [
+   "10 cm",
+   "2 cm",
+   "20 cm",
+   "24 cm"
+  ],
+  "figura": "figura-q218.png"
+ },
+ {
+  "chave": "q219",
+  "texto_base": "Um canteiro tem a forma de um trapézio com bases de 10 m e 6 m e altura de 4 m.",
+  "enunciado": "Qual é a área do canteiro?",
+  "alternativas": [
+   "32 m²",
+   "64 m²",
+   "20 m²",
+   "240 m²"
+  ]
+ },
+ {
+  "chave": "q220",
+  "texto_base": "Uma placa triangular tem 12 cm de base e 5 cm de altura.",
+  "enunciado": "Qual é a área da placa?",
+  "alternativas": [
+   "60 cm²",
+   "30 cm²",
+   "17 cm²",
+   "34 cm²"
+  ]
+ },
+ {
+  "chave": "q221",
+  "texto_base": "Um terreno quadrado tem 10 m de lado. Um segundo terreno, também quadrado, tem 20 m de lado.",
+  "enunciado": "A área do segundo terreno é quantas vezes a área do primeiro?",
+  "alternativas": [
+   "20 vezes",
+   "2 vezes",
+   "8 vezes",
+   "4 vezes"
+  ]
+ },
+ {
+  "chave": "q222",
+  "texto_base": "A figura mostra a planta de um salão. Ele é um retângulo de 8 m por 6 m do qual foi tirado um canto em forma de triângulo retângulo, com catetos de 4 m e 3 m (partes tracejadas).",
+  "enunciado": "Qual é a área do salão?",
+  "alternativas": [
+   "36 m²",
+   "48 m²",
+   "42 m²",
+   "54 m²"
+  ],
+  "figura": "figura-q222.png"
+ },
+ {
+  "chave": "q223",
+  "texto_base": "Numa pesquisa sobre o esporte preferido, a turma registrou: futebol, 50%; vôlei, 25%; basquete, 25%. A figura mostra quatro gráficos de setores.",
+  "enunciado": "Qual gráfico representa esses dados de futebol, vôlei e basquete?",
+  "alternativas": [
+   "Gráfico II",
+   "Gráfico I",
+   "Gráfico III",
+   "Gráfico IV"
+  ],
+  "figura": "figura-q223.png"
+ },
+ {
+  "chave": "q224",
+  "texto_base": "Dos 30 estudantes de uma turma, 15 vão à escola de ônibus, 10 vão a pé e 5 vão de bicicleta. A figura mostra quatro gráficos de setores.",
+  "enunciado": "Qual gráfico representa esses dados?",
+  "alternativas": [
+   "Gráfico IV",
+   "Gráfico II",
+   "Gráfico III",
+   "Gráfico I"
+  ],
+  "figura": "figura-q224.png"
+ },
+ {
+  "chave": "q225",
+  "texto_base": "O gráfico de setores mostra o prato preferido de 40 pessoas que almoçam num restaurante.",
+  "enunciado": "Qual tabela corresponde ao gráfico?",
+  "alternativas": [
+   "Arroz: 20; Feijão: 10; Macarrão: 10",
+   "Arroz: 10; Feijão: 20; Macarrão: 10",
+   "Arroz: 20; Feijão: 15; Macarrão: 5",
+   "Arroz: 50; Feijão: 25; Macarrão: 25"
+  ],
+  "figura": "figura-q225.png"
+ },
+ {
+  "chave": "q226",
+  "texto_base": "Bia anotou numa lista quantos livros a biblioteca emprestou: segunda-feira, 3; terça-feira, 5; quarta-feira, 2. A figura mostra quatro gráficos de colunas.",
+  "enunciado": "Qual gráfico representa a lista de Bia?",
+  "alternativas": [
+   "Gráfico II",
+   "Gráfico I",
+   "Gráfico III",
+   "Gráfico IV"
+  ],
+  "figura": "figura-q226.png"
+ },
+ {
+  "chave": "q227",
+  "texto_base": "Uma torta redonda foi cortada em 2 partes iguais, e uma delas foi pintada na figura.",
+  "enunciado": "Que fração da torta está pintada?",
+  "alternativas": [
+   "1/3",
+   "2/1",
+   "1/2",
+   "2/2"
+  ],
+  "figura": "figura-q227.png"
+ },
+ {
+  "chave": "q228",
+  "texto_base": "Na aula, a professora falou a fração \"um terço\".",
+  "enunciado": "Como se escreve \"um terço\" com algarismos?",
+  "alternativas": [
+   "3/10",
+   "3/1",
+   "1/30",
+   "1/3"
+  ]
+ },
+ {
+  "chave": "q229",
+  "texto_base": "Uma barra de chocolate tem 4 pedaços iguais. Davi comeu 1 pedaço.",
+  "enunciado": "Que fração da barra Davi comeu?",
+  "alternativas": [
+   "1/4",
+   "4/1",
+   "1/3",
+   "3/4"
+  ]
+ },
+ {
+  "chave": "q230",
+  "texto_base": "Num estacionamento há carros e motos, 12 veículos ao todo. O número de carros é o dobro do número de motos. Chame de c os carros e de m as motos.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{c − m = 12; c = 2m}",
+   "{c + m = 12; m = 2c}",
+   "{c + m = 12; c = 2m}",
+   "{2c + m = 12; c = m}"
+  ]
+ },
+ {
+  "chave": "q231",
+  "texto_base": "Na cantina, 1 suco e 1 pão de queijo custam R$ 5,00. Já 2 sucos e 1 pão de queijo custam R$ 8,00. Chame de x o preço do suco e de y o preço do pão de queijo.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{x + y = 5; x + 2y = 8}",
+   "{x + y = 8; 2x + y = 5}",
+   "{x + y = 5; 2x + y = 8}",
+   "{x + y = 5; 2x + 2y = 8}"
+  ]
+ },
+ {
+  "chave": "q232",
+  "texto_base": "Num sítio há galinhas e porcos, 10 animais ao todo, e são 28 pés. Chame de g as galinhas e de p os porcos.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "{g + p = 10; 2g + 4p = 28}",
+   "{g + p = 28; 2g + 4p = 10}",
+   "{g + p = 10; 4g + 2p = 28}",
+   "{g + p = 10; g + p = 28}"
+  ]
+ },
+ {
+  "chave": "q233",
+  "texto_base": "Os números −0,4; −1,4; 0,4 e 1,4 foram escritos em cartões.",
+  "enunciado": "Qual deles fica entre −1 e 0 na reta numérica?",
+  "alternativas": [
+   "0,4",
+   "−1,4",
+   "−0,4",
+   "1,4"
+  ]
+ },
+ {
+  "chave": "q234",
+  "texto_base": "Na aula de Matemática, a professora escreveu no quadro a subtração 2,4 − 0,65 e pediu que a turma armasse a conta alinhando as vírgulas.",
+  "enunciado": "Qual é a diferença encontrada?",
+  "alternativas": [
+   "3,05",
+   "1,85",
+   "1,75",
+   "0,175"
+  ]
+ },
+ {
+  "chave": "q235",
+  "texto_base": "Uma garrafa de suco tem 1,5 litro. O suco é servido em copos de 0,25 litro.",
+  "enunciado": "Quantos copos dá para encher com 3 garrafas?",
+  "alternativas": [
+   "6",
+   "18",
+   "12",
+   "1,8"
+  ]
+ },
+ {
+  "chave": "q236",
+  "texto_base": "A ração guardada num abrigo dá para alimentar 10 cachorros durante 12 dias. Chegaram mais 5 cachorros, e todos comem a mesma quantidade por dia.",
+  "enunciado": "Para quantos dias a ração vai dar agora?",
+  "alternativas": [
+   "18 dias",
+   "8 dias",
+   "17 dias",
+   "7 dias"
+  ]
+ },
+ {
+  "chave": "q237",
+  "texto_base": "Cada sistema abaixo tem duas equações do 1º grau.",
+  "enunciado": "Qual sistema é representado por duas retas paralelas e distintas?",
+  "alternativas": [
+   "{x + y = 3; x − y = 5}",
+   "{x + y = 3; x + y = 5}",
+   "{x + y = 3; 2x + 2y = 6}",
+   "{y = x; y = −x}"
+  ]
+ },
+ {
+  "chave": "q238",
+  "texto_base": "Uma rampa vence uma altura de 5 m e ocupa 12 m no chão, na horizontal.",
+  "enunciado": "Qual é o comprimento da rampa?",
+  "alternativas": [
+   "169 m",
+   "17 m",
+   "7 m",
+   "13 m"
+  ]
+ },
+ {
+  "chave": "q239",
+  "texto_base": "Uma caixa tem a forma de um cubo com 5 cm de aresta.",
+  "enunciado": "Qual é o volume da caixa?",
+  "alternativas": [
+   "15 cm³",
+   "125 cm³",
+   "25 cm³",
+   "150 cm³"
+  ]
+ },
+ {
+  "chave": "q240",
+  "texto_base": "Uma viagem de ônibus durou 2,5 horas.",
+  "enunciado": "Quantos minutos durou a viagem?",
+  "alternativas": [
+   "250 minutos",
+   "150 minutos",
+   "25 minutos",
+   "125 minutos"
+  ]
+ },
+ {
+  "chave": "q241",
+  "texto_base": "A tabela mostra os preços de alguns produtos de uma papelaria.",
+  "enunciado": "Quanto Rafa gasta ao comprar 3 cadernos e 2 canetas?",
+  "alternativas": [
+   "R$ 36,00",
+   "R$ 15,50",
+   "R$ 34,50",
+   "R$ 43,00"
+  ],
+  "figura": "figura-q241.png"
+ }
+]

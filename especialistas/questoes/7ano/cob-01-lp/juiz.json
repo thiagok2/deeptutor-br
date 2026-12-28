@@ -1,0 +1,242 @@
+{
+ "q301": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Resposta literal em \"às margens do rio\"; B e C são lugares ausentes, D confunde a nascente (o que se protege) com o local. Lide/circunstância de lugar, nível 1 LEMBRAR coerente."
+ },
+ "q302": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras da nota certas (B desvio, C vistoria, A ponte liga bairros). Ressalva: a nota diz que \"depois que\" marca causa, mas é conjunção temporal; a causa é inferida, não marcada. Sugestão: ajustar a nota para \"a rachadura aparece como motivo da interdição\". Item segue válido."
+ },
+ "q303": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B quando, C onde, A o quê, todos respondidos no lide (\"Na madrugada de terça-feira\", \"rodovia que liga...\", \"carregado de laranjas\"). Nível 3 aceitável porque exige conferir quatro perguntas."
+ },
+ "q304": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras da nota certas (A oposto, C causas e D pesquisa ausentes). Nível 1 coerente; EF07LP01 coberto por manchete sensacionalista."
+ },
+ "q305": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: A (jornal 2 informa menos), C (menos imparcial), D (é do jornal 1: \"aulas seguem em outro prédio\"). Comparação 1×2 sustenta o nível 2."
+ },
+ "q307": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras da nota certas (B e C descrevem a notícia, D ignora a diferença). Correta apenas um pouco mais longa que as demais, sem destoar. Nível 1 coerente."
+ },
+ "q308": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: A e C são marcas do rádio, D (opinião) nenhum faz. Ressalva menor: A \"mais rápida\" não é exclusiva do rádio; ainda assim a correta é única."
+ },
+ "q309": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B rapidez×compreensão, C afirmação sem base, D iguala os textos. Nível 3 AVALIAR coerente (julga o texto pelo objetivo)."
+ },
+ "q310": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A, C, D sem pista no cartaz). EF69LP02 coberto (autoria da campanha); nível 1 coerente."
+ },
+ "q313": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A filho não entende, B pai, C quarto já arrumado, nenhum ocorre). Humor por contraste entre fala e ação, nível 1 coerente."
+ },
+ "q314": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A, C e D sem pista na cena). Nível 2 coerente (interpretar a crítica)."
+ },
+ "q315": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras da nota certas (A, C e D). Nível 3 coerente: exige inferir a expectativa frustrada. Resposta única defensável."
+ },
+ "q316": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B certeza oposta, A e C sem relação). Nível 1 coerente; EF07LP14."
+ },
+ "q317": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A é da frase 1, C dúvida inexistente, D não aparece). Nível 2 coerente; modalização afetiva coberta."
+ },
+ "q318": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: A, C e D mantêm certeza total (\"É claro que todos\", \"Com certeza nenhum\", \"Todo mundo sabe\"). Nível 3 AVALIAR coerente."
+ },
+ "q319": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A, B, C sem pista). Nível 1 LEMBRAR coerente; elemento tempo, EF69LP47."
+ },
+ "q320": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B (o medo é da mãe), A e D ausentes. Nível 2 coerente."
+ },
+ "q321": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas: B e C (não há \"eu\"), A (mostra o irmão que Marta não vê). Nível 3 coerente. Correta D é a mais longa, mas sem destoar muito."
+ },
+ "q322": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B desmentida, A e D detalhes). Correta C é a mais longa (11 palavras contra 7–9), diferença pequena."
+ },
+ "q323": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B erra: Juca não seguiu os amigos; C reduz a atitude a esperteza; A ausente). Nível 2 coerente."
+ },
+ "q324": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B e A confirmam o julgamento, D detalhe do fone). Nível 3 AVALIAR coerente. C é a mais longa e elaborada, sem chegar a destoar."
+ },
+ "q326": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B contradiz \"sem parar\", C, D). Nível 2 coerente; EF69LP54."
+ },
+ "q327": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A, B, D negam o sentido da forma). Nível 3 aceitável; C é a mais longa, mas sem destoar."
+ },
+ "q328": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B inventor, A preço, D técnica de pesca ausentes). Descritor EF69LP42: verbete é texto enciclopédico, cobertura aceitável de divulgação do saber, mas próxima de gênero distinto."
+ },
+ "q329": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B, A, D sem base). Nível 2 coerente; função da comparação em texto de divulgação."
+ },
+ "q330": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A e C confundem entusiasmo com informação, D ignora). Nível 3 coerente."
+ },
+ "q312": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B inverte, C ignora o apelo do 1, D atleta ausente). Cobre estratégias de publicidade. Alternativas de tamanho parecido; nível 3 aceitável por exigir mapear duas estratégias."
+ },
+ "q325": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (B = \"l\" só em \"lá\"; C = \"f\" e A = \"r\" aparecem dentro de palavra). Aliteração em verso cobre EF69LP54; nível 1 LEMBRAR coerente."
+ },
+ "q306": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A confunde brevidade com qualidade, C ignora a apuração, D chama dado apurado de exagero). EF07LP01 coberto (comparar propostas editoriais). Nível 3 AVALIAR coerente: julgar a confiabilidade pela apuração. Correta (B, 47 caracteres) no mesmo tamanho das outras (46 a 51). Sem erro de português."
+ },
+ "q311": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Letras certas (A texto×cenas, C produto, D público). EF69LP02 coberto (comparar peças de uma campanha). Nível 2 ANALISAR coerente. Ressalva leve: B é a mais longa (52 caracteres, contra 50, 38 e 33), pista fraca. D: a nota diz que a campanha fala com os moradores, mas o texto não menciona público; o \"só\" já basta para descartar."
+ }
+}

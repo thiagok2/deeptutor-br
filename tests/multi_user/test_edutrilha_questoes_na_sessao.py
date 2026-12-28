@@ -106,3 +106,77 @@ def test_carga_e_lote_cego_nao_importam_o_cliente_de_ia():  # P6
     for script in ("scripts/lote_cego.py", "scripts/carregar_questoes.py"):
         texto = (RAIZ / script).read_text(encoding="utf-8")
         assert "services.llm" not in texto and "factory" not in texto
+
+
+# Spec 20261228-1400 (cobertura de questões), tarefa 1.
+
+def _nova(chave: str, qid: str, enunciado: str, **extra) -> dict:
+    return {"chave": chave, "id": qid, "componente": "MT", "ano_avaliado": "9º ano", "descritor_codigo": "D3",
+            "nivel": 4, "bloom": "ENTENDER", "enunciado": enunciado,
+            "alternativas": ["Isósceles", "Escaleno", "Equilátero", "Retângulo"], "gabarito": "A", **extra}
+
+
+JUIZ_NOVA = {k: True for k in ("mesmo_descritor", "mesmo_nivel", "mesmo_bloom", "distratores_ok", "adequado_9ano")}
+NO_BANCO = Questao(id="MT9-0042", origem="EDUTRILHA", componente="MT", ano_avaliado="9º ano", descritor_codigo="D3",
+                   nivel=4, enunciado="Um triângulo tem dois lados de 5 cm e um de 8 cm. Como ele se classifica?",
+                   alternativas=["Isósceles", "Escaleno", "Equilátero", "Retângulo"], gabarito="A",
+                   figura_svg="<svg xmlns='http://www.w3.org/2000/svg'/>")
+
+
+def _avaliar_nova(pasta: Path, banco: list[Questao]):
+    pedidos: list[tuple] = []
+
+    def do_descritor(c, a, d):
+        pedidos.append((c, a, d))
+        return [q for q in banco if (q.componente, q.ano_avaliado, q.descritor_codigo) == (c, a, d)]
+
+    r = sessao.avaliar(pasta, lambda i: None, lambda i: [], renderizar=False, questoes_do_descritor=do_descritor)
+    return (*r, pedidos)
+
+
+def test_questao_nova_parecida_com_uma_do_banco_e_reprovada(tmp_path):  # P3
+    vs = [_nova("copia", "N9-MT-001", "Um triângulo tem dois lados de 5 cm e um de 8 cm. Como ele se classifica?"),
+          _nova("nova", "N9-MT-002", "Num terreno triangular, as cercas medem 7 m, 7 m e 7 m. Que tipo de triângulo é?",
+                alternativas=["Equilátero", "Escaleno", "Retângulo", "Obtusângulo"])]
+    r = {k: {"resposta": "A", "ambiguo": False, "outras_corretas": []} for k in ("copia", "nova")}
+    aprovadas, rel, pedidos = _avaliar_nova(_lote(tmp_path, vs, r, {"copia": JUIZ_NOVA, "nova": JUIZ_NOVA}), [NO_BANCO])
+    assert [q.id for q in aprovadas] == ["N9-MT-002"], rel.texto()
+    assert rel.reprovadas["copia"].startswith("cópia")
+    assert pedidos == [("MT", "9º ano", "D3")]  # uma consulta por descritor, não por questão
+
+
+def test_questao_nova_com_id_que_ja_existe_no_banco_e_reprovada(tmp_path):
+    existente = Questao(id="N9-MT-001", origem="TUTOR_NOVO", componente="MT", ano_avaliado="9º ano",
+                        descritor_codigo="D3", enunciado="Qual triângulo tem os três lados diferentes?",
+                        alternativas=["Escaleno", "Isósceles", "Equilátero", "Retângulo"], gabarito="A")
+    vs = [_nova("n", "N9-MT-001", "Num terreno triangular, as cercas medem 7 m, 7 m e 7 m. Que tipo de triângulo é?",
+                alternativas=["Equilátero", "Escaleno", "Retângulo", "Obtusângulo"])]
+    aprovadas, rel, _ = _avaliar_nova(_lote(tmp_path, vs, {"n": {"resposta": "A"}}, {"n": JUIZ_NOVA}), [existente])
+    assert aprovadas == [] and rel.reprovadas["n"] == "id já existe no banco"
+
+
+def test_banco_nao_local_e_recusado(monkeypatch):  # P4
+    import pytest
+
+    from deeptutor.edutrilha.banco_questoes import repositorio
+
+    monkeypatch.setattr(repositorio.fonte, "conexao", lambda: "postgresql://u:s@banco.prod.exemplo:5432/edutrilha")
+    with pytest.raises(RuntimeError, match="não local"):
+        repositorio.exigir_banco_local()
+    monkeypatch.setattr(repositorio.fonte, "conexao", lambda: "postgresql://u:s@localhost:5432/edutrilha")
+    repositorio.exigir_banco_local()
+    monkeypatch.setattr(repositorio.fonte, "conexao", lambda: {"host": "edutrilha-db", "user": "u", "dbname": "e"})
+    with pytest.raises(RuntimeError):
+        repositorio.exigir_banco_local()
+    monkeypatch.setenv("EDUTRILHA_HOSTS_LOCAIS", "edutrilha-db")
+    repositorio.exigir_banco_local()
+
+
+def test_carga_nunca_altera_figura_de_questao_existente():  # P5
+    from deeptutor.edutrilha.banco_questoes import repositorio
+
+    assert "on conflict do nothing" in repositorio._INSERT
+    for arquivo in ("deeptutor/edutrilha/banco_questoes/repositorio.py", "deeptutor/edutrilha/banco_questoes/sessao.py",
+                    "scripts/carregar_questoes.py"):
+        texto = (RAIZ / arquivo).read_text(encoding="utf-8").lower()
+        assert "figura_svg =" not in texto and "set figura_svg" not in texto, arquivo

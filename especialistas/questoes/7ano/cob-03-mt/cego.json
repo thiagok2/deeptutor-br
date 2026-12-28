@@ -1,0 +1,420 @@
+[
+ {
+  "chave": "q361",
+  "texto_base": "No plano cartesiano, Davi multiplicou por 2 as duas coordenadas do ponto (2, 3).",
+  "enunciado": "Que ponto ele obteve?",
+  "alternativas": [
+   "(2, 6)",
+   "(4, 3)",
+   "(4, 6)",
+   "(4, 5)"
+  ]
+ },
+ {
+  "chave": "q362",
+  "texto_base": "Um segmento vai do ponto (0, 0) ao ponto (3, 0) e mede 3 unidades. As coordenadas das duas pontas foram multiplicadas por 3.",
+  "enunciado": "Quanto mede o novo segmento?",
+  "alternativas": [
+   "6 unidades",
+   "9 unidades",
+   "3 unidades",
+   "27 unidades"
+  ]
+ },
+ {
+  "chave": "q363",
+  "texto_base": "Lia multiplicou por 2 as coordenadas de todos os vértices de um polígono desenhado no plano cartesiano.",
+  "enunciado": "O que acontece com o polígono?",
+  "alternativas": [
+   "Fica ampliado, com a mesma forma",
+   "Fica reduzido à metade",
+   "Fica deformado, com outra forma",
+   "Fica girado, do mesmo tamanho"
+  ]
+ },
+ {
+  "chave": "q364",
+  "texto_base": "Um retângulo tem vértices (0, 0), (4, 0), (4, 2) e (0, 2). As coordenadas de todos os vértices foram multiplicadas por 1/2.",
+  "enunciado": "Quais são os novos vértices?",
+  "alternativas": [
+   "(0, 0), (2, 0), (2, 1) e (0, 1)",
+   "(0, 0), (8, 0), (8, 4) e (0, 4)",
+   "(0, 0), (2, 0), (2, 2) e (0, 2)",
+   "(0, 0), (4, 0), (4, 1) e (0, 1)"
+  ]
+ },
+ {
+  "chave": "q365",
+  "texto_base": "Um triângulo tem vértices (1, 1), (4, 1) e (1, 3). As coordenadas de todos os vértices foram multiplicadas por 3.",
+  "enunciado": "Para onde vai o vértice (4, 1)?",
+  "alternativas": [
+   "(12, 1)",
+   "(12, 3)",
+   "(7, 4)",
+   "(4, 3)"
+  ]
+ },
+ {
+  "chave": "q366",
+  "texto_base": "Rafa multiplicou por −1 as coordenadas de todos os vértices de um triângulo.",
+  "enunciado": "O que acontece com o triângulo?",
+  "alternativas": [
+   "Fica refletido só em relação ao eixo x.",
+   "Fica ampliado, com o dobro do tamanho.",
+   "Fica simétrico em relação à origem, do mesmo tamanho.",
+   "Some do plano, pois as coordenadas ficam negativas."
+  ]
+ },
+ {
+  "chave": "q367",
+  "texto_base": "Na reflexão em relação ao eixo x, a primeira coordenada fica igual e a segunda troca de sinal.",
+  "enunciado": "Qual é o simétrico de (5, −2) em relação ao eixo x?",
+  "alternativas": [
+   "(−2, 5)",
+   "(−5, −2)",
+   "(−5, 2)",
+   "(5, 2)"
+  ]
+ },
+ {
+  "chave": "q368",
+  "texto_base": "O ponto (−4, 1) foi refletido em relação ao eixo y e, depois, o ponto obtido foi refletido em relação ao eixo x.",
+  "enunciado": "Onde o ponto foi parar?",
+  "alternativas": [
+   "(−4, −1)",
+   "(4, 1)",
+   "(4, −1)",
+   "(1, −4)"
+  ]
+ },
+ {
+  "chave": "q369",
+  "texto_base": "Alguns pontos ficam no mesmo lugar quando são refletidos em relação ao eixo x.",
+  "enunciado": "Qual destes pontos é o seu próprio simétrico em relação ao eixo x?",
+  "alternativas": [
+   "(3, 3)",
+   "(0, 3)",
+   "(3, 0)",
+   "(−3, 3)"
+  ]
+ },
+ {
+  "chave": "q370",
+  "texto_base": "No plano cartesiano, Bia marcou os pontos (2, 3) e (−2, −3).",
+  "enunciado": "Em relação a quê esses pontos são simétricos?",
+  "alternativas": [
+   "À origem",
+   "Ao eixo x",
+   "Ao eixo y",
+   "Não são simétricos"
+  ]
+ },
+ {
+  "chave": "q371",
+  "texto_base": "Rui refletiu o ponto (3, 4) em relação ao eixo x e escreveu (−3, 4).",
+  "enunciado": "O que Rui fez de errado?",
+  "alternativas": [
+   "Nada: (−3, 4) é a reflexão no eixo x.",
+   "Refletiu no eixo y; no eixo x seria (3, −4).",
+   "Refletiu na origem; no eixo x seria (4, 3).",
+   "Trocou a ordem; no eixo x seria (4, −3)."
+  ]
+ },
+ {
+  "chave": "q372",
+  "texto_base": "Numa faixa de azulejos portugueses, o mesmo desenho se repete várias vezes, deslizando para a direita, sem girar nem virar.",
+  "enunciado": "Que transformação leva um desenho no seguinte?",
+  "alternativas": [
+   "Translação",
+   "Rotação",
+   "Reflexão",
+   "Ampliação"
+  ]
+ },
+ {
+  "chave": "q373",
+  "texto_base": "As quatro pás de um cata-vento são iguais. Cada pá é a anterior girada em torno do centro.",
+  "enunciado": "Que transformação leva uma pá na seguinte?",
+  "alternativas": [
+   "Rotação",
+   "Translação",
+   "Reflexão",
+   "Redução"
+  ]
+ },
+ {
+  "chave": "q374",
+  "texto_base": "Num bordado de borboleta, as duas asas são iguais, uma de cada lado de uma linha central, como num espelho.",
+  "enunciado": "Que transformação leva uma asa na outra, e o que se mantém?",
+  "alternativas": [
+   "Ampliação; nada se mantém",
+   "Translação; só a forma se mantém",
+   "Rotação; só o tamanho se mantém",
+   "Reflexão; a forma e o tamanho se mantêm"
+  ]
+ },
+ {
+  "chave": "q375",
+  "texto_base": "Num mosaico desenhado no plano, um ladrilho com um canto no ponto (1, 2) foi transladado 3 unidades para a direita e 2 para baixo.",
+  "enunciado": "Para onde foi esse canto?",
+  "alternativas": [
+   "(4, 4)",
+   "(4, 0)",
+   "(−2, 0)",
+   "(3, 0)"
+  ]
+ },
+ {
+  "chave": "q376",
+  "texto_base": "Um logotipo tem 4 partes iguais em volta do centro. Cada parte é a anterior girada 90°.",
+  "enunciado": "Partindo da primeira parte, quantos giros de 90° são precisos para desenhar as outras três?",
+  "alternativas": [
+   "4",
+   "3",
+   "2",
+   "90"
+  ]
+ },
+ {
+  "chave": "q377",
+  "texto_base": "Uma pizza grande tem 35 cm de diâmetro.",
+  "enunciado": "Quanto mede o raio da pizza?",
+  "alternativas": [
+   "70 cm",
+   "17,5 cm",
+   "35 cm",
+   "12 cm"
+  ]
+ },
+ {
+  "chave": "q378",
+  "texto_base": "Na aula de geometria, a professora traçou uma circunferência com o compasso.",
+  "enunciado": "O que todos os pontos da circunferência têm em comum?",
+  "alternativas": [
+   "Estão dentro de um quadrado",
+   "Estão sobre uma linha reta",
+   "Estão a 1 cm uns dos outros",
+   "Estão à mesma distância do centro"
+  ]
+ },
+ {
+  "chave": "q379",
+  "texto_base": "Uma cabra está amarrada a uma estaca com uma corda de 3 m, num campo aberto.",
+  "enunciado": "Qual é a região que a cabra consegue alcançar?",
+  "alternativas": [
+   "Um círculo de raio 6 m",
+   "Um quadrado de lado 3 m",
+   "Um círculo de raio 3 m",
+   "Uma linha reta de 3 m"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "Uma circunferência tem centro no ponto O e raio de 5 cm. O ponto P está a 4 cm de O.",
+  "enunciado": "Onde fica o ponto P?",
+  "alternativas": [
+   "Fora da circunferência",
+   "Sobre a circunferência",
+   "Dentro da circunferência",
+   "No centro da circunferência"
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "Rui quer desenhar uma circunferência com 10 cm de diâmetro.",
+  "enunciado": "Com que abertura ele deve deixar o compasso?",
+  "alternativas": [
+   "5 cm",
+   "10 cm",
+   "20 cm",
+   "3,14 cm"
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Duas antenas de rádio estão a 10 km uma da outra. Cada uma alcança 6 km em todas as direções.",
+  "enunciado": "Há lugares alcançados pelas duas antenas?",
+  "alternativas": [
+   "Sim, mas só no ponto em cima de cada antena.",
+   "Não, pois 6 é menor que 10.",
+   "Não, pois cada antena só alcança 6 km.",
+   "Sim, pois 6 + 6 é maior que 10."
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Duas retas paralelas foram cortadas por uma transversal. Ângulos alternos internos ficam entre as paralelas, em lados opostos da transversal.",
+  "enunciado": "Como são os ângulos alternos internos?",
+  "alternativas": [
+   "Complementares",
+   "Suplementares",
+   "Iguais",
+   "Sempre retos"
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "Duas retas paralelas são cortadas por uma transversal. Num dos cruzamentos, um ângulo mede 70°.",
+  "enunciado": "Quanto mede o ângulo vizinho a ele, no mesmo cruzamento, que forma com ele uma meia volta?",
+  "alternativas": [
+   "180°",
+   "70°",
+   "20°",
+   "110°"
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "Rui mediu os ângulos correspondentes formados por uma transversal que corta duas retas e achou 72° e 75°. Ele concluiu: \"Essas retas não são paralelas.\"",
+  "enunciado": "A conclusão de Rui está correta?",
+  "alternativas": [
+   "Não: 72° e 75° são quase iguais, então são paralelas.",
+   "Não: correspondentes nunca são iguais.",
+   "Sim: com paralelas, os correspondentes seriam iguais.",
+   "Sim: as retas paralelas só formam ângulos retos."
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "No triângulo equilátero, os três ângulos internos são iguais, e a soma dos ângulos internos de um triângulo é 180°.",
+  "enunciado": "Quanto mede cada ângulo de um triângulo equilátero?",
+  "alternativas": [
+   "60°",
+   "90°",
+   "180°",
+   "45°"
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Lia tem três palitos de 4 cm, 5 cm e 10 cm.",
+  "enunciado": "Dá para formar um triângulo com eles?",
+  "alternativas": [
+   "Não, pois 4 + 5 é menor que 10.",
+   "Sim, pois os palitos são diferentes.",
+   "Sim, pois 4 + 5 + 10 dá 19.",
+   "Não, pois 10 não é múltiplo de 4."
+  ]
+ },
+ {
+  "chave": "q388",
+  "texto_base": "Num triângulo, um ângulo mede o dobro de outro, e o terceiro ângulo mede 60°.",
+  "enunciado": "Quanto medem os outros dois ângulos?",
+  "alternativas": [
+   "45° e 90°",
+   "60° e 120°",
+   "30° e 60°",
+   "40° e 80°"
+  ]
+ },
+ {
+  "chave": "q389",
+  "texto_base": "Porteiras de fazenda e portões de madeira costumam ter uma ripa pregada na diagonal.",
+  "enunciado": "Para que serve essa ripa?",
+  "alternativas": [
+   "Formar triângulos, que não se deformam",
+   "Deixar o portão mais bonito",
+   "Deixar o portão mais leve",
+   "Mostrar onde fica a fechadura"
+  ]
+ },
+ {
+  "chave": "q390",
+  "texto_base": "Rafa montou figuras com varetas presas nas pontas por tachinhas e empurrou cada uma de lado.",
+  "enunciado": "Qual figura não muda de forma ao ser empurrada?",
+  "alternativas": [
+   "Hexágono",
+   "Quadrado",
+   "Pentágono",
+   "Triângulo"
+  ]
+ },
+ {
+  "chave": "q391",
+  "texto_base": "Um porta-retratos quadrado de madeira ficou bambo: ao ser empurrado, vira um losango.",
+  "enunciado": "Qual é a melhor forma de deixá-lo firme?",
+  "alternativas": [
+   "Pendurá-lo mais alto",
+   "Pintar a moldura de novo",
+   "Trocar as quatro ripas",
+   "Pregar uma ripa na diagonal"
+  ]
+ },
+ {
+  "chave": "q392",
+  "texto_base": "Um pentágono de varetas, preso nas pontas, se deforma quando é empurrado.",
+  "enunciado": "No mínimo, quantas varetas na diagonal são precisas para deixá-lo rígido?",
+  "alternativas": [
+   "3",
+   "1",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "chave": "q393",
+  "texto_base": "Rafa disse: \"Com 3 varetas de tamanhos fixos, só monto um triângulo de um jeito. Com 4 varetas, monto vários quadriláteros diferentes.\"",
+  "enunciado": "O que essa observação explica?",
+  "alternativas": [
+   "O perímetro do triângulo",
+   "A soma dos ângulos internos",
+   "A área do quadrilátero",
+   "A rigidez do triângulo"
+  ]
+ },
+ {
+  "chave": "q394",
+  "texto_base": "Davi vai construir, com régua e compasso, um triângulo de lados 5 cm, 4 cm e 3 cm.",
+  "enunciado": "Qual é o primeiro passo?",
+  "alternativas": [
+   "Traçar uma circunferência de 5 cm",
+   "Abrir o compasso em 12 cm",
+   "Desenhar um ângulo reto",
+   "Traçar com a régua um dos lados, de 5 cm"
+  ]
+ },
+ {
+  "chave": "q395",
+  "texto_base": "Depois de traçar a base de 5 cm, Davi abriu o compasso em 4 cm e fez um arco com a ponta seca numa das pontas da base.",
+  "enunciado": "Para que serve esse arco?",
+  "alternativas": [
+   "Medir o ângulo da base",
+   "Marcar os pontos a 4 cm daquela ponta",
+   "Achar o meio da base",
+   "Apagar parte da base"
+  ]
+ },
+ {
+  "chave": "q396",
+  "texto_base": "Passos para construir um triângulo de lados 6 cm, 5 cm e 4 cm, fora de ordem:\n(I) Ligar o ponto de cruzamento dos arcos às pontas da base.\n(II) Traçar a base de 6 cm.\n(III) Com centro numa ponta, arco de 5 cm; com centro na outra, arco de 4 cm.",
+  "enunciado": "Qual é a ordem certa?",
+  "alternativas": [
+   "II, III, I",
+   "I, II, III",
+   "III, II, I",
+   "II, I, III"
+  ]
+ },
+ {
+  "chave": "q397",
+  "texto_base": "Na construção do triângulo, os dois arcos traçados com o compasso se cruzam num ponto acima da base.",
+  "enunciado": "O que é esse ponto?",
+  "alternativas": [
+   "O centro da base",
+   "O terceiro vértice do triângulo",
+   "O ponto médio de um lado",
+   "Um ponto fora do triângulo"
+  ]
+ },
+ {
+  "chave": "q398",
+  "texto_base": "Bia tentou construir um triângulo de lados 2 cm, 3 cm e 7 cm. Traçou a base de 7 cm, fez os arcos de 2 cm e 3 cm, e eles não se cruzaram.",
+  "enunciado": "Por que os arcos não se cruzaram?",
+  "alternativas": [
+   "Porque a base devia ter 2 cm",
+   "Porque o compasso estava torto",
+   "Porque 2 + 3 é menor que 7",
+   "Porque 7 é um número ímpar"
+  ]
+ }
+]

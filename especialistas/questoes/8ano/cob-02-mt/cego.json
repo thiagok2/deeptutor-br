@@ -1,0 +1,398 @@
+[
+ {
+  "chave": "q328",
+  "texto_base": "Fluxograma de uma sequência:\n1. Comece com 2.\n2. Multiplique o último número por 3.\n3. Escreva o resultado e volte ao passo 2.",
+  "enunciado": "Quais são os quatro primeiros termos?",
+  "alternativas": [
+   "2, 6, 10, 14",
+   "2, 5, 8, 11",
+   "2, 6, 18, 54",
+   "3, 6, 9, 12"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Uma sequência começa com 100, e cada termo é o anterior menos 7.",
+  "enunciado": "Qual é o 5º termo?",
+  "alternativas": [
+   "79",
+   "65",
+   "72",
+   "93"
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Na sequência 1, 1, 2, 3, 5, 8, …, cada termo, a partir do 3º, é obtido de um jeito a partir dos termos anteriores.",
+  "enunciado": "Qual é o próximo termo?",
+  "alternativas": [
+   "11",
+   "13",
+   "10",
+   "16"
+  ]
+ },
+ {
+  "chave": "q331",
+  "texto_base": "Um fluxograma gera a sequência 3, 7, 15, 31, …",
+  "enunciado": "Qual regra o fluxograma usa?",
+  "alternativas": [
+   "Somar 8 ao termo anterior",
+   "Somar 4 ao termo anterior",
+   "Dobrar o termo anterior",
+   "Dobrar o termo anterior e somar 1"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "Uma sequência recursiva começa com 5. A regra é: \"se o termo é par, divida por 2; se é ímpar, multiplique por 3 e some 1\".",
+  "enunciado": "Qual é o 4º termo dessa sequência?",
+  "alternativas": [
+   "10",
+   "16",
+   "8",
+   "4"
+  ]
+ },
+ {
+  "chave": "q333",
+  "texto_base": "Dois alunos descreveram a sequência 4, 8, 12, 16, …\nPaulo: \"cada termo é o anterior mais 4\".\nRita: \"o termo da posição n é 4n\".",
+  "enunciado": "O que se pode dizer das duas descrições?",
+  "alternativas": [
+   "As duas descrevem a mesma sequência: a de Paulo é recursiva e a de Rita não.",
+   "Só a de Paulo está certa, porque toda sequência é recursiva.",
+   "Só a de Rita está certa, porque usa a letra n.",
+   "Nenhuma está certa, porque a sequência é 4, 8, 16, 32."
+  ]
+ },
+ {
+  "chave": "q334",
+  "texto_base": "No auditório da escola, a fileira número n tem 2n + 3 cadeiras.",
+  "enunciado": "Quantas cadeiras tem a primeira fileira?",
+  "alternativas": [
+   "3",
+   "5",
+   "2",
+   "6"
+  ]
+ },
+ {
+  "chave": "q335",
+  "texto_base": "A sequência dos números pares é 2, 4, 6, 8, …",
+  "enunciado": "Qual expressão dá o termo da posição n?",
+  "alternativas": [
+   "2n + 2",
+   "n + 2",
+   "n²",
+   "2n"
+  ]
+ },
+ {
+  "chave": "q336",
+  "texto_base": "Um estacionamento cobra R$ 10,00 por 1 hora, R$ 14,00 por 2 horas, R$ 18,00 por 3 horas, e assim por diante. O preço de n horas é 4n + 6 reais.",
+  "enunciado": "Quanto paga quem deixa o carro por 12 horas?",
+  "alternativas": [
+   "R$ 48,00",
+   "R$ 120,00",
+   "R$ 22,00",
+   "R$ 54,00"
+  ]
+ },
+ {
+  "chave": "q337",
+  "texto_base": "Figuras de uma sequência: a 1ª tem 1 quadradinho, a 2ª tem 4, a 3ª tem 9 e a 4ª tem 16.",
+  "enunciado": "Quantos quadradinhos terá a figura 15?",
+  "alternativas": [
+   "31",
+   "30",
+   "60",
+   "225"
+  ]
+ },
+ {
+  "chave": "q338",
+  "texto_base": "Numa sequência de termo geral 3n − 1, um aluno quer saber se 59 é um termo.",
+  "enunciado": "59 é termo da sequência?",
+  "alternativas": [
+   "Não, porque 59 é ímpar.",
+   "Sim, é o 59º termo.",
+   "Sim, é o 20º termo.",
+   "Não, porque 59 não é múltiplo de 3."
+  ]
+ },
+ {
+  "chave": "q339",
+  "texto_base": "Uma costureira faz 4 camisas por dia; em 2 dias faz 8 e em 5 dias faz 20.",
+  "enunciado": "Como são as grandezas \"dias de trabalho\" e \"camisas feitas\"?",
+  "alternativas": [
+   "Não proporcionais",
+   "Inversamente proporcionais",
+   "Diretamente proporcionais",
+   "Iguais"
+  ]
+ },
+ {
+  "chave": "q340",
+  "texto_base": "A tabela mostra a idade e a altura de Duda: 2 anos, 85 cm; 4 anos, 100 cm; 8 anos, 125 cm.",
+  "enunciado": "Como são as grandezas \"idade\" e \"altura\"?",
+  "alternativas": [
+   "Diretamente proporcionais, porque as duas aumentam.",
+   "Não proporcionais, porque dobrar a idade não dobra a altura.",
+   "Inversamente proporcionais, porque a altura cresce devagar.",
+   "Diretamente proporcionais, porque a razão é sempre 42,5."
+  ]
+ },
+ {
+  "chave": "q341",
+  "texto_base": "Uma turma vai dividir igualmente o custo de R$ 600,00 de uma excursão. Chame de n o número de alunos e de v o valor pago por cada um.",
+  "enunciado": "Qual expressão descreve a relação entre n e v?",
+  "alternativas": [
+   "v = 600n, diretamente proporcionais",
+   "n · v = 600, inversamente proporcionais",
+   "v = n + 600, não proporcionais",
+   "n = v · 600, diretamente proporcionais"
+  ]
+ },
+ {
+  "chave": "q342",
+  "texto_base": "Na escala de uma planta, 1 cm representa 2 m. A sala aparece com 3 cm de comprimento.",
+  "enunciado": "Qual é o comprimento real da sala?",
+  "alternativas": [
+   "6 m",
+   "5 m",
+   "1,5 m",
+   "3 m"
+  ]
+ },
+ {
+  "chave": "q343",
+  "texto_base": "Com 10 latas de tinta, pintam-se 250 m² de muro.",
+  "enunciado": "Quantas latas são necessárias para 400 m²?",
+  "alternativas": [
+   "25",
+   "16",
+   "40",
+   "4"
+  ]
+ },
+ {
+  "chave": "q344",
+  "texto_base": "Uma ração dura 30 dias para 4 cachorros. Mais 2 cachorros foram adotados, e todos comem a mesma quantidade.",
+  "enunciado": "Quantos dias a mesma ração vai durar?",
+  "alternativas": [
+   "20",
+   "45",
+   "28",
+   "15"
+  ]
+ },
+ {
+  "chave": "q345",
+  "texto_base": "Dois triângulos têm um lado de 6 cm e, nesse lado, os ângulos de 50° e 70°, nos dois triângulos.",
+  "enunciado": "Qual caso de congruência garante que os triângulos são congruentes?",
+  "alternativas": [
+   "LAL",
+   "LLL",
+   "ALA",
+   "LLA"
+  ]
+ },
+ {
+  "chave": "q346",
+  "texto_base": "Num retângulo, as duas diagonais formam, com os lados, triângulos congruentes pelo caso LAL: dois lados do retângulo e o ângulo reto entre eles.",
+  "enunciado": "O que essa congruência permite concluir?",
+  "alternativas": [
+   "As diagonais são perpendiculares.",
+   "As duas diagonais do retângulo têm a mesma medida.",
+   "Os quatro lados são iguais.",
+   "As diagonais medem o dobro dos lados."
+  ]
+ },
+ {
+  "chave": "q347",
+  "texto_base": "Rui disse: \"Dois triângulos com os três ângulos iguais, 30°, 60° e 90°, são sempre congruentes.\"",
+  "enunciado": "Rui está certo?",
+  "alternativas": [
+   "Sim; o caso AAA garante a congruência.",
+   "Não; eles têm a mesma forma, mas podem ter tamanhos diferentes.",
+   "Sim; triângulos com ângulo reto são sempre congruentes.",
+   "Não; triângulos com ângulo de 90° nunca são congruentes."
+  ]
+ },
+ {
+  "chave": "q348",
+  "texto_base": "Com régua e compasso, Téo traçou a bissetriz de um ângulo reto.",
+  "enunciado": "Quanto mede cada ângulo formado pela bissetriz?",
+  "alternativas": [
+   "45°",
+   "90°",
+   "30°",
+   "180°"
+  ]
+ },
+ {
+  "chave": "q349",
+  "texto_base": "Para construir um ângulo de 60° com régua e compasso, Ana traçou um segmento PQ, abriu o compasso com a medida de PQ e traçou arcos com centro em P e em Q, que se cruzaram no ponto R.",
+  "enunciado": "Por que o ângulo em P mede 60°?",
+  "alternativas": [
+   "Porque os arcos têm a metade de PQ.",
+   "Porque PQR é um triângulo retângulo.",
+   "Porque PQR é um triângulo equilátero.",
+   "Porque o compasso sempre marca 60°."
+  ]
+ },
+ {
+  "chave": "q350",
+  "texto_base": "Depois de construir um ângulo de 60° com régua e compasso, Lia quer um ângulo de 30°.",
+  "enunciado": "O que ela deve fazer?",
+  "alternativas": [
+   "Traçar a mediatriz de um dos lados do ângulo.",
+   "Traçar a bissetriz do ângulo de 60°.",
+   "Construir outro ângulo de 60° ao lado.",
+   "Medir 30 cm com a régua."
+  ]
+ },
+ {
+  "chave": "q351",
+  "texto_base": "Para construir um ângulo de 90° num ponto de uma reta, Caio vai usar régua e compasso.",
+  "enunciado": "Qual construção dá esse ângulo?",
+  "alternativas": [
+   "A bissetriz de um ângulo de 60°.",
+   "A perpendicular à reta que passa pelo ponto.",
+   "Um arco qualquer com centro no ponto.",
+   "A paralela à reta que passa pelo ponto."
+  ]
+ },
+ {
+  "chave": "q352",
+  "texto_base": "Para construir com régua e compasso um quadrado inscrito numa circunferência, Bia vai traçar dois diâmetros e ligar as suas quatro pontas.",
+  "enunciado": "Como devem ser esses dois diâmetros?",
+  "alternativas": [
+   "Perpendiculares entre si",
+   "Formando um ângulo de 60°",
+   "Formando um ângulo de 30°",
+   "De tamanhos diferentes"
+  ]
+ },
+ {
+  "chave": "q353",
+  "texto_base": "Para construir um ângulo de 45°, Rafa propôs: traçar a perpendicular a uma reta e, depois, a bissetriz do ângulo reto formado. Duda propôs: construir um ângulo de 60° e tirar 15° com o transferidor.",
+  "enunciado": "Qual proposta usa só régua e compasso?",
+  "alternativas": [
+   "A de Duda",
+   "A de Rafa",
+   "As duas",
+   "Nenhuma"
+  ]
+ },
+ {
+  "chave": "q354",
+  "texto_base": "Fluxograma para construir um hexágono regular:\n1. Trace uma circunferência de raio r.\n2. Marque um ponto P na circunferência.\n3. Com o compasso aberto na medida r e ponta seca no último ponto marcado, marque o próximo ponto na circunferência.\n4. Repita o passo 3 até voltar a P.\n5. Ligue os pontos em ordem.",
+  "enunciado": "Quantos pontos ficam marcados na circunferência?",
+  "alternativas": [
+   "6",
+   "5",
+   "8",
+   "12"
+  ]
+ },
+ {
+  "chave": "q355",
+  "texto_base": "No fluxograma de construção do hexágono regular, a abertura do compasso é igual ao raio da circunferência.",
+  "enunciado": "Por isso, cada lado do hexágono mede:",
+  "alternativas": [
+   "o triplo do raio",
+   "o dobro do raio",
+   "a metade do raio",
+   "o mesmo que o raio"
+  ]
+ },
+ {
+  "chave": "q356",
+  "texto_base": "Um aluno escreveu este fluxograma:\n1. Trace uma circunferência de raio 3 cm.\n2. Marque pontos na circunferência com o compasso aberto em 3 cm.\n3. Ligue os pontos.\nO colega seguiu e não chegou a um hexágono.",
+  "enunciado": "Que passo está faltando para o colega acertar?",
+  "alternativas": [
+   "Tirar o passo 1 e começar pelo passo 2.",
+   "Dizer de que cor é a circunferência desenhada.",
+   "Trocar o raio de 3 cm por um raio de 6 cm.",
+   "Marcar cada ponto a partir do anterior até fechar."
+  ]
+ },
+ {
+  "chave": "q357",
+  "texto_base": "No fluxograma do hexágono regular, depois de marcar os 6 pontos na circunferência, um aluno ligou só um ponto sim, outro não.",
+  "enunciado": "Que figura ele obteve?",
+  "alternativas": [
+   "Um quadrado",
+   "Um triângulo equilátero",
+   "Um hexágono regular",
+   "Um pentágono regular"
+  ]
+ },
+ {
+  "chave": "q358",
+  "texto_base": "Dois fluxogramas para o hexágono regular:\nI. \"Repita 6 vezes: ande 4 cm e gire 60°.\"\nII. \"Trace uma circunferência de raio 4 cm, marque 6 pontos com o compasso aberto em 4 cm, um a partir do outro, e ligue-os.\"",
+  "enunciado": "O que se pode dizer dos dois fluxogramas?",
+  "alternativas": [
+   "Só o II funciona, porque usa compasso.",
+   "Só o I funciona, porque usa giro.",
+   "Os dois constroem um hexágono regular de lado 4 cm.",
+   "Nenhum funciona, porque o giro deveria ser 120°."
+  ]
+ },
+ {
+  "chave": "q359",
+  "texto_base": "Um ponto está sobre a mediatriz do segmento PQ.",
+  "enunciado": "O que se pode afirmar sobre esse ponto?",
+  "alternativas": [
+   "Está sobre o segmento PQ.",
+   "Está mais perto de P do que de Q.",
+   "É sempre o ponto médio de PQ.",
+   "Está à mesma distância de P e de Q."
+  ]
+ },
+ {
+  "chave": "q360",
+  "texto_base": "Duas ruas retas se cruzam formando um ângulo. Um quiosque deve ficar à mesma distância das duas ruas.",
+  "enunciado": "Onde o quiosque pode ficar?",
+  "alternativas": [
+   "Somente no cruzamento das ruas",
+   "Sobre a mediatriz de uma das ruas",
+   "Sobre a bissetriz do ângulo das ruas",
+   "Em qualquer ponto de uma das ruas"
+  ]
+ },
+ {
+  "chave": "q361",
+  "texto_base": "No mapa, as escolas ficam nos pontos P e Q, a 8 km uma da outra. Uma biblioteca deve ficar à mesma distância das duas e a 3 km da estrada reta que liga P a Q.",
+  "enunciado": "Quantas posições são possíveis para a biblioteca?",
+  "alternativas": [
+   "Infinitas",
+   "1",
+   "2",
+   "0"
+  ]
+ },
+ {
+  "chave": "q362",
+  "texto_base": "Três casas ficam nos pontos P, Q e R. Uma antena deve ficar à mesma distância das três.",
+  "enunciado": "Qual é o lugar da antena?",
+  "alternativas": [
+   "O ponto de encontro das bissetrizes do triângulo PQR",
+   "O ponto de encontro das mediatrizes de PQ e QR",
+   "O ponto médio de PQ",
+   "Qualquer ponto da mediatriz de PQ"
+  ]
+ },
+ {
+  "chave": "q363",
+  "texto_base": "Um sítio tem duas cercas retas que se encontram num canto. O dono quer pôr um bebedouro à mesma distância das duas cercas e a 10 m do canto. O filho diz que basta marcar a mediatriz do canto.",
+  "enunciado": "O que está errado na ideia do filho?",
+  "alternativas": [
+   "Deveria usar a bissetriz, e não uma mediatriz.",
+   "Nada; a mediatriz resolve o problema.",
+   "Deveria medir 10 m sobre uma das cercas.",
+   "Não há nenhum ponto que atenda às duas condições."
+  ]
+ }
+]

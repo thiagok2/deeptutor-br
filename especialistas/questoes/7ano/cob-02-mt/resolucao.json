@@ -1,0 +1,170 @@
+{
+ "q333": {
+  "resposta": "A",
+  "justificativa": "n/2 − 3",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q334": {
+  "resposta": "B",
+  "justificativa": "15p + 10",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q335": {
+  "resposta": "D",
+  "justificativa": "incógnita = valor desconhecido a descobrir",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q336": {
+  "resposta": "D",
+  "justificativa": "triplo = 3·x",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q337": {
+  "resposta": "D",
+  "justificativa": "4·2L = 2·4L, dobra",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q338": {
+  "resposta": "C",
+  "justificativa": "+5",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q340": {
+  "resposta": "B",
+  "justificativa": "5+8=13",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q342": {
+  "resposta": "A",
+  "justificativa": "n²",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q343": {
+  "resposta": "B",
+  "justificativa": "também 2n",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q344": {
+  "resposta": "A",
+  "justificativa": "5,10,20,40,80,160 → 6ª",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q345": {
+  "resposta": "C",
+  "justificativa": "2n",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q346": {
+  "resposta": "B",
+  "justificativa": "3·5+1=16",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q347": {
+  "resposta": "B",
+  "justificativa": "2n+1: n=1→3, 2→5, 3→7",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q348": {
+  "resposta": "A",
+  "justificativa": "4n+1=81 → n=20",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q349": {
+  "resposta": "C",
+  "justificativa": "3n−2=100 → n=34",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q350": {
+  "resposta": "B",
+  "justificativa": "2x+6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q352": {
+  "resposta": "A",
+  "justificativa": "4·2+4=12; 4·3=12",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q353": {
+  "resposta": "B",
+  "justificativa": "6x+2 ≠ 6x+12",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q354": {
+  "resposta": "A",
+  "justificativa": "5a−2a=3a; 3+4=7",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q355": {
+  "resposta": "D",
+  "justificativa": "12/4=3; 3·2=6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q356": {
+  "resposta": "D",
+  "justificativa": "taxa dobra: 6/2=3 h",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q357": {
+  "resposta": "B",
+  "justificativa": "4·50000=200000 cm=2 km",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q358": {
+  "resposta": "C",
+  "justificativa": "x=12+7=19",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q359": {
+  "resposta": "D",
+  "justificativa": "x+3x=32 → x=8",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q360": {
+  "resposta": "C",
+  "justificativa": "(900−150)/25=30",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q341": {
+  "resposta": "B",
+  "justificativa": "3 → 2·3−1=5 → 2·5−1=9 → 2·9−1=17.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q351": {
+  "resposta": "B",
+  "justificativa": "x+x+x = 3x.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q339": {
+  "resposta": "C",
+  "justificativa": "Só a I é recursiva: cada termo é o anterior × 3. II é irregular, III são dígitos de π e IV é sorteio.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

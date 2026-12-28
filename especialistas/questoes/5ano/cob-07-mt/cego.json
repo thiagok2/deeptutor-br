@@ -1,0 +1,235 @@
+[
+ {
+  "chave": "q171",
+  "texto_base": "Na aula de Geometria, a professora pediu exemplos de objetos com forma de cilindro.",
+  "enunciado": "Qual objeto tem a forma de um cilindro?",
+  "alternativas": [
+   "Caixa de sapato",
+   "Dado",
+   "Bola de futebol",
+   "Lata de óleo"
+  ]
+ },
+ {
+  "chave": "q172",
+  "texto_base": "As figuras mostram quatro moldes feitos com quadrados iguais.",
+  "enunciado": "Qual molde pode ser dobrado para formar um cubo?",
+  "alternativas": [
+   "Molde IV",
+   "Molde I",
+   "Molde III",
+   "Molde II"
+  ],
+  "figura": "figura-q172.png"
+ },
+ {
+  "chave": "q173",
+  "texto_base": "Os sapatos novos de Lia vieram na caixa da figura.",
+  "enunciado": "Quantas faces tem essa caixa?",
+  "alternativas": [
+   "12",
+   "4",
+   "8",
+   "6"
+  ],
+  "figura": "figura-q173.png"
+ },
+ {
+  "chave": "q174",
+  "texto_base": "Observe os quatro sólidos geométricos.",
+  "enunciado": "Qual desses sólidos é um corpo redondo?",
+  "alternativas": [
+   "Sólido III",
+   "Sólido I",
+   "Sólido II",
+   "Sólido IV"
+  ],
+  "figura": "figura-q174.png"
+ },
+ {
+  "chave": "q175",
+  "texto_base": "Lucas recortou o molde da figura e dobrou nas linhas.",
+  "enunciado": "Que sólido Lucas vai formar?",
+  "alternativas": [
+   "Cubo",
+   "Pirâmide de base quadrada",
+   "Prisma de base triangular",
+   "Cilindro"
+  ],
+  "figura": "figura-q175.png"
+ },
+ {
+  "chave": "q176",
+  "texto_base": "O molde de um dado tem as faces numeradas de 1 a 6, como na figura. Depois de dobrado, ele forma um cubo.",
+  "enunciado": "Qual número fica na face oposta à face com o número 1?",
+  "alternativas": [
+   "6",
+   "2",
+   "3",
+   "5"
+  ],
+  "figura": "figura-q176.png"
+ },
+ {
+  "chave": "q177",
+  "texto_base": "Seu Zé vai fazer uma lata fechada, em forma de cilindro, para guardar café. Ele desenhou quatro moldes.",
+  "enunciado": "Qual molde forma a lata fechada?",
+  "alternativas": [
+   "Molde II",
+   "Molde I",
+   "Molde III",
+   "Molde IV"
+  ],
+  "figura": "figura-q177.png"
+ },
+ {
+  "chave": "q178",
+  "texto_base": "Na malha, Ana desenhou a figura I e depois a figura II.",
+  "enunciado": "O que aconteceu com a figura II em relação à figura I?",
+  "alternativas": [
+   "Mudou de forma",
+   "Ficou menor, com a mesma forma",
+   "Ficou do mesmo tamanho",
+   "Ficou maior, com a mesma forma"
+  ],
+  "figura": "figura-q178.png"
+ },
+ {
+  "chave": "q179",
+  "texto_base": "A figura I foi desenhada na malha. Bia quer uma ampliação dela, com a mesma forma.",
+  "enunciado": "Qual figura é uma ampliação da figura I?",
+  "alternativas": [
+   "Figura IV",
+   "Figura II",
+   "Figura III",
+   "Nenhuma delas"
+  ],
+  "figura": "figura-q179.png"
+ },
+ {
+  "chave": "q180",
+  "texto_base": "Caio desenhou na malha um quadrado com lado de 3 quadradinhos. Ele vai fazer uma ampliação desse quadrado, dobrando a medida de cada lado.",
+  "enunciado": "Quantos quadradinhos terá o lado do quadrado ampliado?",
+  "alternativas": [
+   "3",
+   "5",
+   "9",
+   "6"
+  ],
+  "figura": "figura-q180.png"
+ },
+ {
+  "chave": "q181",
+  "texto_base": "Na malha, o lado de cada quadradinho mede 1 cm. Rita desenhou o retângulo da figura e vai ampliá-lo, dobrando a medida de cada lado.",
+  "enunciado": "Qual será o perímetro do retângulo ampliado?",
+  "alternativas": [
+   "16 cm",
+   "10 cm",
+   "20 cm",
+   "24 cm"
+  ],
+  "figura": "figura-q181.png"
+ },
+ {
+  "chave": "q182",
+  "texto_base": "Davi ampliou um triângulo desenhado na malha, dobrando a medida de todos os lados.",
+  "enunciado": "O que acontece com os ângulos do triângulo ampliado?",
+  "alternativas": [
+   "Dobram de medida",
+   "Ficam iguais aos do triângulo original",
+   "Ficam com a metade da medida",
+   "Ficam com o quádruplo da medida"
+  ]
+ },
+ {
+  "chave": "q183",
+  "texto_base": "Na malha, Júlia desenhou um retângulo de 3 por 2 quadradinhos. Depois, ela fez uma ampliação, dobrando a medida de cada lado.",
+  "enunciado": "Quantos quadradinhos tem a área do retângulo ampliado?",
+  "alternativas": [
+   "36",
+   "12",
+   "6",
+   "24"
+  ],
+  "figura": "figura-q183.png"
+ },
+ {
+  "chave": "q184",
+  "texto_base": "Na malha, a professora desenhou um retângulo de 6 por 4 quadradinhos. Ela vai fazer uma redução, com cada lado medindo a metade.",
+  "enunciado": "Quantos quadradinhos terá a área do retângulo reduzido?",
+  "alternativas": [
+   "24",
+   "12",
+   "6",
+   "3"
+  ],
+  "figura": "figura-q184.png"
+ },
+ {
+  "chave": "q185",
+  "texto_base": "Na reta numérica, os números estão em sequência, de 1 em 1. Um deles foi trocado pela letra P.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "47",
+   "46",
+   "48",
+   "50"
+  ],
+  "figura": "figura-q185.png"
+ },
+ {
+  "chave": "q186",
+  "texto_base": null,
+  "enunciado": "Qual é o resultado de 12 875 + 9 468 + 3 657?",
+  "alternativas": [
+   "26 000",
+   "24 000",
+   "22 343",
+   "16 000"
+  ]
+ },
+ {
+  "chave": "q187",
+  "texto_base": "Bia tinha R$ 38,00 no cofrinho. Ela gastou R$ 15,00 num livro.",
+  "enunciado": "Quanto Bia ainda tem no cofrinho?",
+  "alternativas": [
+   "R$ 33,00",
+   "R$ 53,00",
+   "R$ 15,00",
+   "R$ 23,00"
+  ]
+ },
+ {
+  "chave": "q188",
+  "texto_base": "Ana comeu meia pizza no jantar.",
+  "enunciado": "Qual número representa a quantidade de pizza que Ana comeu?",
+  "alternativas": [
+   "1,2",
+   "2/1",
+   "1/2",
+   "0,2"
+  ]
+ },
+ {
+  "chave": "q189",
+  "texto_base": "A professora escreveu no quadro a fração 1/10.",
+  "enunciado": "Qual número decimal representa a mesma quantidade que 1/10?",
+  "alternativas": [
+   "0,01",
+   "1,10",
+   "10",
+   "0,1"
+  ]
+ },
+ {
+  "chave": "q190",
+  "texto_base": "No jogo de queimada, cada rodada dura 3 minutos.",
+  "enunciado": "Quantos segundos dura uma rodada?",
+  "alternativas": [
+   "63",
+   "300",
+   "180",
+   "30"
+  ]
+ }
+]

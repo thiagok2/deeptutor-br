@@ -1,0 +1,332 @@
+[
+ {
+  "chave": "q378",
+  "texto_base": "Lista da mãe de Rafa: \"Para o piquenique, leve: toalha, frutas, suco e protetor solar.\"",
+  "enunciado": "Para que servem os dois-pontos depois de \"leve\"?",
+  "alternativas": [
+   "Para mostrar surpresa de quem escreve",
+   "Para mostrar que a frase é uma pergunta",
+   "Para separar a fala de um personagem",
+   "Para anunciar a lista do que levar"
+  ]
+ },
+ {
+  "chave": "q379",
+  "texto_base": "Trecho de conto:\n\nO menino chegou ao rio e perguntou ao pescador:\n— O peixe está mordendo hoje?\n— Hoje não, só o sol está mordendo — riu o velho.",
+  "enunciado": "O que o travessão (—) indica no trecho?",
+  "alternativas": [
+   "Uma palavra que foi cortada ao meio",
+   "O fim de cada parágrafo do conto",
+   "O começo da fala de cada personagem",
+   "Uma lista de coisas que o menino viu"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "Bilhete 1: \"Mãe, a professora vai sair mais cedo.\"\nBilhete 2: \"Mãe, a professora vai sair mais cedo?\"",
+  "enunciado": "Qual é a diferença de sentido entre os bilhetes?",
+  "alternativas": [
+   "O 1 mostra alegria; o 2 mostra tristeza.",
+   "O 1 faz uma pergunta; o 2 dá uma notícia.",
+   "O 1 dá uma notícia; o 2 faz uma pergunta.",
+   "Não há diferença: as palavras são iguais."
+  ]
+ },
+ {
+  "chave": "q381",
+  "texto_base": "A turma aprendeu que antes de P e de B se escreve M, e não N.",
+  "enunciado": "Qual palavra está escrita corretamente?",
+  "alternativas": [
+   "tambor",
+   "tanbor",
+   "tãbor",
+   "tamnbor"
+  ]
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Frase do ditado: \"Na festa junina, o ______ comeu canjica e pamonha.\"",
+  "enunciado": "Qual palavra completa corretamente a frase?",
+  "alternativas": [
+   "caçadôr",
+   "cassador",
+   "casador",
+   "caçador"
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Frase 1: \"Ontem os meninos cantaram na festa.\"\nFrase 2: \"Amanhã os meninos cantarão na festa.\"",
+  "enunciado": "Por que \"cantaram\" termina em -am e \"cantarão\" termina em -ão?",
+  "alternativas": [
+   "As duas formas estão certas nas duas frases.",
+   "-am indica futuro; -ão indica passado.",
+   "-am indica passado; -ão indica futuro.",
+   "-ão só se usa em palavras com acento."
+  ]
+ },
+ {
+  "chave": "q384",
+  "texto_base": "Grupo 1: guerra, guitarra, foguete\nGrupo 2: gato, gota, lago",
+  "enunciado": "Por que só as palavras do Grupo 1 têm U depois do G?",
+  "alternativas": [
+   "O U aparece só em palavras que têm a letra R.",
+   "O U aparece só em palavras com mais de duas sílabas.",
+   "O U mostra que a sílaba é a mais forte da palavra.",
+   "Antes de E e I, o U mantém o som de G de gato."
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "Na fala, muita gente diz \"ropa\". Na escrita, a palavra é outra.",
+  "enunciado": "Como se escreve a palavra?",
+  "alternativas": [
+   "roupra",
+   "rôpa",
+   "roupa",
+   "rouba"
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "Rui escreveu no caderno: \"Sentei na cadera da sala.\"",
+  "enunciado": "Como se escreve a palavra errada?",
+  "alternativas": [
+   "cadeira",
+   "cadêra",
+   "cadeyra",
+   "caideira"
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Lista de compras da vovó: arroz, feijão, mantega, café.",
+  "enunciado": "Qual palavra da lista está escrita errada?",
+  "alternativas": [
+   "mantega",
+   "arroz",
+   "feijão",
+   "café"
+  ]
+ },
+ {
+  "chave": "q388",
+  "texto_base": "Frase: \"A professora ______ o livro na mesa.\" (verbo deixar, no passado)",
+  "enunciado": "Qual palavra completa corretamente a frase?",
+  "alternativas": [
+   "deixo",
+   "deixô",
+   "dexou",
+   "deixou"
+  ]
+ },
+ {
+  "chave": "q389",
+  "texto_base": "Bilhete: \"Mãe, peguei dinhero na carteira para comprar pão. Beijo!\"",
+  "enunciado": "Qual palavra do bilhete foi escrita como se fala?",
+  "alternativas": [
+   "dinhero",
+   "carteira",
+   "comprar",
+   "beijo"
+  ]
+ },
+ {
+  "chave": "q390",
+  "texto_base": "A turma fez uma lista de palavras da cozinha.",
+  "enunciado": "Em qual opção todas as palavras estão escritas corretamente?",
+  "alternativas": [
+   "biscoito, feira, lôça",
+   "biscoto, feira, louça",
+   "biscoito, fêra, louça",
+   "biscoito, feira, louça"
+  ]
+ },
+ {
+  "chave": "q391",
+  "texto_base": "Palavras faladas: \"vassora\", \"travessero\", \"tesora\".",
+  "enunciado": "O que essas palavras têm em comum na escrita correta?",
+  "alternativas": [
+   "Na escrita, todas ficam iguais à fala.",
+   "Na escrita, todas perdem a última vogal.",
+   "Na escrita, todas trocam o S por Z.",
+   "Na escrita, todas têm uma vogal que a fala apaga."
+  ]
+ },
+ {
+  "chave": "q392",
+  "texto_base": "Complete: \"Lia e Rui ______ o mural da sala.\"",
+  "enunciado": "Qual palavra completa a frase corretamente?",
+  "alternativas": [
+   "pinta",
+   "pintou",
+   "pintaram",
+   "pintei"
+  ]
+ },
+ {
+  "chave": "q393",
+  "texto_base": "Complete: \"Cada aluno ______ uma fruta para o lanche coletivo.\"",
+  "enunciado": "Qual palavra completa a frase corretamente?",
+  "alternativas": [
+   "trouxeste",
+   "trouxeram",
+   "trouxemos",
+   "trouxe"
+  ]
+ },
+ {
+  "chave": "q394",
+  "texto_base": "Frase de um aluno: \"Os alunos do 4º ano ganhou o concurso de desenho.\"",
+  "enunciado": "Por que a frase está errada?",
+  "alternativas": [
+   "Faltou vírgula depois de \"alunos\".",
+   "O verbo devia concordar com \"4º ano\": ganharia.",
+   "Faltou acento na palavra \"concurso\".",
+   "O verbo devia concordar com \"os alunos\": ganharam."
+  ]
+ },
+ {
+  "chave": "q395",
+  "texto_base": "Frase: \"Chegou os convidados da festa.\"",
+  "enunciado": "Como fica a frase com a concordância correta?",
+  "alternativas": [
+   "Chegou o convidados da festa.",
+   "Chegaram os convidados da festa.",
+   "Chegou os convidado da festa.",
+   "Chegaram o convidado da festa."
+  ]
+ },
+ {
+  "chave": "q396",
+  "texto_base": "Trecho de notícia do jornal mural: \"Os meninos e as meninas da escola participou da corrida. A diretora entregou as medalhas. Todos ficaram felizes.\"",
+  "enunciado": "Qual verbo do trecho precisa ser corrigido?",
+  "alternativas": [
+   "participou, que deve ser participaram",
+   "entregou, que deve ser entregaram",
+   "ficaram, que deve ser ficou",
+   "nenhum, o trecho está correto"
+  ]
+ },
+ {
+  "chave": "q397",
+  "texto_base": "Complete: \"Mamãe comprou duas blusas ______.\"",
+  "enunciado": "Qual palavra completa a frase corretamente?",
+  "alternativas": [
+   "amarelo",
+   "amarelas",
+   "amarela",
+   "amarelos"
+  ]
+ },
+ {
+  "chave": "q398",
+  "texto_base": "Complete: \"No quintal da vovó há uma casa ______.\"",
+  "enunciado": "Qual palavra completa a frase corretamente?",
+  "alternativas": [
+   "pequenas",
+   "pequeno",
+   "pequena",
+   "pequenos"
+  ]
+ },
+ {
+  "chave": "q399",
+  "texto_base": "Frase: \"O pão quentinho saiu do forno.\"",
+  "enunciado": "Passando \"o pão\" para o plural, como fica a frase?",
+  "alternativas": [
+   "Os pães quentinho saíram do forno.",
+   "Os pães quentinhos saíram do forno.",
+   "Os pão quentinhos saíram do forno.",
+   "O pães quentinhos saiu do forno."
+  ]
+ },
+ {
+  "chave": "q400",
+  "texto_base": "Cartaz da feira: \"Vendem-se bananas maduro e laranjas doces.\"",
+  "enunciado": "Qual palavra do cartaz está com a concordância errada?",
+  "alternativas": [
+   "bananas",
+   "maduro",
+   "laranjas",
+   "doces"
+  ]
+ },
+ {
+  "chave": "q401",
+  "texto_base": "Frase: \"A menina alegre ganhou um presente bonito.\"",
+  "enunciado": "Passando a frase para \"as meninas\", como fica?",
+  "alternativas": [
+   "As meninas alegres ganharam um presente bonito.",
+   "As meninas alegre ganharam um presente bonito.",
+   "As meninas alegres ganhou um presente bonito.",
+   "As meninas alegres ganharam uns presente bonitos."
+  ]
+ },
+ {
+  "chave": "q402",
+  "texto_base": "Texto de aluno: \"Na praia, vi umas conchas branca, um barco azul e duas gaivotas cinzentas.\"",
+  "enunciado": "Qual correção deixa o texto com a concordância certa?",
+  "alternativas": [
+   "Trocar \"cinzentas\" por \"cinzenta\".",
+   "Trocar \"azul\" por \"azuis\".",
+   "Trocar \"branca\" por \"brancas\".",
+   "Trocar \"umas\" por \"uma\"."
+  ]
+ },
+ {
+  "chave": "q403",
+  "texto_base": "Família de palavras: belo, beleza.",
+  "enunciado": "Qual palavra se forma do mesmo jeito, com -eza, a partir de \"triste\"?",
+  "alternativas": [
+   "tristagem",
+   "tristesa",
+   "tristoso",
+   "tristeza"
+  ]
+ },
+ {
+  "chave": "q404",
+  "texto_base": "Quem tem muito carinho é...",
+  "enunciado": "Qual palavra completa corretamente?",
+  "alternativas": [
+   "carinhagem",
+   "carinhozo",
+   "carinheza",
+   "carinhoso"
+  ]
+ },
+ {
+  "chave": "q405",
+  "texto_base": "Frase: \"Depois do jogo, a ______ dos uniformes ficou por conta da mãe de Rafa.\" (do verbo lavar)",
+  "enunciado": "Qual palavra completa corretamente a frase?",
+  "alternativas": [
+   "lavoso",
+   "lavajem",
+   "laveza",
+   "lavagem"
+  ]
+ },
+ {
+  "chave": "q406",
+  "texto_base": "Palavras: pobreza, riqueza, franqueza.",
+  "enunciado": "De que palavras elas vêm?",
+  "alternativas": [
+   "pobremente, ricamente, francamente",
+   "pobrinho, ricaço, francês",
+   "pobres, ricos, francas",
+   "pobre, rico, franco"
+  ]
+ },
+ {
+  "chave": "q407",
+  "texto_base": "A turma separou palavras terminadas em -izar e em -isar:\n\nreal → realizar\nanálise → analisar\nfinal → finalizar\npesquisa → pesquisar",
+  "enunciado": "Quando a palavra termina em -isar, com S?",
+  "alternativas": [
+   "Quando a palavra de origem termina com a letra L.",
+   "Quando a palavra de origem já tem S, como análise e pesquisa.",
+   "Quando a palavra de origem tem mais de três sílabas.",
+   "Sempre que a palavra for um verbo terminado em R."
+  ]
+ }
+]

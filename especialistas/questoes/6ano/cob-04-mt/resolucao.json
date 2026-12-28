@@ -1,0 +1,188 @@
+{
+  "q406": {
+    "resposta": "D",
+    "justificativa": "2 × 1000 = 2000 mL.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q407": {
+    "resposta": "B",
+    "justificativa": "22+9=31; 31−5=26.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q408": {
+    "resposta": "C",
+    "justificativa": "Volume 2×3×2=12 cubos.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q409": {
+    "resposta": "A",
+    "justificativa": "45° > 30°, Bia abriu mais.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q410": {
+    "resposta": "A",
+    "justificativa": "Menor que 90° é agudo.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q411": {
+    "resposta": "A",
+    "justificativa": "A abertura não depende do comprimento dos lados.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q412": {
+    "resposta": "A",
+    "justificativa": "15<60<95<180.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q413": {
+    "resposta": "B",
+    "justificativa": "Linha reta = ângulo raso 180°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q414": {
+    "resposta": "A",
+    "justificativa": "Mesma abertura de 40°; tamanho dos lados não altera.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q415": {
+    "resposta": "B",
+    "justificativa": "25° é mais inclinada; 25−10=15°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q416": {
+    "resposta": "C",
+    "justificativa": "360÷4=90.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q417": {
+    "resposta": "B",
+    "justificativa": "Meia volta de norte = sul.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q418": {
+    "resposta": "C",
+    "justificativa": "3/4 de 360 = 270.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q419": {
+    "resposta": "A",
+    "justificativa": "Do 12 ao 4 são 4 intervalos × 30° = 120°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q420": {
+    "resposta": "C",
+    "justificativa": "540÷360=1,5: uma volta e meia.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q421": {
+    "resposta": "B",
+    "justificativa": "Meia-lua vai até 180°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q422": {
+    "resposta": "D",
+    "justificativa": "Centro no vértice.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q423": {
+    "resposta": "D",
+    "justificativa": "Lado no 0, outro em 65: 65°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q424": {
+    "resposta": "A",
+    "justificativa": "Agudo, lido na escala que começa no 0: 40°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q425": {
+    "resposta": "B",
+    "justificativa": "75−20=55°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q426": {
+    "resposta": "D",
+    "justificativa": "360−130=230°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q427": {
+    "resposta": "A",
+    "justificativa": "60+90=150°.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q428": {
+    "resposta": "C",
+    "justificativa": "Planta baixa é vista de cima.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q429": {
+    "resposta": "A",
+    "justificativa": "1 cm=1 m: 4 m por 3 m.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q430": {
+    "resposta": "A",
+    "justificativa": "3×2=6 m e 2×2=4 m; área 6×4=24 m².",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q432": {
+    "resposta": "A",
+    "justificativa": "Quarto 3×4=12 m²; cama 2 m²; guarda-roupa 1,2 m²; 12−3,2=8,8.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q433": {
+    "resposta": "B",
+    "justificativa": "Perímetro 40→20, metade.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q434": {
+    "resposta": "D",
+    "justificativa": "Lado 12; área 144 m².",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q435": {
+    "resposta": "D",
+    "justificativa": "Lado 1 m, área 1 vs 4: 4 vezes menor.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q436": {
+    "resposta": "D",
+    "justificativa": "Tela (perímetro) 16−12=4 m; grama 16−9=7 m².",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q431": {
+    "resposta": "A",
+    "justificativa": "O arco da porta em planta mostra o giro da folha, ou seja, para que lado ela abre.",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

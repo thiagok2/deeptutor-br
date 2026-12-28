@@ -1,0 +1,332 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "DELMIRO GOUVEIA. Cerca de 80 artesãs da região participaram, na sexta-feira, de uma feira de bordados no centro de convenções da cidade. As peças foram vendidas para turistas de vários estados.",
+  "enunciado": "Quem participou da feira?",
+  "alternativas": [
+   "Cerca de 80 artesãs da região",
+   "Turistas de vários estados",
+   "Os vendedores do centro de convenções",
+   "Alunos das escolas da cidade"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "Um temporal derrubou árvores e deixou três bairros sem energia elétrica na noite de ontem. Segundo a companhia de energia, o serviço deve ser restabelecido até o meio-dia. As aulas da manhã foram suspensas em duas escolas.",
+  "enunciado": "Qual é uma decorrência do fato principal?",
+  "alternativas": [
+   "A previsão de chuva para amanhã",
+   "O temporal que caiu na noite de ontem",
+   "A queda das árvores pelo vento",
+   "A suspensão das aulas em duas escolas"
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Notícia 1: \"Escola de Satuba ganha laboratório de robótica; 300 alunos serão atendidos a partir de março.\"\nNotícia 2: \"Escola de Satuba ganha laboratório de robótica.\"",
+  "enunciado": "Que elementos do lide a notícia 1 acrescenta à notícia 2?",
+  "alternativas": [
+   "Onde fica a escola",
+   "Por que a escola recebeu o laboratório",
+   "Quem pagou pelo laboratório",
+   "Quantos alunos e a partir de quando"
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "Num jornal, a notícia \"Seleção feminina vence e vai à final do torneio\" aparece na página de Esportes. A notícia \"Gasolina sobe 5% nos postos\" aparece em outra página.",
+  "enunciado": "Em que editoria a notícia da gasolina deve aparecer?",
+  "alternativas": [
+   "Esportes",
+   "Economia",
+   "Cultura",
+   "Classificados"
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "O mesmo fato em dois veículos:\nSite de notícias: \"Câmara aprova passe livre para estudantes; medida custa R$ 2 milhões por ano.\"\nPerfil de um vereador numa rede social: \"VITÓRIA! Nosso projeto do passe livre foi aprovado!\"",
+  "enunciado": "Que diferença há entre as duas formas de apresentar o fato?",
+  "alternativas": [
+   "Os dois apresentam os mesmos fatos, do mesmo jeito.",
+   "O site informa o custo; o perfil comemora.",
+   "O perfil dá mais dados que o site.",
+   "O site é contra o passe livre."
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Duas fotos para a mesma notícia, \"Feira livre volta à praça após reforma\":\nFoto 1: a praça cheia de barracas e de gente comprando.\nFoto 2: um canto da praça com lixo acumulado depois da feira.",
+  "enunciado": "Como a escolha da foto pode mudar a leitura da notícia?",
+  "alternativas": [
+   "As duas fotos levam à mesma leitura da notícia.",
+   "A foto 1 reforça a notícia; a 2 desvia para o lixo.",
+   "A foto 2 é mais fiel, porque mostra um problema.",
+   "A foto não influencia a leitura de uma notícia."
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "Cartaz de trânsito: \"Se beber, não dirija. Chame um táxi ou um amigo.\"",
+  "enunciado": "Qual é o objetivo do cartaz?",
+  "alternativas": [
+   "Evitar que pessoas dirijam depois de beber",
+   "Vender corridas de táxi",
+   "Proibir a venda de bebidas",
+   "Convidar para uma festa"
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "Campanha \"Água: cada gota conta\":\nPeça 1 (cartaz): uma torneira pingando e o slogan.\nPeça 2 (post): \"Feche a torneira ao escovar os dentes. #CadaGotaConta\".",
+  "enunciado": "Como as duas peças se articulam na campanha?",
+  "alternativas": [
+   "As duas peças vendem o mesmo produto.",
+   "O cartaz sensibiliza, e o post sugere uma ação.",
+   "O post contradiz o cartaz.",
+   "As duas são idênticas, só mudam de lugar."
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Anúncio de um iogurte: \"Recomendado por 9 entre 10 nutricionistas.\" Em letras pequenas, no rodapé: \"Pesquisa feita com 10 nutricionistas contratados pela marca.\"",
+  "enunciado": "Que avaliação crítica o leitor pode fazer?",
+  "alternativas": [
+   "O dado parece forte, mas a pesquisa é pequena e foi paga pela própria marca.",
+   "O anúncio é totalmente confiável, porque cita nutricionistas.",
+   "O rodapé confirma que o iogurte é o melhor do mercado.",
+   "O anúncio não usa nenhuma estratégia de persuasão."
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "Tirinha: o aluno pergunta à professora: \"Posso ir ao banheiro?\". Ela responde: \"Pode, mas leve o caderno.\" No último quadro, o aluno está no corredor fazendo a lição sentado no chão.",
+  "enunciado": "Onde está o humor da tirinha?",
+  "alternativas": [
+   "A professora não deixa o aluno sair.",
+   "Ele sai para fugir da lição, mas a faz no corredor.",
+   "O banheiro da escola está fechado.",
+   "O aluno esqueceu o caderno na sala."
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "Charge: numa rua alagada, um morador rema num barquinho ao lado de uma placa da prefeitura: \"Obra de drenagem concluída\".",
+  "enunciado": "Que recurso produz a crítica da charge?",
+  "alternativas": [
+   "O exagero no tamanho do barco",
+   "A contradição entre a placa e a rua alagada",
+   "A fala irritada do morador",
+   "O nome da rua na placa"
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Meme: duas fotos de um mesmo homem. Na primeira, ele recusa com a mão um livro. Na segunda, aponta sorrindo para um vídeo de 30 segundos com o título \"resumo do livro\".",
+  "enunciado": "Que comportamento o meme ironiza?",
+  "alternativas": [
+   "O gosto por resumos no lugar do livro",
+   "A falta de tempo dos jovens para estudar",
+   "A dificuldade de entender textos longos",
+   "O hábito de ler só os títulos das notícias"
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "Carta de leitor: \"Sou motorista de ônibus há 15 anos. A reportagem de domingo sobre o trânsito esqueceu de ouvir quem trabalha nele todos os dias. Faltou a nossa voz.\"",
+  "enunciado": "Qual é a crítica do leitor à reportagem?",
+  "alternativas": [
+   "Ela era longa demais.",
+   "Ela foi publicada num domingo.",
+   "Ela tinha informações erradas sobre o trânsito.",
+   "Ela não ouviu os motoristas de ônibus."
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "Editorial: \"Fechar a biblioteca do bairro para economizar é uma economia que sai cara. Sem ela, centenas de estudantes perdem o único lugar silencioso para estudar. A prefeitura precisa rever a decisão.\"",
+  "enunciado": "Qual é a posição do jornal?",
+  "alternativas": [
+   "A favor de economizar fechando a biblioteca",
+   "Contra o fechamento da biblioteca",
+   "Neutra, só informando o fechamento",
+   "A favor de abrir mais bibliotecas em outros bairros"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Comentário 1: \"A escola em tempo integral cansa os alunos; ninguém aguenta ficar o dia todo.\"\nComentário 2: \"Na escola de tempo integral da minha cidade, a evasão caiu 20% em dois anos, segundo a secretaria.\"",
+  "enunciado": "Qual comentário sustenta melhor a sua posição?",
+  "alternativas": [
+   "O 1, porque fala de todos os alunos.",
+   "O 2, porque se apoia num dado com fonte.",
+   "O 1, porque é mais curto e direto.",
+   "Os dois sustentam igualmente."
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "\"O recreio deveria ser mais longo. Quinze minutos não bastam para lanchar e descansar, e os alunos voltam agitados para a sala.\"",
+  "enunciado": "Qual é a tese do texto?",
+  "alternativas": [
+   "Os alunos precisam descansar.",
+   "Os alunos voltam agitados para a sala.",
+   "Quinze minutos não bastam para lanchar.",
+   "O recreio deveria ser mais longo."
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "\"A cantina deve vender frutas. Alguns dizem que os alunos não vão comprar; no entanto, numa escola vizinha, as frutas já são o lanche mais vendido.\"",
+  "enunciado": "Qual trecho é um contra-argumento rebatido pelo autor?",
+  "alternativas": [
+   "\"A cantina deve vender frutas\"",
+   "\"Alguns dizem que os alunos não vão comprar\"",
+   "\"numa escola vizinha, as frutas já são o lanche mais vendido\"",
+   "\"no entanto\""
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Tese: \"Os celulares devem ser guardados durante as aulas.\" Quatro argumentos foram propostos.",
+  "enunciado": "Qual argumento é mais forte para sustentar a tese?",
+  "alternativas": [
+   "Os celulares são caros.",
+   "Na escola, as notas subiram sem celular na sala.",
+   "Meu avô não usava celular e aprendeu tudo.",
+   "Todo mundo sabe que celular é ruim."
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Notícia: \"O prefeito disse que a obra do hospital será entregue em junho.\"",
+  "enunciado": "Como a fala do prefeito aparece na notícia?",
+  "alternativas": [
+   "Como fala de um leitor",
+   "Em discurso direto, entre aspas",
+   "Como opinião do jornalista",
+   "Em discurso indireto, contada pelo jornalista"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Duas frases de notícias sobre a mesma enchente:\n1. \"A Defesa Civil informou que 40 famílias foram retiradas de casa.\"\n2. \"40 famílias foram retiradas de casa.\"",
+  "enunciado": "O que a frase 1 acrescenta?",
+  "alternativas": [
+   "Um número maior de famílias atingidas",
+   "A opinião da Defesa Civil sobre a enchente",
+   "A fonte da informação, que dá credibilidade ao dado",
+   "A data em que a enchente aconteceu"
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Duas versões da mesma notícia:\n1. \"O diretor alegou que a falta de merenda foi culpa da entrega.\"\n2. \"O diretor explicou que a falta de merenda foi culpa da entrega.\"",
+  "enunciado": "Que diferença de sentido os verbos \"alegou\" e \"explicou\" criam?",
+  "alternativas": [
+   "\"Alegou\" mostra que o jornalista concorda com o diretor.",
+   "Não há diferença: os dois só introduzem a fala.",
+   "\"Explicou\" mostra que o diretor mentiu.",
+   "\"Alegou\" sugere dúvida; \"explicou\" dá credibilidade."
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Título de um artigo: \"Lixão a céu aberto: uma ferida no coração da cidade.\"",
+  "enunciado": "Que efeito a expressão \"ferida no coração da cidade\" busca?",
+  "alternativas": [
+   "Indicar o endereço do lixão",
+   "Informar o tamanho exato do lixão",
+   "Mostrar a gravidade do problema e comover o leitor",
+   "Dizer que o lixão fica num hospital"
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Duas frases de artigos sobre a mesma reforma:\n1. \"A praça passou por uma reforma.\"\n2. \"A praça finalmente ganhou a reforma que merecia.\"",
+  "enunciado": "Que efeito as escolhas da frase 2 produzem?",
+  "alternativas": [
+   "Não mudam o sentido da frase 1.",
+   "Mostram que a reforma foi ruim.",
+   "Dão informações técnicas sobre a reforma.",
+   "Mostram aprovação e sugerem que a reforma demorou."
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Começo de um artigo: \"Imagine chegar à escola às 7h e encontrar o portão fechado porque não há professor. Para 300 alunos da zona rural, isso não é imaginação: é rotina.\"",
+  "enunciado": "Que estratégia persuasiva o autor usa?",
+  "alternativas": [
+   "Cita a opinião de um especialista em educação.",
+   "Apresenta uma estatística nacional sobre faltas de professores.",
+   "Convida o leitor a se pôr no lugar dos alunos e depois revela que a cena é real.",
+   "Conta uma história inventada para divertir o leitor."
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "Trecho: \"Na feira de Arapiraca, entre caixas de fumo e sacos de farinha, Zé Biu vendia cordéis havia quarenta anos.\"",
+  "enunciado": "Onde se passa a cena?",
+  "alternativas": [
+   "Na casa de Zé Biu",
+   "Numa fábrica de fumo",
+   "Numa livraria",
+   "Na feira de Arapiraca"
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Resumo de um conto: Bia sonhava ser goleira, mas o time da escola era só de meninos. Ela treinou sozinha o ano todo. No jogo da final, o goleiro se machucou, e o técnico chamou Bia. Ela defendeu o pênalti decisivo.",
+  "enunciado": "Qual é o clímax do conto?",
+  "alternativas": [
+   "Bia defende o pênalti decisivo na final.",
+   "Bia sonha em ser goleira.",
+   "Bia treina sozinha o ano todo.",
+   "O time da escola é só de meninos."
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Trecho: \"Contei as moedas três vezes. Dava para o pão ou para o ônibus. Olhei a fila da padaria, depois o ponto vazio. Minha mãe ia chegar cansada, e eu queria que tivesse pão em casa.\"",
+  "enunciado": "Que efeito o narrador em 1ª pessoa produz?",
+  "alternativas": [
+   "Deixa o narrador distante dos fatos.",
+   "Mostra o que todas as personagens pensam.",
+   "Aproxima o leitor das dúvidas e dos sentimentos de quem narra.",
+   "Impede saber o que o narrador sente."
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "Quadrinha:\nO galo canta cedinho,\nacorda todo o terreiro,\no sol nasce devagar\ne o café já tem cheiro.",
+  "enunciado": "Qual palavra rima com \"terreiro\"?",
+  "alternativas": [
+   "devagar",
+   "cedinho",
+   "cheiro",
+   "galo"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Verso: \"Rato roeu a roupa do rei de Roma.\"",
+  "enunciado": "Que efeito a repetição do som do \"r\" produz?",
+  "alternativas": [
+   "Indica que o poema é sobre a cidade de Roma.",
+   "Mostra tristeza e silêncio.",
+   "Cria um ritmo que lembra o ruído do rato roendo.",
+   "Não produz efeito, é só coincidência."
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Poema:\n\"Desce\n  a\n    folha\n      devagar\n        até o chão.\"",
+  "enunciado": "Qual é o efeito da disposição dos versos?",
+  "alternativas": [
+   "Os espaços indicam que faltam palavras.",
+   "As palavras em degraus imitam a folha caindo.",
+   "Os versos curtos mostram pressa.",
+   "A forma não tem relação com o sentido."
+  ]
+ }
+]

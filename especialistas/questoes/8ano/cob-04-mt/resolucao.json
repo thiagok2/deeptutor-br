@@ -1,0 +1,8 @@
+{
+ "q411": {
+  "resposta": "A",
+  "justificativa": "Com arcos de mesma abertura (maior que metade de PQ) centrados em P e Q, os dois pontos de cruzamento equidistam de P e Q; a reta que os liga é a mediatriz. B liga P a um ponto (não é perpendicular nem passa pelo meio), C e D não constroem a mediatriz.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

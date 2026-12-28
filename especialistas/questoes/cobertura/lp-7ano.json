@@ -1,0 +1,526 @@
+{
+ "descritores": [
+  {
+   "codigo": "EF69LP03",
+   "texto": "Identificar, em notícias, o fato central, suas circunstâncias e decorrências.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP01",
+   "texto": "Distinguir diferentes propostas editoriais (sensacionalismo, jornalismo investigativo) pelas escolhas do jornal.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP02",
+   "texto": "Comparar notícias e reportagens sobre um mesmo fato, em diferentes mídias.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP02",
+   "texto": "Analisar e comparar peças publicitárias e campanhas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP05",
+   "texto": "Inferir o efeito de humor, ironia ou crítica em charges, memes e tirinhas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP14",
+   "texto": "Identificar efeitos de sentido de modalização e argumentatividade (certeza, dúvida, opinião).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP47",
+   "texto": "Analisar, em narrativas, enredo, conflito, personagens, narrador, tempo e espaço.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP44",
+   "texto": "Inferir valores sociais, culturais e humanos presentes em textos literários.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP54",
+   "texto": "Analisar os efeitos de sentido de recursos sonoros e de forma em poemas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP42",
+   "texto": "Analisar a construção de textos de divulgação científica (verbete, reportagem, infográfico).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP03",
+   "texto": "Formar palavras derivadas com prefixos e sufixos e perceber o sentido que eles acrescentam.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP05",
+   "texto": "Reconhecer verbos de predicação completa e incompleta (intransitivos e transitivos).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP06",
+   "texto": "Empregar as regras básicas de concordância nominal e verbal.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP07",
+   "texto": "Identificar a estrutura básica da oração: sujeito, predicado, complemento.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP08",
+   "texto": "Identificar adjetivos que ampliam o sentido do substantivo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP09",
+   "texto": "Identificar advérbios e locuções adverbiais que ampliam o sentido do verbo.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP10",
+   "texto": "Usar modos e tempos verbais adequados ao texto.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP11",
+   "texto": "Identificar períodos compostos com orações ligadas por \"e\" (soma) ou \"mas\", \"porém\" (oposição).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF07LP12",
+   "texto": "Reconhecer recursos de coesão referencial: substituições por sinônimos e pronomes.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF69LP55",
+   "texto": "Reconhecer as variedades da língua e a norma-padrão, sem preconceito linguístico.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 0
+}

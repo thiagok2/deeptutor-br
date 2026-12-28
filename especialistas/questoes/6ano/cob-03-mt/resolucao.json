@@ -1,0 +1,242 @@
+{
+ "q366": {
+  "resposta": "C",
+  "justificativa": "eixo horizontal: y=0 em (6,0)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q367": {
+  "resposta": "D",
+  "justificativa": "mesma altura 5; 7-2=5",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q368": {
+  "resposta": "C",
+  "justificativa": "(5,2) está 3 à direita e 3 abaixo de (2,5)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q369": {
+  "resposta": "C",
+  "justificativa": "paralelepípedo tem 6 faces",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q370": {
+  "resposta": "A",
+  "justificativa": "pirâmide pentagonal: 5 da base + 5 laterais = 10",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q371": {
+  "resposta": "B",
+  "justificativa": "10+7=A+2 → A=15",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q372": {
+  "resposta": "A",
+  "justificativa": "8 lados = octógono",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q373": {
+  "resposta": "A",
+  "justificativa": "hexágono tem 6 vértices",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q374": {
+  "resposta": "D",
+  "justificativa": "só o quadrado tem lados e ângulos iguais",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q375": {
+  "resposta": "B",
+  "justificativa": "42÷7=6 lados, hexágono",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q376": {
+  "resposta": "B",
+  "justificativa": "losango não quadrado tem lados iguais e ângulos diferentes",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q377": {
+  "resposta": "B",
+  "justificativa": "padrão n-2: hexágono 4 triângulos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q378": {
+  "resposta": "D",
+  "justificativa": "três lados iguais = equilátero",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q379": {
+  "resposta": "C",
+  "justificativa": "4,6,7 todos diferentes = escaleno",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q380": {
+  "resposta": "C",
+  "justificativa": "todos os ângulos <90° = acutângulo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q381": {
+  "resposta": "A",
+  "justificativa": "dois lados iguais e ângulo 106°>90° (confere pela lei dos cossenos)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q382": {
+  "resposta": "D",
+  "justificativa": "duas perpendiculares ao mesmo segmento são paralelas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q383": {
+  "resposta": "C",
+  "justificativa": "quatro ângulos retos e lados 3 e 5 = retângulo",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q384": {
+  "resposta": "D",
+  "justificativa": "dois pares de lados opostos paralelos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q385": {
+  "resposta": "C",
+  "justificativa": "quatro lados iguais",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q386": {
+  "resposta": "A",
+  "justificativa": "losango tem lados opostos paralelos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q387": {
+  "resposta": "A",
+  "justificativa": "dobro: 4 por 6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q388": {
+  "resposta": "D",
+  "justificativa": "metade de 8 = 4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q389": {
+  "resposta": "A",
+  "justificativa": "9÷3=3",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q390": {
+  "resposta": "D",
+  "justificativa": "triplo: 6 e 9",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q391": {
+  "resposta": "D",
+  "justificativa": "ampliação mantém ângulos",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q392": {
+  "resposta": "C",
+  "justificativa": "4→8 dobra, 6→9 não dobra (×1,5 vs ×2)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q393": {
+  "resposta": "D",
+  "justificativa": "2→4 dobrou, 4→6 não",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q394": {
+  "resposta": "D",
+  "justificativa": "canto de ângulo reto",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q395": {
+  "resposta": "B",
+  "justificativa": "paralelas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q396": {
+  "resposta": "A",
+  "justificativa": "deslizar mantém a inclinação",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q397": {
+  "resposta": "B",
+  "justificativa": "perpendiculares de 3 cm nas pontas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q398": {
+  "resposta": "C",
+  "justificativa": "perpendicular a Sol e Flores ∥ Sol → perpendicular",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q399": {
+  "resposta": "B",
+  "justificativa": "sem esquadro, quatro lados iguais pode ser losango",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q400": {
+  "resposta": "B",
+  "justificativa": "perpendiculares à mesma reta são paralelas",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q401": {
+  "resposta": "A",
+  "justificativa": "(2,3)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q402": {
+  "resposta": "C",
+  "justificativa": "4+2=6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q403": {
+  "resposta": "D",
+  "justificativa": "(1,1)→(4,1)→(4,3)→(3,3)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q404": {
+  "resposta": "D",
+  "justificativa": "direita 2 por (1,0),(2,0), depois cima 4 sem tocar (0,2)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q405": {
+  "resposta": "D",
+  "justificativa": "passo 2 deveria repetir 2 vezes para chegar a (3,2)",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

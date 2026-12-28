@@ -1,0 +1,354 @@
+[
+ {
+  "chave": "q301",
+  "texto_base": "O máximo divisor comum (MDC) de dois números é o maior número que divide os dois sem deixar resto.",
+  "enunciado": "Qual é o MDC de 8 e 12?",
+  "alternativas": [
+   "4",
+   "2",
+   "24",
+   "96"
+  ]
+ },
+ {
+  "chave": "q302",
+  "texto_base": "Duas engrenagens se tocam: uma tem 12 dentes e a outra, 18. Os dentes marcados de cada uma estão encostados agora.",
+  "enunciado": "Depois de quantos dentes passarem, as marcas voltam a se encostar pela primeira vez?",
+  "alternativas": [
+   "30",
+   "6",
+   "216",
+   "36"
+  ]
+ },
+ {
+  "chave": "q303",
+  "texto_base": "Seu Zé quer cortar duas tábuas, uma de 120 cm e outra de 180 cm, em pedaços todos iguais, do maior tamanho possível, sem sobrar madeira.",
+  "enunciado": "Quantos pedaços ele vai obter ao todo?",
+  "alternativas": [
+   "10",
+   "60",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "chave": "q304",
+  "texto_base": "O litro de leite custava R$ 5,00 e subiu 10%.",
+  "enunciado": "Qual é o novo preço do litro?",
+  "alternativas": [
+   "R$ 5,10",
+   "R$ 5,50",
+   "R$ 15,00",
+   "R$ 4,50"
+  ]
+ },
+ {
+  "chave": "q305",
+  "texto_base": "Uma conta de luz de R$ 120,00 foi paga com atraso. Foram cobrados 2% de multa e mais 1% de juros, ambos sobre o valor da conta.",
+  "enunciado": "Quanto foi pago ao todo?",
+  "alternativas": [
+   "R$ 120,36",
+   "R$ 123,60",
+   "R$ 156,00",
+   "R$ 116,40"
+  ]
+ },
+ {
+  "chave": "q306",
+  "texto_base": "Um ventilador custava R$ 100,00. O preço subiu 20% e, no mês seguinte, o novo preço baixou 20%.",
+  "enunciado": "O ventilador voltou a custar R$ 100,00?",
+  "alternativas": [
+   "Sim; voltou a R$ 100,00.",
+   "Não; ficou em R$ 96,00.",
+   "Não; ficou em R$ 120,00.",
+   "Não; ficou em R$ 80,00."
+  ]
+ },
+ {
+  "chave": "q307",
+  "texto_base": "Três mergulhadores estão em profundidades diferentes: −15 m, −8 m e −20 m, em relação ao nível do mar.",
+  "enunciado": "Qual mergulhador está mais perto da superfície?",
+  "alternativas": [
+   "O que está a −8 m",
+   "O que está a −15 m",
+   "O que está a −20 m",
+   "Os três estão iguais"
+  ]
+ },
+ {
+  "chave": "q308",
+  "texto_base": "Na reta numérica, a professora marcou os números −4 e 1.",
+  "enunciado": "Quais números inteiros ficam entre −4 e 1?",
+  "alternativas": [
+   "−3, −2 e −1",
+   "−3, −2, −1 e 0",
+   "−4, −3, −2, −1, 0 e 1",
+   "1, 2 e 3"
+  ]
+ },
+ {
+  "chave": "q309",
+  "texto_base": "Rafa disse: \"−10 é maior que −2, porque 10 é maior que 2.\"",
+  "enunciado": "O que está errado no raciocínio de Rafa?",
+  "alternativas": [
+   "Na reta, −10 fica à esquerda de −2, então é menor.",
+   "Nada: −10 é mesmo maior que −2.",
+   "Os dois números são iguais em valor.",
+   "Números negativos não podem ser comparados."
+  ]
+ },
+ {
+  "chave": "q310",
+  "texto_base": "No campeonato, o time de Rui marcou 3 gols e sofreu 5.",
+  "enunciado": "Qual é o saldo de gols do time?",
+  "alternativas": [
+   "2",
+   "−2",
+   "8",
+   "−8"
+  ]
+ },
+ {
+  "chave": "q311",
+  "texto_base": "Num prédio, o térreo é o andar 0, e os subsolos são negativos. O elevador estava no 4º andar, desceu 6 andares e depois subiu 3.",
+  "enunciado": "Em que andar o elevador parou?",
+  "alternativas": [
+   "7º andar",
+   "1º andar",
+   "Subsolo −5",
+   "13º andar"
+  ]
+ },
+ {
+  "chave": "q312",
+  "texto_base": "Lia multiplicou cinco números negativos entre si.",
+  "enunciado": "O resultado é positivo ou negativo, e por quê?",
+  "alternativas": [
+   "Negativo, pois são cinco sinais negativos.",
+   "Positivo, pois menos com menos dá mais.",
+   "Positivo, pois há mais de dois números.",
+   "Não dá para saber sem os números."
+  ]
+ },
+ {
+  "chave": "q313",
+  "texto_base": "Numa turma, 2 em cada 5 alunos vão à escola de bicicleta.",
+  "enunciado": "Que fração da turma vai de bicicleta?",
+  "alternativas": [
+   "3/5",
+   "5/2",
+   "2/7",
+   "2/5"
+  ]
+ },
+ {
+  "chave": "q314",
+  "texto_base": "Um galão tem 20 litros de água. Foram usados 3/4 da água para regar a horta.",
+  "enunciado": "Quantos litros foram usados?",
+  "alternativas": [
+   "5 litros",
+   "15 litros",
+   "12 litros",
+   "80 litros"
+  ]
+ },
+ {
+  "chave": "q315",
+  "texto_base": "Bia comeu 5/8 de uma torta, e Caio comeu 3/5 de outra torta igual.",
+  "enunciado": "Quem comeu mais, e por quê?",
+  "alternativas": [
+   "Caio, pois os pedaços dele são maiores.",
+   "Bia, pois 5/8 = 25/40 e 3/5 = 24/40.",
+   "Os dois comeram a mesma quantidade.",
+   "Não dá para comparar frações assim."
+  ]
+ },
+ {
+  "chave": "q316",
+  "texto_base": "Numa receita de bolo, vão 2 xícaras de farinha para cada 1 xícara de açúcar.",
+  "enunciado": "Qual é a razão entre o açúcar e a farinha?",
+  "alternativas": [
+   "2/3",
+   "2/1",
+   "1/3",
+   "1/2"
+  ]
+ },
+ {
+  "chave": "q317",
+  "texto_base": "Uma escola tem 3 professores para cada 60 alunos. No ano que vem, ela terá 180 alunos e quer manter a mesma razão.",
+  "enunciado": "Quantos professores ela vai precisar?",
+  "alternativas": [
+   "6",
+   "9",
+   "3",
+   "60"
+  ]
+ },
+ {
+  "chave": "q318",
+  "texto_base": "Para pintar o muro, a mistura de tinta usa 2 latas de azul para cada 3 latas de branca. Serão usadas 20 latas de mistura ao todo.",
+  "enunciado": "Quantas latas de tinta azul serão usadas?",
+  "alternativas": [
+   "10",
+   "8",
+   "12",
+   "4"
+  ]
+ },
+ {
+  "chave": "q319",
+  "texto_base": "Na reta numérica, a professora marcou os números −0,8 e 0,5.",
+  "enunciado": "Qual deles está mais perto do zero?",
+  "alternativas": [
+   "Nenhum dos dois",
+   "−0,8",
+   "Os dois estão à mesma distância",
+   "0,5"
+  ]
+ },
+ {
+  "chave": "q320",
+  "texto_base": "Na reta numérica, o ponto marcado fica entre −1 e 0 e representa −1/4.",
+  "enunciado": "Como se escreve esse número na forma decimal?",
+  "alternativas": [
+   "−1,4",
+   "−0,4",
+   "−0,25",
+   "0,25"
+  ]
+ },
+ {
+  "chave": "q321",
+  "texto_base": "Três temperaturas de um freezer, em graus: −1/2, −0,6 e −3/4.",
+  "enunciado": "Qual é a ordem da mais alta para a mais baixa?",
+  "alternativas": [
+   "−1/2, −3/4, −0,6",
+   "−3/4, −0,6, −1/2",
+   "−0,6, −1/2, −3/4",
+   "−1/2, −0,6, −3/4"
+  ]
+ },
+ {
+  "chave": "q322",
+  "texto_base": "Sobrou 3/4 de uma pizza, e Rui comeu metade do que sobrou.",
+  "enunciado": "Que fração da pizza inteira Rui comeu?",
+  "alternativas": [
+   "6/4",
+   "3/2",
+   "3/8",
+   "1/4"
+  ]
+ },
+ {
+  "chave": "q323",
+  "texto_base": "Uma caneta custa R$ 0,50. Lia comprou 8 canetas.",
+  "enunciado": "Quanto Lia gastou?",
+  "alternativas": [
+   "R$ 8,50",
+   "R$ 40,00",
+   "R$ 0,40",
+   "R$ 4,00"
+  ]
+ },
+ {
+  "chave": "q324",
+  "texto_base": "Num grupo de 9 amigos, 2/3 foram à praia.",
+  "enunciado": "Quantos amigos foram à praia?",
+  "alternativas": [
+   "27",
+   "3",
+   "6",
+   "18"
+  ]
+ },
+ {
+  "chave": "q325",
+  "texto_base": "Um pacote de café tem 1/2 kg e será dividido em porções de 1/10 kg.",
+  "enunciado": "Quantas porções vão sair?",
+  "alternativas": [
+   "2",
+   "1/20",
+   "20",
+   "5"
+  ]
+ },
+ {
+  "chave": "q326",
+  "texto_base": "Lia afirmou: \"Multiplicar sempre deixa o número maior.\"",
+  "enunciado": "Qual conta mostra que Lia está errada?",
+  "alternativas": [
+   "10 × 0,5 = 5",
+   "10 × 2 = 20",
+   "10 × 1 = 10",
+   "10 × 1,5 = 15"
+  ]
+ },
+ {
+  "chave": "q327",
+  "texto_base": "Rafa calculou 6 ÷ 0,25 e se espantou: o resultado ficou maior que 6.",
+  "enunciado": "Qual é o resultado, e por que ele é maior que 6?",
+  "alternativas": [
+   "24, pois toda divisão aumenta o número",
+   "1,5, pois dividir sempre diminui o número",
+   "24, pois cabem 4 quartos em cada inteiro",
+   "1,5, pois 6 é 4 vezes 0,25 mais 0,5"
+  ]
+ },
+ {
+  "chave": "q328",
+  "texto_base": "Na feira, o quilo do tomate custa R$ 6,00. Dona Rita levou 1,5 kg.",
+  "enunciado": "Quanto ela pagou?",
+  "alternativas": [
+   "R$ 4,00",
+   "R$ 7,50",
+   "R$ 9,00",
+   "R$ 6,15"
+  ]
+ },
+ {
+  "chave": "q329",
+  "texto_base": "Uma corda tem 12 m. Seu Zé usou 3/4 dela para amarrar a lona.",
+  "enunciado": "Quantos metros de corda sobraram?",
+  "alternativas": [
+   "8,25 m",
+   "9 m",
+   "3 m",
+   "4 m"
+  ]
+ },
+ {
+  "chave": "q330",
+  "texto_base": "Dona Rita pagou R$ 37,80 por 3 kg de carne.",
+  "enunciado": "Qual é o preço do quilo?",
+  "alternativas": [
+   "R$ 113,40",
+   "R$ 12,60",
+   "R$ 34,80",
+   "R$ 12,06"
+  ]
+ },
+ {
+  "chave": "q331",
+  "texto_base": "De madrugada, o termômetro de uma cidade da serra marcava −2,5 °C. Até o meio-dia, a temperatura subiu 4,5 graus.",
+  "enunciado": "Qual era a temperatura ao meio-dia?",
+  "alternativas": [
+   "−2 °C",
+   "7 °C",
+   "−7 °C",
+   "2 °C"
+  ]
+ },
+ {
+  "chave": "q332",
+  "texto_base": "A loja do centro vende 2,5 m de tecido por R$ 30,00. A loja do bairro vende o metro do mesmo tecido por R$ 11,50.",
+  "enunciado": "Qual loja é mais barata por metro, e quanto?",
+  "alternativas": [
+   "As duas cobram o mesmo pelo metro",
+   "A do centro, R$ 0,50 mais barata por metro",
+   "A do bairro, R$ 18,50 mais barata por metro",
+   "A do bairro, R$ 0,50 mais barata por metro"
+  ]
+ }
+]

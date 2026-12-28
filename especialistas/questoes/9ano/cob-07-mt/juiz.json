@@ -1,0 +1,266 @@
+{
+ "q154": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "metade = 50%; distratores de leitura de 1/2 e 1/4 coerentes."
+ },
+ "q155": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,5 = 1/2; distratores coerentes."
+ },
+ "q156": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3/4 = 0,75; fração usual, nível 4 plausível."
+ },
+ "q157": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "25% = 1/4; distratores coerentes."
+ },
+ "q158": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "por extenso → 3,08; casa com habilidade do nível 6."
+ },
+ "q159": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "5/8 = 0,625; fração → decimal é nível 7."
+ },
+ "q160": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "maior é 2,5; distratores de comparação como inteiros e de mais algarismos."
+ },
+ "q161": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3 está nos décimos; ok."
+ },
+ "q162": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,4 = 40 centésimos; ok."
+ },
+ "q163": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "7/10 = 0,7; habilidade do nível 5."
+ },
+ "q164": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "mesmos algarismos; 5 milésimos em 2,035; posições conferidas."
+ },
+ "q165": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,029<0,25<0,3<0,305; comparação com casas diferentes é nível 7."
+ },
+ "q166": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "24÷3×5 = 40; proporção com inteiros, nível 3."
+ },
+ "q167": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "30÷6 = 5; distratores conferidos (2+18, 12÷2, 30÷2)."
+ },
+ "q168": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Nota de B errada: a diferença de peso é 1 kg, 45+1 = 46, não 47. Trocar B para 'R$ 46,00'. Distrator B trocado para R$ 46,00 como o juiz sugeriu; nova resolução cega."
+ },
+ "q169": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "150÷12×20 = 250; constante não inteira, nível 6."
+ },
+ "q170": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "200 000 cm = 2 km; distratores de conversão coerentes."
+ },
+ "q171": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Proporção direta com inteiros (150 por máquina × 6); dado dos dias é irrelevante. Nível 7 alto; sugerir nível 5. Nível ajustado para 5, como o juiz sugeriu."
+ },
+ "q172": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "14/21 = 2/3 (por 7), nível 3 da escala."
+ },
+ "q173": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "6/10; distratores coerentes."
+ },
+ "q174": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "4×3 = 12; distratores conferidos."
+ },
+ "q175": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "só C é todo equivalente a 1/2; ok."
+ },
+ "q176": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3/8 = 6/16; nível 6 (frações equivalentes)."
+ },
+ "q177": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "30+5×4 = 50; distratores conferidos (35×4, 30+5+4, 30+5)."
+ },
+ "q178": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "12+10 = 22; distratores conferidos (14, 17, 120)."
+ },
+ "q179": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "2×8−5 = 11; distratores conferidos (8, 16, 21)."
+ },
+ "q180": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "4+6+2 = 12; distratores de sinal conferidos (0, 4, −8)."
+ },
+ "q181": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "6×8 = 48; distratores conferidos (38, 14, 96)."
+ },
+ "q182": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x² = 49 → 7 e −7; ok."
+ },
+ "q183": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "√144 = 12; distratores coerentes."
+ },
+ "q184": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x(x−5)=0 → 0 e 5; ok."
+ },
+ "q185": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x²+x−30=0 → 5; ok (teste das alternativas facilita, mas dentro da faixa)."
+ },
+ "q186": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "soma 6, produto 8 → 2 e 4; distratores conferidos."
+ }
+}

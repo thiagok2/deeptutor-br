@@ -1,0 +1,122 @@
+{
+ "q001": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Maior lado oposto ao maior ângulo (P=70°): MN."
+ },
+ "q002": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Dois ângulos iguais → isósceles, dois lados iguais."
+ },
+ "q003": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(180−40)/2 = 70°."
+ },
+ "q004": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Quadrado tem 4 ângulos retos e 4 lados iguais."
+ },
+ "q005": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Ângulos consecutivos suplementares: 180−70 = 110°."
+ },
+ "q006": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Diagonais se cortam ao meio e em ângulo reto: semidiagonais 4 e 3; lado = √(4²+3²) = √25 = 5 cm. Figura coerente."
+ },
+ "q007": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(5−2)·180 = 540°."
+ },
+ "q008": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(8−2)·180/8 = 135°."
+ },
+ "q009": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Ângulo externo 30° → 360/30 = 12."
+ },
+ "q010": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "RS é diâmetro = 2·6 = 12 cm."
+ },
+ "q011": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "GH é corda fora do centro; EF é diâmetro, OT é raio."
+ },
+ "q012": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3 diâmetros de 8 cm = 24 cm."
+ },
+ "q013": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Retângulo 5×2 na malha: 2·(5+2) = 14 cm."
+ },
+ "q014": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Contorno em L = perímetro do retângulo 8×6 = 28 m."
+ },
+ "q015": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Lado 8 m → 4·8 = 32 m."
+ },
+ "q016": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Unidade em 4 partes (0,25); K no 1º tracinho após 1 → 1,25."
+ },
+ "q017": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−3/2 = −1,5, entre −2 e −1: ponto V."
+ },
+ "q018": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 + 3/5 = 8/5."
+ },
+ "q019": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Retas se cruzam em (2, 3)."
+ },
+ "q020": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Mesma inclinação, interceptos diferentes → paralelas, sem solução."
+ }
+}

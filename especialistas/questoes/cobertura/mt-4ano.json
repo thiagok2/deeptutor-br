@@ -1,0 +1,716 @@
+{
+ "descritores": [
+  {
+   "codigo": "EF04MA01",
+   "texto": "Ler, escrever e ordenar números até a ordem das dezenas de milhar (até 99 999).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA02",
+   "texto": "Compor e decompor números com adições e multiplicações por 10, 100, 1 000 (3 452 = 3 × 1 000 + 4 × 100 + 5 × 10 + 2).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA03",
+   "texto": "Resolver e criar problemas de adição e subtração com estratégias diversas e estimativa do resultado.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA04",
+   "texto": "Usar a relação entre adição e subtração, e entre multiplicação e divisão, para calcular.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA05",
+   "texto": "Usar as propriedades das operações para calcular (trocar a ordem, agrupar, decompor: 6 × 15 = 6 × 10 + 6 × 5).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA06",
+   "texto": "Resolver problemas de multiplicação: parcelas iguais, organização retangular e proporcionalidade.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA07",
+   "texto": "Resolver problemas de divisão com divisor de até dois algarismos: repartir igualmente e \"quantos cabem\".",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA08",
+   "texto": "Contar combinações (cada elemento de um grupo com cada um do outro), com desenho ou material.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA09",
+   "texto": "Reconhecer as frações unitárias mais usadas (1/2, 1/3, 1/4, 1/5, 1/10, 1/100) como partes menores que o inteiro, usando a reta numérica.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA10",
+   "texto": "Estender o sistema de numeração aos décimos e centésimos e ligá-los ao dinheiro (R$ 0,10 e R$ 0,01).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA11",
+   "texto": "Achar regularidades em sequências de múltiplos (de 3 em 3, de 5 em 5…).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA12",
+   "texto": "Perceber que alguns números, divididos por um mesmo número, deixam o mesmo resto.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA13",
+   "texto": "Reconhecer as operações inversas e usá-las em problemas (inclusive com calculadora).",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA14",
+   "texto": "Ver que uma igualdade continua verdadeira quando se soma ou subtrai o mesmo número dos dois lados.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA15",
+   "texto": "Achar o número que falta para uma igualdade ser verdadeira (25 + ___ = 40; ___ × 6 = 42).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA16",
+   "texto": "Descrever posição e caminho em malha quadriculada, mapa, planta e croqui (direita, esquerda, virar, paralelas, perpendiculares).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA17",
+   "texto": "Ligar prismas e pirâmides às suas planificações; nomear e comparar faces, vértices e arestas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA18",
+   "texto": "Reconhecer ângulos retos e não retos em figuras, com dobradura ou esquadro.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 2,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA19",
+   "texto": "Reconhecer simetria de reflexão e construir figuras simétricas na malha.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 4,
+   "niveis": {
+    "1": 2,
+    "2": 4,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA20",
+   "texto": "Medir e estimar comprimentos (inclusive perímetro), massas e capacidades com as unidades mais usadas (m, cm, km, kg, g, L, mL).",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA21",
+   "texto": "Medir e comparar áreas em malha quadriculada contando quadradinhos e metades; ver que formas diferentes podem ter a mesma área.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 4,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA22",
+   "texto": "Ler e registrar horas, minutos e segundos; calcular início, fim e duração de atividades.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA23",
+   "texto": "Reconhecer a temperatura e o grau Celsius; comparar temperaturas de lugares diferentes.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 1,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA24",
+   "texto": "Registrar temperaturas máximas e mínimas e fazer gráfico de colunas com elas.",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 1,
+   "niveis": {
+    "1": 2,
+    "2": 1,
+    "3": 2
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA25",
+   "texto": "Resolver problemas de compra e venda, troco e desconto, com consumo consciente.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 0,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA26",
+   "texto": "Identificar, entre eventos do dia a dia, os que têm mais chance de acontecer (sem frações).",
+   "total": 5,
+   "distintas": 5,
+   "com_figura": 0,
+   "niveis": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "meta": 5,
+   "alvo": [
+    1,
+    2,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": false,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA27",
+   "texto": "Ler tabelas simples e de dupla entrada e gráficos de colunas ou pictóricos, e escrever uma frase-síntese.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 4,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  },
+  {
+   "codigo": "EF04MA28",
+   "texto": "Fazer pesquisa, organizar os dados em tabela e gráfico de colunas.",
+   "total": 8,
+   "distintas": 8,
+   "com_figura": 1,
+   "niveis": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "meta": 8,
+   "alvo": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "faltam_niveis": {},
+   "faltam": 0,
+   "pede_figura": null,
+   "na_quinzena": true,
+   "repetidas": []
+  }
+ ],
+ "fora_da_base": [],
+ "faltam": 0
+}

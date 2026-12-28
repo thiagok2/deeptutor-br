@@ -1,0 +1,74 @@
+{
+ "it_029667": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "100 − 15 = 85 cm; A e C bem explicados (explicação da D, 'confunde unidades', é vaga)."
+ },
+ "it_023548": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(−3)² − 3² = 0; A e D bem explicados (C 'mistura as duas coisas' é vago)."
+ },
+ "it_025570": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0,74 + 0,5 − 1,5 = −0,26; ok (nota de A/D incompleta: 0,64 sai de 0,74 + 0,05 − 0,15)."
+ },
+ "it_043535": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "7,80 − 3,88 = 3,92; distratores coerentes."
+ },
+ "it_042450": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "240 ÷ 16 = 15 kg; distratores conferidos (1/15, 160, 34/16)."
+ },
+ "it_037263": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_9ano": true,
+  "motivo": "Item com defeito no original: o enunciado pede o dobro (≈ 69,7 m), que não está nas alternativas; o gabarito C (34,86) é só a expressão sem dobrar, e as aproximações de √2 e √3 não são dadas. Sem alternativa correta."
+ },
+ "it_023008": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x + y = 28 e x = 3y; distratores com erros reais (triplo × 3 a mais)."
+ },
+ "it_029654": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "180 − 90 − 68 = 22° (A); nota agora explica as três erradas (158 soma, 56 isósceles, 45 metade do reto); item do INEP mantido como veio."
+ },
+ "it_036299": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "(2200 + 800 + 270) ÷ 5 = 654 (D); B e C bem explicados; nota admite com honestidade que A não sai de conta direta."
+ }
+}

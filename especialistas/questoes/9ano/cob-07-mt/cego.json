@@ -1,0 +1,365 @@
+[
+ {
+  "chave": "q154",
+  "texto_base": "Uma loja anunciou: \"Tudo pela metade do preço!\".",
+  "enunciado": "Esse anúncio corresponde a um desconto de",
+  "alternativas": [
+   "2%.",
+   "50%.",
+   "12%.",
+   "25%."
+  ]
+ },
+ {
+  "chave": "q155",
+  "texto_base": "Uma garrafa de suco tem 0,5 litro.",
+  "enunciado": "Que fração do litro cabe nessa garrafa?",
+  "alternativas": [
+   "5/1",
+   "1/5",
+   "1/2",
+   "5/100"
+  ]
+ },
+ {
+  "chave": "q156",
+  "texto_base": "Na receita, vão 3/4 de xícara de leite.",
+  "enunciado": "Qual número decimal representa 3/4?",
+  "alternativas": [
+   "0,34",
+   "3,4",
+   "0,75",
+   "0,43"
+  ]
+ },
+ {
+  "chave": "q157",
+  "texto_base": "Numa turma, 25% dos estudantes vão de bicicleta para a escola.",
+  "enunciado": "Que fração dos estudantes vai de bicicleta?",
+  "alternativas": [
+   "2/5",
+   "1/25",
+   "25/10",
+   "1/4"
+  ]
+ },
+ {
+  "chave": "q158",
+  "texto_base": "Na prova de salto, a marca de Rui foi anotada por extenso: três inteiros e oito centésimos de metro.",
+  "enunciado": "Como se escreve essa marca com algarismos?",
+  "alternativas": [
+   "3,008 m",
+   "3,8 m",
+   "3,08 m",
+   "308 m"
+  ]
+ },
+ {
+  "chave": "q159",
+  "texto_base": "Numa pesquisa, 5/8 dos moradores aprovaram a reforma da praça.",
+  "enunciado": "Qual é a representação decimal de 5/8?",
+  "alternativas": [
+   "1,6",
+   "0,58",
+   "0,625",
+   "0,85"
+  ]
+ },
+ {
+  "chave": "q160",
+  "texto_base": "Quatro garrafas de água têm estas capacidades, em litros: 2,5; 2,45; 2,099 e 2,48.",
+  "enunciado": "Qual garrafa tem a maior capacidade?",
+  "alternativas": [
+   "A de 2,45 litros.",
+   "A de 2,099 litros.",
+   "A de 2,48 litros.",
+   "A de 2,5 litros."
+  ]
+ },
+ {
+  "chave": "q161",
+  "texto_base": "No número 4,37, cada algarismo ocupa uma ordem.",
+  "enunciado": "Em que ordem está o algarismo 3?",
+  "alternativas": [
+   "Unidades",
+   "Centésimos",
+   "Décimos",
+   "Dezenas"
+  ]
+ },
+ {
+  "chave": "q162",
+  "texto_base": "Num exercício, a professora perguntou quantos centésimos há em 0,4.",
+  "enunciado": "Qual é a resposta correta?",
+  "alternativas": [
+   "4",
+   "40",
+   "400",
+   "0,04"
+  ]
+ },
+ {
+  "chave": "q163",
+  "texto_base": "Lia já percorreu 7/10 do caminho até a escola.",
+  "enunciado": "Qual número decimal representa a parte do caminho que ela percorreu?",
+  "alternativas": [
+   "7,10",
+   "0,7",
+   "0,07",
+   "1,7"
+  ]
+ },
+ {
+  "chave": "q164",
+  "texto_base": "Os números abaixo têm os mesmos algarismos em posições diferentes.",
+  "enunciado": "Em qual deles o algarismo 5 vale 5 milésimos?",
+  "alternativas": [
+   "5,032",
+   "2,350",
+   "2,503",
+   "2,035"
+  ]
+ },
+ {
+  "chave": "q165",
+  "texto_base": "Quatro estudantes mediram a espessura de folhas de papel, em milímetros: 0,3; 0,25; 0,305 e 0,029.",
+  "enunciado": "Qual alternativa mostra esses números em ordem crescente?",
+  "alternativas": [
+   "0,029 < 0,3 < 0,25 < 0,305",
+   "0,3 < 0,25 < 0,029 < 0,305",
+   "0,029 < 0,25 < 0,3 < 0,305",
+   "0,25 < 0,029 < 0,3 < 0,305"
+  ]
+ },
+ {
+  "chave": "q166",
+  "texto_base": "Na papelaria, 3 cadernos iguais custam R$ 24,00.",
+  "enunciado": "Quanto custam 5 desses cadernos?",
+  "alternativas": [
+   "R$ 120,00",
+   "R$ 26,00",
+   "R$ 40,00",
+   "R$ 15,00"
+  ]
+ },
+ {
+  "chave": "q167",
+  "texto_base": "Para fazer 12 biscoitos, uma receita usa 2 xícaras de farinha.",
+  "enunciado": "Quantas xícaras de farinha são necessárias para fazer 30 biscoitos?",
+  "alternativas": [
+   "5",
+   "20",
+   "6",
+   "15"
+  ]
+ },
+ {
+  "chave": "q168",
+  "texto_base": "No mercado, 1,5 kg de queijo custa R$ 45,00.",
+  "enunciado": "Quanto custam 2,5 kg desse queijo?",
+  "alternativas": [
+   "R$ 112,50",
+   "R$ 46,00",
+   "R$ 75,00",
+   "R$ 30,00"
+  ]
+ },
+ {
+  "chave": "q169",
+  "texto_base": "Um carro percorre 150 km gastando 12 litros de combustível, sempre no mesmo ritmo.",
+  "enunciado": "Quantos quilômetros ele percorre com 20 litros?",
+  "alternativas": [
+   "250 km",
+   "158 km",
+   "240 km",
+   "180 km"
+  ]
+ },
+ {
+  "chave": "q170",
+  "texto_base": "Num mapa, a escala é 1 : 50 000, ou seja, 1 cm no mapa corresponde a 50 000 cm na realidade.",
+  "enunciado": "Duas cidades estão a 4 cm de distância no mapa. Qual é a distância real entre elas?",
+  "alternativas": [
+   "2 km",
+   "200 km",
+   "20 km",
+   "12,5 km"
+  ]
+ },
+ {
+  "chave": "q171",
+  "texto_base": "Numa fábrica, 4 máquinas iguais produzem 600 peças em 3 dias.",
+  "enunciado": "Quantas peças 6 dessas máquinas produzem nos mesmos 3 dias?",
+  "alternativas": [
+   "200",
+   "400",
+   "1 800",
+   "900"
+  ]
+ },
+ {
+  "chave": "q172",
+  "texto_base": "Numa turma de 21 estudantes, 14 fizeram a tarefa de casa.",
+  "enunciado": "Qual fração irredutível é equivalente a 14/21?",
+  "alternativas": [
+   "1/7",
+   "7/14",
+   "3/2",
+   "2/3"
+  ]
+ },
+ {
+  "chave": "q173",
+  "texto_base": "A professora escreveu a fração 3/5 no quadro.",
+  "enunciado": "Qual fração é equivalente a 3/5?",
+  "alternativas": [
+   "6/5",
+   "5/3",
+   "3/10",
+   "6/10"
+  ]
+ },
+ {
+  "chave": "q174",
+  "texto_base": "Duas frações equivalentes foram escritas assim: 4/9 = ?/27.",
+  "enunciado": "Que número deve ficar no lugar do ponto de interrogação?",
+  "alternativas": [
+   "12",
+   "22",
+   "4",
+   "36"
+  ]
+ },
+ {
+  "chave": "q175",
+  "texto_base": "Rafa disse que todas as frações de um grupo representam metade de um inteiro.",
+  "enunciado": "Em qual grupo todas as frações são equivalentes a 1/2?",
+  "alternativas": [
+   "1/3, 2/6 e 3/9",
+   "2/4, 3/5 e 4/8",
+   "2/4, 5/10 e 50/100",
+   "2/1, 4/2 e 6/3"
+  ]
+ },
+ {
+  "chave": "q176",
+  "texto_base": "Ana comeu 3/8 de uma pizza, e Bia comeu 6/16 de outra pizza do mesmo tamanho.",
+  "enunciado": "Quem comeu mais pizza?",
+  "alternativas": [
+   "As duas comeram a mesma quantidade.",
+   "Bia, porque 6 é maior que 3.",
+   "Ana, porque 8 é menor que 16.",
+   "Não é possível comparar frações com denominadores diferentes."
+  ]
+ },
+ {
+  "chave": "q177",
+  "texto_base": "Uma locadora de bicicletas cobra R$ 30,00 fixos mais R$ 5,00 por hora de uso. O valor a pagar por x horas é dado por 30 + 5x.",
+  "enunciado": "Quanto paga quem usa a bicicleta por 4 horas?",
+  "alternativas": [
+   "R$ 140,00",
+   "R$ 50,00",
+   "R$ 39,00",
+   "R$ 35,00"
+  ]
+ },
+ {
+  "chave": "q178",
+  "texto_base": null,
+  "enunciado": "Qual é o valor da expressão 3a + 2b para a = 4 e b = 5?",
+  "alternativas": [
+   "120",
+   "14",
+   "17",
+   "22"
+  ]
+ },
+ {
+  "chave": "q179",
+  "texto_base": null,
+  "enunciado": "Qual é o valor da expressão 2(x + 3) − x para x = 5?",
+  "alternativas": [
+   "16",
+   "8",
+   "11",
+   "21"
+  ]
+ },
+ {
+  "chave": "q180",
+  "texto_base": null,
+  "enunciado": "Qual é o valor da expressão x² − 3x + 2 para x = −2?",
+  "alternativas": [
+   "−8",
+   "0",
+   "4",
+   "12"
+  ]
+ },
+ {
+  "chave": "q181",
+  "texto_base": "A área de um retângulo, em metros quadrados, é dada pela expressão x(x + 2), em que x é a largura em metros.",
+  "enunciado": "Qual é a área quando a largura mede 6 m?",
+  "alternativas": [
+   "14 m²",
+   "38 m²",
+   "48 m²",
+   "96 m²"
+  ]
+ },
+ {
+  "chave": "q182",
+  "texto_base": "O quadrado de um número inteiro é 49.",
+  "enunciado": "Quais números inteiros têm essa propriedade?",
+  "alternativas": [
+   "Somente 7",
+   "7 e −7",
+   "24,5 e −24,5",
+   "7 e 0"
+  ]
+ },
+ {
+  "chave": "q183",
+  "texto_base": "Um terreno quadrado tem 144 m² de área.",
+  "enunciado": "Quanto mede o lado desse terreno?",
+  "alternativas": [
+   "14 m",
+   "36 m",
+   "72 m",
+   "12 m"
+  ]
+ },
+ {
+  "chave": "q184",
+  "texto_base": null,
+  "enunciado": "Quais são as raízes da equação x² − 5x = 0?",
+  "alternativas": [
+   "−5 e 5",
+   "Somente 5",
+   "0 e 5",
+   "0 e −5"
+  ]
+ },
+ {
+  "chave": "q185",
+  "texto_base": "Somando um número positivo com o seu quadrado, obtém-se 30.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "5",
+   "6",
+   "15",
+   "30"
+  ]
+ },
+ {
+  "chave": "q186",
+  "texto_base": "As idades, em anos, de dois irmãos são as raízes da equação x² − 6x + 8 = 0.",
+  "enunciado": "Quais são essas idades?",
+  "alternativas": [
+   "2 e 4 anos",
+   "−2 e −4 anos",
+   "1 e 8 anos",
+   "6 e 8 anos"
+  ]
+ }
+]

@@ -1,0 +1,182 @@
+{
+ "q331": {
+  "resposta": "D",
+  "justificativa": "\"Des-\" nega ou inverte a ação: desligar, desfazer, desamarrar.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q332": {
+  "resposta": "D",
+  "justificativa": "Coragem→corajoso, cuidado→cuidadoso, logo carinho→carinhoso.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q333": {
+  "resposta": "A",
+  "justificativa": "\"-mente\" forma advérbio de modo; \"im-\" nega \"paciente\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q334": {
+  "resposta": "B",
+  "justificativa": "\"Entregou\" é transitivo: entregou o quê?",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q335": {
+  "resposta": "D",
+  "justificativa": "Frase 1 \"sorriu\" é intransitivo; \"precisa de ajuda\" (VTI) e \"contou uma história\" (VTD) pedem complemento.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q337": {
+  "resposta": "D",
+  "justificativa": "\"Janelas\" é feminino plural: \"abertas\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q338": {
+  "resposta": "C",
+  "justificativa": "\"Faltaram dois alunos\": verbo no plural concordando com o sujeito posposto.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q339": {
+  "resposta": "C",
+  "justificativa": "\"A gente vai\" (3ª sing.) e \"refrigerantes\" (plural, concordando com \"os\").",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q340": {
+  "resposta": "B",
+  "justificativa": "Predicado é \"brincavam na areia da praia\"; sujeito \"as crianças\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q341": {
+  "resposta": "B",
+  "justificativa": "Quem chegou? \"as bandas de pífano\", sujeito posposto.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q342": {
+  "resposta": "A",
+  "justificativa": "\"Vendem-se casas\" = casas são vendidas (sujeito \"casas\"); \"Choveu\" não tem sujeito.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q343": {
+  "resposta": "B",
+  "justificativa": "\"Peludo\" e \"velho\" caracterizam \"cachorro\" e \"tapete\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q344": {
+  "resposta": "A",
+  "justificativa": "\"Úmida\" e \"silenciosa\" acrescentam descrição e clima de mistério.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q345": {
+  "resposta": "C",
+  "justificativa": "\"Nova, leve e resistente\" valorizam o produto.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q346": {
+  "resposta": "B",
+  "justificativa": "\"Ali\" indica lugar.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q347": {
+  "resposta": "B",
+  "justificativa": "\"Muito\" intensifica \"forte\"; \"durante a noite\" indica tempo.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q348": {
+  "resposta": "A",
+  "justificativa": "\"Amanhã\" e \"às 7h\" dizem quando; \"pontualmente\" diz como.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q349": {
+  "resposta": "C",
+  "justificativa": "O imperativo \"lave\" dá ordem ou orientação.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q350": {
+  "resposta": "B",
+  "justificativa": "Previsão de \"amanhã\": ficará/haverá (futuro do presente).",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q351": {
+  "resposta": "B",
+  "justificativa": "\"Iria... se não estivesse chovendo\": futuro do pretérito, hipótese condicionada.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q352": {
+  "resposta": "A",
+  "justificativa": "\"E\" liga ações que se somam.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q354": {
+  "resposta": "A",
+  "justificativa": "Em \"X, mas Y\", o foco está em Y: na 1, \"faz bem\"; na 2, \"é amargo\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q355": {
+  "resposta": "D",
+  "justificativa": "\"Esse mamífero\" retoma \"o peixe-boi\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q356": {
+  "resposta": "D",
+  "justificativa": "\"Ela o levou\" e \"lhe deu leite\" retomam Ana e o gatinho sem dúvida.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q357": {
+  "resposta": "B",
+  "justificativa": "\"Ela\" = a diretora, \"ele\" = o prefeito, \"a promessa\" = contratar três merendeiras.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q358": {
+  "resposta": "C",
+  "justificativa": "Bodega e mercadinho = variação regional de vocabulário.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q359": {
+  "resposta": "D",
+  "justificativa": "Linguagem informal com amigos, formal com a diretora.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q360": {
+  "resposta": "C",
+  "justificativa": "Ridicularizar o sotaque é preconceito linguístico.",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q336": {
+  "resposta": "D",
+  "justificativa": "Em 1 não há complemento; em 2 \"gibis\" diz o que se lê. \"Todos os dias\" é circunstância e o sujeito é \"a menina\".",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q353": {
+  "resposta": "B",
+  "justificativa": "\"Mas\" marca oposição entre jogar bem e perder.",
+  "ambigua": false,
+  "figura_ok": null
+ }
+}

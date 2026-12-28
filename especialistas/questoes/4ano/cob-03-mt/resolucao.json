@@ -1,0 +1,230 @@
+{
+  "q369": {
+    "resposta": "C",
+    "justificativa": "distância entre cidades em km",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q370": {
+    "resposta": "A",
+    "justificativa": "1000-350=650",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q371": {
+    "resposta": "B",
+    "justificativa": "36÷4=9",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q372": {
+    "resposta": "A",
+    "justificativa": "3x5=15",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q373": {
+    "resposta": "A",
+    "justificativa": "A=8, B=8, C=9",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q374": {
+    "resposta": "D",
+    "justificativa": "4 inteiros + 4 metades = 6",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q375": {
+    "resposta": "B",
+    "justificativa": "7h15+30min=7h45",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q376": {
+    "resposta": "B",
+    "justificativa": "19h40→20h40→21h15 = 1h35",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q379": {
+    "resposta": "C",
+    "justificativa": "praia com calor ~32 °C",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q380": {
+    "resposta": "C",
+    "justificativa": "31-14=17",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q381": {
+    "resposta": "A",
+    "justificativa": "30-6=24",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q382": {
+    "resposta": "D",
+    "justificativa": "Recife 30 maior; POA 12 menor",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q383": {
+    "resposta": "C",
+    "justificativa": "domingo mínima 23",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q384": {
+    "resposta": "D",
+    "justificativa": "temperatura = termômetro",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q385": {
+    "resposta": "C",
+    "justificativa": "sexta 32 °C",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q387": {
+    "resposta": "A",
+    "justificativa": "quinta deveria ser 24, gráfico mostra 21",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q388": {
+    "resposta": "D",
+    "justificativa": "3x7=21",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q389": {
+    "resposta": "A",
+    "justificativa": "32-5=27; 50-27=23",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q390": {
+    "resposta": "D",
+    "justificativa": "5 caixinhas=10 vs garrafa 6",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q391": {
+    "resposta": "D",
+    "justificativa": "9 de 10 chocolate",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q392": {
+    "resposta": "C",
+    "justificativa": "evento certo",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q393": {
+    "resposta": "D",
+    "justificativa": "verde 1 de 8",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q395": {
+    "resposta": "B",
+    "justificativa": "6 azuis e 6 vermelhas",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q396": {
+    "resposta": "A",
+    "justificativa": "abril 18",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q397": {
+    "resposta": "B",
+    "justificativa": "12+16=28",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q398": {
+    "resposta": "C",
+    "justificativa": "4ºB 40 maior, 4ºC 15 menor",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q399": {
+    "resposta": "B",
+    "justificativa": "pergunta coerente com o objetivo",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q400": {
+    "resposta": "B",
+    "justificativa": "8+5+3=16",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q401": {
+    "resposta": "A",
+    "justificativa": "30-12-10=8",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q402": {
+    "resposta": "C",
+    "justificativa": "categorias embaixo, votos do lado",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q403": {
+    "resposta": "D",
+    "justificativa": "Gráfico 2: P8 O5 C3 B6",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q405": {
+    "resposta": "D",
+    "justificativa": "amostra só do 4ºA, título generaliza",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q406": {
+    "resposta": "D",
+    "justificativa": "voto duplicado = um a mais",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q377": {
+    "resposta": "B",
+    "justificativa": "Caio: 2x60+15=135 s; Rui 150 s. Caio chegou primeiro, 15 s antes.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q378": {
+    "resposta": "D",
+    "justificativa": "Entre 20 e 30 há 5 intervalos de 2; o líquido termina no 4º risco acima de 20 (475 px), ou seja 28 °C.",
+    "ambigua": false,
+    "figura_ok": true
+  },
+  "q386": {
+    "resposta": "A",
+    "justificativa": "Maceió 7, Garanhuns 11, Penedo 10. Maior: Garanhuns.",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q394": {
+    "resposta": "D",
+    "justificativa": "Saco só de bolas azuis: tirar vermelha é impossível. Dado comum tem 6 (possível).",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q404": {
+    "resposta": "D",
+    "justificativa": "14 ÷ 2 = 7 quadradinhos.",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

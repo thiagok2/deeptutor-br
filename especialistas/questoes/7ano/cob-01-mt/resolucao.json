@@ -1,0 +1,194 @@
+{
+  "q301": {
+    "resposta": "A",
+    "justificativa": "MDC(8,12)=4",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q302": {
+    "resposta": "D",
+    "justificativa": "MMC(12,18)=36",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q303": {
+    "resposta": "D",
+    "justificativa": "MDC(120,180)=60; 2+3=5 pedaços",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q304": {
+    "resposta": "B",
+    "justificativa": "5+0,50=5,50",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q305": {
+    "resposta": "B",
+    "justificativa": "3% de 120=3,60; 123,60",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q307": {
+    "resposta": "A",
+    "justificativa": "−8 é o maior",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q308": {
+    "resposta": "B",
+    "justificativa": "−3,−2,−1,0",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q309": {
+    "resposta": "A",
+    "justificativa": "−10<−2 na reta",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q310": {
+    "resposta": "B",
+    "justificativa": "3−5=−2",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q311": {
+    "resposta": "B",
+    "justificativa": "4−6+3=1",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q312": {
+    "resposta": "A",
+    "justificativa": "5 fatores negativos: sinal negativo (número ímpar)",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q313": {
+    "resposta": "D",
+    "justificativa": "2/5",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q314": {
+    "resposta": "B",
+    "justificativa": "20*3/4=15",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q315": {
+    "resposta": "B",
+    "justificativa": "25/40>24/40",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q316": {
+    "resposta": "D",
+    "justificativa": "açúcar/farinha=1/2",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q317": {
+    "resposta": "B",
+    "justificativa": "180/60=3; 3*3=9",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q318": {
+    "resposta": "B",
+    "justificativa": "20*2/5=8",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q319": {
+    "resposta": "D",
+    "justificativa": "|0,5|<|−0,8|",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q320": {
+    "resposta": "C",
+    "justificativa": "1/4=0,25",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q321": {
+    "resposta": "D",
+    "justificativa": "−0,5>−0,6>−0,75",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q322": {
+    "resposta": "C",
+    "justificativa": "3/4*1/2=3/8",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q323": {
+    "resposta": "D",
+    "justificativa": "8*0,50=4,00",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q324": {
+    "resposta": "C",
+    "justificativa": "9*2/3=6",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q325": {
+    "resposta": "D",
+    "justificativa": "1/2÷1/10=5",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q326": {
+    "resposta": "A",
+    "justificativa": "10×0,5=5<10",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q327": {
+    "resposta": "C",
+    "justificativa": "6÷0,25=24; 4 quartos por inteiro",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q328": {
+    "resposta": "C",
+    "justificativa": "6*1,5=9",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q329": {
+    "resposta": "C",
+    "justificativa": "12−9=3",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q330": {
+    "resposta": "B",
+    "justificativa": "37,80÷3=12,60",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q331": {
+    "resposta": "D",
+    "justificativa": "−2,5+4,5=2",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q332": {
+    "resposta": "D",
+    "justificativa": "30/2,5=12; 12−11,50=0,50 bairro mais barata",
+    "ambigua": false,
+    "figura_ok": null
+  },
+  "q306": {
+    "resposta": "B",
+    "justificativa": "120 × 0,8 = 96; não volta a 100",
+    "ambigua": false,
+    "figura_ok": null
+  }
+}

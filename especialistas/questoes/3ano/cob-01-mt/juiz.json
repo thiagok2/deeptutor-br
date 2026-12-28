@@ -1,0 +1,242 @@
+{
+ "q301": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Ditado de número até 9 999; nível 1 e ENTENDER coerentes; distratores são erros típicos de escrita (zero no lugar errado, colagem)."
+ },
+ "q302": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Comparação de números de 4 ordens; nível 2 ok; distratores plausíveis."
+ },
+ "q303": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Ordenar/intercalar números perto da virada do milhar; bom desafio de nível 3."
+ },
+ "q304": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Composição em quadro de ordens, nível 1 ok; distratores típicos."
+ },
+ "q305": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Decomposição com zero intercalado; nível 2 ok."
+ },
+ "q306": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Reagrupamento de 13 dezenas: bom nível 3 de EF03MA02."
+ },
+ "q307": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Dobro como fato básico; LEMBRAR nível 1 ok."
+ },
+ "q308": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Fato derivado (5+5 → 5+6); nível 2 ok."
+ },
+ "q309": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. O que se mede é a igualdade entre contas diferentes com o mesmo resultado, que é EF03MA11, não EF03MA03. Correção: recodificar para EF03MA11 (nível 3, ANALISAR) ou, para ficar em EF03MA03, perguntar 'Quanto é 4 × 6?' usando o fato conhecido 2 × 6 = 12 (dobro do dobro)."
+ },
+ "q310": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Reta numérica, vizinhos; nível 1 ok (509 é distrator fraco, mas aceitável)."
+ },
+ "q311": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Deslocamento para trás na reta; nível 2 ok."
+ },
+ "q312": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Proximidade na reta; alternativas de tamanho parecido; nível 3 ok."
+ },
+ "q313": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Cálculo mental com dezenas inteiras; nível 1 ok."
+ },
+ "q314": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Compensação (99 = 100 − 1); nível 2 ok."
+ },
+ "q315": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. A certa (B) é bem mais longa e detalhada que as outras e se destaca. Correção: encurtar B para 'Fez 7 − 2 nas unidades, sem trocar' e alongar as outras no mesmo padrão, ex.: A 'Somou as unidades em vez de subtrair', C 'Fez 5 − 1 errado nas dezenas', D 'Não errou: 52 − 17 dá 45'."
+ },
+ "q316": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Acrescentar, nível 1 ok."
+ },
+ "q317": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Comparar (quantos a mais); nível 2 ok."
+ },
+ "q318": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Duas etapas (descer e subir); nível 3 ok."
+ },
+ "q319": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Parcelas iguais simples; nível 1 ok."
+ },
+ "q320": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Parcelas iguais por 3, nível 2 ok."
+ },
+ "q321": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Corrigido como o juiz sugeriu. Combinatória (blusas × saias) é EF04MA08 (4º ano); EF03MA07 pede parcelas iguais e disposição retangular. Correção: trocar por disposição retangular com mais etapas, ex.: 'No auditório há 4 fileiras com 5 cadeiras. 3 cadeiras estão quebradas. Quantas cadeiras dá para usar?' (A 20, B 17, C 12, D 23; certa B)."
+ },
+ "q322": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Repartir igualmente sem resto; nível 1 ok."
+ },
+ "q323": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Divisão com resto (quantos cabem); nível 2 ok; distratores bons."
+ },
+ "q324": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Duas etapas (dividir e multiplicar); nível 3 ok."
+ },
+ "q325": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Metade de 8; nível 1 ok."
+ },
+ "q326": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Quinta parte ligada à divisão por 5; nível 2 ok."
+ },
+ "q327": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Distrator B (30) não corresponde a um erro claro; a nota ('tira 10 + 10') é incoerente. Correção: trocar 30 por 15 (confunde décima parte com 10 reais: 50 − 10 − 25 = 15) e ajustar a nota."
+ },
+ "q328": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Sequência de 3 em 3; nível 1 ok."
+ },
+ "q329": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Sequência de 7 em 7 no calendário; nível 2 ok."
+ },
+ "q330": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Dizer a regra de uma sequência crescente simples, com as diferenças à vista, tem a mesma dificuldade da q328 (nível 1). Sugestão: nível 1 ou 2, ou manter nível 3 com desafio real, ex.: 'Observe: 50, 46, 42, __, 34. Qual número falta?' (decrescente, termo no meio; A 40, B 38, C 36, D 30; certa B)."
+ }
+}

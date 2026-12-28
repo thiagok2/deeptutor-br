@@ -1,0 +1,37 @@
+{
+ "id": "EXT-INEP-023548",
+ "componente": "MT",
+ "ano_avaliado": "9º ano",
+ "descritor_codigo": "D18",
+ "nivel": 7,
+ "bloom": "APLICAR",
+ "texto_base": null,
+ "enunciado": "Sendo N = (-3)² - 3², então, o valor de N é",
+ "alternativas": [
+  "–18.",
+  "0.",
+  "12.",
+  "18."
+ ],
+ "gabarito": "B",
+ "nota_pedagogica": "Descritor D18 (nível 7). (−3)² = 9, porque o expoente vale para o −3 inteiro; 3² = 9. N = 9 − 9 = 0 (B). A faz (−3)² = −9 e calcula −9 − 9. D soma 9 + 9. C calcula 9 + 3, tratando 3² como 3.",
+ "fonte": "INEP, Prova Brasil/Saeb, Matemática 9º ano, item IT_023548. Cópia consultada: https://institutoayrtonsenna.org.br/app/uploads/2023/09/SAEB_matrizes_matematica_9ano.pdf (28/12/2026).",
+ "licenca": "CC BY-ND 3.0 (portal do INEP; texto literal a confirmar). Copiado sem mudança; a nota pedagógica é do Tutor.",
+ "portao": {
+  "modo": "sessao",
+  "resolver": {
+   "resposta": "B",
+   "ambiguo": false,
+   "outras_corretas": [],
+   "obs": "9 − 9 = 0."
+  },
+  "juiz": {
+   "mesmo_descritor": true,
+   "mesmo_nivel": true,
+   "mesmo_bloom": true,
+   "distratores_ok": true,
+   "adequado_9ano": true,
+   "motivo": "(−3)² − 3² = 0; A e D bem explicados (C 'mistura as duas coisas' é vago)."
+  }
+ }
+}

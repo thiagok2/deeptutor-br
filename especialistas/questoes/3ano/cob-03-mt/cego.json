@@ -1,0 +1,466 @@
+[
+ {
+  "chave": "q379",
+  "texto_base": "Ana pôs o caderno em cima do livro, bem no canto. Uma parte do livro continuou aparecendo em volta do caderno.",
+  "enunciado": "O que ocupa mais espaço na mesa?",
+  "alternativas": [
+   "Os dois ocupam o mesmo espaço",
+   "O caderno",
+   "O livro",
+   "Não dá para saber"
+  ]
+ },
+ {
+  "chave": "q380",
+  "texto_base": "A professora desenhou duas figuras na malha quadriculada.",
+  "enunciado": "Qual figura cobre mais quadradinhos?",
+  "alternativas": [
+   "As duas cobrem igual",
+   "Figura B",
+   "Figura A",
+   "Nenhuma cobre quadradinhos"
+  ],
+  "figura": "figura-q380.png"
+ },
+ {
+  "chave": "q381",
+  "texto_base": "Na malha, Caio pintou a figura A e a figura B.",
+  "enunciado": "Quantos quadradinhos a figura B tem a mais que a figura A?",
+  "alternativas": [
+   "2",
+   "10",
+   "8",
+   "18"
+  ],
+  "figura": "figura-q381.png"
+ },
+ {
+  "chave": "q382",
+  "texto_base": "Para cobrir o chão da sala, Seu Tonho usou 12 azulejos quadrados. Para cobrir o chão do quarto, usou 9 azulejos iguais aos da sala.",
+  "enunciado": "Qual chão tem a maior área?",
+  "alternativas": [
+   "Depende da cor do tapete",
+   "O do quarto",
+   "Os dois têm a mesma área",
+   "O da sala"
+  ]
+ },
+ {
+  "chave": "q383",
+  "texto_base": "Bia olhou as duas figuras e disse: \"A figura A é maior, porque é mais comprida.\"",
+  "enunciado": "Bia tem razão?",
+  "alternativas": [
+   "Não: a figura B cobre mais quadradinhos.",
+   "Sim: a figura A é mais comprida que a B.",
+   "Não: as duas cobrem 12 quadradinhos.",
+   "Sim: a figura A cobre mais quadradinhos."
+  ],
+  "figura": "figura-q383.png"
+ },
+ {
+  "chave": "q384",
+  "texto_base": "A aula de música começa às 9 horas e termina às 10 horas.",
+  "enunciado": "Quanto tempo dura a aula de música?",
+  "alternativas": [
+   "10 horas",
+   "2 horas",
+   "9 horas",
+   "1 hora"
+  ]
+ },
+ {
+  "chave": "q385",
+  "texto_base": "O filme da sessão da tarde começou às 3 horas da tarde e durou 2 horas.",
+  "enunciado": "A que horas o filme terminou?",
+  "alternativas": [
+   "1 hora da tarde",
+   "3 horas da tarde",
+   "5 horas da tarde",
+   "6 horas da tarde"
+  ]
+ },
+ {
+  "chave": "q386",
+  "texto_base": "A quadrilha da festa junina começa às 18h30 e termina às 21h.",
+  "enunciado": "Quanto tempo dura a quadrilha?",
+  "alternativas": [
+   "2 horas e meia",
+   "3 horas e meia",
+   "3 horas",
+   "2 horas"
+  ]
+ },
+ {
+  "chave": "q387",
+  "texto_base": "Lia tem consulta no dentista às 14h. A viagem de ônibus até lá dura 40 minutos.",
+  "enunciado": "A que horas, no máximo, Lia deve sair de casa?",
+  "alternativas": [
+   "13h20",
+   "14h40",
+   "13h40",
+   "12h40"
+  ]
+ },
+ {
+  "chave": "q388",
+  "texto_base": "A rotina de Davi à noite:\n\nAtividade | Começa | Termina\nBanho | 18h | 18h20\nJantar | 18h30 | 19h\nDever de casa | 19h | 19h45",
+  "enunciado": "Qual atividade durou mais tempo?",
+  "alternativas": [
+   "As três duraram igual",
+   "O jantar",
+   "O banho",
+   "O dever de casa"
+  ]
+ },
+ {
+  "chave": "q389",
+  "texto_base": "O relógio digital da escola mostra 07:30.",
+  "enunciado": "Como se fala essa hora?",
+  "alternativas": [
+   "Sete e meia",
+   "Três e sete",
+   "Sete e três",
+   "Trinta e sete"
+  ]
+ },
+ {
+  "chave": "q390",
+  "texto_base": "Observe o relógio de ponteiros da biblioteca.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "12 horas e 30 minutos",
+   "6 horas e 10 minutos",
+   "6 horas e 2 minutos",
+   "2 horas e 30 minutos"
+  ],
+  "figura": "figura-q390.png"
+ },
+ {
+  "chave": "q391",
+  "texto_base": "O relógio digital da sala marca 09:45.",
+  "enunciado": "Quantos minutos faltam para as 10 horas?",
+  "alternativas": [
+   "55 minutos",
+   "45 minutos",
+   "10 minutos",
+   "15 minutos"
+  ]
+ },
+ {
+  "chave": "q392",
+  "texto_base": "Lia olhou o relógio digital à tarde e viu 16:00.",
+  "enunciado": "Como costumamos falar essa hora?",
+  "alternativas": [
+   "16 horas da manhã",
+   "6 horas da tarde",
+   "4 horas da tarde",
+   "1 hora e 6 minutos"
+  ]
+ },
+ {
+  "chave": "q393",
+  "texto_base": "Observe o relógio de ponteiros da cozinha.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "10 horas e 30 minutos",
+   "6 horas e 50 minutos",
+   "10 horas e 5 minutos",
+   "5 horas e 50 minutos"
+  ],
+  "figura": "figura-q393.png"
+ },
+ {
+  "chave": "q394",
+  "texto_base": "Na corrida da gincana, Caio fez o percurso em 1 minuto e 20 segundos. Um minuto tem 60 segundos.",
+  "enunciado": "Quantos segundos Caio levou ao todo?",
+  "alternativas": [
+   "60 segundos",
+   "120 segundos",
+   "21 segundos",
+   "80 segundos"
+  ]
+ },
+ {
+  "chave": "q395",
+  "texto_base": "Na cantina, Davi só tem moedas de 25 centavos.",
+  "enunciado": "Quantas moedas de 25 centavos formam 1 real?",
+  "alternativas": [
+   "25",
+   "4",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "chave": "q396",
+  "texto_base": "Bia abriu o cofrinho e achou 3 notas de 5 reais e 2 moedas de 1 real.",
+  "enunciado": "Quanto dinheiro Bia tem?",
+  "alternativas": [
+   "17 reais",
+   "10 reais",
+   "15 reais",
+   "8 reais"
+  ]
+ },
+ {
+  "chave": "q397",
+  "texto_base": "Uma bola custa 18 reais. Caio tem 2 notas de 5 reais e 3 notas de 2 reais.",
+  "enunciado": "Quanto falta para Caio comprar a bola?",
+  "alternativas": [
+   "16 reais",
+   "2 reais",
+   "8 reais",
+   "11 reais"
+  ]
+ },
+ {
+  "chave": "q398",
+  "texto_base": "Numa sacola há só bolinhas verdes. Davi vai tirar uma bolinha sem olhar.",
+  "enunciado": "O que vai acontecer?",
+  "alternativas": [
+   "É impossível sair verde.",
+   "Pode sair uma bolinha azul.",
+   "Com certeza vai sair verde.",
+   "Vai sair uma de cada cor."
+  ]
+ },
+ {
+  "chave": "q399",
+  "texto_base": "Num pote há 6 balas de morango, 3 de uva e 1 de limão. Gabi vai pegar uma bala sem olhar.",
+  "enunciado": "Qual sabor tem menos chance de sair?",
+  "alternativas": [
+   "Morango",
+   "Limão",
+   "Uva",
+   "Todos têm a mesma chance"
+  ]
+ },
+ {
+  "chave": "q400",
+  "texto_base": "Caio e Bia criaram dois jogos. Jogo da moeda: deu cara, Caio ganha; deu coroa, Bia ganha. Jogo do dado: saiu 1 ou 2, Caio ganha; saiu 3, 4, 5 ou 6, Bia ganha.",
+  "enunciado": "Qual jogo é justo, com a mesma chance para os dois?",
+  "alternativas": [
+   "Só o jogo do dado",
+   "Só o jogo da moeda",
+   "Os dois jogos",
+   "Nenhum dos dois"
+  ]
+ },
+ {
+  "chave": "q401",
+  "texto_base": "Tabela: livros lidos no mês\n\nTurma | Meninas | Meninos\n3º A | 12 | 9\n3º B | 10 | 14",
+  "enunciado": "Quantos livros os meninos do 3º B leram?",
+  "alternativas": [
+   "14",
+   "10",
+   "9",
+   "24"
+  ]
+ },
+ {
+  "chave": "q402",
+  "texto_base": "O gráfico mostra as frutas vendidas na cantina num dia.",
+  "enunciado": "Quantas bananas e maçãs foram vendidas juntas?",
+  "alternativas": [
+   "3",
+   "8",
+   "13",
+   "11"
+  ],
+  "figura": "figura-q402.png"
+ },
+ {
+  "chave": "q403",
+  "texto_base": "Tabela: bichos de estimação dos alunos\n\nTurma | Cachorro | Gato\n3º A | 7 | 5\n3º B | 6 | 9",
+  "enunciado": "Quantos gatos os alunos das duas turmas têm juntos?",
+  "alternativas": [
+   "27",
+   "13",
+   "9",
+   "14"
+  ]
+ },
+ {
+  "chave": "q404",
+  "texto_base": "Na festa da escola, a barraca de salgados anotou as vendas dos dois dias:\n\nSalgado | Sábado | Domingo\nPastel | 15 | 8\nEmpada | 9 | 6",
+  "enunciado": "No sábado, quantos pastéis foram vendidos a mais que empadas?",
+  "alternativas": [
+   "7",
+   "2",
+   "24",
+   "6"
+  ]
+ },
+ {
+  "chave": "q405",
+  "texto_base": "Tabela: livros lidos no mês\n\nTurma | Meninas | Meninos\n3º A | 12 | 9\n3º B | 10 | 14",
+  "enunciado": "Juntando as duas turmas, quem leu mais livros: as meninas ou os meninos? Quantos a mais?",
+  "alternativas": [
+   "Os dois leram igual",
+   "As meninas, 1 a mais",
+   "Os meninos, 5 a mais",
+   "Os meninos, 1 a mais"
+  ]
+ },
+ {
+  "chave": "q406",
+  "texto_base": "O 3º ano votou no esporte preferido. Cada aluno votou uma vez.",
+  "enunciado": "Qual esporte teve a menor frequência de votos?",
+  "alternativas": [
+   "Queimada",
+   "Vôlei",
+   "Futebol",
+   "Natação"
+  ],
+  "figura": "figura-q406.png"
+ },
+ {
+  "chave": "q407",
+  "texto_base": "Na votação da fruta do lanche, o resultado foi:\n\nFruta | Votos\nManga | 7\nCaju | 4\nGoiaba | 9",
+  "enunciado": "Qual fruta teve a maior frequência de votos?",
+  "alternativas": [
+   "Manga",
+   "Goiaba",
+   "Caju",
+   "As três empataram"
+  ]
+ },
+ {
+  "chave": "q408",
+  "texto_base": "O 3º ano votou no esporte preferido. Cada aluno votou uma vez.",
+  "enunciado": "Quantos votos o futebol teve a mais que o vôlei?",
+  "alternativas": [
+   "6",
+   "16",
+   "4",
+   "10"
+  ],
+  "figura": "figura-q408.png"
+ },
+ {
+  "chave": "q409",
+  "texto_base": "O 3º ano votou no esporte preferido. Cada aluno votou uma vez.",
+  "enunciado": "Quais dois esportes, somados, têm os mesmos votos que o futebol?",
+  "alternativas": [
+   "Vôlei e natação",
+   "Vôlei e queimada",
+   "Natação e queimada",
+   "Queimada e futebol"
+  ],
+  "figura": "figura-q409.png"
+ },
+ {
+  "chave": "q410",
+  "texto_base": "Olhando o gráfico, a professora disse: \"A queimada teve o dobro dos votos da natação.\"",
+  "enunciado": "A professora está certa?",
+  "alternativas": [
+   "Sim: 8 é o dobro de 4.",
+   "Não: 8 é o triplo de 4.",
+   "Não: a queimada teve menos.",
+   "Sim: 8 é o dobro de 6."
+  ],
+  "figura": "figura-q410.png"
+ },
+ {
+  "chave": "q411",
+  "texto_base": "O 3º ano votou no esporte preferido. Depois, 3 alunos que tinham votado em futebol mudaram o voto para vôlei.",
+  "enunciado": "Qual esporte passou a ser o mais votado?",
+  "alternativas": [
+   "Vôlei",
+   "Futebol",
+   "Queimada",
+   "Natação"
+  ],
+  "figura": "figura-q411.png"
+ },
+ {
+  "chave": "q412",
+  "texto_base": "A turma quer descobrir qual é a brincadeira preferida dos alunos do 3º ano.",
+  "enunciado": "O que a turma deve fazer primeiro?",
+  "alternativas": [
+   "Perguntar a cada aluno e anotar",
+   "Desenhar o gráfico antes de tudo",
+   "Escolher a brincadeira da professora",
+   "Perguntar só a quem é menino"
+  ]
+ },
+ {
+  "chave": "q413",
+  "texto_base": "Na contagem dos votos para pipa, Bia fez risquinhos: a cada 4 riscos em pé, o quinto risco atravessa os quatro.",
+  "enunciado": "Quantos votos a pipa teve?",
+  "alternativas": [
+   "6",
+   "7",
+   "5",
+   "2"
+  ],
+  "figura": "figura-q413.png"
+ },
+ {
+  "chave": "q414",
+  "texto_base": "Ana perguntou a brincadeira preferida de 6 colegas e anotou: pipa, bola, pipa, corda, pipa, bola.",
+  "enunciado": "Quantos colegas escolheram pipa?",
+  "alternativas": [
+   "3",
+   "2",
+   "1",
+   "6"
+  ]
+ },
+ {
+  "chave": "q415",
+  "texto_base": "Na pesquisa de Ana, 3 colegas escolheram pipa (P), 2 escolheram bola (B) e 1 escolheu corda (C).",
+  "enunciado": "Qual gráfico de colunas mostra a pesquisa de Ana?",
+  "alternativas": [
+   "Gráfico 1",
+   "Gráfico 2",
+   "Gráfico 3",
+   "Gráfico 4"
+  ],
+  "figura": "figura-q415.png"
+ },
+ {
+  "chave": "q416",
+  "texto_base": "Gabi perguntou a 30 colegas a fruta preferida e montou a tabela:\n\nFruta | Votos\nManga | 12\nCaju | 8\nGoiaba | ___",
+  "enunciado": "Quantos colegas escolheram goiaba?",
+  "alternativas": [
+   "30",
+   "20",
+   "10",
+   "8"
+  ]
+ },
+ {
+  "chave": "q417",
+  "texto_base": "A turma vai montar no cartaz o gráfico de colunas da pesquisa da brincadeira preferida.",
+  "enunciado": "O que deve ficar escrito embaixo de cada coluna?",
+  "alternativas": [
+   "O nome de cada aluno",
+   "O nome da brincadeira",
+   "A data da pesquisa",
+   "O nome da professora"
+  ]
+ },
+ {
+  "chave": "q418",
+  "texto_base": "Na pesquisa, futebol teve 9 votos e vôlei teve 5. No gráfico de colunas, Caio desenhou a coluna do vôlei mais alta que a do futebol.",
+  "enunciado": "O que está errado no gráfico de Caio?",
+  "alternativas": [
+   "As duas colunas deviam ter a mesma altura.",
+   "A coluna do futebol devia ser mais baixa.",
+   "A coluna do vôlei devia ser mais baixa.",
+   "Não há nenhum erro no gráfico de Caio."
+  ]
+ },
+ {
+  "chave": "q419",
+  "texto_base": "A turma tem 25 alunos e cada um podia votar uma só vez. Ao somar os votos da tabela da pesquisa, deu 28.",
+  "enunciado": "O que pode ter acontecido?",
+  "alternativas": [
+   "Alguns alunos votaram mais de uma vez.",
+   "Faltaram alunos no dia da votação.",
+   "A turma tem menos de 25 alunos.",
+   "A soma deu certo e não há erro."
+  ]
+ }
+]

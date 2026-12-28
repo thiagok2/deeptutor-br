@@ -1,0 +1,1085 @@
+{
+ "MT|9º ano": {
+  "D1": {
+   "niveis": [
+    3,
+    4
+   ],
+   "comum": 3,
+   "figura": true
+  },
+  "D2": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 3,
+   "figura": true
+  },
+  "D3": {
+   "niveis": [
+    6,
+    7,
+    8
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D4": {
+   "niveis": [
+    6,
+    7,
+    8
+   ],
+   "comum": 7,
+   "figura": true
+  },
+  "D5": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D6": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 3,
+   "figura": true
+  },
+  "D7": {
+   "niveis": [
+    5,
+    6,
+    7
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D8": {
+   "niveis": [
+    7,
+    8,
+    9
+   ],
+   "comum": 8,
+   "figura": true
+  },
+  "D9": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 4,
+   "figura": true
+  },
+  "D10": {
+   "niveis": [
+    6,
+    7
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D11": {
+   "niveis": [
+    5,
+    6,
+    7
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D12": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 5,
+   "figura": true
+  },
+  "D13": {
+   "niveis": [
+    7,
+    8
+   ],
+   "comum": 7,
+   "figura": true
+  },
+  "D14": {
+   "niveis": [
+    5,
+    6,
+    7
+   ],
+   "comum": 5,
+   "figura": true
+  },
+  "D15": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 4,
+   "figura": false
+  },
+  "D16": {
+   "niveis": [
+    3,
+    4
+   ],
+   "comum": 4,
+   "figura": true
+  },
+  "D17": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D18": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D19": {
+   "niveis": [
+    2,
+    3,
+    4
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D20": {
+   "niveis": [
+    2,
+    3,
+    4
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D21": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D22": {
+   "niveis": [
+    1,
+    2,
+    3
+   ],
+   "comum": 2,
+   "figura": true
+  },
+  "D23": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D24": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D25": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 6,
+   "figura": false
+  },
+  "D26": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 6,
+   "figura": false
+  },
+  "D27": {
+   "niveis": [
+    5,
+    6,
+    7
+   ],
+   "comum": 6,
+   "figura": false
+  },
+  "D28": {
+   "niveis": [
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D29": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 8,
+   "figura": false
+  },
+  "D30": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 8,
+   "figura": false
+  },
+  "D31": {
+   "niveis": [
+    6,
+    7,
+    8
+   ],
+   "comum": 7,
+   "figura": false
+  },
+  "D32": {
+   "niveis": [
+    8,
+    9
+   ],
+   "comum": 9,
+   "figura": true
+  },
+  "D33": {
+   "niveis": [
+    5,
+    6,
+    7
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D34": {
+   "niveis": [
+    4,
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D35": {
+   "niveis": [
+    6,
+    7,
+    8
+   ],
+   "comum": 7,
+   "figura": true
+  },
+  "D36": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 1,
+   "figura": true
+  },
+  "D37": {
+   "niveis": [
+    2,
+    3
+   ],
+   "comum": 2,
+   "figura": true
+  }
+ },
+ "MT|5º ano": {
+  "D1": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 3,
+   "figura": true
+  },
+  "D2": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 4,
+   "figura": true
+  },
+  "D3": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 3,
+   "figura": true
+  },
+  "D4": {
+   "niveis": [
+    8,
+    9,
+    10
+   ],
+   "comum": 10,
+   "figura": true
+  },
+  "D5": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 1,
+   "figura": true
+  },
+  "D6": {
+   "niveis": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 5,
+   "figura": true
+  },
+  "D7": {
+   "niveis": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "comum": 10,
+   "figura": false
+  },
+  "D8": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 9,
+   "figura": false
+  },
+  "D9": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 4,
+   "figura": true
+  },
+  "D10": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 3,
+   "figura": true
+  },
+  "D11": {
+   "niveis": [
+    7,
+    8,
+    9
+   ],
+   "comum": 7,
+   "figura": true
+  },
+  "D12": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 1,
+   "figura": true
+  },
+  "D13": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 7,
+   "figura": false
+  },
+  "D14": {
+   "niveis": [
+    4,
+    5,
+    6
+   ],
+   "comum": 6,
+   "figura": true
+  },
+  "D15": {
+   "niveis": [
+    4,
+    5
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D16": {
+   "niveis": [
+    6,
+    7,
+    8
+   ],
+   "comum": 7,
+   "figura": false
+  },
+  "D17": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 4,
+   "figura": false
+  },
+  "D18": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 8,
+   "figura": false
+  },
+  "D19": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 4,
+   "figura": false
+  },
+  "D20": {
+   "niveis": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 9,
+   "figura": false
+  },
+  "D21": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 8,
+   "figura": false
+  },
+  "D22": {
+   "niveis": [
+    4,
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": true
+  },
+  "D23": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D24": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": true
+  },
+  "D25": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D26": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 6,
+   "figura": false
+  },
+  "D27": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D28": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 2,
+   "figura": true
+  }
+ },
+ "LP|5º ano": {
+  "D1": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D2": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D3": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D4": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D5": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 2,
+   "figura": true
+  },
+  "D6": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D7": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D8": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D9": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D10": {
+   "niveis": [
+    4,
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D11": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D12": {
+   "niveis": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D13": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 4,
+   "figura": false
+  },
+  "D14": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 4,
+   "figura": false
+  },
+  "D15": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 7,
+   "figura": false
+  }
+ },
+ "LP|9º ano": {
+  "D1": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D2": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D3": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D4": {
+   "niveis": [
+    4,
+    5
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D5": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 4,
+   "figura": true
+  },
+  "D6": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D7": {
+   "niveis": [
+    3,
+    4,
+    5
+   ],
+   "comum": 4,
+   "figura": false
+  },
+  "D8": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D9": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D10": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 6,
+   "figura": false
+  },
+  "D11": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D12": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D13": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D14": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 6,
+   "figura": false
+  },
+  "D15": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D16": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "comum": 7,
+   "figura": false
+  },
+  "D17": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 5,
+   "figura": false
+  },
+  "D18": {
+   "niveis": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 1,
+   "figura": false
+  },
+  "D19": {
+   "niveis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 2,
+   "figura": false
+  },
+  "D20": {
+   "niveis": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "comum": 3,
+   "figura": false
+  },
+  "D21": {
+   "niveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "comum": 4,
+   "figura": false
+  }
+ }
+}

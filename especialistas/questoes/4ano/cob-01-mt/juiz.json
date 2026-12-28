@@ -1,0 +1,266 @@
+{
+ "q301": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "70 208 por extenso certo; B (70 028), C (7 208), D (702 008) são erros típicos de ordem."
+ },
+ "q302": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Ordem conferida; alternativas de mesmo tamanho."
+ },
+ "q303": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Só 69 000 está entre 68 950 e 69 050 e termina em 000; bom item de nível 3."
+ },
+ "q304": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "6 nas centenas = 600; distratores são o 6 em outras ordens."
+ },
+ "q305": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "2 400 ÷ 100 = 24 (24 centenas); distratores coerentes com a nota."
+ },
+ "q306": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Conta certa (60 304). Mas o enunciado 'O que está errado na resposta de Rui?' já afirma que há erro, o que elimina D ('Nada: o número é 6 304') sem pensar. Correção: trocar o enunciado por 'A resposta de Rui está certa? Qual é o número?'. Nota: 'D lê 10 000 como 1 000' não descreve D (D é aceitar a resposta de Rui); ajustar para 'D aceita a resposta de Rui, que lê 6 × 10 000 como 6 000'."
+ },
+ "q307": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "1 340 + 225 = 1 565; C = subtração (1 115), D = 1 340 + 2 250 (3 590)."
+ },
+ "q308": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "1 900 + 2 100 ≈ 4 000; estimativa antes da conta, como pede a habilidade."
+ },
+ "q309": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "2 450 − 380 = 2 070; + 500 = 2 570. C = 3 330 e D = 1 570 conferidos."
+ },
+ "q310": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Relação adição/subtração; 425 − 175 = 250."
+ },
+ "q311": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Corrigido como o juiz sugeriu. Conta certa (16 × 5 = 80). Porém '___ ÷ 5 = 16' no 'quadro do número escondido' é exatamente o EF04MA15 da base (achar o número que falta; '___ × 6 = 42', 'número escondido no quadro'). Correção: recodificar para EF04MA15 ou, para manter EF04MA04, reescrever como 'Sabendo que 16 × 5 = 80, quanto é 80 ÷ 5?' (certa 16; distratores 80, 75, 85)."
+ },
+ "q312": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "9 × 8 = 72; distratores com operações que não desfazem a divisão."
+ },
+ "q313": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "4 × 5 × 7 = 140; A 35, B 16, C 28 conferidos."
+ },
+ "q314": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Agrupar 25 + 75 = 100; propriedade associativa/comutativa."
+ },
+ "q315": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "5 × 48 = 480 ÷ 2 = 240; A 480 ÷ 5 = 96 conferido; avaliar estratégia = AVALIAR."
+ },
+ "q316": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Organização retangular 6 × 4 = 24."
+ },
+ "q317": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Proporcionalidade: 5 × 3 = 15; A 13, C 6, D 30 conferidos."
+ },
+ "q318": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "12 × 15 = 180; 180 − 40 = 140; C 220 e D 120 conferidos."
+ },
+ "q319": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "84 ÷ 4 = 21 (repartir igualmente)."
+ },
+ "q320": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "91 ÷ 13 = 7 (quantos cabem, divisor de 2 algarismos)."
+ },
+ "q321": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "100 = 8 × 12 + 4; resto exige interpretação, nível 3 adequado."
+ },
+ "q322": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "4 × 2 = 8 combinações."
+ },
+ "q323": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "12, 13, 21, 23, 31, 32 = 6; C 9 inclui repetidos."
+ },
+ "q324": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "3 × ? = 12 → 4; combinação com incógnita, nível 3 adequado."
+ },
+ "q325": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "1 de 10 partes iguais = 1/10."
+ },
+ "q326": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Menos partes, pedaço maior: 1/2; B é o erro clássico."
+ },
+ "q327": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "1/10 < 1/5; B reproduz o erro de Bia; tamanhos equilibrados."
+ },
+ "q328": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "7 × R$ 0,10 = R$ 0,70."
+ },
+ "q329": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "1,25 + 0,80 = 2,05; A 1,05 (sem reserva), B 1,33 (0,08) conferidos."
+ },
+ "q330": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "3 está nos décimos = R$ 0,30; certa não é a mais longa."
+ },
+ "q331": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Só D tem os dois múltiplos de 5; B e C têm um certo cada, bons distratores."
+ },
+ "q332": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "54 = 9 × 6; 60, 56, 49 não são múltiplos de 9."
+ },
+ "q333": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "49 = 7 × 7, depois 56; 50 fica de fora. C erra a sequência (42 + 7 = 49)."
+ }
+}

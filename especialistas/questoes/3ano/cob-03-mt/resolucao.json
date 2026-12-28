@@ -1,0 +1,248 @@
+{
+ "q379": {
+  "resposta": "C",
+  "justificativa": "Livro aparece em volta do caderno: é maior",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q380": {
+  "resposta": "C",
+  "justificativa": "A=12, B=4 quadradinhos",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q381": {
+  "resposta": "A",
+  "justificativa": "A=8, B=10; 10-8=2",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q383": {
+  "resposta": "C",
+  "justificativa": "A=2x6=12, B=3x4=12",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q384": {
+  "resposta": "D",
+  "justificativa": "9h a 10h = 1 hora",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q385": {
+  "resposta": "C",
+  "justificativa": "3+2=5 da tarde",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q386": {
+  "resposta": "A",
+  "justificativa": "18h30 a 21h = 2h30",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q387": {
+  "resposta": "A",
+  "justificativa": "14h - 40 min = 13h20",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q388": {
+  "resposta": "D",
+  "justificativa": "20, 30 e 45 min",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q389": {
+  "resposta": "A",
+  "justificativa": "07:30 = sete e meia",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q390": {
+  "resposta": "D",
+  "justificativa": "Ponteiro pequeno entre 2 e 3, grande no 6",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q391": {
+  "resposta": "D",
+  "justificativa": "60-45=15",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q392": {
+  "resposta": "C",
+  "justificativa": "16h = 4 da tarde",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q393": {
+  "resposta": "D",
+  "justificativa": "Grande no 10 (50 min), pequeno quase no 6",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q394": {
+  "resposta": "D",
+  "justificativa": "60+20=80",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q395": {
+  "resposta": "B",
+  "justificativa": "4x25=100",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q396": {
+  "resposta": "A",
+  "justificativa": "15+2=17",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q397": {
+  "resposta": "B",
+  "justificativa": "10+6=16; 18-16=2",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q398": {
+  "resposta": "C",
+  "justificativa": "Só há verdes",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q399": {
+  "resposta": "B",
+  "justificativa": "Limão tem 1",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q400": {
+  "resposta": "B",
+  "justificativa": "Moeda 1 a 1; dado 2 a 4",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q401": {
+  "resposta": "A",
+  "justificativa": "Leitura direta: 14",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q402": {
+  "resposta": "C",
+  "justificativa": "Banana 8 + maçã 5 = 13",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q403": {
+  "resposta": "D",
+  "justificativa": "Gatos: 5 + 9 = 14",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q404": {
+  "resposta": "D",
+  "justificativa": "Sábado: 15 pastéis - 9 empadas = 6",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q405": {
+  "resposta": "D",
+  "justificativa": "Meninas 22, meninos 23",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q406": {
+  "resposta": "D",
+  "justificativa": "Natação 4, menor coluna",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q407": {
+  "resposta": "B",
+  "justificativa": "Goiaba 9",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q408": {
+  "resposta": "C",
+  "justificativa": "10-6=4",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q409": {
+  "resposta": "A",
+  "justificativa": "6+4=10",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q410": {
+  "resposta": "A",
+  "justificativa": "Queimada 8, natação 4",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q411": {
+  "resposta": "A",
+  "justificativa": "Futebol 7, vôlei 9, queimada 8",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q412": {
+  "resposta": "A",
+  "justificativa": "Coletar dados primeiro",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q414": {
+  "resposta": "A",
+  "justificativa": "pipa aparece 3 vezes",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q415": {
+  "resposta": "B",
+  "justificativa": "Gráfico 2: P3, B2, C1",
+  "ambigua": false,
+  "figura_ok": true
+ },
+ "q416": {
+  "resposta": "C",
+  "justificativa": "30-12-8=10",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q417": {
+  "resposta": "B",
+  "justificativa": "Categoria no eixo horizontal",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q418": {
+  "resposta": "C",
+  "justificativa": "Vôlei (5) < futebol (9)",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q419": {
+  "resposta": "A",
+  "justificativa": "28 > 25: houve votos a mais",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q382": {
+  "resposta": "D",
+  "justificativa": "12 azulejos iguais > 9: a sala tem mais área",
+  "ambigua": false,
+  "figura_ok": null
+ },
+ "q413": {
+  "resposta": "B",
+  "justificativa": "um grupo de 5 (4 + risco atravessado) mais 2 riscos = 7",
+  "ambigua": false,
+  "figura_ok": true
+ }
+}

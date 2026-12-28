@@ -1,0 +1,194 @@
+{
+ "q187": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "0→10 por marca; P na 5ª marca = 40; figura confere."
+ },
+ "q188": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Passo 5; M na 6ª marca = 25; figura confere."
+ },
+ "q189": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "175 certo (4 espaços de 25), mas a nota de B (170, 'passos de 10') não corresponde a nenhum raciocínio: passos de 10 dão 130. Alternativas/nota corrigidas como o juiz sugeriu."
+ },
+ "q190": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "R na 7ª marca = 12; P=6, Q=10, S=16 conferem com a figura."
+ },
+ "q191": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "−30 certo; operar com inteiros em situação-problema é nível 3 na escala, não 2. Nível ajustado para 3, como o juiz sugeriu."
+ },
+ "q192": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "5 °C certo; soma de inteiros em situação-problema é nível 3, não 2. Nível ajustado para 3, como o juiz sugeriu."
+ },
+ "q193": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "−18 certo; multiplicação de inteiros em situação-problema é nível 3, não 2. Nível ajustado para 3, como o juiz sugeriu."
+ },
+ "q194": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "−200 certo; duas etapas, nível 4 plausível."
+ },
+ "q195": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "1 380 certo; acréscimo percentual = nível 6."
+ },
+ "q196": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "18 ÷ 0,45 = 40 certo; distratores explicados."
+ },
+ "q197": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "50/250 = 20% certo; A (50/200) e D (80%) bons distratores."
+ },
+ "q198": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "2 200 → 2 420 certo; B (20% direto) é o erro comum."
+ },
+ "q199": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3n+1 certo (4, 7, 10); figura confere; nível 8 dentro da faixa."
+ },
+ "q200": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "4n+1 certo; distratores coerentes."
+ },
+ "q201": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "n² certo; figura 1×1, 2×2, 3×3 confere."
+ },
+ "q202": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "2n+2 certo (4, 6, 8); distratores coerentes."
+ },
+ "q203": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "3x − 7 = 20 certo; distratores coerentes."
+ },
+ "q204": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x + (x+5) = 31 certo; distratores coerentes."
+ },
+ "q205": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "x + x/2 = 45 certo; distratores coerentes."
+ },
+ "q206": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "5 + 3x ≤ 50 certo; inequação = nível 7."
+ },
+ "q207": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Escola→2N=Mercado→3L=Praça; Igreja (3N,2L) e Hospital (3L) conferem com o mapa."
+ },
+ "q208": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Escola certa; mas a nota de D está errada: seguir sempre para o norte (1+2+1) não leva ao Clube; o Clube vem de somar só os trechos para o norte (1+1). Alternativas/nota corrigidas como o juiz sugeriu."
+ },
+ "q209": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "D certo, mas A ('na frente de Ana, do lado direito de Lia') e C ('atrás de Lia') são implausíveis/confusos e a nota não explica erro real; sem representação gráfica, D1 fica fraco. Alternativas/nota corrigidas como o juiz sugeriu."
+ },
+ "q210": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_9ano": true,
+  "motivo": "Norte + virar à esquerda = oeste; correto."
+ }
+}

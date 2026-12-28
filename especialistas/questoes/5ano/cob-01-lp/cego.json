@@ -1,0 +1,310 @@
+[
+ {
+  "chave": "q001",
+  "texto_base": "O carteiro\n\nToda manhã, Pipoca ficava deitado na varanda, de olho no portão. Quando o carteiro apareceu na esquina, o cachorro saiu em disparada pelo quintal, latindo de alegria. O carteiro já sabia: era só abrir a bolsa que Pipoca ganhava um biscoito.",
+  "enunciado": "No texto, a expressão “saiu em disparada” quer dizer que Pipoca",
+  "alternativas": [
+   "correu muito rápido",
+   "andou bem devagar",
+   "ficou parado no lugar",
+   "se escondeu com medo"
+  ]
+ },
+ {
+  "chave": "q002",
+  "texto_base": "Tarde de inverno\n\nO céu chorou a tarde inteira,\nmolhou a rua e o quintal.\nA poça virou rio pequeno\ne o barquinho foi parar no canal.",
+  "enunciado": "No poema, o verso “O céu chorou a tarde inteira” quer dizer que",
+  "alternativas": [
+   "o céu ficou triste à tarde",
+   "choveu durante a tarde toda",
+   "fez sol a tarde inteira",
+   "alguém chorou no quintal"
+  ]
+ },
+ {
+  "chave": "q003",
+  "texto_base": "O bolo surpresa\n\nNo dia do aniversário de Dona Tereza, os netos esconderam um bolo enorme, de três andares, na cozinha. Quando ela abriu a porta e viu o bolo, ficou de queixo caído. Depois, deu um abraço apertado em cada um.",
+  "enunciado": "No texto, a expressão “ficou de queixo caído” quer dizer que Dona Tereza ficou",
+  "alternativas": [
+   "muito surpresa",
+   "com o queixo machucado",
+   "com muita fome",
+   "muito brava"
+  ]
+ },
+ {
+  "chave": "q004",
+  "texto_base": "Time da escola é campeão\n\nO time de futsal da Escola Municipal Rio Branco venceu a final do campeonato do bairro por 5 a 1. Os jogadores deram um show: tocaram a bola com rapidez, fizeram belos gols e quase não deixaram o adversário chegar perto do gol.",
+  "enunciado": "Na notícia, a expressão “deram um show” significa que os jogadores",
+  "alternativas": [
+   "jogaram muito bem",
+   "fizeram uma apresentação de teatro",
+   "cantaram depois do jogo",
+   "perderam a partida"
+  ]
+ },
+ {
+  "chave": "q005",
+  "texto_base": "Meu avô\n\nMeu avô é um livro aberto. Na varanda, depois do almoço, ele conta como era a cidade quando ainda não havia luz elétrica, fala dos medos que teve e até das travessuras que fazia na escola.",
+  "enunciado": "No texto, a expressão “é um livro aberto” quer dizer que o avô",
+  "alternativas": [
+   "gosta muito de ler livros",
+   "conta tudo o que viveu, sem esconder nada",
+   "escreveu um livro sobre a cidade",
+   "esquece as coisas com facilidade"
+  ]
+ },
+ {
+  "chave": "q006",
+  "texto_base": "Escola cria horta com ajuda das famílias\n\nOs estudantes da Escola Municipal Lagoa Azul, em Arapiraca, plantaram alface, coentro e cebolinha numa horta feita no fundo do pátio. Pais e avós ajudaram a preparar a terra. As verduras vão para a merenda da escola.",
+  "enunciado": "Qual é o assunto principal dessa notícia?",
+  "alternativas": [
+   "A merenda servida em todas as escolas",
+   "A horta feita pela escola com a ajuda das famílias",
+   "A cidade de Arapiraca",
+   "As avós dos estudantes"
+  ]
+ },
+ {
+  "chave": "q007",
+  "texto_base": "Maceió, 2 de abril.\n\nSenhora Prefeita,\n\nNós, estudantes do 5º ano, brincamos todos os dias na Praça das Mangueiras. O balanço está quebrado, o escorregador tem um prego solto e a iluminação não funciona. Pedimos que a praça seja consertada para que as crianças possam brincar com segurança.\n\nTurma do 5º ano B",
+  "enunciado": "Qual é o assunto principal dessa carta?",
+  "alternativas": [
+   "A iluminação das ruas da cidade",
+   "As mangueiras da praça",
+   "A rotina dos estudantes na escola",
+   "O pedido de conserto da praça"
+  ]
+ },
+ {
+  "chave": "q008",
+  "texto_base": "Cheiro de bolo\n\nQuando sinto cheiro de bolo de milho,\nlembro da cozinha da vovó,\ndo avental de flores, da colher de pau,\ne do seu jeito de me chamar: “meu xodó”.\nHoje a cozinha está tão quieta...\nque falta faz a vovó!",
+  "enunciado": "Qual é o assunto principal do poema?",
+  "alternativas": [
+   "O avental de flores",
+   "A receita do bolo de milho",
+   "A saudade da avó",
+   "O barulho da cozinha"
+  ]
+ },
+ {
+  "chave": "q009",
+  "texto_base": "A caixa de Lia\n\nNa caixa de sapato de Lia\nmora uma concha da primeira praia,\no ingresso do circo amassado,\numa pena azul do quintal\ne o bilhete do primeiro amigo.\nQuem abre a caixa não vê nada de mais.\nLia vê a vida inteira guardada ali.",
+  "enunciado": "Qual é o assunto principal do poema?",
+  "alternativas": [
+   "As lembranças guardadas por Lia",
+   "As conchas encontradas na praia",
+   "A arrumação do quarto de Lia",
+   "Os sapatos novos de Lia"
+  ]
+ },
+ {
+  "chave": "q010",
+  "texto_base": "O jabuti e o vento\n\nO vento passava apressado pela mata e zombava do jabuti:\n— Você nunca chega a lugar nenhum!\nO jabuti seguia, passo a passo, até o alto do morro, onde estavam as goiabas maduras. Quando o vento chegou, soprou tão forte que derrubou todas as frutas morro abaixo. O jabuti, que já estava lá, comeu sossegado as que tinha guardado na sombra.",
+  "enunciado": "Qual é o assunto principal dessa fábula?",
+  "alternativas": [
+   "O valor da calma e da persistência",
+   "A força do vento na mata",
+   "A colheita das goiabas no morro",
+   "A briga entre os animais da mata"
+  ]
+ },
+ {
+  "chave": "q011",
+  "texto_base": "Jantar em silêncio\n\nOntem, em casa, o jantar foi rápido. Papai olhava as notícias no celular, mamãe respondia mensagens do trabalho, meu irmão jogava no celular. Eu contei que tinha tirado dez na prova, mas ninguém ouviu. Lavei meu prato e fui dormir pensando: a mesa estava cheia, mas eu jantei sozinho.",
+  "enunciado": "Qual é o assunto principal dessa crônica?",
+  "alternativas": [
+   "O cardápio do jantar da família",
+   "A nota dez que o menino tirou na prova",
+   "A falta de conversa na família por causa do celular",
+   "O trabalho da mãe do menino"
+  ]
+ },
+ {
+  "chave": "q012",
+  "texto_base": "Aula na varanda\n\nToda tarde, Davi ensinava a avó a ler. Ela juntava as letras devagar, apontando com o dedo. Em troca, contava as histórias da fazenda onde cresceu: a cheia do rio, a festa da colheita, o boi que fugiu. No fim do ano, ela leu sozinha o nome da rua. E Davi já sabia de cor a história da família inteira.",
+  "enunciado": "Qual é o assunto principal desse conto?",
+  "alternativas": [
+   "As festas da fazenda onde a avó cresceu",
+   "A troca de saberes entre o neto e a avó",
+   "O boi que fugiu da fazenda",
+   "O nome da rua onde Davi mora"
+  ]
+ },
+ {
+  "chave": "q013",
+  "texto_base": "Filho,\nO almoço está no forno. É só esquentar.\nNão esqueça de dar comida ao gato.\nVolto às 6 horas.\nBeijos,\nMamãe",
+  "enunciado": "Quem escreveu esse bilhete?",
+  "alternativas": [
+   "O filho",
+   "A mãe",
+   "O pai",
+   "A avó"
+  ]
+ },
+ {
+  "chave": "q014",
+  "texto_base": "AVISO\n\nSenhores pais e responsáveis,\nNa próxima sexta-feira, às 18 horas, haverá reunião na escola para conversar sobre o desempenho dos estudantes. Contamos com a presença de todos.\n\nA Direção",
+  "enunciado": "Para quem esse aviso foi escrito?",
+  "alternativas": [
+   "Para os professores",
+   "Para os estudantes",
+   "Para os pais e responsáveis",
+   "Para a direção da escola"
+  ]
+ },
+ {
+  "chave": "q015",
+  "texto_base": "Venha comemorar meus 10 anos!\n\nDia: sábado, 14 de março\nHora: 15h\nLocal: Rua das Palmeiras, 52\nVai ter bolo, pula-pula e muita brincadeira!\n\nTe espero! Lia",
+  "enunciado": "Quem está fazendo esse convite?",
+  "alternativas": [
+   "O dono do pula-pula",
+   "A mãe de Lia",
+   "Os amigos de Lia",
+   "Lia, que vai fazer 10 anos"
+  ]
+ },
+ {
+  "chave": "q016",
+  "texto_base": "— Oxe, Biel! Tu num vem pra pelada hoje, não?\n— Vou não, visse. Minha mãe mandou eu arrumar o quarto.\n— Arruma ligeiro e vem, que o time tá desfalcado!",
+  "enunciado": "O jeito de falar dos dois meninos mostra que a conversa é",
+  "alternativas": [
+   "uma entrevista para o jornal",
+   "formal, entre desconhecidos",
+   "informal, entre amigos",
+   "um aviso da escola"
+  ]
+ },
+ {
+  "chave": "q017",
+  "texto_base": "Prezados clientes,\n\nInformamos que, por causa da reforma, nossa loja ficará fechada nos dias 10 e 11 de maio. Pedidos pela internet continuam funcionando normalmente.\n\nAgradecemos a compreensão.\nMercadinho Bom Preço",
+  "enunciado": "As expressões “Prezados clientes” e “Agradecemos a compreensão” mostram que o texto foi escrito",
+  "alternativas": [
+   "por um estudante, para a professora",
+   "por um cliente, de modo informal, para a loja",
+   "por um amigo, para outro amigo",
+   "por uma loja, de modo formal, para os clientes"
+  ]
+ },
+ {
+  "chave": "q018",
+  "texto_base": "Na aula de Matemática, o professor perguntou:\n— Pedrinho, se você tem 5 balas e eu peço 2, com quantas você fica?\n— Com 5, professor!\n— Como assim?\n— Eu não vou dar!",
+  "enunciado": "O humor dessa piada está no fato de Pedrinho",
+  "alternativas": [
+   "não saber quantas balas tinha",
+   "errar a conta de subtração",
+   "entender que teria de dar as balas de verdade",
+   "pedir balas ao professor"
+  ]
+ },
+ {
+  "chave": "q019",
+  "texto_base": "— Mãe, posso ir brincar na rua?\n— Com essa camiseta furada?\n— Não, mãe, com o Juca!",
+  "enunciado": "O humor da piada está no fato de o menino",
+  "alternativas": [
+   "pedir uma camiseta nova à mãe",
+   "não saber que a camiseta estava furada",
+   "querer brincar sozinho",
+   "entender “com” como companhia, e não como roupa"
+  ]
+ },
+ {
+  "chave": "q020",
+  "texto_base": "No consultório, o paciente reclamou:\n— Doutor, toda vez que tomo café, sinto uma dor no olho direito.\nO médico pensou um pouco e respondeu:\n— Já experimentou tirar a colher da xícara antes de beber?",
+  "enunciado": "O humor da piada está no fato de",
+  "alternativas": [
+   "o médico não saber o que é café",
+   "o café estar quente demais",
+   "a dor ser causada pela colher, e não por uma doença",
+   "o paciente sentir dor nos dois olhos"
+  ]
+ },
+ {
+  "chave": "q021",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Juca diz à mãe: “Vou arrumar meu quarto em cinco minutos!”\nQuadrinho 2: Juca empurra roupas, brinquedos e livros para debaixo da cama.\nQuadrinho 3: A mãe abre a porta. O chão está limpo, mas a cama está bem alta, equilibrada em cima de uma montanha de coisas.",
+  "enunciado": "O humor da tirinha está no fato de Juca",
+  "alternativas": [
+   "pedir ajuda à mãe para arrumar",
+   "arrumar o quarto em menos de cinco minutos",
+   "esconder a bagunça em vez de arrumar o quarto",
+   "jogar fora todos os brinquedos"
+  ]
+ },
+ {
+  "chave": "q022",
+  "texto_base": "O piquenique\n\nTínhamos planejado o piquenique a semana toda. No domingo, mal estendemos a toalha no parque, o céu escureceu e caiu um temporal. Enquanto corríamos com a cesta encharcada, papai olhou para cima e disse, sorrindo:\n— Que dia lindo para um piquenique!",
+  "enunciado": "Ao dizer “Que dia lindo para um piquenique!”, o pai",
+  "alternativas": [
+   "está bravo com os filhos",
+   "acha que o dia está bonito de verdade",
+   "quer começar o piquenique debaixo da chuva",
+   "fala o contrário do que está acontecendo, para brincar com a situação"
+  ]
+ },
+ {
+  "chave": "q023",
+  "texto_base": "Texto 1\nCampanha vacina 3 mil cães e gatos\nNo último sábado, a Secretaria de Saúde vacinou mais de 3 mil cães e gatos contra a raiva. A vacina é gratuita e deve ser tomada todo ano.\n\nTexto 2\nATENÇÃO, DONO DE PET!\nLeve seu cão ou gato para tomar a vacina contra a raiva.\nÉ de graça! Posto de saúde do bairro, das 8h às 16h.",
+  "enunciado": "Qual assunto os dois textos têm em comum?",
+  "alternativas": [
+   "O trabalho dos veterinários",
+   "A vacinação de cães e gatos contra a raiva",
+   "O horário dos postos de saúde",
+   "A compra de animais de estimação"
+  ]
+ },
+ {
+  "chave": "q024",
+  "texto_base": "Texto 1\nLua\nLua de prata, redonda,\nlanterna da noite escura,\nvocê espia a janela\ne me embala com doçura.\n\nTexto 2\nLua: satélite natural da Terra. Não tem luz própria: reflete a luz do Sol. Leva cerca de 28 dias para dar uma volta ao redor da Terra.",
+  "enunciado": "Qual é a principal diferença entre os dois textos?",
+  "alternativas": [
+   "O texto 1 fala da Lua com emoção; o texto 2 dá informações científicas sobre ela",
+   "O texto 1 dá informações científicas; o texto 2 fala da Lua com emoção",
+   "Os dois textos explicam por que a Lua brilha",
+   "Os dois textos contam uma história sobre a Lua"
+  ]
+ },
+ {
+  "chave": "q025",
+  "texto_base": "Texto 1\nChuva forte alaga bairros de Maceió\nA chuva de ontem deixou 12 ruas alagadas no bairro do Vergel. A Defesa Civil retirou 40 famílias de suas casas.\n\nTexto 2\nQuerido diário,\nHoje a água entrou na nossa casa. Eu segurei meu cachorro no colo e a mamãe salvou as fotos da família. Fiquei com medo, mas agora estamos na casa da tia Socorro.",
+  "enunciado": "Os dois textos falam da mesma chuva. Em que eles são diferentes?",
+  "alternativas": [
+   "Os dois textos dão conselhos para evitar enchentes",
+   "O texto 1 conta sentimentos; o texto 2 informa números",
+   "Os dois textos foram escritos por jornalistas",
+   "O texto 1 informa os fatos com números; o texto 2 conta o que uma pessoa sentiu"
+  ]
+ },
+ {
+  "chave": "q026",
+  "texto_base": "Texto 1\nSUCO TROPICAL: O SABOR QUE DÁ ENERGIA!\nExperimente já e sinta o gostinho do verão!\n\nTexto 2\nInformação nutricional — Suco Tropical (200 mL)\nAçúcares: 22 g\nVitamina C: 15 mg\nConservantes: sim",
+  "enunciado": "Comparando os dois textos sobre o mesmo suco, qual deles tenta convencer o leitor a comprar o produto?",
+  "alternativas": [
+   "Nenhum dos dois textos",
+   "O texto 2, com a informação nutricional",
+   "Os dois textos, do mesmo jeito",
+   "O texto 1, com frases que elogiam o suco"
+  ]
+ },
+ {
+  "chave": "q027",
+  "texto_base": "Texto 1 (carta do leitor)\nMoro no bairro Jardim e estou revoltado: o caminhão de lixo não passa há duas semanas. O mau cheiro está insuportável. A prefeitura precisa resolver isso já!\nJoão, morador\n\nTexto 2 (notícia)\nColeta de lixo muda de horário\nA partir de segunda-feira, o caminhão de lixo passará no bairro Jardim às terças e sextas, no período da manhã, informou a prefeitura.",
+  "enunciado": "Os dois textos tratam da coleta de lixo no bairro Jardim. Em que eles se diferenciam?",
+  "alternativas": [
+   "Os dois textos reclamam da prefeitura",
+   "A carta informa um fato; a notícia dá a opinião de um morador",
+   "A carta dá a opinião e a reclamação de um morador; a notícia informa um fato",
+   "Os dois textos informam o novo horário da coleta"
+  ]
+ },
+ {
+  "chave": "q028",
+  "texto_base": "Texto 1 (lenda)\nContam os indígenas tupis que uma menina chamada Mani viveu pouco tempo, mas era muito alegre. No lugar onde foi enterrada, nasceu uma planta de raiz branca, que passou a alimentar a aldeia. Por isso, a planta foi chamada de mandioca: a “casa de Mani”.\n\nTexto 2 (texto informativo)\nA mandioca é uma planta originária da América do Sul. Sua raiz é rica em amido e serve para fazer farinha, tapioca e beiju. Ela cresce bem em solos pobres e resiste à falta de chuva.",
+  "enunciado": "Sobre a mandioca, os dois textos se diferenciam porque",
+  "alternativas": [
+   "o texto 1 traz dados científicos; o texto 2 conta uma lenda",
+   "o texto 1 explica a origem da planta por meio de uma história tradicional; o texto 2 traz informações sobre ela",
+   "os dois textos ensinam a fazer farinha",
+   "os dois textos contam a história de Mani"
+  ]
+ }
+]
