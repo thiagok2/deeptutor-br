@@ -224,7 +224,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   - Feito em 28/12: `scripts/montar_pacote_anos.py` gera `pacote-igor/06-1ano.md` a `12-8ano.md` (um por ano, MT e LP,
     caixa "Sua posição" em cada bloco nosso, amostra das 5 questões da quinzena 1 nos anos leves); `00-leia-primeiro.md`
     ganhou a terceira rodada (tipos de ano, arquivos, tempo, caminho curto). O 5º já estava em `04` e `05`.
-- [ ] 31. Conferência na tela por você (uma turma de cada tipo) e rodada completa de pytest, vitest e tsc.
+- [x] 31. Conferência na tela por você (uma turma de cada tipo) e rodada completa de pytest, vitest e tsc.
+  **Conferida em produção pelo Thiago em 28/12: tudo ok na tela.**
   - Parte automática em 28/12: pytest `-k edutrilha` 572 ok (3 pulados); tsc limpo; vitest 2074 ok e 3 falhas que já
     existiam (sidebar-lazy-history e 2 de chat-messages, registradas desde a spec 20261224-1643). Falta a conferência na tela.
 - [x] 32. Commits por entrega (com ok). DDL de produção (`uso_ddl.sql`), sementes, questões, bases e parceiros em produção:
