@@ -1,0 +1,40 @@
+[
+  {
+    "chave": "lp152",
+    "id": "N4-LP-152",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP31",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Poema\n\nA lua é uma bola de queijo\npendurada no céu.\nO gato olha com desejo,\nem cima do muro, ao léu.",
+    "enunciado": "No poema, a lua é comparada a:",
+    "alternativas": [
+      "uma bola de queijo.",
+      "um gato.",
+      "um chapéu.",
+      "o céu."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP31 (nível 1: precisa de apoio). \"A lua é uma bola de queijo\" é a comparação (metáfora) do poema (A). B e D são outros elementos do poema. C não aparece no poema."
+  },
+  {
+    "chave": "lp174",
+    "id": "N4-LP-174",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Bilhete com um erro\n\n\"Amanhã vamos à praia. Leve os óculos, a garafa de suco e o boné.\"",
+    "enunciado": "Qual palavra do bilhete está escrita de forma errada?",
+    "alternativas": [
+      "praia",
+      "garafa",
+      "óculos",
+      "Amanhã"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP01 (nível 2: no caminho). Entre vogais, o som forte do R se escreve com RR: o certo é \"garrafa\" (B). A, C e D estão escritas corretamente."
+  }
+]

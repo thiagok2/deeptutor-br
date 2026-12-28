@@ -1,0 +1,651 @@
+[
+ {
+  "chave": "mt111",
+  "texto_base": "Clara dividiu uma tira de papel em partes iguais e pintou uma delas, como mostra a figura.",
+  "enunciado": "Que fração da tira Clara pintou?",
+  "alternativas": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "1/5"
+  ],
+  "figura": "figura-mt111.png"
+ },
+ {
+  "chave": "mt112",
+  "texto_base": "Dona Socorro cortou uma melancia em 2 partes iguais e deu uma parte para a vizinha.",
+  "enunciado": "Que parte da melancia a vizinha ganhou?",
+  "alternativas": [
+   "Metade (1/2)",
+   "Um terço (1/3)",
+   "Um quarto (1/4)",
+   "Um décimo (1/10)"
+  ]
+ },
+ {
+  "chave": "mt113",
+  "texto_base": "Duas pizzas do mesmo tamanho foram cortadas em partes iguais: uma em 3 pedaços e a outra em 5 pedaços.",
+  "enunciado": "Qual pedaço é maior: 1/3 ou 1/5 da pizza?",
+  "alternativas": [
+   "1/3",
+   "1/5",
+   "Os dois são do mesmo tamanho.",
+   "Não dá para comparar."
+  ]
+ },
+ {
+  "chave": "mt114",
+  "texto_base": "A reta numérica da figura vai de 0 a 1 e está dividida em partes iguais.",
+  "enunciado": "Que fração a letra P marca?",
+  "alternativas": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "4"
+  ],
+  "figura": "figura-mt114.png"
+ },
+ {
+  "chave": "mt115",
+  "texto_base": "Três amigos comeram partes de bolos iguais: Ana comeu 1/2 de um bolo, Beto comeu 1/10 de outro e Caio comeu 1/4 de outro.",
+  "enunciado": "Qual é a ordem do pedaço maior para o menor?",
+  "alternativas": [
+   "Ana, Caio, Beto",
+   "Beto, Caio, Ana",
+   "Caio, Ana, Beto",
+   "Ana, Beto, Caio"
+  ]
+ },
+ {
+  "chave": "mt121",
+  "texto_base": "Bruno quer trocar suas moedas de 10 centavos por uma moeda de R$ 1,00.",
+  "enunciado": "Quantas moedas de 10 centavos ele precisa?",
+  "alternativas": [
+   "5",
+   "10",
+   "50",
+   "100"
+  ]
+ },
+ {
+  "chave": "mt122",
+  "texto_base": "Na cantina, o picolé custa dois reais e cinco centavos.",
+  "enunciado": "Como esse preço é escrito?",
+  "alternativas": [
+   "R$ 2,50",
+   "R$ 2,05",
+   "R$ 25,00",
+   "R$ 205,00"
+  ]
+ },
+ {
+  "chave": "mt123",
+  "texto_base": "No cofrinho de Gabi há 3 moedas de R$ 1,00, 4 moedas de 10 centavos e 2 moedas de 1 centavo.",
+  "enunciado": "Quanto dinheiro há no cofrinho?",
+  "alternativas": [
+   "R$ 3,42",
+   "R$ 3,24",
+   "R$ 9,00",
+   "R$ 34,20"
+  ]
+ },
+ {
+  "chave": "mt124",
+  "texto_base": "Na feira, quatro barracas vendem o mesmo pacote de tapioca por R$ 3,09, R$ 3,10, R$ 3,01 e R$ 2,99.",
+  "enunciado": "Qual é o preço mais alto?",
+  "alternativas": [
+   "R$ 3,09",
+   "R$ 3,10",
+   "R$ 3,01",
+   "R$ 2,99"
+  ]
+ },
+ {
+  "chave": "mt125",
+  "texto_base": "Um real vale 100 centavos. A professora perguntou que fração de R$ 1,00 vale uma moeda de 1 centavo.",
+  "enunciado": "Qual é a resposta certa?",
+  "alternativas": [
+   "1/10",
+   "1/100",
+   "1/1",
+   "100"
+  ]
+ },
+ {
+  "chave": "mt131",
+  "texto_base": "Lucas comprou um caderno de R$ 13 e pagou com uma nota de R$ 20.",
+  "enunciado": "Quanto Lucas recebeu de troco?",
+  "alternativas": [
+   "R$ 7",
+   "R$ 13",
+   "R$ 33",
+   "R$ 8"
+  ]
+ },
+ {
+  "chave": "mt132",
+  "texto_base": "Na padaria, Marta comprou um suco de R$ 4 e um pão de queijo de R$ 6. Ela pagou com uma nota de R$ 50.",
+  "enunciado": "Quanto Marta recebeu de troco?",
+  "alternativas": [
+   "R$ 10",
+   "R$ 40",
+   "R$ 44",
+   "R$ 60"
+  ]
+ },
+ {
+  "chave": "mt133",
+  "texto_base": "Ana comprou um lápis de R$ 2,50 e uma borracha de R$ 1,75. Ela pagou com R$ 5,00.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "R$ 0,75",
+   "R$ 1,25",
+   "R$ 4,25",
+   "R$ 0,85"
+  ]
+ },
+ {
+  "chave": "mt134",
+  "texto_base": "Uma bola custa R$ 45. Pagando à vista, a loja dá R$ 8 de desconto.",
+  "enunciado": "Quanto custa a bola à vista?",
+  "alternativas": [
+   "R$ 37",
+   "R$ 53",
+   "R$ 43",
+   "R$ 8"
+  ]
+ },
+ {
+  "chave": "mt135",
+  "texto_base": "Joana quer comprar um tênis. Na loja A ele custa R$ 80, com R$ 15 de desconto. Na loja B ele custa R$ 72, com R$ 5 de desconto.",
+  "enunciado": "Em qual loja o tênis sai mais barato, e por quanto?",
+  "alternativas": [
+   "Na loja A, por R$ 65",
+   "Na loja B, por R$ 67",
+   "Na loja A, por R$ 95",
+   "Na loja B, por R$ 77"
+  ]
+ },
+ {
+  "chave": "mt141",
+  "texto_base": "Pedro quer medir o comprimento do seu lápis.",
+  "enunciado": "Qual unidade de medida é a mais adequada?",
+  "alternativas": [
+   "Quilômetro",
+   "Metro",
+   "Centímetro",
+   "Litro"
+  ]
+ },
+ {
+  "chave": "mt142",
+  "texto_base": "Na lista de compras da cantina há leite, arroz, fita adesiva e farinha.",
+  "enunciado": "Qual desses produtos costuma ser medido em litros?",
+  "alternativas": [
+   "Leite",
+   "Arroz",
+   "Fita adesiva",
+   "Farinha"
+  ]
+ },
+ {
+  "chave": "mt143",
+  "texto_base": "Um metro tem 100 centímetros. A fita da festa junina mede 2 metros e 35 centímetros.",
+  "enunciado": "Quantos centímetros tem a fita?",
+  "alternativas": [
+   "235",
+   "2 035",
+   "37",
+   "2 350"
+  ]
+ },
+ {
+  "chave": "mt144",
+  "texto_base": "A horta da escola tem forma de retângulo, com 6 metros de comprimento e 4 metros de largura. A turma vai pôr uma cerca em toda a volta.",
+  "enunciado": "Quantos metros de cerca serão necessários?",
+  "alternativas": [
+   "10",
+   "20",
+   "24",
+   "14"
+  ]
+ },
+ {
+  "chave": "mt145",
+  "texto_base": "Uma garrafa de suco tem 2 litros. Um litro tem 1 000 mililitros. A professora vai servir o suco em copos de 250 mililitros, todos cheios.",
+  "enunciado": "Quantos copos ela consegue encher?",
+  "alternativas": [
+   "4",
+   "8",
+   "6",
+   "10"
+  ]
+ },
+ {
+  "chave": "mt151",
+  "texto_base": "O relógio da sala de leitura está na figura.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "9h30",
+   "6h45",
+   "10h30",
+   "9h06"
+  ],
+  "figura": "figura-mt151.png"
+ },
+ {
+  "chave": "mt152",
+  "texto_base": "A aula de Matemática começou às 7h00 e durou 50 minutos.",
+  "enunciado": "A que horas a aula terminou?",
+  "alternativas": [
+   "7h50",
+   "8h50",
+   "7h05",
+   "8h00"
+  ]
+ },
+ {
+  "chave": "mt153",
+  "texto_base": "O recreio começou às 9h40 e terminou às 10h05.",
+  "enunciado": "Quanto tempo durou o recreio?",
+  "alternativas": [
+   "25 minutos",
+   "35 minutos",
+   "65 minutos",
+   "45 minutos"
+  ]
+ },
+ {
+  "chave": "mt154",
+  "texto_base": "Um minuto tem 60 segundos. Na brincadeira de estátua, as crianças ficaram paradas por 3 minutos.",
+  "enunciado": "Quantos segundos elas ficaram paradas?",
+  "alternativas": [
+   "63",
+   "120",
+   "180",
+   "300"
+  ]
+ },
+ {
+  "chave": "mt155",
+  "texto_base": "A festa da turma começa às 14h30 e terá, uma depois da outra: teatro (40 minutos), lanche (25 minutos) e brincadeiras (35 minutos).",
+  "enunciado": "A que horas a festa vai terminar?",
+  "alternativas": [
+   "16h10",
+   "15h40",
+   "16h40",
+   "17h10"
+  ]
+ },
+ {
+  "chave": "mt161",
+  "texto_base": "Na malha quadriculada, cada quadradinho é uma unidade de área. Paulo pintou a figura abaixo.",
+  "enunciado": "Qual é a área da figura pintada, em quadradinhos?",
+  "alternativas": [
+   "6",
+   "8",
+   "12",
+   "16"
+  ],
+  "figura": "figura-mt161.png"
+ },
+ {
+  "chave": "mt162",
+  "texto_base": "A professora falou sobre a área de uma figura desenhada na malha quadriculada.",
+  "enunciado": "O que é a área dessa figura?",
+  "alternativas": [
+   "A quantidade de quadradinhos que cobrem a figura",
+   "A medida da volta da figura",
+   "A quantidade de lados da figura",
+   "A quantidade de cantos da figura"
+  ]
+ },
+ {
+  "chave": "mt163",
+  "texto_base": "Na malha, cada quadradinho vale 1 unidade de área. Duas metades de quadradinho formam 1 quadradinho inteiro.",
+  "enunciado": "Qual é a área da figura pintada?",
+  "alternativas": [
+   "6",
+   "7",
+   "8",
+   "10"
+  ],
+  "figura": "figura-mt163.png"
+ },
+ {
+  "chave": "mt164",
+  "texto_base": "Na malha quadriculada, Rita desenhou dois retângulos: o retângulo I tem 3 quadradinhos de largura e 4 de altura; o retângulo II tem 2 quadradinhos de largura e 6 de altura.",
+  "enunciado": "O que se pode dizer das áreas dos dois retângulos?",
+  "alternativas": [
+   "A área do I é maior.",
+   "A área do II é maior.",
+   "As duas áreas são iguais.",
+   "Não dá para comparar figuras de formatos diferentes."
+  ]
+ },
+ {
+  "chave": "mt165",
+  "texto_base": "Um terreno retangular desenhado na malha quadriculada tem área de 12 quadradinhos.",
+  "enunciado": "Quais podem ser as medidas dos lados desse terreno, em quadradinhos?",
+  "alternativas": [
+   "3 e 4",
+   "5 e 7",
+   "6 e 6",
+   "2 e 10"
+  ]
+ },
+ {
+  "chave": "mt171",
+  "texto_base": "A figura mostra um mapa quadriculado do bairro de Lara. Ela sai de casa, anda 3 quadradinhos para a direita e depois 2 quadradinhos para cima.",
+  "enunciado": "Aonde Lara chega?",
+  "alternativas": [
+   "Escola",
+   "Praça",
+   "Padaria",
+   "Posto"
+  ],
+  "figura": "figura-mt171.png"
+ },
+ {
+  "chave": "mt172",
+  "texto_base": "No mapa da cidade, duas ruas seguem lado a lado e nunca se cruzam, por mais que sejam prolongadas.",
+  "enunciado": "Como se chamam essas duas ruas?",
+  "alternativas": [
+   "Paralelas",
+   "Perpendiculares",
+   "Transversais",
+   "Curvas"
+  ]
+ },
+ {
+  "chave": "mt173",
+  "texto_base": "No mapa da feira, as colunas têm letras (A, B, C, D, E), da esquerda para a direita, e as linhas têm números (1, 2, 3, 4). Rui está na barraca B3 e anda 2 colunas para a direita, na mesma linha.",
+  "enunciado": "Em que barraca Rui chega?",
+  "alternativas": [
+   "B5",
+   "D3",
+   "D5",
+   "C3"
+  ]
+ },
+ {
+  "chave": "mt174",
+  "texto_base": "Seu Zé está na praia, de frente para o mar. O farol está à esquerda dele e a igreja, à direita. Ele se vira e fica de costas para o mar.",
+  "enunciado": "Agora, de que lado de Seu Zé está o farol?",
+  "alternativas": [
+   "À esquerda",
+   "À direita",
+   "À frente",
+   "Atrás"
+  ]
+ },
+ {
+  "chave": "mt175",
+  "texto_base": "Num mapa quadriculado, a escola está 4 quadradinhos à direita e 3 acima da casa de Ana. A praça está 1 quadradinho à direita e 3 acima da casa de Ana.",
+  "enunciado": "Para ir da praça até a escola, o que Ana deve fazer?",
+  "alternativas": [
+   "Andar 3 quadradinhos para a direita.",
+   "Andar 3 quadradinhos para a esquerda.",
+   "Andar 5 quadradinhos para a direita.",
+   "Andar 3 quadradinhos para cima."
+  ]
+ },
+ {
+  "chave": "mt181",
+  "texto_base": "Joana guardou seus sapatos numa caixa de papelão.",
+  "enunciado": "Uma caixa de sapatos tem a forma de qual sólido geométrico?",
+  "alternativas": [
+   "Prisma (bloco retangular)",
+   "Pirâmide",
+   "Cone",
+   "Esfera"
+  ]
+ },
+ {
+  "chave": "mt182",
+  "texto_base": "O dado do jogo de tabuleiro tem a forma de um cubo.",
+  "enunciado": "Quantas faces tem um cubo?",
+  "alternativas": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ]
+ },
+ {
+  "chave": "mt183",
+  "texto_base": "A professora mostrou uma pirâmide de base quadrada, como as do Egito.",
+  "enunciado": "Quantas faces tem essa pirâmide?",
+  "alternativas": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "chave": "mt184",
+  "texto_base": "A turma recebeu quatro moldes de papel para recortar e dobrar nas linhas.",
+  "enunciado": "Qual molde forma um cubo?",
+  "alternativas": [
+   "Molde I",
+   "Molde II",
+   "Molde III",
+   "Molde IV"
+  ],
+  "figura": "figura-mt184.png"
+ },
+ {
+  "chave": "mt185",
+  "texto_base": "Um prisma de base triangular tem 2 bases em forma de triângulo e 3 faces laterais em forma de retângulo.",
+  "enunciado": "Quantas arestas tem esse prisma?",
+  "alternativas": [
+   "6",
+   "9",
+   "12",
+   "5"
+  ]
+ },
+ {
+  "chave": "mt191",
+  "texto_base": "A professora pediu que os alunos procurassem na sala objetos com cantos em ângulo reto, como o canto de uma porta.",
+  "enunciado": "Qual destes objetos tem cantos em ângulo reto?",
+  "alternativas": [
+   "Uma folha de caderno",
+   "Uma pizza redonda",
+   "Uma moeda",
+   "Uma bola"
+  ]
+ },
+ {
+  "chave": "mt192",
+  "texto_base": "O quadro da sala tem a forma de um retângulo.",
+  "enunciado": "Quantos ângulos retos tem um retângulo?",
+  "alternativas": [
+   "2",
+   "3",
+   "4",
+   "Nenhum"
+  ]
+ },
+ {
+  "chave": "mt193",
+  "texto_base": "Usando o canto de uma folha dobrada, Davi conferiu os ângulos das quatro figuras abaixo.",
+  "enunciado": "Qual figura tem exatamente um ângulo reto?",
+  "alternativas": [
+   "Figura I",
+   "Figura II",
+   "Figura III",
+   "Figura IV"
+  ],
+  "figura": "figura-mt193.png"
+ },
+ {
+  "chave": "mt194",
+  "texto_base": "Bia escreveu as letras A, F, G e J numa folha e colocou um espelho em pé, bem no meio de cada letra, de cima para baixo.",
+  "enunciado": "Qual letra fica igual dos dois lados do espelho, ou seja, tem simetria?",
+  "alternativas": [
+   "A",
+   "F",
+   "G",
+   "J"
+  ]
+ },
+ {
+  "chave": "mt195",
+  "texto_base": "Paulo disse: \"Dá para desenhar um triângulo com dois ângulos retos.\"",
+  "enunciado": "O que se pode dizer da frase de Paulo?",
+  "alternativas": [
+   "Está errada: com dois cantos retos na mesma base, os outros dois lados ficam paralelos e nunca se encontram.",
+   "Está certa: todo triângulo tem dois ângulos retos.",
+   "Está certa, desde que o triângulo seja bem grande.",
+   "Está errada, porque triângulo não tem ângulos."
+  ]
+ },
+ {
+  "chave": "mt201",
+  "texto_base": "O gráfico mostra a fruta preferida dos alunos do 4º ano.",
+  "enunciado": "Qual fruta teve mais votos?",
+  "alternativas": [
+   "Banana",
+   "Manga",
+   "Caju",
+   "Goiaba"
+  ],
+  "figura": "figura-mt201.png"
+ },
+ {
+  "chave": "mt202",
+  "texto_base": "A tabela mostra o número de alunos de cada turma do 4º ano.\n\nTurma | Alunos\n4º A | 28\n4º B | 31\n4º C | 25",
+  "enunciado": "Qual turma tem menos alunos?",
+  "alternativas": [
+   "4º A",
+   "4º B",
+   "4º C",
+   "As três têm o mesmo número."
+  ]
+ },
+ {
+  "chave": "mt203",
+  "texto_base": "O gráfico mostra como os alunos do 4º ano chegam à escola.",
+  "enunciado": "Quantos alunos a mais vão a pé do que de ônibus?",
+  "alternativas": [
+   "5",
+   "14",
+   "23",
+   "9"
+  ],
+  "figura": "figura-mt203.png"
+ },
+ {
+  "chave": "mt204",
+  "texto_base": "A tabela mostra o esporte preferido dos alunos do 4º ano.\n\n| Futebol | Vôlei\nMeninas | 6 | 9\nMeninos | 10 | 5",
+  "enunciado": "Quantos alunos preferem vôlei?",
+  "alternativas": [
+   "9",
+   "14",
+   "15",
+   "30"
+  ]
+ },
+ {
+  "chave": "mt205",
+  "texto_base": "A turma anotou a temperatura máxima de cada dia da semana em Maceió.\n\nDia | Máxima\nSegunda | 29 °C\nTerça | 31 °C\nQuarta | 30 °C\nQuinta | 27 °C\nSexta | 31 °C",
+  "enunciado": "Qual frase está de acordo com a tabela?",
+  "alternativas": [
+   "Segunda e sexta tiveram a mesma máxima.",
+   "A maior máxima foi 31 °C, na terça e na sexta.",
+   "Quinta-feira foi o dia mais quente.",
+   "A temperatura máxima subiu todos os dias."
+  ]
+ },
+ {
+  "chave": "mt022",
+  "texto_base": "Joana juntou fichas de 3 000, de 500, de 20 e de 7, uma em cima da outra.",
+  "enunciado": "Que número ela formou?",
+  "alternativas": [
+   "3 527",
+   "3 000 527",
+   "3 572",
+   "30 527"
+  ]
+ },
+ {
+  "chave": "mt051",
+  "texto_base": "A figura mostra as carteiras da sala do 4º ano, organizadas em fileiras.",
+  "enunciado": "Quantas carteiras há na sala?",
+  "alternativas": [
+   "10",
+   "18",
+   "24",
+   "30"
+  ],
+  "figura": "figura-mt051.png"
+ },
+ {
+  "chave": "mt053",
+  "texto_base": "Uma caixa tem 12 ovos. O mercadinho recebeu 8 caixas cheias.",
+  "enunciado": "Quantos ovos o mercadinho recebeu?",
+  "alternativas": [
+   "20",
+   "86",
+   "96",
+   "108"
+  ]
+ },
+ {
+  "chave": "mt054",
+  "texto_base": "Um pacote de biscoito custa R$ 3. A escola comprou 15 pacotes para o lanche.",
+  "enunciado": "Quanto a escola gastou?",
+  "alternativas": [
+   "R$ 18",
+   "R$ 48",
+   "R$ 45",
+   "R$ 30"
+  ]
+ },
+ {
+  "chave": "mt085",
+  "texto_base": "A cantina monta kits com 1 suco, 1 sanduíche e 1 fruta. Há 2 sucos, 3 sanduíches e 2 frutas.",
+  "enunciado": "Quantos kits diferentes a cantina pode montar?",
+  "alternativas": [
+   "7",
+   "8",
+   "12",
+   "18"
+  ]
+ },
+ {
+  "chave": "mt101",
+  "texto_base": "Na balança da sala, de um lado há 12 tampinhas e um saquinho fechado; do outro lado, 20 tampinhas. A balança está equilibrada: 12 + ___ = 20.",
+  "enunciado": "Quantas tampinhas há no saquinho?",
+  "alternativas": [
+   "8",
+   "12",
+   "32",
+   "20"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Rita tinha 50 figurinhas. Deu algumas para o irmão e ficou com 18. A professora escreveu a conta 50 − ___ = 18 para descobrir quantas ela deu.",
+  "enunciado": "Quantas figurinhas Rita deu para o irmão?",
+  "alternativas": [
+   "32",
+   "38",
+   "42",
+   "68"
+  ]
+ },
+ {
+  "chave": "mt104",
+  "texto_base": "Seu João repartiu 36 mangas igualmente em caixas, e cada caixa ficou com 4 mangas. Ele anotou: 36 ÷ ___ = 4.",
+  "enunciado": "Em quantas caixas ele repartiu as mangas?",
+  "alternativas": [
+   "6",
+   "8",
+   "9",
+   "32"
+  ]
+ }
+]

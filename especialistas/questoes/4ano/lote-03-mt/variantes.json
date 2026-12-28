@@ -1,0 +1,135 @@
+[
+ {
+  "chave": "mt103",
+  "id": "N4-MT-103",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Rita tinha 50 figurinhas. Deu algumas para o irmão e ficou com 18. A professora escreveu a conta 50 − ___ = 18 para descobrir quantas ela deu.",
+  "enunciado": "Quantas figurinhas Rita deu para o irmão?",
+  "alternativas": [
+   "32",
+   "48",
+   "42",
+   "68"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 2: no caminho). 50 − 32 = 18 (A). B faz 50 − 18 tirando 0 − 8 ao contrário nas unidades (8 − 0 = 8) e fica com 48. C faz só 50 − 8, esquecendo a dezena do 18. D soma 50 + 18."
+ },
+ {
+  "chave": "mt115",
+  "id": "N4-MT-115",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA09",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Três amigos comeram partes de bolos iguais: Ana comeu 1/2 de um bolo, Beto comeu 1/10 de outro e Caio comeu 1/4 de outro.",
+  "enunciado": "Qual é a ordem do pedaço maior para o menor?",
+  "alternativas": [
+   "Ana, Caio, Beto",
+   "Beto, Caio, Ana",
+   "Caio, Ana, Beto",
+   "Ana, Beto, Caio"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA09 (nível 3: avançando). Com bolos iguais, quanto mais partes, menor o pedaço: 1/2 > 1/4 > 1/10, ou seja, Ana, Caio, Beto (A). B ordena pelos denominadores do maior para o menor (10, 4, 2), como se 1/10 fosse o maior pedaço. C e D misturam as posições."
+ },
+ {
+  "chave": "mt125",
+  "id": "N4-MT-125",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA10",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Joana tem R$ 0,30 em moedas de 10 centavos. Rui tem os mesmos R$ 0,30, mas só em moedas de 1 centavo.",
+  "enunciado": "Quantas moedas Rui tem a mais que Joana?",
+  "alternativas": [
+   "27",
+   "3",
+   "30",
+   "33"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA10 (nível 3: avançando). Joana tem 3 moedas (3 × 10 centavos); Rui tem 30 moedas (30 × 1 centavo); 30 − 3 = 27 (A). B é o número de moedas de Joana. C é o número de moedas de Rui. D soma as moedas dos dois."
+ },
+ {
+  "chave": "mt132",
+  "id": "N4-MT-132",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na padaria, Marta comprou um suco de R$ 4 e um pão de queijo de R$ 6. Ela pagou com uma nota de R$ 50.",
+  "enunciado": "Quanto Marta recebeu de troco?",
+  "alternativas": [
+   "R$ 10",
+   "R$ 40",
+   "R$ 44",
+   "R$ 60"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 1: precisa de apoio). Total: 4 + 6 = 10; troco: 50 − 10 = 40 (B). A é o total da compra. C desconta só o pão de queijo (50 − 6). D soma a nota com a compra."
+ },
+ {
+  "chave": "mt133",
+  "id": "N4-MT-133",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Ana comprou um lápis de R$ 2,50 e uma borracha de R$ 1,75. Ela pagou com R$ 5,00.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "R$ 0,75",
+   "R$ 1,25",
+   "R$ 4,25",
+   "R$ 1,75"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 2: no caminho). Total: 2,50 + 1,75 = 4,25; troco: 5,00 − 4,25 = 0,75 (A). B subtrai ao contrário nos centavos, sem a troca (25 − 00 = 25 e 5 − 4 = 1). C é o total da compra. D repete o preço da borracha."
+ },
+ {
+  "chave": "mt155",
+  "id": "N4-MT-155",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA22",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A festa da turma começa às 14h30 e terá, uma depois da outra: teatro (40 minutos), lanche (25 minutos) e brincadeiras (35 minutos).",
+  "enunciado": "A que horas a festa vai terminar?",
+  "alternativas": [
+   "16h10",
+   "15h40",
+   "15h30",
+   "15h10"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA22 (nível 3: avançando). 40 + 25 + 35 = 100 minutos = 1 hora e 40 minutos; 14h30 + 1h40 = 16h10 (A). B soma 1h40 a 14h, esquecendo os 30 minutos. C acha que 100 minutos é 1 hora. D conta só o teatro (14h30 + 40 minutos)."
+ },
+ {
+  "chave": "mt162",
+  "id": "N4-MT-162",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA21",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora falou sobre a área de uma figura desenhada na malha quadriculada.",
+  "enunciado": "O que é a área dessa figura?",
+  "alternativas": [
+   "A quantidade de quadradinhos que cobrem a figura",
+   "A medida da volta da figura",
+   "A quantidade de lados da figura",
+   "A quantidade de cantos da figura"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA21 (nível 1: precisa de apoio). Área é quanto a figura cobre: os quadradinhos dentro dela (A). B é o perímetro. C e D contam elementos da figura, não a superfície."
+ }
+]

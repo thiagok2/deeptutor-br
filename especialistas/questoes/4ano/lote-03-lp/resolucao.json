@@ -1,0 +1,15 @@
+{
+  "lp121": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "Texto diz 'come plantas aquáticas'."},
+  "lp123": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "Linha do tatu-bola na tabela."},
+  "lp133": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "'faltavam 8 peças'."},
+  "lp134": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "Diretora é quem pode atender o pedido de conserto (inferência); demais sem apoio no texto."},
+  "lp135": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "Carta 2 reclama e pede providências ao Secretário; carta 1 é pessoal à avó. A, B e C são falsas."},
+  "lp152": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "'A lua é uma bola de queijo' (metáfora)."},
+  "lp155": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "'devagarinho', 'parece alguém pedindo para entrar'. 'quer companhia' é leve extrapolação, mas é a única compatível."},
+  "lp171": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "Grafia correta: carroça."},
+  "lp172": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "Grafia correta: peixe."},
+  "lp174": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "Correto é 'gente'."},
+  "lp191": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "abacaxi começa com 'a'."},
+  "lp195": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "Ex. traz exemplo de uso da palavra em frase."},
+  "lp205": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "Texto 1: cidade (7 em 10); texto 2: 4º ano da Escola Ana Lins."}
+}

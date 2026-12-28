@@ -1,0 +1,249 @@
+[
+  {
+    "chave": "lp121",
+    "id": "N4-LP-121",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP19",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O peixe-boi\n\nO peixe-boi é um mamífero que vive no mar e nos rios. Ele pode chegar a 3 metros de comprimento e come plantas aquáticas.\nEm Alagoas, ele vive na região de Porto de Pedras, onde existe um projeto para proteger a espécie.",
+    "enunciado": "Segundo o texto, o que o peixe-boi come?",
+    "alternativas": [
+      "Peixes pequenos.",
+      "Plantas aquáticas.",
+      "Frutas da praia.",
+      "Camarões."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP19 (nível 1: precisa de apoio). O texto diz: \"come plantas aquáticas\" (B). A e D atraem quem acha que bicho do mar come peixe. C não aparece no texto."
+  },
+  {
+    "chave": "lp123",
+    "id": "N4-LP-123",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP20",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Animais da caatinga\n\nA caatinga é a vegetação do sertão. Lá, os animais se adaptam ao calor e à falta de água. Veja na tabela:\n\nAnimal | Como enfrenta a seca\nPreá | Come as plantas que guardam água\nTatu-bola | Fica escondido em tocas nas horas quentes\nAsa-branca | Voa para outros lugares",
+    "enunciado": "De acordo com a tabela, o que o tatu-bola faz para enfrentar a seca?",
+    "alternativas": [
+      "Fica escondido em tocas nas horas quentes.",
+      "Voa para outros lugares.",
+      "Come plantas que guardam água.",
+      "Bebe água do rio."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF04LP20 (nível 1: precisa de apoio). A linha do tatu-bola diz que ele fica em tocas nas horas quentes (A). B é da asa-branca. C é do preá. D não está na tabela."
+  },
+  {
+    "chave": "lp133",
+    "id": "N4-LP-133",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP10",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Arapiraca, 3 de junho.\n\nPrezada empresa Brinca Bem,\ncomprei um jogo de quebra-cabeça de 100 peças na loja da Praça. Quando abri a caixa, faltavam 8 peças. Peço que vocês troquem o jogo por um novo.\nAtenciosamente,\nPaula Santos",
+    "enunciado": "Por que Paula pede a troca do jogo?",
+    "alternativas": [
+      "Porque a loja da Praça fechou.",
+      "Porque o jogo tinha peças demais.",
+      "Porque ela não gostou do desenho da caixa.",
+      "Porque faltavam 8 peças e o jogo ficou incompleto."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP10 (nível 2: no caminho). O motivo vem antes do pedido: faltavam 8 das 100 peças, então o jogo não pode ser montado (D). B inverte o problema. C e A não estão na carta."
+  },
+  {
+    "chave": "lp134",
+    "id": "N4-LP-134",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP10",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Senhora Diretora,\nnós, alunos do 4º ano B, gostaríamos de reclamar do bebedouro do pátio. Ele está quebrado há duas semanas, e precisamos subir até o segundo andar para beber água. Pedimos que ele seja consertado.\nAlunos do 4º ano B",
+    "enunciado": "Por que os alunos escreveram a carta para a diretora?",
+    "alternativas": [
+      "Porque ela quebrou o bebedouro.",
+      "Porque ela pode mandar consertar o bebedouro.",
+      "Porque eles querem mudar de sala.",
+      "Porque ela pediu uma redação sobre o pátio."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP10 (nível 2: no caminho). Quem escreve uma reclamação procura quem pode resolver: a diretora pode mandar consertar (B). A culpa a diretora sem pista no texto. C e D não aparecem."
+  },
+  {
+    "chave": "lp135",
+    "id": "N4-LP-135",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Carta 1: \"Querida vovó, estou com saudade! Na escola aprendi a fazer pipa. Quando você vem nos visitar? Beijos, Nina.\"\nCarta 2: \"Senhor Secretário, o ônibus escolar da nossa comunidade está atrasando todos os dias. Pedimos providências. Associação de Moradores do Pontal.\"",
+    "enunciado": "O que diferencia a carta 2 da carta 1?",
+    "alternativas": [
+      "A carta 2 foi escrita por uma criança para a avó.",
+      "As duas são cartas de reclamação.",
+      "A carta 1 é mais formal que a carta 2.",
+      "A carta 2 faz uma reclamação e um pedido a uma autoridade; a carta 1 é pessoal, para conversar com a família."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP10 (nível 3: avançando). A carta 2 tem destinatário oficial, problema e pedido de providências; a carta 1 é afetiva e pessoal (D). B ignora a carta 1. C inverte. A descreve a carta 1, e não a 2."
+  },
+  {
+    "chave": "lp152",
+    "id": "N4-LP-152",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP31",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Poema\n\nA lua é uma bola de queijo\npendurada no céu.\nO gato olha com desejo,\nem cima do muro, ao léu.",
+    "enunciado": "No poema, a lua é comparada a:",
+    "alternativas": [
+      "uma bola de queijo.",
+      "um gato.",
+      "um chapéu.",
+      "o céu."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP31 (nível 1: precisa de apoio). \"A lua é uma bola de queijo\" é a comparação (metáfora) do poema (A). B, C e D são outros elementos do poema."
+  },
+  {
+    "chave": "lp155",
+    "id": "N4-LP-155",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP31",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Poema\n\nA chuva bate na janela,\ntoc, toc, devagarinho,\nparece alguém pedindo\npara entrar no meu cantinho.",
+    "enunciado": "Que ideia o poema passa sobre a chuva?",
+    "alternativas": [
+      "Ela é calma e parece uma visita que quer companhia.",
+      "Ela é forte e vai quebrar a janela.",
+      "Ela deixa a criança com raiva.",
+      "Ela já parou de cair."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP31 (nível 3: avançando). \"Devagarinho\" mostra calma, e \"pedindo para entrar no meu cantinho\" faz a chuva parecer uma visita (A). B contradiz \"devagarinho\". C não tem pista. D contradiz \"bate na janela\"."
+  },
+  {
+    "chave": "lp171",
+    "id": "N4-LP-171",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "A turma fez uma lista de palavras com R e com RR.",
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "alternativas": [
+      "carrosa",
+      "caroça",
+      "carroça",
+      "karroça"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP01 (nível 1: precisa de apoio). Entre vogais, o som forte do R se escreve com RR: \"carroça\" (C). B usa um R só (som fraco). A troca Ç por S, que entre vogais soaria como Z. D começa com K, que não se usa nessa palavra."
+  },
+  {
+    "chave": "lp172",
+    "id": "N4-LP-172",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP02",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na fala, muitas vezes dizemos \"caxa\" e \"pexe\", mas na escrita não é assim.",
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "alternativas": [
+      "peixe",
+      "pexe",
+      "peichi",
+      "peche"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF04LP02 (nível 1: precisa de apoio). Na escrita se mantém o ditongo \"ei\": peixe (A). B escreve como se fala. C troca X por CH e escreve I no fim. D apaga o ditongo EI e troca X por CH."
+  },
+  {
+    "chave": "lp174",
+    "id": "N4-LP-174",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Bilhete com um erro\n\n\"Amanhã vamos à praia. Leve os óculos, a jarra de suco e a jente vai se divertir.\"",
+    "enunciado": "Qual palavra do bilhete está escrita de forma errada?",
+    "alternativas": [
+      "praia",
+      "jente",
+      "jarra",
+      "Amanhã"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP01 (nível 2: no caminho). O correto é \"gente\", com G (B). A, C e D estão corretas (jarra se escreve com J)."
+  },
+  {
+    "chave": "lp191",
+    "id": "N4-LP-191",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP03",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "A turma vai procurar palavras no dicionário, que segue a ordem alfabética.",
+    "enunciado": "Qual palavra aparece primeiro no dicionário?",
+    "alternativas": [
+      "caju",
+      "banana",
+      "abacaxi",
+      "manga"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP03 (nível 1: precisa de apoio). Pela ordem alfabética, a letra \"a\" vem antes de \"b\", \"c\" e \"m\": abacaxi (C)."
+  },
+  {
+    "chave": "lp195",
+    "id": "N4-LP-195",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP25",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Verbete\n\njangada (jan.ga.da) substantivo feminino. Embarcação feita de troncos ou tábuas, com vela, usada por pescadores no litoral do Nordeste. Ex.: A jangada saiu cedo da praia de Pajuçara.",
+    "enunciado": "Para que serve a frase que vem depois de \"Ex.\" no verbete?",
+    "alternativas": [
+      "Para explicar o que é uma jangada.",
+      "Para dividir a palavra em sílabas.",
+      "Para dizer a classe da palavra.",
+      "Para mostrar a palavra sendo usada numa frase."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP25 (nível 3: avançando). Depois de \"Ex.\" vem um exemplo de uso da palavra numa frase (D). B é o papel de \"jan.ga.da\". C é o de \"substantivo feminino\". A é o papel da definição."
+  },
+  {
+    "chave": "lp205",
+    "id": "N4-LP-205",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto 1: \"Segundo a Secretaria de Saúde, 7 em cada 10 crianças da cidade tomaram a vacina da gripe.\"\nTexto 2: \"Na Escola Ana Lins, todas as crianças do 4º ano tomaram a vacina da gripe na campanha de maio.\"",
+    "enunciado": "Comparando os dois textos, é correto dizer que:",
+    "alternativas": [
+      "os dois textos falam só da Escola Ana Lins.",
+      "o texto 1 fala da cidade toda e o texto 2 fala do 4º ano de uma escola.",
+      "o texto 2 diz que nenhuma criança se vacinou.",
+      "o texto 1 diz que todas as crianças da cidade se vacinaram."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP17 (nível 3: avançando). O texto 1 trata da cidade (7 em cada 10) e o texto 2 de um grupo menor (o 4º ano de uma escola) (B). A ignora o texto 1. C contradiz o texto 2. D contradiz o texto 1."
+  }
+]

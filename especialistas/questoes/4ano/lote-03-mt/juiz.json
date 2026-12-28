@@ -1,0 +1,9 @@
+{
+ "mt103": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Termo desconhecido em igualdade de subtração; 50 − 32 = 18 confere; 48 (unidades invertidas), 42 (50 − 8) e 68 (soma) bem explicados."},
+ "mt115": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Comparação de frações unitárias com todo igual; 1/2 > 1/4 > 1/10 confere; B é o erro clássico de achar maior o denominador maior."},
+ "mt125": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Relação décimo/centésimo pelo dinheiro; 30 − 3 = 27 confere; distratores são etapas parciais ou soma, bem descritos."},
+ "mt132": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Troco com números inteiros pequenos; 50 − 10 = 40 confere; dois passos muito simples, aceitável no nível 1."},
+ "mt133": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Troco com centavos; 2,50 + 1,75 = 4,25 e 5,00 − 4,25 = 0,75 conferem; 1,25 (subtração invertida sem troca) bem explicado."},
+ "mt155": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Horário de término com três durações; 100 min = 1h40 e 14h30 + 1h40 = 16h10 confere; 15h40, 15h30 e 15h10 correspondem aos erros descritos."},
+ "mt162": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_4ano": true, "motivo": "Conceito de área na malha quadriculada, direto; B é o perímetro, C e D contam elementos da figura."}
+}

@@ -1,0 +1,952 @@
+[
+  {
+    "chave": "lp011",
+    "id": "N4-LP-011",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Bilhete\n\nLucas,\na vovó ligou. Ela vem almoçar com a gente no domingo.\nArrume o quarto no sábado, por favor.\nBeijos, mamãe.",
+    "enunciado": "Quando a vovó vem almoçar?",
+    "alternativas": [
+      "No sábado",
+      "No domingo",
+      "Hoje",
+      "Na segunda-feira"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP01 (nível 1: precisa de apoio). A informação está na segunda linha: \"vem almoçar com a gente no domingo\" (B). A é o dia de arrumar o quarto, outra informação do bilhete. C e D não aparecem no texto."
+  },
+  {
+    "chave": "lp012",
+    "id": "N4-LP-012",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O jabuti\n\nO jabuti anda devagar, mas vive muitos anos. Ele come folhas, flores e frutas caídas no chão.\nQuando sente perigo, esconde a cabeça e as patas dentro do casco.",
+    "enunciado": "O que o jabuti faz quando sente perigo?",
+    "alternativas": [
+      "Corre muito rápido.",
+      "Come folhas e flores.",
+      "Esconde a cabeça e as patas no casco.",
+      "Sobe numa árvore."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP01 (nível 1: precisa de apoio). O texto diz: \"Quando sente perigo, esconde a cabeça e as patas dentro do casco\" (C). B é verdade sobre o jabuti, mas responde outra pergunta. A contradiz o texto (ele anda devagar). D não aparece."
+  },
+  {
+    "chave": "lp013",
+    "id": "N4-LP-013",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Convite\n\nA turma do 4º ano convida você para a Feira de Ciências!\nDia: 15 de outubro, sexta-feira.\nHorário: das 8h às 11h.\nLocal: quadra da escola.\nTraga sua família!",
+    "enunciado": "Para que serve esse texto?",
+    "alternativas": [
+      "Para ensinar a fazer uma experiência.",
+      "Para convidar pessoas para a Feira de Ciências.",
+      "Para contar como foi a Feira de Ciências.",
+      "Para pedir dinheiro para a feira."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP01 (nível 2: no caminho). O texto é um convite: diz o evento, o dia, o horário, o local e chama as famílias (B). C atrai quem não percebe que a feira ainda vai acontecer. A e D não aparecem no texto."
+  },
+  {
+    "chave": "lp014",
+    "id": "N4-LP-014",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 2,
+    "bloom": "LEMBRAR",
+    "texto_base": "A lagoa Mundaú\n\nA lagoa Mundaú fica em Maceió. Nela vivem muitos sururus, um tipo de marisco.\nOs pescadores tiram o sururu da lama e vendem na feira. Com ele, as famílias fazem um caldo muito famoso em Alagoas.",
+    "enunciado": "Segundo o texto, onde os pescadores tiram o sururu?",
+    "alternativas": [
+      "Da feira.",
+      "Da lama da lagoa.",
+      "Do mar.",
+      "Do caldo."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP01 (nível 2: no caminho). O texto diz que os pescadores \"tiram o sururu da lama\" da lagoa (B). A é onde eles vendem. C não aparece (o texto fala da lagoa). D é o que se faz com o sururu."
+  },
+  {
+    "chave": "lp015",
+    "id": "N4-LP-015",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP01",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Regras da biblioteca\n\n1. Fale baixinho.\n2. Lave as mãos antes de pegar os livros.\n3. Devolva o livro em até 7 dias.\n4. Se o livro rasgar, avise a bibliotecária. Não tente colar sozinho.",
+    "enunciado": "Pedro rasgou sem querer uma página do livro. Seguindo as regras, o que ele deve fazer?",
+    "alternativas": [
+      "Colar a página com fita em casa.",
+      "Avisar a bibliotecária.",
+      "Devolver o livro depois de 7 dias.",
+      "Esconder o livro na estante."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP01 (nível 3: avançando). A regra 4 manda avisar a bibliotecária e diz para não colar sozinho (B). A é o que a regra proíbe. C mistura com a regra 3. D não está nas regras e é o contrário do que se pede."
+  },
+  {
+    "chave": "lp021",
+    "id": "N4-LP-021",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O cachorro Bolinha adora brincar no quintal. Ele corre atrás da bola, pula na água da bacia e late para os passarinhos.\nQuando cansa, deita na sombra do pé de manga.",
+    "enunciado": "Esse texto fala principalmente sobre:",
+    "alternativas": [
+      "os passarinhos do bairro.",
+      "o pé de manga do quintal.",
+      "as brincadeiras do cachorro Bolinha.",
+      "a água da bacia."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP03 (nível 1: precisa de apoio). Todas as frases contam o que Bolinha faz para brincar (C). B, A e D são detalhes que aparecem uma vez só."
+  },
+  {
+    "chave": "lp022",
+    "id": "N4-LP-022",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A escola fez uma horta. Os alunos plantaram alface, cebolinha e coentro. Todos os dias, uma turma rega as plantas.\nQuando as verduras crescem, elas vão para a merenda.",
+    "enunciado": "Qual é o melhor título para esse texto?",
+    "alternativas": [
+      "Os dias da semana",
+      "A merenda gostosa",
+      "O coentro",
+      "A horta da escola"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP03 (nível 1: precisa de apoio). O texto todo fala da horta: o plantio, a rega e a colheita (D). B e C são partes do texto, não o assunto inteiro. A não é assunto do texto."
+  },
+  {
+    "chave": "lp023",
+    "id": "N4-LP-023",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Por que beber água?\n\nNosso corpo precisa de água para funcionar. A água ajuda a manter a temperatura do corpo e leva alimento para todas as partes dele.\nQuando bebemos pouca água, podemos sentir dor de cabeça e cansaço. Por isso, é bom beber água várias vezes ao dia, mesmo sem sentir sede.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "alternativas": [
+      "Beber água é importante para o corpo funcionar bem.",
+      "A dor de cabeça vem do cansaço.",
+      "A água é boa para regar as plantas.",
+      "Só devemos beber água quando sentimos sede."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP03 (nível 2: no caminho). O texto explica por que a água é importante e recomenda beber sempre (A). B é um detalhe mal lido. C não aparece. D contradiz o texto (\"mesmo sem sentir sede\")."
+  },
+  {
+    "chave": "lp024",
+    "id": "N4-LP-024",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "No sábado, o bairro inteiro se juntou para limpar a praça. Uns recolheram o lixo, outros pintaram os bancos e as crianças plantaram flores.\nNo fim do dia, a praça estava bonita, e todos comeram um bolo juntos.",
+    "enunciado": "O texto conta principalmente:",
+    "alternativas": [
+      "como fazer um bolo de sábado.",
+      "como o bairro se uniu para cuidar da praça.",
+      "que as crianças gostam de flores.",
+      "que os bancos estavam velhos."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP03 (nível 2: no caminho). Todas as partes contam o trabalho do bairro na praça (B). A, C e D são detalhes de uma frase."
+  },
+  {
+    "chave": "lp025",
+    "id": "N4-LP-025",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Os morcegos têm fama de assustadores, mas são muito úteis. Muitos comem insetos, como mosquitos, e ajudam a diminuir as pragas.\nOutros comem frutas e espalham sementes pela mata, ajudando a nascer novas árvores. Sem os morcegos, a natureza ficaria desequilibrada.",
+    "enunciado": "Qual frase resume melhor o texto?",
+    "alternativas": [
+      "Os morcegos comem só mosquitos.",
+      "Os morcegos são animais assustadores.",
+      "Os morcegos são importantes para a natureza.",
+      "As árvores nascem sozinhas na mata."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP03 (nível 3: avançando). O texto começa com a fama ruim e mostra por que os morcegos são úteis (C). B é a fama que o texto contesta. A generaliza um detalhe (há morcegos que comem frutas). D contradiz o texto."
+  },
+  {
+    "chave": "lp031",
+    "id": "N4-LP-031",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Ana chegou da rua com o guarda-chuva pingando e os sapatos molhados. Tirou a capa e foi direto tomar um banho quente.",
+    "enunciado": "Como estava o tempo lá fora?",
+    "alternativas": [
+      "Ventando sem chuva.",
+      "Ensolarado.",
+      "Muito seco.",
+      "Chovendo."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 1: precisa de apoio). O texto não diz \"chovendo\", mas o guarda-chuva pingando e os sapatos molhados são pistas (D). B, C e A não combinam com as pistas."
+  },
+  {
+    "chave": "lp032",
+    "id": "N4-LP-032",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tom abriu o presente, viu a bola nova e deu um pulo. Correu para abraçar o tio e não parava de sorrir.",
+    "enunciado": "Como Tom se sentiu com o presente?",
+    "alternativas": [
+      "Feliz.",
+      "Triste.",
+      "Com medo.",
+      "Com raiva."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 1: precisa de apoio). As pistas são o pulo, o abraço e o sorriso: Tom ficou feliz (A). B, C e D não combinam com essas atitudes."
+  },
+  {
+    "chave": "lp033",
+    "id": "N4-LP-033",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Quando Davi entrou na cozinha, a mesa estava cheia de farinha, havia ovos quebrados na pia e o forno estava quente.\nA irmã dele, com o avental sujo, disse: — Hoje tem surpresa no lanche!",
+    "enunciado": "O que a irmã de Davi estava fazendo?",
+    "alternativas": [
+      "Uma limpeza na cozinha.",
+      "Um bolo.",
+      "Uma salada.",
+      "O jantar da semana."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 2: no caminho). Farinha, ovos, forno quente e \"surpresa no lanche\" indicam um bolo (B). A contradiz a cozinha suja. C não usa forno nem farinha. D não combina com \"lanche\"."
+  },
+  {
+    "chave": "lp034",
+    "id": "N4-LP-034",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Bilhete na geladeira:\n\nFilha, deixei sua comida no forno. Volto às 18h. Não abra a porta para ninguém.\nMãe",
+    "enunciado": "Pelo bilhete, o que dá para saber?",
+    "alternativas": [
+      "A filha vai sair às 18h.",
+      "A mãe está doente.",
+      "A filha vai ficar um tempo sozinha em casa.",
+      "A comida está fria na geladeira."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 2: no caminho). A mãe saiu, volta às 18h e pede para não abrir a porta: a filha fica sozinha (C). B não tem pista. A troca quem sai e volta. D contradiz o texto (a comida está no forno)."
+  },
+  {
+    "chave": "lp035",
+    "id": "N4-LP-035",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Seu Antônio olhou o céu, guardou as redes no barco e amarrou tudo bem forte. Depois, chamou os filhos e disse:\n— Hoje ninguém vai para o mar. Amanhã a gente vê.",
+    "enunciado": "Por que, provavelmente, Seu Antônio não quis ir para o mar?",
+    "alternativas": [
+      "Porque o barco estava vendido.",
+      "Porque os filhos estavam doentes.",
+      "Porque as redes estavam rasgadas.",
+      "Porque ia vir tempo ruim."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 3: avançando). Ele olhou o céu, guardou e amarrou tudo: pistas de que esperava tempestade (D). B, C e A não têm nenhuma pista no texto."
+  },
+  {
+    "chave": "lp041",
+    "id": "N4-LP-041",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Depois da corrida, Júlia estava exausta. Sentou no banco, respirou fundo e bebeu um copo inteiro de água.",
+    "enunciado": "No texto, a palavra \"exausta\" quer dizer:",
+    "alternativas": [
+      "muito cansada.",
+      "muito feliz.",
+      "muito suja.",
+      "muito rápida."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP05 (nível 1: precisa de apoio). Depois da corrida, ela senta, respira fundo e bebe água: está muito cansada (A). B, C e D não combinam com as pistas da frase."
+  },
+  {
+    "chave": "lp042",
+    "id": "N4-LP-042",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O gato de Rita é muito arisco. Quando alguém tenta pegar no colo, ele foge e se esconde debaixo da cama.",
+    "enunciado": "No texto, \"arisco\" quer dizer que o gato:",
+    "alternativas": [
+      "é muito gordo.",
+      "não gosta de ser pego e foge.",
+      "dorme o dia todo.",
+      "gosta de colo."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP05 (nível 1: precisa de apoio). A frase seguinte explica: ele foge quando tentam pegá-lo (B). D é o contrário. A e C não têm pista no texto."
+  },
+  {
+    "chave": "lp043",
+    "id": "N4-LP-043",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "— Que pena que você não pôde vir à festa! — disse Lia ao amigo. — Foi muito divertida.",
+    "enunciado": "Na fala de Lia, \"que pena\" indica:",
+    "alternativas": [
+      "um castigo para o amigo.",
+      "uma pena de passarinho.",
+      "tristeza porque o amigo não foi.",
+      "alegria porque a festa acabou."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP05 (nível 2: no caminho). \"Que pena\" é uma expressão de lamento: Lia ficou triste porque o amigo faltou (C). B é outro sentido da palavra \"pena\", que não serve aqui. A é o sentido de \"pena\" como punição. D contradiz a fala."
+  },
+  {
+    "chave": "lp044",
+    "id": "N4-LP-044",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na hora da prova, Caio ficou de queixo caído: todas as questões eram sobre o livro que ele tinha lido nas férias!",
+    "enunciado": "A expressão \"ficou de queixo caído\" quer dizer que Caio ficou:",
+    "alternativas": [
+      "com raiva da prova.",
+      "com dor no queixo.",
+      "com sono.",
+      "muito surpreso."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP05 (nível 2: no caminho). É uma expressão: boca aberta de surpresa (D). B é a leitura ao pé da letra. C e A não combinam com a situação."
+  },
+  {
+    "chave": "lp045",
+    "id": "N4-LP-045",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O pescador saiu bem cedo. O mar estava manso, sem ondas, e o barco deslizava tranquilo.\nÀ tarde, o vento mudou. O mar ficou bravo e as ondas batiam forte no casco.",
+    "enunciado": "No texto, as palavras \"manso\" e \"bravo\" mostram que o mar:",
+    "alternativas": [
+      "estava calmo de manhã e agitado à tarde.",
+      "estava agitado de manhã e calmo à tarde.",
+      "era perigoso o dia todo.",
+      "tinha animais mansos e bravos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP05 (nível 3: avançando). \"Manso\" vem com \"sem ondas, tranquilo\" (calmo); \"bravo\" vem com \"ondas batiam forte\" (agitado) (A). B inverte. C ignora a mudança. D lê as palavras como se falassem de animais."
+  },
+  {
+    "chave": "lp051",
+    "id": "N4-LP-051",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Maria ganhou uma boneca. Ela deu o nome de Flor para a boneca.",
+    "enunciado": "Na segunda frase, a palavra \"Ela\" se refere a:",
+    "alternativas": [
+      "boneca.",
+      "Maria.",
+      "Flor.",
+      "nome."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP06 (nível 1: precisa de apoio). Quem deu o nome foi Maria; \"Ela\" retoma Maria (B). A e C são a boneca, que recebeu o nome. D não é pessoa."
+  },
+  {
+    "chave": "lp052",
+    "id": "N4-LP-052",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Pedro tem um papagaio. O bichinho fala o nome de todos da casa.",
+    "enunciado": "No texto, \"o bichinho\" é:",
+    "alternativas": [
+      "o nome.",
+      "Pedro.",
+      "o papagaio.",
+      "a casa."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP06 (nível 1: precisa de apoio). \"O bichinho\" é outra forma de chamar o papagaio, para não repetir a palavra (C). B é o dono. A e D não são animais."
+  },
+  {
+    "chave": "lp053",
+    "id": "N4-LP-053",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Lia e o irmão foram à praia com o avô. Ele levou um guarda-sol grande, e os dois netos fizeram um castelo de areia.",
+    "enunciado": "No texto, a palavra \"Ele\" se refere ao:",
+    "alternativas": [
+      "guarda-sol.",
+      "irmão de Lia.",
+      "castelo.",
+      "avô."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP06 (nível 2: no caminho). \"Ele levou um guarda-sol\" e logo depois \"os dois netos\": quem levou foi o avô (D). B é o masculino mais próximo de Lia, armadilha de quem pega o nome mais perto. C e A não são pessoas que levam algo."
+  },
+  {
+    "chave": "lp054",
+    "id": "N4-LP-054",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A tartaruga-marinha põe seus ovos na areia da praia. Depois de alguns dias, os filhotes nascem e correm para o mar. Lá, eles crescem e, um dia, voltam à mesma praia.",
+    "enunciado": "Na última frase, a palavra \"Lá\" se refere:",
+    "alternativas": [
+      "ao mar.",
+      "à areia.",
+      "aos ovos.",
+      "à praia."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP06 (nível 2: no caminho). Os filhotes correm para o mar e \"lá\" crescem: \"Lá\" retoma o mar (A). B e D são a praia, de onde saíram. C não é lugar."
+  },
+  {
+    "chave": "lp055",
+    "id": "N4-LP-055",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Joana encontrou uma carteira na rua. Dentro dela havia documentos de uma senhora. A menina levou o achado até a escola, e a diretora telefonou para a dona.",
+    "enunciado": "No texto, \"o achado\" e \"a menina\" retomam, respectivamente:",
+    "alternativas": [
+      "os documentos e a senhora.",
+      "a carteira e Joana.",
+      "a rua e a diretora.",
+      "a carteira e a senhora."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP06 (nível 3: avançando). Joana achou a carteira; \"o achado\" é a carteira e \"a menina\" é Joana (B). A confunde a carteira com o que tinha dentro e a menina com a senhora. C não faz sentido. D acerta a primeira e erra a segunda."
+  },
+  {
+    "chave": "lp061",
+    "id": "N4-LP-061",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP14",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Escola de Arapiraca ganha biblioteca nova\n\nOs alunos da Escola Municipal Santa Luzia, em Arapiraca, ganharam uma biblioteca nova na última segunda-feira. O espaço tem mais de 2 mil livros e mesas para leitura.",
+    "enunciado": "Onde fica a escola da notícia?",
+    "alternativas": [
+      "Na biblioteca.",
+      "Em Maceió.",
+      "Em Arapiraca.",
+      "Na segunda-feira."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP14 (nível 1: precisa de apoio). O lugar está no título e no texto: Arapiraca (C). B não aparece. A é o que a escola ganhou. D é quando aconteceu."
+  },
+  {
+    "chave": "lp062",
+    "id": "N4-LP-062",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP14",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Bombeiros resgatam gatinho em árvore\n\nNa manhã de ontem, os bombeiros de Penedo resgataram um gatinho que estava preso no alto de uma mangueira. O animal passou a noite na árvore e foi devolvido à dona, uma menina de 8 anos.",
+    "enunciado": "Quando o gatinho foi resgatado?",
+    "alternativas": [
+      "Na semana que vem.",
+      "À noite.",
+      "Daqui a 8 anos.",
+      "Na manhã de ontem."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP14 (nível 1: precisa de apoio). O tempo está na primeira frase: \"Na manhã de ontem\" (D). B é quando o gato ficou na árvore. C confunde com a idade da dona. A não aparece."
+  },
+  {
+    "chave": "lp063",
+    "id": "N4-LP-063",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP14",
+    "nivel": 2,
+    "bloom": "LEMBRAR",
+    "texto_base": "Feira de ciências reúne 300 visitantes\n\nA feira de ciências da Escola Estadual Rui Palmeira recebeu cerca de 300 visitantes no sábado. Os alunos mostraram experiências sobre água, energia e reciclagem. O trabalho mais votado foi um filtro de água feito com garrafa PET.",
+    "enunciado": "Qual foi o fato principal da notícia?",
+    "alternativas": [
+      "A feira de ciências da escola recebeu cerca de 300 visitantes.",
+      "O filtro de água foi feito com garrafa PET.",
+      "Os alunos estudaram energia.",
+      "A escola fica aberta no sábado."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF04LP14 (nível 2: no caminho). O fato principal está no título e na primeira frase (A). B e C são detalhes. D não é dito no texto."
+  },
+  {
+    "chave": "lp064",
+    "id": "N4-LP-064",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP14",
+    "nivel": 2,
+    "bloom": "LEMBRAR",
+    "texto_base": "Time de futsal do 4º ano é campeão\n\nO time de futsal do 4º ano da Escola Municipal Dom Pedro venceu o campeonato entre escolas na sexta-feira. A final foi contra a Escola Graciliano Ramos, e o placar foi 3 a 2. O gol da vitória foi da aluna Bia, no último minuto.",
+    "enunciado": "Quem fez o gol da vitória?",
+    "alternativas": [
+      "A Escola Graciliano Ramos.",
+      "A aluna Bia.",
+      "O time do 5º ano.",
+      "O professor do time."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP14 (nível 2: no caminho). O texto diz: \"O gol da vitória foi da aluna Bia\" (B). A é o adversário. C e D não aparecem."
+  },
+  {
+    "chave": "lp065",
+    "id": "N4-LP-065",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP14",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Chuva forte alaga ruas do Centro\n\nA chuva que caiu na madrugada desta terça-feira alagou várias ruas do Centro de Maceió. Segundo a Defesa Civil, ninguém se feriu. Comerciantes precisaram abrir as lojas mais tarde. \"Nunca vi tanta água aqui\", disse o vendedor José Lima.",
+    "enunciado": "Que informação responde à pergunta \"o quê?\" dessa notícia?",
+    "alternativas": [
+      "A Defesa Civil existe em Maceió.",
+      "José Lima é vendedor.",
+      "A chuva alagou ruas do Centro de Maceió.",
+      "As lojas abrem sempre tarde."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP14 (nível 3: avançando). \"O quê\" é o fato: a chuva alagou as ruas (C). B é um participante. A é a fonte da informação. D generaliza o que aconteceu só naquele dia."
+  },
+  {
+    "chave": "lp071",
+    "id": "N4-LP-071",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O parque da cidade abriu no domingo. Ele tem um lago, uma pista de caminhada e um parquinho. É o parque mais bonito do mundo!",
+    "enunciado": "Qual trecho é uma opinião?",
+    "alternativas": [
+      "Ele tem uma pista de caminhada.",
+      "O parque da cidade abriu no domingo.",
+      "Ele tem um lago.",
+      "É o parque mais bonito do mundo!"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP15 (nível 1: precisa de apoio). \"Mais bonito do mundo\" é o que alguém acha, não dá para conferir (D). B, C e A podem ser conferidos: são fatos."
+  },
+  {
+    "chave": "lp072",
+    "id": "N4-LP-072",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na feira de sábado, o quilo da banana custava R$ 4. A barraca de Dona Lúcia tinha a banana mais gostosa da feira.",
+    "enunciado": "Qual trecho é um fato?",
+    "alternativas": [
+      "O quilo da banana custava R$ 4.",
+      "A banana mais gostosa da feira.",
+      "A barraca de Dona Lúcia era a melhor.",
+      "Banana é a fruta mais saborosa."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF04LP15 (nível 1: precisa de apoio). O preço pode ser conferido: é fato (A). \"Mais gostosa\", \"melhor\" e \"mais saborosa\" são opiniões (B, C e D)."
+  },
+  {
+    "chave": "lp073",
+    "id": "N4-LP-073",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP15",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A escola recebeu 50 computadores novos. Eles foram instalados na sala de informática. Agora as aulas vão ficar muito mais legais.",
+    "enunciado": "No texto, a frase que mostra a opinião de quem escreveu é:",
+    "alternativas": [
+      "A escola recebeu 50 computadores novos.",
+      "Agora as aulas vão ficar muito mais legais.",
+      "Eles foram instalados na sala de informática.",
+      "A sala de informática fica na escola."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP15 (nível 2: no caminho). \"Muito mais legais\" é um julgamento de quem escreve (B). A e C são fatos do texto. D é um fato que nem aparece escrito assim."
+  },
+  {
+    "chave": "lp074",
+    "id": "N4-LP-074",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP15",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\nSuco Sol: o suco mais delicioso de Alagoas! Feito com caju da região. Garrafa de 1 litro por apenas R$ 6.",
+    "enunciado": "Qual informação do anúncio pode ser conferida, ou seja, é um fato?",
+    "alternativas": [
+      "O preço é uma pechincha.",
+      "É o suco mais delicioso de Alagoas.",
+      "A garrafa tem 1 litro.",
+      "Todo mundo adora o Suco Sol."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP15 (nível 2: no caminho). O tamanho da garrafa pode ser conferido (C). B e D são opiniões. A é uma opinião sobre o preço (\"pechincha\"), que nem está escrita no anúncio."
+  },
+  {
+    "chave": "lp075",
+    "id": "N4-LP-075",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP15",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Carta do leitor\n\nMoro no bairro do Jacintinho há 10 anos. A rua Principal está sem iluminação desde março. Acho que a prefeitura deveria resolver isso logo, porque é perigoso andar à noite.",
+    "enunciado": "Qual trecho da carta é uma opinião?",
+    "alternativas": [
+      "\"desde março\"",
+      "\"Moro no bairro do Jacintinho há 10 anos\"",
+      "\"A rua Principal está sem iluminação desde março\"",
+      "\"a prefeitura deveria resolver isso logo\""
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP15 (nível 3: avançando). \"Acho que... deveria\" mostra a opinião e a sugestão do leitor (D). B, C e A são fatos que podem ser conferidos."
+  },
+  {
+    "chave": "lp081",
+    "id": "N4-LP-081",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O sumiço da bola\n\nNo recreio, Rafa chutou a bola tão alto que ela caiu no telhado da escola. Todos ficaram tristes. Então, o zelador Seu Pedro pegou uma escada e buscou a bola. O recreio continuou com festa.",
+    "enunciado": "Onde a história acontece?",
+    "alternativas": [
+      "Na escola.",
+      "Na praia.",
+      "Na casa de Rafa.",
+      "No campo de futebol do bairro."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 1: precisa de apoio). O cenário é a escola: recreio, telhado da escola, zelador (A). B, C e D não aparecem."
+  },
+  {
+    "chave": "lp082",
+    "id": "N4-LP-082",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A pipa presa\n\nLucas soltava pipa no campinho quando ela ficou presa num galho alto do cajueiro. Ele tentou puxar a linha, mas não conseguiu. Seu irmão mais velho subiu na árvore com cuidado e soltou a pipa.",
+    "enunciado": "Qual é o problema da história?",
+    "alternativas": [
+      "Lucas não sabia soltar pipa.",
+      "A pipa ficou presa no cajueiro.",
+      "O irmão caiu da árvore.",
+      "O campinho estava fechado."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 1: precisa de apoio). O problema (conflito) é a pipa presa no galho (B). A contradiz o texto. C e D não acontecem."
+  },
+  {
+    "chave": "lp083",
+    "id": "N4-LP-083",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O cachorro perdido\n\nClara achou um cachorro magrinho na porta de casa. Ele tinha uma coleira com um número de telefone. Clara e a mãe ligaram para o número. Uma hora depois, um menino chegou correndo e abraçou o cachorro: era o Thor, que tinha fugido de casa.",
+    "enunciado": "Como o problema da história foi resolvido?",
+    "alternativas": [
+      "O cachorro voltou sozinho para casa.",
+      "Clara ficou com o cachorro para ela.",
+      "Clara e a mãe ligaram para o número da coleira e o dono veio buscar o cachorro.",
+      "A mãe levou o cachorro ao veterinário."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 2: no caminho). A solução vem da ligação para o telefone da coleira e da chegada do dono (C). B, A e D não acontecem na história."
+  },
+  {
+    "chave": "lp084",
+    "id": "N4-LP-084",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A festa surpresa\n\nOs alunos do 4º ano queriam fazer uma festa surpresa para a professora Rosa. Mas como esconder tudo dela? Combinaram que a diretora a chamaria para uma reunião. Enquanto isso, enfeitaram a sala. Quando Rosa voltou, todos gritaram: \"Surpresa!\".",
+    "enunciado": "Qual era o desafio dos alunos?",
+    "alternativas": [
+      "Fazer uma reunião com a professora.",
+      "Encontrar a diretora.",
+      "Comprar enfeites para a sala.",
+      "Preparar a festa sem a professora perceber."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 2: no caminho). A pergunta do texto mostra o desafio: \"como esconder tudo dela?\" (D). B, C e A são partes do plano, não o problema."
+  },
+  {
+    "chave": "lp085",
+    "id": "N4-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O galo que não cantou\n\nNo sítio de Dona Zefa, o galo Cocoricó cantava todo dia às cinco da manhã. Um dia, ele ficou rouco e não cantou. Ninguém acordou na hora, e o leite atrasou para a cidade. As crianças tiveram uma ideia: fizeram um despertador de lata para ajudar o galo enquanto ele sarava.",
+    "enunciado": "Qual é a ordem dos acontecimentos da história?",
+    "alternativas": [
+      "O galo ficou rouco, ninguém acordou, as crianças fizeram um despertador.",
+      "As crianças fizeram um despertador, o galo ficou rouco, ninguém acordou.",
+      "Ninguém acordou, o leite foi para a cidade, o galo cantou.",
+      "O galo cantou às cinco, as crianças acordaram, o leite chegou cedo."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 3: avançando). Problema (rouquidão), consequência (ninguém acordou, leite atrasou) e solução (despertador) (A). B põe a solução no começo. C e D contam o que não aconteceu."
+  },
+  {
+    "chave": "lp091",
+    "id": "N4-LP-091",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP30",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "— Mãe, posso ir brincar na casa da Ana? — perguntou Júlia.\n— Pode, mas volte antes de escurecer — respondeu a mãe.",
+    "enunciado": "Quem pede para ir brincar?",
+    "alternativas": [
+      "A mãe.",
+      "Júlia.",
+      "Ana.",
+      "Ninguém pede."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP30 (nível 1: precisa de apoio). O verbo \"perguntou Júlia\" mostra quem fala a primeira fala (B). A responde. C é a amiga, que não fala. D ignora o diálogo."
+  },
+  {
+    "chave": "lp092",
+    "id": "N4-LP-092",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP30",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O professor entrou na sala e disse:\n— Hoje vamos plantar feijão no algodão!",
+    "enunciado": "O sinal (—) antes da frase \"Hoje vamos plantar feijão no algodão!\" mostra que:",
+    "alternativas": [
+      "o texto acabou.",
+      "a frase é uma pergunta.",
+      "começa a fala de um personagem.",
+      "é o título do texto."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP30 (nível 1: precisa de apoio). O travessão marca o início da fala de um personagem, aqui o professor (C). B é marcado pelo ponto de interrogação. A e D não têm relação com o travessão."
+  },
+  {
+    "chave": "lp093",
+    "id": "N4-LP-093",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP30",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Fala de Pedro: — Eu perdi meu caderno de Matemática.",
+    "enunciado": "Qual frase conta a mesma coisa sem a fala direta de Pedro?",
+    "alternativas": [
+      "Pedro, perdi meu caderno de Matemática.",
+      "— Pedro perdeu o caderno — disse Pedro.",
+      "Eu perdi meu caderno, disse Pedro.",
+      "Pedro disse que tinha perdido o caderno de Matemática."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP30 (nível 2: no caminho). No discurso indireto, o narrador conta o que foi dito, com \"disse que\" e sem travessão (D). B e C continuam com marcas da fala direta. A vira uma fala dirigida a Pedro."
+  },
+  {
+    "chave": "lp094",
+    "id": "N4-LP-094",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP30",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "— Cuidado com o degrau! — gritou a vovó.\n— Obrigado, vó! — respondeu Caio, segurando no corrimão.",
+    "enunciado": "Por que o narrador usou o verbo \"gritou\" para a fala da vovó?",
+    "alternativas": [
+      "Para mostrar que ela falou alto, preocupada com o neto.",
+      "Para mostrar que ela estava brava com o neto.",
+      "Para mostrar que ela estava cantando.",
+      "Para mostrar que ela falou baixinho."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP30 (nível 2: no caminho). \"Gritou\" com \"Cuidado!\" mostra a fala alta de quem quer avisar a tempo (A). B não tem pista de raiva. C e D contradizem o verbo."
+  },
+  {
+    "chave": "lp095",
+    "id": "N4-LP-095",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF35LP30",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A professora disse aos alunos que a excursão seria na sexta-feira e que todos deveriam levar boné e garrafa de água.",
+    "enunciado": "Como fica esse trecho com a fala direta da professora?",
+    "alternativas": [
+      "— A professora disse que a excursão seria na sexta-feira.",
+      "A professora disse: — A excursão vai ser na sexta-feira. Levem boné e garrafa de água!",
+      "A professora: excursão sexta-feira, boné, água.",
+      "Os alunos disseram: — Vamos levar boné e água na sexta."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP30 (nível 3: avançando). Na fala direta, a professora fala com as próprias palavras, depois de dois-pontos e travessão (B). A põe travessão, mas continua contando a fala. C corta a frase. D troca quem fala."
+  },
+  {
+    "chave": "lp101",
+    "id": "N4-LP-101",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "— Você viu o meu estojo?",
+    "enunciado": "O ponto de interrogação (?) no fim da frase mostra que ela é:",
+    "alternativas": [
+      "uma surpresa.",
+      "uma ordem.",
+      "uma pergunta.",
+      "o fim de uma história."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP05 (nível 1: precisa de apoio). O ponto de interrogação marca pergunta (C). B e A costumam vir com ponto de exclamação. D não tem relação."
+  },
+  {
+    "chave": "lp102",
+    "id": "N4-LP-102",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "— Que susto! — disse Lia quando o balão estourou.",
+    "enunciado": "O ponto de exclamação (!) em \"Que susto!\" mostra:",
+    "alternativas": [
+      "que a frase está incompleta.",
+      "uma pergunta de Lia.",
+      "que Lia está calma.",
+      "a emoção de Lia."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF04LP05 (nível 1: precisa de apoio). O ponto de exclamação marca emoção, aqui o susto (D). B pediria ponto de interrogação. C contradiz o susto. A seria marcado por reticências."
+  },
+  {
+    "chave": "lp103",
+    "id": "N4-LP-103",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Para a festa, a turma comprou balões, copos, pratos, guardanapos e refrigerante.",
+    "enunciado": "Nessa frase, as vírgulas servem para:",
+    "alternativas": [
+      "separar os itens de uma lista.",
+      "mostrar uma pergunta.",
+      "indicar a fala de um personagem.",
+      "terminar a frase."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF04LP05 (nível 2: no caminho). As vírgulas separam os itens comprados, uma enumeração (A). B, C e D são funções de outros sinais (interrogação, travessão, ponto final)."
+  },
+  {
+    "chave": "lp104",
+    "id": "N4-LP-104",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Lucas, venha almoçar!",
+    "enunciado": "A vírgula depois de \"Lucas\" serve para:",
+    "alternativas": [
+      "separar itens de uma lista.",
+      "separar o nome de quem está sendo chamado.",
+      "mostrar que Lucas está fazendo uma pergunta.",
+      "mostrar que a frase acabou."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF04LP05 (nível 2: no caminho). Lucas é chamado (vocativo), e a vírgula separa o nome do resto da frase (B). A não há lista. C e D são funções de outros sinais."
+  },
+  {
+    "chave": "lp105",
+    "id": "N4-LP-105",
+    "componente": "LP",
+    "ano_avaliado": "4º ano",
+    "descritor_codigo": "EF04LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: Vamos comer, crianças!\nFrase 2: Vamos comer crianças!",
+    "enunciado": "Por que a vírgula faz diferença entre as duas frases?",
+    "alternativas": [
+      "Na frase 2, as crianças são chamadas para comer.",
+      "As duas frases querem dizer a mesma coisa.",
+      "Na frase 1, as crianças são chamadas para comer; sem a vírgula, parece que elas vão ser comidas.",
+      "A vírgula só serve para o leitor respirar."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF04LP05 (nível 3: avançando). Com vírgula, \"crianças\" é quem está sendo chamado (vocativo); sem ela, \"crianças\" vira o que vai ser comido, um sentido absurdo e engraçado (C). B ignora a mudança. A inverte as frases. D reduz a vírgula a pausa e não explica o sentido."
+  }
+]

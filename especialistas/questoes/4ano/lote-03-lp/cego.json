@@ -1,0 +1,145 @@
+[
+ {
+  "chave": "lp121",
+  "texto_base": "O peixe-boi\n\nO peixe-boi é um mamífero que vive no mar e nos rios. Ele pode chegar a 3 metros de comprimento e come plantas aquáticas.\nEm Alagoas, ele vive na região de Porto de Pedras, onde existe um projeto para proteger a espécie.",
+  "enunciado": "Segundo o texto, o que o peixe-boi come?",
+  "alternativas": [
+   "Peixes pequenos.",
+   "Plantas aquáticas.",
+   "Frutas da praia.",
+   "Camarões."
+  ]
+ },
+ {
+  "chave": "lp123",
+  "texto_base": "Animais da caatinga\n\nA caatinga é a vegetação do sertão. Lá, os animais se adaptam ao calor e à falta de água. Veja na tabela:\n\nAnimal | Como enfrenta a seca\nPreá | Come as plantas que guardam água\nTatu-bola | Fica escondido em tocas nas horas quentes\nAsa-branca | Voa para outros lugares",
+  "enunciado": "De acordo com a tabela, o que o tatu-bola faz para enfrentar a seca?",
+  "alternativas": [
+   "Fica escondido em tocas nas horas quentes.",
+   "Voa para outros lugares.",
+   "Come plantas que guardam água.",
+   "Bebe água do rio."
+  ]
+ },
+ {
+  "chave": "lp133",
+  "texto_base": "Arapiraca, 3 de junho.\n\nPrezada empresa Brinca Bem,\ncomprei um jogo de quebra-cabeça de 100 peças na loja da Praça. Quando abri a caixa, faltavam 8 peças. Peço que vocês troquem o jogo por um novo.\nAtenciosamente,\nPaula Santos",
+  "enunciado": "Por que Paula pede a troca do jogo?",
+  "alternativas": [
+   "Porque a loja da Praça fechou.",
+   "Porque o jogo tinha peças demais.",
+   "Porque ela não gostou do desenho da caixa.",
+   "Porque faltavam 8 peças e o jogo ficou incompleto."
+  ]
+ },
+ {
+  "chave": "lp134",
+  "texto_base": "Senhora Diretora,\nnós, alunos do 4º ano B, gostaríamos de reclamar do bebedouro do pátio. Ele está quebrado há duas semanas, e precisamos subir até o segundo andar para beber água. Pedimos que ele seja consertado.\nAlunos do 4º ano B",
+  "enunciado": "Por que os alunos escreveram a carta para a diretora?",
+  "alternativas": [
+   "Porque ela quebrou o bebedouro.",
+   "Porque ela pode mandar consertar o bebedouro.",
+   "Porque eles querem mudar de sala.",
+   "Porque ela pediu uma redação sobre o pátio."
+  ]
+ },
+ {
+  "chave": "lp135",
+  "texto_base": "Carta 1: \"Querida vovó, estou com saudade! Na escola aprendi a fazer pipa. Quando você vem nos visitar? Beijos, Nina.\"\nCarta 2: \"Senhor Secretário, o ônibus escolar da nossa comunidade está atrasando todos os dias. Pedimos providências. Associação de Moradores do Pontal.\"",
+  "enunciado": "O que diferencia a carta 2 da carta 1?",
+  "alternativas": [
+   "A carta 2 foi escrita por uma criança para a avó.",
+   "As duas são cartas de reclamação.",
+   "A carta 1 é mais formal que a carta 2.",
+   "A carta 2 faz uma reclamação e um pedido a uma autoridade; a carta 1 é pessoal, para conversar com a família."
+  ]
+ },
+ {
+  "chave": "lp152",
+  "texto_base": "Poema\n\nA lua é uma bola de queijo\npendurada no céu.\nO gato olha com desejo,\nem cima do muro, ao léu.",
+  "enunciado": "No poema, a lua é comparada a:",
+  "alternativas": [
+   "uma bola de queijo.",
+   "um gato.",
+   "um chapéu.",
+   "o céu."
+  ]
+ },
+ {
+  "chave": "lp155",
+  "texto_base": "Poema\n\nA chuva bate na janela,\ntoc, toc, devagarinho,\nparece alguém pedindo\npara entrar no meu cantinho.",
+  "enunciado": "Que ideia o poema passa sobre a chuva?",
+  "alternativas": [
+   "Ela é calma e parece uma visita que quer companhia.",
+   "Ela é forte e vai quebrar a janela.",
+   "Ela deixa a criança com raiva.",
+   "Ela já parou de cair."
+  ]
+ },
+ {
+  "chave": "lp171",
+  "texto_base": "A turma fez uma lista de palavras com R e com RR.",
+  "enunciado": "Qual palavra está escrita corretamente?",
+  "alternativas": [
+   "carrosa",
+   "caroça",
+   "carroça",
+   "karroça"
+  ]
+ },
+ {
+  "chave": "lp172",
+  "texto_base": "Na fala, muitas vezes dizemos \"caxa\" e \"pexe\", mas na escrita não é assim.",
+  "enunciado": "Qual palavra está escrita corretamente?",
+  "alternativas": [
+   "peixe",
+   "pexe",
+   "peichi",
+   "peche"
+  ]
+ },
+ {
+  "chave": "lp174",
+  "texto_base": "Bilhete com um erro\n\n\"Amanhã vamos à praia. Leve os óculos, a jarra de suco e a jente vai se divertir.\"",
+  "enunciado": "Qual palavra do bilhete está escrita de forma errada?",
+  "alternativas": [
+   "praia",
+   "jente",
+   "jarra",
+   "Amanhã"
+  ]
+ },
+ {
+  "chave": "lp191",
+  "texto_base": "A turma vai procurar palavras no dicionário, que segue a ordem alfabética.",
+  "enunciado": "Qual palavra aparece primeiro no dicionário?",
+  "alternativas": [
+   "caju",
+   "banana",
+   "abacaxi",
+   "manga"
+  ]
+ },
+ {
+  "chave": "lp195",
+  "texto_base": "Verbete\n\njangada (jan.ga.da) substantivo feminino. Embarcação feita de troncos ou tábuas, com vela, usada por pescadores no litoral do Nordeste. Ex.: A jangada saiu cedo da praia de Pajuçara.",
+  "enunciado": "Para que serve a frase que vem depois de \"Ex.\" no verbete?",
+  "alternativas": [
+   "Para explicar o que é uma jangada.",
+   "Para dividir a palavra em sílabas.",
+   "Para dizer a classe da palavra.",
+   "Para mostrar a palavra sendo usada numa frase."
+  ]
+ },
+ {
+  "chave": "lp205",
+  "texto_base": "Texto 1: \"Segundo a Secretaria de Saúde, 7 em cada 10 crianças da cidade tomaram a vacina da gripe.\"\nTexto 2: \"Na Escola Ana Lins, todas as crianças do 4º ano tomaram a vacina da gripe na campanha de maio.\"",
+  "enunciado": "Comparando os dois textos, é correto dizer que:",
+  "alternativas": [
+   "os dois textos falam só da Escola Ana Lins.",
+   "o texto 1 fala da cidade toda e o texto 2 fala do 4º ano de uma escola.",
+   "o texto 2 diz que nenhuma criança se vacinou.",
+   "o texto 1 diz que todas as crianças da cidade se vacinaram."
+  ]
+ }
+]

@@ -1,0 +1,402 @@
+{
+  "lp011": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp012": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp013": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Finalidade do convite (leitura com compreensão); C (feira já aconteceu) é bom distrator."
+  },
+  "lp014": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Localização direta, na fronteira entre nível 1 e 2; aceitável porque A e D são informações do próprio texto."
+  },
+  "lp015": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Nível 3 não se sustenta: a resposta está literal na regra 4 ('rasgar' → 'avise a bibliotecária'), é localização direta. Corrigir: reclassificar para nível 2, ou exigir combinar duas regras (ex.: Pedro rasgou a página e já está no 8º dia com o livro; o que ele deve fazer? → avisar a bibliotecária e devolver logo)."
+  },
+  "lp021": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp022": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp023": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp024": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp025": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Bom distrator B (a fama que o texto contesta)."
+  },
+  "lp031": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp032": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp033": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Pistas convergentes (farinha, ovos, forno, lanche) tornam o bolo a única opção defensável."
+  },
+  "lp034": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp035": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Inferência de causa pelas pistas; nível 3 aceitável, embora os distratores pudessem ter alguma pista falsa no texto."
+  },
+  "lp041": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp042": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp043": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Expressão 'que pena' com os dois outros sentidos de 'pena' como distratores: muito bom."
+  },
+  "lp044": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp045": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp051": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp052": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp053": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": false,
+    "adequado_4ano": true,
+    "motivo": "Ambiguidade: 'Ele' pode retomar 'o irmão' ou 'o avô' (ambos masculinos singulares); 'os dois netos' não exclui que o irmão tenha levado o guarda-sol, então B também é defensável. Corrigir: trocar 'o irmão' por 'a prima' (e B por 'a prima de Lia'), ou dar pista decisiva, ex.: 'Ele, que já tinha cabelos brancos, levou um guarda-sol'."
+  },
+  "lp054": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp055": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Retomada dupla; 'respectivamente' é palavra difícil, mas aceitável no nível 3."
+  },
+  "lp061": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp062": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp063": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp064": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Localização direta, quase nível 1; aceito na fronteira."
+  },
+  "lp065": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp071": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp072": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "C e D não estão no texto, mas são opiniões claras; aceitável."
+  },
+  "lp073": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp074": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp075": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "D ('desde março') é pedaço de C, distrator fraco; considere trocar por outro fato da carta."
+  },
+  "lp081": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp082": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp083": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp084": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp085": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp091": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp092": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp093": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Transformação para discurso indireto; B e C mantêm marcas da fala direta, bons distratores."
+  },
+  "lp094": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp095": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp101": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp102": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp103": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp104": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Mede a habilidade declarada, nível e Bloom coerentes, gabarito único e distratores plausíveis."
+  },
+  "lp105": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_4ano": true,
+    "motivo": "Clássico do vocativo; ótimo nível 3."
+  }
+}

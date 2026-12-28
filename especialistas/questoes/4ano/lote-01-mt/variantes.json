@@ -1,0 +1,954 @@
+[
+ {
+  "chave": "mt011",
+  "id": "N4-MT-011",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA01",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O estádio da cidade tem lugar para 19 105 torcedores.",
+  "enunciado": "Como se lê o número 19 105?",
+  "alternativas": [
+   "dezenove mil cento e cinco",
+   "dezenove mil e quinze",
+   "cento e noventa e um mil e cinco",
+   "dezenove mil cento e cinquenta"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA01 (nível 1: precisa de apoio). 19 105 tem 19 mil, 1 centena e 5 unidades: dezenove mil cento e cinco (A). B esquece a centena. C lê os algarismos como se o número tivesse seis ordens. D troca as 5 unidades por 5 dezenas."
+ },
+ {
+  "chave": "mt012",
+  "id": "N4-MT-012",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA01",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na lousa, a professora escreveu por extenso: trinta e quatro mil e sessenta.",
+  "enunciado": "Como esse número é escrito com algarismos?",
+  "alternativas": [
+   "34 600",
+   "34 060",
+   "3 460",
+   "340 060"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA01 (nível 1: precisa de apoio). Trinta e quatro mil (34 000) e sessenta (60): 34 060 (B). A põe o 6 nas centenas. C esquece uma ordem (vira três mil). D escreve 340 mil, juntando \"34\" e \"060\" com um zero a mais."
+ },
+ {
+  "chave": "mt013",
+  "id": "N4-MT-013",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA01",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma loja de carros usados anunciou quatro preços: R$ 38 900, R$ 41 200, R$ 38 090 e R$ 40 990.",
+  "enunciado": "Qual é o carro mais barato?",
+  "alternativas": [
+   "O de R$ 38 900",
+   "O de R$ 41 200",
+   "O de R$ 38 090",
+   "O de R$ 40 990"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA01 (nível 2: no caminho). Os dois menores começam com 38 mil; nas centenas, 0 é menor que 9, então R$ 38 090 é o menor (C). A atrai quem compara só até o milhar. B é o mais caro, atrai quem confunde \"barato\" com \"maior número\". D atrai quem olha os algarismos 9 e acha que 40 990 é menor por \"ter mais noves\"."
+ },
+ {
+  "chave": "mt014",
+  "id": "N4-MT-014",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA01",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na reta numérica da sala, a professora marcou os números 45 000 e 46 000.",
+  "enunciado": "Qual destes números fica entre 45 000 e 46 000?",
+  "alternativas": [
+   "44 999",
+   "45 870",
+   "46 010",
+   "54 500"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA01 (nível 2: no caminho). 45 870 é maior que 45 000 e menor que 46 000 (B). A é um a menos que 45 000. C passa de 46 000. D troca a ordem dos algarismos 4 e 5, um erro de valor posicional."
+ },
+ {
+  "chave": "mt015",
+  "id": "N4-MT-015",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA01",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Bia tem cinco cartões com os algarismos 7, 0, 3, 9 e 1. Ela quer formar o maior número possível usando os cinco cartões, uma vez cada.",
+  "enunciado": "Qual número Bia deve formar?",
+  "alternativas": [
+   "97 310",
+   "10 379",
+   "97 301",
+   "90 731"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA01 (nível 3: avançando). Para o maior número, os algarismos vão do maior para o menor: 9, 7, 3, 1, 0, formando 97 310 (A). B é o menor número que dá para formar sem começar com zero. C troca o 1 e o 0 no fim. D põe o zero logo na segunda ordem, o que diminui o número."
+ },
+ {
+  "chave": "mt021",
+  "id": "N4-MT-021",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O número de um ônibus da cidade é 6 482.",
+  "enunciado": "Quanto vale o algarismo 4 nesse número?",
+  "alternativas": [
+   "4",
+   "40",
+   "400",
+   "4 000"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA02 (nível 1: precisa de apoio). O 4 está na ordem das centenas: vale 400 (C). A é o valor do algarismo sozinho. B e D põem o 4 na ordem vizinha (dezenas e milhares)."
+ },
+ {
+  "chave": "mt022",
+  "id": "N4-MT-022",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Joana juntou fichas de 3 000, de 500, de 20 e de 7, uma em cima da outra.",
+  "enunciado": "Que número ela formou?",
+  "alternativas": [
+   "3 527",
+   "35 207",
+   "3 572",
+   "30 527"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA02 (nível 1: precisa de apoio). 3 000 + 500 + 20 + 7 = 3 527 (A). B escreve os números das fichas um ao lado do outro. C troca dezenas e unidades. D confunde 3 000 com 30 000."
+ },
+ {
+  "chave": "mt023",
+  "id": "N4-MT-023",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA02",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A quantidade de garrafas recolhidas numa campanha de reciclagem foi 50 408.",
+  "enunciado": "Qual decomposição representa 50 408?",
+  "alternativas": [
+   "5 × 10 000 + 4 × 100 + 8",
+   "5 × 1 000 + 4 × 100 + 8",
+   "5 × 10 000 + 4 × 10 + 8",
+   "5 × 10 000 + 4 × 1 000 + 8"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA02 (nível 2: no caminho). 50 408 tem 5 dezenas de milhar, 4 centenas e 8 unidades (A). B lê o 5 como unidades de milhar. C lê o 4 como dezenas. D põe o 4 nos milhares, ignorando o zero dessa ordem."
+ },
+ {
+  "chave": "mt024",
+  "id": "N4-MT-024",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA02",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "O caixa da cantina anotou a venda do mês assim: 7 × 1 000 + 2 × 100 + 9.",
+  "enunciado": "Que número o caixa anotou?",
+  "alternativas": [
+   "7 290",
+   "7 209",
+   "72 009",
+   "7 029"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA02 (nível 2: no caminho). 7 milhares, 2 centenas, nenhuma dezena e 9 unidades: 7 209 (B). A põe o 9 nas dezenas. C escreve 72 mil, juntando os números das parcelas. D troca centenas e dezenas."
+ },
+ {
+  "chave": "mt025",
+  "id": "N4-MT-025",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA02",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Charada da turma: \"Tenho 4 dezenas de milhar, nenhuma unidade de milhar, 6 centenas, nenhuma dezena e 3 unidades.\"",
+  "enunciado": "Qual é o número da charada?",
+  "alternativas": [
+   "46 030",
+   "40 603",
+   "4 603",
+   "40 630"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA02 (nível 3: avançando). Ordem por ordem: 4 dezenas de milhar, 0 unidade de milhar, 6 centenas, 0 dezena, 3 unidades = 40 603 (B). A esquece o zero dos milhares. C esquece a dezena de milhar. D troca dezenas e unidades."
+ },
+ {
+  "chave": "mt031",
+  "id": "N4-MT-031",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA03",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na festa junina da escola, foram vendidas 238 espigas de milho no sábado e 145 no domingo.",
+  "enunciado": "Quantas espigas foram vendidas nos dois dias?",
+  "alternativas": [
+   "373",
+   "383",
+   "393",
+   "483"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA03 (nível 1: precisa de apoio). 238 + 145 = 383 (B). A esquece o \"vai um\" das unidades (8 + 5 = 13). C soma o \"vai um\" duas vezes. D soma 1 a mais nas centenas."
+ },
+ {
+  "chave": "mt032",
+  "id": "N4-MT-032",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA03",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Seu Zé levou 500 cocos para a feira de Maceió e vendeu 260.",
+  "enunciado": "Quantos cocos sobraram?",
+  "alternativas": [
+   "240",
+   "340",
+   "360",
+   "760"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA03 (nível 1: precisa de apoio). 500 − 260 = 240 (A). B e C são erros de troca com o zero (subtrair o menor do maior em cada coluna). D soma em vez de subtrair."
+ },
+ {
+  "chave": "mt033",
+  "id": "N4-MT-033",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA03",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma escola tem 1 487 alunos de manhã e 1 512 alunos à tarde. A diretora quer saber o total aproximado, arredondando cada número para a centena mais próxima.",
+  "enunciado": "Qual é o total aproximado?",
+  "alternativas": [
+   "2 000",
+   "2 900",
+   "3 000",
+   "4 000"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA03 (nível 2: no caminho). 1 487 fica perto de 1 500, e 1 512 também: 1 500 + 1 500 = 3 000 (C). A arredonda os dois para 1 000. B arredonda o primeiro para baixo (1 400) e o segundo para 1 500. D arredonda os dois para 2 000."
+ },
+ {
+  "chave": "mt034",
+  "id": "N4-MT-034",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA03",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Lia tinha R$ 1 250 guardados. Ela guardou mais R$ 380 e, depois, gastou R$ 400.",
+  "enunciado": "Com quanto Lia ficou?",
+  "alternativas": [
+   "R$ 1 230",
+   "R$ 1 270",
+   "R$ 2 030",
+   "R$ 470"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA03 (nível 2: no caminho). 1 250 + 380 = 1 630; 1 630 − 400 = 1 230 (A). B soma o gasto e subtrai o que ela guardou. C soma os três valores. D faz só 1 250 − 380 − 400."
+ },
+ {
+  "chave": "mt035",
+  "id": "N4-MT-035",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA03",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "O ônibus da escola rodou 1 205 km em março e 980 km em abril. Para saber quanto ele rodou a mais em março, Tânia pensou: \"De 980 até 1 000 faltam 20. De 1 000 até 1 205 faltam 205.\"",
+  "enunciado": "Seguindo o jeito de Tânia, quantos quilômetros o ônibus rodou a mais em março?",
+  "alternativas": [
+   "225",
+   "205",
+   "220",
+   "2 185"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA03 (nível 3: avançando). Tânia completa: 20 + 205 = 225 (A). B esquece os 20 do primeiro passo. C esquece as 5 unidades. D soma os dois meses em vez de comparar."
+ },
+ {
+  "chave": "mt041",
+  "id": "N4-MT-041",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA04",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na tabuada da sala está escrito: 7 × 8 = 56.",
+  "enunciado": "Usando essa informação, quanto é 56 ÷ 8?",
+  "alternativas": [
+   "7",
+   "8",
+   "48",
+   "64"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA04 (nível 1: precisa de apoio). A divisão desfaz a multiplicação: se 7 × 8 = 56, então 56 ÷ 8 = 7 (A). B repete o divisor. C e D subtraem e somam 8 em vez de dividir."
+ },
+ {
+  "chave": "mt042",
+  "id": "N4-MT-042",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA04",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Pedro resolveu a conta 345 − 128 e achou 217.",
+  "enunciado": "Qual conta Pedro pode fazer para conferir se acertou?",
+  "alternativas": [
+   "217 + 128",
+   "345 + 128",
+   "217 − 128",
+   "345 + 217"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA04 (nível 1: precisa de apoio). A adição desfaz a subtração: se 217 + 128 der 345, a conta está certa (A). B, C e D misturam os números de um jeito que não volta ao 345."
+ },
+ {
+  "chave": "mt043",
+  "id": "N4-MT-043",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA04",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Num jogo de adivinhação, Rafa disse: \"Pensei em um número, somei 135 e deu 400.\"",
+  "enunciado": "Em que número Rafa pensou?",
+  "alternativas": [
+   "265",
+   "535",
+   "275",
+   "365"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA04 (nível 2: no caminho). Desfazendo a adição: 400 − 135 = 265 (A). B soma em vez de desfazer. C e D são erros de troca na subtração."
+ },
+ {
+  "chave": "mt044",
+  "id": "N4-MT-044",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA04",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um número multiplicado por 6 dá 84.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "12",
+   "14",
+   "78",
+   "90"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA04 (nível 2: no caminho). Desfazendo a multiplicação: 84 ÷ 6 = 14 (B). A erra a divisão. C subtrai 6 e D soma 6, em vez de dividir."
+ },
+ {
+  "chave": "mt045",
+  "id": "N4-MT-045",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA04",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Rafa fez outra adivinhação: \"Pensei em um número, multipliquei por 4 e depois somei 10. Deu 50.\"",
+  "enunciado": "Em que número Rafa pensou?",
+  "alternativas": [
+   "10",
+   "15",
+   "60",
+   "210"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA04 (nível 3: avançando). Desfazendo de trás para a frente: 50 − 10 = 40; 40 ÷ 4 = 10 (A). Conferindo: 10 × 4 + 10 = 50. B soma 10 antes de dividir. C só desfaz errado a soma (50 + 10). D faz as operações de ida (50 × 4 + 10)."
+ },
+ {
+  "chave": "mt051",
+  "id": "N4-MT-051",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A figura mostra as carteiras da sala do 4º ano, organizadas em fileiras.",
+  "enunciado": "Quantas carteiras há na sala?",
+  "alternativas": [
+   "10",
+   "20",
+   "24",
+   "28"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 1: precisa de apoio). São 4 fileiras com 6 carteiras: 4 × 6 = 24 (C). A soma 4 + 6. B e D contam uma fileira a menos ou a mais.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"220\" fill=\"#fff\"/><rect x=\"198\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"198\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"198\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"198\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150\" y=\"210\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Frente da sala</text></svg>",
+  "figura_descricao": "Desenho de carteiras arrumadas em 4 fileiras, com 6 carteiras em cada fileira. Embaixo está escrito: Frente da sala."
+ },
+ {
+  "chave": "mt052",
+  "id": "N4-MT-052",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Cada pacote de figurinhas tem 5 figurinhas. Ana comprou 7 pacotes.",
+  "enunciado": "Quantas figurinhas Ana comprou?",
+  "alternativas": [
+   "12",
+   "30",
+   "35",
+   "57"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 1: precisa de apoio). 7 pacotes de 5: 7 × 5 = 35 (C). A soma 7 + 5. B conta um pacote a menos. D escreve 5 e 7 um ao lado do outro."
+ },
+ {
+  "chave": "mt053",
+  "id": "N4-MT-053",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma caixa tem 12 ovos. O mercadinho recebeu 8 caixas cheias.",
+  "enunciado": "Quantos ovos o mercadinho recebeu?",
+  "alternativas": [
+   "20",
+   "86",
+   "96",
+   "812"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 2: no caminho). 8 × 12 = 96 (C). A soma. B esquece o \"vai um\" de 8 × 2 = 16. D escreve os resultados parciais lado a lado (8 e 16 viram 812)."
+ },
+ {
+  "chave": "mt054",
+  "id": "N4-MT-054",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um pacote de biscoito custa R$ 3. A escola comprou 15 pacotes para o lanche.",
+  "enunciado": "Quanto a escola gastou?",
+  "alternativas": [
+   "R$ 18",
+   "R$ 35",
+   "R$ 45",
+   "R$ 54"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 2: no caminho). 15 × 3 = 45 (C). A soma 15 + 3. B junta 3 e 5. D multiplica por 18, errando a contagem."
+ },
+ {
+  "chave": "mt055",
+  "id": "N4-MT-055",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma receita de bolo serve 4 pessoas e leva 3 ovos. Dona Rita vai fazer bolo para 12 pessoas, mantendo a mesma receita.",
+  "enunciado": "Quantos ovos ela vai usar?",
+  "alternativas": [
+   "6",
+   "9",
+   "11",
+   "36"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 3: avançando). 12 pessoas é 3 vezes 4 pessoas, então são 3 vezes 3 ovos: 9 (B). A dobra a receita. C soma a diferença (12 − 4 = 8, e 3 + 8 = 11). D multiplica 3 ovos por 12 pessoas, como se cada pessoa precisasse de 3 ovos."
+ },
+ {
+  "chave": "mt061",
+  "id": "N4-MT-061",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA05",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora escreveu no quadro a conta 8 × 5.",
+  "enunciado": "Qual conta tem o mesmo resultado?",
+  "alternativas": [
+   "5 × 8",
+   "8 + 5",
+   "5 + 5 + 5",
+   "8 − 5"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA05 (nível 1: precisa de apoio). Trocar a ordem dos fatores não muda o produto: 5 × 8 = 40 (A). B dá 13, C dá 15 e D dá 3."
+ },
+ {
+  "chave": "mt062",
+  "id": "N4-MT-062",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA05",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Para calcular 6 × 15 de cabeça, Caio pensou: \"6 × 10 mais 6 × 5\".",
+  "enunciado": "Qual é o resultado de 6 × 15?",
+  "alternativas": [
+   "65",
+   "80",
+   "90",
+   "630"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA05 (nível 1: precisa de apoio). 6 × 10 = 60 e 6 × 5 = 30; 60 + 30 = 90 (C). A soma 60 + 5. B faz 60 + 20. D escreve 6 e 30 lado a lado."
+ },
+ {
+  "chave": "mt063",
+  "id": "N4-MT-063",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA05",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Lara quer calcular 7 × 21 de cabeça, separando o 21 em partes.",
+  "enunciado": "Qual destes jeitos dá o resultado certo?",
+  "alternativas": [
+   "7 × 20 + 7 × 1",
+   "7 × 20 + 1",
+   "7 × 2 + 7 × 1",
+   "7 + 20 + 1"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA05 (nível 2: no caminho). Separar 21 em 20 + 1 e multiplicar as duas partes por 7: 140 + 7 = 147 (A). B esquece de multiplicar o 1. C separa o 21 em 2 e 1, ignorando que o 2 vale 20. D soma tudo."
+ },
+ {
+  "chave": "mt064",
+  "id": "N4-MT-064",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA05",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Numa feira de ciências, a turma arrumou 25 cadeiras em cada fileira, 4 fileiras em cada sala, em 3 salas.",
+  "enunciado": "Quantas cadeiras a turma arrumou?",
+  "alternativas": [
+   "32",
+   "100",
+   "300",
+   "375"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA05 (nível 2: no caminho). 25 × 4 = 100 e 100 × 3 = 300 (C). Começar por 25 × 4 deixa a conta fácil. A soma os números. B esquece as 3 salas. D faz 25 × 3 × 5."
+ },
+ {
+  "chave": "mt065",
+  "id": "N4-MT-065",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA05",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Lucas precisava calcular 18 × 25. Ele escreveu: \"18 × 25 é o mesmo que 9 × 50\", e achou 450.",
+  "enunciado": "Por que o jeito de Lucas funciona?",
+  "alternativas": [
+   "Porque ele dividiu o 18 por 2 e multiplicou o 25 por 2, e assim o resultado não muda.",
+   "Porque ele trocou a ordem dos números da multiplicação.",
+   "Porque ele somou 25 + 25 e tirou 9 do 18.",
+   "Porque 9 + 50 é igual a 18 + 25."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA05 (nível 3: avançando). Metade de 18 é 9 e o dobro de 25 é 50: o que um perde o outro ganha, e o produto continua o mesmo (A). B não troca a ordem, troca os números. C descreve contas que não aparecem. D é falso (59 e 43)."
+ },
+ {
+  "chave": "mt071",
+  "id": "N4-MT-071",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA07",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A professora repartiu 32 lápis igualmente entre 4 grupos da sala.",
+  "enunciado": "Quantos lápis cada grupo recebeu?",
+  "alternativas": [
+   "6",
+   "8",
+   "28",
+   "36"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA07 (nível 1: precisa de apoio). 32 ÷ 4 = 8 (B). A erra a tabuada. C subtrai 4 e D soma 4."
+ },
+ {
+  "chave": "mt072",
+  "id": "N4-MT-072",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA07",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "O professor de Educação Física vai formar times de 6 alunos com os 30 alunos da turma.",
+  "enunciado": "Quantos times ele consegue formar?",
+  "alternativas": [
+   "5",
+   "6",
+   "24",
+   "36"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA07 (nível 1: precisa de apoio). Quantos grupos de 6 cabem em 30: 30 ÷ 6 = 5 (A). B confunde com o tamanho do time. C subtrai e D soma."
+ },
+ {
+  "chave": "mt073",
+  "id": "N4-MT-073",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA07",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "45 alunos vão a um passeio. Cada van leva 10 alunos.",
+  "enunciado": "Quantas vans são necessárias para levar todos os alunos?",
+  "alternativas": [
+   "4",
+   "5",
+   "10",
+   "35"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA07 (nível 2: no caminho). 45 ÷ 10 dá 4 vans cheias e sobram 5 alunos, que precisam de mais uma van: 5 vans (B). A ignora o resto. C confunde com o número de lugares. D subtrai."
+ },
+ {
+  "chave": "mt074",
+  "id": "N4-MT-074",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA07",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma granja de Arapiraca embalou 96 ovos em caixas de 12 ovos.",
+  "enunciado": "Quantas caixas ficaram cheias?",
+  "alternativas": [
+   "7",
+   "8",
+   "84",
+   "108"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA07 (nível 2: no caminho). 96 ÷ 12 = 8, porque 8 × 12 = 96 (B). A erra a estimativa. C subtrai 12 e D soma 12."
+ },
+ {
+  "chave": "mt075",
+  "id": "N4-MT-075",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA07",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Mário tem 75 figurinhas e vai guardá-las em envelopes com 15 figurinhas cada. Rita tem 60 figurinhas e vai guardá-las em envelopes com 12 figurinhas cada.",
+  "enunciado": "O que é verdade sobre o número de envelopes?",
+  "alternativas": [
+   "Mário usa mais envelopes.",
+   "Rita usa mais envelopes.",
+   "Os dois usam o mesmo número de envelopes.",
+   "Não dá para saber sem contar as figurinhas."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA07 (nível 3: avançando). 75 ÷ 15 = 5 e 60 ÷ 12 = 5: o mesmo número (C). A atrai quem acha que mais figurinhas dá mais envelopes. B atrai quem acha que envelope menor dá mais envelopes. D ignora que a conta resolve."
+ },
+ {
+  "chave": "mt081",
+  "id": "N4-MT-081",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA08",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na lanchonete da escola há 3 tipos de pão e 2 tipos de recheio. Cada sanduíche leva um pão e um recheio.",
+  "enunciado": "Quantos sanduíches diferentes podem ser montados?",
+  "alternativas": [
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA08 (nível 1: precisa de apoio). Cada pão combina com os 2 recheios: 3 × 2 = 6 (B). A soma as opções. C e D são contagens sem método."
+ },
+ {
+  "chave": "mt082",
+  "id": "N4-MT-082",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA08",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Lia tem 2 saias e 4 blusas. Ela vai sair com uma saia e uma blusa.",
+  "enunciado": "De quantas maneiras diferentes Lia pode se vestir?",
+  "alternativas": [
+   "6",
+   "8",
+   "10",
+   "16"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA08 (nível 1: precisa de apoio). Cada saia combina com as 4 blusas: 2 × 4 = 8 (B). A soma. C e D não seguem a combinação."
+ },
+ {
+  "chave": "mt083",
+  "id": "N4-MT-083",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA08",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A sorveteria oferece 3 sabores (morango, uva e coco) e 4 coberturas (chocolate, caramelo, leite condensado e granulado). Cada sorvete leva um sabor e uma cobertura.",
+  "enunciado": "Quantos sorvetes diferentes podem ser montados?",
+  "alternativas": [
+   "7",
+   "9",
+   "12",
+   "16"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA08 (nível 2: no caminho). Numa tabela com 3 linhas (sabores) e 4 colunas (coberturas), há 3 × 4 = 12 casas (C). A soma. B e D multiplicam números errados (3 × 3 e 4 × 4)."
+ },
+ {
+  "chave": "mt084",
+  "id": "N4-MT-084",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA08",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Para ir de casa até a praça, João pode usar 4 ruas diferentes. Da praça até a escola, ele pode usar 3 ruas diferentes.",
+  "enunciado": "Quantos caminhos diferentes João tem para ir de casa até a escola passando pela praça?",
+  "alternativas": [
+   "7",
+   "9",
+   "12",
+   "16"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA08 (nível 2: no caminho). Cada rua até a praça combina com as 3 ruas até a escola: 4 × 3 = 12 (C). A soma as ruas. B e D multiplicam números errados."
+ },
+ {
+  "chave": "mt085",
+  "id": "N4-MT-085",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA08",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A cantina monta kits com 1 suco, 1 sanduíche e 1 fruta. Há 2 sucos, 3 sanduíches e 2 frutas.",
+  "enunciado": "Quantos kits diferentes a cantina pode montar?",
+  "alternativas": [
+   "7",
+   "8",
+   "12",
+   "18"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA08 (nível 3: avançando). 2 sucos × 3 sanduíches = 6 combinações; cada uma combina com 2 frutas: 6 × 2 = 12 (C). A soma tudo. B esquece um dos grupos e soma. D multiplica 2 × 3 × 3."
+ },
+ {
+  "chave": "mt091",
+  "id": "N4-MT-091",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA11",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A turma contou de 5 em 5: 5, 10, 15, 20, ...",
+  "enunciado": "Qual é o próximo número da sequência?",
+  "alternativas": [
+   "21",
+   "22",
+   "25",
+   "30"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA11 (nível 1: precisa de apoio). De 5 em 5, depois do 20 vem 25 (C). A soma 1. B soma 2. D pula um número da sequência."
+ },
+ {
+  "chave": "mt092",
+  "id": "N4-MT-092",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA11",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Veja a sequência: 3, 6, 9, 12, 15.",
+  "enunciado": "De quanto em quanto os números aumentam?",
+  "alternativas": [
+   "De 1 em 1",
+   "De 2 em 2",
+   "De 3 em 3",
+   "De 6 em 6"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA11 (nível 1: precisa de apoio). Cada número é 3 a mais que o anterior (C). A, B e D não conferem com a diferença entre os números."
+ },
+ {
+  "chave": "mt093",
+  "id": "N4-MT-093",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA11",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Veja a sequência: 4, 8, 12, ___, 20, 24.",
+  "enunciado": "Qual número falta?",
+  "alternativas": [
+   "14",
+   "15",
+   "16",
+   "18"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA11 (nível 2: no caminho). De 4 em 4: depois do 12 vem 16 (C). A soma 2. B soma 3. D soma 6."
+ },
+ {
+  "chave": "mt094",
+  "id": "N4-MT-094",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA11",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um ônibus sai do terminal às 7h00 e, depois, sai outro a cada 6 minutos: 7h06, 7h12, 7h18, e assim por diante.",
+  "enunciado": "Em qual destes horários sai um ônibus?",
+  "alternativas": [
+   "7h20",
+   "7h24",
+   "7h28",
+   "7h34"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA11 (nível 2: no caminho). Os minutos são múltiplos de 6: 6, 12, 18, 24, 30... Só 24 está na sequência (B). A, C e D não são múltiplos de 6 (A e C atraem quem conta de 4 em 4 ou de 2 em 2)."
+ },
+ {
+  "chave": "mt095",
+  "id": "N4-MT-095",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA11",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A sequência do 4 é 4, 8, 12, 16, ... e a sequência do 6 é 6, 12, 18, 24, ...",
+  "enunciado": "Qual número entre 20 e 30 aparece nas duas sequências?",
+  "alternativas": [
+   "22",
+   "24",
+   "26",
+   "28"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA11 (nível 3: avançando). 24 = 6 × 4 = 4 × 6: está nas duas (B). D está só na do 4. A e C não estão em nenhuma."
+ },
+ {
+  "chave": "mt101",
+  "id": "N4-MT-101",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na balança da sala, de um lado há 12 tampinhas e um saquinho fechado; do outro lado, 20 tampinhas. A balança está equilibrada: 12 + ___ = 20.",
+  "enunciado": "Quantas tampinhas há no saquinho?",
+  "alternativas": [
+   "8",
+   "12",
+   "22",
+   "32"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 1: precisa de apoio). O que falta para 12 chegar a 20: 8 (A). B repete o número que aparece. C e D somam em vez de completar."
+ },
+ {
+  "chave": "mt102",
+  "id": "N4-MT-102",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na igualdade ___ × 6 = 42, um número está escondido.",
+  "enunciado": "Qual é o número escondido?",
+  "alternativas": [
+   "6",
+   "7",
+   "36",
+   "48"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 1: precisa de apoio). 7 × 6 = 42 (B). A repete o 6. C subtrai e D soma 6."
+ },
+ {
+  "chave": "mt103",
+  "id": "N4-MT-103",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na igualdade 50 − ___ = 18, um número está escondido.",
+  "enunciado": "Qual é o número escondido?",
+  "alternativas": [
+   "32",
+   "38",
+   "42",
+   "68"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 2: no caminho). 50 − 32 = 18 (A). B e C são erros de troca. D soma 50 + 18."
+ },
+ {
+  "chave": "mt104",
+  "id": "N4-MT-104",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na igualdade 36 ÷ ___ = 4, um número está escondido.",
+  "enunciado": "Qual é o número escondido?",
+  "alternativas": [
+   "6",
+   "8",
+   "9",
+   "32"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 2: no caminho). 36 ÷ 9 = 4, porque 9 × 4 = 36 (C). A e B erram a tabuada. D subtrai 36 − 4."
+ },
+ {
+  "chave": "mt105",
+  "id": "N4-MT-105",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A professora escreveu uma igualdade em que os dois lados precisam dar o mesmo resultado: 25 + 15 = 30 + ___.",
+  "enunciado": "Qual número completa a igualdade?",
+  "alternativas": [
+   "10",
+   "15",
+   "40",
+   "70"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 3: avançando). O lado esquerdo vale 40; para o direito valer 40, falta 10 (A). B copia o 15. C põe o resultado do lado esquerdo. D soma todos os números."
+ }
+]

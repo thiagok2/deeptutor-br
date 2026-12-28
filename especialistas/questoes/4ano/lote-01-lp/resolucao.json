@@ -1,0 +1,302 @@
+{
+ "lp011": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Ela vem almoçar com a gente no domingo.'"
+ },
+ "lp012": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Quando sente perigo, esconde a cabeça e as patas dentro do casco.'"
+ },
+ "lp013": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'A turma do 4º ano convida você para a Feira de Ciências!'"
+ },
+ "lp014": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Os pescadores tiram o sururu da lama' da lagoa Mundaú."
+ },
+ "lp015": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Regra 4: 'Se o livro rasgar, avise a bibliotecária.'"
+ },
+ "lp021": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Todo o texto descreve o que Bolinha faz: corre, pula, late."
+ },
+ "lp022": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Texto trata da horta feita pela escola."
+ },
+ "lp023": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Nosso corpo precisa de água para funcionar... é bom beber água várias vezes ao dia.'"
+ },
+ "lp024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'o bairro inteiro se juntou para limpar a praça.'"
+ },
+ "lp025": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'são muito úteis... Sem os morcegos, a natureza ficaria desequilibrada.'"
+ },
+ "lp031": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'guarda-chuva pingando e os sapatos molhados.'"
+ },
+ "lp032": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'deu um pulo... não parava de sorrir.'"
+ },
+ "lp033": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Farinha, ovos quebrados, forno quente: preparava um bolo (surpresa no lanche)."
+ },
+ "lp034": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Volto às 18h. Não abra a porta para ninguém.' — a filha fica sozinha até a mãe voltar."
+ },
+ "lp035": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'olhou o céu' e amarrou tudo bem forte: tempo ruim chegando."
+ },
+ "lp041": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Depois da corrida, sentou e respirou fundo: muito cansada."
+ },
+ "lp042": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Quando alguém tenta pegar no colo, ele foge.'"
+ },
+ "lp043": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'que você não pôde vir à festa' — lamento pela ausência."
+ },
+ "lp044": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Questões eram justamente do livro lido: surpresa."
+ },
+ "lp045": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Cedo 'manso, sem ondas'; à tarde 'ficou bravo e as ondas batiam forte'."
+ },
+ "lp051": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Maria ganhou uma boneca. Ela deu o nome...' — Ela = Maria."
+ },
+ "lp052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Pedro tem um papagaio. O bichinho fala...'"
+ },
+ "lp053": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'foram à praia com o avô. Ele levou um guarda-sol.'"
+ },
+ "lp054": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'correm para o mar. Lá, eles crescem.'"
+ },
+ "lp055": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'o achado' = a carteira encontrada; 'a menina' = Joana."
+ },
+ "lp061": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Escola Municipal Santa Luzia, em Arapiraca.'"
+ },
+ "lp062": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Na manhã de ontem, os bombeiros... resgataram um gatinho.'"
+ },
+ "lp063": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Título e 1ª frase: a feira recebeu cerca de 300 visitantes."
+ },
+ "lp064": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'O gol da vitória foi da aluna Bia.'"
+ },
+ "lp065": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'A chuva... alagou várias ruas do Centro de Maceió.'"
+ },
+ "lp071": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'É o parque mais bonito do mundo!' é avaliação pessoal."
+ },
+ "lp072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Preço R$ 4 pode ser conferido; 'mais gostosa' é opinião."
+ },
+ "lp073": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'vão ficar muito mais legais' é juízo de quem escreve."
+ },
+ "lp074": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Garrafa de 1 litro' é verificável; demais são avaliações."
+ },
+ "lp075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Acho que a prefeitura deveria resolver isso logo' — opinião marcada por 'Acho'."
+ },
+ "lp081": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'No recreio... caiu no telhado da escola.'"
+ },
+ "lp082": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'ela ficou presa num galho alto do cajueiro.'"
+ },
+ "lp083": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Clara e a mãe ligaram para o número... um menino chegou... era o Thor.'"
+ },
+ "lp084": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Mas como esconder tudo dela?'"
+ },
+ "lp085": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Ficou rouco → ninguém acordou/leite atrasou → despertador de lata."
+ },
+ "lp091": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'— Mãe, posso ir brincar na casa da Ana? — perguntou Júlia.'"
+ },
+ "lp092": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Travessão introduz a fala do professor ('e disse:')."
+ },
+ "lp093": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Discurso indireto: 'Pedro disse que tinha perdido o caderno'."
+ },
+ "lp094": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Cuidado com o degrau!' — alerta em voz alta, preocupação."
+ },
+ "lp095": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única com travessão e fala da professora com os dois recados."
+ },
+ "lp101": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Você viu o meu estojo?' é pergunta."
+ },
+ "lp102": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Que susto!' quando o balão estourou: emoção."
+ },
+ "lp103": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Vírgulas separam balões, copos, pratos, guardanapos."
+ },
+ "lp104": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Vocativo: Lucas é chamado."
+ },
+ "lp105": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Com vírgula, 'crianças' é vocativo; sem, vira objeto de 'comer'."
+ }
+}

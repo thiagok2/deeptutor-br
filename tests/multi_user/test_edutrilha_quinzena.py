@@ -156,10 +156,9 @@ def test_ano_leve_recebe_a_quinzena_com_as_questoes_do_banco(turmas, monkeypatch
     assert [a["nivel"] for a in r["atividades"]] == ["apoio", "caminho", "avancando"]
     assert r["questoes"] == ["T-4-MT-1", "T-4-MT-2"]  # T-4-MT-3 não está no banco
     assert r["descritores"] == ["EF04MA01", "EF04MA02"]
-    assert r["tem_pratica"] is False  # o 4º ainda não foi aberto na Prática
-    monkeypatch.setattr(anos, "ANOS_COM_PRATICA", ("4", "5", "9"))
-    monkeypatch.setattr("deeptutor.edutrilha.quinzena.api.ano_tem_pratica", lambda a: anos.numero_do_ano(a) == "4")
-    assert _get("t4")["tem_pratica"] is True
+    assert r["tem_pratica"] is True  # o 4º já está aberto na Prática
+    monkeypatch.setattr("deeptutor.edutrilha.quinzena.api.ano_tem_pratica", lambda a: False)
+    assert _get("t4")["tem_pratica"] is False  # ano fechado na Prática: sem o botão
 
 
 def test_sem_quinzena_escrita_usa_a_ultima(turmas):

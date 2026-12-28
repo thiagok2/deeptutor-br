@@ -5,9 +5,10 @@ from __future__ import annotations
 from deeptutor.edutrilha.pratica import anos, repositorio
 
 
-def test_anos_com_pratica_hoje_quinto_e_nono():
+def test_anos_com_pratica_hoje_quarto_quinto_e_nono():
     assert anos.ano_tem_pratica("9º ano") and anos.ano_tem_pratica("9º Ano A") and anos.ano_tem_pratica("9")
     assert anos.ano_tem_pratica("5º ano") and anos.ano_tem_pratica("5º Ano B")  # spec 20261227-1700, tarefa 19
+    assert anos.ano_tem_pratica("4º ano")  # spec 20261227-1700, tarefa 26
     assert not anos.ano_tem_pratica("7º ano") and not anos.ano_tem_pratica("") and not anos.ano_tem_pratica(None)
     assert not anos.ano_tem_pratica("19º")  # número inteiro, não prefixo
     assert repositorio.tem_pratica({"ano_escolar": "9º ano"}) and not repositorio.tem_pratica(None)

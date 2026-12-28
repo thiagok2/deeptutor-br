@@ -1,0 +1,79 @@
+[
+ {
+  "chave": "mt103",
+  "texto_base": "Rita tinha 50 figurinhas. Deu algumas para o irmão e ficou com 18. A professora escreveu a conta 50 − ___ = 18 para descobrir quantas ela deu.",
+  "enunciado": "Quantas figurinhas Rita deu para o irmão?",
+  "alternativas": [
+   "32",
+   "48",
+   "42",
+   "68"
+  ]
+ },
+ {
+  "chave": "mt115",
+  "texto_base": "Três amigos comeram partes de bolos iguais: Ana comeu 1/2 de um bolo, Beto comeu 1/10 de outro e Caio comeu 1/4 de outro.",
+  "enunciado": "Qual é a ordem do pedaço maior para o menor?",
+  "alternativas": [
+   "Ana, Caio, Beto",
+   "Beto, Caio, Ana",
+   "Caio, Ana, Beto",
+   "Ana, Beto, Caio"
+  ]
+ },
+ {
+  "chave": "mt125",
+  "texto_base": "Joana tem R$ 0,30 em moedas de 10 centavos. Rui tem os mesmos R$ 0,30, mas só em moedas de 1 centavo.",
+  "enunciado": "Quantas moedas Rui tem a mais que Joana?",
+  "alternativas": [
+   "27",
+   "3",
+   "30",
+   "33"
+  ]
+ },
+ {
+  "chave": "mt132",
+  "texto_base": "Na padaria, Marta comprou um suco de R$ 4 e um pão de queijo de R$ 6. Ela pagou com uma nota de R$ 50.",
+  "enunciado": "Quanto Marta recebeu de troco?",
+  "alternativas": [
+   "R$ 10",
+   "R$ 40",
+   "R$ 44",
+   "R$ 60"
+  ]
+ },
+ {
+  "chave": "mt133",
+  "texto_base": "Ana comprou um lápis de R$ 2,50 e uma borracha de R$ 1,75. Ela pagou com R$ 5,00.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "R$ 0,75",
+   "R$ 1,25",
+   "R$ 4,25",
+   "R$ 1,75"
+  ]
+ },
+ {
+  "chave": "mt155",
+  "texto_base": "A festa da turma começa às 14h30 e terá, uma depois da outra: teatro (40 minutos), lanche (25 minutos) e brincadeiras (35 minutos).",
+  "enunciado": "A que horas a festa vai terminar?",
+  "alternativas": [
+   "16h10",
+   "15h40",
+   "15h30",
+   "15h10"
+  ]
+ },
+ {
+  "chave": "mt162",
+  "texto_base": "A professora falou sobre a área de uma figura desenhada na malha quadriculada.",
+  "enunciado": "O que é a área dessa figura?",
+  "alternativas": [
+   "A quantidade de quadradinhos que cobrem a figura",
+   "A medida da volta da figura",
+   "A quantidade de lados da figura",
+   "A quantidade de cantos da figura"
+  ]
+ }
+]

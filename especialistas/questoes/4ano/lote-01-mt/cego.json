@@ -1,0 +1,553 @@
+[
+ {
+  "chave": "mt011",
+  "texto_base": "O estádio da cidade tem lugar para 19 105 torcedores.",
+  "enunciado": "Como se lê o número 19 105?",
+  "alternativas": [
+   "dezenove mil cento e cinco",
+   "dezenove mil e quinze",
+   "cento e noventa e um mil e cinco",
+   "dezenove mil cento e cinquenta"
+  ]
+ },
+ {
+  "chave": "mt012",
+  "texto_base": "Na lousa, a professora escreveu por extenso: trinta e quatro mil e sessenta.",
+  "enunciado": "Como esse número é escrito com algarismos?",
+  "alternativas": [
+   "34 600",
+   "34 060",
+   "3 460",
+   "340 060"
+  ]
+ },
+ {
+  "chave": "mt013",
+  "texto_base": "Uma loja de carros usados anunciou quatro preços: R$ 38 900, R$ 41 200, R$ 38 090 e R$ 40 990.",
+  "enunciado": "Qual é o carro mais barato?",
+  "alternativas": [
+   "O de R$ 38 900",
+   "O de R$ 41 200",
+   "O de R$ 38 090",
+   "O de R$ 40 990"
+  ]
+ },
+ {
+  "chave": "mt014",
+  "texto_base": "Na reta numérica da sala, a professora marcou os números 45 000 e 46 000.",
+  "enunciado": "Qual destes números fica entre 45 000 e 46 000?",
+  "alternativas": [
+   "44 999",
+   "45 870",
+   "46 010",
+   "54 500"
+  ]
+ },
+ {
+  "chave": "mt015",
+  "texto_base": "Bia tem cinco cartões com os algarismos 7, 0, 3, 9 e 1. Ela quer formar o maior número possível usando os cinco cartões, uma vez cada.",
+  "enunciado": "Qual número Bia deve formar?",
+  "alternativas": [
+   "97 310",
+   "10 379",
+   "97 301",
+   "90 731"
+  ]
+ },
+ {
+  "chave": "mt021",
+  "texto_base": "O número de um ônibus da cidade é 6 482.",
+  "enunciado": "Quanto vale o algarismo 4 nesse número?",
+  "alternativas": [
+   "4",
+   "40",
+   "400",
+   "4 000"
+  ]
+ },
+ {
+  "chave": "mt022",
+  "texto_base": "Joana juntou fichas de 3 000, de 500, de 20 e de 7, uma em cima da outra.",
+  "enunciado": "Que número ela formou?",
+  "alternativas": [
+   "3 527",
+   "35 207",
+   "3 572",
+   "30 527"
+  ]
+ },
+ {
+  "chave": "mt023",
+  "texto_base": "A quantidade de garrafas recolhidas numa campanha de reciclagem foi 50 408.",
+  "enunciado": "Qual decomposição representa 50 408?",
+  "alternativas": [
+   "5 × 10 000 + 4 × 100 + 8",
+   "5 × 1 000 + 4 × 100 + 8",
+   "5 × 10 000 + 4 × 10 + 8",
+   "5 × 10 000 + 4 × 1 000 + 8"
+  ]
+ },
+ {
+  "chave": "mt024",
+  "texto_base": "O caixa da cantina anotou a venda do mês assim: 7 × 1 000 + 2 × 100 + 9.",
+  "enunciado": "Que número o caixa anotou?",
+  "alternativas": [
+   "7 290",
+   "7 209",
+   "72 009",
+   "7 029"
+  ]
+ },
+ {
+  "chave": "mt025",
+  "texto_base": "Charada da turma: \"Tenho 4 dezenas de milhar, nenhuma unidade de milhar, 6 centenas, nenhuma dezena e 3 unidades.\"",
+  "enunciado": "Qual é o número da charada?",
+  "alternativas": [
+   "46 030",
+   "40 603",
+   "4 603",
+   "40 630"
+  ]
+ },
+ {
+  "chave": "mt031",
+  "texto_base": "Na festa junina da escola, foram vendidas 238 espigas de milho no sábado e 145 no domingo.",
+  "enunciado": "Quantas espigas foram vendidas nos dois dias?",
+  "alternativas": [
+   "373",
+   "383",
+   "393",
+   "483"
+  ]
+ },
+ {
+  "chave": "mt032",
+  "texto_base": "Seu Zé levou 500 cocos para a feira de Maceió e vendeu 260.",
+  "enunciado": "Quantos cocos sobraram?",
+  "alternativas": [
+   "240",
+   "340",
+   "360",
+   "760"
+  ]
+ },
+ {
+  "chave": "mt033",
+  "texto_base": "Uma escola tem 1 487 alunos de manhã e 1 512 alunos à tarde. A diretora quer saber o total aproximado, arredondando cada número para a centena mais próxima.",
+  "enunciado": "Qual é o total aproximado?",
+  "alternativas": [
+   "2 000",
+   "2 900",
+   "3 000",
+   "4 000"
+  ]
+ },
+ {
+  "chave": "mt034",
+  "texto_base": "Lia tinha R$ 1 250 guardados. Ela guardou mais R$ 380 e, depois, gastou R$ 400.",
+  "enunciado": "Com quanto Lia ficou?",
+  "alternativas": [
+   "R$ 1 230",
+   "R$ 1 270",
+   "R$ 2 030",
+   "R$ 470"
+  ]
+ },
+ {
+  "chave": "mt035",
+  "texto_base": "O ônibus da escola rodou 1 205 km em março e 980 km em abril. Para saber quanto ele rodou a mais em março, Tânia pensou: \"De 980 até 1 000 faltam 20. De 1 000 até 1 205 faltam 205.\"",
+  "enunciado": "Seguindo o jeito de Tânia, quantos quilômetros o ônibus rodou a mais em março?",
+  "alternativas": [
+   "225",
+   "205",
+   "220",
+   "2 185"
+  ]
+ },
+ {
+  "chave": "mt041",
+  "texto_base": "Na tabuada da sala está escrito: 7 × 8 = 56.",
+  "enunciado": "Usando essa informação, quanto é 56 ÷ 8?",
+  "alternativas": [
+   "7",
+   "8",
+   "48",
+   "64"
+  ]
+ },
+ {
+  "chave": "mt042",
+  "texto_base": "Pedro resolveu a conta 345 − 128 e achou 217.",
+  "enunciado": "Qual conta Pedro pode fazer para conferir se acertou?",
+  "alternativas": [
+   "217 + 128",
+   "345 + 128",
+   "217 − 128",
+   "345 + 217"
+  ]
+ },
+ {
+  "chave": "mt043",
+  "texto_base": "Num jogo de adivinhação, Rafa disse: \"Pensei em um número, somei 135 e deu 400.\"",
+  "enunciado": "Em que número Rafa pensou?",
+  "alternativas": [
+   "265",
+   "535",
+   "275",
+   "365"
+  ]
+ },
+ {
+  "chave": "mt044",
+  "texto_base": "Um número multiplicado por 6 dá 84.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "12",
+   "14",
+   "78",
+   "90"
+  ]
+ },
+ {
+  "chave": "mt045",
+  "texto_base": "Rafa fez outra adivinhação: \"Pensei em um número, multipliquei por 4 e depois somei 10. Deu 50.\"",
+  "enunciado": "Em que número Rafa pensou?",
+  "alternativas": [
+   "10",
+   "15",
+   "60",
+   "210"
+  ]
+ },
+ {
+  "chave": "mt051",
+  "texto_base": "A figura mostra as carteiras da sala do 4º ano, organizadas em fileiras.",
+  "enunciado": "Quantas carteiras há na sala?",
+  "alternativas": [
+   "10",
+   "20",
+   "24",
+   "28"
+  ],
+  "figura": "figura-mt051.png"
+ },
+ {
+  "chave": "mt052",
+  "texto_base": "Cada pacote de figurinhas tem 5 figurinhas. Ana comprou 7 pacotes.",
+  "enunciado": "Quantas figurinhas Ana comprou?",
+  "alternativas": [
+   "12",
+   "30",
+   "35",
+   "57"
+  ]
+ },
+ {
+  "chave": "mt053",
+  "texto_base": "Uma caixa tem 12 ovos. O mercadinho recebeu 8 caixas cheias.",
+  "enunciado": "Quantos ovos o mercadinho recebeu?",
+  "alternativas": [
+   "20",
+   "86",
+   "96",
+   "812"
+  ]
+ },
+ {
+  "chave": "mt054",
+  "texto_base": "Um pacote de biscoito custa R$ 3. A escola comprou 15 pacotes para o lanche.",
+  "enunciado": "Quanto a escola gastou?",
+  "alternativas": [
+   "R$ 18",
+   "R$ 35",
+   "R$ 45",
+   "R$ 54"
+  ]
+ },
+ {
+  "chave": "mt055",
+  "texto_base": "Uma receita de bolo serve 4 pessoas e leva 3 ovos. Dona Rita vai fazer bolo para 12 pessoas, mantendo a mesma receita.",
+  "enunciado": "Quantos ovos ela vai usar?",
+  "alternativas": [
+   "6",
+   "9",
+   "11",
+   "36"
+  ]
+ },
+ {
+  "chave": "mt061",
+  "texto_base": "A professora escreveu no quadro a conta 8 × 5.",
+  "enunciado": "Qual conta tem o mesmo resultado?",
+  "alternativas": [
+   "5 × 8",
+   "8 + 5",
+   "5 + 5 + 5",
+   "8 − 5"
+  ]
+ },
+ {
+  "chave": "mt062",
+  "texto_base": "Para calcular 6 × 15 de cabeça, Caio pensou: \"6 × 10 mais 6 × 5\".",
+  "enunciado": "Qual é o resultado de 6 × 15?",
+  "alternativas": [
+   "65",
+   "80",
+   "90",
+   "630"
+  ]
+ },
+ {
+  "chave": "mt063",
+  "texto_base": "Lara quer calcular 7 × 21 de cabeça, separando o 21 em partes.",
+  "enunciado": "Qual destes jeitos dá o resultado certo?",
+  "alternativas": [
+   "7 × 20 + 7 × 1",
+   "7 × 20 + 1",
+   "7 × 2 + 7 × 1",
+   "7 + 20 + 1"
+  ]
+ },
+ {
+  "chave": "mt064",
+  "texto_base": "Numa feira de ciências, a turma arrumou 25 cadeiras em cada fileira, 4 fileiras em cada sala, em 3 salas.",
+  "enunciado": "Quantas cadeiras a turma arrumou?",
+  "alternativas": [
+   "32",
+   "100",
+   "300",
+   "375"
+  ]
+ },
+ {
+  "chave": "mt065",
+  "texto_base": "Lucas precisava calcular 18 × 25. Ele escreveu: \"18 × 25 é o mesmo que 9 × 50\", e achou 450.",
+  "enunciado": "Por que o jeito de Lucas funciona?",
+  "alternativas": [
+   "Porque ele dividiu o 18 por 2 e multiplicou o 25 por 2, e assim o resultado não muda.",
+   "Porque ele trocou a ordem dos números da multiplicação.",
+   "Porque ele somou 25 + 25 e tirou 9 do 18.",
+   "Porque 9 + 50 é igual a 18 + 25."
+  ]
+ },
+ {
+  "chave": "mt071",
+  "texto_base": "A professora repartiu 32 lápis igualmente entre 4 grupos da sala.",
+  "enunciado": "Quantos lápis cada grupo recebeu?",
+  "alternativas": [
+   "6",
+   "8",
+   "28",
+   "36"
+  ]
+ },
+ {
+  "chave": "mt072",
+  "texto_base": "O professor de Educação Física vai formar times de 6 alunos com os 30 alunos da turma.",
+  "enunciado": "Quantos times ele consegue formar?",
+  "alternativas": [
+   "5",
+   "6",
+   "24",
+   "36"
+  ]
+ },
+ {
+  "chave": "mt073",
+  "texto_base": "45 alunos vão a um passeio. Cada van leva 10 alunos.",
+  "enunciado": "Quantas vans são necessárias para levar todos os alunos?",
+  "alternativas": [
+   "4",
+   "5",
+   "10",
+   "35"
+  ]
+ },
+ {
+  "chave": "mt074",
+  "texto_base": "Uma granja de Arapiraca embalou 96 ovos em caixas de 12 ovos.",
+  "enunciado": "Quantas caixas ficaram cheias?",
+  "alternativas": [
+   "7",
+   "8",
+   "84",
+   "108"
+  ]
+ },
+ {
+  "chave": "mt075",
+  "texto_base": "Mário tem 75 figurinhas e vai guardá-las em envelopes com 15 figurinhas cada. Rita tem 60 figurinhas e vai guardá-las em envelopes com 12 figurinhas cada.",
+  "enunciado": "O que é verdade sobre o número de envelopes?",
+  "alternativas": [
+   "Mário usa mais envelopes.",
+   "Rita usa mais envelopes.",
+   "Os dois usam o mesmo número de envelopes.",
+   "Não dá para saber sem contar as figurinhas."
+  ]
+ },
+ {
+  "chave": "mt081",
+  "texto_base": "Na lanchonete da escola há 3 tipos de pão e 2 tipos de recheio. Cada sanduíche leva um pão e um recheio.",
+  "enunciado": "Quantos sanduíches diferentes podem ser montados?",
+  "alternativas": [
+   "5",
+   "6",
+   "8",
+   "9"
+  ]
+ },
+ {
+  "chave": "mt082",
+  "texto_base": "Lia tem 2 saias e 4 blusas. Ela vai sair com uma saia e uma blusa.",
+  "enunciado": "De quantas maneiras diferentes Lia pode se vestir?",
+  "alternativas": [
+   "6",
+   "8",
+   "10",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt083",
+  "texto_base": "A sorveteria oferece 3 sabores (morango, uva e coco) e 4 coberturas (chocolate, caramelo, leite condensado e granulado). Cada sorvete leva um sabor e uma cobertura.",
+  "enunciado": "Quantos sorvetes diferentes podem ser montados?",
+  "alternativas": [
+   "7",
+   "9",
+   "12",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt084",
+  "texto_base": "Para ir de casa até a praça, João pode usar 4 ruas diferentes. Da praça até a escola, ele pode usar 3 ruas diferentes.",
+  "enunciado": "Quantos caminhos diferentes João tem para ir de casa até a escola passando pela praça?",
+  "alternativas": [
+   "7",
+   "9",
+   "12",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt085",
+  "texto_base": "A cantina monta kits com 1 suco, 1 sanduíche e 1 fruta. Há 2 sucos, 3 sanduíches e 2 frutas.",
+  "enunciado": "Quantos kits diferentes a cantina pode montar?",
+  "alternativas": [
+   "7",
+   "8",
+   "12",
+   "18"
+  ]
+ },
+ {
+  "chave": "mt091",
+  "texto_base": "A turma contou de 5 em 5: 5, 10, 15, 20, ...",
+  "enunciado": "Qual é o próximo número da sequência?",
+  "alternativas": [
+   "21",
+   "22",
+   "25",
+   "30"
+  ]
+ },
+ {
+  "chave": "mt092",
+  "texto_base": "Veja a sequência: 3, 6, 9, 12, 15.",
+  "enunciado": "De quanto em quanto os números aumentam?",
+  "alternativas": [
+   "De 1 em 1",
+   "De 2 em 2",
+   "De 3 em 3",
+   "De 6 em 6"
+  ]
+ },
+ {
+  "chave": "mt093",
+  "texto_base": "Veja a sequência: 4, 8, 12, ___, 20, 24.",
+  "enunciado": "Qual número falta?",
+  "alternativas": [
+   "14",
+   "15",
+   "16",
+   "18"
+  ]
+ },
+ {
+  "chave": "mt094",
+  "texto_base": "Um ônibus sai do terminal às 7h00 e, depois, sai outro a cada 6 minutos: 7h06, 7h12, 7h18, e assim por diante.",
+  "enunciado": "Em qual destes horários sai um ônibus?",
+  "alternativas": [
+   "7h20",
+   "7h24",
+   "7h28",
+   "7h34"
+  ]
+ },
+ {
+  "chave": "mt095",
+  "texto_base": "A sequência do 4 é 4, 8, 12, 16, ... e a sequência do 6 é 6, 12, 18, 24, ...",
+  "enunciado": "Qual número entre 20 e 30 aparece nas duas sequências?",
+  "alternativas": [
+   "22",
+   "24",
+   "26",
+   "28"
+  ]
+ },
+ {
+  "chave": "mt101",
+  "texto_base": "Na balança da sala, de um lado há 12 tampinhas e um saquinho fechado; do outro lado, 20 tampinhas. A balança está equilibrada: 12 + ___ = 20.",
+  "enunciado": "Quantas tampinhas há no saquinho?",
+  "alternativas": [
+   "8",
+   "12",
+   "22",
+   "32"
+  ]
+ },
+ {
+  "chave": "mt102",
+  "texto_base": "Na igualdade ___ × 6 = 42, um número está escondido.",
+  "enunciado": "Qual é o número escondido?",
+  "alternativas": [
+   "6",
+   "7",
+   "36",
+   "48"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Na igualdade 50 − ___ = 18, um número está escondido.",
+  "enunciado": "Qual é o número escondido?",
+  "alternativas": [
+   "32",
+   "38",
+   "42",
+   "68"
+  ]
+ },
+ {
+  "chave": "mt104",
+  "texto_base": "Na igualdade 36 ÷ ___ = 4, um número está escondido.",
+  "enunciado": "Qual é o número escondido?",
+  "alternativas": [
+   "6",
+   "8",
+   "9",
+   "32"
+  ]
+ },
+ {
+  "chave": "mt105",
+  "texto_base": "A professora escreveu uma igualdade em que os dois lados precisam dar o mesmo resultado: 25 + 15 = 30 + ___.",
+  "enunciado": "Qual número completa a igualdade?",
+  "alternativas": [
+   "10",
+   "15",
+   "40",
+   "70"
+  ]
+ }
+]

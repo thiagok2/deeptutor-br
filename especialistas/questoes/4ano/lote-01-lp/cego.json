@@ -1,0 +1,552 @@
+[
+ {
+  "chave": "lp011",
+  "texto_base": "Bilhete\n\nLucas,\na vovó ligou. Ela vem almoçar com a gente no domingo.\nArrume o quarto no sábado, por favor.\nBeijos, mamãe.",
+  "enunciado": "Quando a vovó vem almoçar?",
+  "alternativas": [
+   "No sábado",
+   "No domingo",
+   "Hoje",
+   "Na segunda-feira"
+  ]
+ },
+ {
+  "chave": "lp012",
+  "texto_base": "O jabuti\n\nO jabuti anda devagar, mas vive muitos anos. Ele come folhas, flores e frutas caídas no chão.\nQuando sente perigo, esconde a cabeça e as patas dentro do casco.",
+  "enunciado": "O que o jabuti faz quando sente perigo?",
+  "alternativas": [
+   "Corre muito rápido.",
+   "Come folhas e flores.",
+   "Esconde a cabeça e as patas no casco.",
+   "Sobe numa árvore."
+  ]
+ },
+ {
+  "chave": "lp013",
+  "texto_base": "Convite\n\nA turma do 4º ano convida você para a Feira de Ciências!\nDia: 15 de outubro, sexta-feira.\nHorário: das 8h às 11h.\nLocal: quadra da escola.\nTraga sua família!",
+  "enunciado": "Para que serve esse texto?",
+  "alternativas": [
+   "Para ensinar a fazer uma experiência.",
+   "Para convidar pessoas para a Feira de Ciências.",
+   "Para contar como foi a Feira de Ciências.",
+   "Para pedir dinheiro para a feira."
+  ]
+ },
+ {
+  "chave": "lp014",
+  "texto_base": "A lagoa Mundaú\n\nA lagoa Mundaú fica em Maceió. Nela vivem muitos sururus, um tipo de marisco.\nOs pescadores tiram o sururu da lama e vendem na feira. Com ele, as famílias fazem um caldo muito famoso em Alagoas.",
+  "enunciado": "Segundo o texto, onde os pescadores tiram o sururu?",
+  "alternativas": [
+   "Da feira.",
+   "Da lama da lagoa.",
+   "Do mar.",
+   "Do caldo."
+  ]
+ },
+ {
+  "chave": "lp015",
+  "texto_base": "Regras da biblioteca\n\n1. Fale baixinho.\n2. Lave as mãos antes de pegar os livros.\n3. Devolva o livro em até 7 dias.\n4. Se o livro rasgar, avise a bibliotecária. Não tente colar sozinho.",
+  "enunciado": "Pedro rasgou sem querer uma página do livro. Seguindo as regras, o que ele deve fazer?",
+  "alternativas": [
+   "Colar a página com fita em casa.",
+   "Avisar a bibliotecária.",
+   "Devolver o livro depois de 7 dias.",
+   "Esconder o livro na estante."
+  ]
+ },
+ {
+  "chave": "lp021",
+  "texto_base": "O cachorro Bolinha adora brincar no quintal. Ele corre atrás da bola, pula na água da bacia e late para os passarinhos.\nQuando cansa, deita na sombra do pé de manga.",
+  "enunciado": "Esse texto fala principalmente sobre:",
+  "alternativas": [
+   "os passarinhos do bairro.",
+   "o pé de manga do quintal.",
+   "as brincadeiras do cachorro Bolinha.",
+   "a água da bacia."
+  ]
+ },
+ {
+  "chave": "lp022",
+  "texto_base": "A escola fez uma horta. Os alunos plantaram alface, cebolinha e coentro. Todos os dias, uma turma rega as plantas.\nQuando as verduras crescem, elas vão para a merenda.",
+  "enunciado": "Qual é o melhor título para esse texto?",
+  "alternativas": [
+   "Os dias da semana",
+   "A merenda gostosa",
+   "O coentro",
+   "A horta da escola"
+  ]
+ },
+ {
+  "chave": "lp023",
+  "texto_base": "Por que beber água?\n\nNosso corpo precisa de água para funcionar. A água ajuda a manter a temperatura do corpo e leva alimento para todas as partes dele.\nQuando bebemos pouca água, podemos sentir dor de cabeça e cansaço. Por isso, é bom beber água várias vezes ao dia, mesmo sem sentir sede.",
+  "enunciado": "Qual é a ideia principal do texto?",
+  "alternativas": [
+   "Beber água é importante para o corpo funcionar bem.",
+   "A dor de cabeça vem do cansaço.",
+   "A água é boa para regar as plantas.",
+   "Só devemos beber água quando sentimos sede."
+  ]
+ },
+ {
+  "chave": "lp024",
+  "texto_base": "No sábado, o bairro inteiro se juntou para limpar a praça. Uns recolheram o lixo, outros pintaram os bancos e as crianças plantaram flores.\nNo fim do dia, a praça estava bonita, e todos comeram um bolo juntos.",
+  "enunciado": "O texto conta principalmente:",
+  "alternativas": [
+   "como fazer um bolo de sábado.",
+   "como o bairro se uniu para cuidar da praça.",
+   "que as crianças gostam de flores.",
+   "que os bancos estavam velhos."
+  ]
+ },
+ {
+  "chave": "lp025",
+  "texto_base": "Os morcegos têm fama de assustadores, mas são muito úteis. Muitos comem insetos, como mosquitos, e ajudam a diminuir as pragas.\nOutros comem frutas e espalham sementes pela mata, ajudando a nascer novas árvores. Sem os morcegos, a natureza ficaria desequilibrada.",
+  "enunciado": "Qual frase resume melhor o texto?",
+  "alternativas": [
+   "Os morcegos comem só mosquitos.",
+   "Os morcegos são animais assustadores.",
+   "Os morcegos são importantes para a natureza.",
+   "As árvores nascem sozinhas na mata."
+  ]
+ },
+ {
+  "chave": "lp031",
+  "texto_base": "Ana chegou da rua com o guarda-chuva pingando e os sapatos molhados. Tirou a capa e foi direto tomar um banho quente.",
+  "enunciado": "Como estava o tempo lá fora?",
+  "alternativas": [
+   "Ventando sem chuva.",
+   "Ensolarado.",
+   "Muito seco.",
+   "Chovendo."
+  ]
+ },
+ {
+  "chave": "lp032",
+  "texto_base": "Tom abriu o presente, viu a bola nova e deu um pulo. Correu para abraçar o tio e não parava de sorrir.",
+  "enunciado": "Como Tom se sentiu com o presente?",
+  "alternativas": [
+   "Feliz.",
+   "Triste.",
+   "Com medo.",
+   "Com raiva."
+  ]
+ },
+ {
+  "chave": "lp033",
+  "texto_base": "Quando Davi entrou na cozinha, a mesa estava cheia de farinha, havia ovos quebrados na pia e o forno estava quente.\nA irmã dele, com o avental sujo, disse: — Hoje tem surpresa no lanche!",
+  "enunciado": "O que a irmã de Davi estava fazendo?",
+  "alternativas": [
+   "Uma limpeza na cozinha.",
+   "Um bolo.",
+   "Uma salada.",
+   "O jantar da semana."
+  ]
+ },
+ {
+  "chave": "lp034",
+  "texto_base": "Bilhete na geladeira:\n\nFilha, deixei sua comida no forno. Volto às 18h. Não abra a porta para ninguém.\nMãe",
+  "enunciado": "Pelo bilhete, o que dá para saber?",
+  "alternativas": [
+   "A filha vai sair às 18h.",
+   "A mãe está doente.",
+   "A filha vai ficar um tempo sozinha em casa.",
+   "A comida está fria na geladeira."
+  ]
+ },
+ {
+  "chave": "lp035",
+  "texto_base": "Seu Antônio olhou o céu, guardou as redes no barco e amarrou tudo bem forte. Depois, chamou os filhos e disse:\n— Hoje ninguém vai para o mar. Amanhã a gente vê.",
+  "enunciado": "Por que, provavelmente, Seu Antônio não quis ir para o mar?",
+  "alternativas": [
+   "Porque o barco estava vendido.",
+   "Porque os filhos estavam doentes.",
+   "Porque as redes estavam rasgadas.",
+   "Porque ia vir tempo ruim."
+  ]
+ },
+ {
+  "chave": "lp041",
+  "texto_base": "Depois da corrida, Júlia estava exausta. Sentou no banco, respirou fundo e bebeu um copo inteiro de água.",
+  "enunciado": "No texto, a palavra \"exausta\" quer dizer:",
+  "alternativas": [
+   "muito cansada.",
+   "muito feliz.",
+   "muito suja.",
+   "muito rápida."
+  ]
+ },
+ {
+  "chave": "lp042",
+  "texto_base": "O gato de Rita é muito arisco. Quando alguém tenta pegar no colo, ele foge e se esconde debaixo da cama.",
+  "enunciado": "No texto, \"arisco\" quer dizer que o gato:",
+  "alternativas": [
+   "é muito gordo.",
+   "não gosta de ser pego e foge.",
+   "dorme o dia todo.",
+   "gosta de colo."
+  ]
+ },
+ {
+  "chave": "lp043",
+  "texto_base": "— Que pena que você não pôde vir à festa! — disse Lia ao amigo. — Foi muito divertida.",
+  "enunciado": "Na fala de Lia, \"que pena\" indica:",
+  "alternativas": [
+   "um castigo para o amigo.",
+   "uma pena de passarinho.",
+   "tristeza porque o amigo não foi.",
+   "alegria porque a festa acabou."
+  ]
+ },
+ {
+  "chave": "lp044",
+  "texto_base": "Na hora da prova, Caio ficou de queixo caído: todas as questões eram sobre o livro que ele tinha lido nas férias!",
+  "enunciado": "A expressão \"ficou de queixo caído\" quer dizer que Caio ficou:",
+  "alternativas": [
+   "com raiva da prova.",
+   "com dor no queixo.",
+   "com sono.",
+   "muito surpreso."
+  ]
+ },
+ {
+  "chave": "lp045",
+  "texto_base": "O pescador saiu bem cedo. O mar estava manso, sem ondas, e o barco deslizava tranquilo.\nÀ tarde, o vento mudou. O mar ficou bravo e as ondas batiam forte no casco.",
+  "enunciado": "No texto, as palavras \"manso\" e \"bravo\" mostram que o mar:",
+  "alternativas": [
+   "estava calmo de manhã e agitado à tarde.",
+   "estava agitado de manhã e calmo à tarde.",
+   "era perigoso o dia todo.",
+   "tinha animais mansos e bravos."
+  ]
+ },
+ {
+  "chave": "lp051",
+  "texto_base": "Maria ganhou uma boneca. Ela deu o nome de Flor para a boneca.",
+  "enunciado": "Na segunda frase, a palavra \"Ela\" se refere a:",
+  "alternativas": [
+   "boneca.",
+   "Maria.",
+   "Flor.",
+   "nome."
+  ]
+ },
+ {
+  "chave": "lp052",
+  "texto_base": "Pedro tem um papagaio. O bichinho fala o nome de todos da casa.",
+  "enunciado": "No texto, \"o bichinho\" é:",
+  "alternativas": [
+   "o nome.",
+   "Pedro.",
+   "o papagaio.",
+   "a casa."
+  ]
+ },
+ {
+  "chave": "lp053",
+  "texto_base": "Lia e o irmão foram à praia com o avô. Ele levou um guarda-sol grande, e os dois netos fizeram um castelo de areia.",
+  "enunciado": "No texto, a palavra \"Ele\" se refere ao:",
+  "alternativas": [
+   "guarda-sol.",
+   "irmão de Lia.",
+   "castelo.",
+   "avô."
+  ]
+ },
+ {
+  "chave": "lp054",
+  "texto_base": "A tartaruga-marinha põe seus ovos na areia da praia. Depois de alguns dias, os filhotes nascem e correm para o mar. Lá, eles crescem e, um dia, voltam à mesma praia.",
+  "enunciado": "Na última frase, a palavra \"Lá\" se refere:",
+  "alternativas": [
+   "ao mar.",
+   "à areia.",
+   "aos ovos.",
+   "à praia."
+  ]
+ },
+ {
+  "chave": "lp055",
+  "texto_base": "Joana encontrou uma carteira na rua. Dentro dela havia documentos de uma senhora. A menina levou o achado até a escola, e a diretora telefonou para a dona.",
+  "enunciado": "No texto, \"o achado\" e \"a menina\" retomam, respectivamente:",
+  "alternativas": [
+   "os documentos e a senhora.",
+   "a carteira e Joana.",
+   "a rua e a diretora.",
+   "a carteira e a senhora."
+  ]
+ },
+ {
+  "chave": "lp061",
+  "texto_base": "Escola de Arapiraca ganha biblioteca nova\n\nOs alunos da Escola Municipal Santa Luzia, em Arapiraca, ganharam uma biblioteca nova na última segunda-feira. O espaço tem mais de 2 mil livros e mesas para leitura.",
+  "enunciado": "Onde fica a escola da notícia?",
+  "alternativas": [
+   "Na biblioteca.",
+   "Em Maceió.",
+   "Em Arapiraca.",
+   "Na segunda-feira."
+  ]
+ },
+ {
+  "chave": "lp062",
+  "texto_base": "Bombeiros resgatam gatinho em árvore\n\nNa manhã de ontem, os bombeiros de Penedo resgataram um gatinho que estava preso no alto de uma mangueira. O animal passou a noite na árvore e foi devolvido à dona, uma menina de 8 anos.",
+  "enunciado": "Quando o gatinho foi resgatado?",
+  "alternativas": [
+   "Na semana que vem.",
+   "À noite.",
+   "Daqui a 8 anos.",
+   "Na manhã de ontem."
+  ]
+ },
+ {
+  "chave": "lp063",
+  "texto_base": "Feira de ciências reúne 300 visitantes\n\nA feira de ciências da Escola Estadual Rui Palmeira recebeu cerca de 300 visitantes no sábado. Os alunos mostraram experiências sobre água, energia e reciclagem. O trabalho mais votado foi um filtro de água feito com garrafa PET.",
+  "enunciado": "Qual foi o fato principal da notícia?",
+  "alternativas": [
+   "A feira de ciências da escola recebeu cerca de 300 visitantes.",
+   "O filtro de água foi feito com garrafa PET.",
+   "Os alunos estudaram energia.",
+   "A escola fica aberta no sábado."
+  ]
+ },
+ {
+  "chave": "lp064",
+  "texto_base": "Time de futsal do 4º ano é campeão\n\nO time de futsal do 4º ano da Escola Municipal Dom Pedro venceu o campeonato entre escolas na sexta-feira. A final foi contra a Escola Graciliano Ramos, e o placar foi 3 a 2. O gol da vitória foi da aluna Bia, no último minuto.",
+  "enunciado": "Quem fez o gol da vitória?",
+  "alternativas": [
+   "A Escola Graciliano Ramos.",
+   "A aluna Bia.",
+   "O time do 5º ano.",
+   "O professor do time."
+  ]
+ },
+ {
+  "chave": "lp065",
+  "texto_base": "Chuva forte alaga ruas do Centro\n\nA chuva que caiu na madrugada desta terça-feira alagou várias ruas do Centro de Maceió. Segundo a Defesa Civil, ninguém se feriu. Comerciantes precisaram abrir as lojas mais tarde. \"Nunca vi tanta água aqui\", disse o vendedor José Lima.",
+  "enunciado": "Que informação responde à pergunta \"o quê?\" dessa notícia?",
+  "alternativas": [
+   "A Defesa Civil existe em Maceió.",
+   "José Lima é vendedor.",
+   "A chuva alagou ruas do Centro de Maceió.",
+   "As lojas abrem sempre tarde."
+  ]
+ },
+ {
+  "chave": "lp071",
+  "texto_base": "O parque da cidade abriu no domingo. Ele tem um lago, uma pista de caminhada e um parquinho. É o parque mais bonito do mundo!",
+  "enunciado": "Qual trecho é uma opinião?",
+  "alternativas": [
+   "Ele tem uma pista de caminhada.",
+   "O parque da cidade abriu no domingo.",
+   "Ele tem um lago.",
+   "É o parque mais bonito do mundo!"
+  ]
+ },
+ {
+  "chave": "lp072",
+  "texto_base": "Na feira de sábado, o quilo da banana custava R$ 4. A barraca de Dona Lúcia tinha a banana mais gostosa da feira.",
+  "enunciado": "Qual trecho é um fato?",
+  "alternativas": [
+   "O quilo da banana custava R$ 4.",
+   "A banana mais gostosa da feira.",
+   "A barraca de Dona Lúcia era a melhor.",
+   "Banana é a fruta mais saborosa."
+  ]
+ },
+ {
+  "chave": "lp073",
+  "texto_base": "A escola recebeu 50 computadores novos. Eles foram instalados na sala de informática. Agora as aulas vão ficar muito mais legais.",
+  "enunciado": "No texto, a frase que mostra a opinião de quem escreveu é:",
+  "alternativas": [
+   "A escola recebeu 50 computadores novos.",
+   "Agora as aulas vão ficar muito mais legais.",
+   "Eles foram instalados na sala de informática.",
+   "A sala de informática fica na escola."
+  ]
+ },
+ {
+  "chave": "lp074",
+  "texto_base": "Anúncio\n\nSuco Sol: o suco mais delicioso de Alagoas! Feito com caju da região. Garrafa de 1 litro por apenas R$ 6.",
+  "enunciado": "Qual informação do anúncio pode ser conferida, ou seja, é um fato?",
+  "alternativas": [
+   "O preço é uma pechincha.",
+   "É o suco mais delicioso de Alagoas.",
+   "A garrafa tem 1 litro.",
+   "Todo mundo adora o Suco Sol."
+  ]
+ },
+ {
+  "chave": "lp075",
+  "texto_base": "Carta do leitor\n\nMoro no bairro do Jacintinho há 10 anos. A rua Principal está sem iluminação desde março. Acho que a prefeitura deveria resolver isso logo, porque é perigoso andar à noite.",
+  "enunciado": "Qual trecho da carta é uma opinião?",
+  "alternativas": [
+   "\"desde março\"",
+   "\"Moro no bairro do Jacintinho há 10 anos\"",
+   "\"A rua Principal está sem iluminação desde março\"",
+   "\"a prefeitura deveria resolver isso logo\""
+  ]
+ },
+ {
+  "chave": "lp081",
+  "texto_base": "O sumiço da bola\n\nNo recreio, Rafa chutou a bola tão alto que ela caiu no telhado da escola. Todos ficaram tristes. Então, o zelador Seu Pedro pegou uma escada e buscou a bola. O recreio continuou com festa.",
+  "enunciado": "Onde a história acontece?",
+  "alternativas": [
+   "Na escola.",
+   "Na praia.",
+   "Na casa de Rafa.",
+   "No campo de futebol do bairro."
+  ]
+ },
+ {
+  "chave": "lp082",
+  "texto_base": "A pipa presa\n\nLucas soltava pipa no campinho quando ela ficou presa num galho alto do cajueiro. Ele tentou puxar a linha, mas não conseguiu. Seu irmão mais velho subiu na árvore com cuidado e soltou a pipa.",
+  "enunciado": "Qual é o problema da história?",
+  "alternativas": [
+   "Lucas não sabia soltar pipa.",
+   "A pipa ficou presa no cajueiro.",
+   "O irmão caiu da árvore.",
+   "O campinho estava fechado."
+  ]
+ },
+ {
+  "chave": "lp083",
+  "texto_base": "O cachorro perdido\n\nClara achou um cachorro magrinho na porta de casa. Ele tinha uma coleira com um número de telefone. Clara e a mãe ligaram para o número. Uma hora depois, um menino chegou correndo e abraçou o cachorro: era o Thor, que tinha fugido de casa.",
+  "enunciado": "Como o problema da história foi resolvido?",
+  "alternativas": [
+   "O cachorro voltou sozinho para casa.",
+   "Clara ficou com o cachorro para ela.",
+   "Clara e a mãe ligaram para o número da coleira e o dono veio buscar o cachorro.",
+   "A mãe levou o cachorro ao veterinário."
+  ]
+ },
+ {
+  "chave": "lp084",
+  "texto_base": "A festa surpresa\n\nOs alunos do 4º ano queriam fazer uma festa surpresa para a professora Rosa. Mas como esconder tudo dela? Combinaram que a diretora a chamaria para uma reunião. Enquanto isso, enfeitaram a sala. Quando Rosa voltou, todos gritaram: \"Surpresa!\".",
+  "enunciado": "Qual era o desafio dos alunos?",
+  "alternativas": [
+   "Fazer uma reunião com a professora.",
+   "Encontrar a diretora.",
+   "Comprar enfeites para a sala.",
+   "Preparar a festa sem a professora perceber."
+  ]
+ },
+ {
+  "chave": "lp085",
+  "texto_base": "O galo que não cantou\n\nNo sítio de Dona Zefa, o galo Cocoricó cantava todo dia às cinco da manhã. Um dia, ele ficou rouco e não cantou. Ninguém acordou na hora, e o leite atrasou para a cidade. As crianças tiveram uma ideia: fizeram um despertador de lata para ajudar o galo enquanto ele sarava.",
+  "enunciado": "Qual é a ordem dos acontecimentos da história?",
+  "alternativas": [
+   "O galo ficou rouco, ninguém acordou, as crianças fizeram um despertador.",
+   "As crianças fizeram um despertador, o galo ficou rouco, ninguém acordou.",
+   "Ninguém acordou, o leite foi para a cidade, o galo cantou.",
+   "O galo cantou às cinco, as crianças acordaram, o leite chegou cedo."
+  ]
+ },
+ {
+  "chave": "lp091",
+  "texto_base": "— Mãe, posso ir brincar na casa da Ana? — perguntou Júlia.\n— Pode, mas volte antes de escurecer — respondeu a mãe.",
+  "enunciado": "Quem pede para ir brincar?",
+  "alternativas": [
+   "A mãe.",
+   "Júlia.",
+   "Ana.",
+   "Ninguém pede."
+  ]
+ },
+ {
+  "chave": "lp092",
+  "texto_base": "O professor entrou na sala e disse:\n— Hoje vamos plantar feijão no algodão!",
+  "enunciado": "O sinal (—) antes da frase \"Hoje vamos plantar feijão no algodão!\" mostra que:",
+  "alternativas": [
+   "o texto acabou.",
+   "a frase é uma pergunta.",
+   "começa a fala de um personagem.",
+   "é o título do texto."
+  ]
+ },
+ {
+  "chave": "lp093",
+  "texto_base": "Fala de Pedro: — Eu perdi meu caderno de Matemática.",
+  "enunciado": "Qual frase conta a mesma coisa sem a fala direta de Pedro?",
+  "alternativas": [
+   "Pedro, perdi meu caderno de Matemática.",
+   "— Pedro perdeu o caderno — disse Pedro.",
+   "Eu perdi meu caderno, disse Pedro.",
+   "Pedro disse que tinha perdido o caderno de Matemática."
+  ]
+ },
+ {
+  "chave": "lp094",
+  "texto_base": "— Cuidado com o degrau! — gritou a vovó.\n— Obrigado, vó! — respondeu Caio, segurando no corrimão.",
+  "enunciado": "Por que o narrador usou o verbo \"gritou\" para a fala da vovó?",
+  "alternativas": [
+   "Para mostrar que ela falou alto, preocupada com o neto.",
+   "Para mostrar que ela estava brava com o neto.",
+   "Para mostrar que ela estava cantando.",
+   "Para mostrar que ela falou baixinho."
+  ]
+ },
+ {
+  "chave": "lp095",
+  "texto_base": "A professora disse aos alunos que a excursão seria na sexta-feira e que todos deveriam levar boné e garrafa de água.",
+  "enunciado": "Como fica esse trecho com a fala direta da professora?",
+  "alternativas": [
+   "— A professora disse que a excursão seria na sexta-feira.",
+   "A professora disse: — A excursão vai ser na sexta-feira. Levem boné e garrafa de água!",
+   "A professora: excursão sexta-feira, boné, água.",
+   "Os alunos disseram: — Vamos levar boné e água na sexta."
+  ]
+ },
+ {
+  "chave": "lp101",
+  "texto_base": "— Você viu o meu estojo?",
+  "enunciado": "O ponto de interrogação (?) no fim da frase mostra que ela é:",
+  "alternativas": [
+   "uma surpresa.",
+   "uma ordem.",
+   "uma pergunta.",
+   "o fim de uma história."
+  ]
+ },
+ {
+  "chave": "lp102",
+  "texto_base": "— Que susto! — disse Lia quando o balão estourou.",
+  "enunciado": "O ponto de exclamação (!) em \"Que susto!\" mostra:",
+  "alternativas": [
+   "que a frase está incompleta.",
+   "uma pergunta de Lia.",
+   "que Lia está calma.",
+   "a emoção de Lia."
+  ]
+ },
+ {
+  "chave": "lp103",
+  "texto_base": "Para a festa, a turma comprou balões, copos, pratos, guardanapos e refrigerante.",
+  "enunciado": "Nessa frase, as vírgulas servem para:",
+  "alternativas": [
+   "separar os itens de uma lista.",
+   "mostrar uma pergunta.",
+   "indicar a fala de um personagem.",
+   "terminar a frase."
+  ]
+ },
+ {
+  "chave": "lp104",
+  "texto_base": "Lucas, venha almoçar!",
+  "enunciado": "A vírgula depois de \"Lucas\" serve para:",
+  "alternativas": [
+   "separar itens de uma lista.",
+   "separar o nome de quem está sendo chamado.",
+   "mostrar que Lucas está fazendo uma pergunta.",
+   "mostrar que a frase acabou."
+  ]
+ },
+ {
+  "chave": "lp105",
+  "texto_base": "Frase 1: Vamos comer, crianças!\nFrase 2: Vamos comer crianças!",
+  "enunciado": "Por que a vírgula faz diferença entre as duas frases?",
+  "alternativas": [
+   "Na frase 2, as crianças são chamadas para comer.",
+   "As duas frases querem dizer a mesma coisa.",
+   "Na frase 1, as crianças são chamadas para comer; sem a vírgula, parece que elas vão ser comidas.",
+   "A vírgula só serve para o leitor respirar."
+  ]
+ }
+]

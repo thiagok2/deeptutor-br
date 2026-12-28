@@ -158,6 +158,9 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   (eu escrevo, um subagente resolve, outro julga, o script carrega). Depois de cada ano, o ano entra em `ANOS_COM_PRATICA`
   e as quinzenas recebem os ids.
   - _Requirements: R9, R3; Design: D8, D6_
+  - 4º ano (27/12): MT 100 (lotes 01–03) e LP 100 (lotes 01–04) em `especialistas/questoes/4ano/`, só no
+    banco local; ids nas 20 quinzenas de MT e LP; 4º aberto em `ANOS_COM_PRATICA`. Achado: o gabarito ficava quase sempre em A;
+    `scripts/embaralhar_lote.py` sorteia a posição da certa por chave (sem padrão na ordem) e ajusta as letras da nota.
 - [ ] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
   - _Requirements: R2, R10_
 

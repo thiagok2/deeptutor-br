@@ -1,0 +1,1126 @@
+[
+ {
+  "chave": "mt111",
+  "id": "N4-MT-111",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA09",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Clara dividiu uma tira de papel em partes iguais e pintou uma delas, como mostra a figura.",
+  "enunciado": "Que fração da tira Clara pintou?",
+  "alternativas": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "1/5"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA09 (nível 1: precisa de apoio). A tira tem 4 partes iguais e 1 está pintada: 1/4 (C). B conta só as partes sem pintura (3). A e D não correspondem ao número de partes.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 150\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"150\" fill=\"#fff\"/><polygon points=\"40,40 400,40 400,110 40,110\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><polygon points=\"40,40 130,40 130,110 40,110\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130\" y1=\"40\" x2=\"130\" y2=\"110\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"110\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"110\" stroke=\"#000\" stroke-width=\"3\"/></svg>",
+  "figura_descricao": "Uma tira retangular dividida em 4 partes iguais por linhas verticais. Só a primeira parte, à esquerda, está pintada de cinza."
+ },
+ {
+  "chave": "mt112",
+  "id": "N4-MT-112",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA09",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Dona Socorro cortou uma melancia em 2 partes iguais e deu uma parte para a vizinha.",
+  "enunciado": "Que parte da melancia a vizinha ganhou?",
+  "alternativas": [
+   "Metade (1/2)",
+   "Um terço (1/3)",
+   "Um quarto (1/4)",
+   "Um décimo (1/10)"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA09 (nível 1: precisa de apoio). 2 partes iguais: cada uma é metade, 1/2 (A). B, C e D são frações de 3, 4 e 10 partes."
+ },
+ {
+  "chave": "mt113",
+  "id": "N4-MT-113",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA09",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Duas pizzas do mesmo tamanho foram cortadas em partes iguais: uma em 3 pedaços e a outra em 5 pedaços.",
+  "enunciado": "Qual pedaço é maior: 1/3 ou 1/5 da pizza?",
+  "alternativas": [
+   "1/3",
+   "1/5",
+   "Os dois são do mesmo tamanho.",
+   "Não dá para comparar."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA09 (nível 2: no caminho). Repartir a mesma pizza em mais partes deixa cada pedaço menor: 1/3 é maior que 1/5 (A). B atrai quem acha que 5 é maior que 3, então 1/5 é maior. C e D ignoram que as pizzas são iguais."
+ },
+ {
+  "chave": "mt114",
+  "id": "N4-MT-114",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA09",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A reta numérica da figura vai de 0 a 1 e está dividida em partes iguais.",
+  "enunciado": "Que fração a letra P marca?",
+  "alternativas": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "4"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA09 (nível 2: no caminho). De 0 a 1 há 4 partes iguais; P está na primeira marca: 1/4 (A). B é o meio da reta (segunda marca). C conta as marcas internas (3). D confunde o número de partes com o número marcado.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 130\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"130\" fill=\"#fff\"/><line x1=\"25\" y1=\"70\" x2=\"615\" y2=\"70\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"54\" x2=\"50.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">0</text><line x1=\"185.0\" y1=\"61\" x2=\"185.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"320.0\" y1=\"61\" x2=\"320.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"455.0\" y1=\"61\" x2=\"455.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"590.0\" y1=\"54\" x2=\"590.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"590.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><circle cx=\"185.0\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"185.0\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text></svg>",
+  "figura_descricao": "Reta numérica com os números 0 e 1. Entre eles, a reta está dividida em 4 partes iguais por 3 marquinhas. A letra P está na primeira marquinha depois do 0."
+ },
+ {
+  "chave": "mt115",
+  "id": "N4-MT-115",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA09",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Três amigos comeram partes de bolos iguais: Ana comeu 1/2 de um bolo, Beto comeu 1/10 de outro e Caio comeu 1/4 de outro.",
+  "enunciado": "Qual é a ordem do pedaço maior para o menor?",
+  "alternativas": [
+   "Ana, Caio, Beto",
+   "Beto, Caio, Ana",
+   "Caio, Ana, Beto",
+   "Ana, Beto, Caio"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA09 (nível 3: avançando). Com bolos iguais, quanto mais partes, menor o pedaço: 1/2 > 1/4 > 1/10, ou seja, Ana, Caio, Beto (A). B põe em ordem crescente dos denominadores, como se 1/10 fosse o maior. C e D misturam as posições."
+ },
+ {
+  "chave": "mt121",
+  "id": "N4-MT-121",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA10",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Bruno quer trocar suas moedas de 10 centavos por uma moeda de R$ 1,00.",
+  "enunciado": "Quantas moedas de 10 centavos ele precisa?",
+  "alternativas": [
+   "5",
+   "10",
+   "50",
+   "100"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA10 (nível 1: precisa de apoio). R$ 1,00 = 100 centavos = 10 moedas de 10 centavos (B). A confunde com moedas de 20. C confunde com moedas de 2. D é o número de moedas de 1 centavo."
+ },
+ {
+  "chave": "mt122",
+  "id": "N4-MT-122",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA10",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na cantina, o picolé custa dois reais e cinco centavos.",
+  "enunciado": "Como esse preço é escrito?",
+  "alternativas": [
+   "R$ 2,50",
+   "R$ 2,05",
+   "R$ 25,00",
+   "R$ 205,00"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA10 (nível 1: precisa de apoio). Cinco centavos ficam na casa dos centésimos: R$ 2,05 (B). A é dois reais e cinquenta. C e D juntam os números sem a vírgula no lugar certo."
+ },
+ {
+  "chave": "mt123",
+  "id": "N4-MT-123",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA10",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "No cofrinho de Gabi há 3 moedas de R$ 1,00, 4 moedas de 10 centavos e 2 moedas de 1 centavo.",
+  "enunciado": "Quanto dinheiro há no cofrinho?",
+  "alternativas": [
+   "R$ 3,42",
+   "R$ 3,24",
+   "R$ 9,00",
+   "R$ 34,20"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA10 (nível 2: no caminho). 3 reais, 40 centavos e 2 centavos: R$ 3,42 (A). B troca décimos e centésimos. C soma o número de moedas. D erra a posição da vírgula."
+ },
+ {
+  "chave": "mt124",
+  "id": "N4-MT-124",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA10",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na feira, quatro barracas vendem o mesmo pacote de tapioca por R$ 3,09, R$ 3,10, R$ 3,01 e R$ 2,99.",
+  "enunciado": "Qual é o preço mais alto?",
+  "alternativas": [
+   "R$ 3,09",
+   "R$ 3,10",
+   "R$ 3,01",
+   "R$ 2,99"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA10 (nível 2: no caminho). Os três primeiros têm 3 reais; nos centavos, 10 é mais que 9 e que 1: R$ 3,10 (B). A atrai quem compara o último algarismo (9 maior que 0). D atrai quem vê os noves. C é menor que os outros dois de 3 reais."
+ },
+ {
+  "chave": "mt125",
+  "id": "N4-MT-125",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA10",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Um real vale 100 centavos. A professora perguntou que fração de R$ 1,00 vale uma moeda de 1 centavo.",
+  "enunciado": "Qual é a resposta certa?",
+  "alternativas": [
+   "1/10",
+   "1/100",
+   "1/1",
+   "100"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA10 (nível 3: avançando). 1 centavo é uma das 100 partes iguais de R$ 1,00: 1/100 (B). A é o valor de 10 centavos. C é o real inteiro. D é a quantidade de centavos, não a fração."
+ },
+ {
+  "chave": "mt131",
+  "id": "N4-MT-131",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Lucas comprou um caderno de R$ 13 e pagou com uma nota de R$ 20.",
+  "enunciado": "Quanto Lucas recebeu de troco?",
+  "alternativas": [
+   "R$ 7",
+   "R$ 13",
+   "R$ 33",
+   "R$ 8"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 1: precisa de apoio). De 13 até 20 faltam 7: troco de R$ 7 (A). B repete o preço. C soma. D erra a contagem para cima."
+ },
+ {
+  "chave": "mt132",
+  "id": "N4-MT-132",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na padaria, Marta comprou um suco de R$ 4 e um pão de queijo de R$ 6. Ela pagou com uma nota de R$ 50.",
+  "enunciado": "Quanto Marta recebeu de troco?",
+  "alternativas": [
+   "R$ 10",
+   "R$ 40",
+   "R$ 44",
+   "R$ 60"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 1: precisa de apoio). Total: 4 + 6 = 10; troco: 50 − 10 = 40 (B). A é o total da compra. C desconta só o suco. D soma a nota com a compra."
+ },
+ {
+  "chave": "mt133",
+  "id": "N4-MT-133",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Ana comprou um lápis de R$ 2,50 e uma borracha de R$ 1,75. Ela pagou com R$ 5,00.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "R$ 0,75",
+   "R$ 1,25",
+   "R$ 4,25",
+   "R$ 0,85"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 2: no caminho). Total: 2,50 + 1,75 = 4,25; troco: 5,00 − 4,25 = 0,75 (A). B desconta errado os centavos (só 2,50 + 1,25). C é o total. D erra a troca nos centavos."
+ },
+ {
+  "chave": "mt134",
+  "id": "N4-MT-134",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma bola custa R$ 45. Pagando à vista, a loja dá R$ 8 de desconto.",
+  "enunciado": "Quanto custa a bola à vista?",
+  "alternativas": [
+   "R$ 37",
+   "R$ 53",
+   "R$ 43",
+   "R$ 8"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 2: no caminho). Desconto diminui o preço: 45 − 8 = 37 (A). B soma o desconto. C erra a subtração. D é só o desconto."
+ },
+ {
+  "chave": "mt135",
+  "id": "N4-MT-135",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA25",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Joana quer comprar um tênis. Na loja A ele custa R$ 80, com R$ 15 de desconto. Na loja B ele custa R$ 72, com R$ 5 de desconto.",
+  "enunciado": "Em qual loja o tênis sai mais barato, e por quanto?",
+  "alternativas": [
+   "Na loja A, por R$ 65",
+   "Na loja B, por R$ 67",
+   "Na loja A, por R$ 95",
+   "Na loja B, por R$ 77"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA25 (nível 3: avançando). Loja A: 80 − 15 = 65. Loja B: 72 − 5 = 67. Mais barato na A, por R$ 65 (A). B escolhe o menor preço sem desconto. C e D somam o desconto."
+ },
+ {
+  "chave": "mt141",
+  "id": "N4-MT-141",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA20",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Pedro quer medir o comprimento do seu lápis.",
+  "enunciado": "Qual unidade de medida é a mais adequada?",
+  "alternativas": [
+   "Quilômetro",
+   "Metro",
+   "Centímetro",
+   "Litro"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA20 (nível 1: precisa de apoio). Um lápis tem alguns centímetros (C). A e B são grandes demais para um lápis. D mede capacidade, não comprimento."
+ },
+ {
+  "chave": "mt142",
+  "id": "N4-MT-142",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA20",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Na lista de compras da cantina há leite, arroz, fita adesiva e farinha.",
+  "enunciado": "Qual desses produtos costuma ser medido em litros?",
+  "alternativas": [
+   "Leite",
+   "Arroz",
+   "Fita adesiva",
+   "Farinha"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA20 (nível 1: precisa de apoio). Litro mede capacidade de líquidos: leite (A). Arroz e farinha são vendidos em quilogramas (massa). Fita adesiva em metros (comprimento)."
+ },
+ {
+  "chave": "mt143",
+  "id": "N4-MT-143",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA20",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um metro tem 100 centímetros. A fita da festa junina mede 2 metros e 35 centímetros.",
+  "enunciado": "Quantos centímetros tem a fita?",
+  "alternativas": [
+   "235",
+   "2 035",
+   "37",
+   "2 350"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA20 (nível 2: no caminho). 2 m = 200 cm; 200 + 35 = 235 cm (A). B escreve 2 e 035 lado a lado. C soma 2 + 35. D põe um zero a mais."
+ },
+ {
+  "chave": "mt144",
+  "id": "N4-MT-144",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA20",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A horta da escola tem forma de retângulo, com 6 metros de comprimento e 4 metros de largura. A turma vai pôr uma cerca em toda a volta.",
+  "enunciado": "Quantos metros de cerca serão necessários?",
+  "alternativas": [
+   "10",
+   "20",
+   "24",
+   "14"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA20 (nível 2: no caminho). A volta do retângulo: 6 + 4 + 6 + 4 = 20 metros (B). A soma só dois lados. C calcula a área (6 × 4). D soma três lados."
+ },
+ {
+  "chave": "mt145",
+  "id": "N4-MT-145",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA20",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma garrafa de suco tem 2 litros. Um litro tem 1 000 mililitros. A professora vai servir o suco em copos de 250 mililitros, todos cheios.",
+  "enunciado": "Quantos copos ela consegue encher?",
+  "alternativas": [
+   "4",
+   "8",
+   "6",
+   "10"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA20 (nível 3: avançando). 2 L = 2 000 mL; 2 000 ÷ 250 = 8 copos (B). A considera só 1 litro. C e D erram a divisão."
+ },
+ {
+  "chave": "mt151",
+  "id": "N4-MT-151",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA22",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "O relógio da sala de leitura está na figura.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "9h30",
+   "6h45",
+   "10h30",
+   "9h06"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA22 (nível 1: precisa de apoio). O ponteiro pequeno está entre o 9 e o 10 e o grande está no 6: 9 horas e 30 minutos (A). B troca os ponteiros. C lê a hora pelo número seguinte. D lê o ponteiro grande no 6 como 6 minutos.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"280\" fill=\"#fff\"/><circle cx=\"140\" cy=\"140\" r=\"120\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"140.0\" y1=\"34.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"151.81171634924485\" y1=\"27.619025823385115\" x2=\"152.3343586655831\" y2=\"22.646416346543745\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"163.49402106240683\" y1=\"29.46932111707997\" x2=\"164.53357951649562\" y2=\"24.578583113410943\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"174.91892036436906\" y1=\"32.53061365864765\" x2=\"176.46400533624382\" y2=\"27.775331077171884\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"185.96124066756542\" y1=\"36.769363286386096\" x2=\"187.99492388294442\" y2=\"32.2016359981731\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"48.201307198849506\" x2=\"199.0\" y2=\"37.80900235343624\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"206.41973350904948\" y1=\"48.58107963563094\" x2=\"209.35865977051185\" y2=\"44.5359946637562\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"215.61175851855097\" y1=\"56.024634721054454\" x2=\"218.95741155034528\" y2=\"52.30891059366748\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"223.97536527894556\" y1=\"64.38824148144901\" x2=\"227.69108940633254\" y2=\"61.04258844965473\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.41892036436906\" y1=\"73.58026649095054\" x2=\"235.46400533624382\" y2=\"70.64134022948816\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.7986928011505\" y1=\"87.0\" x2=\"242.19099764656377\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"243.2306367136139\" y1=\"94.03875933243458\" x2=\"247.79836400182688\" y2=\"92.00507611705558\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"247.46938634135233\" y1=\"105.08107963563094\" x2=\"252.22466892282813\" y2=\"103.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250.53067888292003\" y1=\"116.5059789375932\" x2=\"255.42141688658907\" y2=\"115.4664204835044\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"252.38097417661487\" y1=\"128.18828365075515\" x2=\"257.35358365345627\" y2=\"127.66564133441689\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"140.0\" x2=\"258.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"252.38097417661487\" y1=\"151.81171634924485\" x2=\"257.35358365345627\" y2=\"152.33435866558312\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250.53067888292003\" y1=\"163.4940210624068\" x2=\"255.42141688658907\" y2=\"164.5335795164956\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"247.46938634135233\" y1=\"174.91892036436906\" x2=\"252.22466892282813\" y2=\"176.4640053362438\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"243.2306367136139\" y1=\"185.96124066756542\" x2=\"247.79836400182688\" y2=\"187.99492388294442\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.7986928011505\" y1=\"193.0\" x2=\"242.19099764656377\" y2=\"199.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"231.41892036436906\" y1=\"206.41973350904948\" x2=\"235.46400533624382\" y2=\"209.35865977051185\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"223.97536527894556\" y1=\"215.61175851855097\" x2=\"227.69108940633254\" y2=\"218.95741155034528\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"215.61175851855097\" y1=\"223.97536527894556\" x2=\"218.95741155034528\" y2=\"227.69108940633254\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"206.41973350904948\" y1=\"231.41892036436906\" x2=\"209.35865977051185\" y2=\"235.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"231.79869280115048\" x2=\"199.0\" y2=\"242.19099764656374\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"185.96124066756542\" y1=\"243.2306367136139\" x2=\"187.99492388294442\" y2=\"247.79836400182688\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"174.91892036436906\" y1=\"247.46938634135233\" x2=\"176.46400533624382\" y2=\"252.22466892282813\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"163.49402106240683\" y1=\"250.53067888292003\" x2=\"164.53357951649562\" y2=\"255.42141688658904\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"151.81171634924485\" y1=\"252.38097417661487\" x2=\"152.3343586655831\" y2=\"257.35358365345627\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"246.0\" x2=\"140.0\" y2=\"258.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"128.18828365075515\" y1=\"252.38097417661487\" x2=\"127.66564133441688\" y2=\"257.35358365345627\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"116.5059789375932\" y1=\"250.53067888292003\" x2=\"115.4664204835044\" y2=\"255.42141688658907\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"105.08107963563094\" y1=\"247.46938634135236\" x2=\"103.53599466375621\" y2=\"252.22466892282813\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"94.03875933243458\" y1=\"243.2306367136139\" x2=\"92.00507611705557\" y2=\"247.79836400182688\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"87.00000000000001\" y1=\"231.7986928011505\" x2=\"81.00000000000003\" y2=\"242.19099764656377\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"73.58026649095055\" y1=\"231.41892036436906\" x2=\"70.64134022948818\" y2=\"235.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.38824148144901\" y1=\"223.97536527894556\" x2=\"61.04258844965473\" y2=\"227.69108940633254\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.02463472105447\" y1=\"215.611758518551\" x2=\"52.308910593667505\" y2=\"218.95741155034528\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.58107963563096\" y1=\"206.41973350904948\" x2=\"44.53599466375621\" y2=\"209.35865977051185\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.20130719884949\" y1=\"193.0\" x2=\"37.80900235343623\" y2=\"199.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"36.76936328638611\" y1=\"185.96124066756545\" x2=\"32.20163599817312\" y2=\"187.99492388294445\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"32.53061365864765\" y1=\"174.91892036436906\" x2=\"27.775331077171884\" y2=\"176.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.469321117079957\" y1=\"163.4940210624068\" x2=\"24.57858311341093\" y2=\"164.5335795164956\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.619025823385115\" y1=\"151.81171634924488\" x2=\"22.646416346543745\" y2=\"152.33435866558315\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"140.0\" x2=\"22.0\" y2=\"140.00000000000003\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"27.619025823385115\" y1=\"128.18828365075515\" x2=\"22.646416346543745\" y2=\"127.66564133441689\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.46932111707997\" y1=\"116.50597893759317\" x2=\"24.578583113410943\" y2=\"115.46642048350438\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"32.53061365864764\" y1=\"105.08107963563096\" x2=\"27.77533107717187\" y2=\"103.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"36.769363286386096\" y1=\"94.03875933243458\" x2=\"32.2016359981731\" y2=\"92.00507611705558\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.201307198849506\" y1=\"86.99999999999999\" x2=\"37.80900235343624\" y2=\"80.99999999999999\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"48.58107963563094\" y1=\"73.58026649095055\" x2=\"44.5359946637562\" y2=\"70.64134022948818\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.024634721054454\" y1=\"64.38824148144901\" x2=\"52.30891059366748\" y2=\"61.04258844965473\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.38824148144903\" y1=\"56.02463472105444\" x2=\"61.042588449654744\" y2=\"52.30891059366746\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"73.58026649095052\" y1=\"48.58107963563096\" x2=\"70.64134022948815\" y2=\"44.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"86.99999999999994\" y1=\"48.201307198849534\" x2=\"80.99999999999994\" y2=\"37.80900235343627\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"94.03875933243458\" y1=\"36.769363286386096\" x2=\"92.00507611705558\" y2=\"32.20163599817309\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"105.08107963563093\" y1=\"32.53061365864765\" x2=\"103.53599466375618\" y2=\"27.775331077171884\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"116.50597893759314\" y1=\"29.46932111707997\" x2=\"115.46642048350435\" y2=\"24.578583113410943\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"128.18828365075518\" y1=\"27.6190258233851\" x2=\"127.6656413344169\" y2=\"22.646416346543745\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"184.0\" y=\"70.7897644669694\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><text x=\"216.2102355330306\" y=\"103.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">2</text><text x=\"228.0\" y=\"147.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">3</text><text x=\"216.2102355330306\" y=\"191.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">4</text><text x=\"184.0\" y=\"223.21023553303058\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">5</text><text x=\"140.0\" y=\"235.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">6</text><text x=\"96.00000000000001\" y=\"223.2102355330306\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">7</text><text x=\"63.78976446696939\" y=\"191.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">8</text><text x=\"52.0\" y=\"147.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">9</text><text x=\"63.7897644669694\" y=\"103.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">10</text><text x=\"95.99999999999996\" y=\"70.78976446696942\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">11</text><text x=\"139.99999999999997\" y=\"59.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">12</text><line x1=\"140\" y1=\"140\" x2=\"140.0\" y2=\"238.0\" stroke=\"#000\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"140\" x2=\"77.21482129121057\" y2=\"123.17676206833615\" stroke=\"#000\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"140\" r=\"7\" fill=\"#000\"/></svg>",
+  "figura_descricao": "Relógio de ponteiros. O ponteiro pequeno (das horas) está entre o 9 e o 10. O ponteiro grande (dos minutos) está apontando para o 6."
+ },
+ {
+  "chave": "mt152",
+  "id": "N4-MT-152",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA22",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A aula de Matemática começou às 7h00 e durou 50 minutos.",
+  "enunciado": "A que horas a aula terminou?",
+  "alternativas": [
+   "7h50",
+   "8h50",
+   "7h05",
+   "8h00"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA22 (nível 1: precisa de apoio). 7h00 mais 50 minutos é 7h50 (A). B soma 1 hora a mais. C lê 50 como 5 minutos. D arredonda para a hora cheia."
+ },
+ {
+  "chave": "mt153",
+  "id": "N4-MT-153",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA22",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "O recreio começou às 9h40 e terminou às 10h05.",
+  "enunciado": "Quanto tempo durou o recreio?",
+  "alternativas": [
+   "25 minutos",
+   "35 minutos",
+   "65 minutos",
+   "45 minutos"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA22 (nível 2: no caminho). De 9h40 até 10h00 são 20 minutos; até 10h05, mais 5: 25 minutos (A). C faz 105 − 40, como se a hora tivesse 100 minutos. B e D são erros de contagem."
+ },
+ {
+  "chave": "mt154",
+  "id": "N4-MT-154",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA22",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um minuto tem 60 segundos. Na brincadeira de estátua, as crianças ficaram paradas por 3 minutos.",
+  "enunciado": "Quantos segundos elas ficaram paradas?",
+  "alternativas": [
+   "63",
+   "120",
+   "180",
+   "300"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA22 (nível 2: no caminho). 3 × 60 = 180 segundos (C). A soma 60 + 3. B conta só 2 minutos. D usa 100 segundos por minuto."
+ },
+ {
+  "chave": "mt155",
+  "id": "N4-MT-155",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA22",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A festa da turma começa às 14h30 e terá, uma depois da outra: teatro (40 minutos), lanche (25 minutos) e brincadeiras (35 minutos).",
+  "enunciado": "A que horas a festa vai terminar?",
+  "alternativas": [
+   "16h10",
+   "15h40",
+   "16h40",
+   "17h10"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA22 (nível 3: avançando). 40 + 25 + 35 = 100 minutos = 1 hora e 40 minutos; 14h30 + 1h40 = 16h10 (A). B soma só 70 minutos. C e D somam minutos a mais ou erram a passagem da hora."
+ },
+ {
+  "chave": "mt161",
+  "id": "N4-MT-161",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA21",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na malha quadriculada, cada quadradinho é uma unidade de área. Paulo pintou a figura abaixo.",
+  "enunciado": "Qual é a área da figura pintada, em quadradinhos?",
+  "alternativas": [
+   "6",
+   "8",
+   "12",
+   "16"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA21 (nível 1: precisa de apoio). A figura cobre 4 colunas e 2 linhas de quadradinhos: 8 (B). C conta os lados do contorno (perímetro). A e D são contagens erradas.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"200\" fill=\"#fff\"/><rect x=\"60\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"100\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"140\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"60\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"180\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"100\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"140\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"180\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"20\" x2=\"260\" y2=\"20\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"60\" x2=\"260\" y2=\"60\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"140\" x2=\"260\" y2=\"140\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"180\" x2=\"260\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"60\" y1=\"140\" x2=\"100\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"100\" x2=\"60\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"60\" x2=\"140\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"140\" y1=\"60\" x2=\"180\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"60\" x2=\"100\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"180\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"220\" y1=\"100\" x2=\"220\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"140\" x2=\"140\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"140\" y1=\"140\" x2=\"180\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"180\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/></svg>",
+  "figura_descricao": "Malha quadriculada de 6 colunas e 4 linhas. Uma figura retangular pintada de cinza ocupa 4 quadradinhos de comprimento e 2 de altura, no meio da malha."
+ },
+ {
+  "chave": "mt162",
+  "id": "N4-MT-162",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA21",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora falou sobre a área de uma figura desenhada na malha quadriculada.",
+  "enunciado": "O que é a área dessa figura?",
+  "alternativas": [
+   "A quantidade de quadradinhos que cobrem a figura",
+   "A medida da volta da figura",
+   "A quantidade de lados da figura",
+   "A quantidade de cantos da figura"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA21 (nível 1: precisa de apoio). Área é quanto a figura cobre: os quadradinhos dentro dela (A). B é o perímetro. C e D contam elementos da figura, não a superfície."
+ },
+ {
+  "chave": "mt163",
+  "id": "N4-MT-163",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA21",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na malha, cada quadradinho vale 1 unidade de área. Duas metades de quadradinho formam 1 quadradinho inteiro.",
+  "enunciado": "Qual é a área da figura pintada?",
+  "alternativas": [
+   "6",
+   "7",
+   "8",
+   "10"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA21 (nível 2: no caminho). A parte retangular tem 6 quadradinhos inteiros; o \"telhado\" cobre 2 metades, que juntas valem 1: 7 (B). A ignora as metades. C conta cada metade como um inteiro. D conta lados.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"200\" fill=\"#fff\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"20\" x2=\"260\" y2=\"20\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"60\" x2=\"260\" y2=\"60\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"140\" x2=\"260\" y2=\"140\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"180\" x2=\"260\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><polygon points=\"60,140 180,140 180,60 140,60 100,20 60,60\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"3\"/></svg>",
+  "figura_descricao": "Malha quadriculada de 6 colunas e 4 linhas. Uma figura cinza em forma de casinha: a parte de baixo é um retângulo de 3 quadradinhos de largura e 2 de altura; em cima, um telhado triangular ocupa a metade de dois quadradinhos."
+ },
+ {
+  "chave": "mt164",
+  "id": "N4-MT-164",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA21",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na malha quadriculada, Rita desenhou dois retângulos: o retângulo I tem 3 quadradinhos de largura e 4 de altura; o retângulo II tem 2 quadradinhos de largura e 6 de altura.",
+  "enunciado": "O que se pode dizer das áreas dos dois retângulos?",
+  "alternativas": [
+   "A área do I é maior.",
+   "A área do II é maior.",
+   "As duas áreas são iguais.",
+   "Não dá para comparar figuras de formatos diferentes."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA21 (nível 2: no caminho). I: 3 × 4 = 12; II: 2 × 6 = 12: áreas iguais (C). B atrai quem acha que o mais comprido é maior. A atrai quem acha que o mais largo é maior. D é o equívoco de que formatos diferentes não podem ter a mesma área."
+ },
+ {
+  "chave": "mt165",
+  "id": "N4-MT-165",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA21",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Um terreno retangular desenhado na malha quadriculada tem área de 12 quadradinhos.",
+  "enunciado": "Quais podem ser as medidas dos lados desse terreno, em quadradinhos?",
+  "alternativas": [
+   "3 e 4",
+   "5 e 7",
+   "6 e 6",
+   "2 e 10"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA21 (nível 3: avançando). 3 × 4 = 12 (A). B atrai quem soma os lados (5 + 7 = 12). C dá 36 e D dá 20."
+ },
+ {
+  "chave": "mt171",
+  "id": "N4-MT-171",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA16",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A figura mostra um mapa quadriculado do bairro de Lara. Ela sai de casa, anda 3 quadradinhos para a direita e depois 2 quadradinhos para cima.",
+  "enunciado": "Aonde Lara chega?",
+  "alternativas": [
+   "Escola",
+   "Praça",
+   "Padaria",
+   "Posto"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA16 (nível 1: precisa de apoio). 3 para a direita e 2 para cima a partir da casa: Padaria (C). A só anda para a direita. B troca as quantidades (2 para a direita e 3 para cima). D anda para baixo em vez de para cima.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 370\"><rect x=\"0\" y=\"0\" width=\"430\" height=\"370\" fill=\"#fff\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"65\" y1=\"25\" x2=\"65\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"105\" y1=\"25\" x2=\"105\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"145\" y1=\"25\" x2=\"145\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"185\" y1=\"25\" x2=\"185\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"225\" y1=\"25\" x2=\"225\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"265\" y1=\"25\" x2=\"265\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"305\" y1=\"25\" x2=\"305\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"345\" y1=\"25\" x2=\"345\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"25\" x2=\"345\" y2=\"25\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"65\" x2=\"345\" y2=\"65\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"105\" x2=\"345\" y2=\"105\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"145\" x2=\"345\" y2=\"145\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"185\" x2=\"345\" y2=\"185\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"225\" x2=\"345\" y2=\"225\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"265\" x2=\"345\" y2=\"265\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"305\" x2=\"345\" y2=\"305\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"345\" x2=\"345\" y2=\"345\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"65\" cy=\"225\" r=\"7\" fill=\"#000\"/><text x=\"74\" y=\"216\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Casa</text><circle cx=\"185\" cy=\"145\" r=\"7\" fill=\"#000\"/><text x=\"194\" y=\"136\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Padaria</text><circle cx=\"145\" cy=\"105\" r=\"7\" fill=\"#000\"/><text x=\"154\" y=\"96\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Praça</text><circle cx=\"185\" cy=\"225\" r=\"7\" fill=\"#000\"/><text x=\"194\" y=\"216\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Escola</text><circle cx=\"185\" cy=\"305\" r=\"7\" fill=\"#000\"/><text x=\"194\" y=\"296\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Posto</text></svg>",
+  "figura_descricao": "Mapa quadriculado com 8 colunas e 8 linhas. Pontos marcados nos cruzamentos: Casa; Escola, 3 quadradinhos à direita da Casa; Padaria, 3 à direita e 2 acima da Casa; Praça, 2 à direita e 3 acima da Casa; Posto, 3 à direita e 2 abaixo da Casa."
+ },
+ {
+  "chave": "mt172",
+  "id": "N4-MT-172",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA16",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "No mapa da cidade, duas ruas seguem lado a lado e nunca se cruzam, por mais que sejam prolongadas.",
+  "enunciado": "Como se chamam essas duas ruas?",
+  "alternativas": [
+   "Paralelas",
+   "Perpendiculares",
+   "Transversais",
+   "Curvas"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA16 (nível 1: precisa de apoio). Linhas que nunca se cruzam são paralelas (A). B são as que se cruzam formando cantos retos. C cortam outras ruas. D descreve a forma, não a posição."
+ },
+ {
+  "chave": "mt173",
+  "id": "N4-MT-173",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA16",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "No mapa da feira, as colunas têm letras (A, B, C, D, E), da esquerda para a direita, e as linhas têm números (1, 2, 3, 4). Rui está na barraca B3 e anda 2 colunas para a direita, na mesma linha.",
+  "enunciado": "Em que barraca Rui chega?",
+  "alternativas": [
+   "B5",
+   "D3",
+   "D5",
+   "C3"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA16 (nível 2: no caminho). Duas colunas para a direita de B: C, D. A linha continua 3: D3 (B). A muda a linha em vez da coluna. C muda as duas. D anda só uma coluna."
+ },
+ {
+  "chave": "mt174",
+  "id": "N4-MT-174",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA16",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Seu Zé está na praia, de frente para o mar. O farol está à esquerda dele e a igreja, à direita. Ele se vira e fica de costas para o mar.",
+  "enunciado": "Agora, de que lado de Seu Zé está o farol?",
+  "alternativas": [
+   "À esquerda",
+   "À direita",
+   "À frente",
+   "Atrás"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA16 (nível 2: no caminho). Ao virar de costas, esquerda e direita se trocam: o farol passa para a direita (B). A atrai quem não gira junto com o personagem. C e D confundem com frente e costas."
+ },
+ {
+  "chave": "mt175",
+  "id": "N4-MT-175",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA16",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Num mapa quadriculado, a escola está 4 quadradinhos à direita e 3 acima da casa de Ana. A praça está 1 quadradinho à direita e 3 acima da casa de Ana.",
+  "enunciado": "Para ir da praça até a escola, o que Ana deve fazer?",
+  "alternativas": [
+   "Andar 3 quadradinhos para a direita.",
+   "Andar 3 quadradinhos para a esquerda.",
+   "Andar 5 quadradinhos para a direita.",
+   "Andar 3 quadradinhos para cima."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA16 (nível 3: avançando). As duas estão 3 acima da casa (mesma linha). Da coluna 1 até a 4 são 3 para a direita (A). B inverte o sentido. C soma 4 + 1. D confunde a altura com o deslocamento."
+ },
+ {
+  "chave": "mt181",
+  "id": "N4-MT-181",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA17",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Joana guardou seus sapatos numa caixa de papelão.",
+  "enunciado": "Uma caixa de sapatos tem a forma de qual sólido geométrico?",
+  "alternativas": [
+   "Prisma (bloco retangular)",
+   "Pirâmide",
+   "Cone",
+   "Esfera"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA17 (nível 1: precisa de apoio). A caixa tem 6 faces retangulares: é um prisma, o bloco retangular (A). B tem ponta. C e D têm partes arredondadas."
+ },
+ {
+  "chave": "mt182",
+  "id": "N4-MT-182",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA17",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O dado do jogo de tabuleiro tem a forma de um cubo.",
+  "enunciado": "Quantas faces tem um cubo?",
+  "alternativas": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA17 (nível 1: precisa de apoio). O cubo tem 6 faces quadradas, por isso o dado vai de 1 a 6 (B). A conta só as faces de lado. C são os vértices. D são as arestas."
+ },
+ {
+  "chave": "mt183",
+  "id": "N4-MT-183",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA17",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A professora mostrou uma pirâmide de base quadrada, como as do Egito.",
+  "enunciado": "Quantas faces tem essa pirâmide?",
+  "alternativas": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA17 (nível 2: no caminho). 1 base quadrada + 4 faces triangulares = 5 faces (B). A esquece a base. C confunde com o cubo. D são as arestas."
+ },
+ {
+  "chave": "mt184",
+  "id": "N4-MT-184",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA17",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A turma recebeu quatro moldes de papel para recortar e dobrar nas linhas.",
+  "enunciado": "Qual molde forma um cubo?",
+  "alternativas": [
+   "Molde I",
+   "Molde II",
+   "Molde III",
+   "Molde IV"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA17 (nível 2: no caminho). A cruz de 6 quadrados fecha um cubo (B). A forma uma pirâmide de base quadrada. C tem 6 quadrados, mas em linha não fecha: as faces se sobrepõem. D forma um prisma de base triangular.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 210\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"210\" fill=\"#fff\"/><polygon points=\"70,70 110,70 110,110 70,110\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"70,70 110,70 90.0,36\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"110,70 110,110 144,90.0\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"70,110 110,110 90.0,144\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"70,70 70,110 36,90.0\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"90\" y=\"195\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Molde I</text><polygon points=\"224,50 258,50 258,84 224,84\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"190,84 224,84 224,118 190,118\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"224,84 258,84 258,118 224,118\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"258,84 292,84 292,118 258,118\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"292,84 326,84 326,118 292,118\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"224,118 258,118 258,152 224,152\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"258\" y=\"195\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Molde II</text><polygon points=\"352,95 376,95 376,119 352,119\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"376,95 400,95 400,119 376,119\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"400,95 424,95 424,119 400,119\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"424,95 448,95 448,119 424,119\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"448,95 472,95 472,119 448,119\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"472,95 496,95 496,119 472,119\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"424\" y=\"195\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Molde III</text><polygon points=\"530,60 566,60 566,130 530,130\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"566,60 602,60 602,130 566,130\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"602,60 638,60 638,130 602,130\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"566,60 602,60 584.0,29\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"566,130 602,130 584.0,161\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"584\" y=\"195\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Molde IV</text></svg>",
+  "figura_descricao": "Quatro moldes de papel. Molde I: um quadrado com um triângulo encostado em cada lado. Molde II: seis quadrados em forma de cruz. Molde III: seis quadrados iguais enfileirados em uma linha. Molde IV: três retângulos lado a lado, com um triângulo em cima e outro embaixo do retângulo do meio."
+ },
+ {
+  "chave": "mt185",
+  "id": "N4-MT-185",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA17",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Um prisma de base triangular tem 2 bases em forma de triângulo e 3 faces laterais em forma de retângulo.",
+  "enunciado": "Quantas arestas tem esse prisma?",
+  "alternativas": [
+   "6",
+   "9",
+   "12",
+   "5"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA17 (nível 3: avançando). Cada triângulo tem 3 arestas (3 + 3 = 6) e há 3 arestas laterais ligando as bases: 9 (B). A são os vértices (ou só as arestas das bases). C confunde com o cubo. D são as faces."
+ },
+ {
+  "chave": "mt191",
+  "id": "N4-MT-191",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA18",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A professora pediu que os alunos procurassem na sala objetos com cantos em ângulo reto, como o canto de uma porta.",
+  "enunciado": "Qual destes objetos tem cantos em ângulo reto?",
+  "alternativas": [
+   "Uma folha de caderno",
+   "Uma pizza redonda",
+   "Uma moeda",
+   "Uma bola"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA18 (nível 1: precisa de apoio). A folha retangular tem 4 cantos retos (A). B, C e D são redondos: não têm cantos."
+ },
+ {
+  "chave": "mt192",
+  "id": "N4-MT-192",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA18",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O quadro da sala tem a forma de um retângulo.",
+  "enunciado": "Quantos ângulos retos tem um retângulo?",
+  "alternativas": [
+   "2",
+   "3",
+   "4",
+   "Nenhum"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA18 (nível 1: precisa de apoio). Todos os 4 cantos do retângulo são retos (C). A e B contam só parte dos cantos. D atrai quem acha que só o quadrado tem ângulo reto."
+ },
+ {
+  "chave": "mt193",
+  "id": "N4-MT-193",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA18",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Usando o canto de uma folha dobrada, Davi conferiu os ângulos das quatro figuras abaixo.",
+  "enunciado": "Qual figura tem exatamente um ângulo reto?",
+  "alternativas": [
+   "Figura I",
+   "Figura II",
+   "Figura III",
+   "Figura IV"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA18 (nível 2: no caminho). O triângulo II tem um canto reto (embaixo, à esquerda) e dois que não são retos (B). A tem 4 ângulos retos. C não tem nenhum. D tem 2 (os dois do lado esquerdo).",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 670 180\"><rect x=\"0\" y=\"0\" width=\"670\" height=\"180\" fill=\"#fff\"/><polygon points=\"30,40 150,40 150,120 30,120\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"90\" y=\"160\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">I</text><polygon points=\"200,40 200,120 310,120\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"250\" y=\"160\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">II</text><polygon points=\"360,120 470,120 415,30\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"415\" y=\"160\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">III</text><polygon points=\"520,40 590,40 640,120 520,120\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"575\" y=\"160\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">IV</text></svg>",
+  "figura_descricao": "Quatro figuras. I: um retângulo. II: um triângulo com um lado vertical à esquerda e um lado horizontal embaixo, que formam um canto reto. III: um triângulo com a base embaixo e a ponta em cima, no meio, sem canto reto. IV: um quadrilátero com o lado esquerdo vertical, o lado de cima e o de baixo horizontais e o lado direito inclinado."
+ },
+ {
+  "chave": "mt194",
+  "id": "N4-MT-194",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA19",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Bia escreveu as letras A, F, G e J numa folha e colocou um espelho em pé, bem no meio de cada letra, de cima para baixo.",
+  "enunciado": "Qual letra fica igual dos dois lados do espelho, ou seja, tem simetria?",
+  "alternativas": [
+   "A",
+   "F",
+   "G",
+   "J"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA19 (nível 2: no caminho). A letra A tem um eixo de simetria vertical: a metade da esquerda é o reflexo da direita (A). F, G e J não têm: um lado é diferente do outro."
+ },
+ {
+  "chave": "mt195",
+  "id": "N4-MT-195",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA18",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Paulo disse: \"Dá para desenhar um triângulo com dois ângulos retos.\"",
+  "enunciado": "O que se pode dizer da frase de Paulo?",
+  "alternativas": [
+   "Está errada: com dois cantos retos na mesma base, os outros dois lados ficam paralelos e nunca se encontram.",
+   "Está certa: todo triângulo tem dois ângulos retos.",
+   "Está certa, desde que o triângulo seja bem grande.",
+   "Está errada, porque triângulo não tem ângulos."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA18 (nível 3: avançando). Se dois cantos de uma base fossem retos, os dois lados subiriam \"em pé\", paralelos, e não fechariam o triângulo (A). B é falso: a maioria dos triângulos não tem ângulo reto. C: o tamanho não muda os ângulos. D: todo triângulo tem 3 ângulos."
+ },
+ {
+  "chave": "mt201",
+  "id": "N4-MT-201",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA27",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "O gráfico mostra a fruta preferida dos alunos do 4º ano.",
+  "enunciado": "Qual fruta teve mais votos?",
+  "alternativas": [
+   "Banana",
+   "Manga",
+   "Caju",
+   "Goiaba"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA27 (nível 1: precisa de apoio). A coluna mais alta é a da manga, com 12 votos (B). As outras têm 8, 5 e 7 votos.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Fruta preferida do 4º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de votos</text><rect x=\"93.0\" y=\"154.28571428571428\" width=\"69.0\" height=\"125.71428571428571\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Banana</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Manga</text><rect x=\"323.0\" y=\"201.42857142857144\" width=\"69.0\" height=\"78.57142857142857\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Caju</text><rect x=\"438.0\" y=\"170.0\" width=\"69.0\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Goiaba</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título Fruta preferida do 4º ano. Banana tem 8 votos, Manga tem 12, Caju tem 5 e Goiaba tem 7."
+ },
+ {
+  "chave": "mt202",
+  "id": "N4-MT-202",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA27",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "A tabela mostra o número de alunos de cada turma do 4º ano.\n\nTurma | Alunos\n4º A | 28\n4º B | 31\n4º C | 25",
+  "enunciado": "Qual turma tem menos alunos?",
+  "alternativas": [
+   "4º A",
+   "4º B",
+   "4º C",
+   "As três têm o mesmo número."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA27 (nível 1: precisa de apoio). O menor número da tabela é 25, do 4º C (C). B é a turma com mais alunos. A está no meio."
+ },
+ {
+  "chave": "mt203",
+  "id": "N4-MT-203",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA27",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "O gráfico mostra como os alunos do 4º ano chegam à escola.",
+  "enunciado": "Quantos alunos a mais vão a pé do que de ônibus?",
+  "alternativas": [
+   "5",
+   "14",
+   "23",
+   "9"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA27 (nível 2: no caminho). A pé: 14; ônibus: 9; 14 − 9 = 5 (A). B e D são os valores lidos de cada coluna. C soma os dois.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Como chegamos à escola</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"252.5\" x2=\"540\" y2=\"252.5\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"257.5\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"225.0\" x2=\"540\" y2=\"225.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"230.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"197.5\" x2=\"540\" y2=\"197.5\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"202.5\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"170.0\" x2=\"540\" y2=\"170.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"175.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"142.5\" x2=\"540\" y2=\"142.5\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"147.5\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"115.0\" x2=\"540\" y2=\"115.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"120.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"87.5\" x2=\"540\" y2=\"87.5\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"92.5\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">16</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de votos</text><rect x=\"93.0\" y=\"87.5\" width=\"69.0\" height=\"192.5\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">A pé</text><rect x=\"208.0\" y=\"156.25\" width=\"69.0\" height=\"123.75\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ônibus</text><rect x=\"323.0\" y=\"197.5\" width=\"69.0\" height=\"82.5\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bicicleta</text><rect x=\"438.0\" y=\"238.75\" width=\"69.0\" height=\"41.25\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Carro</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título Como chegamos à escola. A pé: 14 alunos. Ônibus: 9. Bicicleta: 6. Carro: 3."
+ },
+ {
+  "chave": "mt204",
+  "id": "N4-MT-204",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA27",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A tabela mostra o esporte preferido dos alunos do 4º ano.\n\n| Futebol | Vôlei\nMeninas | 6 | 9\nMeninos | 10 | 5",
+  "enunciado": "Quantos alunos preferem vôlei?",
+  "alternativas": [
+   "9",
+   "14",
+   "15",
+   "30"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA27 (nível 2: no caminho). Vôlei: 9 meninas + 5 meninos = 14 (B). A lê só as meninas. C soma uma linha (meninos: 10 + 5). D soma a tabela toda."
+ },
+ {
+  "chave": "mt205",
+  "id": "N4-MT-205",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA27",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A turma anotou a temperatura máxima de cada dia da semana em Maceió.\n\nDia | Máxima\nSegunda | 29 °C\nTerça | 31 °C\nQuarta | 30 °C\nQuinta | 27 °C\nSexta | 31 °C",
+  "enunciado": "Qual frase está de acordo com a tabela?",
+  "alternativas": [
+   "Segunda e sexta tiveram a mesma máxima.",
+   "A maior máxima foi 31 °C, na terça e na sexta.",
+   "Quinta-feira foi o dia mais quente.",
+   "A temperatura máxima subiu todos os dias."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF04MA27 (nível 3: avançando). Terça e sexta tiveram 31 °C, a maior da semana (B). A: segunda teve 29. C: quinta teve a menor. D: a máxima caiu na quarta e na quinta."
+ },
+ {
+  "chave": "mt022",
+  "id": "N4-MT-022",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Joana juntou fichas de 3 000, de 500, de 20 e de 7, uma em cima da outra.",
+  "enunciado": "Que número ela formou?",
+  "alternativas": [
+   "3 527",
+   "3 000 527",
+   "3 572",
+   "30 527"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA02 (nível 1: precisa de apoio). 3 000 + 500 + 20 + 7 = 3 527 (A). B escreve a ficha de 3 000 e, ao lado, o resto (527), sem juntar as ordens. C troca dezenas e unidades. D confunde 3 000 com 30 000."
+ },
+ {
+  "chave": "mt051",
+  "id": "N4-MT-051",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A figura mostra as carteiras da sala do 4º ano, organizadas em fileiras.",
+  "enunciado": "Quantas carteiras há na sala?",
+  "alternativas": [
+   "10",
+   "18",
+   "24",
+   "30"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 1: precisa de apoio). São 4 fileiras com 6 carteiras: 4 × 6 = 24 (C). A soma 4 + 6. B conta uma fileira a menos (3 × 6) e D uma a mais (5 × 6).",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"220\" fill=\"#fff\"/><rect x=\"198\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"198\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"198\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"156\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"198\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"114\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"72\" y=\"72\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"30\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"156\" width=\"32\" height=\"26\" fill=\"#bbb\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150\" y=\"210\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Frente da sala</text></svg>",
+  "figura_descricao": "Desenho de carteiras arrumadas em 4 fileiras, com 6 carteiras em cada fileira. Embaixo está escrito: Frente da sala."
+ },
+ {
+  "chave": "mt053",
+  "id": "N4-MT-053",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma caixa tem 12 ovos. O mercadinho recebeu 8 caixas cheias.",
+  "enunciado": "Quantos ovos o mercadinho recebeu?",
+  "alternativas": [
+   "20",
+   "86",
+   "96",
+   "108"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 2: no caminho). 8 × 12 = 96 (C). A soma 8 + 12. B esquece o \"vai um\" de 8 × 2 = 16 (fica 80 + 6). D conta uma caixa a mais (9 × 12)."
+ },
+ {
+  "chave": "mt054",
+  "id": "N4-MT-054",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA06",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um pacote de biscoito custa R$ 3. A escola comprou 15 pacotes para o lanche.",
+  "enunciado": "Quanto a escola gastou?",
+  "alternativas": [
+   "R$ 18",
+   "R$ 48",
+   "R$ 45",
+   "R$ 30"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA06 (nível 2: no caminho). 15 × 3 = 45 (C). A soma 15 + 3. B conta um pacote a mais (16 × 3). D conta só 10 pacotes (10 × 3)."
+ },
+ {
+  "chave": "mt085",
+  "id": "N4-MT-085",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA08",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "A cantina monta kits com 1 suco, 1 sanduíche e 1 fruta. Há 2 sucos, 3 sanduíches e 2 frutas.",
+  "enunciado": "Quantos kits diferentes a cantina pode montar?",
+  "alternativas": [
+   "7",
+   "8",
+   "12",
+   "18"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA08 (nível 3: avançando). 2 sucos × 3 sanduíches = 6 combinações; cada uma combina com 2 frutas: 6 × 2 = 12 (C). A soma tudo (2 + 3 + 2). B multiplica sucos e sanduíches (6) e soma as frutas em vez de multiplicar. D multiplica 2 × 3 × 3."
+ },
+ {
+  "chave": "mt101",
+  "id": "N4-MT-101",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na balança da sala, de um lado há 12 tampinhas e um saquinho fechado; do outro lado, 20 tampinhas. A balança está equilibrada: 12 + ___ = 20.",
+  "enunciado": "Quantas tampinhas há no saquinho?",
+  "alternativas": [
+   "8",
+   "12",
+   "32",
+   "20"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 1: precisa de apoio). O que falta para 12 chegar a 20: 8 (A). B repete o 12. C soma 12 + 20. D copia o total do outro prato."
+ },
+ {
+  "chave": "mt103",
+  "id": "N4-MT-103",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Rita tinha 50 figurinhas. Deu algumas para o irmão e ficou com 18. A professora escreveu a conta 50 − ___ = 18 para descobrir quantas ela deu.",
+  "enunciado": "Quantas figurinhas Rita deu para o irmão?",
+  "alternativas": [
+   "32",
+   "38",
+   "42",
+   "68"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 2: no caminho). 50 − 32 = 18 (A). B e C são erros de troca na subtração 50 − 18. D soma 50 + 18."
+ },
+ {
+  "chave": "mt104",
+  "id": "N4-MT-104",
+  "componente": "MT",
+  "ano_avaliado": "4º ano",
+  "descritor_codigo": "EF04MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Seu João repartiu 36 mangas igualmente em caixas, e cada caixa ficou com 4 mangas. Ele anotou: 36 ÷ ___ = 4.",
+  "enunciado": "Em quantas caixas ele repartiu as mangas?",
+  "alternativas": [
+   "6",
+   "8",
+   "9",
+   "32"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF04MA15 (nível 2: no caminho). 36 ÷ 9 = 4, porque 9 × 4 = 36 (C). A e B erram a tabuada. D subtrai 36 − 4."
+ }
+]

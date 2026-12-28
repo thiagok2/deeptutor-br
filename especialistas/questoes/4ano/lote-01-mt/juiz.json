@@ -1,0 +1,402 @@
+{
+ "mt011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Leitura de número até dezenas de milhar; distratores com erros de ordem plausíveis."
+ },
+ "mt012": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Escrita com algarismos a partir do extenso; zero intercalado bem explorado."
+ },
+ "mt013": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Comparação/ordenação de preços; 38 090 é o menor; nota correta."
+ },
+ "mt014": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Localização entre dois milhares na reta; distratores de fronteira bons."
+ },
+ "mt015": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Maior número com 5 cartões (97 310); B é de fato o menor possível sem zero à frente."
+ },
+ "mt021": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Valor posicional do 4 em 6 482 = 400; direto."
+ },
+ "mt022": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "distratores_ok: a nota diz que B (35 207) 'escreve os números das fichas lado a lado', mas isso daria 3 000 500 20 7, não 35 207. Corrigir a nota de B (ex.: 'põe um zero a mais, deslocando as dezenas e unidades') ou trocar B por 3 000 527 (junta 3 000 com 527)."
+ },
+ "mt023": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Decomposição de 50 408 em potências de 10; distratores de ordem corretos."
+ },
+ "mt024": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Composição 7 209 a partir de decomposição; zero nas dezenas bem explorado."
+ },
+ "mt025": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Charada de ordens com dois zeros; 40 603 correto; nível 3 aceitável."
+ },
+ "mt031": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "238 + 145 = 383; 373 é o erro do 'vai um'."
+ },
+ "mt032": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "500 − 260 = 240; C (360) é menor do maior, B (340) é esquecer de diminuir a centena emprestada (a nota agrupa os dois, aceitável)."
+ },
+ "mt033": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Estimativa por arredondamento à centena: 1 500 + 1 500 = 3 000; distratores conferem."
+ },
+ "mt034": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "1 250 + 380 − 400 = 1 230; B, C e D conferem com a nota."
+ },
+ "mt035": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Diferença por completamento (20 + 205 = 225); nível 3 na fronteira, mas aceitável por exigir entender a estratégia."
+ },
+ "mt041": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Relação multiplicação/divisão: 56 ÷ 8 = 7."
+ },
+ "mt042": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Prova real da subtração: 217 + 128 = 345."
+ },
+ "mt043": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Operação inversa: 400 − 135 = 265."
+ },
+ "mt044": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "84 ÷ 6 = 14 como inversa da multiplicação."
+ },
+ "mt045": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Desfazer duas operações: (50 − 10) ÷ 4 = 10; B, C e D conferem."
+ },
+ "mt051": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "distratores_ok: com 4 fileiras de 6, uma fileira a menos/a mais dá 18/30, não 20/28 (20 e 28 são uma coluna de 4 a menos/a mais). Trocar B e D por 18 e 30, ou corrigir a nota para 'contam uma coluna de 4 carteiras a menos ou a mais'. Figura confere (4×6, frente embaixo)."
+ },
+ "mt052": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Parcelas iguais: 7 × 5 = 35; distratores plausíveis."
+ },
+ "mt053": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "distratores_ok: a nota diz '8 e 16 viram 812', mas 8 e 16 lado a lado dão 816. Trocar D por 816 ou corrigir a nota para 'escreve 8 e 12 lado a lado'."
+ },
+ "mt054": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "distratores_ok: a nota de D ('multiplica por 18, errando a contagem') não descreve erro real (54 = 3 × 18, usando 15 + 3). Corrigir a nota para 'inverte os algarismos de 45' ou trocar D por 30 (conta só 10 pacotes); B (35, 'junta 3 e 5') também é fraco, pode virar 48 (16 pacotes)."
+ },
+ "mt055": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Proporcionalidade: 12 pessoas = 3 × 4, então 9 ovos; distratores bons."
+ },
+ "mt061": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Comutatividade: 5 × 8 = 8 × 5."
+ },
+ "mt062": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Distributiva: 60 + 30 = 90."
+ },
+ "mt063": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Distributiva 7 × (20 + 1); distratores com erros típicos."
+ },
+ "mt064": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Associativa: 25 × 4 × 3 = 300; D (375) é fraco mas a conta da nota confere."
+ },
+ "mt065": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Compensação metade/dobro (9 × 50 = 450); D correto (59 e 43)."
+ },
+ "mt071": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Repartição equitativa: 32 ÷ 4 = 8."
+ },
+ "mt072": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Significado de medida: 30 ÷ 6 = 5."
+ },
+ "mt073": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Interpretação do resto: 5 vans."
+ },
+ "mt074": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Divisor de dois algarismos: 96 ÷ 12 = 8."
+ },
+ "mt075": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Compara 75 ÷ 15 e 60 ÷ 12 (ambos 5); boa análise."
+ },
+ "mt081": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Combinação 3 × 2 = 6."
+ },
+ "mt082": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Combinação 2 × 4 = 8."
+ },
+ "mt083": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Combinação 3 × 4 = 12 com tabela."
+ },
+ "mt084": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Caminhos 4 × 3 = 12."
+ },
+ "mt085": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "distratores_ok: a nota diz que B (8) 'esquece um dos grupos e soma', mas esquecer um grupo e somar dá 4 ou 5; 8 vem de 2 × 3 + 2 (multiplica dois grupos e soma o terceiro). Corrigir a nota de B."
+ },
+ "mt091": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Sequência de múltiplos de 5: próximo é 25."
+ },
+ "mt092": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Regularidade de 3 em 3."
+ },
+ "mt093": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Termo faltante de 4 em 4: 16."
+ },
+ "mt094": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Múltiplos de 6 nos minutos: só 7h24; contexto bom."
+ },
+ "mt095": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Múltiplo comum de 4 e 6 entre 20 e 30: 24; nota confere."
+ },
+ "mt101": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "distratores_ok: a nota diz que C (22) e D (32) 'somam', mas só D é 12 + 20; 22 não vem de erro identificável. Trocar C por 28 (soma 20 + 8 por engano) ou por 18, ou explicar C de outro jeito; ajustar a nota."
+ },
+ "mt102": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Número desconhecido: 7 × 6 = 42."
+ },
+ "mt103": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "50 − 32 = 18; distratores de troca plausíveis (42 e 38)."
+ },
+ "mt104": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "36 ÷ 9 = 4."
+ },
+ "mt105": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Igualdade com operação nos dois lados: 40 = 30 + 10; bom nível 3."
+ }
+}

@@ -11,7 +11,13 @@
     "caminho": "recortar preços de encartes (carros, motos, casas) e colocar em ordem do menor para o maior; escrever dois deles por extenso.",
     "avancando": "com os algarismos 3, 0, 7, 5 e 1, formar o maior e o menor número possível e explicar a estratégia; achar o número que fica no meio dos dois na reta."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-011",
+    "N4-MT-012",
+    "N4-MT-013",
+    "N4-MT-014",
+    "N4-MT-015"
+   ]
   },
   {
    "numero": 2,
@@ -22,7 +28,13 @@
     "caminho": "escrever 5 números de quatro e cinco algarismos de três jeitos: 4 352 = 4 000 + 300 + 50 + 2 = 4 × 1 000 + 3 × 100 + 5 × 10 + 2.",
     "avancando": "\"sou um número com 7 dezenas de milhar, nenhuma unidade de milhar, 3 centenas e 25 unidades\": descobrir e criar charadas parecidas para os colegas."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-021",
+    "N4-MT-022",
+    "N4-MT-023",
+    "N4-MT-024",
+    "N4-MT-025"
+   ]
   },
   {
    "numero": 3,
@@ -33,7 +45,13 @@
     "caminho": "problemas de duas etapas (comprou, gastou, ganhou); estimar, calcular com a conta armada e comparar com a estimativa.",
     "avancando": "dado um resultado (ex.: 2 450), criar um problema de duas etapas que chegue nele e trocar com o colega."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-031",
+    "N4-MT-032",
+    "N4-MT-033",
+    "N4-MT-034",
+    "N4-MT-035"
+   ]
   },
   {
    "numero": 4,
@@ -44,7 +62,13 @@
     "caminho": "resolver subtrações e conferir cada uma com uma adição; fazer o mesmo com multiplicação e divisão da tabuada.",
     "avancando": "\"pensei um número, multipliquei por 6 e somei 4: deu 40\". Descobrir desfazendo os passos e criar outra."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-041",
+    "N4-MT-042",
+    "N4-MT-043",
+    "N4-MT-044",
+    "N4-MT-045"
+   ]
   },
   {
    "numero": 5,
@@ -55,7 +79,13 @@
     "caminho": "problemas de carteiras em fileiras, caixas de ovos e pacotes de figurinhas, com desenho na malha e conta.",
     "avancando": "receita para 4 pessoas: calcular para 8, 12 e 20 pessoas e explicar o que mudou."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-051",
+    "N4-MT-052",
+    "N4-MT-053",
+    "N4-MT-054",
+    "N4-MT-055"
+   ]
   },
   {
    "numero": 6,
@@ -66,7 +96,13 @@
     "caminho": "cálculo mental em dupla: 25 × 4, 12 × 5, 7 × 21; cada um explica como decompôs.",
     "avancando": "achar dois jeitos diferentes de calcular 18 × 25 sem armar a conta e dizer qual é mais rápido."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-061",
+    "N4-MT-062",
+    "N4-MT-063",
+    "N4-MT-064",
+    "N4-MT-065"
+   ]
   },
   {
    "numero": 7,
@@ -77,7 +113,13 @@
     "caminho": "problemas com resto (45 alunos, vans de 10 lugares) e discussão do que fazer com quem sobra.",
     "avancando": "divisões por 12 e por 15 (caixas de ovos, dúzias), com estimativa antes da conta."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-071",
+    "N4-MT-072",
+    "N4-MT-073",
+    "N4-MT-074",
+    "N4-MT-075"
+   ]
   },
   {
    "numero": 8,
@@ -88,7 +130,13 @@
     "caminho": "tabela de dupla entrada com 4 camisetas e 3 bermudas; escrever a multiplicação que conta tudo.",
     "avancando": "3 sabores de suco, 4 de sanduíche e 2 sobremesas: quantos lanches completos? Explicar o desenho em árvore."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-081",
+    "N4-MT-082",
+    "N4-MT-083",
+    "N4-MT-084",
+    "N4-MT-085"
+   ]
   },
   {
    "numero": 9,
@@ -99,7 +147,13 @@
     "caminho": "completar sequências de 3 em 3, 4 em 4 e 6 em 6 e achar o termo que falta no meio.",
     "avancando": "descobrir números que aparecem ao mesmo tempo na sequência do 4 e na do 6 até 60 e explicar o padrão."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-091",
+    "N4-MT-092",
+    "N4-MT-093",
+    "N4-MT-094",
+    "N4-MT-095"
+   ]
   },
   {
    "numero": 10,
@@ -110,7 +164,13 @@
     "caminho": "igualdades com as quatro operações: ___ × 6 = 42; 50 − ___ = 18; 36 ÷ ___ = 4.",
     "avancando": "usar a ideia da balança (EF04MA14): 25 + 15 = 30 + ___; explicar por que somar o mesmo dos dois lados não muda a igualdade."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-101",
+    "N4-MT-102",
+    "N4-MT-103",
+    "N4-MT-104",
+    "N4-MT-105"
+   ]
   },
   {
    "numero": 11,
@@ -121,7 +181,13 @@
     "caminho": "marcar 1/2, 1/4 e 1/10 numa reta de 0 a 1 desenhada; dizer qual é maior e por quê.",
     "avancando": "\"repartir uma pizza entre 3 ou entre 5: em qual o pedaço é maior?\" Explicar com desenho e com a reta."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-111",
+    "N4-MT-112",
+    "N4-MT-113",
+    "N4-MT-114",
+    "N4-MT-115"
+   ]
   },
   {
    "numero": 12,
@@ -132,7 +198,13 @@
     "caminho": "ler e escrever preços com centavos (R$ 2,05; R$ 2,50) e montar cada um com moedas.",
     "avancando": "ordenar preços com vírgula e explicar por que R$ 3,09 é menos que R$ 3,10."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-121",
+    "N4-MT-122",
+    "N4-MT-123",
+    "N4-MT-124",
+    "N4-MT-125"
+   ]
   },
   {
    "numero": 13,
@@ -143,7 +215,13 @@
     "caminho": "compras com dois ou três itens e preços com centavos; calcular total e troco.",
     "avancando": "comparar duas lojas (preço cheio e com desconto) e escrever qual compra é melhor e por quê."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-131",
+    "N4-MT-132",
+    "N4-MT-133",
+    "N4-MT-134",
+    "N4-MT-135"
+   ]
   },
   {
    "numero": 14,
@@ -154,7 +232,13 @@
     "caminho": "estimar e depois medir a sala em metros; ler a massa e a capacidade em rótulos de embalagens.",
     "avancando": "medir o perímetro da quadra ou do pátio e converter metros em centímetros; dizer quanto falta para 1 km."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-141",
+    "N4-MT-142",
+    "N4-MT-143",
+    "N4-MT-144",
+    "N4-MT-145"
+   ]
   },
   {
    "numero": 15,
@@ -165,7 +249,13 @@
     "caminho": "calcular a duração de atividades que passam da hora cheia (de 7h50 a 8h20) com a reta do tempo.",
     "avancando": "montar a programação de uma festa da turma com início, duração de cada atividade e horário de término."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-151",
+    "N4-MT-152",
+    "N4-MT-153",
+    "N4-MT-154",
+    "N4-MT-155"
+   ]
   },
   {
    "numero": 16,
@@ -176,7 +266,13 @@
     "caminho": "figuras com metades de quadradinho; juntar duas metades e contar.",
     "avancando": "desenhar três \"terrenos\" de formatos diferentes com área 12 e comparar os perímetros."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-161",
+    "N4-MT-162",
+    "N4-MT-163",
+    "N4-MT-164",
+    "N4-MT-165"
+   ]
   },
   {
    "numero": 17,
@@ -187,7 +283,13 @@
     "caminho": "caminho em malha quadriculada com setas; escrever o trajeto de um ponto a outro.",
     "avancando": "planta da escola: descrever o caminho da sala à cantina usando \"paralela\" e \"perpendicular\"."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-171",
+    "N4-MT-172",
+    "N4-MT-173",
+    "N4-MT-174",
+    "N4-MT-175"
+   ]
   },
   {
    "numero": 18,
@@ -198,7 +300,13 @@
     "caminho": "montar um prisma e uma pirâmide a partir de moldes e preencher uma tabela de faces, vértices e arestas.",
     "avancando": "escolher entre 4 moldes quais fecham um cubo e explicar por que os outros não fecham."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-181",
+    "N4-MT-182",
+    "N4-MT-183",
+    "N4-MT-184",
+    "N4-MT-185"
+   ]
   },
   {
    "numero": 19,
@@ -209,7 +317,13 @@
     "caminho": "marcar os ângulos retos de figuras desenhadas, inclusive giradas; completar uma figura simétrica na malha.",
     "avancando": "desenhar um polígono com exatamente 2 ângulos retos e uma figura com 2 eixos de simetria."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-191",
+    "N4-MT-192",
+    "N4-MT-193",
+    "N4-MT-194",
+    "N4-MT-195"
+   ]
   },
   {
    "numero": 20,
@@ -220,7 +334,13 @@
     "caminho": "tabela de dupla entrada (meninos e meninas, meio de transporte) e perguntas de comparação.",
     "avancando": "fazer uma pesquisa na escola, montar tabela e gráfico de colunas e escrever três frases com o que se descobriu."
    },
-   "questoes": []
+   "questoes": [
+    "N4-MT-201",
+    "N4-MT-202",
+    "N4-MT-203",
+    "N4-MT-204",
+    "N4-MT-205"
+   ]
   }
  ]
 }

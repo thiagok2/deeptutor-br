@@ -1,0 +1,466 @@
+{
+ "mt111": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: figura com 4 partes iguais e 1 pintada; 1/4 correto."
+ },
+ "mt112": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt113": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt114": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: reta de 0 a 1 em 4 partes, P na primeira marca; 1/4 correto."
+ },
+ "mt115": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "Nota errada no distrator B: Beto, Caio, Ana segue os denominadores 10, 4, 2 (do maior para o menor), não 'ordem crescente'. Corrigir para: 'B ordena pelos denominadores do maior para o menor, como se 1/10 fosse o maior pedaço'."
+ },
+ "mt121": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt122": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt123": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt124": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt125": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": false,
+  "mesmo_bloom": false,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Tarefa direta de um passo (o texto já diz que 1 real = 100 centavos): não é nível 3 nem ANALISAR. Reclassificar como nível 2/ENTENDER ou tornar desafio (ex.: que fração de R$ 1,00 são 3 moedas de 10 centavos, ou quanto vale 1/10 de R$ 1,00 em moedas)."
+ },
+ "mt131": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt132": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "Nota errada no distrator C: 44 = 50 − 6 desconta só o pão de queijo, não o suco (50 − 4 = 46). Corrigir a nota para 'C desconta só o pão de queijo'."
+ },
+ "mt133": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "Nota do distrator B não explica o 1,25 ('só 2,50 + 1,25' não é o erro). O erro real é subtrair ao contrário nos centavos sem troca: 5,00 − 4,25 → 25 − 00 = 25 e 5 − 4 = 1 = 1,25. Reescrever a nota de B (e detalhar D: 0,85)."
+ },
+ "mt134": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt135": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt141": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt142": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt143": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt144": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt145": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt151": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: ponteiros em 9h30 conforme a figura (o algarismo 6 fica um pouco encoberto pelo ponteiro, mas legível)."
+ },
+ "mt152": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt153": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt154": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt155": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "Nota do distrator B ('soma só 70 minutos') não corresponde a erro real: nenhuma soma de duas atividades dá 70. 15h40 vem de somar 1h40 a 14h, esquecendo os 30 minutos. Corrigir a nota de B e explicar C (16h40) e D (17h10) por erros concretos ou trocar esses valores."
+ },
+ "mt161": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: retângulo 4x2 na figura, área 8; 12 é o perímetro."
+ },
+ "mt162": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt163": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: 6 quadradinhos + telhado de base 2 e altura 1 (duas metades) = 7. Nota do D ('conta lados') é vaga, mas aceitável."
+ },
+ "mt164": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt165": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt171": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: posições do mapa batem com a descrição; Padaria correto."
+ },
+ "mt172": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt173": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt174": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt175": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt181": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt182": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt183": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt184": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: figura mostra pirâmide (I), cruz de cubo (II), 6 em linha (III) e prisma triangular (IV)."
+ },
+ "mt185": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt191": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt192": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt193": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: só o triângulo II tem exatamente um ângulo reto; IV tem dois."
+ },
+ "mt194": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt195": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere; distrator B é pouco plausível, mas a questão se sustenta."
+ },
+ "mt201": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: gráfico com Banana 8, Manga 12, Caju 5, Goiaba 7."
+ },
+ "mt202": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt203": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: 14 − 9 = 5. Detalhe: eixo do gráfico diz 'Número de votos' onde caberia 'Número de alunos' (não impede)."
+ },
+ "mt204": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt205": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt022": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt051": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: figura 4 fileiras x 6 = 24."
+ },
+ "mt053": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt054": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt085": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt101": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ },
+ "mt103": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_4ano": true,
+  "motivo": "Nota diz que B e C são 'erros de troca em 50 − 18', mas 42 = 50 − 8 (ignora a dezena do 18), não erro de troca. Trocar C por 48 (subtrai 8 − 0 ao contrário) ou corrigir a nota: 'C subtrai só o 8'."
+ },
+ "mt104": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_4ano": true,
+  "motivo": "Confere: habilidade, nível, Bloom, gabarito e distratores corretos."
+ }
+}

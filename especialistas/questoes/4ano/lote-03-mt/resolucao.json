@@ -1,0 +1,44 @@
+{
+ "mt103": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50-32=18"
+ },
+ "mt115": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/2>1/4>1/10"
+ },
+ "mt125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "30-3=27"
+ },
+ "mt132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50-10=40"
+ },
+ "mt133": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5,00-4,25=0,75"
+ },
+ "mt155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "100 min após 14h30"
+ },
+ "mt162": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "definição de área"
+ }
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "chave": "lp152",
+  "texto_base": "Poema\n\nA lua é uma bola de queijo\npendurada no céu.\nO gato olha com desejo,\nem cima do muro, ao léu.",
+  "enunciado": "No poema, a lua é comparada a:",
+  "alternativas": [
+   "uma bola de queijo.",
+   "um gato.",
+   "um chapéu.",
+   "o céu."
+  ]
+ },
+ {
+  "chave": "lp174",
+  "texto_base": "Bilhete com um erro\n\n\"Amanhã vamos à praia. Leve os óculos, a garafa de suco e o boné.\"",
+  "enunciado": "Qual palavra do bilhete está escrita de forma errada?",
+  "alternativas": [
+   "praia",
+   "garafa",
+   "óculos",
+   "Amanhã"
+  ]
+ }
+]
