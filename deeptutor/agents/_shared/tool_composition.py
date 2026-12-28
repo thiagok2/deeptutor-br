@@ -82,6 +82,9 @@ _ALWAYS_ON_TOOLS: tuple[str, ...] = (
     "github",
     "ask_user",
     "cron",
+    # Fork EduTrilha: o banco de questões dos parceiros. Só estar em CONFIGURABLE_BUILTIN_TOOL_NAMES não monta a
+    # ferramenta; o ``builtin_whitelist`` do parceiro tira de quem não a tem (spec 20261227-1700, achado de 28/12).
+    "banco_questoes",
 )
 
 # Built-ins that survive an exclusive knowledge capability when other KBs are

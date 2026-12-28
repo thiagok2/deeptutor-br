@@ -78,7 +78,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 - [x] 13. `parametros.json` com as duas entradas do 5º. Gerar as almas (`montar_alma.py`) e aplicar o bloco de fonte.
   `mapa_parceiros.json` com MT 5 e LP 5.
   - _Requirements: R1, R7; Design: D3, D4_
-- [ ] 14. Criar os parceiros e as bases do 5º **pela tela** (roteiros 01 e 02), junto com o Thiago. Testar 5 perguntas por
+- [x] 14. Criar os parceiros e as bases do 5º **pela tela** (roteiros 01 e 02), junto com o Thiago. Testar 5 perguntas por
   parceiro no gpt-4.1-mini.
   - _Requirements: R1, R10; Design: D4_
   - 28/12: criados localmente junto com os anos leves (ver tarefa 27).
@@ -182,14 +182,25 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     sem prática passaram a usar o 2º.
   - 6º ano (28/12): MT 100 (lotes 01–03) e LP 100 (lotes 01–04) em `especialistas/questoes/6ano/`, só no banco local; ids nas quinzenas; 6º aberto em
     `ANOS_COM_PRATICA`, que agora vai do 3º ao 9º.
-- [ ] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
+- [x] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
   - _Requirements: R2, R10_
   - 28/12: criados no Tutor local pelo Claude (com ok do Thiago), por `scripts/criar_parceiros_por_ano.py`: 16 bases
     indexadas (5º, 1º–4º, 6º–8º; MT e LP) e 16 parceiros pela API local, no usuário do Thiago, base do ano + `comum`,
     ferramentas e modelo do parceiro do 9º (1º e 2º sem `banco_questoes`), ligados. Piloto no 4º MT achou dois defeitos,
     corrigidos em 1461260d9: o banco só achava questões com o ano escrito "4º ano" ao pé da letra (agora normaliza), e a
     busca na base não distinguia "quinzena 3" das outras (agora a quinzena da vez entra no contexto da conversa).
-    Perguntas-teste no gpt-4.1-mini: depois de reiniciar o servidor local.
+    Perguntas-teste no gpt-4.1-mini (28/12, `criar_parceiros_por_ano.py rodar`, pelo servidor local; 5 por parceiro do
+    5º, 3 pelos outros): rodada 1, 39/52; rodada 4, **47/52**. Achados e correções no caminho:
+    - `banco_questoes` **nunca era montada** para o modelo: estava só em `CONFIGURABLE_BUILTIN_TOOL_NAMES`, e o upstream
+      hoje monta só as sempre ligadas e as condicionais. No 5º e 9º não aparecia porque, com estação, o caderno já vem no
+      contexto (`bloco_do_pedido`). Agora está em `_ALWAYS_ON_TOOLS` (arquivo do upstream, na tabela do
+      `como-estender-o-fork.md`, com teste); o `builtin_whitelist` tira dos parceiros do 1º e 2º ano.
+    - A ferramenta deduz o ano do código da BNCC quando o modelo não manda (EF04MA03 → 4º; EF35LP04 → 3º a 5º).
+    - Almas: código pedido só é descrito se aparece igual no trecho da busca; no ano leve, questão do banco abre com o
+      `[ID]`; no ano de conteúdo, pedido de prova é recusado e vira atividade de observação.
+    - Restam, como variação do gpt-4.1-mini: 3 de 10 parceiros leves entregaram as questões do banco sem o `[ID]`; o
+      parceiro de MT do 5º ainda descreve o código inexistente EF05MA99; o de LP do 2º, uma vez, trocou a recusa da receita
+      por uma atividade de leitura de receitas. Respostas em `build/parceiros-por-ano/rodada4.json` (fora do git).
 
 ## Entrega 6: anos de conteúdo (R5)
 
@@ -202,7 +213,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     **Saveal** (entra no Índice Criança Alfabetizada e no IQEAL); as bases do 2º ano ligam cada descritor da matriz do
     Saveal 2024 (`drive/Saveal/`) às habilidades e quinzenas. Teste
     `test_anos_de_conteudo_tem_alma_de_conteudo_mapa_e_20_quinzenas_so_da_turma`.
-- [ ] 29. Criar os parceiros pela tela e conferir que a turma de 1º ou 2º ano não tem Prática nem quiz (P4).
+- [x] 29. Criar os parceiros pela tela e conferir que a turma de 1º ou 2º ano não tem Prática nem quiz (P4).
   - _Requirements: R5_
   - 28/12: criados localmente junto com os anos leves (ver tarefa 27).
 

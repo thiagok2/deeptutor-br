@@ -72,14 +72,26 @@ def _cadernos(acao: str, kw: dict[str, Any]) -> tuple[bool, str]:
     return True, cadernos.folhas(str(kw.get("titulo") or "Caderno de questões"), cid, qs) + aviso
 
 
-def _ano(valor: Any) -> str:
-    """O ano como o banco grava ("4º ano"), venha como vier do modelo ("4", "4º Ano", "4o ano"); sem ano, o 9º.
+def _anos(valor: Any, descritor: str | None) -> list[str]:
+    """Os anos em que buscar, como o banco grava ("4º ano").
 
-    O modelo nem sempre copia "4º ano" ao pé da letra, e a busca exata devolvia zero questões (achado de 28/12 nos
-    parceiros leves; no 9º não aparecia porque o padrão já é "9º ano")."""
-    from deeptutor.edutrilha.pratica.anos import ano_avaliado
+    Com ano: ele, venha como vier do modelo ("4", "4º Ano", "4o ano"). Sem ano e com código da BNCC: o ano do código
+    (EF04MA03 → 4º; EF35LP04 → 3º, 4º e 5º; EF89LP04 → 8º e 9º). Sem nada: o 9º. Achado de 28/12 nos parceiros leves:
+    o modelo escrevia o ano de outro jeito ou nem mandava, e a busca exata devolvia zero questões.
+    """
+    import re
 
-    return ano_avaliado(str(valor or ""))
+    from deeptutor.edutrilha.pratica.anos import ano_avaliado, numero_do_ano
+
+    if numero_do_ano(str(valor or "")):
+        return [ano_avaliado(str(valor))]
+    codigo = re.fullmatch(r"EF(\d)(\d)[A-Z]{2}\d{2}", str(descritor or "").upper())
+    if codigo:
+        primeiro, ultimo = int(codigo.group(1)), int(codigo.group(2))
+        if primeiro == 0:
+            return [f"{ultimo}º ano"]
+        return [f"{n}º ano" for n in range(primeiro, ultimo + 1)]
+    return ["9º ano"]
 
 
 def executar(**kw: Any) -> tuple[bool, str]:
@@ -103,15 +115,21 @@ def executar(**kw: Any) -> tuple[bool, str]:
     if bloom and bloom not in BLOOM:
         return False, f"`bloom` deve ser um de: {', '.join(BLOOM)}."
     nivel = kw.get("nivel")
-    achadas = repositorio.buscar(
-        componente=componente,
-        ano_avaliado=_ano(kw.get("ano")),
-        descritor_codigo=(str(kw["descritor"]).upper() if kw.get("descritor") else None),
-        nivel=int(nivel) if nivel not in (None, "") else None,
-        bloom=bloom,
-        excluir_ids=[str(i).strip("[]") for i in (kw.get("excluir_ids") or [])],
-        limite=int(kw.get("quantidade") or 10),
-    )
+    descritor = str(kw["descritor"]).upper() if kw.get("descritor") else None
+    limite = int(kw.get("quantidade") or 10)
+    achadas: list[Questao] = []
+    for ano in _anos(kw.get("ano"), descritor):
+        if len(achadas) >= limite:
+            break
+        achadas += repositorio.buscar(
+            componente=componente,
+            ano_avaliado=ano,
+            descritor_codigo=descritor,
+            nivel=int(nivel) if nivel not in (None, "") else None,
+            bloom=bloom,
+            excluir_ids=[str(i).strip("[]") for i in (kw.get("excluir_ids") or [])] + [q.id for q in achadas],
+            limite=limite - len(achadas),
+        )
     if not achadas:
         return True, "Nenhuma questão encontrada com esses filtros. Relaxe o nível ou o Bloom, ou gere uma questão nova."
     return True, f"{len(achadas)} questão(ões):\n\n" + "\n\n---\n\n".join(formatar(q) for q in achadas)
@@ -130,7 +148,7 @@ class BancoQuestoesTool(BaseTool):
             parameters=[
                 ToolParameter(name="acao", type="string", description="buscar (padrão), ver, montar_caderno, caderno ou meus_cadernos.", required=False, enum=list(ACOES)),
                 ToolParameter(name="componente", type="string", description="MT ou LP (obrigatório em buscar).", required=False, enum=["MT", "LP"]),
-                ToolParameter(name="ano", type="string", description="Ano da turma, ex.: '4º ano'. Padrão '9º ano'.", required=False),
+                ToolParameter(name="ano", type="string", description="Ano da turma, ex.: '4º ano'. Sem ano, vale o do código da BNCC (EF04MA03: 4º); sem os dois, o 9º.", required=False),
                 ToolParameter(name="descritor", type="string", description="Código do descritor, ex.: D15.", required=False),
                 ToolParameter(name="nivel", type="integer", description="Nível da escala.", required=False),
                 ToolParameter(name="bloom", type="string", description="Degrau de Bloom.", required=False, enum=list(BLOOM)),

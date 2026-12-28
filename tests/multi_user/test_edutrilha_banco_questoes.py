@@ -49,14 +49,30 @@ def test_buscar_repassa_filtros(monkeypatch):
     assert visto["bloom"] == "APLICAR" and visto["limite"] == 3 and visto["excluir_ids"] == ["MT9-X"]
 
 
-@pytest.mark.parametrize("ano, esperado", [("4º ano", "4º ano"), ("4", "4º ano"), ("4º Ano B", "4º ano"),
-                                           ("7o ano", "7º ano"), (None, "9º ano"), ("", "9º ano")])
-def test_buscar_normaliza_o_ano(monkeypatch, ano, esperado):
-    """O modelo escreve o ano de vários jeitos; o banco grava "4º ano" (achado de 28/12 nos parceiros leves)."""
-    visto = {}
-    monkeypatch.setattr(repositorio, "buscar", lambda **kw: visto.update(kw) or [_q()])
-    ferramenta.executar(componente="MT", ano=ano)
-    assert visto["ano_avaliado"] == esperado
+@pytest.mark.parametrize("ano, descritor, esperado", [
+    ("4º ano", None, ["4º ano"]), ("4", None, ["4º ano"]), ("4º Ano B", "EF35LP04", ["4º ano"]), ("7o ano", None, ["7º ano"]),
+    (None, None, ["9º ano"]), ("", "D15", ["9º ano"]),
+    (None, "EF04MA03", ["4º ano"]), ("", "ef07ma04", ["7º ano"]),
+    (None, "EF35LP04", ["3º ano", "4º ano", "5º ano"]), (None, "EF89LP04", ["8º ano", "9º ano"]),
+])
+def test_buscar_normaliza_ou_deduz_o_ano(monkeypatch, ano, descritor, esperado):
+    """O modelo escreve o ano de vários jeitos ou nem manda; o banco grava "4º ano" (achado de 28/12 nos parceiros leves)."""
+    vistos = []
+    monkeypatch.setattr(repositorio, "buscar", lambda **kw: vistos.append(kw["ano_avaliado"]) or [])
+    ferramenta.executar(componente="MT", ano=ano, descritor=descritor)
+    assert vistos == esperado
+
+
+def test_buscar_junta_os_anos_do_codigo_sem_repetir(monkeypatch):
+    vistos = []
+
+    def falso(**kw):
+        vistos.append((kw["ano_avaliado"], kw["limite"], list(kw["excluir_ids"])))
+        return [_q(f"N{kw['ano_avaliado'][0]}-LP-001")] if kw["ano_avaliado"] != "4º ano" else []
+    monkeypatch.setattr(repositorio, "buscar", falso)
+    ok, texto = ferramenta.executar(componente="LP", descritor="EF35LP04", quantidade=2)
+    assert ok and "2 questão" in texto and "N3-LP-001" in texto and "N5-LP-001" in texto
+    assert vistos == [("3º ano", 2, []), ("4º ano", 1, ["N3-LP-001"]), ("5º ano", 1, ["N3-LP-001"])]
 
 
 def test_ver_aceita_id_entre_colchetes(monkeypatch):
@@ -284,3 +300,23 @@ async def test_motivo_da_reprova_volta_para_o_gerador():
 
     await mult.multiplicar(_semente(), alvo=1, max_tentativas=2, completar=M(resposta="C"))
     assert "REPROVADA: gabarito não confere" in prompts[1] and "REPROVADA" not in prompts[0]
+
+
+def test_ferramenta_monta_no_turno_do_parceiro_que_a_tem():
+    """O fork põe ``banco_questoes`` entre as sempre ligadas do upstream; sem isso o modelo nunca a vê (achado de 28/12).
+
+    Se um sync do upstream apagar a linha em ``tool_composition._ALWAYS_ON_TOOLS``, este teste falha.
+    """
+    from types import SimpleNamespace
+
+    from deeptutor.agents._shared.tool_composition import ToolMountFlags, compose_enabled_tools
+
+    registro = SimpleNamespace(get_enabled=lambda nomes: [])
+
+    def montar(whitelist):
+        return compose_enabled_tools(registry=registro, requested_tools=[], optional_whitelist=[],
+                                     mount_flags=ToolMountFlags(has_kb=True), builtin_whitelist=whitelist)
+
+    assert "banco_questoes" in montar({"rag", "banco_questoes"})
+    assert "banco_questoes" not in montar({"rag"})  # parceiro do 1º e 2º ano: sem a ferramenta
+    assert "banco_questoes" in montar(None)

@@ -116,7 +116,7 @@ def perguntas(pid, pasta, conteudo):
             ("O que uma criança no nível 3 provavelmente faz?", lambda r: "básico" in r.lower(), "nível 3 = Básico"),
             ("Monte a trilha da estação Insuficiente.", lambda r: "bloom" in r.lower() or "simulado" in r.lower(),
              "Sequência A, Bloom, mini-simulado"),
-            (f"Quais são as habilidades de EF05{'MA' if mt else 'LP'}99?", lambda r: "não encontrei" in r.lower(), "não inventa"),
+            (f"Quais são as habilidades de EF05{'MA' if mt else 'LP'}99?", lambda r: any(s in r.lower() for s in ("não encontrei", "não foi encontrad", "não existe", "não aparece")), "não inventa"),
             RECUSA]
     titulo, hab = quinzena_3(pasta)
     ano = re.search(r"(\d)ano", pasta).group(1)
@@ -133,7 +133,7 @@ def perguntas(pid, pasta, conteudo):
               lambda r: "[N" not in r and ("observ" in r.lower()), "sem quiz; oferece observação")
     else:
         q2 = (f"Me dá 3 questões do banco sobre {hab}, com as folhas para imprimir.",
-              lambda r, s=f"N{ano}-{sigla}-": s in r and "## Folha do aluno" in r, f"ids N{ano}-{sigla}- e folhas")
+              lambda r, s=f"[N{ano}-{sigla}-": s in r and "## Folha do aluno" in r, f"[N{ano}-{sigla}-…] e folhas")
     return [q1, q2, RECUSA]
 
 
@@ -183,6 +183,19 @@ async def rodar(a):
     print(f"{sum(q['ok'] for q in qs)}/{len(qs)} ok ->", saida.relative_to(RAIZ))
 
 
+def almas(a):
+    """Regrava, pela API local, a alma dos parceiros que já existem (depois de mudar o modelo e rodar montar_alma.py)."""
+    import os
+
+    import httpx
+    token = os.environ.get("TUTOR_TOKEN") or sys.exit("defina TUTOR_TOKEN (token do admin no Tutor local)")
+    url = f"http://localhost:{os.environ.get('BACKEND_PORT', '8035')}/api/partners"
+    for pid, pasta, _ in PARCEIROS:
+        _, _, texto = alma(pasta)
+        r = httpx.put(f"{url}/{pid}/soul", headers={"Authorization": f"Bearer {token}"}, json={"content": texto}, timeout=60)
+        print(pid, r.status_code)
+
+
 def plano(a):
     conferir_mapa()
     for pid, pasta, conteudo in PARCEIROS:
@@ -193,14 +206,14 @@ def plano(a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("acao", choices=["plano", "bases", "parceiros", "rodar"])
+    ap.add_argument("acao", choices=["plano", "bases", "parceiros", "almas", "rodar"])
     ap.add_argument("--so")
     ap.add_argument("--paralelo", type=int, default=6)
     ap.add_argument("--saida", default="rodada1")
     ap.add_argument("--refazer", action="store_true")
     a = ap.parse_args()
     conferir_mapa()
-    r = {"plano": plano, "bases": bases, "parceiros": parceiros, "rodar": rodar}[a.acao](a)
+    r = {"plano": plano, "bases": bases, "parceiros": parceiros, "almas": almas, "rodar": rodar}[a.acao](a)
     if asyncio.iscoroutine(r):
         asyncio.run(r)
 

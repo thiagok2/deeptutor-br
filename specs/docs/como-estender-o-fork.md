@@ -115,6 +115,7 @@ Use o primeiro nível que resolver:
 | `deeptutor/modules/manifests/server.json` (fontes) | uma entrada de rota: `/api/edutrilha/fontes` → `deeptutor.edutrilha.fontes.api:router`; regerar `router_index.json` | [fonte em todas as respostas](../20261226-2359-fonte-em-todas-as-respostas/design.md) · `test_rota_das_fontes_no_manifesto` |
 | `deeptutor/modules/manifests/server.json` (prática) | duas entradas de rota: `/api/edutrilha/pratica` → `deeptutor.edutrilha.pratica.api_professor:router` (auth `authenticated`) e `/api/edutrilha/aluno` → `deeptutor.edutrilha.pratica.api_aluno:router` (auth `public`, sessão própria `et_aluno`); regerar `router_index.json` | [prática do aluno](../20261227-0037-pratica-do-aluno/design.md) · `tests/multi_user/test_edutrilha_pratica.py` |
 | `web/lib/proxy-policy.ts` (`isAuthExempt`) | `/aluno` e `/aluno/*` sem login do DeepTutor (o aluno entra por código da turma) | [prática do aluno](../20261227-0037-pratica-do-aluno/design.md) · `web/tests/edutrilha-pratica.spec.tsx` |
+| `deeptutor/agents/_shared/tool_composition.py` | `banco_questoes` em `_ALWAYS_ON_TOOLS`: só estar em `CONFIGURABLE_BUILTIN_TOOL_NAMES` não monta a ferramenta, e o modelo dos parceiros nunca a via; o `builtin_whitelist` do parceiro tira de quem não a tem | [especialistas por ano](../20261227-1700-especialistas-por-ano/tasks.md), tarefa 27 · `test_ferramenta_monta_no_turno_do_parceiro_que_a_tem` |
 
 O fork já tem customizações anteriores a esta lista (marca, perfil, tradução).
 Elas entram conforme forem revisitadas. O roteiro de atualização está em
