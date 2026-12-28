@@ -104,7 +104,7 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
 
 /* Folha da conversa (spec 20261222-2346-ajustes-tela-do-chat, requisito 8): em tela larga, a coluna
    das mensagens fica numa superfície um pouco mais clara e elevada que o fundo, com sombra leve. Fica
-   parada atrás da área que rola, com a largura da coluna (760 px; era 1120 até 28/12), e encosta na caixa de texto. No
+   parada atrás da área que rola, com a largura da coluna (960 px, igual à do parceiro; era 1120 até 28/12), e encosta na caixa de texto. No
    celular e em tela estreita não aparece. */
 .et-folha-da-conversa {
   display: none;
@@ -118,7 +118,7 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
     top: 0;
     bottom: 0;
     left: 50%;
-    width: min(760px, calc(100% - 32px));
+    width: min(960px, calc(100% - 32px));
     transform: translateX(-50%);
     /* Atrás das mensagens (que não têm posição) e na frente do FundoEducacional (-z-10), dentro do
        `isolate` da área do chat. Sem máscara: ela cortaria a própria sombra. */
@@ -283,4 +283,35 @@ main:has(.et-folha-da-conversa) > .et-fundo-assinatura {
 /* 2) Seletores com parceiros (avatar redondo): mais largos, para o nome do município caber. */
 .dt-tray-popover:has(.dt-tray-lead > .rounded-full) {
   width: min(420px, calc(100vw - 32px));
+}
+
+/* Folha também na conversa com o parceiro (pedido de 28/12): a mesma superfície clara e elevada do chat principal,
+   atrás das mensagens, na largura da coluna (960 px). As ondas ficam mais suaves por cima dela. */
+.et-folha-parceiro {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .et-folha-parceiro {
+    display: block;
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgba(255, 255, 255, 0.72);
+    border-left: 1px solid rgba(30, 58, 138, 0.06);
+    border-right: 1px solid rgba(30, 58, 138, 0.06);
+    box-shadow:
+      12px 0 32px -24px rgba(30, 58, 138, 0.18),
+      -12px 0 32px -24px rgba(30, 58, 138, 0.18);
+  }
+  .dark .et-folha-parceiro {
+    background: rgba(255, 255, 255, 0.035);
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+}
+main:has(.et-folha-parceiro) > .et-fundo-ondas {
+  opacity: 0.45;
+}
+main:has(.et-folha-parceiro) > .et-fundo-assinatura {
+  opacity: 0.4;
 }

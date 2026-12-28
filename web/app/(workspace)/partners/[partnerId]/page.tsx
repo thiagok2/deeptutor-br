@@ -757,7 +757,9 @@ function PartnerDetail() {
           its WebSocket and live trace — survives switching to another tab. */}
       <div className="min-h-0 flex-1">
         <div className={activeTab === "chat" ? "h-full" : "hidden"}>
-          <div className="mx-auto h-full max-w-3xl px-5">
+          {/* fork (EduTrilha): 760 → 960 px e folha atrás da conversa, como no chat principal (pedido de 28/12) */}
+          <div className="relative isolate mx-auto h-full max-w-[960px] px-5">
+            <div aria-hidden="true" className="et-folha-parceiro" />
             <PartnerChat
               canEditTasks={canManage}
               partnerId={partnerId}
