@@ -104,6 +104,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 - [ ] 18. Lotes seguintes até cobrir as 104 sementes (meta: cerca de 5 variantes por semente, aceitando menos quando a
   qualidade cair). Questões com figura recebem SVG.
   - 1ª rodada feita (lotes 2–4): toda semente distinta com ao menos 1 variante; faltam as rodadas até ~5 por semente.
+  - 28/12: **passou para a spec `20261228-1400-cobertura-de-questoes`** (tarefas 10 e 11: MT e LP do 5º com no mínimo 8
+    questões boas e distintas por descritor, cobrindo os níveis), que outra sessão executa. Fazer aqui duplicaria questões.
   - _Requirements: R8; Design: D8_
 - [x] 19. Abrir o 5º ano na Prática (`ANOS_COM_PRATICA` com "5") e testar quiz e Prática com uma turma de 5º local.
   - _Requirements: R3, R8; Design: D1, D2_
@@ -198,8 +200,13 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 
 ## Fechamento
 
-- [ ] 30. Pacote para o Igor: 5º ano completo e anos leves, no formato ✅/✏️/❌.
+- [x] 30. Pacote para o Igor: 5º ano completo e anos leves, no formato ✅/✏️/❌.
   - _Requirements: R1, R2 (resposta 3)_
+  - Feito em 28/12: `scripts/montar_pacote_anos.py` gera `pacote-igor/06-1ano.md` a `12-8ano.md` (um por ano, MT e LP,
+    caixa "Sua posição" em cada bloco nosso, amostra das 5 questões da quinzena 1 nos anos leves); `00-leia-primeiro.md`
+    ganhou a terceira rodada (tipos de ano, arquivos, tempo, caminho curto). O 5º já estava em `04` e `05`.
 - [ ] 31. Conferência na tela por você (uma turma de cada tipo) e rodada completa de pytest, vitest e tsc.
+  - Parte automática em 28/12: pytest `-k edutrilha` 572 ok (3 pulados); tsc limpo; vitest 2074 ok e 3 falhas que já
+    existiam (sidebar-lazy-history e 2 de chat-messages, registradas desde a spec 20261224-1643). Falta a conferência na tela.
 - [ ] 32. Commits por entrega (com ok). DDL de produção (`uso_ddl.sql`), sementes, questões, bases e parceiros em produção:
   só com ok, depois do deploy.

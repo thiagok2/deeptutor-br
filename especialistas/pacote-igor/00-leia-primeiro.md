@@ -52,6 +52,27 @@ Pode responder do jeito que for mais fácil: marcar a caixa **Sua posição** (�
 
 > **Tempo total.** Leitura completa: cerca de **2h30** (≈12 + 45 + 90 min). **Caminho curto de validação**, o que mais importa: roteiro (4 min) + núcleo (12 min, em especial as seções 3, 5.1 e 6) + Partes 4 a 6 de cada componente (≈31 min) = **cerca de 50 minutos**.
 
+## Terceira rodada (28/12/2026): o 5º ano e os outros anos
+
+Agora há um especialista para **cada ano do 1º ao 9º**. Todos estão marcados como **versão preliminar** até a sua
+validação. São três tipos de ano:
+
+| Tipo | Anos | O que o professor recebe |
+|---|---|---|
+| **Ano de prova** | 5º e 9º | Especialista completo: estações, sequências A a D, mini-simulado, questões e Prática. |
+| **Ano leve** | 3º, 4º, 6º, 7º e 8º | Uma sugestão por quinzena, com atividade em **3 níveis** (precisa de apoio, no caminho, avançando), 5 questões do banco, quiz e Prática. Sem estações nem oficinas. |
+| **Ano de conteúdo** | 1º e 2º | Uma sugestão por quinzena, com atividade para a **turma inteira**. Sem níveis, sem questões e sem Prática; o acompanhamento é pela observação. O 2º ano faz o Saveal, e a base liga cada descritor às quinzenas. |
+
+| Arquivo | O que é | Tempo |
+|---|---|---|
+| `04-matematica-5ano.md` e `05-lingua-portuguesa-5ano.md` | O 5º ano completo, no mesmo formato do 9º | ~45 min cada (ou ~15 min só as Partes 4 a 6) |
+| `06-1ano.md` e `07-2ano.md` | Anos de conteúdo: habilidades, atividades, acompanhamento e 20 quinzenas por componente | ~30 min cada |
+| `08-3ano.md`, `09-4ano.md`, `10-6ano.md`, `11-7ano.md`, `12-8ano.md` | Anos leves: habilidades, erros comuns, ponte para a prova, 3 níveis, 20 quinzenas e uma amostra de 5 questões por componente | ~40 min cada |
+
+**Caminho curto, se o tempo for pouco:** no 5º ano, as Partes 4 a 6; em cada ano leve ou de conteúdo, as **quinzenas**
+(o que o professor vê na tela) e a **amostra de questões**. Há cerca de 100 questões por componente em cada ano leve;
+a amostra serve para você dizer se o padrão está bom.
+
 ## Um aviso importante, para você ficar tranquilo
 
 - Todos os **problemas, números e textos** das sequências são **originais**, escritos para esta proposta. Nenhum vem do Saeb, de plataforma ou de livro.
