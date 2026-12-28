@@ -69,17 +69,26 @@ def main() -> int:
         if BASE in bases:
             c.delete(f"/api/knowledge-bases/{BASE}").raise_for_status()
         partes = [("files", (f.name, f.read_bytes(), "text/markdown")) for f in arquivos_md]
-        c.post("/api/knowledge-bases", data={"name": BASE}, files=partes).raise_for_status()
-        limite = time.time() + PRAZO
-        while True:
-            prog = c.get(f"/api/knowledge-bases/{BASE}/progress").json()
-            estagio = str(prog.get("stage") or prog.get("status") or "")
-            if estagio == "completed":
-                break
-            if estagio == "error" or time.time() > limite:
-                raise SystemExit(f"{BASE}: indexação {estagio or 'sem fim'}: {str(prog.get('message') or '')[:200]}")
+        # O servidor recusa (400) mais de 1.000 arquivos num envio (limite do Starlette): lotes de 800, o 1º cria a base.
+        LOTE = 800
+        for i in range(0, len(partes), LOTE):
+            lote = partes[i:i + LOTE]
+            if i == 0:
+                c.post("/api/knowledge-bases", data={"name": BASE}, files=lote).raise_for_status()
+            else:
+                time.sleep(5)
+                c.post(f"/api/knowledge-bases/{BASE}/upload", files=lote).raise_for_status()
+            limite = time.time() + PRAZO
             time.sleep(10)
-        print(f"base {BASE}: {len(partes)} arquivos indexados", flush=True)
+            while True:
+                prog = c.get(f"/api/knowledge-bases/{BASE}/progress").json()
+                estagio = str(prog.get("stage") or prog.get("status") or "")
+                if estagio == "completed":
+                    break
+                if estagio == "error" or time.time() > limite:
+                    raise SystemExit(f"{BASE}: indexação {estagio or 'sem fim'}: {str(prog.get('message') or '')[:200]}")
+                time.sleep(10)
+            print(f"base {BASE}: lote {i // LOTE + 1}, {i + len(lote)} de {len(partes)} arquivos indexados", flush=True)
 
     pid = PARCEIRO["partner_id"]
     if existe:

@@ -99,6 +99,11 @@ OBJETO_ADMIN = re.compile(r"fotovolt|energia solar|engenharia|veterin|leishman|t
                           r"e-?social|dctf|reinf|conv[êe]nios|transferegov|simec|programas (educacionais )?federais|presta[çc][ãa]o de contas|"
                           r"execu[çc][ãa]o or[çc]ament|receitas da educa|sustentabilidade econ[ôo]mico|trabalho t[ée]cnico social|gest[ãa]o de seguran[çc]a|"
                           r"pronunciamentos administrativos|pessoa idosa|velhice", re.I)
+# Achado 28/12 (BA): serviço administrativo em qualquer categoria (vida funcional, acervo de documentos) e mobiliário.
+ADMIN_GERAL = re.compile(r"vida funcional|gest[ãa]o (eletr[ôo]nica )?(de |do )?acervo|gest[ãa]o documental|digitaliza[çc][ãa]o (de|do|dos|das) (documento|acervo|arquivo|processo|pasta)", re.I)
+BANCO = re.compile(r"caixa econ[ôo]mica federal|banco do brasil|banco do nordeste|\bbradesco\b|\bita[úu] unibanco\b|\bsantander\b", re.I)
+MOBILIARIO = re.compile(r"\b(aquisi[çc][ãa]o|fornecimento) (eventual )?de mobili[áa]rio", re.I)
+SOLUCAO_NO_MOBILIARIO = re.compile(r"rob[óo]tic|maker|laborat[óo]rio|kits? (pedag|did[áa]t)|tecnol[óo]gic", re.I)
 # Cursos para os alunos (profissionalizante, preparatório, idioma): educação, mas não formação de professor; grupo à parte.
 CURSO_ALUNO = re.compile(r"profissionaliz|qualifica[çc][ãa]o profissional|aperfei[çc]oamento profissional para (os )?alunos|capacita[çc][ãa]o profissional|"
                          r"pr[ée]-?vestibular|preparat[óo]rio|prepara[çc][ãa]o para exame|curso t[ée]cnico|forma[çc][ãa]o inicial e continuada|\bfic\b|"
@@ -251,6 +256,12 @@ def classificar(c, mat) -> str:
     fora = OBJETO_FORA.search(re.sub(r"pessoas? jur[íi]dicas?", " ", obj, flags=re.I)) or OBJETO_FORA.search(c.get("fornecedor") or "")
     if fora and not (fora.group(0).lower().startswith("hospedagem") and HOSPEDAGEM_TI.search(obj)):
         return "objeto não é solução educacional (show, hotel, buffet, aluguel, serviço jurídico)"
+    if BANCO.search(c.get("fornecedor") or ""):
+        return "fornecedor é banco (boleto, cartão, pagamento ou registro errado no PNCP)"
+    if ADMIN_GERAL.search(obj):
+        return "serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia)"
+    if MOBILIARIO.search(obj) and not SOLUCAO_NO_MOBILIARIO.search(obj):
+        return "mobiliário (mesa, cadeira, armário): não é solução educacional"
     if cat == "assessoria, mentoria e cursos" and OBJETO_ADMIN.search(obj):
         return "serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia)"
     if not UNIDADE_EDU.search(un) and not EDU_OBJETO.search(obj):
@@ -288,6 +299,16 @@ def gerar(d, compras, sigla, arquivo) -> str:
             c["grupo"] = "cursos para alunos (profissionalizante, preparatório)"
         c["pub"] = fornecedor_publico(c.get("fornecedor"))
         c["quem"] = "Secretaria estadual" if c.get("esfera") == "estadual" else nomes.get(c["codigo_ibge"], c.get("municipio"))
+    # Achado 28/12 (BA): a mesma compra publicada duas vezes no PNCP (mesma empresa, rede, ano e valor ao centavo, R$ 500 mil
+    # ou mais) conta uma vez só; a primeira pelo número de controle fica.
+    vistos = set()
+    for c in sorted(compras, key=lambda c: c.get("controle") or ""):
+        if c["filtro"] != "ok" or not c.get("cnpj") or (c.get("valor") or 0) < 500000:
+            continue
+        k = (c["cnpj"], c.get("codigo_ibge"), c.get("ano"), round(float(c["valor"]), 2))
+        if k in vistos:
+            c["filtro"] = "compra repetida no PNCP (mesma empresa, rede, ano e valor): contada uma vez"
+        vistos.add(k)
     ok = [c for c in compras if c["filtro"] == "ok" and c.get("ano") in ANOS]
     mun = [c for c in ok if c.get("esfera") == "municipal"]
     est = [c for c in ok if c.get("esfera") == "estadual"]

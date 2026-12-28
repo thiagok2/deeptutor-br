@@ -206,8 +206,8 @@
  {
   "uf": "SE",
   "tipo": "rede",
-  "nome": "GR DISTRIBUIDORA LTDA",
-  "rede": "Laranjeiras"
+  "nome": "ARAUJO & FILHA LTDA",
+  "rede": "Pinhão"
  },
  {
   "uf": "SE",
@@ -228,6 +228,52 @@
   "uf": "SE",
   "tipo": "estados",
   "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "BA",
+  "tipo": "fornecedor",
+  "nome": "SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL"
+ },
+ {
+  "uf": "BA",
+  "tipo": "fornecedor",
+  "nome": "MASKATE DISTRIBUIDORA DE PRODUTOS DE PAP. E ARMARI"
+ },
+ {
+  "uf": "BA",
+  "tipo": "fornecedor",
+  "nome": "SINAPSES SOLUCOES E DESENVOLVIMENTO HUMANO LTDA"
+ },
+ {
+  "uf": "BA",
+  "tipo": "fornecedor",
+  "nome": "UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF"
+ },
+ {
+  "uf": "BA",
+  "tipo": "rede",
+  "nome": "ALEA COMERCIAL LTDA",
+  "rede": "Feira de Santana"
+ },
+ {
+  "uf": "BA",
+  "tipo": "domina",
+  "grupo": "formação de professores"
+ },
+ {
+  "uf": "BA",
+  "tipo": "produto",
+  "nome": "SINAPSES SOLUCOES E DESENVOLVIMENTO HUMANO LTDA"
+ },
+ {
+  "uf": "BA",
+  "tipo": "relacao",
+  "nome": "SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL"
+ },
+ {
+  "uf": "BA",
+  "tipo": "estados",
+  "nome": "UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF"
  },
  {
   "uf": "NE",

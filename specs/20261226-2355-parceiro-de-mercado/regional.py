@@ -132,36 +132,44 @@ def main() -> int:
         (TRECHOS / f"NE-{n:02d}-presentes-em-varios-estados-{k // 10 + 1}.md").write_text("\n".join(L) + "\n" + fonte, encoding="utf-8")
         n += 1
 
-    # líderes de cada estado lado a lado (top 5 por valor) e onde mais aparecem
-    L = ["# Líderes de cada estado do Nordeste lado a lado (5 maiores por valor) e onde mais aparecem\n"]
+    curta = "Fonte: PNCP 2023–2026, valor homologado ou contratado. Ficha de cada fornecedor: <UF>-fNNN.md.\n"
+    # os 5 maiores de cada estado e onde mais aparecem: um trecho por estado (achado 28/12: com 6 estados, um trecho só
+    # passava de 5 KB e o índice o picotava)
     for u in ufs:
         top5 = sorted(est[u]["fornecedores"], key=lambda f: -f["v"])[:5]
-        L.append(f"**{nome_uf[u]} ({u})**:")
+        L = [f"# Os 5 maiores fornecedores de {nome_uf[u]} ({u}) e se vendem também em outros estados do Nordeste\n"]
         for i, f in enumerate(top5, 1):
             outros = linha_estados(f["_emp"], menos=u) if not f["ind"] else ""
             L.append(f"{i}. {f['nome']} em {nome_uf[u]}: {reais(f['v'])}, {f['redes']} {'rede' if f['redes'] == 1 else 'redes'} ({f['relacao']}); "
                      + (f"também em: {outros}" if outros else "não aparece nos outros estados da base"))
-        L.append("")
-    (TRECHOS / f"NE-{n:02d}-lideres-de-cada-estado-lado-a-lado.md").write_text("\n".join(L) + fonte, encoding="utf-8")
-    n += 1
-
-    # líderes por tipo de solução, estado a estado
-    for t in CONCORRE:
-        L = [f"# Quem lidera {t} em cada estado do Nordeste (3 maiores por estado) e onde mais aparecem\n"]
-        idx = {u: {f["nome"]: f for f in est[u]["fornecedores"]} for u in ufs}
-        for u in ufs:
-            lid = (est[u]["lideres_tipo"].get(t) or [])[:3]
-            if not lid:
-                continue
-            itens = []
-            for nome, v in lid:
-                f = idx[u].get(nome)
-                outros = [x for x in f["_emp"]["por"] if x != u] if f and not f["ind"] else []
-                itens.append(f"{nome} {reais(v)}" + (f" (também em {', '.join(outros)})" if outros else ""))
-            L.append(f"- {nome_uf[u]} ({u}), {t}: " + "; ".join(itens) + ".")
-        slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", CURTO[t].lower()).encode("ascii", "ignore").decode()).strip("-")
-        (TRECHOS / f"NE-{n:02d}-lideres-de-{slug}-por-estado.md").write_text("\n".join(L) + "\n" + fonte, encoding="utf-8")
+        (TRECHOS / f"NE-{n:02d}-cinco-maiores-de-{u.lower()}-e-outros-estados.md").write_text("\n".join(L) + "\n\n" + curta, encoding="utf-8")
         n += 1
+
+    # líderes por tipo de solução, estado a estado. Achado 28/12 (BA): com 6 estados o trecho passou de um pedaço do índice
+    # (512 tokens) e o modelo só via os 3 primeiros. Agora: um trecho curto só com o líder de cada estado (cabe com 9 estados)
+    # e os 3 maiores em trechos de 3 estados.
+    for t in CONCORRE:
+        idx = {u: {f["nome"]: f for f in est[u]["fornecedores"]} for u in ufs}
+        slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", CURTO[t].lower()).encode("ascii", "ignore").decode()).strip("-")
+        com = [u for u in ufs if est[u]["lideres_tipo"].get(t)]
+        L = [f"# Líder de {t} em cada estado do Nordeste ({len(com)} estados: {', '.join(com)})\n"]
+        for u in com:
+            nome, v = est[u]["lideres_tipo"][t][0]
+            L.append(f"- {nome_uf[u]} ({u}): {nome} {reais(v)}")
+        (TRECHOS / f"NE-{n:02d}-lider-de-{slug}-em-cada-estado.md").write_text("\n".join(L) + "\n\n" + curta, encoding="utf-8")
+        n += 1
+        for k in range(0, len(com), 3):
+            grupo = com[k:k + 3]
+            L = [f"# Os 3 maiores de {t} por estado do Nordeste: {', '.join(nome_uf[u] for u in grupo)}\n"]
+            for u in grupo:
+                itens = []
+                for nome, v in est[u]["lideres_tipo"][t][:3]:
+                    f = idx[u].get(nome)
+                    outros = [x for x in f["_emp"]["por"] if x != u] if f and not f["ind"] else []
+                    itens.append(f"{nome} {reais(v)}" + (f" (também em {', '.join(outros)})" if outros else ""))
+                L.append(f"- {nome_uf[u]} ({u}), {t}: " + "; ".join(itens) + ".")
+            (TRECHOS / f"NE-{n:02d}-tres-maiores-de-{slug}-{'-'.join(grupo).lower()}.md").write_text("\n".join(L) + "\n\n" + curta, encoding="utf-8")
+            n += 1
 
     # linha "Em outros estados" em cada ficha
     trocadas = 0
