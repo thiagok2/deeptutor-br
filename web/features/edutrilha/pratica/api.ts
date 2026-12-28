@@ -177,6 +177,15 @@ export interface PraticaDaTurma {
   liberacoes: Liberacao[];
   /** Alunos que entraram em outro aparelho nos últimos 7 dias (sessão única). */
   duplicadas?: { nome: string; vezes: number }[];
+  /** Ano leve (spec 20261227-1700, D5): alunos por nível, por componente; nos outros anos, null. */
+  niveis?: Record<string, ContagemDeNiveis> | null;
+}
+
+export interface ContagemDeNiveis {
+  apoio: number;
+  caminho: number;
+  avancando: number;
+  sem_nivel: number;
 }
 
 const PROF = "/api/edutrilha/pratica";

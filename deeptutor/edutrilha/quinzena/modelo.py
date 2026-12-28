@@ -25,18 +25,14 @@ import re
 from typing import Any
 
 from deeptutor.edutrilha.pratica.anos import numero_do_ano
+from deeptutor.edutrilha.pratica.nivel_leve import NOMES_DOS_NIVEIS as _NOMES_LEVE
 
 DADOS = Path(__file__).parent / "dados"
 TOTAL = 20
 DIAS = 14
 
-# Nomes de tela dos níveis (R4), num só lugar.
-NOMES_DOS_NIVEIS: dict[str, str] = {
-    "apoio": "Precisa de apoio",
-    "caminho": "No caminho",
-    "avancando": "Avançando",
-    "turma": "Turma toda",
-}
+# Nomes de tela dos níveis (R4): os mesmos de ``pratica/nivel_leve.py``, mais a turma toda do ano de conteúdo.
+NOMES_DOS_NIVEIS: dict[str, str] = {**_NOMES_LEVE, "turma": "Turma toda"}
 _CAMPOS: dict[str, str] = {
     "habilidade": "habilidade",
     "precisa de apoio": "apoio",

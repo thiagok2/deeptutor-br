@@ -169,3 +169,18 @@ describe("sugestão da quinzena", () => {
     expect(conversar.mock.calls[0][0]).toMatch(/quinzena 3 para a turma 4º A: "Frações no dia a dia"/);
   });
 });
+
+describe("alunos por nível (ano leve)", () => {
+  it("mostra a contagem por componente, sem nomes", async () => {
+    const { NiveisDaTurma } = await import("@/features/edutrilha/pratica/PraticaDaTurma");
+    render(
+      <NiveisDaTurma
+        niveis={{ MT: { apoio: 2, caminho: 5, avancando: 3, sem_nivel: 10 }, LP: { apoio: 0, caminho: 0, avancando: 0, sem_nivel: 20 } }}
+      />,
+    );
+    const bloco = screen.getByLabelText("Alunos por nível");
+    expect(bloco.textContent).toContain("Matemática");
+    expect(bloco.textContent).toContain("Precisa de apoio: 2");
+    expect(bloco.textContent).toContain("Sem nível ainda: 20");
+  });
+});

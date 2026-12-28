@@ -100,9 +100,27 @@ async def turma(turma_id: str):
             "codigo": _codigo_dict(codigos.da_turma(turma_id)) if pode else None,
             "liberacoes": repositorio.liberacoes(turma_id, cache=False) if pode else [],
             "duplicadas": _duplicadas(turma_id) if pode else [],
+            "niveis": _niveis_da_turma(turma_id, dados) if pode else None,
         }
 
     return await _rodar(montar)
+
+
+def _niveis_da_turma(turma_id: str, dados: dict[str, Any]) -> dict[str, dict[str, int]] | None:
+    """Ano leve: quantos alunos em cada nível, por componente (spec 20261227-1700, D5). Sem nomes, sem ranking."""
+    from deeptutor.edutrilha.pratica import nivel_leve
+    from deeptutor.edutrilha.pratica.anos import tipo_do_ano
+
+    if tipo_do_ano(str(dados.get("ano_escolar") or "")) != "leve":
+        return None
+    ativos = {a.estudante_id for a in repositorio.alunos_da_turma(turma_id)}
+    saida = {}
+    for componente in COMPONENTES:
+        por_aluno = {k: v for k, v in repositorio.ultimas_respostas_da_turma(turma_id, componente).items() if k in ativos}
+        conta = nivel_leve.contagem(por_aluno.values())
+        conta["sem_nivel"] += len(ativos) - len(por_aluno)
+        saida[componente] = conta
+    return saida
 
 
 @router.get("/turmas/{turma_id}/resumo-da-pratica")

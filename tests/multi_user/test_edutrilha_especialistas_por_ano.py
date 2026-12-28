@@ -210,3 +210,90 @@ def test_mapa_tem_o_5_ano_e_as_almas_geradas_existem():
         texto = (raiz / nome).read_text(encoding="utf-8")
         assert "Versão preliminar, ainda não validada" in texto and "{{" not in texto and "5º ano" in texto
         assert "9º" not in texto
+
+
+# --- Entrega 5, tarefa 23: nível do aluno no ano leve (D5, P3) ---------------------------------------------------
+
+
+def test_nivel_do_aluno_cortes_e_minimo():
+    from deeptutor.edutrilha.pratica import nivel_leve
+
+    assert nivel_leve.nivel_do_aluno([True] * 9) is None  # menos de 10: sem nível
+    assert nivel_leve.nivel_do_aluno([True] * 4 + [False] * 6) == "apoio"  # 40%
+    assert nivel_leve.nivel_do_aluno([True] * 5 + [False] * 5) == "caminho"  # 50%
+    assert nivel_leve.nivel_do_aluno([True] * 15 + [False] * 5) == "caminho"  # 75%
+    assert nivel_leve.nivel_do_aluno([True] * 16 + [False] * 4) == "avancando"  # 80%
+    # Só as 20 mais recentes contam (a lista vem da mais recente).
+    assert nivel_leve.nivel_do_aluno([True] * 20 + [False] * 30) == "avancando"
+
+
+def test_nivel_vira_nivel_de_questao_e_contagem():
+    from deeptutor.edutrilha.pratica import nivel_leve
+
+    assert nivel_leve.niveis_da_questao("apoio") == frozenset({1})
+    assert nivel_leve.niveis_da_questao("avancando") == frozenset({3})
+    assert nivel_leve.niveis_da_questao(None) == frozenset()
+    assert nivel_leve.contagem([[True] * 12, [False] * 12, [True] * 3]) == {
+        "apoio": 1, "caminho": 0, "avancando": 1, "sem_nivel": 1}
+
+
+def test_proxima_do_ano_leve_comeca_pelo_nivel_do_aluno(monkeypatch):
+    """P3: no ano leve, o aluno "precisa de apoio" recebe primeiro questão de nível 1; sem nível, a ordem não muda."""
+    qs = [replace(_q(i, "4º ano"), nivel=n) for i, n in ((1, 3), (2, 2), (3, 1))]
+    questoes.BANCO.carregar(qs)
+    monkeypatch.setattr(repositorio, "turma", lambda tid: {"turma_id": tid, "ano_escolar": "4º ano"})
+    monkeypatch.setattr(repositorio, "liberacoes", lambda tid, cache=True: [
+        {"id": "l", "componente": "MT", "descritor": None, "por_estacao": False}])
+    monkeypatch.setattr(repositorio, "historico", lambda eid: {})
+    respostas = {"acertos": [False] * 12}
+    monkeypatch.setattr(repositorio, "ultimas_respostas", lambda eid, comp, n=20: respostas["acertos"])
+    aluno = Aluno(estudante_id="e", turma_id="t4", codigo_id="c", sessao_id="s", vence=0)
+    import asyncio
+
+    try:
+        r = asyncio.run(api_aluno.proxima(componente="MT", descritor=None, pular=None, aluno=aluno))
+        nivel_da = {questoes.BANCO.pelo_id(q.id).chave: q.nivel for q in qs}
+        assert nivel_da[r["questao"]["questao"]] == 1
+        respostas["acertos"] = [True] * 12
+        r = asyncio.run(api_aluno.proxima(componente="MT", descritor=None, pular=None, aluno=aluno))
+        assert nivel_da[r["questao"]["questao"]] == 3
+        assert api_aluno._niveis_do_ano_leve(aluno, None) == frozenset()
+    finally:
+        questoes.BANCO.esquecer()
+
+
+def test_niveis_so_no_ano_leve(monkeypatch):
+    from deeptutor.edutrilha.pratica import api_professor
+    from deeptutor.edutrilha.pratica.repositorio import AlunoDaTurma
+
+    monkeypatch.setattr(repositorio, "alunos_da_turma", lambda tid: [AlunoDaTurma("a", "A"), AlunoDaTurma("b", "B"),
+                                                                     AlunoDaTurma("c", "C")])
+    monkeypatch.setattr(repositorio, "ultimas_respostas_da_turma", lambda tid, comp, n=20: {
+        "a": [True] * 12, "b": [False] * 3, "saiu": [True] * 12} if comp == "MT" else {})
+    r = api_professor._niveis_da_turma("t", {"ano_escolar": "4º ano"})
+    assert r["MT"] == {"apoio": 0, "caminho": 0, "avancando": 1, "sem_nivel": 2}
+    assert r["LP"] == {"apoio": 0, "caminho": 0, "avancando": 0, "sem_nivel": 3}
+    assert api_professor._niveis_da_turma("t", {"ano_escolar": "5º ano"}) is None
+
+
+def test_4_ano_tem_alma_leve_mapa_e_20_quinzenas():
+    """Tarefa 25 (4º ano): alma do modelo leve, entrada no mapa e 20 quinzenas com os 3 níveis."""
+    from pathlib import Path
+
+    from deeptutor.edutrilha.contexto import parceiro
+    from deeptutor.edutrilha.quinzena import modelo
+
+    parceiro._mapa.cache_clear()
+    mapa = parceiro._mapa()
+    assert mapa[("MT", "4")] == "parceiro-de-matem-tica-4-ano"
+    assert mapa[("LP", "4")] == "parceiro-de-l-ngua-portuguesa-4-ano"
+    raiz = Path(__file__).resolve().parents[2] / "especialistas" / "almas" / "geradas"
+    for nome, sigla in (("mt-4ano.md", "MT"), ("lp-4ano.md", "LP")):
+        texto = (raiz / nome).read_text(encoding="utf-8")
+        assert "Versão preliminar, ainda não validada" in texto and "{{" not in texto
+        assert "Precisa de apoio" in texto and "estações" in texto  # explica que não há estações
+        assert "<!-- bloco:fonte" in texto and f"`{sigla}`" in texto
+        qs = modelo.carregar(nome.removesuffix(".md"))
+        assert [q["numero"] for q in qs] == list(range(1, 21))
+        assert all(set(q["atividade_por_nivel"]) == {"apoio", "caminho", "avancando"} for q in qs)
+        assert all(q["habilidade"].startswith(f"EF") for q in qs)

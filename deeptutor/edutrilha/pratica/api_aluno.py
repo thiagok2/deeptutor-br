@@ -18,8 +18,8 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from pydantic import BaseModel, Field
 
 from deeptutor.edutrilha.login import client_origin
-from deeptutor.edutrilha.pratica.anos import ano_avaliado
-from deeptutor.edutrilha.pratica import codigos, jogo, ordem, quizzes, ranking, repositorio, sessao, sessoes
+from deeptutor.edutrilha.pratica.anos import ano_avaliado, tipo_do_ano
+from deeptutor.edutrilha.pratica import codigos, jogo, nivel_leve, ordem, quizzes, ranking, repositorio, sessao, sessoes
 from deeptutor.edutrilha.pratica.banco import BancoIndisponivel, cursor, linhas
 from deeptutor.edutrilha.pratica.questoes import BANCO, LETRAS, descricao_do_descritor, publica, resolucao
 from deeptutor.edutrilha.pratica.sessao import Aluno, aluno_da_sessao
@@ -203,6 +203,14 @@ async def descritores(componente: str = Query(...), aluno: Aluno = Depends(aluno
     return await _rodar(montar)
 
 
+def _niveis_do_ano_leve(aluno: Aluno, componente: str | None) -> frozenset[int]:
+    """No ano leve, o nível do aluno (últimas respostas) sobe as questões desse nível (spec 20261227-1700, D5)."""
+    if not componente or tipo_do_ano(_ano_da_turma(aluno.turma_id)) != "leve":
+        return frozenset()
+    acertos = repositorio.ultimas_respostas(aluno.estudante_id, componente, nivel_leve.JANELA)
+    return nivel_leve.niveis_da_questao(nivel_leve.nivel_do_aluno(acertos))
+
+
 @router.get("/proxima")
 async def proxima(
     componente: str | None = Query(None),
@@ -223,6 +231,7 @@ async def proxima(
             aluno.estudante_id,
             ((i.questao.id, i.questao.nivel, i.questao.descritor_codigo) for i in candidatas),
             hist,
+            niveis_da_estacao=_niveis_do_ano_leve(aluno, comp),
         )
         for qid in ids:
             if por_id[qid].chave != pular:

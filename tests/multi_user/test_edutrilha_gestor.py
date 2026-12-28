@@ -75,6 +75,7 @@ MACEIO = [_rede(funcao="GESTOR_REDE", ibge="2704302")]
 ESP = [
     "parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano",
     "parceiro-de-matem-tica-5-ano", "parceiro-de-l-ngua-portuguesa-5-ano",
+        "parceiro-de-matem-tica-4-ano", "parceiro-de-l-ngua-portuguesa-4-ano",
 ]
 
 

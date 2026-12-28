@@ -1,0 +1,226 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/lp-4ano/LP4-05-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Ler com fluência",
+   "habilidade": "EF35LP01. Ler e compreender, em silêncio e em voz alta, com autonomia e fluência, textos curtos.",
+   "atividade_por_nivel": {
+    "apoio": "leitura em eco (professor lê, a criança repete) de uma parlenda ou quadrinha; a mesma, três dias seguidos.",
+    "caminho": "leitura em dupla de um texto curto, cada um lê um parágrafo; depois contam o que entenderam.",
+    "avancando": "teatro de leitura: ensaiar um texto curto com entonação e apresentar para a turma."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 2,
+   "titulo": "Do que fala o texto?",
+   "habilidade": "EF35LP03. Identificar a ideia central do texto.",
+   "atividade_por_nivel": {
+    "apoio": "texto de um parágrafo; escolher entre três desenhos o que mostra o assunto do texto.",
+    "caminho": "escolher o melhor título entre quatro opções e explicar por que os outros não servem.",
+    "avancando": "escrever, em uma frase, a ideia central de um texto de três parágrafos e comparar com a do colega."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 3,
+   "titulo": "Ler nas entrelinhas",
+   "habilidade": "EF35LP04. Inferir informações implícitas nos textos.",
+   "atividade_por_nivel": {
+    "apoio": "adivinhas e bilhetes curtos: \"quem escreveu? como você sabe?\".",
+    "caminho": "história curta com perguntas de \"por que\" e a exigência de sublinhar a pista.",
+    "avancando": "descobrir o sentimento do personagem que o texto não diz, com duas pistas do texto."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 4,
+   "titulo": "A palavra pelo contexto",
+   "habilidade": "EF35LP05. Inferir o sentido de palavras ou expressões pelo contexto. (Junto: EF04LP03, dicionário.)",
+   "atividade_por_nivel": {
+    "apoio": "trocar a palavra difícil por uma de três opções e ver qual deixa a frase com sentido.",
+    "caminho": "descobrir o sentido pelo contexto e depois conferir no dicionário, escolhendo o sentido que serve.",
+    "avancando": "expressões (\"pagar o pato\", \"ficar de queixo caído\"): explicar o sentido no texto e criar uma frase."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 5,
+   "titulo": "Quem é \"ele\"?",
+   "habilidade": "EF35LP06. Recuperar relações entre partes do texto (pronomes e sinônimos que retomam o que foi dito).",
+   "atividade_por_nivel": {
+    "apoio": "frases curtas: desenhar a seta do pronome até o nome a que ele se refere.",
+    "caminho": "num texto curto, pintar da mesma cor todas as palavras que retomam o mesmo personagem.",
+    "avancando": "reescrever um parágrafo repetitivo trocando nomes repetidos por pronomes e sinônimos."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 6,
+   "titulo": "Notícia: o quê, quem, onde, quando",
+   "habilidade": "EF04LP14. Identificar, em notícias, o fato, os participantes, o lugar e o tempo.",
+   "atividade_por_nivel": {
+    "apoio": "notícia curta lida junto; preencher a tabela o quê, quem, onde, quando com trechos copiados.",
+    "caminho": "duas notícias de jornal local; preencher a tabela sozinho e comparar.",
+    "avancando": "escrever uma notícia sobre um fato da escola com as quatro informações e um título (EF04LP16)."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 7,
+   "titulo": "Fato ou opinião?",
+   "habilidade": "EF04LP15. Distinguir fatos de opiniões e sugestões em textos informativos e publicitários.",
+   "atividade_por_nivel": {
+    "apoio": "frases soltas para classificar: \"dá para conferir?\" (fato) ou \"é o que alguém acha?\" (opinião).",
+    "caminho": "num texto curto, marcar fatos de uma cor e opiniões de outra.",
+    "avancando": "num anúncio, achar as opiniões disfarçadas de fato e reescrever uma frase de forma neutra."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 8,
+   "titulo": "O problema da história",
+   "habilidade": "EF35LP29. Identificar cenário, personagem central, conflito gerador e resolução em narrativas.",
+   "atividade_por_nivel": {
+    "apoio": "conto curto lido em voz alta; ficha com desenhos: onde, quem, problema, como terminou.",
+    "caminho": "ficha escrita com uma frase por caixa e o trecho do conto que comprova o problema.",
+    "avancando": "mudar o problema do conto e reescrever o final que combina com ele."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 9,
+   "titulo": "Quem está falando?",
+   "habilidade": "EF35LP30. Diferenciar discurso direto e indireto, com os verbos de dizer.",
+   "atividade_por_nivel": {
+    "apoio": "ler um diálogo com vozes diferentes, pintando a fala de cada personagem de uma cor.",
+    "caminho": "passar falas de uma tirinha para o texto com travessão e verbo de dizer (disse, perguntou, gritou).",
+    "avancando": "passar um trecho do discurso direto para o indireto e dizer o que mudou."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 10,
+   "titulo": "O que a pontuação faz",
+   "habilidade": "EF04LP05. Identificar a função da pontuação na leitura e usá-la na escrita.",
+   "atividade_por_nivel": {
+    "apoio": "ler a mesma frase com ponto, interrogação e exclamação e dizer o que muda.",
+    "caminho": "pontuar um diálogo sem pontuação (travessão, dois-pontos, interrogação) e ler em voz alta.",
+    "avancando": "explicar o efeito das reticências e das exclamações num trecho de história e usá-las num texto seu."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 11,
+   "titulo": "Quadrinhos e tirinhas",
+   "habilidade": "EF15LP14. Construir o sentido de quadrinhos e tirinhas, relacionando imagem, palavra e recursos gráficos.",
+   "atividade_por_nivel": {
+    "apoio": "tirinha com os balões cobertos: contar a história só pelas imagens; depois ler os balões.",
+    "caminho": "explicar o que o formato do balão e a expressão do rosto mostram em cada quadrinho.",
+    "avancando": "dizer onde está o humor da tirinha e criar o último quadrinho de outra."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 12,
+   "titulo": "Texto de ciência para crianças",
+   "habilidade": "EF04LP19. Ler e compreender textos de divulgação científica para crianças. (Junto: EF04LP20, gráficos e tabelas.)",
+   "atividade_por_nivel": {
+    "apoio": "texto curto sobre um bicho de Alagoas, com imagem; perguntas de localizar informação.",
+    "caminho": "texto com tabela ou gráfico; responder a uma pergunta que só a tabela responde.",
+    "avancando": "montar uma ficha do bicho com dados do texto e da tabela e escrever duas curiosidades."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 13,
+   "titulo": "Para que serve esse texto?",
+   "habilidade": "EF04LP10. Ler e compreender cartas de reclamação e outros textos da vida cotidiana.",
+   "atividade_por_nivel": {
+    "apoio": "separar bilhete, convite, aviso e receita e dizer para que serve cada um.",
+    "caminho": "carta de reclamação: quem escreve, para quem, qual o problema, o que pede.",
+    "avancando": "escrever uma carta de reclamação sobre um problema real do bairro (EF04LP11)."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 14,
+   "titulo": "Causa e consequência na história",
+   "habilidade": "EF35LP26. Ler e compreender narrativas, com a sequência dos fatos e a relação entre eles.",
+   "atividade_por_nivel": {
+    "apoio": "ordenar cenas de uma história em quadrinhos e dizer \"o que aconteceu por causa disso?\".",
+    "caminho": "ligar causas e consequências de um conto em duas colunas, com \"porque\" e \"por isso\".",
+    "avancando": "achar no texto as palavras que ligam os fatos (quando, mas, então, porque) e explicar a função de cada."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 15,
+   "titulo": "Poemas, rima e comparação",
+   "habilidade": "EF35LP31. Identificar efeitos de sentido de rima, ritmo e comparação em poemas.",
+   "atividade_por_nivel": {
+    "apoio": "poema lido em coro; marcar as palavras que rimam.",
+    "caminho": "achar as comparações (\"como\", \"parece\") e dizer o que cada uma mostra.",
+    "avancando": "escrever uma estrofe nova no mesmo ritmo, com uma comparação."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 16,
+   "titulo": "Teatro: falas e rubricas",
+   "habilidade": "EF04LP27. Identificar, em textos dramáticos, as marcas das falas das personagens e as rubricas de cena.",
+   "atividade_por_nivel": {
+    "apoio": "peça curta lida em grupo; cada um lê a fala do seu personagem.",
+    "caminho": "sublinhar as rubricas e dizer o que cada uma manda o ator fazer.",
+    "avancando": "escrever uma cena curta com duas personagens e duas rubricas e ensaiar."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 17,
+   "titulo": "Escrever como se escreve",
+   "habilidade": "EF04LP01. Grafar palavras com as regras de correspondência entre som e letra. (Junto: EF04LP02, ditongos.)",
+   "atividade_por_nivel": {
+    "apoio": "caça às palavras com R e RR num texto e separar em duas colunas; descobrir a regra.",
+    "caminho": "ditado de palavras com S, SS, Ç e ditongos (caixa, peixe, roupa) e correção em dupla.",
+    "avancando": "montar o cartaz da regra com exemplos e revisar a ortografia de um texto da turma."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 18,
+   "titulo": "Concordância",
+   "habilidade": "EF04LP06. Usar a concordância entre sujeito e verbo. (Junto: EF04LP07, concordância no grupo nominal.)",
+   "atividade_por_nivel": {
+    "apoio": "ler frases em voz alta e corrigir o verbo: \"um ou vários fizeram?\".",
+    "caminho": "passar um parágrafo do singular para o plural, ajustando artigo, substantivo, adjetivo e verbo.",
+    "avancando": "revisar a concordância de um texto próprio e explicar duas correções."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 19,
+   "titulo": "Dicionário e verbete",
+   "habilidade": "EF04LP25. Planejar e produzir verbetes de dicionário. (Junto: EF04LP03, consultar o dicionário.)",
+   "atividade_por_nivel": {
+    "apoio": "corrida do dicionário: achar palavras pela ordem alfabética.",
+    "caminho": "ler verbetes e descobrir as partes (palavra, classe, sentidos, exemplo).",
+    "avancando": "escrever verbetes de palavras de Alagoas para o dicionário da turma."
+   },
+   "questoes": []
+  },
+  {
+   "numero": 20,
+   "titulo": "Dois textos, o mesmo assunto",
+   "habilidade": "EF35LP17. Buscar e selecionar informações sobre fenômenos sociais e naturais em textos diferentes.",
+   "atividade_por_nivel": {
+    "apoio": "dois textos curtos sobre o mesmo bicho: o que os dois dizem? o que só um diz?",
+    "caminho": "tabela comparando uma notícia e um texto de ciência sobre o mesmo fato.",
+    "avancando": "escrever um parágrafo que junta as informações dos dois textos, dizendo de onde veio cada uma."
+   },
+   "questoes": []
+  }
+ ]
+}

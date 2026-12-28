@@ -182,6 +182,34 @@ def historico(estudante_id: str) -> dict[str, Historico]:
         return {r["questao_id"]: Historico(True, bool(r["acertou"])) for r in banco.linhas(cur)}
 
 
+def ultimas_respostas(estudante_id: str, componente: str, n: int = 20) -> list[bool]:
+    """Acertos das últimas ``n`` respostas do aluno no componente (Prática e quiz), da mais recente (spec 1700, D5)."""
+    with banco.cursor() as cur:
+        cur.execute(
+            "select acertou from tutor.pratica_tentativas where estudante_id = %s and componente = %s "
+            "order by criado_em desc, id desc limit %s",
+            (estudante_id, componente, n),
+        )
+        return [bool(r["acertou"]) for r in banco.linhas(cur)]
+
+
+def ultimas_respostas_da_turma(turma_id: str, componente: str, n: int = 20) -> dict[str, list[bool]]:
+    """Por aluno da turma: os acertos das últimas ``n`` respostas no componente, da mais recente. Sem nomes."""
+    with banco.cursor() as cur:
+        cur.execute(
+            "select estudante_id, acertou from ("
+            "  select estudante_id, acertou, row_number() over (partition by estudante_id "
+            "    order by criado_em desc, id desc) as ordem "
+            "  from tutor.pratica_tentativas where turma_id = %s and componente = %s"
+            ") x where ordem <= %s order by estudante_id, ordem",
+            (turma_id, componente, n),
+        )
+        por_aluno: dict[str, list[bool]] = {}
+        for r in banco.linhas(cur):
+            por_aluno.setdefault(str(r["estudante_id"]), []).append(bool(r["acertou"]))
+        return por_aluno
+
+
 class JaRespondida(Exception):
     """A questão já foi respondida neste quiz."""
 

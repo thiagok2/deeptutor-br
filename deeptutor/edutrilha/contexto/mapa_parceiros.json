@@ -5,6 +5,8 @@
     {"componente": "MT", "ano": "9", "parceiro": "parceiro-de-matem-tica-9-ano"},
     {"componente": "LP", "ano": "9", "parceiro": "parceiro-de-l-ngua-portuguesa-9-ano"},
     {"componente": "MT", "ano": "5", "parceiro": "parceiro-de-matem-tica-5-ano"},
-    {"componente": "LP", "ano": "5", "parceiro": "parceiro-de-l-ngua-portuguesa-5-ano"}
+    {"componente": "LP", "ano": "5", "parceiro": "parceiro-de-l-ngua-portuguesa-5-ano"},
+    {"componente": "MT", "ano": "4", "parceiro": "parceiro-de-matem-tica-4-ano"},
+    {"componente": "LP", "ano": "4", "parceiro": "parceiro-de-l-ngua-portuguesa-4-ano"}
   ]
 }

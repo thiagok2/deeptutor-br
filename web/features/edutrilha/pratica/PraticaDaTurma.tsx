@@ -7,7 +7,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 
-import { COMPONENTES, ErroDaPratica, professor, type PraticaDaTurma as Dados } from "./api";
+import { COMPONENTES, ErroDaPratica, professor, type ContagemDeNiveis, type PraticaDaTurma as Dados } from "./api";
 import { SiglaDoDescritor } from "./SiglaDoDescritor";
 
 export function PraticaDaTurma({ turmaId }: { turmaId: string }) {
@@ -262,6 +262,8 @@ export function PraticaDaTurma({ turmaId }: { turmaId: string }) {
             </Passo>
           </ol>
 
+          {dados.niveis ? <NiveisDaTurma niveis={dados.niveis} /> : null}
+
           {dados.duplicadas?.length ? (
             <div role="note" className="mt-4 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-[13px] text-amber-900">
               <div className="font-medium">Entraram em outro aparelho nos últimos 7 dias</div>
@@ -287,6 +289,40 @@ export function PraticaDaTurma({ turmaId }: { turmaId: string }) {
         </p>
       ) : null}
     </section>
+  );
+}
+
+const NOMES_DOS_NIVEIS: [keyof ContagemDeNiveis, string][] = [
+  ["apoio", "Precisa de apoio"],
+  ["caminho", "No caminho"],
+  ["avancando", "Avançando"],
+  ["sem_nivel", "Sem nível ainda"],
+];
+
+/**
+ * Ano leve (spec 20261227-1700, D5): quantos alunos em cada nível, por componente, pelas últimas respostas no Tutor.
+ * Só números, sem nomes nem ranking.
+ */
+export function NiveisDaTurma({ niveis }: { niveis: Record<string, ContagemDeNiveis> }) {
+  return (
+    <div aria-label="Alunos por nível" className="mt-4 rounded-lg border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-[13px]">
+      <div className="font-medium text-slate-900">Alunos por nível</div>
+      <dl className="mt-1.5 space-y-1">
+        {Object.entries(niveis).map(([componente, conta]) => (
+          <div key={componente} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+            <dt className="w-[150px] shrink-0 font-semibold text-[#1e3a8a]">{COMPONENTES[componente] ?? componente}</dt>
+            {NOMES_DOS_NIVEIS.map(([chave, nome]) => (
+              <dd key={chave} className="text-slate-700">
+                {nome}: <span className="font-semibold tabular-nums">{conta[chave] ?? 0}</span>
+              </dd>
+            ))}
+          </div>
+        ))}
+      </dl>
+      <p className="mt-1.5 text-[12px] text-slate-500">
+        Pelas últimas 20 respostas na Prática e nos quizzes; com menos de 10 respostas, o aluno fica sem nível.
+      </p>
+    </div>
   );
 }
 

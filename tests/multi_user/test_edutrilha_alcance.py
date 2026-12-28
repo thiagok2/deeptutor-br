@@ -210,7 +210,8 @@ def test_login_concede_os_especialistas_do_mapa(monkeypatch):
 
     assert todos_os_especialistas() == [
         "parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano",
-        "parceiro-de-matem-tica-5-ano", "parceiro-de-l-ngua-portuguesa-5-ano",  # spec 20261227-1700
+        "parceiro-de-matem-tica-5-ano", "parceiro-de-l-ngua-portuguesa-5-ano",
+        "parceiro-de-matem-tica-4-ano", "parceiro-de-l-ngua-portuguesa-4-ano",  # spec 20261227-1700
     ]
 
 
