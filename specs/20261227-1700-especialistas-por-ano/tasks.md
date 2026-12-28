@@ -81,6 +81,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 - [ ] 14. Criar os parceiros e as bases do 5º **pela tela** (roteiros 01 e 02), junto com o Thiago. Testar 5 perguntas por
   parceiro no gpt-4.1-mini.
   - _Requirements: R1, R10; Design: D4_
+  - 28/12: criados localmente junto com os anos leves (ver tarefa 27).
 
 ## Entrega 3: banco de questões do 5º ano (R8)
 
@@ -183,6 +184,12 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     `ANOS_COM_PRATICA`, que agora vai do 3º ao 9º.
 - [ ] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
   - _Requirements: R2, R10_
+  - 28/12: criados no Tutor local pelo Claude (com ok do Thiago), por `scripts/criar_parceiros_por_ano.py`: 16 bases
+    indexadas (5º, 1º–4º, 6º–8º; MT e LP) e 16 parceiros pela API local, no usuário do Thiago, base do ano + `comum`,
+    ferramentas e modelo do parceiro do 9º (1º e 2º sem `banco_questoes`), ligados. Piloto no 4º MT achou dois defeitos,
+    corrigidos em 1461260d9: o banco só achava questões com o ano escrito "4º ano" ao pé da letra (agora normaliza), e a
+    busca na base não distinguia "quinzena 3" das outras (agora a quinzena da vez entra no contexto da conversa).
+    Perguntas-teste no gpt-4.1-mini: depois de reiniciar o servidor local.
 
 ## Entrega 6: anos de conteúdo (R5)
 
@@ -197,6 +204,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     `test_anos_de_conteudo_tem_alma_de_conteudo_mapa_e_20_quinzenas_so_da_turma`.
 - [ ] 29. Criar os parceiros pela tela e conferir que a turma de 1º ou 2º ano não tem Prática nem quiz (P4).
   - _Requirements: R5_
+  - 28/12: criados localmente junto com os anos leves (ver tarefa 27).
 
 ## Fechamento
 
