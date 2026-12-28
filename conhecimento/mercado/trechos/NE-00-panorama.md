@@ -1,0 +1,18 @@
+### Nordeste: fornecedores em vários estados e líderes de cada estado, PNCP 2023–2026 (estados na base: PE, PB, AL, RN, SE)
+225 fornecedores venderam para redes de 2 estados ou mais. Os 10 maiores em valor entre eles:
+1. FUNDACAO GETULIO VARGAS [concorre]: 4 estados, R$ 206,6 mi (RN R$ 118,3 mi em 1 rede; SE R$ 70,5 mi em 1 rede; PB R$ 10,6 mi em 1 rede; PE R$ 7,2 mi em 1 rede)
+2. PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA [concorre]: 5 estados, R$ 76,1 mi (PE R$ 45,7 mi em 11 redes; AL R$ 11,7 mi em 5 redes; PB R$ 11,7 mi em 8 redes; RN R$ 6,0 mi em 14 redes; SE R$ 1,0 mi em 1 rede)
+3. UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF [concorre]: 3 estados, R$ 63,6 mi (SE R$ 32,6 mi em 2 redes; PB R$ 30,9 mi em 1 rede; PE R$ 156 mil em 1 rede)
+4. ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA [concorre]: 3 estados, R$ 62,6 mi (PE R$ 47,2 mi em 4 redes; AL R$ 13,8 mi em 1 rede; RN R$ 1,5 mi em 1 rede)
+5. LEARNING SET LTDA [concorre]: 2 estados, R$ 52,3 mi (AL R$ 48,9 mi em 10 redes; SE R$ 3,4 mi em 2 redes)
+6. APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA [concorre]: 3 estados, R$ 48,2 mi (PE R$ 41,3 mi em 1 rede; AL R$ 5,3 mi em 3 redes; SE R$ 1,7 mi em 1 rede)
+7. RAMOS BRASIL DISTRIBUIDORA LTDA [concorre]: 2 estados, R$ 32,0 mi (SE R$ 28,9 mi em 3 redes; PB R$ 3,1 mi em 2 redes)
+8. SEJA + EDITORA [concorre]: 2 estados, R$ 30,3 mi (AL R$ 19,4 mi em 3 redes; PE R$ 10,9 mi em 2 redes)
+9. FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI [concorre]: 3 estados, R$ 29,8 mi (PB R$ 19,9 mi em 25 redes; RN R$ 5,1 mi em 1 rede; PE R$ 4,8 mi em 4 redes)
+10. IMEPH INST META DE EDUC PESQUISA E FORMACAO DE RECURSOS HUMANOS LTDA [concorre]: 2 estados, R$ 28,9 mi (AL R$ 28,6 mi em 1 rede; RN R$ 265 mil em 2 redes)
+Presentes em mais estados (contando redes): ACOSTA ASSESSORIA EDUCACIONAL LTDA. 5 estados e 111 redes, R$ 12,0 mi; ELLOELLA DISTRIBUIDORA LTDA 5 estados e 46 redes, R$ 8,4 mi; PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA 5 estados e 39 redes, R$ 76,1 mi; GRAFICA E EDITORA POSIGRAF LTDA 5 estados e 25 redes, R$ 6,1 mi; CAVALCANTE SOUTO ARTIGOS DE PAPELARIA LTDA 5 estados e 21 redes, R$ 7,4 mi.
+Líder de formação e acompanhamento em cada estado: PE: FUNDAÇÃO GETULIO VARGAS R$ 7,2 mi; PB: FUNDACAO CULTURAL E DE FOMENTO A PESQUISA, ENSINO, EXTENSAO E INOVACAO - FADEX R$ 26,0 mi; AL: LEARNING SET LTDA R$ 46,1 mi; RN: FUNDACAO GETULIO VARGAS R$ 65,6 mi; SE: SISTEMA DE AVALIACAO MONITORAMENTO E INTERVENCAO LTDA R$ 3,8 mi.
+Líder de material didático e sistema de ensino em cada estado: PE: APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA R$ 41,3 mi; PB: FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI R$ 9,9 mi; AL: IMEPH INST META DE EDUC PESQUISA E FORMACAO DE RECURSOS HUMANOS LTDA R$ 28,6 mi; RN: FUNDACAO GETULIO VARGAS R$ 31,0 mi; SE: TEC SOLUCOES E INOVACOES LTDA R$ 23,8 mi.
+Líder de avaliação, simulado e questões em cada estado: PE: FUNDACAO CENTRO DE POLITICAS PUBLICAS E AVALIACAO DA EDUCACAO - FUNDACAO CAED R$ 15,8 mi; PB: UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF R$ 30,9 mi; AL: SEJA + EDITORA R$ 6,0 mi; RN: empresa individual RN-1 R$ 3,4 mi; SE: UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF R$ 32,6 mi.
+Líder de plataforma e conteúdo digital em cada estado: PE: SAFETEC INFORMATICA LTDA R$ 25,8 mi; PB: CIP SOLUCOES LTDA R$ 4,4 mi; AL: SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL R$ 1,8 mi; RN: FUTURA SOLUCOES EDUCACIONAIS LTDA R$ 942 mil; SE: VOX TECNOLOGIA E SERVIÇOS LTDA R$ 21,0 mi.
+Líder de programa pedagógico (projetos, kits) em cada estado: PE: COMPANHIA EDITORA DE PERNAMBUCO R$ 29,1 mi; PB: CIP SOLUCOES LTDA R$ 26,1 mi; AL: THEP - INOVACAO SUSTENTAVEL LTDA R$ 10,4 mi; RN: FEELING COMERCIO E SERVICOS LTDA R$ 11,4 mi; SE: POSITIVO INFORMATICA S.A. R$ 6,5 mi.

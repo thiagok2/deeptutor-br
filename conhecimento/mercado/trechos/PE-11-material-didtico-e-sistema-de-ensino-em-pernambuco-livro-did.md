@@ -11,6 +11,6 @@
 9. **ASSINCO INFORMÁTICA LTDA**: R$ 6,3 mi, 1 rede, sem disputa 0%
 10. **FUNDAMENTAL REPRESENTACAO E DISTRIBUICAO LTDA**: R$ 6,1 mi, 1 rede, sem disputa 0%
 
-**Fato (PE, material didático e sistema de ensino)**: R$ 279,9 mi em 378 contratos, 79 redes compradoras, 191 fornecedores; os 3 maiores têm 34%; sem disputa (inexigibilidade ou dispensa) 14%; R$ por aluno da rede por contrato: mediana R$ 22,69.
+**Fato (PE, material didático e sistema de ensino)**: R$ 280,4 mi em 379 contratos, 79 redes compradoras, 191 fornecedores; os 3 maiores têm 34%; sem disputa (inexigibilidade ou dispensa) 14%; R$ por aluno da rede por contrato: mediana R$ 23,06.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Pernambuco. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PE-concorrencia.md; contrato a contrato: PE-contratos.md.

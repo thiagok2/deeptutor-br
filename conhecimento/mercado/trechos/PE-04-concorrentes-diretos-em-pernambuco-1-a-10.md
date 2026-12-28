@@ -8,7 +8,7 @@
 6. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA**: 11 redes, R$ 45,7 mi (programa/kits 50%, material didático 50%), sem disputa 46%
 7. **M3. BUSINESS GROUP LTDA**: 11 redes, R$ 139 mil (material didático 75%, programa/kits 25%), sem disputa 0%
 8. **EDITORA LUME LTDA**: 10 redes, R$ 20,6 mi (material didático 91%, programa/kits 9%), sem disputa 49%
-9. **PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA**: 9 redes, R$ 13,2 mi (material didático 77%, programa/kits 12%), sem disputa 40%
-10. **DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA**: 9 redes, R$ 1,7 mi (programa/kits 64%, material didático 22%), sem disputa 0%
+9. **COONSULT COOPERATIVA DE TRABALHO EM CONSULTORIA E SERVIÇOS TECNICOS**: 10 redes, R$ 5,2 mi (formação 87%, programa/kits 12%), sem disputa 82%
+10. **PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA**: 9 redes, R$ 13,2 mi (material didático 77%, programa/kits 12%), sem disputa 40%
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Pernambuco. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PE-concorrencia.md; contrato a contrato: PE-contratos.md.

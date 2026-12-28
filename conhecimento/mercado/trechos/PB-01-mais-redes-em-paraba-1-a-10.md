@@ -8,7 +8,7 @@
 6. **ELLOELLA DISTRIBUIDORA LTDA** [D]: 12 redes, R$ 1,3 mi (programa/kits 72%, material didático 23%)
 7. **SISAEDUC SISTEMAS LTDA** [A]: 10 redes, R$ 191 mil (software de gestão 100%)
 8. **VAGGON ACELERADORA PROFISSIONAL LTDA** [A]: 9 redes, R$ 22,0 mi (software de gestão 100%)
-9. **empresa individual PB-11** [D]: 9 redes, R$ 1,1 mi (programa/kits 57%, formação 43%)
-10. **PRONAI COMERCIO DE LIVROS LTDA** [D]: 9 redes, R$ 1,1 mi (programa/kits 80%, material didático 11%)
+9. **PRONAI COMERCIO DE LIVROS LTDA** [D]: 9 redes, R$ 1,1 mi (programa/kits 80%, material didático 11%)
+10. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA** [D]: 8 redes, R$ 11,7 mi (material didático 46%, programa/kits 44%)
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Paraíba. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PB-concorrencia.md; contrato a contrato: PB-contratos.md.

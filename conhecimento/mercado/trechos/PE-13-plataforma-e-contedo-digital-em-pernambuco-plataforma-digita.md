@@ -11,6 +11,6 @@
 9. **COGNVOX TECNOLOGIA, METODOS E SISTEMAS PARA DESENVOLVIMENTO COGNITIVO LTDA**: R$ 1,4 mi, 1 rede, sem disputa 100%
 10. **TRAUMEN EDUCAÇÃO ESTRATÉGICA LTDA**: R$ 1,1 mi, 1 rede, sem disputa 0%
 
-**Fato (PE, plataforma e conteúdo digital)**: R$ 58,2 mi em 50 contratos, 31 redes compradoras, 48 fornecedores; os 3 maiores têm 66%; sem disputa (inexigibilidade ou dispensa) 39%; R$ por aluno da rede por contrato: mediana R$ 16,90.
+**Fato (PE, plataforma e conteúdo digital)**: R$ 58,3 mi em 52 contratos, 32 redes compradoras, 50 fornecedores; os 3 maiores têm 65%; sem disputa (inexigibilidade ou dispensa) 39%; R$ por aluno da rede por contrato: mediana R$ 16,48.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Pernambuco. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PE-concorrencia.md; contrato a contrato: PE-contratos.md.

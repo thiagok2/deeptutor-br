@@ -9,8 +9,8 @@
 7. **INSPIRE SOLUCOES COMERCIAIS E REPRESENTACOES LTDA**: R$ 732 mil, 1 rede, sem disputa 64%
 8. **INGLES FACIL EXPRESS LTDA**: R$ 715 mil, 2 redes, sem disputa 76%
 9. **CONEXAO ASSESSORIA E SERVICOS EDUCACIONAIS LTDA**: R$ 538 mil, 1 rede, sem disputa 0%
-10. **GRAFICA E EDITORA POSIGRAF LTDA**: R$ 391 mil, 3 redes, sem disputa 21%
+10. **SME SERVICOS ESPECIALIZADOS LTDA'**: R$ 408 mil, 7 redes, sem disputa 100%
 
-**Fato (PB, plataforma e conteúdo digital)**: R$ 16,2 mi em 59 contratos, 24 redes compradoras, 46 fornecedores; os 3 maiores têm 47%; sem disputa (inexigibilidade ou dispensa) 13%; R$ por aluno da rede por contrato: mediana R$ 25,17.
+**Fato (PB, plataforma e conteúdo digital)**: R$ 16,3 mi em 60 contratos, 24 redes compradoras, 46 fornecedores; os 3 maiores têm 46%; sem disputa (inexigibilidade ou dispensa) 14%; R$ por aluno da rede por contrato: mediana R$ 24,64.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Paraíba. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PB-concorrencia.md; contrato a contrato: PB-contratos.md.

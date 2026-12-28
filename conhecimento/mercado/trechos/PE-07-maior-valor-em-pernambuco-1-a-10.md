@@ -3,7 +3,7 @@
 1. **ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA**: R$ 47,2 mi, 4 redes (material didático 65%, avaliação 30%), sem disputa 5%
 2. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA**: R$ 45,7 mi, 11 redes (programa/kits 50%, material didático 50%), sem disputa 46%
 3. **APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA**: R$ 41,3 mi, 1 rede (material didático 100%), sem disputa 0%
-4. **INSTITUTO DE APOIO A FUNDACAO UNIVERSIDADE DE PERNAMBUCO - IAUPE**: R$ 34,8 mi, 3 redes (formação 98%, programa/kits 1%), sem disputa 100%
+4. **INSTITUTO DE APOIO A FUNDACAO UNIVERSIDADE DE PERNAMBUCO - IAUPE**: R$ 34,8 mi, 3 redes (cursos para alunos (profissionalizante, preparatório) 91%, formação 8%), sem disputa 100%
 5. **COMPANHIA EDITORA DE PERNAMBUCO**: R$ 29,1 mi, 1 rede (programa/kits 100%), sem disputa 100%
 6. **SAFETEC INFORMATICA LTDA**: R$ 25,8 mi, 1 rede (plataforma 100%), sem disputa 0%
 7. **GRAFICA FONSECA LTDA**: R$ 25,7 mi, 13 redes (material de consumo 84%, programa/kits 9%), sem disputa 10%

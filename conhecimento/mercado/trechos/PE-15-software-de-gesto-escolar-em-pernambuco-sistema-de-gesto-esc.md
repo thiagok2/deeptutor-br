@@ -11,6 +11,6 @@
 9. **CALTECH INFORMÁTICA LTDA**: R$ 1,9 mi, 1 rede, sem disputa 0%
 10. **EMPREL - EMPRESA MUNICIPAL DE INFORMÁTICA**: R$ 1,4 mi, 1 rede, sem disputa 100%
 
-**Fato (PE, software de gestão escolar)**: R$ 50,7 mi em 122 contratos, 62 redes compradoras, 86 fornecedores; os 3 maiores têm 39%; sem disputa (inexigibilidade ou dispensa) 21%; R$ por aluno da rede por contrato: mediana R$ 9,80.
+**Fato (PE, software de gestão escolar)**: R$ 50,9 mi em 125 contratos, 62 redes compradoras, 88 fornecedores; os 3 maiores têm 39%; sem disputa (inexigibilidade ou dispensa) 21%; R$ por aluno da rede por contrato: mediana R$ 8,99.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Pernambuco. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PE-concorrencia.md; contrato a contrato: PE-contratos.md.

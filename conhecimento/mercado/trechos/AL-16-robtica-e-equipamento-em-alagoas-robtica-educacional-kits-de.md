@@ -6,7 +6,7 @@
 4. **empresa individual AL-10**: R$ 416 mil, 1 rede, sem disputa 0%
 5. **INNOV SOLUCOES EDUCATIVAS LTDA**: R$ 301 mil, 1 rede, sem disputa 83%
 6. **CB ELETRO E INFORMATICA LTDA**: R$ 67 mil, 1 rede, sem disputa 0%
-7. **empresa individual AL-23**: R$ 38 mil, 1 rede, sem disputa 100%
+7. **empresa individual AL-24**: R$ 38 mil, 1 rede, sem disputa 100%
 8. **POSITIVO TECNOLOGIA S.A.**: R$ 19 mil, 1 rede, sem disputa 100%
 
 **Fato (AL, robótica e equipamento)**: R$ 6,4 mi em 10 contratos, 7 redes compradoras, 8 fornecedores; os 3 maiores têm 87%; sem disputa (inexigibilidade ou dispensa) 13%; R$ por aluno da rede por contrato: mediana R$ 76,45.
