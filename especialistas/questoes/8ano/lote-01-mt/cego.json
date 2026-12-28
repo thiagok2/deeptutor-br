@@ -1,0 +1,1105 @@
+[
+ {
+  "chave": "mt011",
+  "texto_base": "Na aula sobre potências, a professora escreveu no quadro: 2⁵.",
+  "enunciado": "Qual é o valor de 2⁵?",
+  "alternativas": [
+   "32",
+   "10",
+   "25",
+   "7"
+  ]
+ },
+ {
+  "chave": "mt012",
+  "texto_base": "A distância média da Terra ao Sol é de cerca de 150 000 000 km.",
+  "enunciado": "Como esse número fica em notação científica?",
+  "alternativas": [
+   "1,5 × 10⁹ km",
+   "15 × 10⁷ km",
+   "1,5 × 10⁷ km",
+   "1,5 × 10⁸ km"
+  ]
+ },
+ {
+  "chave": "mt013",
+  "texto_base": "Na escada de potências de 10, cada degrau para baixo divide o anterior por 10: 10² = 100, 10¹ = 10, 10⁰ = 1.",
+  "enunciado": "Quanto vale 10⁻³?",
+  "alternativas": [
+   "−1 000",
+   "0,001",
+   "−30",
+   "0,0001"
+  ]
+ },
+ {
+  "chave": "mt014",
+  "texto_base": "O diâmetro de um glóbulo vermelho do sangue é de cerca de 0,000007 m.",
+  "enunciado": "Como esse número fica em notação científica?",
+  "alternativas": [
+   "7 × 10⁶ m",
+   "7 × 10⁻⁵ m",
+   "7 × 10⁻⁶ m",
+   "7 × 10⁻⁷ m"
+  ]
+ },
+ {
+  "chave": "mt015",
+  "texto_base": "Num livro de geografia, a população de uma cidade aparece como 2,4 × 10⁵ habitantes e a de outra como 6 × 10⁴ habitantes.",
+  "enunciado": "Quantas vezes a população da primeira cidade é maior que a da segunda?",
+  "alternativas": [
+   "1,8 × 10⁵ vezes",
+   "0,4 vez",
+   "40 vezes",
+   "4 vezes"
+  ]
+ },
+ {
+  "chave": "mt021",
+  "texto_base": "O piso de uma sala quadrada tem 49 m² de área.",
+  "enunciado": "Quanto mede o lado da sala?",
+  "alternativas": [
+   "49 m",
+   "24,5 m",
+   "12,25 m",
+   "7 m"
+  ]
+ },
+ {
+  "chave": "mt022",
+  "texto_base": "A raiz cúbica de um número é o número que, multiplicado por ele mesmo 3 vezes, dá o número dado.",
+  "enunciado": "Qual é a raiz cúbica de 64?",
+  "alternativas": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ]
+ },
+ {
+  "chave": "mt023",
+  "texto_base": "Mateus quer marcar √50 na reta numérica, mas 50 não é um quadrado perfeito.",
+  "enunciado": "Entre quais números inteiros está √50?",
+  "alternativas": [
+   "49 e 51",
+   "6 e 7",
+   "24 e 26",
+   "7 e 8"
+  ]
+ },
+ {
+  "chave": "mt024",
+  "texto_base": "Uma caixa em forma de cubo tem volume de 125 dm³.",
+  "enunciado": "Quanto mede a aresta da caixa?",
+  "alternativas": [
+   "25 dm",
+   "5 dm",
+   "cerca de 11,2 dm",
+   "62,5 dm"
+  ]
+ },
+ {
+  "chave": "mt025",
+  "texto_base": "Lia escreveu no caderno: √(9 + 16) = √9 + √16 = 3 + 4 = 7.",
+  "enunciado": "Qual é o valor correto de √(9 + 16)?",
+  "alternativas": [
+   "7",
+   "5",
+   "25",
+   "12,5"
+  ]
+ },
+ {
+  "chave": "mt031",
+  "texto_base": "Na calculadora, Rafa fez quatro divisões: 1 ÷ 3, 1 ÷ 4, 3 ÷ 2 e 1 ÷ 8.",
+  "enunciado": "Qual dessas divisões dá uma dízima periódica?",
+  "alternativas": [
+   "3 ÷ 2",
+   "1 ÷ 4",
+   "1 ÷ 3",
+   "1 ÷ 8"
+  ]
+ },
+ {
+  "chave": "mt032",
+  "texto_base": "A dízima 2,353535… tem um grupo de algarismos que se repete sem parar.",
+  "enunciado": "Qual é o período dessa dízima?",
+  "alternativas": [
+   "53",
+   "2",
+   "353",
+   "35"
+  ]
+ },
+ {
+  "chave": "mt033",
+  "texto_base": "Nas dízimas simples, o período vai no numerador e o denominador tem um 9 para cada algarismo do período.",
+  "enunciado": "Qual fração gera a dízima 0,777…?",
+  "alternativas": [
+   "7/9",
+   "7/10",
+   "77/100",
+   "1/7"
+  ]
+ },
+ {
+  "chave": "mt034",
+  "texto_base": "Um aluno precisa escrever a dízima 0,252525… como fração.",
+  "enunciado": "Qual é a fração geratriz de 0,252525…?",
+  "alternativas": [
+   "25/99",
+   "25/100",
+   "25/9",
+   "2/5"
+  ]
+ },
+ {
+  "chave": "mt035",
+  "texto_base": "Na turma, Luana disse: \"0,999… é um pouco menor que 1 e nunca chega a 1.\" O professor lembrou que 0,333… = 1/3.",
+  "enunciado": "Usando essa pista, o que se pode concluir?",
+  "alternativas": [
+   "0,999… = 9/10",
+   "0,999… < 1, porque sempre falta um pouquinho",
+   "0,999… = 1, porque 3 × 0,333… = 0,999… e 3 × 1/3 = 1",
+   "0,999… = 99/100"
+  ]
+ },
+ {
+  "chave": "mt041",
+  "texto_base": "Uma mochila custa R$ 80,00. A escola conseguiu 25% de desconto.",
+  "enunciado": "Quanto é 25% de R$ 80,00?",
+  "alternativas": [
+   "R$ 55,00",
+   "R$ 25,00",
+   "R$ 20,00",
+   "R$ 3,20"
+  ]
+ },
+ {
+  "chave": "mt042",
+  "texto_base": "Uma camiseta de R$ 60,00 está com 10% de desconto.",
+  "enunciado": "Qual é o preço da camiseta com o desconto?",
+  "alternativas": [
+   "R$ 54,00",
+   "R$ 50,00",
+   "R$ 6,00",
+   "R$ 66,00"
+  ]
+ },
+ {
+  "chave": "mt043",
+  "texto_base": "A conta de luz de uma família era de R$ 150,00 e aumentou 12% no mês seguinte.",
+  "enunciado": "Qual é o novo valor da conta?",
+  "alternativas": [
+   "R$ 162,00",
+   "R$ 168,00",
+   "R$ 18,00",
+   "R$ 132,00"
+  ]
+ },
+ {
+  "chave": "mt044",
+  "texto_base": "Num encarte, um celular de R$ 1.200,00 tem 15% de desconto para pagamento à vista.",
+  "enunciado": "Qual é o valor à vista?",
+  "alternativas": [
+   "R$ 180,00",
+   "R$ 1.185,00",
+   "R$ 1.020,00",
+   "R$ 1.380,00"
+  ]
+ },
+ {
+  "chave": "mt045",
+  "texto_base": "Um produto custava R$ 200,00. Teve um aumento de 10% e, um mês depois, um desconto de 10% sobre o novo preço.",
+  "enunciado": "Qual é o preço final do produto?",
+  "alternativas": [
+   "R$ 180,00",
+   "R$ 200,00",
+   "R$ 198,00",
+   "R$ 220,00"
+  ]
+ },
+ {
+  "chave": "mt051",
+  "texto_base": "Ana tem 3 blusas e 2 saias para a festa da escola.",
+  "enunciado": "De quantas maneiras diferentes ela pode se vestir com uma blusa e uma saia?",
+  "alternativas": [
+   "3",
+   "5",
+   "6",
+   "9"
+  ]
+ },
+ {
+  "chave": "mt052",
+  "texto_base": "A cantina oferece 4 tipos de sanduíche e 3 tipos de suco. O lanche é um sanduíche e um suco.",
+  "enunciado": "Quantos lanches diferentes podem ser montados?",
+  "alternativas": [
+   "4",
+   "7",
+   "12",
+   "43"
+  ]
+ },
+ {
+  "chave": "mt053",
+  "texto_base": "O cadeado da bicicleta de Davi tem senha de 3 algarismos, de 0 a 9, que podem se repetir.",
+  "enunciado": "Quantas senhas diferentes são possíveis?",
+  "alternativas": [
+   "720",
+   "30",
+   "1 000",
+   "27"
+  ]
+ },
+ {
+  "chave": "mt054",
+  "texto_base": "Um clube cria códigos com 2 letras (entre as 26 do alfabeto, podendo repetir) seguidas de 1 algarismo (de 0 a 9).",
+  "enunciado": "Quantos códigos diferentes podem ser criados?",
+  "alternativas": [
+   "6 500",
+   "62",
+   "520",
+   "6 760"
+  ]
+ },
+ {
+  "chave": "mt055",
+  "texto_base": "Com os algarismos 1, 2, 3, 4 e 5, Bia quer formar números de 3 algarismos, sem repetir nenhum algarismo no mesmo número.",
+  "enunciado": "Quantos números diferentes ela pode formar?",
+  "alternativas": [
+   "15",
+   "125",
+   "60",
+   "10"
+  ]
+ },
+ {
+  "chave": "mt061",
+  "texto_base": "Na expressão 2x + 5, a letra x representa um número.",
+  "enunciado": "Qual é o valor de 2x + 5 quando x = 3?",
+  "alternativas": [
+   "16",
+   "28",
+   "10",
+   "11"
+  ]
+ },
+ {
+  "chave": "mt062",
+  "texto_base": "Um táxi cobra R$ 5,00 de bandeirada mais R$ 3,00 por quilômetro. O preço é P = 5 + 3k, em que k é o número de quilômetros.",
+  "enunciado": "Quanto custa uma corrida de 8 km?",
+  "alternativas": [
+   "R$ 29,00",
+   "R$ 64,00",
+   "R$ 16,00",
+   "R$ 40,00"
+  ]
+ },
+ {
+  "chave": "mt063",
+  "texto_base": "Para calcular o valor numérico com números negativos, é bom usar parênteses na substituição.",
+  "enunciado": "Qual é o valor de x² − 3x quando x = −2?",
+  "alternativas": [
+   "−2",
+   "2",
+   "10",
+   "−10"
+  ]
+ },
+ {
+  "chave": "mt064",
+  "texto_base": "O perímetro de um retângulo é P = 2c + 2l, em que c é o comprimento e l é a largura.",
+  "enunciado": "Qual é o perímetro de um retângulo com c = 7,5 cm e l = 4 cm?",
+  "alternativas": [
+   "30 cm",
+   "11,5 cm",
+   "19 cm",
+   "23 cm"
+  ]
+ },
+ {
+  "chave": "mt065",
+  "texto_base": "Dois planos de celular: no plano 1, o valor é 30 + 0,5m reais; no plano 2, é 10 + m reais, em que m é o número de minutos de ligação no mês.",
+  "enunciado": "Para quantos minutos os dois planos custam o mesmo?",
+  "alternativas": [
+   "60 minutos",
+   "20 minutos",
+   "40 minutos",
+   "80 minutos"
+  ]
+ },
+ {
+  "chave": "mt071",
+  "texto_base": "Uma sequência começa assim: 5, 9, 13, 17, …",
+  "enunciado": "Qual é o próximo termo da sequência?",
+  "alternativas": [
+   "25",
+   "20",
+   "18",
+   "21"
+  ]
+ },
+ {
+  "chave": "mt072",
+  "texto_base": "Com palitos, Pedro monta quadrados enfileirados: a figura 1 usa 4 palitos, a figura 2 usa 7 e a figura 3 usa 10.",
+  "enunciado": "Quantos palitos vai usar a figura 5?",
+  "alternativas": [
+   "16",
+   "13",
+   "20",
+   "15"
+  ]
+ },
+ {
+  "chave": "mt073",
+  "texto_base": "Uma sequência é 4, 7, 10, 13, …, e n é a posição do termo (n = 1, 2, 3, …).",
+  "enunciado": "Qual expressão dá o termo da posição n?",
+  "alternativas": [
+   "4n",
+   "n + 3",
+   "3n",
+   "3n + 1"
+  ]
+ },
+ {
+  "chave": "mt074",
+  "texto_base": "O termo geral de uma sequência é 5n − 2, em que n é a posição do termo.",
+  "enunciado": "Qual é o 20º termo dessa sequência?",
+  "alternativas": [
+   "102",
+   "100",
+   "18",
+   "98"
+  ]
+ },
+ {
+  "chave": "mt075",
+  "texto_base": "As figuras de uma sequência têm 2, 5, 10, 17 e 26 bolinhas.",
+  "enunciado": "Qual expressão dá o número de bolinhas da figura n?",
+  "alternativas": [
+   "n²",
+   "3n − 1",
+   "2n²",
+   "n² + 1"
+  ]
+ },
+ {
+  "chave": "mt081",
+  "texto_base": "A equação x + y = 10 tem duas incógnitas.",
+  "enunciado": "Qual destes pares (x, y) é uma solução da equação?",
+  "alternativas": [
+   "(3, 10)",
+   "(3, 7)",
+   "(10, 10)",
+   "(5, 6)"
+  ]
+ },
+ {
+  "chave": "mt082",
+  "texto_base": "Juca diz que só existe um par de números que somados dão 8.",
+  "enunciado": "Quantas soluções a equação x + y = 8 tem, se x e y podem ser quaisquer números reais?",
+  "alternativas": [
+   "Nenhuma",
+   "Uma só",
+   "Infinitas",
+   "Exatamente 8"
+  ]
+ },
+ {
+  "chave": "mt083",
+  "texto_base": "Os pontos da reta de equação y = 2x + 1 são os pares (x, y) que tornam a igualdade verdadeira.",
+  "enunciado": "Qual destes pontos está nessa reta?",
+  "alternativas": [
+   "(0, 0)",
+   "(7, 3)",
+   "(2, 4)",
+   "(3, 7)"
+  ]
+ },
+ {
+  "chave": "mt084",
+  "texto_base": "Numa tabela, x vale 0, 1, 2 e 3, e y vale 3, 5, 7 e 9, nessa ordem.",
+  "enunciado": "Qual equação relaciona x e y nessa tabela?",
+  "alternativas": [
+   "y = 2x + 3",
+   "y = x + 3",
+   "y = 3x + 2",
+   "y = 2x"
+  ]
+ },
+ {
+  "chave": "mt085",
+  "texto_base": "O gráfico mostra uma reta no plano cartesiano.",
+  "enunciado": "Qual equação essa reta representa?",
+  "alternativas": [
+   "2x + y = 4",
+   "x + y = 4",
+   "x + 2y = 4",
+   "2x − y = 4"
+  ],
+  "figura": "figura-mt085.png"
+ },
+ {
+  "chave": "mt091",
+  "texto_base": "A solução de um sistema é o par que torna as duas equações verdadeiras ao mesmo tempo: x + y = 10 e x − y = 2.",
+  "enunciado": "Qual par (x, y) é a solução do sistema?",
+  "alternativas": [
+   "(8, 2)",
+   "(4, 6)",
+   "(5, 5)",
+   "(6, 4)"
+  ]
+ },
+ {
+  "chave": "mt092",
+  "texto_base": "Num estacionamento há carros e motos: são 20 veículos e 60 rodas ao todo. Use c para carros e m para motos.",
+  "enunciado": "Qual sistema representa a situação?",
+  "alternativas": [
+   "c + m = 60 e 4c + 2m = 20",
+   "c + m = 20 e 4c + 2m = 60",
+   "c + m = 20 e 2c + 4m = 60",
+   "c + m = 20 e c + m = 60"
+  ]
+ },
+ {
+  "chave": "mt093",
+  "texto_base": "Em outro estacionamento há 22 veículos, entre carros e motos, e 68 rodas ao todo.",
+  "enunciado": "Quantos carros há no estacionamento?",
+  "alternativas": [
+   "17",
+   "10",
+   "12",
+   "11"
+  ]
+ },
+ {
+  "chave": "mt094",
+  "texto_base": "No teatro da escola, a inteira custa R$ 20,00 e a meia, R$ 10,00. Foram vendidos 50 ingressos e arrecadados R$ 700,00.",
+  "enunciado": "Quantas meias-entradas foram vendidas?",
+  "alternativas": [
+   "35",
+   "20",
+   "30",
+   "25"
+  ]
+ },
+ {
+  "chave": "mt095",
+  "texto_base": "O gráfico mostra as retas das equações y = x + 1 e x + y = 5.",
+  "enunciado": "Qual é a solução do sistema formado por essas duas equações?",
+  "alternativas": [
+   "(5, 0)",
+   "(3, 2)",
+   "(0, 1)",
+   "(2, 3)"
+  ],
+  "figura": "figura-mt095.png"
+ },
+ {
+  "chave": "mt101",
+  "texto_base": "A professora escreveu a equação x² = 36 e pediu todas as soluções.",
+  "enunciado": "Quais são as soluções de x² = 36?",
+  "alternativas": [
+   "6 e −6",
+   "só 6",
+   "18 e −18",
+   "36 e −36"
+  ]
+ },
+ {
+  "chave": "mt102",
+  "texto_base": "Um terreno quadrado tem 81 m² de área. Chamando o lado de x, temos x² = 81.",
+  "enunciado": "Quanto mede o lado do terreno?",
+  "alternativas": [
+   "9 m",
+   "40,5 m",
+   "20,25 m",
+   "9 m ou −9 m"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Na equação 2x² = 50, x é um número positivo.",
+  "enunciado": "Qual é o valor de x?",
+  "alternativas": [
+   "5",
+   "25",
+   "12,5",
+   "cerca de 7"
+  ]
+ },
+ {
+  "chave": "mt104",
+  "texto_base": "A área de um círculo pode ser aproximada por 3r², em que r é o raio. Uma praça circular tem 300 m² de área.",
+  "enunciado": "Qual é o raio aproximado da praça?",
+  "alternativas": [
+   "cerca de 17,3 m",
+   "100 m",
+   "50 m",
+   "10 m"
+  ]
+ },
+ {
+  "chave": "mt105",
+  "texto_base": "Caio resolveu a equação x² + 16 = 0 e disse que as soluções eram 4 e −4.",
+  "enunciado": "O que se pode dizer sobre essa equação nos números reais?",
+  "alternativas": [
+   "Tem as soluções 4 e −4, como disse Caio",
+   "Não tem solução, pois x² = −16 e nenhum número real ao quadrado é negativo",
+   "Tem só a solução −4",
+   "Tem as soluções 8 e −8"
+  ]
+ },
+ {
+  "chave": "mt111",
+  "texto_base": "Na feira, 1 kg de tomate custa R$ 6,00, 2 kg custam R$ 12,00 e 3 kg custam R$ 18,00.",
+  "enunciado": "Como são as grandezas \"quantidade de tomate\" e \"preço\"?",
+  "alternativas": [
+   "Diretamente proporcionais",
+   "Inversamente proporcionais",
+   "Não proporcionais",
+   "Não dá para saber com esses dados"
+  ]
+ },
+ {
+  "chave": "mt112",
+  "texto_base": "Numa viagem de 120 km: a 60 km/h leva 2 horas; a 40 km/h leva 3 horas; a 30 km/h leva 4 horas.",
+  "enunciado": "Como são as grandezas \"velocidade\" e \"tempo\" nessa viagem?",
+  "alternativas": [
+   "Diretamente proporcionais",
+   "Inversamente proporcionais",
+   "Não proporcionais",
+   "Diretamente proporcionais, porque as duas mudam"
+  ]
+ },
+ {
+  "chave": "mt113",
+  "texto_base": "A professora mostrou quatro tabelas, cada uma com três pares de valores.",
+  "enunciado": "Qual tabela mostra grandezas NÃO proporcionais?",
+  "alternativas": [
+   "Idade (anos): 2, 4, 6 e altura (cm): 85, 100, 115",
+   "Lado do quadrado (cm): 1, 2, 3 e perímetro (cm): 4, 8, 12",
+   "Operários: 2, 4, 6 e dias de obra: 12, 6, 4",
+   "Litros de suco: 1, 2, 3 e copos: 4, 8, 12"
+  ]
+ },
+ {
+  "chave": "mt114",
+  "texto_base": "Duas grandezas x e y são inversamente proporcionais e x · y = 120.",
+  "enunciado": "Quando x = 8, qual é o valor de y?",
+  "alternativas": [
+   "960",
+   "15",
+   "112",
+   "128"
+  ]
+ },
+ {
+  "chave": "mt115",
+  "texto_base": "Num quadrado, a medida do lado e a área estão ligadas: quando uma muda, a outra também muda.",
+  "enunciado": "Qual afirmação sobre o lado e a área de um quadrado está correta?",
+  "alternativas": [
+   "São inversamente proporcionais",
+   "São diretamente proporcionais, porque quando o lado aumenta a área aumenta",
+   "Não são proporcionais: quando o lado dobra, a área fica 4 vezes maior",
+   "São diretamente proporcionais, e a área é 4 vezes o lado"
+  ]
+ },
+ {
+  "chave": "mt121",
+  "texto_base": "Uma receita de bolo para 8 pessoas usa 3 ovos.",
+  "enunciado": "Quantos ovos são necessários para fazer a receita para 16 pessoas?",
+  "alternativas": [
+   "4",
+   "11",
+   "24",
+   "6"
+  ]
+ },
+ {
+  "chave": "mt122",
+  "texto_base": "O carro do tio de Júlia percorre 12 km com 1 litro de gasolina.",
+  "enunciado": "Quantos litros ele gasta para percorrer 180 km?",
+  "alternativas": [
+   "2 160 litros",
+   "15 litros",
+   "168 litros",
+   "18 litros"
+  ]
+ },
+ {
+  "chave": "mt123",
+  "texto_base": "Quatro pedreiros levam 15 dias para construir um muro.",
+  "enunciado": "Em quantos dias 6 pedreiros, trabalhando no mesmo ritmo, constroem o mesmo muro?",
+  "alternativas": [
+   "9 dias",
+   "22,5 dias",
+   "17 dias",
+   "10 dias"
+  ]
+ },
+ {
+  "chave": "mt124",
+  "texto_base": "Um mapa tem escala 1 : 50 000, isto é, 1 cm no mapa representa 50 000 cm no real.",
+  "enunciado": "Que distância real é representada por 4 cm no mapa?",
+  "alternativas": [
+   "12,5 km",
+   "200 km",
+   "20 km",
+   "2 km"
+  ]
+ },
+ {
+  "chave": "mt125",
+  "texto_base": "Três torneiras iguais, abertas juntas, enchem um tanque em 8 horas.",
+  "enunciado": "Quantas torneiras iguais são necessárias para encher o mesmo tanque em 6 horas?",
+  "alternativas": [
+   "4 torneiras",
+   "2,25 torneiras",
+   "5 torneiras",
+   "18 torneiras"
+  ]
+ },
+ {
+  "chave": "mt131",
+  "texto_base": "Dois triângulos têm os três lados com as mesmas medidas: 5 cm, 7 cm e 9 cm.",
+  "enunciado": "Qual caso de congruência garante que esses triângulos são congruentes?",
+  "alternativas": [
+   "LAA (lado, ângulo, ângulo oposto)",
+   "LAL (lado, ângulo, lado)",
+   "ALA (ângulo, lado, ângulo)",
+   "LLL (lado, lado, lado)"
+  ]
+ },
+ {
+  "chave": "mt132",
+  "texto_base": "Traçando uma diagonal de um paralelogramo, formam-se dois triângulos congruentes.",
+  "enunciado": "Por isso, num paralelogramo, os lados opostos são:",
+  "alternativas": [
+   "perpendiculares entre si",
+   "congruentes (de mesma medida)",
+   "sempre de medidas diferentes",
+   "congruentes só quando o paralelogramo é um quadrado"
+  ]
+ },
+ {
+  "chave": "mt133",
+  "texto_base": "Nos triângulos PQR e STU: PQ = ST = 6 cm, o ângulo P = ângulo S = 40° e PR = SU = 8 cm.",
+  "enunciado": "Qual caso de congruência mostra que os triângulos são congruentes?",
+  "alternativas": [
+   "LAL",
+   "ALA",
+   "LLL",
+   "LAA"
+  ]
+ },
+ {
+  "chave": "mt134",
+  "texto_base": "Num paralelogramo PQRS, o ângulo P mede 70°.",
+  "enunciado": "Quanto mede o ângulo Q, consecutivo ao ângulo P?",
+  "alternativas": [
+   "290°",
+   "70°",
+   "110°",
+   "20°"
+  ]
+ },
+ {
+  "chave": "mt135",
+  "texto_base": "Joana diz que, se dois triângulos têm dois lados iguais e um ângulo igual que NÃO fica entre esses lados, eles são sempre congruentes.",
+  "enunciado": "Joana está certa?",
+  "alternativas": [
+   "Sim: é o caso LAA",
+   "Sim: é o caso LAL",
+   "Não: com esses dados (LLA) podem existir dois triângulos diferentes",
+   "Não: só o caso LLL garante a congruência"
+  ]
+ },
+ {
+  "chave": "mt141",
+  "texto_base": "Na aula de construções geométricas, a turma aprendeu a traçar a mediatriz de um segmento.",
+  "enunciado": "A mediatriz de um segmento é a reta que:",
+  "alternativas": [
+   "passa pelo ponto médio do segmento e é paralela a ele",
+   "divide um ângulo em dois ângulos iguais",
+   "passa pelo ponto médio do segmento e é perpendicular a ele",
+   "liga as duas pontas do segmento"
+  ]
+ },
+ {
+  "chave": "mt142",
+  "texto_base": "Com o compasso, Clara traçou a bissetriz de um ângulo de 70°.",
+  "enunciado": "Quanto mede cada um dos dois ângulos formados pela bissetriz?",
+  "alternativas": [
+   "20°",
+   "70°",
+   "140°",
+   "35°"
+  ]
+ },
+ {
+  "chave": "mt143",
+  "texto_base": "Duas casas ficam nos pontos P e Q de um mapa. A prefeitura quer instalar uma caixa d'água à mesma distância das duas casas.",
+  "enunciado": "Onde a caixa d'água pode ser instalada?",
+  "alternativas": [
+   "Em qualquer ponto do segmento PQ",
+   "Só no ponto médio do segmento PQ",
+   "Em qualquer ponto da mediatriz do segmento PQ",
+   "Em qualquer ponto da reta que passa por P e Q"
+  ]
+ },
+ {
+  "chave": "mt144",
+  "texto_base": "O ponto M está sobre a bissetriz de um ângulo de vértice O.",
+  "enunciado": "Que propriedade o ponto M tem?",
+  "alternativas": [
+   "Está à mesma distância dos dois lados do ângulo",
+   "Está à mesma distância do vértice e de um dos lados",
+   "Forma sempre 45° com cada lado",
+   "Está sempre a 1 cm do vértice O"
+  ]
+ },
+ {
+  "chave": "mt145",
+  "texto_base": "Três bairros ficam nos vértices de um triângulo, no mapa da cidade. O posto de saúde deve ficar à mesma distância dos três bairros.",
+  "enunciado": "Como achar o lugar do posto?",
+  "alternativas": [
+   "No encontro das alturas do triângulo",
+   "No encontro das bissetrizes dos ângulos do triângulo",
+   "No ponto médio do maior lado",
+   "No encontro das mediatrizes de dois lados do triângulo"
+  ]
+ },
+ {
+  "chave": "mt151",
+  "texto_base": "No plano cartesiano, o ponto (3, 2) sofreu uma translação de 4 unidades para a direita.",
+  "enunciado": "Em que ponto ele ficou?",
+  "alternativas": [
+   "(7, 6)",
+   "(3, 6)",
+   "(7, 2)",
+   "(−1, 2)"
+  ]
+ },
+ {
+  "chave": "mt152",
+  "texto_base": "Na reflexão em relação ao eixo y, cada ponto vai para o outro lado do eixo y, à mesma distância dele.",
+  "enunciado": "Para onde vai o ponto (5, 3) nessa reflexão?",
+  "alternativas": [
+   "(5, −3)",
+   "(−5, 3)",
+   "(−5, −3)",
+   "(3, 5)"
+  ]
+ },
+ {
+  "chave": "mt153",
+  "texto_base": "Um triângulo tem vértices (1, 1), (4, 1) e (1, 3). Ele foi refletido em relação ao eixo x.",
+  "enunciado": "Quais são os vértices do triângulo refletido?",
+  "alternativas": [
+   "(−1, −1), (−4, −1) e (−1, −3)",
+   "(−1, 1), (−4, 1) e (−1, 3)",
+   "(1, −1), (4, −1) e (1, −3)",
+   "(1, 1), (1, 4) e (3, 1)"
+  ]
+ },
+ {
+  "chave": "mt154",
+  "texto_base": "Num mosaico, um mesmo azulejo aparece transladado várias vezes.",
+  "enunciado": "O que muda numa figura quando ela sofre uma translação?",
+  "alternativas": [
+   "A posição, e a figura fica espelhada",
+   "A posição e o tamanho",
+   "Só a posição; forma, tamanho e ângulos se mantêm",
+   "A forma, que fica inclinada"
+  ]
+ },
+ {
+  "chave": "mt155",
+  "texto_base": "Bruno refletiu o ponto (2, 5) em relação ao eixo x e, em seguida, refletiu o resultado em relação ao eixo y.",
+  "enunciado": "A que única transformação essas duas reflexões equivalem?",
+  "alternativas": [
+   "Uma rotação de 180° em torno da origem",
+   "Uma translação",
+   "Uma rotação de 90° em torno da origem",
+   "Uma reflexão em relação ao eixo y"
+  ]
+ },
+ {
+  "chave": "mt161",
+  "texto_base": "Um triângulo tem base de 10 cm e altura de 6 cm.",
+  "enunciado": "Qual é a área desse triângulo?",
+  "alternativas": [
+   "16 cm²",
+   "60 cm²",
+   "30 cm²",
+   "8 cm²"
+  ]
+ },
+ {
+  "chave": "mt162",
+  "texto_base": "Um canteiro tem forma de trapézio, com bases de 8 m e 4 m e altura de 5 m.",
+  "enunciado": "Qual é a área do canteiro?",
+  "alternativas": [
+   "60 m²",
+   "30 m²",
+   "160 m²",
+   "17 m²"
+  ]
+ },
+ {
+  "chave": "mt163",
+  "texto_base": "Uma pizza redonda tem 40 cm de diâmetro. Use π ≈ 3,14.",
+  "enunciado": "Qual é a área aproximada da pizza?",
+  "alternativas": [
+   "1 256 cm²",
+   "5 024 cm²",
+   "125,6 cm²",
+   "62,8 cm²"
+  ]
+ },
+ {
+  "chave": "mt164",
+  "texto_base": "Uma pipa tem forma de losango, com diagonais de 12 cm e 8 cm.",
+  "enunciado": "Qual é a área da pipa?",
+  "alternativas": [
+   "24 cm²",
+   "96 cm²",
+   "20 cm²",
+   "48 cm²"
+  ]
+ },
+ {
+  "chave": "mt165",
+  "texto_base": "Uma quadra é formada por um retângulo de 20 m por 10 m com um semicírculo de 5 m de raio encostado em cada lado de 10 m. Use π ≈ 3,14.",
+  "enunciado": "Qual é a área total da quadra?",
+  "alternativas": [
+   "231,4 m²",
+   "239,25 m²",
+   "357 m²",
+   "278,5 m²"
+  ]
+ },
+ {
+  "chave": "mt171",
+  "texto_base": "Uma caixa cúbica com 1 dm (10 cm) de aresta foi enchida de água.",
+  "enunciado": "Quanta água cabe na caixa?",
+  "alternativas": [
+   "1 000 litros",
+   "1 mililitro",
+   "10 litros",
+   "1 litro"
+  ]
+ },
+ {
+  "chave": "mt172",
+  "texto_base": "Uma caixa de presente tem a forma de bloco retangular de 3 cm por 4 cm por 5 cm.",
+  "enunciado": "Qual é o volume da caixa?",
+  "alternativas": [
+   "94 cm³",
+   "12 cm³",
+   "60 cm³",
+   "20 cm³"
+  ]
+ },
+ {
+  "chave": "mt173",
+  "texto_base": "Um aquário tem a forma de bloco retangular de 50 cm por 30 cm por 40 cm.",
+  "enunciado": "Quantos litros de água cabem no aquário cheio?",
+  "alternativas": [
+   "6 litros",
+   "600 litros",
+   "60 litros",
+   "60 000 litros"
+  ]
+ },
+ {
+  "chave": "mt174",
+  "texto_base": "A caixa d'água da escola tem a forma de bloco retangular de 2 m por 1,5 m por 1 m.",
+  "enunciado": "Quantos litros cabem na caixa d'água?",
+  "alternativas": [
+   "4,5 litros",
+   "300 litros",
+   "30 litros",
+   "3 000 litros"
+  ]
+ },
+ {
+  "chave": "mt175",
+  "texto_base": "Uma piscina tem a forma de bloco retangular de 8 m por 5 m por 1,5 m. A torneira que a enche despeja 600 litros por hora.",
+  "enunciado": "Quanto tempo a torneira leva para encher a piscina vazia?",
+  "alternativas": [
+   "36 000 horas",
+   "10 horas",
+   "1 000 horas",
+   "100 horas"
+  ]
+ },
+ {
+  "chave": "mt181",
+  "texto_base": "Um dado comum, de seis faces numeradas de 1 a 6, vai ser lançado uma vez.",
+  "enunciado": "Qual é a probabilidade de sair o número 5?",
+  "alternativas": [
+   "1/6",
+   "5/6",
+   "1/5",
+   "5"
+  ]
+ },
+ {
+  "chave": "mt182",
+  "texto_base": "Num saco há 3 bolas azuis e 7 bolas vermelhas, todas do mesmo tamanho. Uma bola é sorteada.",
+  "enunciado": "Qual é a probabilidade de sair uma bola azul?",
+  "alternativas": [
+   "1/3",
+   "3/7",
+   "7/10",
+   "3/10"
+  ]
+ },
+ {
+  "chave": "mt183",
+  "texto_base": "Dois dados comuns são lançados juntos, e os números das faces de cima são somados.",
+  "enunciado": "Qual é a probabilidade de a soma ser 7?",
+  "alternativas": [
+   "1/11",
+   "1/6",
+   "7/36",
+   "1/36"
+  ]
+ },
+ {
+  "chave": "mt184",
+  "texto_base": "A previsão do tempo diz que a probabilidade de chover amanhã é 0,35.",
+  "enunciado": "Qual é a probabilidade de não chover amanhã?",
+  "alternativas": [
+   "0,5",
+   "0,35",
+   "1,35",
+   "0,65"
+  ]
+ },
+ {
+  "chave": "mt185",
+  "texto_base": "Uma moeda comum foi lançada 4 vezes e deu cara nas 4 vezes. Ela vai ser lançada de novo.",
+  "enunciado": "Qual é a probabilidade de dar cara no 5º lançamento?",
+  "alternativas": [
+   "Menor que 1/2, porque agora deve sair coroa",
+   "1/32",
+   "1/2",
+   "Maior que 1/2, porque está saindo cara"
+  ]
+ },
+ {
+  "chave": "mt191",
+  "texto_base": "A escola quer mostrar a parte de cada tipo de lixo (papel, plástico, orgânico, metal) no total recolhido no mês, em porcentagem.",
+  "enunciado": "Qual gráfico é o mais adequado?",
+  "alternativas": [
+   "Pictograma de um só símbolo",
+   "Gráfico de linhas",
+   "Histograma",
+   "Gráfico de setores"
+  ]
+ },
+ {
+  "chave": "mt192",
+  "texto_base": "Tabela das alturas da turma: de 140 a menos de 150 cm, 5 alunos; de 150 a menos de 160 cm, 12 alunos; de 160 a menos de 170 cm, 8 alunos; de 170 a menos de 180 cm, 3 alunos.",
+  "enunciado": "Quantos alunos têm de 150 cm a menos de 160 cm?",
+  "alternativas": [
+   "5",
+   "12",
+   "8",
+   "28"
+  ]
+ },
+ {
+  "chave": "mt193",
+  "texto_base": "Tempo de estudo diário dos alunos, em minutos: de 0 a menos de 30, 6 alunos; de 30 a menos de 60, 14 alunos; de 60 a menos de 90, 7 alunos; de 90 a menos de 120, 3 alunos.",
+  "enunciado": "Quantos alunos estudam 60 minutos ou mais por dia?",
+  "alternativas": [
+   "24",
+   "7",
+   "10",
+   "30"
+  ]
+ },
+ {
+  "chave": "mt194",
+  "texto_base": "O gráfico mostra quantos picolés a cantina vendeu em cada dia de uma semana.",
+  "enunciado": "Em que dia a cantina vendeu o dobro de picolés da segunda-feira?",
+  "alternativas": [
+   "Quinta-feira",
+   "Sexta-feira",
+   "Terça-feira",
+   "Quarta-feira"
+  ],
+  "figura": "figura-mt194.png"
+ },
+ {
+  "chave": "mt195",
+  "texto_base": "A diretora quer mostrar, num só gráfico, como o número de alunos da manhã e o da tarde mudaram de 2020 a 2025.",
+  "enunciado": "Qual gráfico é o mais adequado?",
+  "alternativas": [
+   "Gráfico de linhas, com uma linha para cada turno",
+   "Um gráfico de setores para cada ano",
+   "Um gráfico de setores com os dois turnos",
+   "Histograma das idades dos alunos"
+  ]
+ },
+ {
+  "chave": "mt201",
+  "texto_base": "O time da escola fez, em 5 jogos, os seguintes gols: 2, 0, 3, 1, 4.",
+  "enunciado": "Qual é a média de gols por jogo?",
+  "alternativas": [
+   "2",
+   "10",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "chave": "mt202",
+  "texto_base": "As notas de 7 alunos numa prova foram: 6, 7, 7, 8, 9, 7, 5.",
+  "enunciado": "Qual é a moda dessas notas?",
+  "alternativas": [
+   "7",
+   "3",
+   "9",
+   "4"
+  ]
+ },
+ {
+  "chave": "mt203",
+  "texto_base": "As idades de 6 jovens de um grupo de teatro são: 15, 12, 16, 13, 12, 14.",
+  "enunciado": "Qual é a mediana dessas idades?",
+  "alternativas": [
+   "cerca de 13,7",
+   "14,5",
+   "12",
+   "13,5"
+  ]
+ },
+ {
+  "chave": "mt204",
+  "texto_base": "A média de Paulo em 4 provas foi 7. As notas de três provas foram 6, 8 e 5.",
+  "enunciado": "Qual foi a nota da quarta prova?",
+  "alternativas": [
+   "cerca de 6,3",
+   "7",
+   "2",
+   "9"
+  ]
+ },
+ {
+  "chave": "mt205",
+  "texto_base": "Numa pequena empresa, 5 funcionários ganham R$ 2.000,00 por mês e o dono ganha R$ 20.000,00.",
+  "enunciado": "Que medida representa melhor o salário típico de quem trabalha ali?",
+  "alternativas": [
+   "A mediana, R$ 2.000,00, porque a média é puxada pelo salário muito alto",
+   "A média, R$ 5.000,00, porque usa todos os valores",
+   "A amplitude, R$ 18.000,00",
+   "A média, R$ 11.000,00"
+  ]
+ }
+]

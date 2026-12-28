@@ -155,6 +155,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     antes ou junto (o mapa concede no login).
   - 3º ano feito (27/12): `base/mt-3ano/` e `base/lp-3ano/` (5 partes, 20 quinzenas; LP com foco no fim da
     alfabetização), almas `mt-3ano` e `lp-3ano`, MT 3 e LP 3 no mapa, JSON das quinzenas.
+  - 8º ano feito (28/12): `base/mt-8ano/` e `base/lp-8ano/` (5 partes, 20 quinzenas; ponte para os descritores do Saeb
+    do 9º), almas `mt-8ano` e `lp-8ano`, MT 8 e LP 8 no mapa, JSON das quinzenas.
 - [ ] 26. Questões de cada ano leve: cerca de 100 por componente (5 por quinzena, nos 3 níveis; pedido de 27/12: 30 era
   pouco), `TUTOR_NOVO` com código BNCC. Em rodadas: a 1ª cobre as 20 quinzenas, as seguintes aumentam. Mesmo fluxo da tarefa 17
   (eu escrevo, um subagente resolve, outro julga, o script carrega). Depois de cada ano, o ano entra em `ANOS_COM_PRATICA`
@@ -165,6 +167,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     `scripts/embaralhar_lote.py` sorteia a posição da certa por chave (sem padrão na ordem) e ajusta as letras da nota.
   - 3º ano (27/12): MT 100 (lotes 01–04) e LP 100 (lotes 01–04) em `especialistas/questoes/3ano/`, só no banco local; ids nas
     quinzenas; 3º aberto em `ANOS_COM_PRATICA`. O juiz grava `adequado_<ano>ano` (o carregador deriva do ano).
+  - 8º ano (28/12): MT 100 (lotes 01–03) e LP 100 (lotes 01–02) em `especialistas/questoes/8ano/`, só no banco local; ids nas
+    quinzenas; 8º aberto em `ANOS_COM_PRATICA`. Cada questão de LP com texto próprio (texto longo repetido cai como cópia).
 - [ ] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
   - _Requirements: R2, R10_
 

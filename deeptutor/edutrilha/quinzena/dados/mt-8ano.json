@@ -1,0 +1,346 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/mt-8ano/MT8-05-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Potências e notação científica",
+   "habilidade": "EF08MA01. Calcular potências com expoente inteiro e usar a notação científica.",
+   "atividade_por_nivel": {
+    "apoio": "escrever potências por extenso (2⁵ = 2 · 2 · 2 · 2 · 2) e completar a escada 10³, 10², 10¹, 10⁰, 10⁻¹, 10⁻² dividindo por 10 a cada degrau.",
+    "caminho": "escrever em notação científica distâncias e tamanhos reais (Terra–Lua, espessura de um fio de cabelo) e comparar dois deles.",
+    "avancando": "ordenar seis números em notação científica e explicar por que 9,9 × 10⁴ é menor que 1,1 × 10⁵."
+   },
+   "questoes": [
+    "N8-MT-011",
+    "N8-MT-012",
+    "N8-MT-013",
+    "N8-MT-014",
+    "N8-MT-015"
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "Raízes quadradas e cúbicas",
+   "habilidade": "EF08MA02. Relacionar potenciação e radiciação e calcular raízes.",
+   "atividade_por_nivel": {
+    "apoio": "na malha, montar quadrados de área 4, 9, 16 e 25 e dizer o lado de cada um.",
+    "caminho": "achar a aresta de cubos de volume 8, 27, 64 e 125; estimar √30 entre dois inteiros.",
+    "avancando": "localizar √2, √10 e √50 na reta numérica com uma casa decimal, conferindo pelo quadrado."
+   },
+   "questoes": [
+    "N8-MT-021",
+    "N8-MT-022",
+    "N8-MT-023",
+    "N8-MT-024",
+    "N8-MT-025"
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Dízimas periódicas e fração geratriz",
+   "habilidade": "EF08MA05. Reconhecer dízimas periódicas e obter a fração geratriz.",
+   "atividade_por_nivel": {
+    "apoio": "dividir 1 por 3, 2 por 9 e 5 por 11 na calculadora e no papel; marcar o período.",
+    "caminho": "achar a fração de dízimas simples (0,444… = 4/9; 0,121212… = 12/99).",
+    "avancando": "dízimas compostas (0,1666…) e o debate \"0,999… é igual a 1?\"."
+   },
+   "questoes": [
+    "N8-MT-031",
+    "N8-MT-032",
+    "N8-MT-033",
+    "N8-MT-034",
+    "N8-MT-035"
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Porcentagem, acréscimos e descontos",
+   "habilidade": "EF08MA04. Resolver problemas com porcentagem, acréscimos e descontos.",
+   "atividade_por_nivel": {
+    "apoio": "10%, 25% e 50% de valores redondos, com o quadro \"100% é o todo\".",
+    "caminho": "preço final com acréscimo e desconto em encartes; usar o fator (1,15 e 0,85).",
+    "avancando": "aumento de 10% seguido de desconto de 10%: volta ao preço? Explicar com o fator 1,1 × 0,9."
+   },
+   "questoes": [
+    "N8-MT-041",
+    "N8-MT-042",
+    "N8-MT-043",
+    "N8-MT-044",
+    "N8-MT-045"
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "Contagem pelo princípio multiplicativo",
+   "habilidade": "EF08MA03. Resolver problemas de contagem com o princípio multiplicativo.",
+   "atividade_por_nivel": {
+    "apoio": "combinar 3 camisas e 2 bermudas com a árvore de possibilidades desenhada.",
+    "caminho": "cardápio da cantina (lanche, suco, fruta) e senhas de 3 algarismos.",
+    "avancando": "senhas sem repetir algarismo e placas com letras e números; comparar as quantidades."
+   },
+   "questoes": [
+    "N8-MT-051",
+    "N8-MT-052",
+    "N8-MT-053",
+    "N8-MT-054",
+    "N8-MT-055"
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Valor numérico de expressões algébricas",
+   "habilidade": "EF08MA06. Calcular o valor numérico de expressões algébricas.",
+   "atividade_por_nivel": {
+    "apoio": "fórmula do táxi (bandeirada + preço por km · km) com números pequenos, sempre com parênteses.",
+    "caminho": "valor de expressões com negativos e potências (x² − 3x, com x = −2).",
+    "avancando": "duas fórmulas de plano de celular: para quantos minutos as duas dão o mesmo valor?"
+   },
+   "questoes": [
+    "N8-MT-061",
+    "N8-MT-062",
+    "N8-MT-063",
+    "N8-MT-064",
+    "N8-MT-065"
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "Sequências e termo geral",
+   "habilidade": "EF08MA11 (com EF08MA10). Identificar a regularidade de sequências e escrever o termo geral.",
+   "atividade_por_nivel": {
+    "apoio": "figuras de palitos (3, 5, 7…): desenhar a próxima e dizer \"de quanto em quanto cresce\".",
+    "caminho": "escrever a regra do termo n e calcular a figura número 20.",
+    "avancando": "a partir do termo geral (n² + 1), montar a sequência e criar uma de figuras para um colega descobrir."
+   },
+   "questoes": [
+    "N8-MT-071",
+    "N8-MT-072",
+    "N8-MT-073",
+    "N8-MT-074",
+    "N8-MT-075"
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "Equação com duas incógnitas e a reta",
+   "habilidade": "EF08MA07. Associar uma equação do 1º grau com duas incógnitas a uma reta no plano cartesiano.",
+   "atividade_por_nivel": {
+    "apoio": "listar pares de números que somam 8 e marcar os pontos no plano.",
+    "caminho": "tabela de pares para y = 2x + 1 e o desenho da reta; dizer se (3, 7) está nela.",
+    "avancando": "dada uma reta desenhada, descobrir a equação que ela representa."
+   },
+   "questoes": [
+    "N8-MT-081",
+    "N8-MT-082",
+    "N8-MT-083",
+    "N8-MT-084",
+    "N8-MT-085"
+   ]
+  },
+  {
+   "numero": 9,
+   "titulo": "Sistemas de equações",
+   "habilidade": "EF08MA08. Resolver e elaborar problemas com sistemas de duas equações do 1º grau.",
+   "atividade_por_nivel": {
+    "apoio": "\"galinhas e coelhos\" com tentativa organizada numa tabela.",
+    "caminho": "montar o sistema de um problema (ingressos de meia e inteira) e resolver por substituição ou adição.",
+    "avancando": "resolver pelo gráfico (o ponto onde as retas se cruzam) e criar um problema com o sistema dado."
+   },
+   "questoes": [
+    "N8-MT-091",
+    "N8-MT-092",
+    "N8-MT-093",
+    "N8-MT-094",
+    "N8-MT-095"
+   ]
+  },
+  {
+   "numero": 10,
+   "titulo": "Equações do tipo ax² = b",
+   "habilidade": "EF08MA09. Resolver problemas com equações do 2º grau do tipo ax² = b.",
+   "atividade_por_nivel": {
+    "apoio": "lado de quadrados pela área (x² = 36) com a malha.",
+    "caminho": "equações como 3x² = 75 e as duas soluções; qual serve num problema de medida.",
+    "avancando": "terreno quadrado de 200 m²: estimar o lado com uma casa decimal e conferir."
+   },
+   "questoes": [
+    "N8-MT-101",
+    "N8-MT-102",
+    "N8-MT-103",
+    "N8-MT-104",
+    "N8-MT-105"
+   ]
+  },
+  {
+   "numero": 11,
+   "titulo": "Proporcional ou não?",
+   "habilidade": "EF08MA12. Identificar grandezas diretamente, inversamente ou não proporcionais.",
+   "atividade_por_nivel": {
+    "apoio": "tabelas de preço por quilo e de idade e altura: dividir y por x em cada linha.",
+    "caminho": "classificar 6 situações (velocidade e tempo, perímetro e lado, idade e altura…) e justificar.",
+    "avancando": "escrever a sentença algébrica de cada relação proporcional (y = 4x; x · y = 120) e esboçar o gráfico."
+   },
+   "questoes": [
+    "N8-MT-111",
+    "N8-MT-112",
+    "N8-MT-113",
+    "N8-MT-114",
+    "N8-MT-115"
+   ]
+  },
+  {
+   "numero": 12,
+   "titulo": "Problemas de proporcionalidade",
+   "habilidade": "EF08MA13. Resolver problemas com grandezas direta e inversamente proporcionais.",
+   "atividade_por_nivel": {
+    "apoio": "receita de bolo para o dobro e a metade das pessoas.",
+    "caminho": "problemas de escala, consumo de combustível e operários e dias, decidindo antes se é direta ou inversa.",
+    "avancando": "problema com três grandezas (torneiras, horas e litros) e a resolução de um colega para corrigir."
+   },
+   "questoes": [
+    "N8-MT-121",
+    "N8-MT-122",
+    "N8-MT-123",
+    "N8-MT-124",
+    "N8-MT-125"
+   ]
+  },
+  {
+   "numero": 13,
+   "titulo": "Congruência de triângulos",
+   "habilidade": "EF08MA14. Usar a congruência de triângulos para mostrar propriedades de quadriláteros.",
+   "atividade_por_nivel": {
+    "apoio": "recortar triângulos com as mesmas medidas e sobrepor; nomear os lados e ângulos correspondentes.",
+    "caminho": "identificar o caso de congruência (LLL, LAL, ALA, LAA) em pares de triângulos desenhados.",
+    "avancando": "mostrar, com a diagonal e a congruência, que os lados opostos do paralelogramo são iguais."
+   },
+   "questoes": [
+    "N8-MT-131",
+    "N8-MT-132",
+    "N8-MT-133",
+    "N8-MT-134",
+    "N8-MT-135"
+   ]
+  },
+  {
+   "numero": 14,
+   "titulo": "Mediatriz e bissetriz",
+   "habilidade": "EF08MA17 (com EF08MA15). Construir mediatriz e bissetriz e usá-las como lugares geométricos.",
+   "atividade_por_nivel": {
+    "apoio": "dobrar o papel para achar a mediatriz de um segmento e a bissetriz de um ângulo.",
+    "caminho": "com régua e compasso, construir a mediatriz e conferir que cada ponto dela está à mesma distância das pontas.",
+    "avancando": "problema do mapa: onde construir o posto de saúde à mesma distância de três bairros?"
+   },
+   "questoes": [
+    "N8-MT-141",
+    "N8-MT-142",
+    "N8-MT-143",
+    "N8-MT-144",
+    "N8-MT-145"
+   ]
+  },
+  {
+   "numero": 15,
+   "titulo": "Translação, reflexão e rotação",
+   "habilidade": "EF08MA18. Reconhecer e construir figuras por translação, reflexão e rotação.",
+   "atividade_por_nivel": {
+    "apoio": "na malha quadriculada, transladar uma figura 4 casas à direita e 2 para cima.",
+    "caminho": "refletir figuras em relação aos eixos do plano cartesiano e dizer as novas coordenadas.",
+    "avancando": "descobrir qual composição de movimentos leva uma figura à outra num mosaico."
+   },
+   "questoes": [
+    "N8-MT-151",
+    "N8-MT-152",
+    "N8-MT-153",
+    "N8-MT-154",
+    "N8-MT-155"
+   ]
+  },
+  {
+   "numero": 16,
+   "titulo": "Áreas de figuras planas",
+   "habilidade": "EF08MA19. Resolver problemas de área de triângulos, quadriláteros e círculos.",
+   "atividade_por_nivel": {
+    "apoio": "contar quadradinhos na malha e ver o triângulo como metade do retângulo.",
+    "caminho": "área do trapézio e do losango na planta de um terreno; área da pizza com π ≈ 3,14.",
+    "avancando": "área de figuras compostas (quadra com semicírculos) e quanto piso comprar."
+   },
+   "questoes": [
+    "N8-MT-161",
+    "N8-MT-162",
+    "N8-MT-163",
+    "N8-MT-164",
+    "N8-MT-165"
+   ]
+  },
+  {
+   "numero": 17,
+   "titulo": "Volume e capacidade",
+   "habilidade": "EF08MA20 e EF08MA21. Relacionar volume e capacidade e calcular o volume de blocos retangulares.",
+   "atividade_por_nivel": {
+    "apoio": "montar um bloco com cubinhos e contar camadas; 1 dm³ é um litro.",
+    "caminho": "litros que cabem num aquário e na caixa d'água da escola.",
+    "avancando": "quanto tempo leva para encher uma piscina com uma torneira de vazão dada."
+   },
+   "questoes": [
+    "N8-MT-171",
+    "N8-MT-172",
+    "N8-MT-173",
+    "N8-MT-174",
+    "N8-MT-175"
+   ]
+  },
+  {
+   "numero": 18,
+   "titulo": "Probabilidade",
+   "habilidade": "EF08MA22. Calcular probabilidades e saber que a soma das probabilidades de todos os resultados é 1.",
+   "atividade_por_nivel": {
+    "apoio": "dado e moeda: listar os resultados e contar os favoráveis.",
+    "caminho": "probabilidade em sorteios e na soma de dois dados (tabela 6 × 6).",
+    "avancando": "probabilidade de \"não acontecer\" (1 − p) e jogo justo ou injusto."
+   },
+   "questoes": [
+    "N8-MT-181",
+    "N8-MT-182",
+    "N8-MT-183",
+    "N8-MT-184",
+    "N8-MT-185"
+   ]
+  },
+  {
+   "numero": 19,
+   "titulo": "Gráficos e tabelas de frequência",
+   "habilidade": "EF08MA23 e EF08MA24. Escolher o gráfico adequado e organizar dados em classes.",
+   "atividade_por_nivel": {
+    "apoio": "ler gráficos de colunas e de setores do jornal; dizer o maior e o menor.",
+    "caminho": "agrupar as alturas da turma em classes e montar a tabela de frequências.",
+    "avancando": "escolher entre colunas, setores e linhas para três conjuntos de dados e justificar."
+   },
+   "questoes": [
+    "N8-MT-191",
+    "N8-MT-192",
+    "N8-MT-193",
+    "N8-MT-194",
+    "N8-MT-195"
+   ]
+  },
+  {
+   "numero": 20,
+   "titulo": "Média, moda e mediana",
+   "habilidade": "EF08MA25 (com EF08MA26). Calcular média, moda, mediana e amplitude e dizer o que cada uma mostra.",
+   "atividade_por_nivel": {
+    "apoio": "média dos gols de 5 jogos e o valor que mais aparece.",
+    "caminho": "média, moda e mediana das notas de uma turma; o que muda com uma nota muito alta.",
+    "avancando": "escolher a medida que melhor representa salários de uma empresa com um salário muito alto e justificar."
+   },
+   "questoes": [
+    "N8-MT-201",
+    "N8-MT-202",
+    "N8-MT-203",
+    "N8-MT-204",
+    "N8-MT-205"
+   ]
+  }
+ ]
+}

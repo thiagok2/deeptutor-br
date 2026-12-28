@@ -1,0 +1,5 @@
+{
+  "mt141": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": false, "adequado_8ano": true, "motivo": "Descritor corrigido (EF08MA15) e gabarito C certo, mas a nota erra sobre A: a paralela pelo ponto médio existe (é a própria reta do segmento); deveria dizer que A não é perpendicular."},
+  "mt144": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_8ano": true, "motivo": "Agora aplica a propriedade da bissetriz como lugar geométrico para obter uma medida; gabarito A único, distratores com erros típicos."},
+  "mt194": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_8ano": true, "motivo": "Agora é escolha do gráfico para dados categóricos (EF08MA23); colunas é a única adequada e a nota explica cada letra."}
+}

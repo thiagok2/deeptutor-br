@@ -1,0 +1,59 @@
+[
+  {
+    "chave": "mt141",
+    "id": "N8-MT-141",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula de construções geométricas com régua e compasso, a turma aprendeu a traçar a mediatriz de um segmento.",
+    "enunciado": "A mediatriz de um segmento é a reta que:",
+    "alternativas": [
+      "passa pelo ponto médio do segmento e é paralela a ele",
+      "divide um ângulo em dois ângulos iguais",
+      "passa pelo ponto médio do segmento e é perpendicular a ele",
+      "liga as duas pontas do segmento"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA15 (nível 1: precisa de apoio). A mediatriz corta o segmento no meio e forma ângulo reto com ele (C). B descreve a bissetriz. A acerta o ponto médio, mas uma reta paralela nunca passaria por ele. D é o próprio segmento."
+  },
+  {
+    "chave": "mt144",
+    "id": "N8-MT-144",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O ponto M está sobre a bissetriz de um ângulo de vértice O. A distância de M até um dos lados do ângulo é de 3 cm.",
+    "enunciado": "Qual é a distância de M até o outro lado do ângulo?",
+    "alternativas": [
+      "3 cm",
+      "6 cm",
+      "1,5 cm",
+      "Não dá para saber sem a medida do ângulo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA17 (nível 2: no caminho). Todo ponto da bissetriz está à mesma distância dos dois lados do ângulo: 3 cm (A). B dobra a distância. C divide a distância ao meio, como se a bissetriz dividisse a distância. D não usa a propriedade da bissetriz, que vale para qualquer ângulo."
+  },
+  {
+    "chave": "mt194",
+    "id": "N8-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A cantina anotou quantos picolés vendeu de cada sabor numa semana: morango 20, coco 45, uva 30, limão 25 e chocolate 40. A diretora quer um gráfico para comparar as vendas entre os sabores.",
+    "enunciado": "Qual gráfico é o mais adequado?",
+    "alternativas": [
+      "Tabela de frequências por classes",
+      "Gráfico de linhas ligando os sabores",
+      "Histograma com classes de 10 em 10 picolés",
+      "Gráfico de colunas, com uma coluna para cada sabor"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA23 (nível 2: no caminho). Para comparar quantidades entre categorias, o gráfico de colunas é o mais claro (D). B sugere uma passagem de tempo ou ordem entre os sabores, que não existe. C é para dados numéricos agrupados em classes, e os sabores são categorias. A não é gráfico e agrupa os dados em faixas, perdendo cada sabor."
+  }
+]

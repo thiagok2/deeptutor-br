@@ -1,0 +1,346 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/lp-8ano/LP8-05-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Notícia e fato central",
+   "habilidade": "EF69LP03. Identificar, em notícias, o fato central, suas circunstâncias e decorrências.",
+   "atividade_por_nivel": {
+    "apoio": "ler o primeiro parágrafo (lide) de uma notícia local e responder o quê, quem, quando e onde.",
+    "caminho": "resumir a notícia inteira em uma frase e separar o fato principal dos detalhes.",
+    "avancando": "reescrever o título da notícia para outro público e explicar o que foi mantido."
+   },
+   "questoes": [
+    "N8-LP-011",
+    "N8-LP-012",
+    "N8-LP-013",
+    "N8-LP-014",
+    "N8-LP-015"
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "A tese do artigo de opinião",
+   "habilidade": "EF89LP03. Analisar textos de opinião e identificar a posição do autor.",
+   "atividade_por_nivel": {
+    "apoio": "carta de leitor curta: sublinhar a frase em que o autor diz o que pensa.",
+    "caminho": "artigo de opinião: separar o tema (o assunto) da tese (a posição sobre o assunto).",
+    "avancando": "dois artigos com teses opostas sobre o mesmo tema; escrever a própria posição em duas linhas."
+   },
+   "questoes": [
+    "N8-LP-021",
+    "N8-LP-022",
+    "N8-LP-023",
+    "N8-LP-024",
+    "N8-LP-025"
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Tese e argumentos",
+   "habilidade": "EF89LP04. Identificar e avaliar teses, argumentos e contra-argumentos.",
+   "atividade_por_nivel": {
+    "apoio": "ligar cada argumento da lista à tese que ele defende.",
+    "caminho": "marcar no artigo a tese, os argumentos (dado, exemplo, autoridade) e a conclusão.",
+    "avancando": "achar o contra-argumento e dizer se o autor o refuta bem."
+   },
+   "questoes": [
+    "N8-LP-031",
+    "N8-LP-032",
+    "N8-LP-033",
+    "N8-LP-034",
+    "N8-LP-035"
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Quem fala no texto",
+   "habilidade": "EF89LP05. Analisar o efeito de sentido das citações em textos jornalísticos.",
+   "atividade_por_nivel": {
+    "apoio": "numa notícia com entrevista, achar as aspas e dizer quem falou cada frase.",
+    "caminho": "passar uma fala do discurso direto para o indireto e comparar o efeito.",
+    "avancando": "por que o jornalista citou um especialista e não deu a própria opinião?"
+   },
+   "questoes": [
+    "N8-LP-041",
+    "N8-LP-042",
+    "N8-LP-043",
+    "N8-LP-044",
+    "N8-LP-045"
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "Palavras que convencem",
+   "habilidade": "EF89LP06. Analisar os recursos persuasivos de textos argumentativos.",
+   "atividade_por_nivel": {
+    "apoio": "trocar palavras carregadas (\"tragédia\", \"absurdo\") por neutras e comparar.",
+    "caminho": "no editorial, sublinhar as escolhas de palavras que mostram a posição do jornal.",
+    "avancando": "reescrever o título de um artigo para que convença o leitor contrário."
+   },
+   "questoes": [
+    "N8-LP-051",
+    "N8-LP-052",
+    "N8-LP-053",
+    "N8-LP-054",
+    "N8-LP-055"
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Charge, meme e tirinha",
+   "habilidade": "EF69LP05. Inferir o efeito de humor, ironia ou crítica em charges, memes e tirinhas.",
+   "atividade_por_nivel": {
+    "apoio": "descrever o que se vê na charge e dizer a que fato ela se refere.",
+    "caminho": "explicar a crítica e quem é o alvo, apontando o detalhe da imagem que a mostra.",
+    "avancando": "comparar duas charges sobre o mesmo fato e dizer qual crítica é mais forte."
+   },
+   "questoes": [
+    "N8-LP-061",
+    "N8-LP-062",
+    "N8-LP-063",
+    "N8-LP-064",
+    "N8-LP-065"
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "Propaganda e campanha",
+   "habilidade": "EF69LP02. Analisar e comparar peças publicitárias e a articulação entre elas em campanhas.",
+   "atividade_por_nivel": {
+    "apoio": "num cartaz de campanha, achar o que a peça pede ao leitor (o verbo de ação).",
+    "caminho": "comparar o cartaz e o vídeo da mesma campanha: o que se repete e por quê.",
+    "avancando": "criar uma peça para a campanha da escola mantendo o slogan e o público."
+   },
+   "questoes": [
+    "N8-LP-071",
+    "N8-LP-072",
+    "N8-LP-073",
+    "N8-LP-074",
+    "N8-LP-075"
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "Pronome relativo e antecedente",
+   "habilidade": "EF08LP15. Identificar o antecedente de pronomes relativos e as cadeias de retomada.",
+   "atividade_por_nivel": {
+    "apoio": "juntar duas frases com \"que\" (\"Li o livro. O livro é ótimo.\") e dizer o que o \"que\" retoma.",
+    "caminho": "em parágrafos, desenhar a seta do \"que\", \"onde\" e \"cujo\" até a palavra que retomam.",
+    "avancando": "achar a frase ambígua (\"o filho do vizinho que chegou\") e reescrever sem a dúvida."
+   },
+   "questoes": [
+    "N8-LP-081",
+    "N8-LP-082",
+    "N8-LP-083",
+    "N8-LP-084",
+    "N8-LP-085"
+   ]
+  },
+  {
+   "numero": 9,
+   "titulo": "Retomadas que amarram o texto",
+   "habilidade": "EF08LP14. Reconhecer a coesão referencial: pronomes, sinônimos e expressões que retomam.",
+   "atividade_por_nivel": {
+    "apoio": "pintar da mesma cor todas as formas de chamar o personagem principal.",
+    "caminho": "trocar repetições de um texto por pronomes e sinônimos sem perder o sentido.",
+    "avancando": "explicar o que a expressão \"o felino\" ou \"a medida\" acrescenta ao retomar a palavra."
+   },
+   "questoes": [
+    "N8-LP-091",
+    "N8-LP-092",
+    "N8-LP-093",
+    "N8-LP-094",
+    "N8-LP-095"
+   ]
+  },
+  {
+   "numero": 10,
+   "titulo": "Conectores e o sentido",
+   "habilidade": "EF08LP13. Inferir os efeitos de sentido de conjunções e articuladores.",
+   "atividade_por_nivel": {
+    "apoio": "completar frases com \"mas\", \"porque\" e \"portanto\" e dizer a relação (oposição, causa, conclusão).",
+    "caminho": "trocar conectores de um parágrafo e explicar como o sentido muda.",
+    "avancando": "\"embora\", \"mesmo que\", \"à medida que\": reescrever frases mantendo o sentido com outro conector."
+   },
+   "questoes": [
+    "N8-LP-101",
+    "N8-LP-102",
+    "N8-LP-103",
+    "N8-LP-104",
+    "N8-LP-105"
+   ]
+  },
+  {
+   "numero": 11,
+   "titulo": "Fato, opinião e modalização",
+   "habilidade": "EF08LP16. Explicar efeitos de modalização e distinguir fato de opinião.",
+   "atividade_por_nivel": {
+    "apoio": "classificar frases de uma notícia em fato (dá para conferir) ou opinião.",
+    "caminho": "achar palavras que mostram certeza, dúvida ou obrigação (certamente, talvez, é preciso).",
+    "avancando": "reescrever uma frase de opinião como fato e um fato como opinião; discutir o efeito."
+   },
+   "questoes": [
+    "N8-LP-111",
+    "N8-LP-112",
+    "N8-LP-113",
+    "N8-LP-114",
+    "N8-LP-115"
+   ]
+  },
+  {
+   "numero": 12,
+   "titulo": "Figuras de linguagem",
+   "habilidade": "EF89LP37. Analisar o efeito de sentido de figuras de linguagem.",
+   "atividade_por_nivel": {
+    "apoio": "metáforas e comparações em letras de música: \"o que quer dizer de verdade?\".",
+    "caminho": "ironia, antítese, hipérbole e eufemismo em manchetes e crônicas.",
+    "avancando": "criar um anúncio usando duas figuras e explicar o efeito de cada uma."
+   },
+   "questoes": [
+    "N8-LP-121",
+    "N8-LP-122",
+    "N8-LP-123",
+    "N8-LP-124",
+    "N8-LP-125"
+   ]
+  },
+  {
+   "numero": 13,
+   "titulo": "O conflito na narrativa",
+   "habilidade": "EF69LP47. Analisar enredo, conflito, personagens, narrador, tempo e espaço em narrativas.",
+   "atividade_por_nivel": {
+    "apoio": "conto curto: dizer onde e quando acontece e quem são as personagens.",
+    "caminho": "achar o conflito, o clímax e o desfecho; dizer quem narra e se participa da história.",
+    "avancando": "recontar um trecho mudando o foco narrativo (de 3ª para 1ª pessoa) e comparar o efeito."
+   },
+   "questoes": [
+    "N8-LP-131",
+    "N8-LP-132",
+    "N8-LP-133",
+    "N8-LP-134",
+    "N8-LP-135"
+   ]
+  },
+  {
+   "numero": 14,
+   "titulo": "Som e sentido no poema",
+   "habilidade": "EF69LP54. Analisar os efeitos de sentido de recursos sonoros e de forma em poemas.",
+   "atividade_por_nivel": {
+    "apoio": "ler o poema em voz alta e marcar as rimas e as palavras repetidas.",
+    "caminho": "achar aliterações e assonâncias e dizer o efeito (som de chuva, de pressa, de tristeza).",
+    "avancando": "escrever uma estrofe que imite o ritmo de um poema lido."
+   },
+   "questoes": [
+    "N8-LP-141",
+    "N8-LP-142",
+    "N8-LP-143",
+    "N8-LP-144",
+    "N8-LP-145"
+   ]
+  },
+  {
+   "numero": 15,
+   "titulo": "Paródia e intertextualidade",
+   "habilidade": "EF89LP32. Analisar os efeitos de sentido da intertextualidade (paródia, paráfrase, alusão).",
+   "atividade_por_nivel": {
+    "apoio": "ler um poema conhecido e uma paródia dele; dizer o que foi mantido.",
+    "caminho": "dizer o que a paródia critica ou de que ri, comparando com o original.",
+    "avancando": "escrever uma paródia de uma estrofe sobre um tema da escola."
+   },
+   "questoes": [
+    "N8-LP-151",
+    "N8-LP-152",
+    "N8-LP-153",
+    "N8-LP-154",
+    "N8-LP-155"
+   ]
+  },
+  {
+   "numero": 16,
+   "titulo": "Texto de divulgação científica",
+   "habilidade": "EF69LP42. Analisar a construção de textos de divulgação científica.",
+   "atividade_por_nivel": {
+    "apoio": "numa reportagem de ciência, achar a informação principal de cada parágrafo.",
+    "caminho": "separar a informação principal dos exemplos e das explicações de apoio.",
+    "avancando": "transformar a reportagem num infográfico com as informações principais."
+   },
+   "questoes": [
+    "N8-LP-161",
+    "N8-LP-162",
+    "N8-LP-163",
+    "N8-LP-164",
+    "N8-LP-165"
+   ]
+  },
+  {
+   "numero": 17,
+   "titulo": "Voz ativa e voz passiva",
+   "habilidade": "EF08LP08. Identificar verbos na voz ativa e passiva e o efeito de cada uma.",
+   "atividade_por_nivel": {
+    "apoio": "passar frases curtas da ativa para a passiva e dizer quem faz a ação.",
+    "caminho": "em manchetes, perceber quando a passiva esconde quem fez (\"Escola é pichada\").",
+    "avancando": "reescrever uma notícia mudando a voz para dar destaque a outro participante e explicar a escolha."
+   },
+   "questoes": [
+    "N8-LP-171",
+    "N8-LP-172",
+    "N8-LP-173",
+    "N8-LP-174",
+    "N8-LP-175"
+   ]
+  },
+  {
+   "numero": 18,
+   "titulo": "Pontuação e concordância",
+   "habilidade": "EF08LP04. Usar pontuação, concordância e regência a favor do sentido.",
+   "atividade_por_nivel": {
+    "apoio": "ler a mesma frase com e sem vírgula e dizer o que muda.",
+    "caminho": "revisar a concordância do verbo com o sujeito posposto ou distante (\"Chegaram as provas\").",
+    "avancando": "explicar o efeito de reticências, travessão e aspas num trecho de crônica."
+   },
+   "questoes": [
+    "N8-LP-181",
+    "N8-LP-182",
+    "N8-LP-183",
+    "N8-LP-184",
+    "N8-LP-185"
+   ]
+  },
+  {
+   "numero": 19,
+   "titulo": "Variação linguística",
+   "habilidade": "EF69LP55. Reconhecer as variedades da língua e a norma-padrão, sem preconceito linguístico.",
+   "atividade_por_nivel": {
+    "apoio": "listar palavras regionais de Alagoas e de outras regiões para a mesma coisa.",
+    "caminho": "em tirinhas e falas, dizer a situação e quem fala; quando a variedade é adequada.",
+    "avancando": "reescrever uma fala informal para uma carta formal e discutir o que se perde e o que se ganha."
+   },
+   "questoes": [
+    "N8-LP-191",
+    "N8-LP-192",
+    "N8-LP-193",
+    "N8-LP-194",
+    "N8-LP-195"
+   ]
+  },
+  {
+   "numero": 20,
+   "titulo": "A mesma notícia, dois jornais",
+   "habilidade": "EF08LP01. Comparar a forma de apresentar a mesma notícia em diferentes veículos.",
+   "atividade_por_nivel": {
+    "apoio": "dois títulos da mesma notícia: o que é igual e o que é diferente.",
+    "caminho": "comparar fatos escolhidos, fotos e fontes de duas versões da notícia.",
+    "avancando": "dizer qual versão é mais neutra e qual toma posição, com provas dos dois textos."
+   },
+   "questoes": [
+    "N8-LP-201",
+    "N8-LP-202",
+    "N8-LP-203",
+    "N8-LP-204",
+    "N8-LP-205"
+   ]
+  }
+ ]
+}

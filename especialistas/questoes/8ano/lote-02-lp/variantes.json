@@ -1,0 +1,78 @@
+[
+  {
+    "chave": "lp073",
+    "id": "N8-LP-073",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Campanha \"Na faixa, a vez é do pedestre\".\n  Peça 1: cartaz com uma faixa de pedestres, o pé de uma criança e, embaixo, a frase \"Na faixa, a vez é do pedestre\".\n  Peça 2: vídeo de 30 segundos em que um motorista para o carro e uma criança atravessa sorrindo; no fim, aparece a mesma\n  frase.",
+    "enunciado": "O que liga as duas peças à mesma campanha?",
+    "alternativas": [
+      "O slogan e o tema da faixa de pedestres",
+      "O uso de vídeo nas duas peças",
+      "A venda de um modelo de carro",
+      "A mesma duração das duas peças"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP02 (nível 2: no caminho). As duas peças repetem o slogan e o tema, em linguagens diferentes (A). B: o cartaz não é vídeo. C: não há venda. D: cartaz não tem duração."
+  },
+  {
+    "chave": "lp084",
+    "id": "N8-LP-084",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase de um bilhete: \"Os cadernos da professora, que estavam molhados, foram postos para secar ao sol.\"",
+    "enunciado": "Segundo a frase, o que estava molhado?",
+    "alternativas": [
+      "O sol",
+      "A professora",
+      "Os cadernos",
+      "Os cadernos e a professora"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP15 (nível 2: no caminho). \"Molhados\" está no masculino plural e concorda com \"os cadernos\": é isso que o \"que\" retoma (C). B é a palavra mais próxima do \"que\", mas \"molhados\" não concorda com ela. A vem depois e não faz sentido. D junta o que a concordância separa."
+  },
+  {
+    "chave": "lp113",
+    "id": "N8-LP-113",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Três avisos sobre a feira de ciências:\n  1. A feira provavelmente será adiada.\n  2. A feira será adiada.\n  3. Talvez a feira seja adiada.",
+    "enunciado": "Qual é a ordem dos avisos, do que mostra mais certeza para o que mostra menos?",
+    "alternativas": [
+      "2, 3, 1",
+      "1, 2, 3",
+      "3, 1, 2",
+      "2, 1, 3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP16 (nível 2: no caminho). O aviso 2 afirma sem marca de dúvida; \"provavelmente\" indica dúvida pequena; \"talvez\" indica a maior dúvida (D). B acha que \"provavelmente\" é mais forte que a afirmação direta. C inverte a ordem. A acha que \"talvez\" é mais certo que \"provavelmente\"."
+  },
+  {
+    "chave": "lp173",
+    "id": "N8-LP-173",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Notícia: \"O suspeito foi preso pela polícia na rodoviária.\"",
+    "enunciado": "Ao escrever a frase na voz passiva, começando por \"o suspeito\", o jornal:",
+    "alternativas": [
+      "muda o fato: agora é o suspeito quem prende",
+      "esconde quem fez a prisão",
+      "põe em destaque quem sofreu a ação, o suspeito",
+      "deixa a frase na voz ativa"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP08 (nível 2: no caminho). Na passiva, quem sofre a ação vira sujeito e ganha o primeiro plano (C). B: o agente aparece, \"pela polícia\". A: o fato é o mesmo. D: \"foi preso\" é voz passiva."
+  }
+]

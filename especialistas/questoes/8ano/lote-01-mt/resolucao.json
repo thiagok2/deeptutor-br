@@ -1,0 +1,602 @@
+{
+ "mt011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2^5=32"
+ },
+ "mt012": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "150000000=1,5×10^8"
+ },
+ "mt013": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10^-3=1/1000=0,001"
+ },
+ "mt014": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,000007=7×10^-6"
+ },
+ "mt015": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "240000/60000=4"
+ },
+ "mt021": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "√49=7"
+ },
+ "mt022": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4^3=64"
+ },
+ "mt023": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "49<50<64 → entre 7 e 8"
+ },
+ "mt024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5^3=125"
+ },
+ "mt025": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "√25=5"
+ },
+ "mt031": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/3=0,333..."
+ },
+ "mt032": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "bloco que repete: 35"
+ },
+ "mt033": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,777...=7/9"
+ },
+ "mt034": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "período 25 → 25/99"
+ },
+ "mt035": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×(1/3)=1 logo 0,999...=1"
+ },
+ "mt041": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,25×80=20"
+ },
+ "mt042": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60−6=54"
+ },
+ "mt043": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "150×1,12=168"
+ },
+ "mt044": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1200×0,85=1020"
+ },
+ "mt045": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "200×1,1×0,9=198"
+ },
+ "mt051": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3×2=6"
+ },
+ "mt052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4×3=12"
+ },
+ "mt053": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10^3=1000"
+ },
+ "mt054": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "26×26×10=6760"
+ },
+ "mt055": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5×4×3=60"
+ },
+ "mt061": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2·3+5=11"
+ },
+ "mt062": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5+3·8=29"
+ },
+ "mt063": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(−2)²−3(−2)=4+6=10"
+ },
+ "mt064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "15+8=23"
+ },
+ "mt065": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "30+0,5m=10+m → m=40"
+ },
+ "mt071": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "razão 4: 17+4=21"
+ },
+ "mt072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3n+1, n=5 → 16"
+ },
+ "mt073": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3n+1 (n=1→4)"
+ },
+ "mt074": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5·20−2=98"
+ },
+ "mt075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "n²+1 (1→2, 2→5, 3→10)"
+ },
+ "mt081": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3+7=10"
+ },
+ "mt082": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "infinitos pares (x, 8−x)"
+ },
+ "mt083": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2·3+1=7"
+ },
+ "mt084": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "y=2x+3 (0→3, 1→5)"
+ },
+ "mt085": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "gráfico passa por (0,4) e (2,0): y=−2x+4 → 2x+y=4"
+ },
+ "mt091": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x=6, y=4"
+ },
+ "mt092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "c+m=20 veículos; 4c+2m=60 rodas"
+ },
+ "mt093": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "c+m=22, 4c+2m=68 → 2c=24, c=12"
+ },
+ "mt094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "i+m=50, 20i+10m=700 → i=20, m=30"
+ },
+ "mt095": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "intersecção no gráfico (2,3): 3=2+1 e 2+3=5"
+ },
+ "mt101": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x=±6"
+ },
+ "mt102": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "lado positivo: 9 m"
+ },
+ "mt103": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x²=25, x=5"
+ },
+ "mt104": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3r²=300 → r²=100 → r=10"
+ },
+ "mt105": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "x²=−16 sem solução real"
+ },
+ "mt111": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "preço/kg constante 6"
+ },
+ "mt112": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "v·t=120 constante"
+ },
+ "mt113": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "85/2≠100/4; os demais são proporcionais"
+ },
+ "mt114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "120/8=15"
+ },
+ "mt115": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "área = lado²; dobrar lado → área ×4"
+ },
+ "mt121": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "16 pessoas = dobro → 6 ovos"
+ },
+ "mt122": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "180/12=15"
+ },
+ "mt123": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4·15=60 → 60/6=10"
+ },
+ "mt124": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4×50000=200000 cm=2 km"
+ },
+ "mt125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3·8=24 → 24/6=4"
+ },
+ "mt131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "três lados iguais: LLL"
+ },
+ "mt132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "lados opostos congruentes"
+ },
+ "mt133": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "dois lados e o ângulo entre eles: LAL"
+ },
+ "mt134": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "consecutivos suplementares: 180−70=110"
+ },
+ "mt135": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "LLA não é caso de congruência"
+ },
+ "mt141": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "perpendicular pelo ponto médio"
+ },
+ "mt142": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "70/2=35"
+ },
+ "mt143": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "pontos equidistantes de P e Q = mediatriz"
+ },
+ "mt144": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "bissetriz: equidistante dos lados"
+ },
+ "mt145": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "circuncentro = encontro das mediatrizes"
+ },
+ "mt151": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(3+4, 2)=(7,2)"
+ },
+ "mt152": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(x,y)→(−x,y)"
+ },
+ "mt153": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(x,y)→(x,−y)"
+ },
+ "mt154": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "translação só muda a posição"
+ },
+ "mt155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(2,5)→(2,−5)→(−2,−5): rotação de 180°"
+ },
+ "mt161": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10·6/2=30"
+ },
+ "mt162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(8+4)·5/2=30"
+ },
+ "mt163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "r=20: 3,14·400=1256"
+ },
+ "mt164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12·8/2=48"
+ },
+ "mt165": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "200 + 2 semicírculos (3,14·25=78,5) = 278,5"
+ },
+ "mt171": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 dm³ = 1 L"
+ },
+ "mt172": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3·4·5=60"
+ },
+ "mt173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60000 cm³ = 60 L"
+ },
+ "mt174": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3 m³ = 3000 L"
+ },
+ "mt175": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60 m³=60000 L; /600 = 100 h"
+ },
+ "mt181": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/6"
+ },
+ "mt182": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/10"
+ },
+ "mt183": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6/36=1/6"
+ },
+ "mt184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1−0,35=0,65"
+ },
+ "mt185": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "lançamentos independentes: 1/2"
+ },
+ "mt191": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "partes de um todo: setores"
+ },
+ "mt192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12 alunos"
+ },
+ "mt193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7+3=10"
+ },
+ "mt194": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Seg=20, Qua=40"
+ },
+ "mt195": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "evolução no tempo de duas séries: linhas"
+ },
+ "mt201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10/5=2"
+ },
+ "mt202": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7 aparece 3 vezes"
+ },
+ "mt203": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ordenado 12,12,13,14,15,16 → (13+14)/2=13,5"
+ },
+ "mt204": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4·7=28; 28−19=9"
+ },
+ "mt205": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mediana 2000; média 30000/6=5000 é distorcida"
+ }
+}

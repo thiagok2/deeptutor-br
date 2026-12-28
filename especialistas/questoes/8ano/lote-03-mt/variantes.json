@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "mt141",
+    "id": "N8-MT-141",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula de construções geométricas com régua e compasso, a turma aprendeu a traçar a mediatriz de um segmento.",
+    "enunciado": "A mediatriz de um segmento é a reta que:",
+    "alternativas": [
+      "passa por uma das pontas do segmento e é perpendicular a ele",
+      "divide um ângulo em dois ângulos iguais",
+      "passa pelo ponto médio do segmento e é perpendicular a ele",
+      "liga as duas pontas do segmento"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA15 (nível 1: precisa de apoio). A mediatriz corta o segmento no meio e forma ângulo reto com ele (C). B descreve a bissetriz. A acerta o ângulo reto, mas passa pela ponta, e não pelo meio do segmento. D é o próprio segmento."
+  }
+]

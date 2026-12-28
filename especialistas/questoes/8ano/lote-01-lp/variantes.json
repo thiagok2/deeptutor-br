@@ -1,0 +1,1902 @@
+[
+  {
+    "chave": "lp011",
+    "id": "N8-LP-011",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "MACEIÓ. Uma feira de ciências reuniu, no último sábado, 40 escolas públicas no ginásio de um bairro da parte alta da\n  cidade. Os alunos apresentaram projetos sobre reaproveitamento de água e energia solar. Segundo a organização, cerca de\n  3 mil pessoas visitaram a feira.",
+    "enunciado": "Qual é o fato central da notícia?",
+    "alternativas": [
+      "Uma feira de ciências reuniu 40 escolas públicas em Maceió",
+      "Cerca de 3 mil pessoas visitaram um ginásio",
+      "Os alunos de Maceió estudam energia solar",
+      "A parte alta da cidade ganhou um ginásio novo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP03 (nível 1: precisa de apoio). O fato central é o acontecimento principal do lide: a feira com 40 escolas (A). B é um detalhe (o público). C generaliza um tema dos projetos. D não está no texto."
+  },
+  {
+    "chave": "lp012",
+    "id": "N8-LP-012",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "ARAPIRACA. Na manhã desta terça-feira, a ponte sobre o riacho do bairro Canaã foi interditada pela Defesa Civil depois\n  das fortes chuvas da semana. Os motoristas devem usar o desvio pela estrada estadual. A previsão é que a ponte seja\n  liberada em 15 dias.",
+    "enunciado": "Segundo a notícia, por que a ponte foi interditada?",
+    "alternativas": [
+      "Por uma obra que vai durar 15 dias",
+      "Porque os motoristas passaram a usar o desvio",
+      "Porque a estrada estadual foi fechada",
+      "Por causa das fortes chuvas da semana"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP03 (nível 1: precisa de apoio). O texto diz que a interdição veio depois das fortes chuvas (D). B inverte causa e consequência: o desvio é resultado da interdição. C confunde a estrada do desvio com a ponte. A lê o prazo de liberação como se fosse o motivo."
+  },
+  {
+    "chave": "lp013",
+    "id": "N8-LP-013",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A prefeitura de uma cidade do Sertão começou a entregar cisternas de placa para 200 famílias da zona rural. Cada\n  cisterna guarda 16 mil litros de água da chuva. Com isso, as famílias não vão mais depender do carro-pipa nos meses de\n  seca, afirma o secretário de agricultura.",
+    "enunciado": "Que consequência do fato a notícia apresenta?",
+    "alternativas": [
+      "A prefeitura começou a entregar cisternas",
+      "Cada cisterna guarda 16 mil litros de água",
+      "As famílias deixarão de depender do carro-pipa na seca",
+      "A seca vai acabar no Sertão"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP03 (nível 2: no caminho). A decorrência do fato aparece em \"com isso\": as famílias não dependerão do carro-pipa (C). B é uma circunstância (a capacidade). A é o próprio fato. D exagera: o texto não diz que a seca acaba."
+  },
+  {
+    "chave": "lp014",
+    "id": "N8-LP-014",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Estudantes de uma escola estadual de Penedo criaram um aplicativo que avisa os moradores quando o nível do rio São\n  Francisco sobe. O projeto ganhou o primeiro lugar numa olimpíada nacional de tecnologia. Agora, os alunos querem\n  oferecer o aplicativo à Defesa Civil.",
+    "enunciado": "Qual título resume melhor a notícia?",
+    "alternativas": [
+      "Alunos de Penedo criam aplicativo que alerta cheia do rio e vencem olimpíada",
+      "Rio São Francisco sobe em Penedo",
+      "Defesa Civil lança aplicativo para alertar moradores",
+      "Olimpíada de tecnologia reúne escolas de todo o país"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP03 (nível 2: no caminho). O título deve trazer quem, o quê e o resultado principal (A). B toma um detalhe como fato. C troca o autor do aplicativo. D é geral demais e não fala do fato."
+  },
+  {
+    "chave": "lp015",
+    "id": "N8-LP-015",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um incêndio atingiu, na madrugada de domingo, um galpão de reciclagem no bairro Benedito Bentes, em Maceió. Ninguém\n  ficou ferido. Segundo os bombeiros, o fogo pode ter começado por um curto-circuito. Cerca de 20 catadores que\n  trabalhavam no local estão sem renda.",
+    "enunciado": "Qual informação a notícia apresenta como possibilidade, e não como fato confirmado?",
+    "alternativas": [
+      "O horário do incêndio",
+      "A causa do incêndio",
+      "Que ninguém ficou ferido",
+      "Que 20 catadores estão sem renda"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP03 (nível 3: avançando). A expressão \"pode ter começado\" mostra que a causa ainda é hipótese (B). A, C e D são afirmados sem dúvida no texto."
+  },
+  {
+    "chave": "lp021",
+    "id": "N8-LP-021",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Moro no bairro há 20 anos e nunca vi a praça tão abandonada. Os bancos estão quebrados e não há iluminação. Acho que\n  a prefeitura precisa reformar a praça com urgência, porque ela é o único lugar de lazer das crianças daqui.\n  (Carta de leitora a um jornal local)",
+    "enunciado": "Em qual trecho a autora diz o que defende?",
+    "alternativas": [
+      "Moro no bairro há 20 anos",
+      "Acho que a prefeitura precisa reformar a praça com urgência",
+      "Os bancos estão quebrados e não há iluminação",
+      "ela é o único lugar de lazer das crianças daqui"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP03 (nível 1: precisa de apoio). A posição da autora aparece com \"Acho que\": a praça deve ser reformada (B). A apresenta a autora. C descreve o problema. D é um argumento que apoia a posição, não a posição."
+  },
+  {
+    "chave": "lp022",
+    "id": "N8-LP-022",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O uso do celular na sala de aula divide opiniões. Na minha visão, ele deve ser permitido, desde que com regras: o\n  professor decide quando usar, e o aparelho serve para pesquisa, não para redes sociais. Proibir tudo é fechar os olhos\n  para uma ferramenta que os alunos já dominam.",
+    "enunciado": "Qual é a tese do autor?",
+    "alternativas": [
+      "Os alunos usam redes sociais durante a aula",
+      "O uso do celular na sala de aula",
+      "O celular deve ser proibido nas escolas",
+      "O celular deve ser permitido em sala, com regras"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF89LP03 (nível 1: precisa de apoio). A tese é a posição sobre o tema: permitir, com regras (D). B é só o tema, sem posição. C é o contrário do que o autor defende. A não é afirmado: o texto diz que o celular serve para pesquisa, não para redes sociais."
+  },
+  {
+    "chave": "lp023",
+    "id": "N8-LP-023",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP03",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A cidade cresce, mas as calçadas continuam estreitas, esburacadas e tomadas por carros. Quem anda a pé, a maioria da\n  população, é tratado como cidadão de segunda classe. Não basta asfaltar ruas: é hora de a prefeitura tratar a calçada\n  como parte da via pública, com padrão, fiscalização e acessibilidade. (Editorial)",
+    "enunciado": "Qual é a tese do editorial?",
+    "alternativas": [
+      "A cidade está crescendo depressa",
+      "A prefeitura deve cuidar das calçadas como parte da via pública",
+      "A prefeitura deve asfaltar mais ruas",
+      "A maioria da população anda de carro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP03 (nível 2: no caminho). O editorial defende tratar a calçada como parte da via, com padrão e fiscalização (B). A é uma constatação do começo. C contraria o texto (\"não basta asfaltar\"). D inverte: o texto diz que a maioria anda a pé."
+  },
+  {
+    "chave": "lp024",
+    "id": "N8-LP-024",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP03",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Há quem diga que a merenda escolar deveria ter só alimentos industrializados, por serem práticos. Discordo. Comida\n  feita na escola, com produtos da agricultura familiar, é mais nutritiva e ainda movimenta a economia do município.",
+    "enunciado": "Qual é a posição do autor sobre a merenda escolar?",
+    "alternativas": [
+      "Deve ter só alimentos industrializados",
+      "Deve ser feita na escola, com produtos da agricultura familiar",
+      "Deve ser prática, mesmo que seja menos nutritiva",
+      "Não deve ser paga pelo município"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP03 (nível 2: no caminho). Depois de \"Discordo\", o autor defende a comida feita na escola (B). A é a opinião que ele rejeita. C mistura a opinião rejeitada com o argumento dele. D não aparece no texto."
+  },
+  {
+    "chave": "lp025",
+    "id": "N8-LP-025",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP03",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Texto 1: O uniforme escolar deve ser obrigatório. Ele diminui a comparação entre roupas caras e baratas e identifica o\n  aluno fora da escola.\n  Texto 2: Obrigar o uso do uniforme pesa no bolso das famílias mais pobres, que já gastam com material. A escola deveria\n  fornecê-lo ou deixá-lo opcional.",
+    "enunciado": "Em que ponto os dois textos discordam?",
+    "alternativas": [
+      "Se a escola deve ter material escolar",
+      "Se o aluno deve ser identificado fora da escola",
+      "Se o uniforme deve ser obrigatório e pago pelas famílias",
+      "Se as roupas dos alunos são caras"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF89LP03 (nível 3: avançando). O texto 1 defende a obrigatoriedade; o texto 2 é contra obrigar as famílias a pagar (C). B só aparece no texto 1, sem resposta do 2. A não é discutido. D só aparece como argumento do texto 1."
+  },
+  {
+    "chave": "lp031",
+    "id": "N8-LP-031",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A escola deve ter uma horta. Primeiro, porque os alunos aprendem ciências na prática. Segundo, porque os alimentos\n  colhidos podem reforçar a merenda. Por fim, cuidar das plantas ensina responsabilidade.",
+    "enunciado": "Qual destes é um argumento usado pelo autor?",
+    "alternativas": [
+      "Os alimentos colhidos podem reforçar a merenda",
+      "A escola deve ter uma horta",
+      "A horta deve ficar perto da cozinha",
+      "As plantas precisam de água todos os dias"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP04 (nível 1: precisa de apoio). É uma das razões dadas para defender a horta (A). B é a tese, não um argumento. C e D não estão no texto."
+  },
+  {
+    "chave": "lp032",
+    "id": "N8-LP-032",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Andar de bicicleta deveria ser incentivado na cidade. Segundo uma pesquisa da universidade, 40% das viagens de carro\n  têm menos de 3 quilômetros, uma distância fácil de pedalar.",
+    "enunciado": "Que tipo de argumento o autor usa para defender sua ideia?",
+    "alternativas": [
+      "Uma experiência pessoal",
+      "Um dado de pesquisa",
+      "A opinião de uma pessoa famosa",
+      "Uma comparação com outro país"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP04 (nível 1: precisa de apoio). O autor apoia a tese num número de uma pesquisa (B). A, C e D são tipos de argumento que não aparecem no texto."
+  },
+  {
+    "chave": "lp033",
+    "id": "N8-LP-033",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP04",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Os jogos eletrônicos não são vilões. Pesquisadores já mostraram que certos jogos melhoram a atenção e o raciocínio\n  rápido. Além disso, muitos jovens fazem amizades em partidas on-line. É claro que o exagero faz mal, mas isso vale para\n  quase tudo.",
+    "enunciado": "Em qual trecho o autor reconhece um ponto de quem pensa diferente dele?",
+    "alternativas": [
+      "certos jogos melhoram a atenção e o raciocínio rápido",
+      "Os jogos eletrônicos não são vilões",
+      "É claro que o exagero faz mal",
+      "muitos jovens fazem amizades em partidas on-line"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF89LP04 (nível 2: no caminho). \"É claro que\" introduz uma concessão ao outro lado, logo rebatida com \"mas\" (C). B é a tese. A e D são argumentos a favor da tese."
+  },
+  {
+    "chave": "lp034",
+    "id": "N8-LP-034",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP04",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A biblioteca da escola deveria abrir também aos sábados. Muitos alunos não têm livros em casa nem um lugar tranquilo\n  para estudar. Numa escola de Arapiraca que fez isso, o empréstimo de livros dobrou em um ano.",
+    "enunciado": "Para que o autor cita a escola de Arapiraca?",
+    "alternativas": [
+      "Para criticar a escola de Arapiraca",
+      "Para mostrar, com um exemplo, que a ideia já deu certo",
+      "Para provar que os alunos não têm livros em casa",
+      "Para defender que a biblioteca feche aos sábados"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP04 (nível 2: no caminho). O exemplo de Arapiraca mostra o resultado positivo da proposta (B). A inverte o sentido: o exemplo é elogioso. C mistura o exemplo com outro argumento. D contraria a tese."
+  },
+  {
+    "chave": "lp035",
+    "id": "N8-LP-035",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP04",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Num debate da turma, um grupo defendeu a tese: \"A escola deve proibir a venda de refrigerantes na cantina.\"",
+    "enunciado": "Qual destes argumentos NÃO sustenta essa tese?",
+    "alternativas": [
+      "O excesso de açúcar está ligado à obesidade infantil",
+      "Muitos alunos preferem refrigerante a suco",
+      "A escola deve ensinar hábitos saudáveis também pelo exemplo",
+      "Sucos naturais podem ser vendidos pelo mesmo preço"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP04 (nível 3: avançando). A preferência dos alunos pelo refrigerante serve mais para quem é contra a proibição (B). A, C e D apoiam a tese: falam da saúde, do papel da escola e de uma alternativa viável."
+  },
+  {
+    "chave": "lp041",
+    "id": "N8-LP-041",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP05",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O número de casos de dengue caiu 30% na cidade neste ano. \"A participação dos moradores na limpeza dos quintais foi\n  decisiva\", afirmou a coordenadora de vigilância em saúde do município.",
+    "enunciado": "Quem disse que a participação dos moradores foi decisiva?",
+    "alternativas": [
+      "O jornalista que escreveu a notícia",
+      "A coordenadora de vigilância em saúde",
+      "Os moradores da cidade",
+      "O prefeito do município"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP05 (nível 1: precisa de apoio). O verbo \"afirmou\" e as aspas atribuem a fala à coordenadora (B). A confunde quem escreve a notícia com quem é citado. C confunde o assunto da fala com quem fala. D não aparece."
+  },
+  {
+    "chave": "lp042",
+    "id": "N8-LP-042",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O técnico do time da escola comemorou a vitória na final dos jogos estudantis: \"Os meninos treinaram muito e\n  mereceram\", disse ele depois da partida.",
+    "enunciado": "Para que servem as aspas nesse trecho?",
+    "alternativas": [
+      "Para marcar as palavras exatas ditas pelo técnico",
+      "Para destacar uma palavra estrangeira",
+      "Para mostrar que o jornalista está sendo irônico",
+      "Para indicar o título de um livro"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP05 (nível 1: precisa de apoio). As aspas, seguidas de \"disse ele\", reproduzem a fala do técnico (discurso direto) (A). B, C e D são outros usos das aspas que não cabem aqui."
+  },
+  {
+    "chave": "lp043",
+    "id": "N8-LP-043",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na entrevista à rádio, a diretora disse: \"Vamos reformar a quadra até o fim do ano.\"",
+    "enunciado": "Qual frase reproduz essa fala em discurso indireto, sem mudar o sentido?",
+    "alternativas": [
+      "A diretora disse que iam reformar a quadra até o fim do ano.",
+      "A diretora disse: vamos reformar a quadra.",
+      "A diretora perguntou se iam reformar a quadra até o fim do ano.",
+      "A diretora disse que tinham reformado a quadra no fim do ano."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP05 (nível 2: no caminho). No discurso indireto entra o \"que\" e o verbo se ajusta ao relato (A). B continua em discurso direto e corta o prazo. C transforma a afirmação em pergunta. D muda o sentido: a reforma ainda vai acontecer."
+  },
+  {
+    "chave": "lp044",
+    "id": "N8-LP-044",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Dormir pouco pode prejudicar o rendimento escolar de adolescentes. \"Durante o sono, o cérebro organiza o que foi\n  aprendido no dia\", explica um neurologista da universidade federal.",
+    "enunciado": "Qual é o efeito de citar a fala do neurologista?",
+    "alternativas": [
+      "Mostrar a opinião pessoal do jornalista",
+      "Dar credibilidade à informação, apoiando-a na palavra de um especialista",
+      "Contar uma história engraçada sobre o sono",
+      "Mostrar que os médicos discordam sobre o assunto"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP05 (nível 2: no caminho). A fala de um especialista reforça a informação do texto (B). A confunde a voz citada com a do jornalista. C não tem humor. D: só há uma fala, sem desacordo."
+  },
+  {
+    "chave": "lp045",
+    "id": "N8-LP-045",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Compare as duas frases de notícias sobre a mesma obra:\n  1. O vereador afirmou que a obra está atrasada.\n  2. O vereador admitiu que a obra está atrasada.",
+    "enunciado": "Que diferença de sentido o verbo \"admitiu\" cria na frase 2?",
+    "alternativas": [
+      "Sugere que o vereador reconheceu algo que preferia não dizer",
+      "Mostra que o vereador está mentindo",
+      "Nenhuma: os dois verbos têm exatamente o mesmo efeito",
+      "Indica que a obra já terminou"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP05 (nível 3: avançando). \"Admitir\" é reconhecer algo, muitas vezes a contragosto, o que \"afirmar\" não indica (A). B acrescenta uma acusação que não está na frase. C ignora o efeito da escolha do verbo. D contradiz a frase."
+  },
+  {
+    "chave": "lp051",
+    "id": "N8-LP-051",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Dois jornais deram títulos diferentes ao mesmo fato:\n  Título 1: Chuva causa alagamentos em três bairros.\n  Título 2: Descaso transforma chuva em tragédia em três bairros.",
+    "enunciado": "Qual palavra do título 2 mostra uma avaliação do jornal sobre o fato?",
+    "alternativas": [
+      "descaso",
+      "chuva",
+      "bairros",
+      "três"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP06 (nível 1: precisa de apoio). \"Descaso\" atribui culpa e julga a situação; o título 1 não faz isso (A). B, C e D aparecem nos dois títulos e só informam."
+  },
+  {
+    "chave": "lp052",
+    "id": "N8-LP-052",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Trecho de um artigo: \"Nossas praias são um tesouro que estamos jogando no lixo, literalmente.\"",
+    "enunciado": "Ao chamar as praias de \"tesouro\", o autor quer:",
+    "alternativas": [
+      "informar quanto custa visitar as praias",
+      "dizer que há ouro enterrado na areia",
+      "mostrar que as praias têm grande valor e merecem cuidado",
+      "mostrar que as praias estão limpas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF89LP06 (nível 1: precisa de apoio). \"Tesouro\" é uma metáfora de algo muito valioso, que está sendo desperdiçado (C). B lê a palavra ao pé da letra. A confunde valor com preço. D contraria o \"jogando no lixo\"."
+  },
+  {
+    "chave": "lp053",
+    "id": "N8-LP-053",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP06",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas versões de uma frase:\n  1. O projeto da prefeitura vai mudar o horário dos ônibus.\n  2. O projeto da prefeitura vai, finalmente, corrigir o horário dos ônibus.",
+    "enunciado": "O que as palavras \"finalmente\" e \"corrigir\" revelam na versão 2?",
+    "alternativas": [
+      "Que o autor é contra o projeto",
+      "Que o autor aprova a mudança e achava o horário errado",
+      "Que a mudança vai demorar a acontecer",
+      "Nada: as duas versões dizem a mesma coisa do mesmo jeito"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP06 (nível 2: no caminho). \"Corrigir\" supõe um erro e \"finalmente\" mostra que a mudança era esperada (B). A inverte a avaliação. C lê \"finalmente\" como atraso futuro. D ignora o efeito das palavras."
+  },
+  {
+    "chave": "lp054",
+    "id": "N8-LP-054",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP06",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Começo de um editorial: \"Até quando os moradores da parte alta vão esperar por uma escola de tempo integral? Há cinco\n  anos a obra foi prometida.\"",
+    "enunciado": "Qual é o efeito da pergunta no início do editorial?",
+    "alternativas": [
+      "Provocar o leitor e criticar a demora da obra",
+      "Pedir uma informação que o jornal não sabe",
+      "Elogiar a rapidez da obra",
+      "Mostrar que a escola já está funcionando"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP06 (nível 2: no caminho). É uma pergunta retórica: não espera resposta, critica a espera de cinco anos (A). B toma a pergunta como pedido de informação. C e D contrariam o texto."
+  },
+  {
+    "chave": "lp055",
+    "id": "N8-LP-055",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Primeira frase de um artigo sobre o lixo no mar: \"Enquanto você lê esta frase, mais um caminhão de lixo é despejado\n  no oceano.\"",
+    "enunciado": "Que recurso o autor usa para convencer o leitor logo na abertura?",
+    "alternativas": [
+      "Envolve o leitor diretamente, mostrando que o problema acontece agora",
+      "Cita um especialista para dar credibilidade",
+      "Apresenta uma estatística oficial com a fonte",
+      "Conta uma história pessoal do autor"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP06 (nível 3: avançando). O \"você\" e o \"enquanto lê\" põem o leitor dentro do problema, no tempo presente (A). B, C e D não aparecem: não há especialista, fonte nem relato pessoal."
+  },
+  {
+    "chave": "lp061",
+    "id": "N8-LP-061",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Charge: um homem de terno corta a fita de inauguração de um posto de saúde. Atrás dele, uma fila enorme de pacientes\n  e, na porta, uma placa: \"Sem médico\". O homem sorri e diz: \"Mais uma obra entregue!\"",
+    "enunciado": "O que a charge critica?",
+    "alternativas": [
+      "Obras inauguradas que não funcionam de verdade para a população",
+      "A falta de fita nas inaugurações",
+      "Os pacientes que fazem fila",
+      "A construção de postos de saúde"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP05 (nível 1: precisa de apoio). O contraste entre a festa da inauguração e a placa \"Sem médico\" mostra a crítica (A). B fica num detalhe da imagem. C erra o alvo: os pacientes são vítimas. D: a charge não é contra construir postos, mas contra posto sem médico."
+  },
+  {
+    "chave": "lp062",
+    "id": "N8-LP-062",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha em três quadros. No 1º, a mãe diz: \"Filho, vá arrumar o quarto!\". No 2º, o menino entra no quarto, cheio de\n  roupas no chão. No 3º, ele sai com um cartaz pendurado na porta: \"Quarto em obras. Previsão de entrega: 2030.\"",
+    "enunciado": "Onde está o humor da tirinha?",
+    "alternativas": [
+      "Nas roupas espalhadas no chão",
+      "No pedido da mãe",
+      "No cartaz, que trata a bagunça como obra com prazo longuíssimo para não arrumar",
+      "No gosto do menino por arrumar o quarto"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP05 (nível 1: precisa de apoio). A graça está na saída inesperada do último quadro (C). B e A preparam a piada, mas não são o humor. D contraria a tirinha."
+  },
+  {
+    "chave": "lp063",
+    "id": "N8-LP-063",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Meme: foto de um cachorro olhando sério e cansado para a câmera. Legenda em cima: \"Eu esperando o ônibus da linha 7.\"\n  Legenda embaixo: \"Desde 2019.\"",
+    "enunciado": "Que crítica o meme faz?",
+    "alternativas": [
+      "A falta de cachorros nos pontos de ônibus",
+      "O abandono de cachorros na rua",
+      "A demora excessiva do ônibus",
+      "O preço alto da passagem"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP05 (nível 2: no caminho). O exagero \"desde 2019\" e a cara de cansaço criticam a espera pelo ônibus (C). B e A leem a foto ao pé da letra. D não aparece no meme."
+  },
+  {
+    "chave": "lp064",
+    "id": "N8-LP-064",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Charge: dois peixes nadam num rio cheio de garrafas, sacolas e pneus. Um diz ao outro: \"Que bom morar num lugar tão\n  bem decorado!\"",
+    "enunciado": "Que recurso produz a crítica da charge?",
+    "alternativas": [
+      "O uso de palavras técnicas sobre poluição",
+      "O exagero no tamanho dos peixes",
+      "A comparação entre dois rios diferentes",
+      "A ironia: o peixe elogia o que, na verdade, é poluição"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP05 (nível 2: no caminho). O peixe diz o contrário do que a imagem mostra, e isso é ironia (D). B e C não aparecem na charge. A: a fala é simples, sem termos técnicos."
+  },
+  {
+    "chave": "lp065",
+    "id": "N8-LP-065",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP05",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas charges sobre a seca.\n  Charge 1: um sertanejo olha para uma cisterna vazia e para um calendário com todos os meses riscados.\n  Charge 2: um político num palanque promete \"água para todos\"; atrás dele, um caminhão-pipa com o nome dele pintado.",
+    "enunciado": "Qual é a diferença entre as críticas das duas charges?",
+    "alternativas": [
+      "As duas criticam o sertanejo",
+      "A 1 mostra a longa espera do povo pela água; a 2 critica o uso político da água",
+      "A 1 elogia o político e a 2 o critica",
+      "As duas falam do excesso de chuva"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP05 (nível 3: avançando). A charge 1 foca no sofrimento da espera; a 2, no político que usa o caminhão-pipa como propaganda (B). A erra o alvo. C: não há político na charge 1. D contraria o tema da seca."
+  },
+  {
+    "chave": "lp071",
+    "id": "N8-LP-071",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Cartaz da Secretaria de Saúde: \"Dez minutos por semana contra o mosquito da dengue. Vire o balde, tampe a caixa\n  d'água, limpe a calha.\"",
+    "enunciado": "Qual é a finalidade do cartaz?",
+    "alternativas": [
+      "Vender baldes e caixas d'água",
+      "Convencer a população a eliminar a água parada",
+      "Contar a história da dengue no Brasil",
+      "Divulgar o horário de atendimento da secretaria"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP02 (nível 1: precisa de apoio). Os verbos no imperativo (vire, tampe, limpe) pedem uma ação contra o mosquito (B). A confunde campanha com anúncio de produto. C e D não aparecem no cartaz."
+  },
+  {
+    "chave": "lp072",
+    "id": "N8-LP-072",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Slogan de uma campanha do hemocentro: \"Doe sangue. Doe vida.\"",
+    "enunciado": "A repetição do verbo \"doe\" serve para:",
+    "alternativas": [
+      "reforçar o pedido e ligar a doação de sangue a salvar vidas",
+      "mostrar um erro de escrita no slogan",
+      "pedir dinheiro para o hospital",
+      "dizer que o sangue está à venda"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP02 (nível 1: precisa de apoio). A repetição dá força ao pedido e iguala sangue a vida (A). B: a repetição é proposital. C troca o que se pede. D contraria a ideia de doação."
+  },
+  {
+    "chave": "lp073",
+    "id": "N8-LP-073",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Campanha \"Na faixa, a vez é do pedestre\".\n  Peça 1: cartaz com uma faixa de pedestres e o pé de uma criança.\n  Peça 2: vídeo de 30 segundos em que um motorista para o carro e uma criança atravessa sorrindo; no fim, aparece o slogan.",
+    "enunciado": "O que liga as duas peças à mesma campanha?",
+    "alternativas": [
+      "O slogan e o tema da faixa de pedestres",
+      "O uso de vídeo nas duas peças",
+      "A venda de um modelo de carro",
+      "A mesma duração das duas peças"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP02 (nível 2: no caminho). As peças repetem o tema e o slogan, em linguagens diferentes (A). B: o cartaz não é vídeo. C: não há venda. D: cartaz não tem duração."
+  },
+  {
+    "chave": "lp074",
+    "id": "N8-LP-074",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Anúncio de uma campanha de vacinação: \"Menina e menino de 9 a 14 anos: a vacina contra o HPV é de graça no posto de\n  saúde. Leve sua caderneta!\"",
+    "enunciado": "Para quem o anúncio foi feito?",
+    "alternativas": [
+      "Adultos com mais de 60 anos",
+      "Meninas e meninos de 9 a 14 anos e suas famílias",
+      "Profissionais dos postos de saúde",
+      "Somente meninas de 9 a 14 anos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP02 (nível 2: no caminho). O vocativo \"menina e menino de 9 a 14 anos\" mostra o público (B). A e C não são chamados. D deixa de fora os meninos, que o anúncio inclui."
+  },
+  {
+    "chave": "lp075",
+    "id": "N8-LP-075",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP02",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Peça 1 (comercial de refrigerante): jovens felizes numa praia, com latas na mão, e a frase \"Sabor de verão\".\n  Peça 2 (campanha de saúde): um copo com dez cubos de açúcar e a frase \"Uma lata tem tudo isso. Prefira água.\"",
+    "enunciado": "Qual é a diferença de finalidade entre as duas peças?",
+    "alternativas": [
+      "As duas são campanhas do governo",
+      "As duas querem vender refrigerante",
+      "A 1 informa a quantidade de açúcar e a 2 vende água",
+      "A 1 quer vender o produto ligando-o à alegria; a 2 quer mudar um hábito de saúde"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP02 (nível 3: avançando). A peça 1 associa o produto a felicidade e verão para vender; a 2 usa uma imagem forte para desaconselhar o consumo (D). B ignora a peça 2. C troca as informações das peças. A: a peça 1 é comercial."
+  },
+  {
+    "chave": "lp081",
+    "id": "N8-LP-081",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase de um aluno: \"O livro que a professora indicou fala sobre o Quilombo dos Palmares.\"",
+    "enunciado": "A palavra \"que\" retoma:",
+    "alternativas": [
+      "o livro",
+      "a professora",
+      "o Quilombo dos Palmares",
+      "a ação de falar"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP15 (nível 1: precisa de apoio). \"O livro que a professora indicou\" = a professora indicou o livro (A). B é quem indica, não o que foi indicado. C vem depois. D não é retomado pelo pronome."
+  },
+  {
+    "chave": "lp082",
+    "id": "N8-LP-082",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase de uma redação: \"A cidade onde nasci fica à beira do rio São Francisco.\"",
+    "enunciado": "A palavra \"onde\" se refere a:",
+    "alternativas": [
+      "a cidade",
+      "o rio São Francisco",
+      "quem escreveu a frase",
+      "a beira do rio"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP15 (nível 1: precisa de apoio). \"Onde nasci\" = nasci na cidade (A). B e D vêm depois do pronome. C é o sujeito de \"nasci\", não o lugar."
+  },
+  {
+    "chave": "lp083",
+    "id": "N8-LP-083",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Visitei o museu da cidade, cujo acervo reúne peças do tempo dos engenhos de açúcar. As peças, que foram doadas por\n  famílias da região, estão bem conservadas.",
+    "enunciado": "No trecho \"cujo acervo\", a palavra \"cujo\" mostra que o acervo pertence a:",
+    "alternativas": [
+      "a cidade",
+      "o museu",
+      "os engenhos de açúcar",
+      "as famílias da região"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08LP15 (nível 2: no caminho). \"Cujo\" indica posse: o acervo do museu (B). A fica antes, mas o acervo é do museu. C é o assunto das peças. D doou as peças, mas o acervo é do museu."
+  },
+  {
+    "chave": "lp084",
+    "id": "N8-LP-084",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Os alunos do 8º ano, que organizaram a feira cultural, receberam os visitantes da escola vizinha.",
+    "enunciado": "Segundo a frase, quem organizou a feira?",
+    "alternativas": [
+      "A escola vizinha",
+      "Os visitantes",
+      "Os alunos do 8º ano",
+      "Os alunos e os visitantes juntos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP15 (nível 2: no caminho). O \"que\" retoma \"os alunos do 8º ano\", que organizaram a feira (C). B e A vêm depois e recebem a ação de outro verbo. D junta quem não organizou."
+  },
+  {
+    "chave": "lp085",
+    "id": "N8-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP15",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase de uma mensagem: \"Encontrei o filho da vizinha que mora em Recife.\"",
+    "enunciado": "Por que essa frase é ambígua?",
+    "alternativas": [
+      "Porque Recife pode ser o nome de uma pessoa",
+      "Porque não se sabe quem encontrou o filho",
+      "Porque o \"que\" pode retomar o filho ou a vizinha",
+      "Porque o verbo está no passado"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP15 (nível 3: avançando). Não dá para saber quem mora em Recife: o filho ou a vizinha (C). B: \"encontrei\" mostra que foi quem escreve. A não faz sentido no contexto. D: o tempo do verbo não cria dúvida."
+  },
+  {
+    "chave": "lp091",
+    "id": "N8-LP-091",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O peixe-boi é um animal ameaçado de extinção. Em Alagoas, ele vive nas águas calmas do litoral norte. O mamífero pode\n  chegar a 600 quilos.",
+    "enunciado": "As palavras \"ele\" e \"o mamífero\" retomam:",
+    "alternativas": [
+      "o peixe-boi",
+      "Alagoas",
+      "o litoral norte",
+      "as águas calmas"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP14 (nível 1: precisa de apoio). As duas expressões falam do mesmo animal (A). B, C e D são lugares do texto, não o ser retomado."
+  },
+  {
+    "chave": "lp092",
+    "id": "N8-LP-092",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Os irmãos Zeca e Tonho abriram uma oficina de bicicletas no bairro. A dupla conserta até trinta bicicletas por\n  semana.",
+    "enunciado": "A expressão \"a dupla\" retoma:",
+    "alternativas": [
+      "a oficina",
+      "Zeca e Tonho",
+      "o bairro",
+      "só o irmão mais velho"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08LP14 (nível 1: precisa de apoio). \"A dupla\" retoma as duas pessoas citadas antes (B). A e C não são pessoas. D: dupla são dois."
+  },
+  {
+    "chave": "lp093",
+    "id": "N8-LP-093",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A prefeitura proibiu o uso de canudos de plástico nos bares da orla. A medida passa a valer em março.",
+    "enunciado": "A expressão \"a medida\" retoma:",
+    "alternativas": [
+      "os bares da orla",
+      "a prefeitura",
+      "a proibição dos canudos de plástico",
+      "o mês de março"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP14 (nível 2: no caminho). \"A medida\" resume a ação da frase anterior: proibir os canudos (C). B é quem tomou a medida. A é onde ela vale. D é quando ela vale."
+  },
+  {
+    "chave": "lp094",
+    "id": "N8-LP-094",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Os jangadeiros saíram ao mar às quatro da manhã. Eles voltaram ao meio-dia com pouco peixe. Os pescadores dizem que o\n  vento forte atrapalhou.",
+    "enunciado": "Quais palavras do texto se referem às mesmas pessoas?",
+    "alternativas": [
+      "eles, peixe, vento",
+      "jangadeiros, mar, vento",
+      "jangadeiros, eles, pescadores",
+      "pescadores, manhã, meio-dia"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP14 (nível 2: no caminho). \"Eles\" e \"os pescadores\" retomam \"os jangadeiros\" (C). B, A e D misturam as pessoas com lugares, coisas e horários."
+  },
+  {
+    "chave": "lp095",
+    "id": "N8-LP-095",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP14",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O sururu é um molusco típico da lagoa Mundaú. O prato feito com esse marisco é muito apreciado em Alagoas. A iguaria,\n  porém, está ameaçada pela poluição da lagoa.",
+    "enunciado": "O que a expressão \"a iguaria\" acrescenta ao retomar o prato?",
+    "alternativas": [
+      "Uma avaliação positiva: apresenta o prato como comida fina e saborosa",
+      "Uma crítica ao sabor do prato",
+      "A informação de que o prato é caro",
+      "Nada: é só uma repetição, sem efeito"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP14 (nível 3: avançando). \"Iguaria\" é comida delicada e saborosa: além de retomar, valoriza o prato (A). B inverte a avaliação. C confunde valor com preço. D ignora que a palavra escolhida também avalia."
+  },
+  {
+    "chave": "lp101",
+    "id": "N8-LP-101",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase da notícia do jornal da escola: \"Choveu muito, mas o jogo da final aconteceu.\"",
+    "enunciado": "Nessa frase, a palavra \"mas\" indica:",
+    "alternativas": [
+      "tempo",
+      "causa",
+      "conclusão",
+      "oposição"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP13 (nível 1: precisa de apoio). \"Mas\" liga duas ideias que se opõem: era de esperar que a chuva cancelasse o jogo (D). B seria \"porque\". C seria \"portanto\". A seria \"quando\"."
+  },
+  {
+    "chave": "lp102",
+    "id": "N8-LP-102",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Aviso no mural: \"O passeio ao Museu Théo Brandão foi cancelado porque o ônibus quebrou.\"",
+    "enunciado": "A palavra \"porque\" introduz:",
+    "alternativas": [
+      "a causa do cancelamento",
+      "a consequência do cancelamento",
+      "uma ideia contrária ao cancelamento",
+      "uma condição para o passeio"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP13 (nível 1: precisa de apoio). O ônibus quebrado é o motivo do cancelamento (A). B inverte causa e consequência. C seria \"mas\". D seria \"se\"."
+  },
+  {
+    "chave": "lp103",
+    "id": "N8-LP-103",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase de um conto: \"Embora estivesse cansado, Pedro terminou o trabalho.\"",
+    "enunciado": "Qual frase mantém o mesmo sentido?",
+    "alternativas": [
+      "Pedro estava cansado, portanto terminou o trabalho.",
+      "Pedro terminou o trabalho porque estava cansado.",
+      "Pedro estava cansado, mas terminou o trabalho.",
+      "Se estivesse cansado, Pedro terminaria o trabalho."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP13 (nível 2: no caminho). \"Embora\" indica concessão: o cansaço não impediu; \"mas\" mantém essa oposição (C). B transforma o cansaço em causa. A o transforma em motivo para concluir. D cria uma condição que não existia."
+  },
+  {
+    "chave": "lp104",
+    "id": "N8-LP-104",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A lagoa está poluída. Portanto, a pesca de sururu diminuiu.",
+    "enunciado": "A palavra \"portanto\" indica que a segunda frase é:",
+    "alternativas": [
+      "a causa da primeira",
+      "uma ideia contrária à primeira",
+      "uma conclusão tirada da primeira",
+      "um exemplo da primeira"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP13 (nível 2: no caminho). \"Portanto\" introduz a consequência ou conclusão: a poluição levou à queda da pesca (C). B seria \"mas\". A inverte a relação. D seria \"por exemplo\"."
+  },
+  {
+    "chave": "lp105",
+    "id": "N8-LP-105",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP13",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Trecho de uma resenha: \"O aplicativo de estudos é gratuito; ______, exige internet rápida, que muitos alunos não\n  têm.\"",
+    "enunciado": "Qual conector completa o trecho com o sentido adequado?",
+    "alternativas": [
+      "assim",
+      "por isso",
+      "no entanto",
+      "por exemplo"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP13 (nível 3: avançando). Ser gratuito é uma vantagem e exigir internet rápida é uma limitação: há oposição (C). B e A indicam consequência, como se a internet fosse resultado de ser gratuito. D anuncia um exemplo, que não há."
+  },
+  {
+    "chave": "lp111",
+    "id": "N8-LP-111",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Duas frases de uma reportagem sobre o festival de quadrilhas da cidade:\n  1. O festival teve 12 apresentações.\n  2. Foi o festival mais bonito da história da cidade.",
+    "enunciado": "Qual alternativa está correta?",
+    "alternativas": [
+      "A frase 1 é opinião e a frase 2 é fato",
+      "As duas frases são fatos",
+      "A frase 1 é fato e a frase 2 é opinião",
+      "As duas frases são opiniões"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP16 (nível 1: precisa de apoio). O número de apresentações pode ser conferido; \"o mais bonito\" é avaliação de quem escreve (C). B toma a avaliação como fato. A inverte as duas. D toma o dado conferível como opinião."
+  },
+  {
+    "chave": "lp112",
+    "id": "N8-LP-112",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um aluno anotou quatro frases ditas numa reportagem de TV sobre a nova ponte da cidade.",
+    "enunciado": "Qual dessas frases expressa uma opinião?",
+    "alternativas": [
+      "A ponte liga dois bairros da cidade.",
+      "A ponte tem 400 metros de extensão.",
+      "A obra começou em 2023.",
+      "A nova ponte é a obra mais importante da década."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP16 (nível 1: precisa de apoio). \"A mais importante da década\" é um julgamento, que pode ser discutido (D). B, C e A são informações que podem ser conferidas."
+  },
+  {
+    "chave": "lp113",
+    "id": "N8-LP-113",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Aviso no grupo da turma: \"Talvez a feira de ciências seja adiada por causa da chuva.\"",
+    "enunciado": "A palavra \"talvez\" indica:",
+    "alternativas": [
+      "ordem",
+      "certeza",
+      "obrigação",
+      "dúvida, possibilidade"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP16 (nível 2: no caminho). \"Talvez\" mostra que o adiamento é só possível, não certo (D). B seria \"certamente\". C seria \"é preciso\". A seria um verbo no imperativo."
+  },
+  {
+    "chave": "lp114",
+    "id": "N8-LP-114",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de um artigo: \"É preciso que as escolas do litoral ofereçam aulas de natação, já que vivemos cercados por\n  lagoas e mar.\"",
+    "enunciado": "A expressão \"É preciso\" mostra que o autor:",
+    "alternativas": [
+      "tem dúvida se a medida é boa",
+      "considera a medida necessária, quase uma obrigação",
+      "apenas informa algo que já acontece",
+      "acha a medida impossível"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08LP16 (nível 2: no caminho). \"É preciso\" é marca de necessidade: o autor defende a medida com força (B). A seria \"talvez\". C ignora que é uma proposta, não um fato. D contraria o sentido."
+  },
+  {
+    "chave": "lp115",
+    "id": "N8-LP-115",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP16",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Duas versões de uma notícia sobre um remédio novo:\n  1. O novo remédio certamente cura a doença.\n  2. Segundo os primeiros testes, o novo remédio pode ajudar no tratamento da doença.",
+    "enunciado": "Qual versão é mais cuidadosa com a informação, e por quê?",
+    "alternativas": [
+      "As duas são igualmente cuidadosas",
+      "A 1, porque \"certamente\" dá mais segurança ao leitor",
+      "A 1, porque é mais curta e direta",
+      "A 2, porque indica a fonte e usa \"pode\", sem afirmar certeza"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP16 (nível 3: avançando). A versão 2 mostra de onde vem a informação e não promete cura (D). B confunde segurança no tom com cuidado com a verdade. C: ser curta não torna a frase mais cuidadosa. A ignora a diferença de modalização."
+  },
+  {
+    "chave": "lp121",
+    "id": "N8-LP-121",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Verso de um poema escrito por uma aluna: \"Minha saudade é um mar sem praia.\"",
+    "enunciado": "Que figura de linguagem aparece no verso?",
+    "alternativas": [
+      "Comparação com a palavra \"como\"",
+      "Metáfora: a saudade é apresentada como um mar sem fim",
+      "Ironia: a aluna diz o contrário do que pensa",
+      "Onomatopeia: imita o som do mar"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF89LP37 (nível 1: precisa de apoio). A saudade é chamada de \"mar sem praia\", sem palavra de comparação: metáfora (B). A exigiria \"como\". C: não há sentido contrário. D: não há som imitado."
+  },
+  {
+    "chave": "lp122",
+    "id": "N8-LP-122",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Fala de uma mãe numa crônica: \"Já te falei um milhão de vezes para fechar a porta!\"",
+    "enunciado": "Que figura de linguagem aparece na fala?",
+    "alternativas": [
+      "Hipérbole (exagero)",
+      "Eufemismo (suavização)",
+      "Antítese (oposição)",
+      "Metáfora"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP37 (nível 1: precisa de apoio). \"Um milhão de vezes\" é exagero para mostrar irritação (A). B suavizaria. C exigiria ideias opostas. D exigiria uma troca de sentido por semelhança."
+  },
+  {
+    "chave": "lp123",
+    "id": "N8-LP-123",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de crônica: \"Seu Zé, o vizinho da esquina, nos deixou ontem. O bairro inteiro foi ao velório.\"",
+    "enunciado": "Por que o autor escreveu \"nos deixou\" em vez de \"morreu\"?",
+    "alternativas": [
+      "Para suavizar uma notícia triste (eufemismo)",
+      "Para dizer que o vizinho se mudou",
+      "Para fazer humor com a situação",
+      "Para exagerar a tristeza (hipérbole)"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP37 (nível 2: no caminho). \"Nos deixou\" diz de forma mais delicada que ele morreu, como confirma o velório (A). B lê ao pé da letra. C: não há humor. D: a expressão suaviza, não exagera."
+  },
+  {
+    "chave": "lp124",
+    "id": "N8-LP-124",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Verso de uma canção: \"É dia no meu peito e noite na cidade.\"",
+    "enunciado": "Que efeito tem a oposição entre \"dia\" e \"noite\"?",
+    "alternativas": [
+      "Exagerar o tamanho da cidade",
+      "Informar a hora em que a canção foi feita",
+      "Mostrar o contraste entre a alegria de quem fala e a escuridão de fora",
+      "Imitar um som da natureza"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF89LP37 (nível 2: no caminho). É uma antítese: \"dia no peito\" sugere alegria por dentro, em oposição à noite lá fora (C). B lê ao pé da letra. A e D não têm relação com o verso."
+  },
+  {
+    "chave": "lp125",
+    "id": "N8-LP-125",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP37",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Trecho de crônica: depois de esperar duas horas na fila do banco, o cliente sai e comenta: \"Que atendimento rápido!\n  Deu até tempo de envelhecer.\"",
+    "enunciado": "Como se deve entender a fala do cliente?",
+    "alternativas": [
+      "É ironia: ele critica a demora dizendo o contrário",
+      "Ele elogia de verdade a rapidez do banco",
+      "É um eufemismo para falar da idade dele",
+      "Ele está feliz porque ficou mais velho"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP37 (nível 3: avançando). As duas horas de espera e o \"deu tempo de envelhecer\" mostram que \"rápido\" quer dizer o contrário (A). B lê ao pé da letra. C confunde a ironia com suavização. D lê o exagero ao pé da letra."
+  },
+  {
+    "chave": "lp131",
+    "id": "N8-LP-131",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Trecho de um conto: \"Naquela tarde de junho, em Piranhas, eu tinha doze anos e um único desejo: atravessar o rio a\n  nado antes do meu irmão.\"",
+    "enunciado": "Quem conta a história?",
+    "alternativas": [
+      "O autor, falando da própria vida real",
+      "Um narrador que não participa da história",
+      "O irmão do narrador",
+      "Um narrador que é personagem e fala em 1ª pessoa"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP47 (nível 1: precisa de apoio). \"Eu tinha doze anos\" mostra um narrador-personagem em 1ª pessoa (D). B seria em 3ª pessoa. C é outra personagem. A confunde narrador com autor."
+  },
+  {
+    "chave": "lp132",
+    "id": "N8-LP-132",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Dona Cícera abriu a venda às cinco da manhã, como fazia havia trinta anos. Naquele dia, porém, a porta da frente\n  estava arrombada e a caixa do dinheiro, vazia.",
+    "enunciado": "Qual é o conflito que vai mover a história?",
+    "alternativas": [
+      "Dona Cícera abre a venda muito cedo",
+      "A venda de Dona Cícera foi assaltada",
+      "A venda existe há trinta anos",
+      "Dona Cícera quer fechar a venda"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP47 (nível 1: precisa de apoio). O \"porém\" quebra a rotina: o arrombamento é o problema da história (B). A e C descrevem a rotina, não o conflito. D não está no texto."
+  },
+  {
+    "chave": "lp133",
+    "id": "N8-LP-133",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "O trem parou na estação de Rio Largo quando o sol já ia embora. Antônio desceu com a mala de couro do avô, olhou a\n  praça vazia e pensou que, em vinte anos, nada tinha mudado.",
+    "enunciado": "Quando e onde se passa a cena?",
+    "alternativas": [
+      "À noite, dentro do trem em movimento",
+      "De manhã, numa praça cheia de gente",
+      "Vinte anos antes, na casa do avô",
+      "Ao entardecer, na estação de Rio Largo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP47 (nível 2: no caminho). \"Quando o sol já ia embora\" indica o fim da tarde, e a cena é na estação (D). B contraria \"praça vazia\". C confunde o tempo da lembrança com o da cena. A: Antônio já desceu do trem."
+  },
+  {
+    "chave": "lp134",
+    "id": "N8-LP-134",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Resumo de um conto, em quatro partes:\n  1. Júlia encontra um cachorro ferido na rua.\n  2. Ela o leva para casa escondido da mãe, que não gosta de bichos.\n  3. Numa noite de chuva, o cachorro late sem parar e acorda a casa: havia um vazamento de gás.\n  4. A mãe decide que o cachorro fica.",
+    "enunciado": "Qual parte é o clímax da história?",
+    "alternativas": [
+      "A parte 1",
+      "A parte 3",
+      "A parte 2",
+      "A parte 4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP47 (nível 2: no caminho). O clímax é o momento de maior tensão, que decide o conflito: o latido que salva a família (B). A é a situação inicial. C é o desenvolvimento. D é o desfecho."
+  },
+  {
+    "chave": "lp135",
+    "id": "N8-LP-135",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP47",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho em 3ª pessoa: \"Lucas fingiu que não ouviu a professora chamar seu nome. Ele sabia que não tinha feito a\n  tarefa.\"",
+    "enunciado": "Se esse trecho fosse narrado pelo próprio Lucas, em 1ª pessoa, o que mudaria?",
+    "alternativas": [
+      "Nada mudaria, nem a forma dos verbos",
+      "A professora passaria a contar a história",
+      "Os fatos mudariam: Lucas teria feito a tarefa",
+      "O leitor veria os fatos pelo olhar de Lucas, com \"eu fingi\" e \"eu sabia\""
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP47 (nível 3: avançando). Muda o foco narrativo: quem conta passa a ser Lucas, e os verbos vão para a 1ª pessoa (D). B troca o narrador por outra personagem. C confunde foco narrativo com enredo. A ignora a mudança nos verbos e no ponto de vista."
+  },
+  {
+    "chave": "lp141",
+    "id": "N8-LP-141",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Quadrinha:\n  Chove chuva miudinha\n  no telhado da casinha,\n  chove a chuva sem parar\n  no quintal e no pomar.",
+    "enunciado": "Qual palavra rima com \"miudinha\"?",
+    "alternativas": [
+      "casinha",
+      "parar",
+      "pomar",
+      "chuva"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP54 (nível 1: precisa de apoio). \"Miudinha\" e \"casinha\" terminam com o mesmo som (A). B e C rimam entre si. D não rima com nenhuma palavra do fim dos versos."
+  },
+  {
+    "chave": "lp142",
+    "id": "N8-LP-142",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Verso de um poema: \"O vento varre a vila vazia.\"",
+    "enunciado": "Que som se repete no verso e que efeito ele cria?",
+    "alternativas": [
+      "O som de \"a\", que lembra as ondas do mar",
+      "O som de \"v\", que lembra o sopro do vento",
+      "Nenhum som se repete no verso",
+      "O som de \"r\", que lembra um motor"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP54 (nível 1: precisa de apoio). Vento, varre, vila, vazia: a repetição do \"v\" (aliteração) sugere o sopro (B). A: o \"a\" aparece, mas o mar não está no verso. C ignora a aliteração. D: o \"r\" aparece só em \"varre\"."
+  },
+  {
+    "chave": "lp143",
+    "id": "N8-LP-143",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Poema:\n  Tic, tac, tic, tac,\n  o relógio da sala\n  conta o tempo que falta\n  e a saudade não cala.",
+    "enunciado": "Qual é o efeito do \"tic, tac\" no começo do poema?",
+    "alternativas": [
+      "Formar uma rima com a palavra \"sala\"",
+      "Mostrar que o relógio está quebrado",
+      "Indicar que alguém bate na porta",
+      "Imitar o som do relógio e marcar a passagem do tempo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP54 (nível 2: no caminho). É uma onomatopeia: o som do relógio dá ritmo ao poema e ao tempo de espera (D). B e C inventam situações. A: \"tac\" não rima com \"sala\"."
+  },
+  {
+    "chave": "lp144",
+    "id": "N8-LP-144",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Poema:\n  Corre, corre, menino,\n  que a maré vai subir,\n  corre, corre, menino,\n  que o barco vai partir.",
+    "enunciado": "Qual é o efeito da repetição de \"corre, corre\"?",
+    "alternativas": [
+      "Imitar o barulho do barco",
+      "Mostrar que o menino está cansado",
+      "Criar uma sensação de calma",
+      "Transmitir pressa e urgência"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP54 (nível 2: no caminho). A repetição do verbo no imperativo, junto com a maré e o barco, dá ideia de pressa (D). B não aparece. C é o contrário. A: \"corre\" não imita som."
+  },
+  {
+    "chave": "lp145",
+    "id": "N8-LP-145",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP54",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas versões de um verso sobre o mar:\n  1. A onda vem e vai, vem e vai, na areia.\n  2. A onda chega na areia e depois volta para o mar.",
+    "enunciado": "O que a versão 1 tem que a versão 2 não tem?",
+    "alternativas": [
+      "Um ritmo de vaivém, criado pela repetição, que imita o movimento da onda",
+      "Mais informações sobre a onda",
+      "Rimas no fim de cada verso",
+      "Uma linguagem mais técnica"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP54 (nível 3: avançando). A repetição \"vem e vai, vem e vai\" cria um ritmo que imita a onda (A). B: a versão 2 informa até mais. C: são versos únicos, sem rima. D: as duas são simples."
+  },
+  {
+    "chave": "lp151",
+    "id": "N8-LP-151",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto 1 (Gonçalves Dias, \"Canção do exílio\", 1843): \"Minha terra tem palmeiras, / Onde canta o Sabiá.\"\n  Texto 2 (de um aluno): \"Minha terra tem coqueiros, / onde canta o bem-te-vi.\"",
+    "enunciado": "O que o texto 2 mantém do texto 1?",
+    "alternativas": [
+      "O mesmo ano de publicação",
+      "O mesmo autor",
+      "As mesmas palavras, sem nenhuma mudança",
+      "A estrutura dos versos, trocando algumas palavras"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF89LP32 (nível 1: precisa de apoio). O aluno segue o molde \"Minha terra tem…, onde canta…\" e troca a árvore e o pássaro (D). B e A confundem com o original. C ignora as trocas."
+  },
+  {
+    "chave": "lp152",
+    "id": "N8-LP-152",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma leu um poema famoso e, depois, uma versão engraçada dele, feita por um humorista, que imitava os versos para\n  rir dos costumes de hoje.",
+    "enunciado": "Como se chama esse tipo de texto feito pelo humorista?",
+    "alternativas": [
+      "Paródia: imita um texto conhecido para criticar ou fazer rir",
+      "Cópia: repete o outro texto sem mudar nada",
+      "Resumo: conta o texto original em poucas linhas",
+      "Tradução: passa o texto para outra língua"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP32 (nível 1: precisa de apoio). Imitar um texto conhecido com intenção de humor ou crítica é paródia (A). B, C e D são outras relações entre textos, sem humor."
+  },
+  {
+    "chave": "lp153",
+    "id": "N8-LP-153",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Paródia de um poema conhecido:\n  Minha terra tem engarrafamento,\n  onde buzina o caminhão;\n  as aves que aqui gorjeiam\n  fugiram da poluição.",
+    "enunciado": "O que essa paródia critica?",
+    "alternativas": [
+      "A falta de caminhões na cidade",
+      "A beleza das palmeiras",
+      "O poeta que escreveu o original",
+      "A poluição e o trânsito da cidade, em contraste com a natureza do poema original"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF89LP32 (nível 2: no caminho). A paródia troca a natureza exaltada no original por buzina e poluição (D). B é o tema do original, não a crítica. C: a crítica é à cidade, não ao poeta. A contraria o texto."
+  },
+  {
+    "chave": "lp154",
+    "id": "N8-LP-154",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Propaganda de uma papelaria: \"Ser ou não ser aprovado? Eis a questão. Estude com os cadernos Saber.\"",
+    "enunciado": "A propaganda faz referência a:",
+    "alternativas": [
+      "uma regra de gramática",
+      "um ditado popular sobre cadernos",
+      "uma notícia de jornal",
+      "uma frase famosa de uma peça de teatro de Shakespeare"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF89LP32 (nível 2: no caminho). \"Ser ou não ser, eis a questão\" é de Hamlet, de Shakespeare; a propaganda faz uma alusão (D). B, C e A não correspondem à frase."
+  },
+  {
+    "chave": "lp155",
+    "id": "N8-LP-155",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF89LP32",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Quadrinha publicada na página de humor do jornal da escola:\n  Celular quando nasce\n  já vem com carregador;\n  menino, quando acorda,\n  põe a mão no celular.",
+    "enunciado": "Para entender o humor dessa quadrinha, o leitor precisa:",
+    "alternativas": [
+      "reconhecer a quadrinha popular \"Batatinha quando nasce\" e perceber a troca",
+      "saber plantar batatas",
+      "conhecer a marca do celular",
+      "ler o texto de trás para a frente"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF89LP32 (nível 3: avançando). O humor nasce da comparação com a quadrinha popular, trocando a batatinha e o coração pelo celular (A). B lê a referência ao pé da letra. C e D não têm relação com o texto."
+  },
+  {
+    "chave": "lp161",
+    "id": "N8-LP-161",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Os corais são animais, e não plantas. Eles vivem em colônias e constroem estruturas de calcário que abrigam muitas\n  espécies de peixes. Em Maragogi, as piscinas naturais se formam sobre esses recifes.",
+    "enunciado": "Qual é a informação principal do texto?",
+    "alternativas": [
+      "Maragogi tem piscinas naturais",
+      "Os corais são animais que formam recifes onde vivem muitas espécies",
+      "Os peixes vivem em colônias de calcário",
+      "O calcário é usado em construções"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP42 (nível 1: precisa de apoio). O texto explica o que são os corais e o que fazem (B). A é um exemplo local. C mistura informações: quem vive em colônias são os corais. D não está no texto."
+  },
+  {
+    "chave": "lp162",
+    "id": "N8-LP-162",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Reportagem de uma revista para jovens: \"Por que o céu é azul? A luz do Sol tem todas as cores. Ao atravessar o ar, a\n  luz azul se espalha mais que as outras, e é ela que vemos em todas as direções.\"",
+    "enunciado": "Qual é a finalidade desse texto?",
+    "alternativas": [
+      "Convencer o leitor a comprar a revista",
+      "Explicar um fenômeno da natureza de forma acessível",
+      "Contar uma história inventada",
+      "Dar a opinião do autor sobre a cor do céu"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP42 (nível 1: precisa de apoio). O texto parte de uma pergunta e explica com linguagem simples (B). A, C e D não correspondem ao texto, que informa e explica."
+  },
+  {
+    "chave": "lp163",
+    "id": "N8-LP-163",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "A caatinga é o único bioma exclusivamente brasileiro. Muitas de suas plantas perdem as folhas na seca para economizar\n  água. O mandacaru, por exemplo, guarda água no caule e tem espinhos no lugar das folhas.",
+    "enunciado": "Qual é o papel da frase sobre o mandacaru no texto?",
+    "alternativas": [
+      "Dar um exemplo de adaptação das plantas à seca",
+      "Apresentar a ideia principal do texto",
+      "Contradizer o que foi dito antes",
+      "Concluir que a caatinga vai desaparecer"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP42 (nível 2: no caminho). \"Por exemplo\" introduz um caso que ilustra a ideia anterior (A). B: a ideia principal está antes. C: a frase confirma. D não está no texto."
+  },
+  {
+    "chave": "lp164",
+    "id": "N8-LP-164",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "O cérebro de um adolescente ainda está em formação. A parte responsável pelo planejamento e pelo controle dos impulsos\n  é a última a amadurecer, por volta dos 25 anos. Isso ajuda a explicar por que jovens às vezes agem sem pensar nas\n  consequências.",
+    "enunciado": "Que relação há entre a segunda e a terceira frase?",
+    "alternativas": [
+      "A segunda é uma opinião, e a terceira é um fato",
+      "A terceira contradiz a segunda",
+      "As duas repetem a mesma informação",
+      "A segunda traz uma informação científica, e a terceira usa essa informação para explicar um comportamento"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP42 (nível 2: no caminho). \"Isso ajuda a explicar\" mostra que a terceira frase aplica a informação da segunda (D). B: não há oposição. C: a terceira acrescenta. A inverte: a segunda é informação científica."
+  },
+  {
+    "chave": "lp165",
+    "id": "N8-LP-165",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "O sargaço, alga marrom que tem chegado em grande quantidade às praias do Nordeste, forma tapetes no mar. Quando\n  apodrece na areia, solta gases com cheiro forte. Os cientistas ainda estudam a causa: uma das hipóteses é o aumento de\n  nutrientes levados ao oceano pelos rios.",
+    "enunciado": "Qual afirmação é fiel ao texto?",
+    "alternativas": [
+      "Os rios são, com certeza, a causa do sargaço",
+      "A causa da chegada do sargaço ainda não está comprovada",
+      "O sargaço é um animal marinho",
+      "O sargaço apodrecido não tem cheiro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP42 (nível 3: avançando). \"Ainda estudam\" e \"uma das hipóteses\" mostram que a causa não é certa (B). A transforma a hipótese em certeza. C: o texto diz que é alga. D contraria o \"cheiro forte\"."
+  },
+  {
+    "chave": "lp171",
+    "id": "N8-LP-171",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase na voz ativa: \"A professora corrigiu as provas.\"",
+    "enunciado": "Qual frase está na voz passiva e tem o mesmo sentido?",
+    "alternativas": [
+      "As provas corrigiram a professora.",
+      "A professora foi corrigida pelas provas.",
+      "As provas foram corrigidas pela professora.",
+      "A professora corrigirá as provas."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP08 (nível 1: precisa de apoio). Na passiva, o objeto (as provas) vira sujeito e quem age aparece com \"pela\" (C). B e A invertem quem age. D só muda o tempo do verbo e continua na ativa."
+  },
+  {
+    "chave": "lp172",
+    "id": "N8-LP-172",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Manchete: \"Escola é pichada durante a madrugada.\"",
+    "enunciado": "Que informação a manchete não dá?",
+    "alternativas": [
+      "Quem pichou a escola",
+      "O que aconteceu",
+      "Quando aconteceu",
+      "O que foi pichado"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP08 (nível 1: precisa de apoio). A voz passiva sem agente deixa de fora quem praticou a ação (A). B, C e D estão na manchete."
+  },
+  {
+    "chave": "lp173",
+    "id": "N8-LP-173",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Notícia: \"O suspeito foi preso pela polícia na rodoviária.\"",
+    "enunciado": "Quem praticou a ação de prender?",
+    "alternativas": [
+      "A rodoviária",
+      "O suspeito",
+      "A polícia",
+      "Não é possível saber"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP08 (nível 2: no caminho). Na passiva, o agente vem com \"pela\": a polícia prendeu (C). B é o sujeito da frase, mas sofre a ação. A é o lugar. D ignora o agente, que está explícito."
+  },
+  {
+    "chave": "lp174",
+    "id": "N8-LP-174",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas manchetes sobre o mesmo acidente:\n  1. Motorista atropela ciclista na avenida.\n  2. Ciclista é atropelado na avenida.",
+    "enunciado": "Qual é a diferença de destaque entre as manchetes?",
+    "alternativas": [
+      "As duas contam fatos diferentes",
+      "A 1 põe o motorista como quem age; a 2 destaca a vítima e não diz quem atropelou",
+      "A 2 diz quem é o responsável pelo atropelamento",
+      "Não há diferença de destaque entre elas"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08LP08 (nível 2: no caminho). A voz ativa da 1 põe o motorista em primeiro plano; a passiva sem agente da 2 apaga quem atropelou (B). A: o fato é o mesmo. C inverte as manchetes. D ignora o efeito da voz."
+  },
+  {
+    "chave": "lp175",
+    "id": "N8-LP-175",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP08",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Trecho de uma nota da companhia de água: \"Foram cometidos erros no cálculo de algumas contas deste mês.\"",
+    "enunciado": "Por que a companhia pode ter escolhido essa construção?",
+    "alternativas": [
+      "Para deixar claro quem cometeu os erros",
+      "A voz passiva sem agente evita dizer quem errou",
+      "Porque a voz ativa é proibida em notas oficiais",
+      "Para culpar os clientes pelos erros"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08LP08 (nível 3: avançando). Sem agente, a frase reconhece os erros sem apontar o responsável, que seria a própria empresa (B). A é o contrário. C é falso. D: a frase não cita os clientes."
+  },
+  {
+    "chave": "lp181",
+    "id": "N8-LP-181",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Dois bilhetes deixados na porta da sala:\n  Bilhete 1: Não, espere!\n  Bilhete 2: Não espere!",
+    "enunciado": "Que diferença a vírgula faz?",
+    "alternativas": [
+      "Os dois pedem para não esperar",
+      "Nenhuma: os dois dizem a mesma coisa",
+      "No bilhete 1, pede-se para esperar; no 2, para não esperar",
+      "Os dois pedem para esperar"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08LP04 (nível 1: precisa de apoio). No 1, o \"não\" responde a algo e \"espere\" é o pedido; no 2, \"não\" nega o verbo (C). B, A e D ignoram que a vírgula muda o sentido."
+  },
+  {
+    "chave": "lp182",
+    "id": "N8-LP-182",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Um aluno revisou o aviso da biblioteca da escola antes de colá-lo no mural.",
+    "enunciado": "Qual frase segue a concordância da norma-padrão?",
+    "alternativas": [
+      "Chegaram os livros novos da biblioteca.",
+      "Chegou os livros novos da biblioteca.",
+      "Os livros novos chegou na biblioteca.",
+      "Faltou dois professores hoje."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP04 (nível 1: precisa de apoio). O sujeito \"os livros novos\" está no plural, e o verbo concorda com ele, mesmo vindo antes (A). B e D deixam o verbo no singular com sujeito plural depois dele. C erra mesmo com o sujeito antes do verbo."
+  },
+  {
+    "chave": "lp183",
+    "id": "N8-LP-183",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de crônica: \"Abri a geladeira com fome... e encontrei só um pote de água.\"",
+    "enunciado": "Qual é o efeito das reticências?",
+    "alternativas": [
+      "Criar expectativa antes da surpresa",
+      "Indicar o fim da história",
+      "Mostrar que a frase é uma pergunta",
+      "Separar itens de uma lista"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP04 (nível 2: no caminho). As reticências fazem uma pausa que prepara a decepção do final (A). B, C e D são funções de outros sinais (ponto final, interrogação, vírgula)."
+  },
+  {
+    "chave": "lp184",
+    "id": "N8-LP-184",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de uma crônica: \"O 'conserto' da rua durou uma semana: os buracos voltaram no primeiro dia de chuva.\"",
+    "enunciado": "Por que a palavra \"conserto\" está entre aspas?",
+    "alternativas": [
+      "Porque é o nome de uma empresa",
+      "Porque é uma palavra estrangeira",
+      "Para marcar a fala de uma personagem",
+      "Para indicar ironia: o conserto não resolveu de fato"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP04 (nível 2: no caminho). As aspas mostram que a palavra não vale no sentido normal: os buracos voltaram (D). B, C e A são outros usos das aspas, que não cabem aqui."
+  },
+  {
+    "chave": "lp185",
+    "id": "N8-LP-185",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas frases:\n  1. Os alunos que estudaram passaram na prova.\n  2. Os alunos, que estudaram, passaram na prova.",
+    "enunciado": "Qual é a diferença de sentido entre as frases?",
+    "alternativas": [
+      "Na 1, só passaram os alunos que estudaram; na 2, todos estudaram e todos passaram",
+      "Nenhuma: a vírgula não muda o sentido",
+      "Na 1, todos passaram; na 2, só alguns",
+      "Na 2, nenhum aluno estudou"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP04 (nível 3: avançando). Sem vírgulas, \"que estudaram\" restringe o grupo; entre vírgulas, explica algo sobre todos (A). B ignora o efeito da vírgula. C inverte as frases. D contraria a frase 2."
+  },
+  {
+    "chave": "lp191",
+    "id": "N8-LP-191",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Em Alagoas se diz \"macaxeira\"; em outras regiões do Brasil, a mesma raiz é chamada de \"mandioca\" ou \"aipim\".",
+    "enunciado": "Isso é um exemplo de:",
+    "alternativas": [
+      "erro de quem diz \"aipim\"",
+      "erro de quem diz \"macaxeira\"",
+      "variação regional: a mesma coisa tem nomes diferentes conforme o lugar",
+      "três alimentos diferentes"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP55 (nível 1: precisa de apoio). As três palavras nomeiam o mesmo alimento em regiões diferentes (C). B e A tratam a variação como erro. D confunde as palavras com coisas diferentes."
+  },
+  {
+    "chave": "lp192",
+    "id": "N8-LP-192",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha: dois amigos se encontram na saída da escola.\n  — E aí, mano, bora pro rolê?\n  — Bora!",
+    "enunciado": "Que variedade da língua aparece na tirinha?",
+    "alternativas": [
+      "Linguagem formal de um documento oficial",
+      "Linguagem informal de jovens, numa conversa entre amigos",
+      "Linguagem técnica da medicina",
+      "Português de Portugal"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP55 (nível 1: precisa de apoio). \"Mano\", \"bora\" e \"rolê\" são marcas da fala informal de jovens (B). A, C e D não combinam com as palavras usadas."
+  },
+  {
+    "chave": "lp193",
+    "id": "N8-LP-193",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um aluno vai escrever um e-mail ao diretor da escola pedindo a reforma da quadra.",
+    "enunciado": "Qual começo é mais adequado a essa situação?",
+    "alternativas": [
+      "Fala, chefe! A quadra tá um lixo.",
+      "E aí, diretor, bora reformar a quadra?",
+      "Prezado diretor, venho solicitar a reforma da quadra da escola.",
+      "Oi, sumido, que saudade de você!"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP55 (nível 2: no caminho). Um pedido ao diretor pede linguagem formal e respeitosa (C). B e A usam linguagem informal, própria de conversa entre amigos. D, além de informal, foge do assunto."
+  },
+  {
+    "chave": "lp194",
+    "id": "N8-LP-194",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 2,
+    "bloom": "AVALIAR",
+    "texto_base": "Comentário numa rede social: \"O povo do interior fala tudo errado, diz 'nós vai'.\"",
+    "enunciado": "O que se pode dizer sobre esse comentário?",
+    "alternativas": [
+      "Mostra preconceito linguístico: trata uma variedade como erro e desvaloriza quem fala",
+      "Está certo: o interior fala errado",
+      "Ensina a norma-padrão com respeito",
+      "Elogia o jeito de falar do interior"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF69LP55 (nível 2: no caminho). O comentário julga as pessoas pela variedade que usam, o que é preconceito linguístico (A). B repete o preconceito. C: o tom é de desprezo, não de ensino. D é o contrário do comentário."
+  },
+  {
+    "chave": "lp195",
+    "id": "N8-LP-195",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF69LP55",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Fala de uma personagem numa crônica: \"Ô menino, arreda daí que tu vai cair dentro do açude!\"",
+    "enunciado": "Por que o autor escreveu a fala assim, e não na norma-padrão?",
+    "alternativas": [
+      "Para que o leitor ache a personagem ignorante",
+      "Porque o autor não conhece a norma-padrão",
+      "Porque a crônica é um documento oficial",
+      "Para dar autenticidade à personagem e ao lugar, mostrando o seu jeito de falar"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP55 (nível 3: avançando). A fala regional caracteriza a personagem e o lugar, um recurso da literatura (D). B confunde escolha de estilo com desconhecimento. C: crônica não é documento oficial. A atribui ao autor um preconceito que o texto não mostra."
+  },
+  {
+    "chave": "lp201",
+    "id": "N8-LP-201",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Dois títulos sobre o mesmo fato:\n  Jornal 1: Prefeitura reajusta passagem de ônibus para R$ 5,00.\n  Jornal 2: Passagem mais cara pesa no bolso do trabalhador.",
+    "enunciado": "O que os dois títulos têm em comum?",
+    "alternativas": [
+      "Os dois tratam do aumento da passagem de ônibus",
+      "Os dois elogiam a prefeitura",
+      "Os dois informam o novo valor da passagem",
+      "Os dois falam do salário do trabalhador"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP01 (nível 1: precisa de apoio). O fato é o mesmo: a passagem ficou mais cara (A). B: nenhum elogia. C: só o jornal 1 dá o valor. D: só o jornal 2 fala do trabalhador, e não do salário."
+  },
+  {
+    "chave": "lp202",
+    "id": "N8-LP-202",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP01",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Dois sites noticiaram o mesmo jogo:\n  Site 1: Time de Arapiraca vence por 2 a 1 e chega à final.\n  Site 2: Com gol no último minuto, time do Agreste garante vaga na final.",
+    "enunciado": "Que informação aparece só no site 2?",
+    "alternativas": [
+      "Que o time joga a final do campeonato",
+      "Que o time chegou à final",
+      "O placar do jogo",
+      "Que o gol da vitória saiu no último minuto"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08LP01 (nível 1: precisa de apoio). Só o site 2 conta quando saiu o gol decisivo (D). B e A estão nos dois. C está só no site 1."
+  },
+  {
+    "chave": "lp203",
+    "id": "N8-LP-203",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP01",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas notícias sobre a mesma greve:\n  Notícia 1: Professores param por reajuste; 70% das escolas ficam sem aula.\n  Notícia 2: Greve deixa milhares de alunos sem aula e pais sem ter com quem deixar os filhos.",
+    "enunciado": "Que aspecto cada notícia destaca?",
+    "alternativas": [
+      "A 1 destaca a reivindicação dos professores; a 2, os prejuízos para alunos e famílias",
+      "As duas destacam só o reajuste",
+      "A 1 destaca os pais; a 2, os professores",
+      "As duas são contra a greve"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP01 (nível 2: no caminho). A 1 começa pelo motivo da greve; a 2, pelas consequências para as famílias (A). B ignora a notícia 2. C inverte as notícias. D: a notícia 1 não toma posição contra."
+  },
+  {
+    "chave": "lp204",
+    "id": "N8-LP-204",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP01",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas notícias sobre a falta de remédios no posto de saúde:\n  Notícia 1: \"Segundo a secretaria, o estoque será normalizado na próxima semana.\"\n  Notícia 2: \"'Faz um mês que venho e não tem o remédio da pressão', conta uma aposentada na fila do posto.\"",
+    "enunciado": "Qual é a diferença entre as fontes ouvidas?",
+    "alternativas": [
+      "A 1 ouviu o governo; a 2 ouviu uma moradora afetada",
+      "As duas ouviram médicos do posto",
+      "A 1 ouviu moradores; a 2 ouviu a secretaria",
+      "Nenhuma das duas ouviu fontes"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08LP01 (nível 2: no caminho). A notícia 1 traz a versão oficial; a 2, a de quem sofre o problema (A). B não aparece. C inverte as fontes. D ignora as fontes citadas."
+  },
+  {
+    "chave": "lp205",
+    "id": "N8-LP-205",
+    "componente": "LP",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08LP01",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Texto 1 (site da empresa): O novo shopping vai gerar 2 mil empregos e trazer desenvolvimento à região.\n  Texto 2 (jornal do bairro): O shopping vai gerar empregos, mas moradores temem o aumento do trânsito e o fim do comércio\n  local.",
+    "enunciado": "Qual texto apresenta o fato de forma mais equilibrada, e por quê?",
+    "alternativas": [
+      "O texto 1, porque traz um número exato de empregos",
+      "O texto 2, porque mostra o benefício e também as preocupações dos moradores",
+      "O texto 1, porque foi escrito pela própria empresa",
+      "Os dois são igualmente equilibrados"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08LP01 (nível 3: avançando). O texto 2 apresenta mais de um lado da questão (B). A: ter um número não garante equilíbrio. C: a empresa tem interesse no shopping, o que pesa contra o equilíbrio. D ignora que o texto 1 só mostra vantagens."
+  }
+]

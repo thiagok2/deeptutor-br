@@ -1,0 +1,602 @@
+{
+ "lp011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "fato central é a feira com 40 escolas"
+ },
+ "lp012": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "texto diz 'depois das fortes chuvas'"
+ },
+ "lp013": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'com isso' introduz a consequência"
+ },
+ "lp014": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "título cobre aplicativo e vitória"
+ },
+ "lp015": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'pode ter começado' indica hipótese"
+ },
+ "lp021": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Acho que... precisa reformar' é a posição"
+ },
+ "lp022": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'deve ser permitido, desde que com regras'"
+ },
+ "lp023": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "tratar a calçada como parte da via pública"
+ },
+ "lp024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "defende comida feita na escola com agricultura familiar"
+ },
+ "lp025": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "texto 1 obrigatório; texto 2 contra obrigar e pesar no bolso"
+ },
+ "lp031": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "é um dos argumentos (o B é a tese)"
+ },
+ "lp032": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cita pesquisa da universidade com 40%"
+ },
+ "lp033": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "concessão 'É claro que o exagero faz mal'"
+ },
+ "lp034": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "exemplo de que a ideia deu certo"
+ },
+ "lp035": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "preferência por refrigerante não apoia a proibição"
+ },
+ "lp041": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "a fala está atribuída à coordenadora"
+ },
+ "lp042": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "aspas marcam discurso direto"
+ },
+ "lp043": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "transposição correta para discurso indireto"
+ },
+ "lp044": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "argumento de autoridade"
+ },
+ "lp045": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'admitir' sugere reconhecer algo incômodo"
+ },
+ "lp051": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'descaso' é avaliativo"
+ },
+ "lp052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "metáfora de valor"
+ },
+ "lp053": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "palavras avaliativas de aprovação"
+ },
+ "lp054": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "pergunta retórica provocativa e crítica"
+ },
+ "lp055": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "interpela o leitor ('você') e situa no presente"
+ },
+ "lp061": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "posto inaugurado sem médico"
+ },
+ "lp062": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "humor no cartaz de obra com prazo 2030"
+ },
+ "lp063": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "espera desde 2019 = demora do ônibus"
+ },
+ "lp064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ironia do 'bem decorado'"
+ },
+ "lp065": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 espera pela água; 2 uso político"
+ },
+ "lp071": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "campanha contra água parada"
+ },
+ "lp072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "repetição reforça e liga sangue a vida"
+ },
+ "lp073": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "slogan e tema comuns"
+ },
+ "lp074": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "público-alvo meninas e meninos 9–14 (e famílias que levam a caderneta)"
+ },
+ "lp075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "publicidade x campanha de saúde"
+ },
+ "lp081": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'que' retoma 'o livro'"
+ },
+ "lp082": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'onde' retoma 'a cidade'"
+ },
+ "lp083": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "acervo do museu"
+ },
+ "lp084": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "oração explicativa refere-se aos alunos do 8º ano"
+ },
+ "lp085": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'que' pode retomar filho ou vizinha"
+ },
+ "lp091": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ambos retomam o peixe-boi"
+ },
+ "lp092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'a dupla' = Zeca e Tonho"
+ },
+ "lp093": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "nominalização da proibição"
+ },
+ "lp094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "jangadeiros, eles, pescadores"
+ },
+ "lp095": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'iguaria' é termo avaliativo positivo"
+ },
+ "lp101": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'mas' adversativo"
+ },
+ "lp102": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'porque' introduz causa"
+ },
+ "lp103": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'embora' concessivo ~ 'mas'"
+ },
+ "lp104": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'portanto' conclusivo"
+ },
+ "lp105": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ideia contrária: 'no entanto'"
+ },
+ "lp111": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12 apresentações é fato; 'mais bonito' opinião"
+ },
+ "lp112": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'mais importante' é juízo de valor"
+ },
+ "lp113": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'talvez' modaliza possibilidade"
+ },
+ "lp114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "modalização de necessidade"
+ },
+ "lp115": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cita fonte e usa 'pode'"
+ },
+ "lp121": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "metáfora sem conectivo comparativo"
+ },
+ "lp122": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'um milhão de vezes' é hipérbole"
+ },
+ "lp123": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "eufemismo para morte"
+ },
+ "lp124": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "antítese dia/noite contrasta interior e exterior"
+ },
+ "lp125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ironia criticando a demora"
+ },
+ "lp131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "narrador-personagem em 1ª pessoa"
+ },
+ "lp132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "arrombamento/assalto é o conflito"
+ },
+ "lp133": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'sol já ia embora' na estação de Rio Largo"
+ },
+ "lp134": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "momento de maior tensão: vazamento de gás"
+ },
+ "lp135": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "foco narrativo muda para o olhar de Lucas"
+ },
+ "lp141": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "miudinha/casinha"
+ },
+ "lp142": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "aliteração em v sugere o vento"
+ },
+ "lp143": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "onomatopeia do relógio"
+ },
+ "lp144": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "repetição transmite pressa"
+ },
+ "lp145": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "repetição cria ritmo de vaivém"
+ },
+ "lp151": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "intertextualidade mantém a estrutura"
+ },
+ "lp152": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "paródia"
+ },
+ "lp153": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "critica poluição e trânsito"
+ },
+ "lp154": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'Ser ou não ser' de Hamlet"
+ },
+ "lp155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "paródia de 'Batatinha quando nasce'"
+ },
+ "lp161": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ideia central sobre corais formando recifes"
+ },
+ "lp162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "texto de divulgação científica explicativo"
+ },
+ "lp163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'por exemplo' introduz exemplo de adaptação"
+ },
+ "lp164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "dado científico e explicação de comportamento"
+ },
+ "lp165": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'uma das hipóteses', não comprovado"
+ },
+ "lp171": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "voz passiva analítica correta"
+ },
+ "lp172": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "passiva sem agente omite quem pichou"
+ },
+ "lp173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "agente da passiva 'pela polícia'"
+ },
+ "lp174": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ativa destaca o motorista; passiva destaca a vítima"
+ },
+ "lp175": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "passiva sem agente oculta responsável"
+ },
+ "lp181": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "vírgula muda o sentido"
+ },
+ "lp182": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "sujeito posposto plural concorda com 'chegaram'"
+ },
+ "lp183": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "reticências criam suspense"
+ },
+ "lp184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "aspas irônicas"
+ },
+ "lp185": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "restritiva x explicativa"
+ },
+ "lp191": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "variação regional"
+ },
+ "lp192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "registro informal jovem"
+ },
+ "lp193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "registro formal adequado"
+ },
+ "lp194": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "preconceito linguístico"
+ },
+ "lp195": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "marca regional dá autenticidade"
+ },
+ "lp201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ambos tratam do aumento"
+ },
+ "lp202": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "só o site 2 cita o gol no último minuto"
+ },
+ "lp203": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "reivindicação x prejuízos"
+ },
+ "lp204": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "fonte oficial x moradora afetada"
+ },
+ "lp205": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mostra benefício e preocupações"
+ }
+}

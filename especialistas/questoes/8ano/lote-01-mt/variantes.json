@@ -1,0 +1,1908 @@
+[
+  {
+    "chave": "mt011",
+    "id": "N8-MT-011",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula sobre potências, a professora escreveu no quadro: 2⁵.",
+    "enunciado": "Qual é o valor de 2⁵?",
+    "alternativas": [
+      "32",
+      "10",
+      "25",
+      "7"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA01 (nível 1: precisa de apoio). 2⁵ é o 2 multiplicado por ele mesmo 5 vezes: 2 · 2 · 2 · 2 · 2 = 32 (A). B multiplica a base pelo expoente (2 · 5). C troca a base com o expoente (5²). D soma a base e o expoente."
+  },
+  {
+    "chave": "mt012",
+    "id": "N8-MT-012",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A distância média da Terra ao Sol é de cerca de 150 000 000 km.",
+    "enunciado": "Como esse número fica em notação científica?",
+    "alternativas": [
+      "1,5 × 10⁹ km",
+      "15 × 10⁷ km",
+      "1,5 × 10⁷ km",
+      "1,5 × 10⁸ km"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA01 (nível 1: precisa de apoio). Para ir de 1,5 a 150 000 000, a vírgula anda 8 casas: 1,5 × 10⁸ (D). B tem o valor certo, mas não está em notação científica, porque o número da frente precisa estar entre 1 e 10. C conta só os 7 zeros do número. A conta todos os 9 algarismos do número."
+  },
+  {
+    "chave": "mt013",
+    "id": "N8-MT-013",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na escada de potências de 10, cada degrau para baixo divide o anterior por 10: 10² = 100, 10¹ = 10, 10⁰ = 1.",
+    "enunciado": "Quanto vale 10⁻³?",
+    "alternativas": [
+      "−1 000",
+      "0,001",
+      "−30",
+      "0,0001"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA01 (nível 2: no caminho). Continuando a escada: 10⁻¹ = 0,1; 10⁻² = 0,01; 10⁻³ = 0,001 (B). A acha que o expoente negativo torna o número negativo. C multiplica a base pelo expoente. D põe uma casa decimal a mais."
+  },
+  {
+    "chave": "mt014",
+    "id": "N8-MT-014",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O diâmetro de um glóbulo vermelho do sangue é de cerca de 0,000007 m.",
+    "enunciado": "Como esse número fica em notação científica?",
+    "alternativas": [
+      "7 × 10⁶ m",
+      "7 × 10⁻⁵ m",
+      "7 × 10⁻⁶ m",
+      "7 × 10⁻⁷ m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA01 (nível 2: no caminho). A vírgula anda 6 casas para a direita até ficar 7, então o expoente é −6: 7 × 10⁻⁶ (C). B conta só os 5 zeros depois da vírgula. A esquece que o número é menor que 1 e usa expoente positivo. D conta uma casa a mais, incluindo o zero antes da vírgula."
+  },
+  {
+    "chave": "mt015",
+    "id": "N8-MT-015",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num livro de geografia, a população de uma cidade aparece como 2,4 × 10⁵ habitantes e a de outra como 6 × 10⁴ habitantes.",
+    "enunciado": "Quantas vezes a população da primeira cidade é maior que a da segunda?",
+    "alternativas": [
+      "1,8 × 10⁵ vezes",
+      "0,4 vez",
+      "40 vezes",
+      "4 vezes"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA01 (nível 3: avançando). 2,4 × 10⁵ = 240 000 e 6 × 10⁴ = 60 000; 240 000 ÷ 60 000 = 4 (D). B divide 2,4 por 6 e esquece as potências de 10. C lê 2,4 × 10⁵ como 2 400 000 e divide por 60 000. A faz a subtração (quanto a mais) no lugar da divisão (quantas vezes)."
+  },
+  {
+    "chave": "mt021",
+    "id": "N8-MT-021",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O piso de uma sala quadrada tem 49 m² de área.",
+    "enunciado": "Quanto mede o lado da sala?",
+    "alternativas": [
+      "49 m",
+      "24,5 m",
+      "12,25 m",
+      "7 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA02 (nível 1: precisa de apoio). O lado é o número que, multiplicado por ele mesmo, dá 49: √49 = 7 (D). B divide a área por 2. C divide a área por 4, como se fosse o perímetro. A confunde a área com a medida do lado."
+  },
+  {
+    "chave": "mt022",
+    "id": "N8-MT-022",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A raiz cúbica de um número é o número que, multiplicado por ele mesmo 3 vezes, dá o número dado.",
+    "enunciado": "Qual é a raiz cúbica de 64?",
+    "alternativas": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA02 (nível 1: precisa de apoio). 4 · 4 · 4 = 64, então a raiz cúbica de 64 é 4 (A). B calcula a raiz quadrada (8 · 8 = 64). C divide 64 por 4. D divide 64 por 2."
+  },
+  {
+    "chave": "mt023",
+    "id": "N8-MT-023",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Mateus quer marcar √50 na reta numérica, mas 50 não é um quadrado perfeito.",
+    "enunciado": "Entre quais números inteiros está √50?",
+    "alternativas": [
+      "49 e 51",
+      "6 e 7",
+      "24 e 26",
+      "7 e 8"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA02 (nível 2: no caminho). 7² = 49 e 8² = 64; como 50 está entre 49 e 64, √50 está entre 7 e 8 (D). B erra a estimativa por um. C divide 50 por 2. A fica em volta do próprio 50, esquecendo a raiz."
+  },
+  {
+    "chave": "mt024",
+    "id": "N8-MT-024",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma caixa em forma de cubo tem volume de 125 dm³.",
+    "enunciado": "Quanto mede a aresta da caixa?",
+    "alternativas": [
+      "25 dm",
+      "5 dm",
+      "cerca de 11,2 dm",
+      "62,5 dm"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA02 (nível 2: no caminho). O volume do cubo é aresta · aresta · aresta; 5 · 5 · 5 = 125, então a aresta mede 5 dm (B). A vê 125 = 25 · 5 e fica com o 25. C calcula a raiz quadrada de 125 no lugar da cúbica. D divide o volume por 2."
+  },
+  {
+    "chave": "mt025",
+    "id": "N8-MT-025",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia escreveu no caderno: √(9 + 16) = √9 + √16 = 3 + 4 = 7.",
+    "enunciado": "Qual é o valor correto de √(9 + 16)?",
+    "alternativas": [
+      "7",
+      "5",
+      "25",
+      "12,5"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA02 (nível 3: avançando). Primeiro se faz a soma dentro da raiz: √(9 + 16) = √25 = 5 (B). A repete o erro de Lia: a raiz de uma soma não é a soma das raízes. C faz a soma e esquece a raiz. D divide 25 por 2."
+  },
+  {
+    "chave": "mt031",
+    "id": "N8-MT-031",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na calculadora, Rafa fez quatro divisões: 1 ÷ 3, 1 ÷ 4, 3 ÷ 2 e 1 ÷ 8.",
+    "enunciado": "Qual dessas divisões dá uma dízima periódica?",
+    "alternativas": [
+      "3 ÷ 2",
+      "1 ÷ 4",
+      "1 ÷ 3",
+      "1 ÷ 8"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA05 (nível 1: precisa de apoio). 1 ÷ 3 = 0,333…, com o 3 repetindo sem fim (C). B dá 0,25, que termina. A dá 1,5, que termina. D dá 0,125: tem mais casas, mas termina."
+  },
+  {
+    "chave": "mt032",
+    "id": "N8-MT-032",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A dízima 2,353535… tem um grupo de algarismos que se repete sem parar.",
+    "enunciado": "Qual é o período dessa dízima?",
+    "alternativas": [
+      "53",
+      "2",
+      "353",
+      "35"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA05 (nível 1: precisa de apoio). Depois da vírgula, o grupo que se repete é 35 (D). B pega a parte inteira. C junta algarismos de dois períodos. A começa a contar no segundo algarismo."
+  },
+  {
+    "chave": "mt033",
+    "id": "N8-MT-033",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Nas dízimas simples, o período vai no numerador e o denominador tem um 9 para cada algarismo do período.",
+    "enunciado": "Qual fração gera a dízima 0,777…?",
+    "alternativas": [
+      "7/9",
+      "7/10",
+      "77/100",
+      "1/7"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA05 (nível 2: no caminho). O período tem um algarismo (7), então a fração é 7/9 (A). B gera 0,7, que termina. C gera 0,77, que também termina. D inverte o número do período."
+  },
+  {
+    "chave": "mt034",
+    "id": "N8-MT-034",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um aluno precisa escrever a dízima 0,252525… como fração.",
+    "enunciado": "Qual é a fração geratriz de 0,252525…?",
+    "alternativas": [
+      "25/99",
+      "25/100",
+      "25/9",
+      "2/5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA05 (nível 2: no caminho). O período tem dois algarismos (25), então o denominador é 99: 25/99 (A). B gera 0,25, que termina. C usa um 9 só para um período de dois algarismos. D lê o 2 e o 5 separados e forma 2/5, que é 0,4."
+  },
+  {
+    "chave": "mt035",
+    "id": "N8-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na turma, Luana disse: \"0,999… é um pouco menor que 1 e nunca chega a 1.\" O professor lembrou que 0,333… = 1/3.",
+    "enunciado": "Usando essa pista, o que se pode concluir?",
+    "alternativas": [
+      "0,999… = 9/10",
+      "0,999… < 1, porque sempre falta um pouquinho",
+      "0,999… = 1, porque 3 × 0,333… = 0,999… e 3 × 1/3 = 1",
+      "0,999… = 99/100"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA05 (nível 3: avançando). Multiplicando os dois lados de 0,333… = 1/3 por 3, fica 0,999… = 1 (C). B repete a ideia de Luana, que a pista derruba. A transforma a dízima em 0,9, que termina. D transforma em 0,99, que também termina."
+  },
+  {
+    "chave": "mt041",
+    "id": "N8-MT-041",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma mochila custa R$ 80,00. A escola conseguiu 25% de desconto.",
+    "enunciado": "Quanto é 25% de R$ 80,00?",
+    "alternativas": [
+      "R$ 55,00",
+      "R$ 25,00",
+      "R$ 20,00",
+      "R$ 3,20"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA04 (nível 1: precisa de apoio). 25% é a quarta parte: 80 ÷ 4 = 20 reais (C). B toma 25% como 25 reais. A subtrai 25 de 80. D divide 80 por 25."
+  },
+  {
+    "chave": "mt042",
+    "id": "N8-MT-042",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma camiseta de R$ 60,00 está com 10% de desconto.",
+    "enunciado": "Qual é o preço da camiseta com o desconto?",
+    "alternativas": [
+      "R$ 54,00",
+      "R$ 50,00",
+      "R$ 6,00",
+      "R$ 66,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA04 (nível 1: precisa de apoio). 10% de 60 é 6; 60 − 6 = 54 reais (A). B tira 10 reais em vez de 10%. C dá só o valor do desconto. D soma o desconto em vez de subtrair."
+  },
+  {
+    "chave": "mt043",
+    "id": "N8-MT-043",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A conta de luz de uma família era de R$ 150,00 e aumentou 12% no mês seguinte.",
+    "enunciado": "Qual é o novo valor da conta?",
+    "alternativas": [
+      "R$ 162,00",
+      "R$ 168,00",
+      "R$ 18,00",
+      "R$ 132,00"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA04 (nível 2: no caminho). 12% de 150 é 18; 150 + 18 = 168 reais (B), ou 150 × 1,12. A soma 12 reais em vez de 12%. C dá só o aumento. D subtrai o aumento, como se fosse desconto."
+  },
+  {
+    "chave": "mt044",
+    "id": "N8-MT-044",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Num encarte, um celular de R$ 1.200,00 tem 15% de desconto para pagamento à vista.",
+    "enunciado": "Qual é o valor à vista?",
+    "alternativas": [
+      "R$ 180,00",
+      "R$ 1.185,00",
+      "R$ 1.020,00",
+      "R$ 1.380,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA04 (nível 2: no caminho). 15% de 1 200 é 180; 1 200 − 180 = 1 020 reais (C), ou 1 200 × 0,85. B tira 15 reais em vez de 15%. A dá só o desconto. D soma os 15%, como se fosse acréscimo."
+  },
+  {
+    "chave": "mt045",
+    "id": "N8-MT-045",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um produto custava R$ 200,00. Teve um aumento de 10% e, um mês depois, um desconto de 10% sobre o novo preço.",
+    "enunciado": "Qual é o preço final do produto?",
+    "alternativas": [
+      "R$ 180,00",
+      "R$ 200,00",
+      "R$ 198,00",
+      "R$ 220,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA04 (nível 3: avançando). Com o aumento: 200 + 20 = 220. O desconto é 10% de 220, que é 22: 220 − 22 = 198 reais (C). B acha que o aumento e o desconto se anulam. A aplica só o desconto sobre os 200. D esquece o desconto."
+  },
+  {
+    "chave": "mt051",
+    "id": "N8-MT-051",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Ana tem 3 blusas e 2 saias para a festa da escola.",
+    "enunciado": "De quantas maneiras diferentes ela pode se vestir com uma blusa e uma saia?",
+    "alternativas": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA03 (nível 1: precisa de apoio). Cada uma das 3 blusas combina com cada uma das 2 saias: 3 · 2 = 6 (C). B soma as peças. A conta só as blusas. D combina blusa com blusa (3 · 3)."
+  },
+  {
+    "chave": "mt052",
+    "id": "N8-MT-052",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A cantina oferece 4 tipos de sanduíche e 3 tipos de suco. O lanche é um sanduíche e um suco.",
+    "enunciado": "Quantos lanches diferentes podem ser montados?",
+    "alternativas": [
+      "4",
+      "7",
+      "12",
+      "43"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA03 (nível 1: precisa de apoio). Para cada sanduíche há 3 sucos: 4 · 3 = 12 (C). B soma as opções. A conta só os sanduíches. D escreve os dois números juntos."
+  },
+  {
+    "chave": "mt053",
+    "id": "N8-MT-053",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O cadeado da bicicleta de Davi tem senha de 3 algarismos, de 0 a 9, que podem se repetir.",
+    "enunciado": "Quantas senhas diferentes são possíveis?",
+    "alternativas": [
+      "720",
+      "30",
+      "1 000",
+      "27"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA03 (nível 2: no caminho). São 10 escolhas para cada uma das 3 posições: 10 · 10 · 10 = 1 000 (C). B multiplica 10 pelo número de posições. A conta como se os algarismos não pudessem se repetir (10 · 9 · 8). D faz 3 · 3 · 3."
+  },
+  {
+    "chave": "mt054",
+    "id": "N8-MT-054",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um clube cria códigos com 2 letras (entre as 26 do alfabeto, podendo repetir) seguidas de 1 algarismo (de 0 a 9).",
+    "enunciado": "Quantos códigos diferentes podem ser criados?",
+    "alternativas": [
+      "6 500",
+      "62",
+      "520",
+      "6 760"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA03 (nível 2: no caminho). São 26 escolhas para cada letra e 10 para o algarismo: 26 · 26 · 10 = 6 760 (D). B soma as opções. C multiplica 26 pelo número de letras e por 10. A não deixa a segunda letra repetir a primeira (26 · 25 · 10), mas o problema permite."
+  },
+  {
+    "chave": "mt055",
+    "id": "N8-MT-055",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Com os algarismos 1, 2, 3, 4 e 5, Bia quer formar números de 3 algarismos, sem repetir nenhum algarismo no mesmo número.",
+    "enunciado": "Quantos números diferentes ela pode formar?",
+    "alternativas": [
+      "15",
+      "125",
+      "60",
+      "10"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA03 (nível 3: avançando). 5 escolhas para a centena, 4 para a dezena e 3 para a unidade: 5 · 4 · 3 = 60 (C). B deixa repetir (5 · 5 · 5). A faz 5 · 3. D conta só os grupos de 3 algarismos, sem levar em conta a ordem: 123 e 321 são números diferentes."
+  },
+  {
+    "chave": "mt061",
+    "id": "N8-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na expressão 2x + 5, a letra x representa um número.",
+    "enunciado": "Qual é o valor de 2x + 5 quando x = 3?",
+    "alternativas": [
+      "16",
+      "28",
+      "10",
+      "11"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA06 (nível 1: precisa de apoio). 2x quer dizer 2 · x: 2 · 3 + 5 = 6 + 5 = 11 (D). B escreve o 2 ao lado do 3, formando 23, e soma 5. C soma tudo (2 + 3 + 5). A multiplica 2 por (3 + 5), esquecendo a ordem das operações."
+  },
+  {
+    "chave": "mt062",
+    "id": "N8-MT-062",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um táxi cobra R$ 5,00 de bandeirada mais R$ 3,00 por quilômetro. O preço é P = 5 + 3k, em que k é o número de quilômetros.",
+    "enunciado": "Quanto custa uma corrida de 8 km?",
+    "alternativas": [
+      "R$ 29,00",
+      "R$ 64,00",
+      "R$ 16,00",
+      "R$ 40,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA06 (nível 1: precisa de apoio). P = 5 + 3 · 8 = 5 + 24 = 29 reais (A). B soma 5 + 3 primeiro e multiplica por 8. C soma 5 + 3 + 8. D multiplica a bandeirada pelos quilômetros."
+  },
+  {
+    "chave": "mt063",
+    "id": "N8-MT-063",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para calcular o valor numérico com números negativos, é bom usar parênteses na substituição.",
+    "enunciado": "Qual é o valor de x² − 3x quando x = −2?",
+    "alternativas": [
+      "−2",
+      "2",
+      "10",
+      "−10"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA06 (nível 2: no caminho). (−2)² − 3 · (−2) = 4 + 6 = 10 (C). B faz (−2)² = −4 e acerta −3 · (−2) = +6. A acerta (−2)² = 4, mas faz −3 · (−2) = −6. D erra os dois sinais."
+  },
+  {
+    "chave": "mt064",
+    "id": "N8-MT-064",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O perímetro de um retângulo é P = 2c + 2l, em que c é o comprimento e l é a largura.",
+    "enunciado": "Qual é o perímetro de um retângulo com c = 7,5 cm e l = 4 cm?",
+    "alternativas": [
+      "30 cm",
+      "11,5 cm",
+      "19 cm",
+      "23 cm"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA06 (nível 2: no caminho). P = 2 · 7,5 + 2 · 4 = 15 + 8 = 23 cm (D). B soma só um comprimento e uma largura. C dobra só o comprimento. A multiplica as medidas, como se fosse a área."
+  },
+  {
+    "chave": "mt065",
+    "id": "N8-MT-065",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Dois planos de celular: no plano 1, o valor é 30 + 0,5m reais; no plano 2, é 10 + m reais, em que m é o número de minutos de ligação no mês.",
+    "enunciado": "Para quantos minutos os dois planos custam o mesmo?",
+    "alternativas": [
+      "60 minutos",
+      "20 minutos",
+      "40 minutos",
+      "80 minutos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA06 (nível 3: avançando). Com m = 40: plano 1 = 30 + 20 = 50 e plano 2 = 10 + 40 = 50 (C). B acha a diferença das taxas fixas (30 − 10) e para aí; com 20 minutos, os planos dão 40 e 30. A divide só os 30 do plano 1 por 0,5. D divide 20 por 0,25, errando a diferença entre 1 e 0,5."
+  },
+  {
+    "chave": "mt071",
+    "id": "N8-MT-071",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma sequência começa assim: 5, 9, 13, 17, …",
+    "enunciado": "Qual é o próximo termo da sequência?",
+    "alternativas": [
+      "25",
+      "20",
+      "18",
+      "21"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA10 (nível 1: precisa de apoio). Cada termo é o anterior mais 4: 17 + 4 = 21 (D). B soma 3. C soma 1. A soma 8, o dobro do passo."
+  },
+  {
+    "chave": "mt072",
+    "id": "N8-MT-072",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Com palitos, Pedro monta quadrados enfileirados: a figura 1 usa 4 palitos, a figura 2 usa 7 e a figura 3 usa 10.",
+    "enunciado": "Quantos palitos vai usar a figura 5?",
+    "alternativas": [
+      "16",
+      "13",
+      "20",
+      "15"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA10 (nível 1: precisa de apoio). A cada figura entram mais 3 palitos: 10, 13, 16. A figura 5 usa 16 (A). B para na figura 4. C faz 4 palitos por quadrado (4 · 5), sem perceber que os quadrados dividem um palito. D soma 5 ao 10."
+  },
+  {
+    "chave": "mt073",
+    "id": "N8-MT-073",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma sequência é 4, 7, 10, 13, …, e n é a posição do termo (n = 1, 2, 3, …).",
+    "enunciado": "Qual expressão dá o termo da posição n?",
+    "alternativas": [
+      "4n",
+      "n + 3",
+      "3n",
+      "3n + 1"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA11 (nível 2: no caminho). O passo é 3, então aparece 3n; para n = 1, 3 · 1 = 3, falta 1: 3n + 1 (D). B só acerta o primeiro termo. C esquece o ajuste. A usa o primeiro termo como passo."
+  },
+  {
+    "chave": "mt074",
+    "id": "N8-MT-074",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O termo geral de uma sequência é 5n − 2, em que n é a posição do termo.",
+    "enunciado": "Qual é o 20º termo dessa sequência?",
+    "alternativas": [
+      "102",
+      "100",
+      "18",
+      "98"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA11 (nível 2: no caminho). 5 · 20 − 2 = 100 − 2 = 98 (D). B esquece o −2. C faz só 20 − 2. A soma o 2 em vez de subtrair."
+  },
+  {
+    "chave": "mt075",
+    "id": "N8-MT-075",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA11",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "As figuras de uma sequência têm 2, 5, 10, 17 e 26 bolinhas.",
+    "enunciado": "Qual expressão dá o número de bolinhas da figura n?",
+    "alternativas": [
+      "n²",
+      "3n − 1",
+      "2n²",
+      "n² + 1"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA11 (nível 3: avançando). Os números são 1 + 1, 4 + 1, 9 + 1, 16 + 1, 25 + 1: n² + 1 (D). B vale para as duas primeiras figuras (2 e 5), mas a terceira daria 8. C só vale para a primeira. A esquece a bolinha a mais."
+  },
+  {
+    "chave": "mt081",
+    "id": "N8-MT-081",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A equação x + y = 10 tem duas incógnitas.",
+    "enunciado": "Qual destes pares (x, y) é uma solução da equação?",
+    "alternativas": [
+      "(3, 10)",
+      "(3, 7)",
+      "(10, 10)",
+      "(5, 6)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA07 (nível 1: precisa de apoio). 3 + 7 = 10 (B). A repete o 10 no lugar do y. C usa 10 nas duas posições. D soma 11."
+  },
+  {
+    "chave": "mt082",
+    "id": "N8-MT-082",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Juca diz que só existe um par de números que somados dão 8.",
+    "enunciado": "Quantas soluções a equação x + y = 8 tem, se x e y podem ser quaisquer números reais?",
+    "alternativas": [
+      "Nenhuma",
+      "Uma só",
+      "Infinitas",
+      "Exatamente 8"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA07 (nível 1: precisa de apoio). Para qualquer valor de x existe um y = 8 − x: (0, 8), (1, 7), (2,5; 5,5)… são infinitas, e todas ficam na mesma reta (C). B repete a ideia de Juca. A acha que duas incógnitas não têm solução. D confunde a quantidade de soluções com o resultado da soma."
+  },
+  {
+    "chave": "mt083",
+    "id": "N8-MT-083",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Os pontos da reta de equação y = 2x + 1 são os pares (x, y) que tornam a igualdade verdadeira.",
+    "enunciado": "Qual destes pontos está nessa reta?",
+    "alternativas": [
+      "(0, 0)",
+      "(7, 3)",
+      "(2, 4)",
+      "(3, 7)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA07 (nível 2: no caminho). Com x = 3: y = 2 · 3 + 1 = 7 (D). B troca a ordem do par. C esquece o +1. A acha que toda reta passa pela origem."
+  },
+  {
+    "chave": "mt084",
+    "id": "N8-MT-084",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa tabela, x vale 0, 1, 2 e 3, e y vale 3, 5, 7 e 9, nessa ordem.",
+    "enunciado": "Qual equação relaciona x e y nessa tabela?",
+    "alternativas": [
+      "y = 2x + 3",
+      "y = x + 3",
+      "y = 3x + 2",
+      "y = 2x"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA07 (nível 2: no caminho). Quando x aumenta 1, y aumenta 2; e com x = 0, y = 3: y = 2x + 3 (A). B só acerta o primeiro par. C troca o passo com o valor inicial. D acerta o passo e esquece o valor inicial."
+  },
+  {
+    "chave": "mt085",
+    "id": "N8-MT-085",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O gráfico mostra uma reta no plano cartesiano.",
+    "enunciado": "Qual equação essa reta representa?",
+    "alternativas": [
+      "2x + y = 4",
+      "x + y = 4",
+      "x + 2y = 4",
+      "2x − y = 4"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA07 (nível 3: avançando). A reta passa por (0, 4) e (2, 0). Em 2x + y = 4: 0 + 4 = 4 e 4 + 0 = 4 (A). B serve para (0, 4), mas cortaria o eixo x em 4. C troca os eixos: corta x em 4 e y em 2. D serve para (2, 0), mas com x = 0 daria y = −4.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 388\"><rect x=\"0\" y=\"0\" width=\"388\" height=\"388\" fill=\"#fff\"/><line x1=\"40\" y1=\"348\" x2=\"40\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"84\" y1=\"348\" x2=\"84\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"128\" y1=\"348\" x2=\"128\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"172\" y1=\"348\" x2=\"172\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"216\" y1=\"348\" x2=\"216\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"260\" y1=\"348\" x2=\"260\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"304\" y1=\"348\" x2=\"304\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"348\" y1=\"348\" x2=\"348\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"348\" x2=\"348\" y2=\"348\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"348\" y2=\"304\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"260\" x2=\"348\" y2=\"260\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"172\" x2=\"348\" y2=\"172\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"128\" x2=\"348\" y2=\"128\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"84\" x2=\"348\" y2=\"84\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"40\" x2=\"348\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"358\" y2=\"304\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"84\" y1=\"348\" x2=\"84\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"366\" y=\"309\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text><text x=\"84\" y=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">y</text><text x=\"40\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">-1</text><text x=\"128\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"172\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"216\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"260\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"304\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"348\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"74\" y=\"353\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">-1</text><text x=\"74\" y=\"265\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"74\" y=\"221\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"74\" y=\"177\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"74\" y=\"133\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"74\" y=\"89\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"74\" y=\"45\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"74\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"62.0\" y1=\"84\" x2=\"194.0\" y2=\"348\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"128\" r=\"5\" fill=\"#000\"/><circle cx=\"172\" cy=\"304\" r=\"5\" fill=\"#000\"/></svg>",
+    "figura_descricao": "Plano cartesiano com malha, eixos x e y de −1 a 6. Uma reta desce da esquerda para a direita passando pelos pontos (0, 4) e (2, 0), marcados com bolinhas."
+  },
+  {
+    "chave": "mt091",
+    "id": "N8-MT-091",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A solução de um sistema é o par que torna as duas equações verdadeiras ao mesmo tempo: x + y = 10 e x − y = 2.",
+    "enunciado": "Qual par (x, y) é a solução do sistema?",
+    "alternativas": [
+      "(8, 2)",
+      "(4, 6)",
+      "(5, 5)",
+      "(6, 4)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA08 (nível 1: precisa de apoio). 6 + 4 = 10 e 6 − 4 = 2 (D). B troca x e y: 4 − 6 = −2. C só serve para a primeira equação. A também só serve para a primeira: 8 − 2 = 6."
+  },
+  {
+    "chave": "mt092",
+    "id": "N8-MT-092",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num estacionamento há carros e motos: são 20 veículos e 60 rodas ao todo. Use c para carros e m para motos.",
+    "enunciado": "Qual sistema representa a situação?",
+    "alternativas": [
+      "c + m = 60 e 4c + 2m = 20",
+      "c + m = 20 e 4c + 2m = 60",
+      "c + m = 20 e 2c + 4m = 60",
+      "c + m = 20 e c + m = 60"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA08 (nível 1: precisa de apoio). O total de veículos é c + m = 20; cada carro tem 4 rodas e cada moto 2: 4c + 2m = 60 (B). A troca os totais. C troca as rodas de carro e moto. D esquece quantas rodas tem cada veículo."
+  },
+  {
+    "chave": "mt093",
+    "id": "N8-MT-093",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Em outro estacionamento há 22 veículos, entre carros e motos, e 68 rodas ao todo.",
+    "enunciado": "Quantos carros há no estacionamento?",
+    "alternativas": [
+      "17",
+      "10",
+      "12",
+      "11"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA08 (nível 2: no caminho). Se fossem todos motos, seriam 44 rodas; sobram 24, e cada carro acrescenta 2: 12 carros (e 10 motos; 48 + 20 = 68) (C). B dá o número de motos. A divide as rodas por 4, como se todos fossem carros. D divide os veículos ao meio."
+  },
+  {
+    "chave": "mt094",
+    "id": "N8-MT-094",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No teatro da escola, a inteira custa R$ 20,00 e a meia, R$ 10,00. Foram vendidos 50 ingressos e arrecadados R$ 700,00.",
+    "enunciado": "Quantas meias-entradas foram vendidas?",
+    "alternativas": [
+      "35",
+      "20",
+      "30",
+      "25"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA08 (nível 2: no caminho). Com i + m = 50 e 20i + 10m = 700: i = 20 e m = 30; confere: 400 + 300 = 700 (C). B dá o número de inteiras. A divide 700 por 20. D divide os ingressos ao meio."
+  },
+  {
+    "chave": "mt095",
+    "id": "N8-MT-095",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O gráfico mostra as retas das equações y = x + 1 e x + y = 5.",
+    "enunciado": "Qual é a solução do sistema formado por essas duas equações?",
+    "alternativas": [
+      "(5, 0)",
+      "(3, 2)",
+      "(0, 1)",
+      "(2, 3)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA08 (nível 3: avançando). A solução é o ponto onde as retas se cruzam, (2, 3): 3 = 2 + 1 e 2 + 3 = 5 (D). B troca a ordem do par. C é onde a primeira reta corta o eixo y. A é onde a segunda reta corta o eixo x.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 388\"><rect x=\"0\" y=\"0\" width=\"388\" height=\"388\" fill=\"#fff\"/><line x1=\"40\" y1=\"348\" x2=\"40\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"84\" y1=\"348\" x2=\"84\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"128\" y1=\"348\" x2=\"128\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"172\" y1=\"348\" x2=\"172\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"216\" y1=\"348\" x2=\"216\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"260\" y1=\"348\" x2=\"260\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"304\" y1=\"348\" x2=\"304\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"348\" y1=\"348\" x2=\"348\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"348\" x2=\"348\" y2=\"348\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"348\" y2=\"304\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"260\" x2=\"348\" y2=\"260\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"172\" x2=\"348\" y2=\"172\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"128\" x2=\"348\" y2=\"128\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"84\" x2=\"348\" y2=\"84\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"40\" x2=\"348\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"358\" y2=\"304\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"84\" y1=\"348\" x2=\"84\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"366\" y=\"309\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text><text x=\"84\" y=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">y</text><text x=\"40\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">-1</text><text x=\"128\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"172\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"216\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"260\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"304\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"348\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"74\" y=\"353\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">-1</text><text x=\"74\" y=\"265\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"74\" y=\"221\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"74\" y=\"177\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"74\" y=\"133\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"74\" y=\"89\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"74\" y=\"45\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"74\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"40\" y1=\"304\" x2=\"304\" y2=\"40\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"62.0\" y1=\"62.0\" x2=\"326.0\" y2=\"326.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"172\" r=\"5\" fill=\"#000\"/></svg>",
+    "figura_descricao": "Plano cartesiano com malha, eixos x e y de −1 a 6. Uma reta sobe passando por (−1, 0), (0, 1) e (2, 3); outra desce passando por (0, 5), (2, 3) e (5, 0). As duas se cruzam no ponto (2, 3), marcado com uma bolinha."
+  },
+  {
+    "chave": "mt101",
+    "id": "N8-MT-101",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora escreveu a equação x² = 36 e pediu todas as soluções.",
+    "enunciado": "Quais são as soluções de x² = 36?",
+    "alternativas": [
+      "6 e −6",
+      "só 6",
+      "18 e −18",
+      "36 e −36"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA09 (nível 1: precisa de apoio). 6 · 6 = 36 e (−6) · (−6) = 36 (A). B esquece a solução negativa. C divide 36 por 2. D esquece a raiz."
+  },
+  {
+    "chave": "mt102",
+    "id": "N8-MT-102",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um terreno quadrado tem 81 m² de área. Chamando o lado de x, temos x² = 81.",
+    "enunciado": "Quanto mede o lado do terreno?",
+    "alternativas": [
+      "9 m",
+      "40,5 m",
+      "20,25 m",
+      "9 m ou −9 m"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA09 (nível 1: precisa de apoio). x² = 81 tem as soluções 9 e −9, mas um lado não pode ser negativo: o lado mede 9 m (A). B divide a área por 2. C divide a área por 4. D esquece que medida de lado não é negativa."
+  },
+  {
+    "chave": "mt103",
+    "id": "N8-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na equação 2x² = 50, x é um número positivo.",
+    "enunciado": "Qual é o valor de x?",
+    "alternativas": [
+      "5",
+      "25",
+      "12,5",
+      "cerca de 7"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA09 (nível 2: no caminho). Dividindo por 2: x² = 25; então x = 5 (A). B para em x² = 25 e esquece a raiz. C divide 50 por 4. D tira a raiz de 50 sem dividir por 2."
+  },
+  {
+    "chave": "mt104",
+    "id": "N8-MT-104",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A área de um círculo pode ser aproximada por 3r², em que r é o raio. Uma praça circular tem 300 m² de área.",
+    "enunciado": "Qual é o raio aproximado da praça?",
+    "alternativas": [
+      "cerca de 17,3 m",
+      "100 m",
+      "50 m",
+      "10 m"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA09 (nível 2: no caminho). 3r² = 300; r² = 100; r = 10 m (D). B para em r² = 100. C divide 300 por 6. A tira a raiz de 300 sem dividir por 3."
+  },
+  {
+    "chave": "mt105",
+    "id": "N8-MT-105",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA09",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Caio resolveu a equação x² + 16 = 0 e disse que as soluções eram 4 e −4.",
+    "enunciado": "O que se pode dizer sobre essa equação nos números reais?",
+    "alternativas": [
+      "Tem as soluções 4 e −4, como disse Caio",
+      "Não tem solução, pois x² = −16 e nenhum número real ao quadrado é negativo",
+      "Tem só a solução −4",
+      "Tem as soluções 8 e −8"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA09 (nível 3: avançando). x² + 16 = 0 dá x² = −16; como todo número real ao quadrado é zero ou positivo, não há solução real (B). A não confere: 4² + 16 = 32. C acha que o sinal negativo vai para a raiz. D divide 16 por 2."
+  },
+  {
+    "chave": "mt111",
+    "id": "N8-MT-111",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na feira, 1 kg de tomate custa R$ 6,00, 2 kg custam R$ 12,00 e 3 kg custam R$ 18,00.",
+    "enunciado": "Como são as grandezas \"quantidade de tomate\" e \"preço\"?",
+    "alternativas": [
+      "Diretamente proporcionais",
+      "Inversamente proporcionais",
+      "Não proporcionais",
+      "Não dá para saber com esses dados"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA12 (nível 1: precisa de apoio). Dobrando a quantidade, o preço dobra; o preço dividido pelos quilos é sempre 6 (A). B confunde com o caso em que uma grandeza aumenta e a outra diminui. C não percebe a razão constante. D acha que três linhas não bastam, mas a razão se repete em todas."
+  },
+  {
+    "chave": "mt112",
+    "id": "N8-MT-112",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa viagem de 120 km: a 60 km/h leva 2 horas; a 40 km/h leva 3 horas; a 30 km/h leva 4 horas.",
+    "enunciado": "Como são as grandezas \"velocidade\" e \"tempo\" nessa viagem?",
+    "alternativas": [
+      "Diretamente proporcionais",
+      "Inversamente proporcionais",
+      "Não proporcionais",
+      "Diretamente proporcionais, porque as duas mudam"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA12 (nível 1: precisa de apoio). Quando a velocidade cai pela metade, o tempo dobra; velocidade × tempo é sempre 120 (B). A acha que toda relação entre grandezas é direta. C não percebe o produto constante. D acha que basta as duas grandezas mudarem para serem diretamente proporcionais."
+  },
+  {
+    "chave": "mt113",
+    "id": "N8-MT-113",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora mostrou quatro tabelas, cada uma com três pares de valores.",
+    "enunciado": "Qual tabela mostra grandezas NÃO proporcionais?",
+    "alternativas": [
+      "Idade (anos): 2, 4, 6 e altura (cm): 85, 100, 115",
+      "Lado do quadrado (cm): 1, 2, 3 e perímetro (cm): 4, 8, 12",
+      "Operários: 2, 4, 6 e dias de obra: 12, 6, 4",
+      "Litros de suco: 1, 2, 3 e copos: 4, 8, 12"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA12 (nível 2: no caminho). A idade dobra de 2 para 4, mas a altura não dobra (85 para 100), e idade × altura também não é constante (A). B é diretamente proporcional (perímetro = 4 · lado). C é inversamente proporcional (operários · dias = 24). D é diretamente proporcional (4 copos por litro)."
+  },
+  {
+    "chave": "mt114",
+    "id": "N8-MT-114",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Duas grandezas x e y são inversamente proporcionais e x · y = 120.",
+    "enunciado": "Quando x = 8, qual é o valor de y?",
+    "alternativas": [
+      "960",
+      "15",
+      "112",
+      "128"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA12 (nível 2: no caminho). y = 120 ÷ 8 = 15 (B). A multiplica 120 por 8. C subtrai 8 de 120. D soma 8 a 120."
+  },
+  {
+    "chave": "mt115",
+    "id": "N8-MT-115",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num quadrado, a medida do lado e a área estão ligadas: quando uma muda, a outra também muda.",
+    "enunciado": "Qual afirmação sobre o lado e a área de um quadrado está correta?",
+    "alternativas": [
+      "São inversamente proporcionais",
+      "São diretamente proporcionais, porque quando o lado aumenta a área aumenta",
+      "Não são proporcionais: quando o lado dobra, a área fica 4 vezes maior",
+      "São diretamente proporcionais, e a área é 4 vezes o lado"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA12 (nível 3: avançando). Lado 1 dá área 1, lado 2 dá área 4, lado 3 dá área 9: a área ÷ lado não é constante, então não há proporção (C). B acha que crescer junto basta para ser proporcional. A confunde com o caso em que uma diminui quando a outra aumenta. D troca a área pelo perímetro."
+  },
+  {
+    "chave": "mt121",
+    "id": "N8-MT-121",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma receita de bolo para 8 pessoas usa 3 ovos.",
+    "enunciado": "Quantos ovos são necessários para fazer a receita para 16 pessoas?",
+    "alternativas": [
+      "4",
+      "11",
+      "24",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA13 (nível 1: precisa de apoio). 16 pessoas é o dobro de 8, então os ovos dobram: 6 (D). B soma 8 aos ovos. C multiplica 3 por 8. A acrescenta só um ovo."
+  },
+  {
+    "chave": "mt122",
+    "id": "N8-MT-122",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O carro do tio de Júlia percorre 12 km com 1 litro de gasolina.",
+    "enunciado": "Quantos litros ele gasta para percorrer 180 km?",
+    "alternativas": [
+      "2 160 litros",
+      "15 litros",
+      "168 litros",
+      "18 litros"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA13 (nível 1: precisa de apoio). 180 ÷ 12 = 15 litros (B). A multiplica em vez de dividir. C subtrai 12 de 180. D divide 180 por 10."
+  },
+  {
+    "chave": "mt123",
+    "id": "N8-MT-123",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Quatro pedreiros levam 15 dias para construir um muro.",
+    "enunciado": "Em quantos dias 6 pedreiros, trabalhando no mesmo ritmo, constroem o mesmo muro?",
+    "alternativas": [
+      "9 dias",
+      "22,5 dias",
+      "17 dias",
+      "10 dias"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA13 (nível 2: no caminho). Mais pedreiros, menos dias: o trabalho total é 4 · 15 = 60; 60 ÷ 6 = 10 dias (D). B usa regra de três direta. C soma os 2 pedreiros a mais aos dias. A subtrai 6 de 15."
+  },
+  {
+    "chave": "mt124",
+    "id": "N8-MT-124",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um mapa tem escala 1 : 50 000, isto é, 1 cm no mapa representa 50 000 cm no real.",
+    "enunciado": "Que distância real é representada por 4 cm no mapa?",
+    "alternativas": [
+      "12,5 km",
+      "200 km",
+      "20 km",
+      "2 km"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA13 (nível 2: no caminho). 4 · 50 000 = 200 000 cm = 2 000 m = 2 km (D). B lê 200 000 cm como metros. C erra a conversão em um zero. A divide 50 000 por 4."
+  },
+  {
+    "chave": "mt125",
+    "id": "N8-MT-125",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA13",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Três torneiras iguais, abertas juntas, enchem um tanque em 8 horas.",
+    "enunciado": "Quantas torneiras iguais são necessárias para encher o mesmo tanque em 6 horas?",
+    "alternativas": [
+      "4 torneiras",
+      "2,25 torneiras",
+      "5 torneiras",
+      "18 torneiras"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA13 (nível 3: avançando). Para encher mais depressa são precisas mais torneiras: 3 · 8 = 24 horas de torneira; 24 ÷ 6 = 4 (A). B usa a proporção direta (3 · 6 ÷ 8). C soma às 3 torneiras as 2 horas a menos. D multiplica 3 por 6."
+  },
+  {
+    "chave": "mt131",
+    "id": "N8-MT-131",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Dois triângulos têm os três lados com as mesmas medidas: 5 cm, 7 cm e 9 cm.",
+    "enunciado": "Qual caso de congruência garante que esses triângulos são congruentes?",
+    "alternativas": [
+      "LAA (lado, ângulo, ângulo oposto)",
+      "LAL (lado, ângulo, lado)",
+      "ALA (ângulo, lado, ângulo)",
+      "LLL (lado, lado, lado)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA14 (nível 1: precisa de apoio). Os dados são os três lados: caso LLL (D). B, C e A precisam de pelo menos um ângulo, e o problema não dá nenhum."
+  },
+  {
+    "chave": "mt132",
+    "id": "N8-MT-132",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Traçando uma diagonal de um paralelogramo, formam-se dois triângulos congruentes.",
+    "enunciado": "Por isso, num paralelogramo, os lados opostos são:",
+    "alternativas": [
+      "perpendiculares entre si",
+      "congruentes (de mesma medida)",
+      "sempre de medidas diferentes",
+      "congruentes só quando o paralelogramo é um quadrado"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA14 (nível 1: precisa de apoio). Os dois triângulos são congruentes, então os lados correspondentes, que são os lados opostos, têm a mesma medida (B). A confunde lados opostos com lados consecutivos do retângulo. C contraria a congruência. D acha que só o quadrado tem essa propriedade."
+  },
+  {
+    "chave": "mt133",
+    "id": "N8-MT-133",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Nos triângulos PQR e STU: PQ = ST = 6 cm, o ângulo P = ângulo S = 40° e PR = SU = 8 cm.",
+    "enunciado": "Qual caso de congruência mostra que os triângulos são congruentes?",
+    "alternativas": [
+      "LAL",
+      "ALA",
+      "LLL",
+      "LAA"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA14 (nível 2: no caminho). São dois lados e o ângulo entre eles (o ângulo do vértice comum aos dois lados): caso LAL (A). B pede dois ângulos. C pede os três lados. D pede dois ângulos e um lado."
+  },
+  {
+    "chave": "mt134",
+    "id": "N8-MT-134",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Num paralelogramo PQRS, o ângulo P mede 70°.",
+    "enunciado": "Quanto mede o ângulo Q, consecutivo ao ângulo P?",
+    "alternativas": [
+      "290°",
+      "70°",
+      "110°",
+      "20°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA14 (nível 2: no caminho). Ângulos consecutivos de um paralelogramo somam 180°: 180° − 70° = 110° (C). B acha que todos os ângulos são iguais (isso vale para os opostos). A usa 360° − 70°. D usa 90° − 70°."
+  },
+  {
+    "chave": "mt135",
+    "id": "N8-MT-135",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA14",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Joana diz que, se dois triângulos têm dois lados iguais e um ângulo igual que NÃO fica entre esses lados, eles são sempre congruentes.",
+    "enunciado": "Joana está certa?",
+    "alternativas": [
+      "Sim: é o caso LAA",
+      "Sim: é o caso LAL",
+      "Não: com esses dados (LLA) podem existir dois triângulos diferentes",
+      "Não: só o caso LLL garante a congruência"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA14 (nível 3: avançando). LLA não é caso de congruência: com a régua e o compasso saem dois triângulos diferentes com os mesmos dados (C). B esquece que no LAL o ângulo fica entre os lados. A confunde com o caso que tem dois ângulos. D esquece que LAL, ALA e LAA também garantem a congruência."
+  },
+  {
+    "chave": "mt141",
+    "id": "N8-MT-141",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula de construções geométricas, a turma aprendeu a traçar a mediatriz de um segmento.",
+    "enunciado": "A mediatriz de um segmento é a reta que:",
+    "alternativas": [
+      "passa pelo ponto médio do segmento e é paralela a ele",
+      "divide um ângulo em dois ângulos iguais",
+      "passa pelo ponto médio do segmento e é perpendicular a ele",
+      "liga as duas pontas do segmento"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA17 (nível 1: precisa de apoio). A mediatriz corta o segmento no meio e forma ângulo reto com ele (C). B descreve a bissetriz. A acerta o ponto médio, mas uma reta paralela nunca passaria por ele. D é o próprio segmento."
+  },
+  {
+    "chave": "mt142",
+    "id": "N8-MT-142",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Com o compasso, Clara traçou a bissetriz de um ângulo de 70°.",
+    "enunciado": "Quanto mede cada um dos dois ângulos formados pela bissetriz?",
+    "alternativas": [
+      "20°",
+      "70°",
+      "140°",
+      "35°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA15 (nível 1: precisa de apoio). A bissetriz divide o ângulo em duas partes iguais: 70° ÷ 2 = 35° (D). B repete a medida do ângulo. C dobra em vez de dividir. A calcula 90° − 70°."
+  },
+  {
+    "chave": "mt143",
+    "id": "N8-MT-143",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Duas casas ficam nos pontos P e Q de um mapa. A prefeitura quer instalar uma caixa d'água à mesma distância das duas casas.",
+    "enunciado": "Onde a caixa d'água pode ser instalada?",
+    "alternativas": [
+      "Em qualquer ponto do segmento PQ",
+      "Só no ponto médio do segmento PQ",
+      "Em qualquer ponto da mediatriz do segmento PQ",
+      "Em qualquer ponto da reta que passa por P e Q"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA17 (nível 2: no caminho). Todo ponto da mediatriz está à mesma distância das pontas do segmento (C). B só vê um desses pontos. A inclui pontos mais perto de uma das casas. D também: um ponto da reta PQ fora do meio fica mais perto de uma casa."
+  },
+  {
+    "chave": "mt144",
+    "id": "N8-MT-144",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O ponto M está sobre a bissetriz de um ângulo de vértice O.",
+    "enunciado": "Que propriedade o ponto M tem?",
+    "alternativas": [
+      "Está à mesma distância dos dois lados do ângulo",
+      "Está à mesma distância do vértice e de um dos lados",
+      "Forma sempre 45° com cada lado",
+      "Está sempre a 1 cm do vértice O"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA17 (nível 2: no caminho). A bissetriz é o lugar dos pontos à mesma distância dos dois lados do ângulo (A). B mistura vértice e lado. C só valeria para um ângulo de 90°. D inventa uma distância fixa."
+  },
+  {
+    "chave": "mt145",
+    "id": "N8-MT-145",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Três bairros ficam nos vértices de um triângulo, no mapa da cidade. O posto de saúde deve ficar à mesma distância dos três bairros.",
+    "enunciado": "Como achar o lugar do posto?",
+    "alternativas": [
+      "No encontro das alturas do triângulo",
+      "No encontro das bissetrizes dos ângulos do triângulo",
+      "No ponto médio do maior lado",
+      "No encontro das mediatrizes de dois lados do triângulo"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA17 (nível 3: avançando). A mediatriz de cada lado reúne os pontos à mesma distância das suas pontas; onde duas se cruzam, o ponto está à mesma distância dos três vértices (D). B dá o ponto à mesma distância dos lados, não dos vértices. C só fica à mesma distância de dois bairros. A não garante distâncias iguais."
+  },
+  {
+    "chave": "mt151",
+    "id": "N8-MT-151",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA18",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "No plano cartesiano, o ponto (3, 2) sofreu uma translação de 4 unidades para a direita.",
+    "enunciado": "Em que ponto ele ficou?",
+    "alternativas": [
+      "(7, 6)",
+      "(3, 6)",
+      "(7, 2)",
+      "(−1, 2)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA18 (nível 1: precisa de apoio). Ir para a direita muda só o x: 3 + 4 = 7; o y continua 2 (C). B soma 4 ao y (para cima). A soma 4 aos dois. D vai para a esquerda."
+  },
+  {
+    "chave": "mt152",
+    "id": "N8-MT-152",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA18",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reflexão em relação ao eixo y, cada ponto vai para o outro lado do eixo y, à mesma distância dele.",
+    "enunciado": "Para onde vai o ponto (5, 3) nessa reflexão?",
+    "alternativas": [
+      "(5, −3)",
+      "(−5, 3)",
+      "(−5, −3)",
+      "(3, 5)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA18 (nível 1: precisa de apoio). Refletir no eixo y troca o sinal do x: (−5, 3) (B). A reflete no eixo x. C troca os dois sinais (é uma rotação de 180°). D troca as coordenadas de lugar."
+  },
+  {
+    "chave": "mt153",
+    "id": "N8-MT-153",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA18",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um triângulo tem vértices (1, 1), (4, 1) e (1, 3). Ele foi refletido em relação ao eixo x.",
+    "enunciado": "Quais são os vértices do triângulo refletido?",
+    "alternativas": [
+      "(−1, −1), (−4, −1) e (−1, −3)",
+      "(−1, 1), (−4, 1) e (−1, 3)",
+      "(1, −1), (4, −1) e (1, −3)",
+      "(1, 1), (1, 4) e (3, 1)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA18 (nível 2: no caminho). Refletir no eixo x troca o sinal do y e mantém o x (C). B reflete no eixo y. A troca os dois sinais. D troca as coordenadas de lugar."
+  },
+  {
+    "chave": "mt154",
+    "id": "N8-MT-154",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA18",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Num mosaico, um mesmo azulejo aparece transladado várias vezes.",
+    "enunciado": "O que muda numa figura quando ela sofre uma translação?",
+    "alternativas": [
+      "A posição, e a figura fica espelhada",
+      "A posição e o tamanho",
+      "Só a posição; forma, tamanho e ângulos se mantêm",
+      "A forma, que fica inclinada"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA18 (nível 2: no caminho). A translação só desliza a figura (C). B confunde com ampliação. A confunde com reflexão. D confunde com rotação, que também não muda a forma."
+  },
+  {
+    "chave": "mt155",
+    "id": "N8-MT-155",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA18",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bruno refletiu o ponto (2, 5) em relação ao eixo x e, em seguida, refletiu o resultado em relação ao eixo y.",
+    "enunciado": "A que única transformação essas duas reflexões equivalem?",
+    "alternativas": [
+      "Uma rotação de 180° em torno da origem",
+      "Uma translação",
+      "Uma rotação de 90° em torno da origem",
+      "Uma reflexão em relação ao eixo y"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA18 (nível 3: avançando). (2, 5) vai para (2, −5) e depois para (−2, −5): os dois sinais trocam, como na rotação de 180° em torno da origem (A). B não troca sinais, só desloca. C levaria (2, 5) para (−5, 2). D só trocaria o sinal do x."
+  },
+  {
+    "chave": "mt161",
+    "id": "N8-MT-161",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um triângulo tem base de 10 cm e altura de 6 cm.",
+    "enunciado": "Qual é a área desse triângulo?",
+    "alternativas": [
+      "16 cm²",
+      "60 cm²",
+      "30 cm²",
+      "8 cm²"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA19 (nível 1: precisa de apoio). Área do triângulo = base · altura ÷ 2 = 10 · 6 ÷ 2 = 30 cm² (C). B esquece de dividir por 2. A soma as medidas. D soma e divide por 2."
+  },
+  {
+    "chave": "mt162",
+    "id": "N8-MT-162",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um canteiro tem forma de trapézio, com bases de 8 m e 4 m e altura de 5 m.",
+    "enunciado": "Qual é a área do canteiro?",
+    "alternativas": [
+      "60 m²",
+      "30 m²",
+      "160 m²",
+      "17 m²"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA19 (nível 1: precisa de apoio). (8 + 4) · 5 ÷ 2 = 30 m² (B). A esquece de dividir por 2. C multiplica as três medidas. D soma as três medidas."
+  },
+  {
+    "chave": "mt163",
+    "id": "N8-MT-163",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma pizza redonda tem 40 cm de diâmetro. Use π ≈ 3,14.",
+    "enunciado": "Qual é a área aproximada da pizza?",
+    "alternativas": [
+      "1 256 cm²",
+      "5 024 cm²",
+      "125,6 cm²",
+      "62,8 cm²"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA19 (nível 2: no caminho). O raio é 20 cm; π · r² = 3,14 · 400 = 1 256 cm² (A). B usa o diâmetro como raio. C calcula o comprimento da borda (2 · π · r). D faz π · r, sem elevar ao quadrado."
+  },
+  {
+    "chave": "mt164",
+    "id": "N8-MT-164",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma pipa tem forma de losango, com diagonais de 12 cm e 8 cm.",
+    "enunciado": "Qual é a área da pipa?",
+    "alternativas": [
+      "24 cm²",
+      "96 cm²",
+      "20 cm²",
+      "48 cm²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA19 (nível 2: no caminho). Área do losango = diagonal maior · diagonal menor ÷ 2 = 12 · 8 ÷ 2 = 48 cm² (D). B esquece de dividir por 2. C soma as diagonais. A divide por 4."
+  },
+  {
+    "chave": "mt165",
+    "id": "N8-MT-165",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma quadra é formada por um retângulo de 20 m por 10 m com um semicírculo de 5 m de raio encostado em cada lado de 10 m. Use π ≈ 3,14.",
+    "enunciado": "Qual é a área total da quadra?",
+    "alternativas": [
+      "231,4 m²",
+      "239,25 m²",
+      "357 m²",
+      "278,5 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA19 (nível 3: avançando). Retângulo: 200 m². Os dois semicírculos formam um círculo inteiro: 3,14 · 25 = 78,5 m². Total: 278,5 m² (D). B conta só um semicírculo. C conta dois círculos inteiros. A soma o comprimento da circunferência (31,4 m) em vez da área."
+  },
+  {
+    "chave": "mt171",
+    "id": "N8-MT-171",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma caixa cúbica com 1 dm (10 cm) de aresta foi enchida de água.",
+    "enunciado": "Quanta água cabe na caixa?",
+    "alternativas": [
+      "1 000 litros",
+      "1 mililitro",
+      "10 litros",
+      "1 litro"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA20 (nível 1: precisa de apoio). 1 dm³ corresponde a 1 litro (D). B confunde com 1 cm³. C multiplica pela aresta. A confunde com 1 m³."
+  },
+  {
+    "chave": "mt172",
+    "id": "N8-MT-172",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA21",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma caixa de presente tem a forma de bloco retangular de 3 cm por 4 cm por 5 cm.",
+    "enunciado": "Qual é o volume da caixa?",
+    "alternativas": [
+      "94 cm³",
+      "12 cm³",
+      "60 cm³",
+      "20 cm³"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA21 (nível 1: precisa de apoio). Volume = comprimento · largura · altura = 3 · 4 · 5 = 60 cm³ (C). B soma as medidas. A calcula a área de todas as faces. D multiplica só duas medidas."
+  },
+  {
+    "chave": "mt173",
+    "id": "N8-MT-173",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um aquário tem a forma de bloco retangular de 50 cm por 30 cm por 40 cm.",
+    "enunciado": "Quantos litros de água cabem no aquário cheio?",
+    "alternativas": [
+      "6 litros",
+      "600 litros",
+      "60 litros",
+      "60 000 litros"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA20 (nível 2: no caminho). 50 · 30 · 40 = 60 000 cm³; como 1 litro = 1 000 cm³, cabem 60 litros (C). B erra a conversão em um zero. A erra em um zero para o outro lado. D não converte cm³ em litros."
+  },
+  {
+    "chave": "mt174",
+    "id": "N8-MT-174",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A caixa d'água da escola tem a forma de bloco retangular de 2 m por 1,5 m por 1 m.",
+    "enunciado": "Quantos litros cabem na caixa d'água?",
+    "alternativas": [
+      "4,5 litros",
+      "300 litros",
+      "30 litros",
+      "3 000 litros"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA20 (nível 2: no caminho). 2 · 1,5 · 1 = 3 m³; como 1 m³ = 1 000 litros, cabem 3 000 litros (D). B e C erram a conversão de m³ para litros. A soma as medidas."
+  },
+  {
+    "chave": "mt175",
+    "id": "N8-MT-175",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA21",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma piscina tem a forma de bloco retangular de 8 m por 5 m por 1,5 m. A torneira que a enche despeja 600 litros por hora.",
+    "enunciado": "Quanto tempo a torneira leva para encher a piscina vazia?",
+    "alternativas": [
+      "36 000 horas",
+      "10 horas",
+      "1 000 horas",
+      "100 horas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA21 (nível 3: avançando). Volume: 8 · 5 · 1,5 = 60 m³ = 60 000 litros; 60 000 ÷ 600 = 100 horas (D). B usa 6 000 litros, errando a conversão. C erra a conversão para o outro lado. A multiplica o volume pela vazão."
+  },
+  {
+    "chave": "mt181",
+    "id": "N8-MT-181",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA22",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um dado comum, de seis faces numeradas de 1 a 6, vai ser lançado uma vez.",
+    "enunciado": "Qual é a probabilidade de sair o número 5?",
+    "alternativas": [
+      "1/6",
+      "5/6",
+      "1/5",
+      "5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA22 (nível 1: precisa de apoio). Há 6 resultados possíveis e só 1 é favorável: 1/6 (A). B usa o número da face como favoráveis. C usa o número da face como total. D dá o próprio número, não a probabilidade."
+  },
+  {
+    "chave": "mt182",
+    "id": "N8-MT-182",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA22",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num saco há 3 bolas azuis e 7 bolas vermelhas, todas do mesmo tamanho. Uma bola é sorteada.",
+    "enunciado": "Qual é a probabilidade de sair uma bola azul?",
+    "alternativas": [
+      "1/3",
+      "3/7",
+      "7/10",
+      "3/10"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA22 (nível 1: precisa de apoio). São 10 bolas e 3 azuis: 3/10 (D). B divide as azuis pelas vermelhas. C dá a probabilidade de vermelha. A usa 1 sobre o número de azuis."
+  },
+  {
+    "chave": "mt183",
+    "id": "N8-MT-183",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Dois dados comuns são lançados juntos, e os números das faces de cima são somados.",
+    "enunciado": "Qual é a probabilidade de a soma ser 7?",
+    "alternativas": [
+      "1/11",
+      "1/6",
+      "7/36",
+      "1/36"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA22 (nível 2: no caminho). Há 36 resultados; somam 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), que são 6; 6/36 = 1/6 (B). A conta as 11 somas possíveis (de 2 a 12) como se fossem igualmente prováveis. C usa a soma como número de casos favoráveis. D conta um único caso."
+  },
+  {
+    "chave": "mt184",
+    "id": "N8-MT-184",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A previsão do tempo diz que a probabilidade de chover amanhã é 0,35.",
+    "enunciado": "Qual é a probabilidade de não chover amanhã?",
+    "alternativas": [
+      "0,5",
+      "0,35",
+      "1,35",
+      "0,65"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA22 (nível 2: no caminho). Chover e não chover somam 1: 1 − 0,35 = 0,65 (D). B repete a probabilidade de chover. C soma em vez de subtrair. A acha que são sempre metade e metade."
+  },
+  {
+    "chave": "mt185",
+    "id": "N8-MT-185",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA22",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Uma moeda comum foi lançada 4 vezes e deu cara nas 4 vezes. Ela vai ser lançada de novo.",
+    "enunciado": "Qual é a probabilidade de dar cara no 5º lançamento?",
+    "alternativas": [
+      "Menor que 1/2, porque agora deve sair coroa",
+      "1/32",
+      "1/2",
+      "Maior que 1/2, porque está saindo cara"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA22 (nível 3: avançando). A moeda não tem memória: em cada lançamento, a chance de cara é 1/2 (C). B calcula a chance de 5 caras seguidas, que não é a pergunta. A e D acham que os lançamentos anteriores mudam o próximo."
+  },
+  {
+    "chave": "mt191",
+    "id": "N8-MT-191",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A escola quer mostrar a parte de cada tipo de lixo (papel, plástico, orgânico, metal) no total recolhido no mês, em porcentagem.",
+    "enunciado": "Qual gráfico é o mais adequado?",
+    "alternativas": [
+      "Pictograma de um só símbolo",
+      "Gráfico de linhas",
+      "Histograma",
+      "Gráfico de setores"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA23 (nível 1: precisa de apoio). O gráfico de setores mostra as partes de um todo (100%) (D). B serve para mostrar a variação ao longo do tempo. C serve para dados agrupados em classes numéricas. A não mostra as partes."
+  },
+  {
+    "chave": "mt192",
+    "id": "N8-MT-192",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA24",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tabela das alturas da turma: de 140 a menos de 150 cm, 5 alunos; de 150 a menos de 160 cm, 12 alunos; de 160 a menos de 170 cm, 8 alunos; de 170 a menos de 180 cm, 3 alunos.",
+    "enunciado": "Quantos alunos têm de 150 cm a menos de 160 cm?",
+    "alternativas": [
+      "5",
+      "12",
+      "8",
+      "28"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF08MA24 (nível 1: precisa de apoio). A classe de 150 a menos de 160 tem 12 alunos (B). A lê a classe anterior. C lê a classe seguinte. D dá o total da turma."
+  },
+  {
+    "chave": "mt193",
+    "id": "N8-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Tempo de estudo diário dos alunos, em minutos: de 0 a menos de 30, 6 alunos; de 30 a menos de 60, 14 alunos; de 60 a menos de 90, 7 alunos; de 90 a menos de 120, 3 alunos.",
+    "enunciado": "Quantos alunos estudam 60 minutos ou mais por dia?",
+    "alternativas": [
+      "24",
+      "7",
+      "10",
+      "30"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF08MA24 (nível 2: no caminho). As classes de 60 a menos de 90 e de 90 a menos de 120 somam 7 + 3 = 10 (C). B conta só a classe de 60 a 90. A começa a contar na classe de 30 a 60. D dá o total."
+  },
+  {
+    "chave": "mt194",
+    "id": "N8-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O gráfico mostra quantos picolés a cantina vendeu em cada dia de uma semana.",
+    "enunciado": "Em que dia a cantina vendeu o dobro de picolés da segunda-feira?",
+    "alternativas": [
+      "Quinta-feira",
+      "Sexta-feira",
+      "Terça-feira",
+      "Quarta-feira"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA23 (nível 2: no caminho). Na segunda foram 20 picolés; o dobro é 40, vendidos na quarta (D). B é o dia de maior venda (45). C tem 10 a mais que a segunda (30), não o dobro. A tem 25.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Picolés vendidos na semana</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"258.0\" x2=\"540\" y2=\"258.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"263.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">5</text><line x1=\"70\" y1=\"236.0\" x2=\"540\" y2=\"236.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"241.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"214.0\" x2=\"540\" y2=\"214.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"219.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">15</text><line x1=\"70\" y1=\"192.0\" x2=\"540\" y2=\"192.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"197.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">20</text><line x1=\"70\" y1=\"170.0\" x2=\"540\" y2=\"170.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"175.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">25</text><line x1=\"70\" y1=\"148.0\" x2=\"540\" y2=\"148.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"153.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">30</text><line x1=\"70\" y1=\"126.0\" x2=\"540\" y2=\"126.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"131.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">35</text><line x1=\"70\" y1=\"104.0\" x2=\"540\" y2=\"104.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"109.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">40</text><line x1=\"70\" y1=\"82.0\" x2=\"540\" y2=\"82.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"87.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">45</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">50</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Picolés vendidos</text><rect x=\"88.4\" y=\"192.0\" width=\"55.199999999999996\" height=\"88.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"116.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Seg</text><rect x=\"180.4\" y=\"148.0\" width=\"55.199999999999996\" height=\"132.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"208.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ter</text><rect x=\"272.4\" y=\"104.0\" width=\"55.199999999999996\" height=\"176.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"300.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qua</text><rect x=\"364.4\" y=\"170.0\" width=\"55.199999999999996\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"392.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qui</text><rect x=\"456.4\" y=\"82.0\" width=\"55.199999999999996\" height=\"198.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"484.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Sex</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Picolés vendidos na semana\", eixo vertical de 0 a 50 de 5 em 5. Segunda: 20; terça: 30; quarta: 40; quinta: 25; sexta: 45."
+  },
+  {
+    "chave": "mt195",
+    "id": "N8-MT-195",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA23",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "A diretora quer mostrar, num só gráfico, como o número de alunos da manhã e o da tarde mudaram de 2020 a 2025.",
+    "enunciado": "Qual gráfico é o mais adequado?",
+    "alternativas": [
+      "Gráfico de linhas, com uma linha para cada turno",
+      "Um gráfico de setores para cada ano",
+      "Um gráfico de setores com os dois turnos",
+      "Histograma das idades dos alunos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA23 (nível 3: avançando). Para mostrar a evolução ao longo dos anos e comparar dois grupos, o gráfico de linhas com uma linha por turno é o mais claro (A). B mostra só a divisão de cada ano e espalha a comparação em seis gráficos. C perde a passagem do tempo. D mostra outro dado."
+  },
+  {
+    "chave": "mt201",
+    "id": "N8-MT-201",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O time da escola fez, em 5 jogos, os seguintes gols: 2, 0, 3, 1, 4.",
+    "enunciado": "Qual é a média de gols por jogo?",
+    "alternativas": [
+      "2",
+      "10",
+      "3",
+      "4"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA25 (nível 1: precisa de apoio). Média = (2 + 0 + 3 + 1 + 4) ÷ 5 = 10 ÷ 5 = 2 (A). B dá a soma, sem dividir. C pega o valor do meio da lista sem ordenar. D dá o maior valor."
+  },
+  {
+    "chave": "mt202",
+    "id": "N8-MT-202",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "As notas de 7 alunos numa prova foram: 6, 7, 7, 8, 9, 7, 5.",
+    "enunciado": "Qual é a moda dessas notas?",
+    "alternativas": [
+      "7",
+      "3",
+      "9",
+      "4"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA25 (nível 1: precisa de apoio). A moda é o valor que mais aparece: o 7 aparece 3 vezes (A). B dá quantas vezes a moda aparece, não o valor. C dá a maior nota. D dá a amplitude (9 − 5)."
+  },
+  {
+    "chave": "mt203",
+    "id": "N8-MT-203",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "As idades de 6 jovens de um grupo de teatro são: 15, 12, 16, 13, 12, 14.",
+    "enunciado": "Qual é a mediana dessas idades?",
+    "alternativas": [
+      "cerca de 13,7",
+      "14,5",
+      "12",
+      "13,5"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA25 (nível 2: no caminho). Em ordem: 12, 12, 13, 14, 15, 16; os do meio são 13 e 14, e a mediana é 13,5 (D). B pega os do meio sem ordenar (16 e 13). C dá a moda. A dá a média (82 ÷ 6)."
+  },
+  {
+    "chave": "mt204",
+    "id": "N8-MT-204",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A média de Paulo em 4 provas foi 7. As notas de três provas foram 6, 8 e 5.",
+    "enunciado": "Qual foi a nota da quarta prova?",
+    "alternativas": [
+      "cerca de 6,3",
+      "7",
+      "2",
+      "9"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF08MA25 (nível 2: no caminho). A soma das 4 notas é 4 · 7 = 28; 28 − (6 + 8 + 5) = 9 (D). B acha que a nota que falta é a própria média. C usa só 3 provas (3 · 7 − 19). A faz a média das três notas conhecidas."
+  },
+  {
+    "chave": "mt205",
+    "id": "N8-MT-205",
+    "componente": "MT",
+    "ano_avaliado": "8º ano",
+    "descritor_codigo": "EF08MA25",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Numa pequena empresa, 5 funcionários ganham R$ 2.000,00 por mês e o dono ganha R$ 20.000,00.",
+    "enunciado": "Que medida representa melhor o salário típico de quem trabalha ali?",
+    "alternativas": [
+      "A mediana, R$ 2.000,00, porque a média é puxada pelo salário muito alto",
+      "A média, R$ 5.000,00, porque usa todos os valores",
+      "A amplitude, R$ 18.000,00",
+      "A média, R$ 11.000,00"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF08MA25 (nível 3: avançando). Em ordem, os seis salários têm 2 000 no meio: a mediana (e a moda) é 2 000, o que quase todos ganham; a média, 30 000 ÷ 6 = 5 000, é puxada pelo salário do dono (A). B calcula certo, mas a média não representa bem esse caso. C mede a diferença entre o maior e o menor, não o típico. D faz a média só dos dois valores diferentes."
+  }
+]
