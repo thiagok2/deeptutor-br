@@ -1634,7 +1634,7 @@ export const UserMessage = memo(function UserMessage({
           never disagree about which bubble a tick means. */}
       <div
         data-turn-key={turnAnchorKey(msg, index)}
-        className="flex max-w-[75%] flex-col items-end gap-1.5"
+        className="flex max-w-[85%] flex-col items-end gap-1.5"
       >
         {handedTo ? (
           <HandedToBadge kind={handedTo.kind} id={handedTo.id} agentKind={agentKinds[handedTo.id]} />

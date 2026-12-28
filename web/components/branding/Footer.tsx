@@ -24,7 +24,7 @@ export function Footer({
     <footer
       className={`w-full shrink-0 border-t ${
         brand
-          ? "border-transparent bg-gradient-to-r from-[#1e3a8a] via-[#1e40af] to-[#2563eb]"
+          ? "border-[#dbe6fb] bg-gradient-to-r from-[#f7faff] via-[#eef4ff] to-[#e3ecfd] dark:border-[#1e3a8a]/40 dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10"
           : onDark
             ? "border-white/15"
             : "border-[var(--border)]"
@@ -32,18 +32,18 @@ export function Footer({
     >
       <div
         className={`mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-1.5 px-4 py-2 text-xs ${
-          light ? "text-[var(--muted-foreground)]" : "text-white/75"
+          light ? "text-[var(--muted-foreground)]" : brand ? "text-[#3b5590] dark:text-[#bfd3ff]" : "text-white/75"
         }`}
       >
         <div
-          className={`flex items-center gap-1.5 ${light ? "text-[var(--foreground)]" : "text-white"}`}
+          className={`flex items-center gap-1.5 ${light ? "text-[var(--foreground)]" : brand ? "text-[#1e3a8a] dark:text-white" : "text-white"}`}
         >
           <LogoMark size={brand ? 18 : 14} />
           <span className="tracking-tight">
             <span className="font-black">EduTrilha</span> Tutor
           </span>
           {brand ? (
-            <span className="ml-1 hidden text-white/60 sm:inline">· Trilhas do saber</span>
+            <span className="ml-1 hidden text-[#64748b] sm:inline">· Trilhas do saber</span>
           ) : null}
         </div>
 
@@ -53,13 +53,13 @@ export function Footer({
           {brand ? (
             <>
               {/* fork (EduTrilha): entra já logado quando a conta é vinculada (spec 20261223-0815). */}
-              <LinkDoEduTrilha className="hover:text-white hover:underline">EduTrilha ↗</LinkDoEduTrilha>
+              <LinkDoEduTrilha className="hover:text-[#1e3a8a] hover:underline">EduTrilha ↗</LinkDoEduTrilha>
               <a
                 href={process.env.NEXT_PUBLIC_OBSERVATORIO_URL || "https://edutrilha.com.br/observatorio"}
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Abrir o Observatório: os números públicos de cada rede de Alagoas"
-                className="hover:text-white hover:underline"
+                className="hover:text-[#1e3a8a] hover:underline"
               >
                 Observatório ↗
               </a>
@@ -67,7 +67,7 @@ export function Footer({
           ) : null}
           <Link
             href="/sobre"
-            className={light ? "hover:text-[var(--foreground)] hover:underline" : "hover:text-white hover:underline"}
+            className={light ? "hover:text-[var(--foreground)] hover:underline" : brand ? "hover:text-[#1e3a8a] hover:underline" : "hover:text-white hover:underline"}
           >
             Sobre
           </Link>

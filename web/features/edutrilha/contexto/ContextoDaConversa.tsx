@@ -202,7 +202,7 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
                 <button
                   type="button"
                   onClick={() => aoIniciar?.(boasVindas(turma, estacao))}
-                  className="ml-auto rounded-xl bg-[#1e3a8a] px-4 py-2 text-[13.5px] font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#1e40af] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1e3a8a]"
+                  className="ml-auto rounded-xl bg-[#2563eb] px-4 py-2 text-[13.5px] font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#1d4ed8] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb]"
                 >
                   Iniciar conversa
                 </button>
@@ -224,7 +224,7 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
                 <button
                   type="button"
                   onClick={() => aoIniciar?.(boasVindasDoComponente(turma, ctx.componente!))}
-                  className="ml-auto rounded-xl bg-[#1e3a8a] px-4 py-2 text-[13.5px] font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#1e40af] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1e3a8a]"
+                  className="ml-auto rounded-xl bg-[#2563eb] px-4 py-2 text-[13.5px] font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#1d4ed8] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb]"
                 >
                   Iniciar conversa
                 </button>

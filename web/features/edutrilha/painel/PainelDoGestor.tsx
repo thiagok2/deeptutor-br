@@ -82,9 +82,9 @@ function QuadroDoGestor({
   return (
     <section
       aria-label={widget.rotulo}
-      className="relative flex min-h-[132px] flex-col gap-1.5 rounded-2xl bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] px-5 py-4 text-white shadow-[0_10px_28px_-12px_rgba(30,58,138,0.6)]"
+      className="relative flex min-h-[132px] flex-col gap-1.5 rounded-2xl border border-[#dbe6fb] bg-gradient-to-br from-white to-[#eef4ff] px-5 py-4 text-[#1e3a8a] shadow-[0_8px_24px_-18px_rgba(30,58,138,0.35)] dark:border-[#1e3a8a]/40 dark:from-[#1e3a8a]/25 dark:to-[#1e3a8a]/10 dark:text-[#dbe6ff]"
     >
-      <span className="flex items-center gap-2 pr-8 text-[13px] font-medium text-white/85">
+      <span className="flex items-center gap-2 pr-8 text-[13px] font-medium text-[#3b5590] dark:text-[#bfd3ff]">
         <Icone size={17} strokeWidth={1.9} aria-hidden="true" />
         {widget.rotulo}
       </span>
@@ -92,12 +92,12 @@ function QuadroDoGestor({
         type="button"
         onClick={onInfo}
         aria-label={`O que é ${widget.rotulo}`}
-        className="absolute right-3 top-3 rounded-full p-1.5 text-white/75 transition hover:bg-white/15 hover:text-white"
+        className="absolute right-3 top-3 rounded-full p-1.5 text-[#64748b] transition hover:bg-[#2563eb]/10 hover:text-[#1e3a8a] dark:text-[#bfd3ff]"
       >
         <Info size={17} strokeWidth={2} aria-hidden="true" />
       </button>
-      <span className="text-[34px] font-bold leading-tight tabular-nums text-white">{mostrar(alcance, widget, carregando)}</span>
-      <span className="text-[12px] leading-snug text-white/80">
+      <span className="text-[34px] font-bold leading-tight tabular-nums text-[#1e3a8a] dark:text-white">{mostrar(alcance, widget, carregando)}</span>
+      <span className="text-[12px] leading-snug text-[var(--muted-foreground)]">
         {ROTULO_DO_TODO}: {mostrar(geral, widget, carregando)}
       </span>
     </section>
@@ -172,9 +172,9 @@ function CartaoDoGestor({ acao, onClick }: { acao: AcaoDoGestor; onClick: () => 
     <button
       type="button"
       onClick={onClick}
-      className="flex min-h-[112px] items-center gap-4 rounded-2xl border-2 border-[#2563eb]/25 bg-gradient-to-br from-[#eff4ff] to-[#dbe6ff] px-6 py-5 text-left transition hover:-translate-y-0.5 hover:border-[#2563eb]/60 hover:shadow-[0_12px_30px_-14px_rgba(37,99,235,0.6)] dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10"
+      className="flex min-h-[112px] items-center gap-4 rounded-2xl border-2 border-[#2563eb]/15 bg-gradient-to-br from-white to-[#f1f6ff] px-6 py-5 text-left transition hover:-translate-y-0.5 hover:border-[#2563eb]/60 hover:shadow-[0_12px_30px_-14px_rgba(37,99,235,0.6)] dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10"
     >
-      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] text-white shadow-md">
+      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#dbe7fd] text-[#1d4ed8] dark:bg-[#1e3a8a]/40 dark:text-[#bfd3ff]">
         <Icone size={28} strokeWidth={1.8} aria-hidden="true" />
       </span>
       <span className="flex min-w-0 flex-col gap-1">

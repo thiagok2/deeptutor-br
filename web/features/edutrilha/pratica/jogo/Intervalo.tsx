@@ -84,7 +84,7 @@ export function Intervalo({
       <button
         type="button"
         onClick={() => continuar(pos && pos !== "erro" ? pos.pontos : pontosAntes)}
-        className="mt-5 w-full rounded-xl bg-[#1d4ed8] px-4 py-3 text-[16px] font-semibold text-white"
+        className="mt-5 w-full rounded-xl bg-[#2563eb] px-4 py-3 text-[16px] font-semibold text-white"
       >
         Continuar a viagem →
       </button>

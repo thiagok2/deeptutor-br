@@ -1312,7 +1312,7 @@ export default function PartnerChat({
                   onEdit={canEditTasks && (!msg.channel || msg.channel === "web") && msg.scheduledDescription ? () => setEditingTask({ message: msg, session: sessionKey }) : undefined} />
               ) : msg.role === "user" ? (
                 <div key={i} className="flex justify-end">
-                  <div className="max-w-[75%] rounded-2xl bg-[var(--secondary)] px-4 py-2.5 text-[14px] leading-relaxed text-[var(--foreground)] shadow-sm">
+                  <div className="max-w-[85%] rounded-2xl bg-[var(--secondary)] px-4 py-2.5 text-[14px] leading-relaxed text-[var(--foreground)] shadow-sm">
                     {msg.content ? (
                       <div className="whitespace-pre-wrap">{msg.content}</div>
                     ) : null}
@@ -1320,25 +1320,30 @@ export default function PartnerChat({
                   </div>
                 </div>
               ) : (
-                <div key={i} className="flex items-start gap-2.5">
-                  <PartnerAvatar
-                    name={partnerName}
-                    emoji={emoji}
-                    color={color}
-                    size={26}
-                  />
-                  <div className="min-w-0 flex-1">
-                    {msg.events && msg.events.length > 0 && (
+                /* fork (EduTrilha): avatar na linha do cabeçalho; a resposta usa a coluna inteira (28/12). */
+                <div key={i} className="flex flex-col">
+                  <div className="flex items-start gap-2.5">
+                    <PartnerAvatar
+                      name={partnerName}
+                      emoji={emoji}
+                      color={color}
+                      size={26}
+                    />
+                    {msg.events && msg.events.length > 0 ? (
                       <AssistantActivity
                         events={msg.events}
                         isStreaming={false}
                         content={msg.content}
-                        className="mb-1.5"
+                        className="min-w-0 flex-1"
                         agentName={partnerName}
                         showMark={false}
                         headerClassName="min-h-[26px]"
                       />
+                    ) : (
+                      <span className="flex min-h-[26px] items-center text-[13px] font-medium text-[var(--muted-foreground)]">{partnerName}</span>
                     )}
+                  </div>
+                  <div className="mt-1.5 min-w-0">
                     {msg.error ? (
                       <p className="text-[13px] text-[var(--destructive)]">
                         {msg.content}
@@ -1363,23 +1368,25 @@ export default function PartnerChat({
             )}
 
             {draft && (
-              <div className="flex items-start gap-2.5">
-                <PartnerAvatar
-                  name={partnerName}
-                  emoji={emoji}
-                  color={color}
-                  size={26}
-                />
-                <div className="min-w-0 flex-1">
+              <div className="flex flex-col">
+                <div className="flex items-start gap-2.5">
+                  <PartnerAvatar
+                    name={partnerName}
+                    emoji={emoji}
+                    color={color}
+                    size={26}
+                  />
                   <AssistantActivity
                     events={draft.events}
                     isStreaming
                     content={draft.content}
-                    className="mb-1.5"
+                    className="min-w-0 flex-1"
                     agentName={partnerName}
                     showMark={false}
                     headerClassName="min-h-[26px]"
                   />
+                </div>
+                <div className="mt-1.5 min-w-0">
                   {draft.content ? (
                     <InlineFileCardProvider
                       attachments={[]}
@@ -1400,24 +1407,26 @@ export default function PartnerChat({
             {externalDrafts.map((externalDraft) => (
               <div
                 key={externalDraft.activityId}
-                className="flex items-start gap-2.5"
+                className="flex flex-col"
               >
-                <PartnerAvatar
-                  name={partnerName}
-                  emoji={emoji}
-                  color={color}
-                  size={26}
-                />
-                <div className="min-w-0 flex-1">
+                <div className="flex items-start gap-2.5">
+                  <PartnerAvatar
+                    name={partnerName}
+                    emoji={emoji}
+                    color={color}
+                    size={26}
+                  />
                   <AssistantActivity
                     events={externalDraft.events}
                     isStreaming
                     content={externalDraft.content}
-                    className="mb-1.5"
+                    className="min-w-0 flex-1"
                     agentName={partnerName}
                     showMark={false}
                     headerClassName="min-h-[26px]"
                   />
+                </div>
+                <div className="mt-1.5 min-w-0">
                   {externalDraft.content ? (
                     <InlineFileCardProvider
                       attachments={[]}

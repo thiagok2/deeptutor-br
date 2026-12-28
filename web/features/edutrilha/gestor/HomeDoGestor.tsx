@@ -28,7 +28,7 @@ export function TrocaDeModo({ modo }: { modo: ModoDoGestor }) {
           aria-checked={modo === o.valor}
           onClick={() => definirModoDoGestor(o.valor)}
           className={`rounded-full px-3.5 py-1 font-medium transition-colors ${
-            modo === o.valor ? "bg-[#1e3a8a] text-white" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
+            modo === o.valor ? "bg-[#2563eb]/12 text-[#1e3a8a] dark:text-[#bfd3ff]" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
           }`}
         >
           {o.rotulo}

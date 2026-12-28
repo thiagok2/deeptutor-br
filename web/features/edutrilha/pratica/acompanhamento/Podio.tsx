@@ -34,19 +34,19 @@ export function Podio({ turmaId, quizId }: { turmaId: string; quizId: string }) 
   const voltar = `/turma/${encodeURIComponent(turmaId)}/quiz/${encodeURIComponent(quizId)}`;
 
   return (
-    <main className="relative z-10 flex h-full flex-col items-center overflow-y-auto bg-gradient-to-b from-[#1e3a8a] via-[#1d4ed8] to-[#2563eb] px-4 py-8 text-white">
+    <main className="relative z-10 flex h-full flex-col items-center overflow-y-auto bg-gradient-to-b from-[#f7faff] via-[#eef4ff] to-[#dbe7fd] px-4 py-8 text-[#1e3a8a]">
       <EstilosDoJogo />
-      <a href={voltar} className="self-start text-[13px] text-blue-100 hover:underline">
+      <a href={voltar} className="self-start text-[13px] text-[#475569] hover:underline">
         ← Voltar ao quiz
       </a>
       {p === null ? (
-        <p className="mt-20 text-blue-100">Contando os pontos…</p>
+        <p className="mt-20 text-[#475569]">Contando os pontos…</p>
       ) : p === "erro" ? (
         <p className="mt-20">Não consegui abrir o ranking agora.</p>
       ) : (
         <>
           <Confete pecas={70} />
-          <p className="mt-2 text-[14px] uppercase tracking-[0.2em] text-blue-100">{p.turma.nome}</p>
+          <p className="mt-2 text-[14px] uppercase tracking-[0.2em] text-[#475569]">{p.turma.nome}</p>
           <h1 className="mt-1 text-center text-[34px] font-extrabold">{p.quiz.nome}</h1>
           <Ilustracao momento="fim" className="mt-2" />
           {p.podio.length === 0 ? (
@@ -59,10 +59,10 @@ export function Podio({ turmaId, quizId }: { turmaId: string; quizId: string }) 
                 .map((x) => (
                   <li key={x.lugar} className="flex w-1/3 flex-col items-center et-sobe" style={{ animationDelay: `${ENTRADA[x.lugar]}s` }}>
                     <span className="text-center text-[20px] font-bold leading-tight sm:text-[26px]">{x.nome}</span>
-                    <span className="mt-1 text-[18px] font-semibold text-amber-200">
+                    <span className="mt-1 text-[18px] font-semibold text-amber-600">
                       <NumeroAnimado ate={x.pontos} duracao={1500} /> pts
                     </span>
-                    <span className="text-[13px] text-blue-100">
+                    <span className="text-[13px] text-[#475569]">
                       {x.certas} acertos · sequência {x.maior_sequencia}
                     </span>
                     <div className={`mt-2 flex w-full items-start justify-center rounded-t-xl bg-gradient-to-b pt-3 text-[40px] font-black text-white/90 ${ALTURA[x.lugar]} ${COR[x.lugar]}`}>
@@ -72,7 +72,7 @@ export function Podio({ turmaId, quizId }: { turmaId: string; quizId: string }) 
                 ))}
             </ol>
           )}
-          <p className="mt-6 text-[14px] text-blue-100">
+          <p className="mt-6 text-[14px] text-[#475569]">
             {p.jogaram} {p.jogaram === 1 ? "aluno jogou" : "alunos jogaram"} · {p.terminaram} terminaram
           </p>
           {p.ranking && p.ranking.length > 3 ? <ListaDoRanking lista={p.ranking} /> : null}
@@ -105,17 +105,17 @@ function ListaDoRanking({ lista }: { lista: LugarNoRanking[] }) {
   }, [reduzido, lista]);
   return (
     <section aria-label="Ranking completo" className="mt-6 w-full max-w-2xl">
-      <h2 className="mb-2 text-center text-[15px] font-semibold uppercase tracking-[0.15em] text-blue-100">Ranking</h2>
-      <ol ref={caixa} className="max-h-[40vh] overflow-y-auto rounded-2xl bg-white/10 p-2">
+      <h2 className="mb-2 text-center text-[15px] font-semibold uppercase tracking-[0.15em] text-[#475569]">Ranking</h2>
+      <ol ref={caixa} className="max-h-[40vh] overflow-y-auto rounded-2xl border border-[#dbe6fb] bg-white/80 p-2">
         {lista.map((a) => (
           <li
             key={a.lugar}
             className={`flex items-center gap-3 rounded-lg px-3 py-2 text-[18px] ${a.lugar <= 3 ? "font-bold" : ""}`}
           >
-            <span className="w-10 text-right tabular-nums text-amber-200">{a.lugar}º</span>
+            <span className="w-10 text-right tabular-nums text-amber-600">{a.lugar}º</span>
             <span className="flex-1 truncate">{a.nome}</span>
             <span className="tabular-nums">{a.pontos} pts</span>
-            <span className="hidden w-24 text-right text-[14px] text-blue-100 sm:inline">{a.certas} acertos</span>
+            <span className="hidden w-24 text-right text-[14px] text-[#475569] sm:inline">{a.certas} acertos</span>
           </li>
         ))}
       </ol>

@@ -14,7 +14,7 @@ export function PainelSolido({ children, largura = "max-w-[1280px]" }: { childre
       <div
         className={`relative z-10 mx-auto w-full ${largura} rounded-2xl border border-slate-200 bg-[#f2f4f8] text-[13.5px] text-slate-800 shadow-[0_18px_50px_-20px_rgba(30,58,138,0.45)]`}
       >
-        <div className="h-1.5 rounded-t-2xl bg-gradient-to-r from-[#1e3a8a] via-[#2563eb] to-[#60a5fa]" />
+        <div className="h-1.5 rounded-t-2xl bg-gradient-to-r from-[#93c5fd] via-[#60a5fa] to-[#bfdbfe]" />
         <div className="space-y-5 p-4 sm:p-6">{children}</div>
       </div>
     </div>

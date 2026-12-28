@@ -363,7 +363,7 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
     <div className="h-full overflow-y-auto px-3 py-4 sm:px-5 sm:py-6">
       {/* relative z-10: acima das ondas da marca (BrandBackdrop, z-[5]); o painel é sólido e quase as esconde. */}
       <div className="relative z-10 mx-auto w-full max-w-[1280px] rounded-2xl border border-slate-200 bg-[#f2f4f8] text-[13.5px] text-slate-800 shadow-[0_18px_50px_-20px_rgba(30,58,138,0.45)]">
-        <div className="h-1.5 rounded-t-2xl bg-gradient-to-r from-[#1e3a8a] via-[#2563eb] to-[#60a5fa]" />
+        <div className="h-1.5 rounded-t-2xl bg-gradient-to-r from-[#93c5fd] via-[#60a5fa] to-[#bfdbfe]" />
         <div className="space-y-5 p-4 sm:p-6">
           <nav className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px]" aria-label="Caminho">
             {voltar}

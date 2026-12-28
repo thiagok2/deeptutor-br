@@ -59,13 +59,13 @@ html:root[data-ui-layout].theme-snow {
   height: 3px;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(90deg, #1e40af, #3b82f6, #818cf8);
+  background: linear-gradient(90deg, #93c5fd, #60a5fa, #a5b4fc);
 }
 /* Barra lateral (aberta ou recolhida): borda azul-clara e uma linha de cor no alto. */
 html:root.theme-snow .dt-product-sidebar,
 html:root.theme-snow .dt-rail {
   border-right-color: #bfdbfe;
-  box-shadow: inset 0 3px 0 0 #2563eb;
+  box-shadow: inset 0 3px 0 0 #93c5fd;
 }
 
 /* Home: os elementos ficam nítidos; só a ilustração de fundo é suave.
@@ -104,7 +104,7 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
 
 /* Folha da conversa (spec 20261222-2346-ajustes-tela-do-chat, requisito 8): em tela larga, a coluna
    das mensagens fica numa superfície um pouco mais clara e elevada que o fundo, com sombra leve. Fica
-   parada atrás da área que rola, com a largura da coluna (1120 px), e encosta na caixa de texto. No
+   parada atrás da área que rola, com a largura da coluna (760 px; era 1120 até 28/12), e encosta na caixa de texto. No
    celular e em tela estreita não aparece. */
 .et-folha-da-conversa {
   display: none;
@@ -118,7 +118,7 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
     top: 0;
     bottom: 0;
     left: 50%;
-    width: min(1120px, calc(100% - 32px));
+    width: min(760px, calc(100% - 32px));
     transform: translateX(-50%);
     /* Atrás das mensagens (que não têm posição) e na frente do FundoEducacional (-z-10), dentro do
        `isolate` da área do chat. Sem máscara: ela cortaria a própria sombra. */

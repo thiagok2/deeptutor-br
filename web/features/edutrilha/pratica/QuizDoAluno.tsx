@@ -61,7 +61,7 @@ export function QuizEmDestaque({ quiz, abrir }: { quiz: Quiz; abrir: (id: string
   return (
     <section
       aria-labelledby="quiz-em-destaque"
-      className="et-sobe mb-5 overflow-hidden rounded-2xl bg-gradient-to-br from-[#1e3a8a] via-[#1d4ed8] to-[#3b82f6] p-5 text-center text-white shadow-[0_18px_40px_-18px_rgba(30,58,138,0.7)]"
+      className="et-sobe mb-5 overflow-hidden rounded-2xl border border-[#dbe6fb] bg-gradient-to-br from-[#f7faff] to-[#e3ecfd] p-5 text-center text-[#1e3a8a] shadow-[0_12px_32px_-20px_rgba(30,58,138,0.35)]"
     >
       <EstilosDoJogo />
       <Ilustracao momento="indo_bem" className="!h-24 !w-44" />
@@ -69,12 +69,12 @@ export function QuizEmDestaque({ quiz, abrir }: { quiz: Quiz; abrir: (id: string
         Seu professor mandou um quiz!
       </h2>
       <p className="mt-2 text-[17px] font-semibold">{quiz.nome}</p>
-      <p className="text-[14px] text-blue-100">
+      <p className="text-[14px] text-[#475569]">
         {COMPONENTES[quiz.componente] ?? quiz.componente} · {quiz.questoes} questões
       </p>
-      <p className="mt-2 inline-block rounded-full bg-white/15 px-3 py-1 text-[14px] font-semibold">⏰ {fraseDoPrazo(quiz.fecha_em)}</p>
+      <p className="mt-2 inline-block rounded-full bg-white px-3 py-1 text-[14px] font-semibold ring-1 ring-[#dbe6fb]">⏰ {fraseDoPrazo(quiz.fecha_em)}</p>
       {quiz.respondidas ? (
-        <p className="mt-2 text-[14px] text-blue-100">
+        <p className="mt-2 text-[14px] text-[#475569]">
           Você respondeu {quiz.respondidas} de {quiz.questoes}
           {quiz.modo_jogo && quiz.pontos ? ` · ⭐ ${quiz.pontos} pontos` : ""}
         </p>
@@ -83,7 +83,7 @@ export function QuizEmDestaque({ quiz, abrir }: { quiz: Quiz; abrir: (id: string
         ref={botao}
         type="button"
         onClick={() => abrir(quiz.id)}
-        className="mt-4 w-full max-w-xs rounded-xl bg-white px-5 py-3.5 text-[17px] font-bold text-[#1d4ed8] shadow-md transition hover:bg-blue-50 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
+        className="mt-4 w-full max-w-xs rounded-xl bg-[#2563eb] px-5 py-3.5 text-[17px] font-bold text-white shadow-md transition hover:bg-[#1d4ed8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#93c5fd]"
       >
         {rotuloDoBotao(quiz)} →
       </button>

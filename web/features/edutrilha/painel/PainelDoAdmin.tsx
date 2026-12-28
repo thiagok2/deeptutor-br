@@ -51,16 +51,16 @@ function QuadroDoNumero({ widget, contagens, carregando }: { widget: Widget; con
   return (
     <section
       aria-label={widget.rotulo}
-      className="flex min-h-[132px] flex-col gap-1.5 rounded-2xl bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] px-5 py-4 text-white shadow-[0_10px_28px_-12px_rgba(30,58,138,0.6)]"
+      className="flex min-h-[132px] flex-col gap-1.5 rounded-2xl border border-[#dbe6fb] bg-gradient-to-br from-white to-[#eef4ff] px-5 py-4 text-[#1e3a8a] shadow-[0_8px_24px_-18px_rgba(30,58,138,0.35)] dark:border-[#1e3a8a]/40 dark:from-[#1e3a8a]/25 dark:to-[#1e3a8a]/10 dark:text-[#dbe6ff]"
     >
-      <span className="flex items-center gap-2 text-[13px] font-medium text-white/85">
+      <span className="flex items-center gap-2 text-[13px] font-medium text-[#3b5590] dark:text-[#bfd3ff]">
         <Icone size={17} strokeWidth={1.9} aria-hidden="true" />
         {widget.rotulo}
       </span>
-      <span className="text-[38px] font-bold leading-tight tabular-nums text-white">
+      <span className="text-[38px] font-bold leading-tight tabular-nums text-[#1e3a8a] dark:text-white">
         {carregando ? "…" : principal === null || principal === undefined ? "—" : principal.toLocaleString("pt-BR")}
       </span>
-      {detalhe ? <span className="text-[12px] leading-snug text-white/80">{detalhe}</span> : null}
+      {detalhe ? <span className="text-[12px] leading-snug text-[var(--muted-foreground)]">{detalhe}</span> : null}
     </section>
   );
 }
@@ -69,7 +69,7 @@ function CartaoDaAcao({ acao, destino }: { acao: Acao; destino: string | null })
   const Icone = acao.icone;
   const conteudo = (
     <>
-      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] text-white shadow-md">
+      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#dbe7fd] text-[#1d4ed8] dark:bg-[#1e3a8a]/40 dark:text-[#bfd3ff]">
         <Icone size={28} strokeWidth={1.8} aria-hidden="true" />
       </span>
       <span className="flex min-w-0 flex-col gap-1">
@@ -86,7 +86,7 @@ function CartaoDaAcao({ acao, destino }: { acao: Acao; destino: string | null })
     </>
   );
   const classe =
-    "flex min-h-[120px] items-center gap-4 rounded-2xl border-2 border-[#2563eb]/25 bg-gradient-to-br from-[#eff4ff] to-[#dbe6ff] px-6 py-5 text-left dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10";
+    "flex min-h-[120px] items-center gap-4 rounded-2xl border-2 border-[#2563eb]/15 bg-gradient-to-br from-white to-[#f1f6ff] px-6 py-5 text-left dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10";
   if (destino === null) {
     return (
       <div aria-disabled="true" className={`${classe} cursor-not-allowed opacity-60`}>
