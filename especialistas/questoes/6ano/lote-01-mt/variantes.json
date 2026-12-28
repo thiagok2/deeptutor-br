@@ -1,0 +1,1920 @@
+[
+ {
+  "chave": "mt011",
+  "id": "N6-MT-011",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "No quadro de ordens, um número tem 3 unidades de milhar, 0 centenas, 5 dezenas e 0 unidades.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "3 050",
+   "3 500",
+   "350",
+   "3 005"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA02 (nível 1: precisa de apoio). 3 unidades de milhar, nenhuma centena, 5 dezenas e nenhuma unidade formam 3 050 (A). B coloca o 5 nas centenas. C esquece o zero das centenas e lê só os algarismos diferentes de zero. D coloca o 5 nas unidades."
+ },
+ {
+  "chave": "mt012",
+  "id": "N6-MT-012",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Quatro cidades de Alagoas têm estas populações aproximadas: 17 840, 18 420, 17 480 e 18 240 habitantes.",
+  "enunciado": "Qual é a maior população?",
+  "alternativas": [
+   "17 480",
+   "18 240",
+   "17 840",
+   "18 420"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA01 (nível 1: precisa de apoio). Compara-se da maior ordem para a menor: 18 mil é mais que 17 mil, e entre 18 420 e 18 240, 4 centenas vencem 2 (D). B erra a comparação das centenas. C e A têm só 17 mil."
+ },
+ {
+  "chave": "mt013",
+  "id": "N6-MT-013",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Na corrida de 100 metros da escola, quatro alunos fizeram estes tempos, em segundos: 14,5; 14,08; 14,8; 14,1.",
+  "enunciado": "Qual aluno foi o mais rápido, ou seja, fez o menor tempo?",
+  "alternativas": [
+   "O de 14,8 s",
+   "O de 14,08 s",
+   "O de 14,5 s",
+   "O de 14,1 s"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA01 (nível 2: no caminho). Completando com zeros: 14,50; 14,08; 14,80; 14,10. O menor é 14,08 (B). A escolhe o maior tempo, trocando \"mais rápido\" por \"maior número\". C acha que 14,5 é menor que 14,08 porque 5 é menor que 8. D acha que 14,1 é menor porque tem menos casas depois da vírgula."
+ },
+ {
+  "chave": "mt014",
+  "id": "N6-MT-014",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma régua marca os números de 2 a 3, com o intervalo dividido em 10 partes iguais.",
+  "enunciado": "Qual número está entre 2,3 e 2,4?",
+  "alternativas": [
+   "2,04",
+   "2,5",
+   "2,35",
+   "3,35"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA01 (nível 2: no caminho). 2,35 = 2,350 fica entre 2,300 e 2,400 (C). B passa de 2,4. A é menor que 2,3, porque 2,04 = 2,040. D está depois do 3."
+ },
+ {
+  "chave": "mt015",
+  "id": "N6-MT-015",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA01",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Lia disse: \"0,7 é menor que 0,65, porque 7 é menor que 65.\"",
+  "enunciado": "O que está errado no raciocínio de Lia?",
+  "alternativas": [
+   "Os dois números são iguais, porque os dois começam com zero",
+   "Nada: 0,7 é mesmo menor que 0,65",
+   "Ela deveria ter comparado só o primeiro algarismo depois da vírgula, e 6 é maior que 7",
+   "Ela comparou as partes decimais como números inteiros; 0,7 = 0,70, que é maior que 0,65"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA01 (nível 3: avançando). Completando com zero, 0,70 e 0,65: 70 centésimos é mais que 65 centésimos (D). B aceita o erro. C erra a comparação de 6 com 7. A olha só a parte inteira."
+ },
+ {
+  "chave": "mt021",
+  "id": "N6-MT-021",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Uma escola comprou 6 caixas de lápis, com 48 lápis em cada caixa.",
+  "enunciado": "Quantos lápis a escola comprou?",
+  "alternativas": [
+   "8",
+   "54",
+   "248",
+   "288"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA03 (nível 1: precisa de apoio). 6 × 48 = 288 (D). B soma 6 + 48. C erra a reserva na multiplicação (6 × 8 = 48, \"vai 4\" esquecido). A divide 48 por 6."
+ },
+ {
+  "chave": "mt022",
+  "id": "N6-MT-022",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA12",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na feira, Ana comprou frutas de R$ 18,00, verduras de R$ 22,00 e peixe de R$ 49,00.",
+  "enunciado": "Arredondando cada valor para a dezena mais próxima, quanto ela gastou, aproximadamente?",
+  "alternativas": [
+   "R$ 90,00",
+   "R$ 80,00",
+   "R$ 100,00",
+   "R$ 70,00"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA12 (nível 1: precisa de apoio). 18 → 20, 22 → 20, 49 → 50; 20 + 20 + 50 = 90 (A). B arredonda o 49 para 40. C arredonda tudo para cima (20 + 30 + 50). D arredonda tudo para baixo (10 + 20 + 40)."
+ },
+ {
+  "chave": "mt023",
+  "id": "N6-MT-023",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um ônibus de excursão cobra R$ 1 260,00 pela viagem. A turma tem 35 alunos, e todos vão dividir o valor igualmente.",
+  "enunciado": "Quanto cada aluno vai pagar?",
+  "alternativas": [
+   "R$ 1 225,00",
+   "R$ 360,00",
+   "R$ 3,60",
+   "R$ 36,00"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA03 (nível 2: no caminho). 1 260 ÷ 35 = 36 (D). B erra a posição do resultado na divisão, com um zero a mais. C põe a vírgula fora do lugar. A subtrai em vez de dividir."
+ },
+ {
+  "chave": "mt024",
+  "id": "N6-MT-024",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Bruno comprou 3 cadernos de R$ 12,00 e 2 canetas de R$ 4,00. Pagou com uma nota de R$ 50,00.",
+  "enunciado": "Quanto ele recebeu de troco?",
+  "alternativas": [
+   "R$ 34,00",
+   "R$ 6,00",
+   "R$ 44,00",
+   "R$ 16,00"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA03 (nível 2: no caminho). Gasto: 3 × 12 + 2 × 4 = 36 + 8 = 44; troco: 50 − 44 = 6 (B). A soma só um caderno e uma caneta e tira de 50 (50 − 16). C é o total gasto. D é o valor de um caderno e uma caneta, sem o troco."
+ },
+ {
+  "chave": "mt025",
+  "id": "N6-MT-025",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA03",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Para dividir 2 436 por 6, Caio armou a conta e achou 46.",
+  "enunciado": "Como uma estimativa mostra que Caio errou?",
+  "alternativas": [
+   "2 436 é perto de 2 000, e 2 000 ÷ 6 dá perto de 30",
+   "2 436 é perto de 2 400, e 2 400 ÷ 6 = 400; o resultado deve ficar perto de 400",
+   "Como 6 é par, o resultado tinha de ser ímpar",
+   "Uma divisão nunca dá resultado menor que 100"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA03 (nível 3: avançando). A estimativa mostra que a resposta tem três algarismos; o certo é 406, e Caio esqueceu o zero do quociente (B). A arredonda demais e ainda erra a conta. C e D usam regras que não existem."
+ },
+ {
+  "chave": "mt031",
+  "id": "N6-MT-031",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Um número primo tem exatamente dois divisores: o 1 e ele mesmo.",
+  "enunciado": "Qual destes números é primo?",
+  "alternativas": [
+   "21",
+   "15",
+   "13",
+   "1"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA05 (nível 1: precisa de apoio). 13 só é divisível por 1 e por 13 (C). B é 3 × 5. A é 3 × 7. D tem um divisor só, então não é primo."
+ },
+ {
+  "chave": "mt032",
+  "id": "N6-MT-032",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Um número é divisível por 3 quando a soma dos seus algarismos é divisível por 3.",
+  "enunciado": "Qual destes números é divisível por 3?",
+  "alternativas": [
+   "106",
+   "232",
+   "124",
+   "231"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA05 (nível 1: precisa de apoio). 2 + 3 + 1 = 6, que é divisível por 3 (D). B soma 7. C soma 7. A soma 7. Quem olha só o último algarismo pode achar que um número terminado em 2, 4 ou 6 também serve."
+ },
+ {
+  "chave": "mt033",
+  "id": "N6-MT-033",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A escola tem 24 bolas de vôlei e 36 de basquete. A professora quer montar kits iguais, com o maior número possível de kits, sem sobrar bola.",
+  "enunciado": "Quantos kits ela pode montar?",
+  "alternativas": [
+   "12",
+   "6",
+   "72",
+   "60"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA06 (nível 2: no caminho). O maior divisor comum de 24 e 36 é 12: 12 kits, cada um com 2 de vôlei e 3 de basquete (A). B é um divisor comum, mas não o maior. C é o menor múltiplo comum, que serve para \"quando se encontram de novo\". D soma as bolas."
+ },
+ {
+  "chave": "mt034",
+  "id": "N6-MT-034",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA06",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um ônibus passa no ponto a cada 15 minutos e outro a cada 20 minutos. Os dois passaram juntos às 7h.",
+  "enunciado": "A que horas eles vão passar juntos de novo?",
+  "alternativas": [
+   "Às 8h",
+   "Às 7h35",
+   "Às 7h05",
+   "Às 12h"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA06 (nível 2: no caminho). O menor múltiplo comum de 15 e 20 é 60 minutos: 7h + 1 hora = 8h (A). B soma 15 + 20. C usa a diferença 20 − 15. D multiplica 15 × 20 = 300 minutos, que é um múltiplo comum, mas não o menor."
+ },
+ {
+  "chave": "mt035",
+  "id": "N6-MT-035",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA05",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Rafa disse: \"Todo número ímpar é primo.\"",
+  "enunciado": "Qual exemplo mostra que Rafa está errado?",
+  "alternativas": [
+   "2, que é par e primo",
+   "7, que é ímpar e primo",
+   "9, que é ímpar e é divisível por 3",
+   "11, que é ímpar e primo"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA05 (nível 3: avançando). Basta um ímpar que não seja primo para derrubar a frase: 9 = 3 × 3 (C). B e D confirmam casos em que a frase vale, mas não provam nada. A fala de um número par, que não está em questão."
+ },
+ {
+  "chave": "mt041",
+  "id": "N6-MT-041",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA07",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Uma barra de chocolate foi dividida em 8 pedaços iguais. Júlia comeu 3 pedaços.",
+  "enunciado": "Que fração da barra Júlia comeu?",
+  "alternativas": [
+   "3/5",
+   "8/3",
+   "3/8",
+   "5/8"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA07 (nível 1: precisa de apoio). 3 pedaços de 8 iguais: 3/8 (C). B inverte. A compara o que comeu com o que sobrou. D é a fração que sobrou."
+ },
+ {
+  "chave": "mt042",
+  "id": "N6-MT-042",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA07",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Duas tiras de papel do mesmo tamanho: uma foi dividida em 4 partes iguais e a outra em 6 partes iguais.",
+  "enunciado": "Qual é maior: 1/4 ou 1/6 da tira?",
+  "alternativas": [
+   "1/4, porque dividir em menos partes deixa cada parte maior",
+   "1/6, porque 6 é maior que 4",
+   "As duas são iguais, porque as tiras são do mesmo tamanho",
+   "Não dá para comparar frações diferentes"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA07 (nível 1: precisa de apoio). Com o mesmo inteiro, quanto mais partes, menores elas ficam (A). B compara os denominadores como números inteiros. C ignora a divisão. D: dá para comparar, sim."
+ },
+ {
+  "chave": "mt043",
+  "id": "N6-MT-043",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA07",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Numa receita, a medida 2/3 de xícara pode ser trocada por uma fração equivalente.",
+  "enunciado": "Qual fração é equivalente a 2/3?",
+  "alternativas": [
+   "3/4",
+   "6/9",
+   "4/9",
+   "2/6"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA07 (nível 2: no caminho). Multiplicando numerador e denominador por 3: 6/9 (B). A soma 1 aos dois termos, o que não dá fração equivalente. C multiplica só o numerador por 2 e o denominador por 3. D multiplica só o denominador."
+ },
+ {
+  "chave": "mt044",
+  "id": "N6-MT-044",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA07",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "As frações 3/5, 3/8 e 3/4 representam partes de uma mesma pizza.",
+  "enunciado": "Qual é a ordem do maior para o menor pedaço?",
+  "alternativas": [
+   "3/5, 3/4, 3/8",
+   "3/8, 3/5, 3/4",
+   "3/4, 3/5, 3/8",
+   "3/4, 3/8, 3/5"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA07 (nível 2: no caminho). Com o mesmo numerador, a fração de denominador menor é maior: quartos são maiores que quintos, que são maiores que oitavos (C). B é a ordem do menor para o maior. A e D misturam as posições."
+ },
+ {
+  "chave": "mt045",
+  "id": "N6-MT-045",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA07",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Maria comeu 2/5 de uma torta e Pedro comeu 3/10 da mesma torta.",
+  "enunciado": "Quem comeu mais, e por quê?",
+  "alternativas": [
+   "Pedro, porque 10 é maior que 5",
+   "Pedro, porque 3 é maior que 2",
+   "Maria, porque 2/5 = 4/10, que é mais que 3/10",
+   "Os dois comeram igual, porque 2 + 3 = 5"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA07 (nível 3: avançando). Escrevendo com o mesmo denominador, 2/5 = 4/10 (C). B compara só os numeradores. A compara só os denominadores. D soma os numeradores sem sentido."
+ },
+ {
+  "chave": "mt051",
+  "id": "N6-MT-051",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA08",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Meio real é o mesmo que 50 centavos.",
+  "enunciado": "Como se escreve 1/2 na forma decimal?",
+  "alternativas": [
+   "0,12",
+   "1,2",
+   "0,5",
+   "2,1"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA08 (nível 1: precisa de apoio). 1/2 é 1 ÷ 2 = 0,5 (C). B, A e D juntam os algarismos da fração com uma vírgula, sem fazer a divisão."
+ },
+ {
+  "chave": "mt052",
+  "id": "N6-MT-052",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA08",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Uma moeda de 25 centavos vale 1/4 de real.",
+  "enunciado": "Qual é a forma decimal de 3/4?",
+  "alternativas": [
+   "3,4",
+   "0,34",
+   "0,75",
+   "0,25"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA08 (nível 1: precisa de apoio). 3/4 são 3 moedas de 25 centavos: 0,75 (C). B e A juntam os algarismos da fração. D é o valor de 1/4."
+ },
+ {
+  "chave": "mt053",
+  "id": "N6-MT-053",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA08",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Na reta numérica abaixo, o intervalo de 0 a 1 foi dividido em 5 partes iguais, e o ponto P está na 3ª marca depois do 0.",
+  "enunciado": "Que número o ponto P representa?",
+  "alternativas": [
+   "1/3 = 0,3",
+   "3/5 = 0,35",
+   "3/5 = 0,6",
+   "5/3 = 1,6"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA08 (nível 2: no caminho). Cada parte vale 1/5 = 0,2; três partes: 3/5 = 0,6 (C). B junta os algarismos. A conta as partes ao contrário. D inverte a fração.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 130\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"130\" fill=\"#fff\"/><line x1=\"25\" y1=\"70\" x2=\"615\" y2=\"70\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"54\" x2=\"50.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">0</text><line x1=\"158.0\" y1=\"61\" x2=\"158.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"266.0\" y1=\"61\" x2=\"266.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"374.0\" y1=\"61\" x2=\"374.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"482.0\" y1=\"61\" x2=\"482.0\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"590.0\" y1=\"54\" x2=\"590.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"590.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><circle cx=\"374.0\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"374.0\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text></svg>",
+  "figura_descricao": "Reta numérica com as marcas 0 e 1; o intervalo está dividido em 5 partes iguais. O ponto P está na terceira marca depois do 0."
+ },
+ {
+  "chave": "mt054",
+  "id": "N6-MT-054",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA08",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "A mãe de Léo comprou 1,25 kg de carne.",
+  "enunciado": "Qual fração representa essa quantidade?",
+  "alternativas": [
+   "4/5 kg",
+   "1/25 kg",
+   "125/10 kg",
+   "5/4 kg"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA08 (nível 2: no caminho). 1,25 = 1 + 1/4 = 5/4 (D). B junta os algarismos depois da vírgula. C dá 12,5, dez vezes mais. A inverte a fração."
+ },
+ {
+  "chave": "mt055",
+  "id": "N6-MT-055",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA08",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Bia disse que 3/5 é menor que 0,58.",
+  "enunciado": "Bia está certa?",
+  "alternativas": [
+   "Sim: frações são sempre menores que decimais",
+   "Sim: 3 é menor que 58",
+   "Não: 3/5 = 0,60, que é maior que 0,58",
+   "Não: os dois são iguais"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA08 (nível 3: avançando). Dividindo 3 por 5, obtém-se 0,6 = 0,60, maior que 0,58 (C). B compara os algarismos soltos. A inventa uma regra. D erra a conversão."
+ },
+ {
+  "chave": "mt061",
+  "id": "N6-MT-061",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA09",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Tiago tem 12 figurinhas e deu 1/3 delas ao irmão.",
+  "enunciado": "Quantas figurinhas ele deu?",
+  "alternativas": [
+   "9",
+   "3",
+   "36",
+   "4"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA09 (nível 1: precisa de apoio). 1/3 de 12: dividir em 3 grupos iguais, 12 ÷ 3 = 4 (D). B toma o denominador como resposta. C multiplica 12 × 3. A é o que sobrou com ele, mais 1 (12 − 3)."
+ },
+ {
+  "chave": "mt062",
+  "id": "N6-MT-062",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA09",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "A turma tem 40 alunos, e 3/4 deles foram ao passeio.",
+  "enunciado": "Quantos alunos foram ao passeio?",
+  "alternativas": [
+   "30",
+   "10",
+   "13",
+   "120"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA09 (nível 1: precisa de apoio). 40 ÷ 4 = 10 (um quarto); 3 × 10 = 30 (A). B é só 1/4. C soma o numerador ao valor de um quarto (10 + 3) em vez de multiplicar. D multiplica 40 × 3."
+ },
+ {
+  "chave": "mt063",
+  "id": "N6-MT-063",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA09",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um celular custa R$ 900,00. Na compra a prazo, a entrada é 2/5 do preço.",
+  "enunciado": "Qual é o valor da entrada?",
+  "alternativas": [
+   "R$ 450,00",
+   "R$ 180,00",
+   "R$ 360,00",
+   "R$ 540,00"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA09 (nível 2: no caminho). 900 ÷ 5 = 180 (um quinto); 2 × 180 = 360 (C). B é só 1/5. A divide por 2. D é o que falta pagar (3/5)."
+ },
+ {
+  "chave": "mt064",
+  "id": "N6-MT-064",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA09",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Numa escola de 600 alunos, 1/3 estuda de manhã, 1/2 estuda à tarde e o resto estuda à noite.",
+  "enunciado": "Quantos alunos estudam à noite?",
+  "alternativas": [
+   "500",
+   "200",
+   "300",
+   "100"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA09 (nível 2: no caminho). Manhã: 200; tarde: 300; noite: 600 − 500 = 100 (D). B é o turno da manhã. C é o da tarde. A é a soma de manhã e tarde."
+ },
+ {
+  "chave": "mt065",
+  "id": "N6-MT-065",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA09",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Lucas recebeu R$ 120,00. Gastou 1/4 no mercado e, depois, 1/3 do que sobrou na farmácia.",
+  "enunciado": "Quanto dinheiro sobrou?",
+  "alternativas": [
+   "R$ 90,00",
+   "R$ 50,00",
+   "R$ 60,00",
+   "R$ 30,00"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA09 (nível 3: avançando). Mercado: 30, sobram 90; farmácia: 1/3 de 90 = 30, sobram 60 (C). B calcula 1/3 de 120 em vez do que sobrou (120 − 30 − 40). A para depois do mercado. D é o gasto no mercado."
+ },
+ {
+  "chave": "mt071",
+  "id": "N6-MT-071",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA10",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Numa pizza dividida em 8 pedaços iguais, Ana comeu 2/8 e Lia comeu 3/8.",
+  "enunciado": "Que fração da pizza as duas comeram juntas?",
+  "alternativas": [
+   "1/8",
+   "5/16",
+   "6/8",
+   "5/8"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA10 (nível 1: precisa de apoio). Com o mesmo denominador, somam-se os numeradores: 2/8 + 3/8 = 5/8 (D). B soma também os denominadores. C multiplica os numeradores. A subtrai."
+ },
+ {
+  "chave": "mt072",
+  "id": "N6-MT-072",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA10",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "De uma garrafa com 7/10 de suco, Tom bebeu 4/10.",
+  "enunciado": "Que fração de suco ficou na garrafa?",
+  "alternativas": [
+   "3/10",
+   "3/0",
+   "11/10",
+   "4/7"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA10 (nível 1: precisa de apoio). 7/10 − 4/10 = 3/10 (A). B subtrai também os denominadores. C soma. D faz uma razão entre os numeradores."
+ },
+ {
+  "chave": "mt073",
+  "id": "N6-MT-073",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA10",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma receita pede 1/2 xícara de açúcar e 1/4 de xícara de leite em pó.",
+  "enunciado": "Quantas xícaras são, ao todo?",
+  "alternativas": [
+   "2/4",
+   "2/6",
+   "1/6",
+   "3/4"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA10 (nível 2: no caminho). 1/2 = 2/4; 2/4 + 1/4 = 3/4 (D). B soma numeradores e denominadores. C soma só os denominadores e mantém o 1. A esquece de transformar 1/2."
+ },
+ {
+  "chave": "mt074",
+  "id": "N6-MT-074",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA10",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Paulo pintou 1/3 de um muro de manhã e 1/2 à tarde.",
+  "enunciado": "Que fração do muro falta pintar?",
+  "alternativas": [
+   "3/5",
+   "5/6",
+   "2/5",
+   "1/6"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA10 (nível 2: no caminho). 1/3 + 1/2 = 2/6 + 3/6 = 5/6 pintado; falta 1/6 (D). B é o que já foi pintado. C soma numeradores e denominadores. A é o que faltaria se ele tivesse pintado 2/5."
+ },
+ {
+  "chave": "mt075",
+  "id": "N6-MT-075",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA10",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Carla escreveu: 1/2 + 1/3 = 2/5.",
+  "enunciado": "Qual argumento mostra que a conta está errada?",
+  "alternativas": [
+   "Não dá para somar frações de denominadores diferentes",
+   "O certo é 1/2 + 1/3 = 2/6",
+   "O certo é 1/2 + 1/3 = 1/5",
+   "2/5 é menor que 1/2, mas somar 1/3 a 1/2 tem de dar mais que 1/2"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA10 (nível 3: avançando). Somar uma quantidade positiva não pode diminuir: o resultado tem de passar de 1/2; o certo é 5/6 (D). B e C trocam um erro por outro. A: dá para somar, usando frações equivalentes."
+ },
+ {
+  "chave": "mt081",
+  "id": "N6-MT-081",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA11",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na cantina, Duda comprou um suco de R$ 3,50 e um salgado de R$ 4,75.",
+  "enunciado": "Quanto ela gastou?",
+  "alternativas": [
+   "R$ 7,25",
+   "R$ 8,25",
+   "R$ 8,15",
+   "R$ 5,10"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA11 (nível 1: precisa de apoio). 3,50 + 4,75 = 8,25 (B). A esquece o \"vai 1\" dos centavos para os reais. C erra a soma dos centavos (50 + 75 = 125). D alinha os números pela direita, como se 3,50 fosse 0,35."
+ },
+ {
+  "chave": "mt082",
+  "id": "N6-MT-082",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA11",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "O quilo do feijão custa R$ 8,40. Rita comprou 3 kg.",
+  "enunciado": "Quanto ela pagou?",
+  "alternativas": [
+   "R$ 11,40",
+   "R$ 24,12",
+   "R$ 25,20",
+   "R$ 2,80"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA11 (nível 1: precisa de apoio). 3 × 8,40 = 25,20 (C). B multiplica a parte inteira e os centavos separadamente (24 e 3 × 4 = 12). A soma 3. D divide por 3."
+ },
+ {
+  "chave": "mt083",
+  "id": "N6-MT-083",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA11",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Quatro amigos dividiram igualmente uma conta de R$ 58,00.",
+  "enunciado": "Quanto cada um pagou?",
+  "alternativas": [
+   "R$ 15,00",
+   "R$ 14,05",
+   "R$ 145,00",
+   "R$ 14,50"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA11 (nível 2: no caminho). 58 ÷ 4 = 14,5 = 14,50 (D). B põe o 5 na casa dos centavos. C esquece a vírgula. A arredonda e cobra 2 reais a mais no total."
+ },
+ {
+  "chave": "mt084",
+  "id": "N6-MT-084",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA11",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um pacote de 2 kg de arroz custa R$ 11,80 e um de 5 kg custa R$ 27,50.",
+  "enunciado": "Qual sai mais barato por quilo, e quanto custa o quilo nele?",
+  "alternativas": [
+   "O de 5 kg, com o quilo a R$ 5,50",
+   "O de 2 kg, com o quilo a R$ 5,90",
+   "O de 5 kg, com o quilo a R$ 5,90",
+   "O de 2 kg, com o quilo a R$ 5,50"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA11 (nível 2: no caminho). 11,80 ÷ 2 = 5,90 e 27,50 ÷ 5 = 5,50: o de 5 kg é mais barato por quilo (A). B escolhe o pacote de menor preço total. C e D trocam os preços por quilo de lugar."
+ },
+ {
+  "chave": "mt085",
+  "id": "N6-MT-085",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA11",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Para somar 2,5 + 1,25, Gil armou a conta alinhando os números pela direita e achou 1,50.",
+  "enunciado": "Qual é o erro de Gil e qual é o resultado certo?",
+  "alternativas": [
+   "Ele não alinhou as vírgulas; o certo é 3,75",
+   "Ele errou o \"vai 1\"; o certo é 1,75",
+   "Ele não errou; o certo é 1,50",
+   "Ele deveria ter multiplicado; o certo é 3,125"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA11 (nível 3: avançando). Na soma de decimais, vírgula embaixo de vírgula: 2,50 + 1,25 = 3,75 (A). B mantém o alinhamento errado. C aceita o erro. D troca a operação."
+ },
+ {
+  "chave": "mt091",
+  "id": "N6-MT-091",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA13",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Uma blusa custa R$ 80,00 e está com 50% de desconto.",
+  "enunciado": "Qual é o valor do desconto?",
+  "alternativas": [
+   "R$ 8,00",
+   "R$ 50,00",
+   "R$ 30,00",
+   "R$ 40,00"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA13 (nível 1: precisa de apoio). 50% é a metade: 80 ÷ 2 = 40 (D). B toma o número da porcentagem como valor. C subtrai 80 − 50. A calcula 10%."
+ },
+ {
+  "chave": "mt092",
+  "id": "N6-MT-092",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA13",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Numa turma de 40 alunos, 25% usam óculos.",
+  "enunciado": "Quantos alunos usam óculos?",
+  "alternativas": [
+   "25",
+   "10",
+   "15",
+   "4"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA13 (nível 1: precisa de apoio). 25% é a quarta parte: 40 ÷ 4 = 10 (B). A toma o número da porcentagem como resposta. C subtrai 40 − 25. D calcula 10%."
+ },
+ {
+  "chave": "mt093",
+  "id": "N6-MT-093",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA13",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um tênis custa R$ 150,00 e está com 20% de desconto.",
+  "enunciado": "Quanto ele custa com o desconto?",
+  "alternativas": [
+   "R$ 30,00",
+   "R$ 130,00",
+   "R$ 120,00",
+   "R$ 148,00"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA13 (nível 2: no caminho). 10% de 150 é 15; 20% é 30; 150 − 30 = 120 (C). B subtrai 20 reais. A é só o desconto. D tira 2 reais."
+ },
+ {
+  "chave": "mt094",
+  "id": "N6-MT-094",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA13",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma pesquisa com 200 alunos mostrou que 30% preferem futebol e 15% preferem vôlei.",
+  "enunciado": "Quantos alunos a mais preferem futebol do que vôlei?",
+  "alternativas": [
+   "60",
+   "15",
+   "30",
+   "90"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA13 (nível 2: no caminho). Futebol: 30% de 200 = 60; vôlei: 15% de 200 = 30; diferença: 30 (C). B subtrai as porcentagens (15) e toma como número de alunos. A é o total do futebol. D soma futebol e vôlei."
+ },
+ {
+  "chave": "mt095",
+  "id": "N6-MT-095",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA13",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Loja P: \"Caderno de R$ 10,00 com 20% de desconto.\"\n  Loja Q: \"Leve 5 cadernos de R$ 10,00 e pague 4.\"",
+  "enunciado": "Para quem vai comprar 5 cadernos, qual oferta é melhor?",
+  "alternativas": [
+   "A loja P, que sai por R$ 30,00",
+   "A loja P, porque 20% é muito desconto",
+   "A loja Q, porque dá um caderno de graça",
+   "As duas dão o mesmo total, R$ 40,00"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA13 (nível 3: avançando). Loja P: 5 × 8 = 40; loja Q: 4 × 10 = 40 (D). B e C escolhem pela impressão, sem calcular. A calcula o desconto errado."
+ },
+ {
+  "chave": "mt101",
+  "id": "N6-MT-101",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA14",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Uma balança de pratos está equilibrada, com 3 laranjas iguais num prato e 6 limões iguais no outro.",
+  "enunciado": "Se tirarmos 1 laranja de um lado, o que precisa sair do outro para a balança continuar equilibrada?",
+  "alternativas": [
+   "2 limões",
+   "1 limão",
+   "3 limões",
+   "Nada"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA14 (nível 1: precisa de apoio). 3 laranjas pesam o mesmo que 6 limões, então 1 laranja pesa o mesmo que 2 limões (A). B tira a mesma quantidade de objetos, não o mesmo peso. C tira a metade. D desequilibra a balança."
+ },
+ {
+  "chave": "mt102",
+  "id": "N6-MT-102",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA14",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Complete a igualdade: 12 + 5 = __ + 8.",
+  "enunciado": "Qual número completa a igualdade?",
+  "alternativas": [
+   "9",
+   "17",
+   "25",
+   "13"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA14 (nível 1: precisa de apoio). 12 + 5 = 17, então o lado direito também precisa dar 17: 9 + 8 (A). B escreve o resultado da esquerda, lendo o \"=\" como \"dá\". C soma tudo. D erra a conta."
+ },
+ {
+  "chave": "mt103",
+  "id": "N6-MT-103",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA14",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Complete a igualdade: 3 × 8 = 48 ÷ __.",
+  "enunciado": "Qual número completa a igualdade?",
+  "alternativas": [
+   "2",
+   "24",
+   "6",
+   "16"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA14 (nível 2: no caminho). 3 × 8 = 24, e 48 ÷ 2 = 24 (A). B escreve o resultado da esquerda. C divide 48 por 8. D faz 48 ÷ 3."
+ },
+ {
+  "chave": "mt104",
+  "id": "N6-MT-104",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA14",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Sabe-se que 25 + 17 = 42.",
+  "enunciado": "Qual destas igualdades também é verdadeira?",
+  "alternativas": [
+   "(25 + 17) × 2 = 42",
+   "25 + 17 + 8 = 42",
+   "25 + 17 = 42 + 8",
+   "25 + 17 + 8 = 42 + 8"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA14 (nível 2: no caminho). Somando 8 aos dois lados, a igualdade continua verdadeira (D). B e C mudam só um lado. A multiplica só um lado."
+ },
+ {
+  "chave": "mt105",
+  "id": "N6-MT-105",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA14",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Numa balança equilibrada, um prato tem uma caixa e 3 pesos de 1 kg; o outro tem 8 pesos de 1 kg.",
+  "enunciado": "Quanto pesa a caixa?",
+  "alternativas": [
+   "11 kg",
+   "5 kg",
+   "8 kg",
+   "3 kg"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA14 (nível 3: avançando). Tirando 3 kg dos dois pratos, fica a caixa de um lado e 5 kg do outro (B). A soma os pesos. C ignora os pesos do lado da caixa. D toma os pesos do lado da caixa."
+ },
+ {
+  "chave": "mt111",
+  "id": "N6-MT-111",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA15",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Gabi e Rui dividiram 15 bombons na regra \"1 para Gabi, 2 para Rui\", até acabar.",
+  "enunciado": "Quantos bombons Rui recebeu?",
+  "alternativas": [
+   "10",
+   "5",
+   "7",
+   "2"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA15 (nível 1: precisa de apoio). A cada rodada saem 3 bombons (1 + 2); são 5 rodadas, e Rui recebe 2 × 5 = 10 (A). B é o que Gabi recebeu. C divide 15 quase ao meio. D toma a regra como resposta."
+ },
+ {
+  "chave": "mt112",
+  "id": "N6-MT-112",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA15",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Numa partilha, para cada 2 reais de Ana, Beto recebe 3 reais.",
+  "enunciado": "Que fração do total Ana recebe?",
+  "alternativas": [
+   "2/3",
+   "2/5",
+   "3/5",
+   "1/2"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA15 (nível 1: precisa de apoio). Cada grupo de 5 reais tem 2 de Ana: ela fica com 2/5 do total (B). A compara a parte de Ana com a de Beto, não com o total. C é a fração de Beto. D supõe divisão igual."
+ },
+ {
+  "chave": "mt113",
+  "id": "N6-MT-113",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Dois irmãos vão dividir um prêmio de R$ 60,00 na razão de 2 para 3: o mais novo recebe 2 partes e o mais velho, 3 partes.",
+  "enunciado": "Quanto recebe o mais velho?",
+  "alternativas": [
+   "R$ 36,00",
+   "R$ 24,00",
+   "R$ 30,00",
+   "R$ 20,00"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA15 (nível 2: no caminho). 60 ÷ 5 = 12 por parte; o mais velho recebe 3 × 12 = 36 (A). B é a parte do mais novo. C divide ao meio. D divide o prêmio em 3 partes e dá uma a ele."
+ },
+ {
+  "chave": "mt114",
+  "id": "N6-MT-114",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA15",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma tinta é feita com 1 lata de branco para cada 4 latas de azul. Para pintar a quadra, serão usadas 20 latas ao todo.",
+  "enunciado": "Quantas latas de branco serão usadas?",
+  "alternativas": [
+   "5",
+   "4",
+   "16",
+   "10"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA15 (nível 2: no caminho). Cada grupo tem 5 latas, 1 delas branca; 20 ÷ 5 = 4 grupos, logo 4 latas de branco (B). A divide 20 por 4. C é o número de latas de azul. D divide ao meio."
+ },
+ {
+  "chave": "mt115",
+  "id": "N6-MT-115",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA15",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Duas amigas dividiram o dinheiro de uma rifa na razão de 3 para 5. Quem ficou com a parte maior recebeu R$ 40,00.",
+  "enunciado": "Qual era o valor total da rifa?",
+  "alternativas": [
+   "R$ 80,00",
+   "R$ 24,00",
+   "R$ 64,00",
+   "R$ 120,00"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA15 (nível 3: avançando). R$ 40,00 são 5 partes, então cada parte vale 8; o total são 8 partes: 8 × 8 = 64 (C). B é a parte menor. A dobra o valor, como se a divisão fosse igual. D multiplica 40 por 3."
+ },
+ {
+  "chave": "mt121",
+  "id": "N6-MT-121",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA16",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "No plano cartesiano abaixo, está marcado o ponto P.",
+  "enunciado": "Quais são as coordenadas de P?",
+  "alternativas": [
+   "(2, 2)",
+   "(2, 4)",
+   "(4, 4)",
+   "(4, 2)"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA16 (nível 1: precisa de apoio). Primeiro anda-se no eixo x (4), depois sobe-se no eixo y (2): (4, 2) (D). B troca a ordem das coordenadas. C e A repetem uma das coordenadas.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 344\"><rect x=\"0\" y=\"0\" width=\"344\" height=\"344\" fill=\"#fff\"/><line x1=\"40\" y1=\"304\" x2=\"40\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"84\" y1=\"304\" x2=\"84\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"128\" y1=\"304\" x2=\"128\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"172\" y1=\"304\" x2=\"172\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"216\" y1=\"304\" x2=\"216\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"260\" y1=\"304\" x2=\"260\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"304\" y1=\"304\" x2=\"304\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"304\" y2=\"304\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"260\" x2=\"304\" y2=\"260\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"216\" x2=\"304\" y2=\"216\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"172\" x2=\"304\" y2=\"172\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"128\" x2=\"304\" y2=\"128\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"84\" x2=\"304\" y2=\"84\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"40\" x2=\"304\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"314\" y2=\"304\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"304\" x2=\"40\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"322\" y=\"309\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text><text x=\"40\" y=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">y</text><text x=\"84\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"128\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"172\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"216\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"260\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"304\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"30\" y=\"265\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"30\" y=\"221\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"30\" y=\"177\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"30\" y=\"133\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"30\" y=\"89\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"30\" y=\"45\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"30\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><circle cx=\"216\" cy=\"216\" r=\"5\" fill=\"#000\"/><text x=\"230\" y=\"206\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text></svg>",
+  "figura_descricao": "Plano cartesiano com eixos x e y de 0 a 6. O ponto P está em x = 4 e y = 2."
+ },
+ {
+  "chave": "mt122",
+  "id": "N6-MT-122",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA16",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Num mapa desenhado no plano cartesiano, a escola fica no ponto (3, 5).",
+  "enunciado": "Como se chega à escola, saindo da origem (0, 0)?",
+  "alternativas": [
+   "Andando 5 unidades para a direita e 3 para cima",
+   "Andando 3 unidades para a direita e 5 para cima",
+   "Andando 3 unidades para cima e 5 para a direita",
+   "Andando 8 unidades para a direita"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA16 (nível 1: precisa de apoio). O primeiro número é o deslocamento horizontal, e o segundo, o vertical (B). A e C trocam as coordenadas. D soma as coordenadas."
+ },
+ {
+  "chave": "mt123",
+  "id": "N6-MT-123",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA16",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Os pontos P(1, 1), Q(5, 1) e R(5, 4) são três vértices de um retângulo.",
+  "enunciado": "Quais são as coordenadas do quarto vértice?",
+  "alternativas": [
+   "(4, 5)",
+   "(4, 1)",
+   "(5, 5)",
+   "(1, 4)"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA16 (nível 2: no caminho). O quarto vértice fica acima de P e na altura de R: x = 1 e y = 4 (D). B troca as coordenadas. C e A não formam retângulo com os outros três pontos.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 344\"><rect x=\"0\" y=\"0\" width=\"344\" height=\"344\" fill=\"#fff\"/><line x1=\"40\" y1=\"304\" x2=\"40\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"84\" y1=\"304\" x2=\"84\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"128\" y1=\"304\" x2=\"128\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"172\" y1=\"304\" x2=\"172\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"216\" y1=\"304\" x2=\"216\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"260\" y1=\"304\" x2=\"260\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"304\" y1=\"304\" x2=\"304\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"304\" y2=\"304\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"260\" x2=\"304\" y2=\"260\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"216\" x2=\"304\" y2=\"216\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"172\" x2=\"304\" y2=\"172\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"128\" x2=\"304\" y2=\"128\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"84\" x2=\"304\" y2=\"84\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"40\" x2=\"304\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"1\"/><line x1=\"40\" y1=\"304\" x2=\"314\" y2=\"304\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"304\" x2=\"40\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"322\" y=\"309\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text><text x=\"40\" y=\"24\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">y</text><text x=\"84\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"128\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"172\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"216\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"260\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"304\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"30\" y=\"265\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">1</text><text x=\"30\" y=\"221\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><text x=\"30\" y=\"177\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">3</text><text x=\"30\" y=\"133\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><text x=\"30\" y=\"89\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">5</text><text x=\"30\" y=\"45\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><text x=\"30\" y=\"324\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><circle cx=\"84\" cy=\"260\" r=\"5\" fill=\"#000\"/><text x=\"98\" y=\"250\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text><circle cx=\"260\" cy=\"260\" r=\"5\" fill=\"#000\"/><text x=\"274\" y=\"250\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Q</text><circle cx=\"260\" cy=\"128\" r=\"5\" fill=\"#000\"/><text x=\"274\" y=\"118\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">R</text></svg>",
+  "figura_descricao": "Plano cartesiano com eixos x e y de 0 a 6. Estão marcados P em (1, 1), Q em (5, 1) e R em (5, 4)."
+ },
+ {
+  "chave": "mt124",
+  "id": "N6-MT-124",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA16",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "No plano cartesiano, um robô está no ponto (2, 3). Ele anda 4 unidades para a direita e 1 para cima.",
+  "enunciado": "Em que ponto ele para?",
+  "alternativas": [
+   "(4, 1)",
+   "(3, 7)",
+   "(6, 3)",
+   "(6, 4)"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA16 (nível 2: no caminho). Para a direita aumenta o x: 2 + 4 = 6; para cima aumenta o y: 3 + 1 = 4 (D). B soma os deslocamentos nas coordenadas trocadas. C esquece o movimento para cima. A toma o deslocamento como ponto de chegada."
+ },
+ {
+  "chave": "mt125",
+  "id": "N6-MT-125",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA16",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Os pontos (1, 2), (3, 2) e (5, 2) foram marcados no plano cartesiano.",
+  "enunciado": "O que eles têm em comum?",
+  "alternativas": [
+   "Estão todos na mesma linha horizontal, na altura y = 2",
+   "Estão todos na mesma linha vertical",
+   "Estão todos sobre o eixo x",
+   "Formam um triângulo"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA16 (nível 3: avançando). Todos têm y = 2: ficam alinhados na horizontal, duas unidades acima do eixo x (A). B seria o caso de x igual. C exigiria y = 0. D: pontos alinhados não formam triângulo."
+ },
+ {
+  "chave": "mt131",
+  "id": "N6-MT-131",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA17",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Um dado tem a forma de um cubo.",
+  "enunciado": "Quantas faces, arestas e vértices tem um cubo?",
+  "alternativas": [
+   "6 faces, 6 arestas e 6 vértices",
+   "6 faces, 8 arestas e 12 vértices",
+   "4 faces, 12 arestas e 8 vértices",
+   "6 faces, 12 arestas e 8 vértices"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA17 (nível 1: precisa de apoio). O cubo tem 6 faces quadradas, 12 arestas e 8 vértices (D). B troca arestas e vértices. C conta só as faces laterais. A repete o número de faces."
+ },
+ {
+  "chave": "mt132",
+  "id": "N6-MT-132",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA17",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Uma pirâmide tem a base quadrada.",
+  "enunciado": "Quantas faces ela tem?",
+  "alternativas": [
+   "4",
+   "5",
+   "8",
+   "6"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA17 (nível 1: precisa de apoio). São 4 faces triangulares mais a base: 5 (B). A esquece a base. C é o número de arestas. D confunde com o cubo."
+ },
+ {
+  "chave": "mt133",
+  "id": "N6-MT-133",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA17",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Um prisma tem a base em forma de triângulo, como uma barraca de camping.",
+  "enunciado": "Quantas arestas ele tem?",
+  "alternativas": [
+   "9",
+   "6",
+   "5",
+   "12"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA17 (nível 2: no caminho). São 3 arestas em cada base e 3 laterais: 9 (A). B é o número de vértices. C é o número de faces. D confunde com o cubo."
+ },
+ {
+  "chave": "mt134",
+  "id": "N6-MT-134",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA17",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Numa tabela, a turma anotou: prisma de base triangular, 6 vértices; base quadrada, 8 vértices; base pentagonal, 10 vértices.",
+  "enunciado": "Quantos vértices tem um prisma de base hexagonal (6 lados)?",
+  "alternativas": [
+   "6",
+   "11",
+   "12",
+   "18"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA17 (nível 2: no caminho). Cada base tem tantos vértices quantos são os lados: 6 + 6 = 12 (C). B soma 1 ao último valor, sem ver que aumenta de 2 em 2. A conta uma base só. D é o número de arestas."
+ },
+ {
+  "chave": "mt135",
+  "id": "N6-MT-135",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA17",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma pirâmide tem 7 faces ao todo.",
+  "enunciado": "Qual é a forma da base dessa pirâmide?",
+  "alternativas": [
+   "Pentágono (5 lados)",
+   "Heptágono (7 lados)",
+   "Hexágono (6 lados)",
+   "Quadrado"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA17 (nível 3: avançando). As faces são a base mais uma face triangular por lado: 7 − 1 = 6 lados (C). B esquece de tirar a base. A tira 2. D confunde com a pirâmide de 5 faces."
+ },
+ {
+  "chave": "mt141",
+  "id": "N6-MT-141",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA18",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Polígono é uma figura plana fechada, formada só por segmentos de reta.",
+  "enunciado": "Qual destas figuras é um polígono?",
+  "alternativas": [
+   "Uma figura em forma de letra \"c\"",
+   "Um círculo",
+   "Um hexágono",
+   "Uma figura com um lado curvo"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA18 (nível 1: precisa de apoio). O hexágono é fechado e tem 6 lados retos (C). B e D têm linha curva. A não é fechada."
+ },
+ {
+  "chave": "mt142",
+  "id": "N6-MT-142",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA19",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Um triângulo tem lados de 5 cm, 5 cm e 3 cm.",
+  "enunciado": "Como ele se classifica quanto aos lados?",
+  "alternativas": [
+   "Retângulo",
+   "Equilátero",
+   "Escaleno",
+   "Isósceles"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA19 (nível 1: precisa de apoio). Dois lados iguais: isósceles (D). B exige os três iguais. C exige os três diferentes. A é classificação pelos ângulos."
+ },
+ {
+  "chave": "mt143",
+  "id": "N6-MT-143",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA19",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um triângulo tem um ângulo de 90° e lados de 3 cm, 4 cm e 5 cm.",
+  "enunciado": "Como ele se classifica quanto aos ângulos e quanto aos lados?",
+  "alternativas": [
+   "Acutângulo e escaleno",
+   "Retângulo e isósceles",
+   "Retângulo e escaleno",
+   "Obtusângulo e equilátero"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA19 (nível 2: no caminho). Tem um ângulo reto e os três lados diferentes (C). B diz que há lados iguais. A ignora o ângulo reto. D erra os dois."
+ },
+ {
+  "chave": "mt144",
+  "id": "N6-MT-144",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA18",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma placa de trânsito de \"pare\" tem a forma de um polígono regular de 8 lados.",
+  "enunciado": "Quantos vértices tem esse polígono?",
+  "alternativas": [
+   "8",
+   "16",
+   "4",
+   "6"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA18 (nível 2: no caminho). Num polígono, o número de vértices é igual ao de lados (A). B dobra. C e D confundem com outros polígonos."
+ },
+ {
+  "chave": "mt145",
+  "id": "N6-MT-145",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA19",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Na turma, combinou-se: triângulo isósceles é o que tem pelo menos dois lados iguais. Duda disse: \"Todo triângulo equilátero também é isósceles.\"",
+  "enunciado": "Duda está certa?",
+  "alternativas": [
+   "Sim: todo triângulo é isósceles",
+   "Não: o isósceles tem só dois lados iguais e o equilátero tem três",
+   "Não: o equilátero é sempre retângulo",
+   "Sim: o equilátero tem três lados iguais, então tem pelo menos dois lados iguais"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA19 (nível 3: avançando). Isósceles é o triângulo com pelo menos dois lados iguais; o equilátero cumpre isso (D). B usa a definição de \"exatamente dois\". C é falso: os ângulos do equilátero medem 60°. A é falso: o escaleno não é isósceles."
+ },
+ {
+  "chave": "mt151",
+  "id": "N6-MT-151",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA20",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Um quadrilátero tem quatro lados iguais e quatro ângulos retos.",
+  "enunciado": "Que quadrilátero é esse?",
+  "alternativas": [
+   "Retângulo que não é quadrado",
+   "Trapézio",
+   "Quadrado",
+   "Losango que não é quadrado"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA20 (nível 1: precisa de apoio). Lados iguais e ângulos retos: quadrado (C). B tem só um par de lados paralelos. A não tem os quatro lados iguais. D não tem os ângulos retos."
+ },
+ {
+  "chave": "mt152",
+  "id": "N6-MT-152",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA22",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Duas ruas paralelas nunca se encontram, e duas ruas perpendiculares se cruzam formando ângulos retos.",
+  "enunciado": "Num retângulo, como são os lados vizinhos?",
+  "alternativas": [
+   "Paralelos",
+   "Perpendiculares",
+   "Iguais sempre",
+   "Curvos"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA22 (nível 1: precisa de apoio). Os lados vizinhos do retângulo formam ângulo reto: são perpendiculares (B). A vale para os lados opostos. C só vale no quadrado. D: polígonos têm lados retos."
+ },
+ {
+  "chave": "mt153",
+  "id": "N6-MT-153",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA20",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um quadrilátero tem os lados opostos paralelos, os quatro lados iguais, dois ângulos de 60° e dois de 120°.",
+  "enunciado": "Que quadrilátero é esse?",
+  "alternativas": [
+   "Retângulo",
+   "Quadrado",
+   "Losango",
+   "Trapézio"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA20 (nível 2: no caminho). Quatro lados iguais e ângulos que não são retos: losango (C). B exige ângulos retos. A exige ângulos retos e não exige lados iguais. D tem só um par de lados paralelos."
+ },
+ {
+  "chave": "mt154",
+  "id": "N6-MT-154",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA20",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um trapézio é um quadrilátero com apenas um par de lados paralelos.",
+  "enunciado": "Qual destas figuras pode ser um trapézio?",
+  "alternativas": [
+   "Um retângulo",
+   "Um quadrado",
+   "Um quadrilátero com a base de cima menor que a de baixo, as duas paralelas, e os lados inclinados",
+   "Um losango"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA20 (nível 2: no caminho). Só um par de lados paralelos (C). B, A e D têm dois pares de lados paralelos."
+ },
+ {
+  "chave": "mt155",
+  "id": "N6-MT-155",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA20",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Lembre: retângulo é o quadrilátero com quatro ângulos retos, e losango é o quadrilátero com quatro lados iguais. Na aula, três alunos disseram: Ana: \"Todo quadrado é retângulo.\" Bia: \"Todo retângulo é quadrado.\" Caio: \"Todo quadrado é losango.\"",
+  "enunciado": "Quem está certo?",
+  "alternativas": [
+   "Ana e Caio",
+   "Só Ana",
+   "Só Bia",
+   "Os três"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA20 (nível 3: avançando). O quadrado tem quatro ângulos retos (é retângulo) e quatro lados iguais (é losango) (A). B esquece que o quadrado também é losango. C e D aceitam a frase de Bia, mas um retângulo de lados 2 e 5 não é quadrado."
+ },
+ {
+  "chave": "mt161",
+  "id": "N6-MT-161",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA26",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Uma pessoa de frente para a escola dá meia volta.",
+  "enunciado": "Quantos graus ela girou?",
+  "alternativas": [
+   "360°",
+   "90°",
+   "180°",
+   "45°"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA26 (nível 1: precisa de apoio). Meia volta é metade de 360°: 180° (C). B é um quarto de volta. A é a volta inteira. D é um oitavo de volta."
+ },
+ {
+  "chave": "mt162",
+  "id": "N6-MT-162",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA25",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O canto de uma folha de caderno forma um ângulo reto.",
+  "enunciado": "Um ângulo de 120° é:",
+  "alternativas": [
+   "agudo, mais fechado que o canto do caderno",
+   "obtuso, mais aberto que o canto do caderno",
+   "reto",
+   "raso, igual a meia volta"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA25 (nível 1: precisa de apoio). 120° é maior que 90° e menor que 180°: obtuso (B). A descreve ângulos menores que 90°. C é 90°. D é 180°."
+ },
+ {
+  "chave": "mt163",
+  "id": "N6-MT-163",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA26",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "O ponteiro dos minutos de um relógio dá uma volta completa em 60 minutos.",
+  "enunciado": "Quantos graus ele gira em 15 minutos?",
+  "alternativas": [
+   "90°",
+   "15°",
+   "180°",
+   "60°"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA26 (nível 2: no caminho). 15 minutos é um quarto da volta: 360° ÷ 4 = 90° (A). B toma os minutos como graus. C é meia volta (30 minutos). D toma os 60 minutos como graus."
+ },
+ {
+  "chave": "mt164",
+  "id": "N6-MT-164",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA27",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Ao medir um ângulo agudo com o transferidor, Léo leu 110°.",
+  "enunciado": "O que provavelmente aconteceu?",
+  "alternativas": [
+   "Ele mediu certo, porque ângulo agudo passa de 90°",
+   "O ângulo mede mesmo 110°",
+   "Ele deveria ter somado 90°; o ângulo mede 200°",
+   "Ele leu a escala errada do transferidor; o ângulo mede 70°"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA27 (nível 2: no caminho). Um ângulo agudo é menor que 90°; o transferidor tem duas escalas, e 180° − 110° = 70° (D). B contradiz \"agudo\". C inventa uma correção. A define agudo errado."
+ },
+ {
+  "chave": "mt165",
+  "id": "N6-MT-165",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA26",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Num relógio de ponteiros, são exatamente 4 horas.",
+  "enunciado": "Qual é o menor ângulo entre os ponteiros?",
+  "alternativas": [
+   "240°",
+   "40°",
+   "90°",
+   "120°"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA26 (nível 3: avançando). Entre dois números vizinhos do relógio há 30° (360° ÷ 12); do 12 ao 4 são 4 espaços: 120° (D). B usa 10° por espaço. C supõe ângulo reto. A é o ângulo maior, do outro lado."
+ },
+ {
+  "chave": "mt171",
+  "id": "N6-MT-171",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA24",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Uma corda tem 3 metros.",
+  "enunciado": "Quantos centímetros tem a corda?",
+  "alternativas": [
+   "3 cm",
+   "30 cm",
+   "3 000 cm",
+   "300 cm"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA24 (nível 1: precisa de apoio). 1 m = 100 cm; 3 × 100 = 300 (D). B multiplica por 10. C multiplica por 1 000. A não converte."
+ },
+ {
+  "chave": "mt172",
+  "id": "N6-MT-172",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA24",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "O ônibus saiu de Arapiraca às 7h40 e chegou a Maceió às 9h25.",
+  "enunciado": "Quanto tempo durou a viagem?",
+  "alternativas": [
+   "2 h 45 min",
+   "2 h 15 min",
+   "1 h 45 min",
+   "1 h 15 min"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA24 (nível 1: precisa de apoio). De 7h40 a 8h são 20 minutos; de 8h a 9h25, mais 1 h 25 min; total: 1 h 45 min (C). B subtrai as horas (9 − 7) e os minutos ao contrário (40 − 25). A faz os minutos certos, mas esquece que uma hora foi usada. D subtrai os minutos ao contrário e desconta a hora."
+ },
+ {
+  "chave": "mt173",
+  "id": "N6-MT-173",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA24",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Uma receita de bolo usa 750 g de farinha. A mãe de Rui vai fazer 4 bolos.",
+  "enunciado": "Quantos quilos de farinha ela vai usar?",
+  "alternativas": [
+   "0,3 kg",
+   "30 kg",
+   "3 kg",
+   "3 000 kg"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA24 (nível 2: no caminho). 4 × 750 g = 3 000 g = 3 kg (C). B e A erram a conversão de gramas para quilos. D não converte e troca a unidade."
+ },
+ {
+  "chave": "mt174",
+  "id": "N6-MT-174",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA24",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma garrafa tem 1,5 litro de refrigerante. Ana serviu copos de 250 mL.",
+  "enunciado": "Quantos copos ela encheu?",
+  "alternativas": [
+   "15",
+   "4",
+   "60",
+   "6"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA24 (nível 2: no caminho). 1,5 L = 1 500 mL; 1 500 ÷ 250 = 6 (D). B usa 1 L. C erra a conversão. A divide 1,5 por 0,1."
+ },
+ {
+  "chave": "mt175",
+  "id": "N6-MT-175",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA24",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Um canteiro retangular tem 3 m de largura e 5 m de comprimento. Cada metro quadrado precisa de 2 kg de adubo.",
+  "enunciado": "Quantos quilos de adubo são necessários?",
+  "alternativas": [
+   "10 kg",
+   "16 kg",
+   "15 kg",
+   "30 kg"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA24 (nível 3: avançando). Área: 3 × 5 = 15 m²; adubo: 15 × 2 = 30 kg (D). B usa o perímetro (16 m) em vez da área. C para na área. A usa só o comprimento (5 × 2) e esquece a largura."
+ },
+ {
+  "chave": "mt181",
+  "id": "N6-MT-181",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA29",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Na malha quadriculada, um quadrado tem lado de 2 quadradinhos.",
+  "enunciado": "Quantos quadradinhos cabem dentro dele?",
+  "alternativas": [
+   "4",
+   "8",
+   "2",
+   "6"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA29 (nível 1: precisa de apoio). Área = 2 × 2 = 4 quadradinhos (A). B é o perímetro, em lados de quadradinho. C é o lado. D erra a contagem.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"200\" fill=\"#fff\"/><rect x=\"60\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"60\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"100\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"100\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"60\" y1=\"60\" x2=\"100\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"140\" x2=\"100\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"100\" x2=\"60\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"60\" x2=\"140\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"140\" x2=\"140\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/></svg>",
+  "figura_descricao": "Malha quadriculada de 5 por 4 com um quadrado pintado de 2 por 2 quadradinhos."
+ },
+ {
+  "chave": "mt182",
+  "id": "N6-MT-182",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA29",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Um quadrado tem 3 cm de lado. Outro quadrado tem 6 cm de lado.",
+  "enunciado": "O que acontece com o perímetro quando o lado passa de 3 cm para 6 cm?",
+  "alternativas": [
+   "Aumenta só 3 cm",
+   "Quadruplica: passa de 12 cm para 48 cm",
+   "Fica igual",
+   "Dobra: passa de 12 cm para 24 cm"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA29 (nível 1: precisa de apoio). Perímetro = 4 × lado: 12 cm e 24 cm (D). B é o que acontece com a área. C ignora a mudança. A soma só o aumento de um lado."
+ },
+ {
+  "chave": "mt183",
+  "id": "N6-MT-183",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA29",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um canteiro quadrado tem lado de 2 m. A escola vai fazer outro canteiro quadrado com o dobro do lado.",
+  "enunciado": "Quantas vezes a área do novo canteiro é maior?",
+  "alternativas": [
+   "2 vezes",
+   "4 vezes",
+   "8 vezes",
+   "É igual"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA29 (nível 2: no caminho). Área antiga: 2 × 2 = 4 m²; nova: 4 × 4 = 16 m²; 16 ÷ 4 = 4 vezes (B). A acha que a área dobra junto com o lado. C erra o cálculo da nova área. D ignora a ampliação."
+ },
+ {
+  "chave": "mt184",
+  "id": "N6-MT-184",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA21",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Na malha, um desenho de casinha tem 3 quadradinhos de largura e 4 de altura. Bia vai ampliar o desenho, dobrando as medidas.",
+  "enunciado": "Quais serão a largura e a altura do desenho ampliado?",
+  "alternativas": [
+   "9 e 16 quadradinhos",
+   "5 e 6 quadradinhos",
+   "6 e 4 quadradinhos",
+   "6 e 8 quadradinhos"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA21 (nível 2: no caminho). Dobrar as medidas: 3 × 2 = 6 e 4 × 2 = 8 (D). B soma 2 a cada medida. C dobra só a largura. A eleva ao quadrado."
+ },
+ {
+  "chave": "mt185",
+  "id": "N6-MT-185",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA29",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Rui disse: \"Se eu triplicar o lado de um quadrado, a área também triplica.\"",
+  "enunciado": "Rui está certo?",
+  "alternativas": [
+   "Não: a área fica 6 vezes maior",
+   "Sim: tudo triplica junto",
+   "Não: a área fica 9 vezes maior, porque os dois lados triplicam",
+   "Não: a área continua igual"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA29 (nível 3: avançando). Com lado 1, a área é 1; com lado 3, a área é 9 (C). B aplica ao quadrado a regra do perímetro. A soma em vez de multiplicar (3 + 3). D ignora a mudança."
+ },
+ {
+  "chave": "mt191",
+  "id": "N6-MT-191",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Uma caixa tem 3 bolas vermelhas e 2 azuis, todas iguais ao toque. Sorteia-se uma bola sem olhar.",
+  "enunciado": "Qual é a probabilidade de sair uma bola azul?",
+  "alternativas": [
+   "1/2",
+   "2/3",
+   "3/5",
+   "2/5"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA30 (nível 1: precisa de apoio). São 5 bolas, 2 delas azuis: 2/5 (D). B compara azuis com vermelhas. C é a probabilidade de sair vermelha. A supõe que as duas cores têm a mesma chance."
+ },
+ {
+  "chave": "mt192",
+  "id": "N6-MT-192",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Lança-se um dado comum, de 6 faces numeradas de 1 a 6.",
+  "enunciado": "Qual é a probabilidade de sair o número 6?",
+  "alternativas": [
+   "6/6",
+   "1/6",
+   "1/2",
+   "6"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06MA30 (nível 1: precisa de apoio). Há 6 resultados igualmente possíveis, e só um é o 6 (B). A diz que é certo. C confunde com \"par ou ímpar\". D toma o número da face como probabilidade."
+ },
+ {
+  "chave": "mt193",
+  "id": "N6-MT-193",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Num sorteio, há 20 papéis com os nomes dos alunos da turma: 12 meninas e 8 meninos.",
+  "enunciado": "Qual é a probabilidade de sair o nome de um menino, em porcentagem?",
+  "alternativas": [
+   "60%",
+   "8%",
+   "40%",
+   "80%"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06MA30 (nível 2: no caminho). 8/20 = 40/100 = 40% (C). B toma o número de meninos como porcentagem. A é a probabilidade de sair menina. D multiplica 8 por 10."
+ },
+ {
+  "chave": "mt194",
+  "id": "N6-MT-194",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma roleta está dividida em 8 partes iguais: 4 azuis, 3 verdes e 1 amarela.",
+  "enunciado": "Qual afirmação está correta?",
+  "alternativas": [
+   "Amarelo é impossível",
+   "A chance de sair amarelo é 1/3",
+   "Verde e azul têm a mesma chance",
+   "A chance de sair azul é 1/2"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA30 (nível 2: no caminho). 4 das 8 partes são azuis: 4/8 = 1/2 (D). B divide pelas 3 cores, que não têm o mesmo tamanho. C ignora que há mais partes azuis. A: tem uma parte amarela, então é possível."
+ },
+ {
+  "chave": "mt195",
+  "id": "N6-MT-195",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA30",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Lia jogou uma moeda 10 vezes e saiu cara 7 vezes. Ela concluiu: \"A moeda tem 7/10 de chance de dar cara.\"",
+  "enunciado": "O que se pode dizer sobre a conclusão de Lia?",
+  "alternativas": [
+   "Com poucos lançamentos, a frequência pode se afastar de 1/2; seria preciso lançar muitas vezes",
+   "Ela está certa, porque 7 de 10 é 7/10",
+   "A moeda está viciada com certeza",
+   "Na próxima vez vai sair coroa, para compensar"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA30 (nível 3: avançando). Para uma moeda comum, a chance é 1/2, e com muitos lançamentos a frequência se aproxima disso (A). B confunde frequência em poucos lançamentos com probabilidade. C conclui demais com poucos dados. D: a moeda não \"lembra\" o que saiu."
+ },
+ {
+  "chave": "mt201",
+  "id": "N6-MT-201",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O gráfico mostra o lixo recolhido na escola em uma semana.",
+  "enunciado": "Em que dia foi recolhido mais lixo?",
+  "alternativas": [
+   "Quarta-feira",
+   "Sexta-feira",
+   "Segunda-feira",
+   "Terça-feira"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA31 (nível 1: precisa de apoio). A coluna mais alta é a de quarta, com 16 kg (A). B é a segunda maior. C é o primeiro dia. D é o dia de menos lixo.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Lixo recolhido na escola (kg)</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"236.0\" x2=\"540\" y2=\"236.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"241.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"192.0\" x2=\"540\" y2=\"192.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"197.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"148.0\" x2=\"540\" y2=\"148.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"153.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"104.0\" x2=\"540\" y2=\"104.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"109.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">16</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">20</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Quilogramas</text><rect x=\"88.4\" y=\"148.0\" width=\"55.199999999999996\" height=\"132.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"116.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Seg</text><rect x=\"180.4\" y=\"192.0\" width=\"55.199999999999996\" height=\"88.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"208.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ter</text><rect x=\"272.4\" y=\"104.0\" width=\"55.199999999999996\" height=\"176.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"300.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qua</text><rect x=\"364.4\" y=\"170.0\" width=\"55.199999999999996\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"392.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qui</text><rect x=\"456.4\" y=\"126.0\" width=\"55.199999999999996\" height=\"154.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"484.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Sex</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título \"Lixo recolhido na escola (kg)\". Eixo vertical em quilogramas, de 0 a 20, de 4 em 4. Segunda: 12; terça: 8; quarta: 16; quinta: 10; sexta: 14."
+ },
+ {
+  "chave": "mt202",
+  "id": "N6-MT-202",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA31",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola.",
+  "enunciado": "O que o eixo vertical do gráfico informa?",
+  "alternativas": [
+   "A quantidade de lixo, em quilogramas",
+   "Os dias da semana",
+   "O número de alunos",
+   "A hora da coleta"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA31 (nível 1: precisa de apoio). O eixo vertical tem a escala em quilogramas (A). B está no eixo horizontal. C e D não aparecem no gráfico.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Lixo recolhido na escola (kg)</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"236.0\" x2=\"540\" y2=\"236.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"241.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"192.0\" x2=\"540\" y2=\"192.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"197.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"148.0\" x2=\"540\" y2=\"148.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"153.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"104.0\" x2=\"540\" y2=\"104.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"109.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">16</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">20</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Quilogramas</text><rect x=\"88.4\" y=\"148.0\" width=\"55.199999999999996\" height=\"132.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"116.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Seg</text><rect x=\"180.4\" y=\"192.0\" width=\"55.199999999999996\" height=\"88.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"208.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ter</text><rect x=\"272.4\" y=\"104.0\" width=\"55.199999999999996\" height=\"176.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"300.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qua</text><rect x=\"364.4\" y=\"170.0\" width=\"55.199999999999996\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"392.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qui</text><rect x=\"456.4\" y=\"126.0\" width=\"55.199999999999996\" height=\"154.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"484.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Sex</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título \"Lixo recolhido na escola (kg)\". Eixo vertical em quilogramas, de 0 a 20, de 4 em 4. Segunda: 12; terça: 8; quarta: 16; quinta: 10; sexta: 14."
+ },
+ {
+  "chave": "mt203",
+  "id": "N6-MT-203",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola.",
+  "enunciado": "Quantos quilos de lixo foram recolhidos na semana toda?",
+  "alternativas": [
+   "5 kg",
+   "16 kg",
+   "50 kg",
+   "60 kg"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA32 (nível 2: no caminho). 12 + 8 + 16 + 10 + 14 = 60 (D). B é só o maior valor. C esquece um dos dias. A conta os dias.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Lixo recolhido na escola (kg)</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"236.0\" x2=\"540\" y2=\"236.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"241.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"192.0\" x2=\"540\" y2=\"192.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"197.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"148.0\" x2=\"540\" y2=\"148.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"153.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"104.0\" x2=\"540\" y2=\"104.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"109.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">16</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">20</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Quilogramas</text><rect x=\"88.4\" y=\"148.0\" width=\"55.199999999999996\" height=\"132.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"116.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Seg</text><rect x=\"180.4\" y=\"192.0\" width=\"55.199999999999996\" height=\"88.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"208.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ter</text><rect x=\"272.4\" y=\"104.0\" width=\"55.199999999999996\" height=\"176.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"300.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qua</text><rect x=\"364.4\" y=\"170.0\" width=\"55.199999999999996\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"392.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qui</text><rect x=\"456.4\" y=\"126.0\" width=\"55.199999999999996\" height=\"154.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"484.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Sex</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título \"Lixo recolhido na escola (kg)\". Eixo vertical em quilogramas, de 0 a 20, de 4 em 4. Segunda: 12; terça: 8; quarta: 16; quinta: 10; sexta: 14."
+ },
+ {
+  "chave": "mt204",
+  "id": "N6-MT-204",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola.",
+  "enunciado": "Quantos quilos a mais foram recolhidos na quarta do que na terça?",
+  "alternativas": [
+   "16 kg",
+   "24 kg",
+   "2 kg",
+   "8 kg"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06MA32 (nível 2: no caminho). 16 − 8 = 8 (D). B soma os dois dias. C compara a quantidade de linhas da grade (duas linhas de 4 kg), sem a escala. A é o valor da quarta.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Lixo recolhido na escola (kg)</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"236.0\" x2=\"540\" y2=\"236.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"241.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"192.0\" x2=\"540\" y2=\"192.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"197.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"148.0\" x2=\"540\" y2=\"148.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"153.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"104.0\" x2=\"540\" y2=\"104.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"109.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">16</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">20</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Quilogramas</text><rect x=\"88.4\" y=\"148.0\" width=\"55.199999999999996\" height=\"132.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"116.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Seg</text><rect x=\"180.4\" y=\"192.0\" width=\"55.199999999999996\" height=\"88.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"208.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ter</text><rect x=\"272.4\" y=\"104.0\" width=\"55.199999999999996\" height=\"176.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"300.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qua</text><rect x=\"364.4\" y=\"170.0\" width=\"55.199999999999996\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"392.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qui</text><rect x=\"456.4\" y=\"126.0\" width=\"55.199999999999996\" height=\"154.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"484.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Sex</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título \"Lixo recolhido na escola (kg)\". Eixo vertical em quilogramas, de 0 a 20, de 4 em 4. Segunda: 12; terça: 8; quarta: 16; quinta: 10; sexta: 14."
+ },
+ {
+  "chave": "mt205",
+  "id": "N6-MT-205",
+  "componente": "MT",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06MA32",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola. Um aluno concluiu: \"O lixo aumentou todos os dias da semana.\"",
+  "enunciado": "A conclusão está correta?",
+  "alternativas": [
+   "Não: houve dias de queda, como de segunda para terça e de quarta para quinta",
+   "Sim: a sexta teve mais lixo que a segunda",
+   "Sim: o total da semana foi alto",
+   "Não: o lixo diminuiu todos os dias"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06MA32 (nível 3: avançando). O gráfico sobe e desce: 12, 8, 16, 10, 14 (A). B compara só o primeiro e o último dia. C troca a pergunta pelo total. D erra para o outro lado.",
+  "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Lixo recolhido na escola (kg)</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"236.0\" x2=\"540\" y2=\"236.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"241.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"192.0\" x2=\"540\" y2=\"192.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"197.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"148.0\" x2=\"540\" y2=\"148.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"153.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"104.0\" x2=\"540\" y2=\"104.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"109.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">16</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">20</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Quilogramas</text><rect x=\"88.4\" y=\"148.0\" width=\"55.199999999999996\" height=\"132.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"116.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Seg</text><rect x=\"180.4\" y=\"192.0\" width=\"55.199999999999996\" height=\"88.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"208.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Ter</text><rect x=\"272.4\" y=\"104.0\" width=\"55.199999999999996\" height=\"176.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"300.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qua</text><rect x=\"364.4\" y=\"170.0\" width=\"55.199999999999996\" height=\"110.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"392.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Qui</text><rect x=\"456.4\" y=\"126.0\" width=\"55.199999999999996\" height=\"154.0\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"484.0\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Sex</text></svg>",
+  "figura_descricao": "Gráfico de colunas com o título \"Lixo recolhido na escola (kg)\". Eixo vertical em quilogramas, de 0 a 20, de 4 em 4. Segunda: 12; terça: 8; quarta: 16; quinta: 10; sexta: 14."
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "chave": "mt053",
+  "texto_base": "Na reta numérica abaixo, o intervalo de 0 a 1 foi dividido em partes iguais, e o ponto P está marcado.",
+  "enunciado": "Que número o ponto P representa, na forma de fração e na forma decimal?",
+  "alternativas": [
+   "2/5 e 0,4",
+   "3/5 e 0,35",
+   "3/5 e 0,6",
+   "3/4 e 0,75"
+  ],
+  "figura": "figura-mt053.png"
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "A igualdade 15 + 9 = 24 é verdadeira. Rui subtraiu 9 dos dois lados dela.",
+  "enunciado": "Que igualdade Rui obteve?",
+  "alternativas": [
+   "15 + 9 − 9 = 24 − 9",
+   "15 + 9 − 9 = 24",
+   "15 + 9 = 24 − 9",
+   "15 − 9 = 24 − 9"
+  ]
+ }
+]

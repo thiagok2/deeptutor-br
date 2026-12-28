@@ -215,6 +215,7 @@ def test_login_concede_os_especialistas_do_mapa(monkeypatch):
         "parceiro-de-matem-tica-3-ano", "parceiro-de-l-ngua-portuguesa-3-ano",
         "parceiro-de-matem-tica-8-ano", "parceiro-de-l-ngua-portuguesa-8-ano",
         "parceiro-de-matem-tica-7-ano", "parceiro-de-l-ngua-portuguesa-7-ano",
+        "parceiro-de-matem-tica-6-ano", "parceiro-de-l-ngua-portuguesa-6-ano",
     ]
 
 

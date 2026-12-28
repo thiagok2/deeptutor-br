@@ -1,0 +1,78 @@
+[
+ {
+  "chave": "lp094",
+  "id": "N6-LP-094",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Verso: \"O rato roeu a rede rasgada do rio.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima",
+   "Aliteração",
+   "Hipérbole"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 2: no caminho). Rato, roeu, rede, rasgada, rio: a repetição do mesmo som consonantal é a aliteração (C). B exigiria sons iguais no fim de versos, e há um verso só. A exigiria uma palavra que imita um som. D é exagero, não recurso sonoro."
+ },
+ {
+  "chave": "lp124",
+  "id": "N6-LP-124",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP12",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "O peixe-boi vive no litoral de Alagoas. O mamífero pode passar até seis horas por dia se alimentando. Esse gigante\n  gentil está ameaçado de extinção.",
+  "enunciado": "As expressões \"O mamífero\" e \"Esse gigante gentil\" retomam:",
+  "alternativas": [
+   "duas espécies diferentes",
+   "o litoral de Alagoas",
+   "o peixe-boi",
+   "as seis horas"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06LP12 (nível 2: no caminho). As duas expressões retomam o peixe-boi sem repetir o nome: uma pelo grupo de animais a que ele pertence, a outra por uma descrição (C). B é o lugar. A confunde retomada com um novo referente. D é tempo."
+ },
+ {
+  "chave": "lp204",
+  "id": "N6-LP-204",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 2,
+  "bloom": "AVALIAR",
+  "texto_base": "Num relatório de ciências sobre a horta da escola, um aluno de Arapiraca escreveu: \"Plantamos jerimum e\n  macaxeira.\" O relatório vai ser lido também por uma escola parceira do Sul do país.",
+  "enunciado": "Qual comentário sobre a frase é mais adequado?",
+  "alternativas": [
+   "As palavras são da variedade regional e podem ficar; vale pôr \"abóbora\" e \"mandioca\" entre parênteses para os leitores de fora",
+   "As palavras estão erradas; o certo é \"abóbora\" e \"mandioca\"",
+   "São gírias e não podem aparecer em texto escrito",
+   "O aluno deve trocar o relatório por um desenho da horta"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 2: no caminho). \"Jerimum\" e \"macaxeira\" são palavras legítimas do português do Nordeste; pensar no leitor de outra região é o que pede o acréscimo (A). B trata a variedade regional como erro. C confunde palavra regional com gíria. D foge da tarefa."
+ },
+ {
+  "chave": "lp014",
+  "id": "N6-LP-014",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Um filhote de tartaruga-marinha foi encontrado preso numa rede de pesca na praia de Jatiúca, em Maceió. Banhistas\n  chamaram o instituto de proteção, que soltou o animal no mar. Por causa do caso, o instituto vai fazer palestras com\n  pescadores da região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "O instituto vai fazer palestras com pescadores",
+   "O filhote estava preso numa rede",
+   "O fato aconteceu na praia de Jatiúca",
+   "O animal era um filhote de tartaruga-marinha"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 2: no caminho). As palestras vêm depois e por causa do caso (A). B é o próprio fato. C é o lugar. D identifica o animal, um dado do próprio fato."
+ }
+]

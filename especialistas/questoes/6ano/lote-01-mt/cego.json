@@ -1,0 +1,1111 @@
+[
+ {
+  "chave": "mt011",
+  "texto_base": "No quadro de ordens, um número tem 3 unidades de milhar, 0 centenas, 5 dezenas e 0 unidades.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "3 050",
+   "3 500",
+   "350",
+   "3 005"
+  ]
+ },
+ {
+  "chave": "mt012",
+  "texto_base": "Quatro cidades de Alagoas têm estas populações aproximadas: 17 840, 18 420, 17 480 e 18 240 habitantes.",
+  "enunciado": "Qual é a maior população?",
+  "alternativas": [
+   "17 480",
+   "18 240",
+   "17 840",
+   "18 420"
+  ]
+ },
+ {
+  "chave": "mt013",
+  "texto_base": "Na corrida de 100 metros da escola, quatro alunos fizeram estes tempos, em segundos: 14,5; 14,08; 14,8; 14,1.",
+  "enunciado": "Qual aluno foi o mais rápido, ou seja, fez o menor tempo?",
+  "alternativas": [
+   "O de 14,8 s",
+   "O de 14,08 s",
+   "O de 14,5 s",
+   "O de 14,1 s"
+  ]
+ },
+ {
+  "chave": "mt014",
+  "texto_base": "Uma régua marca os números de 2 a 3, com o intervalo dividido em 10 partes iguais.",
+  "enunciado": "Qual número está entre 2,3 e 2,4?",
+  "alternativas": [
+   "2,04",
+   "2,5",
+   "2,35",
+   "3,35"
+  ]
+ },
+ {
+  "chave": "mt015",
+  "texto_base": "Lia disse: \"0,7 é menor que 0,65, porque 7 é menor que 65.\"",
+  "enunciado": "O que está errado no raciocínio de Lia?",
+  "alternativas": [
+   "Os dois números são iguais, porque os dois começam com zero",
+   "Nada: 0,7 é mesmo menor que 0,65",
+   "Ela deveria ter comparado só o primeiro algarismo depois da vírgula, e 6 é maior que 7",
+   "Ela comparou as partes decimais como números inteiros; 0,7 = 0,70, que é maior que 0,65"
+  ]
+ },
+ {
+  "chave": "mt021",
+  "texto_base": "Uma escola comprou 6 caixas de lápis, com 48 lápis em cada caixa.",
+  "enunciado": "Quantos lápis a escola comprou?",
+  "alternativas": [
+   "8",
+   "54",
+   "248",
+   "288"
+  ]
+ },
+ {
+  "chave": "mt022",
+  "texto_base": "Na feira, Ana comprou frutas de R$ 18,00, verduras de R$ 22,00 e peixe de R$ 49,00.",
+  "enunciado": "Arredondando cada valor para a dezena mais próxima, quanto ela gastou, aproximadamente?",
+  "alternativas": [
+   "R$ 90,00",
+   "R$ 80,00",
+   "R$ 100,00",
+   "R$ 70,00"
+  ]
+ },
+ {
+  "chave": "mt023",
+  "texto_base": "Um ônibus de excursão cobra R$ 1 260,00 pela viagem. A turma tem 35 alunos, e todos vão dividir o valor igualmente.",
+  "enunciado": "Quanto cada aluno vai pagar?",
+  "alternativas": [
+   "R$ 1 225,00",
+   "R$ 360,00",
+   "R$ 3,60",
+   "R$ 36,00"
+  ]
+ },
+ {
+  "chave": "mt024",
+  "texto_base": "Bruno comprou 3 cadernos de R$ 12,00 e 2 canetas de R$ 4,00. Pagou com uma nota de R$ 50,00.",
+  "enunciado": "Quanto ele recebeu de troco?",
+  "alternativas": [
+   "R$ 34,00",
+   "R$ 6,00",
+   "R$ 44,00",
+   "R$ 16,00"
+  ]
+ },
+ {
+  "chave": "mt025",
+  "texto_base": "Para dividir 2 436 por 6, Caio armou a conta e achou 46.",
+  "enunciado": "Como uma estimativa mostra que Caio errou?",
+  "alternativas": [
+   "2 436 é perto de 2 000, e 2 000 ÷ 6 dá perto de 30",
+   "2 436 é perto de 2 400, e 2 400 ÷ 6 = 400; o resultado deve ficar perto de 400",
+   "Como 6 é par, o resultado tinha de ser ímpar",
+   "Uma divisão nunca dá resultado menor que 100"
+  ]
+ },
+ {
+  "chave": "mt031",
+  "texto_base": "Um número primo tem exatamente dois divisores: o 1 e ele mesmo.",
+  "enunciado": "Qual destes números é primo?",
+  "alternativas": [
+   "21",
+   "15",
+   "13",
+   "1"
+  ]
+ },
+ {
+  "chave": "mt032",
+  "texto_base": "Um número é divisível por 3 quando a soma dos seus algarismos é divisível por 3.",
+  "enunciado": "Qual destes números é divisível por 3?",
+  "alternativas": [
+   "106",
+   "232",
+   "124",
+   "231"
+  ]
+ },
+ {
+  "chave": "mt033",
+  "texto_base": "A escola tem 24 bolas de vôlei e 36 de basquete. A professora quer montar kits iguais, com o maior número possível de kits, sem sobrar bola.",
+  "enunciado": "Quantos kits ela pode montar?",
+  "alternativas": [
+   "12",
+   "6",
+   "72",
+   "60"
+  ]
+ },
+ {
+  "chave": "mt034",
+  "texto_base": "Um ônibus passa no ponto a cada 15 minutos e outro a cada 20 minutos. Os dois passaram juntos às 7h.",
+  "enunciado": "A que horas eles vão passar juntos de novo?",
+  "alternativas": [
+   "Às 8h",
+   "Às 7h35",
+   "Às 7h05",
+   "Às 12h"
+  ]
+ },
+ {
+  "chave": "mt035",
+  "texto_base": "Rafa disse: \"Todo número ímpar é primo.\"",
+  "enunciado": "Qual exemplo mostra que Rafa está errado?",
+  "alternativas": [
+   "2, que é par e primo",
+   "7, que é ímpar e primo",
+   "9, que é ímpar e é divisível por 3",
+   "11, que é ímpar e primo"
+  ]
+ },
+ {
+  "chave": "mt041",
+  "texto_base": "Uma barra de chocolate foi dividida em 8 pedaços iguais. Júlia comeu 3 pedaços.",
+  "enunciado": "Que fração da barra Júlia comeu?",
+  "alternativas": [
+   "3/5",
+   "8/3",
+   "3/8",
+   "5/8"
+  ]
+ },
+ {
+  "chave": "mt042",
+  "texto_base": "Duas tiras de papel do mesmo tamanho: uma foi dividida em 4 partes iguais e a outra em 6 partes iguais.",
+  "enunciado": "Qual é maior: 1/4 ou 1/6 da tira?",
+  "alternativas": [
+   "1/4, porque dividir em menos partes deixa cada parte maior",
+   "1/6, porque 6 é maior que 4",
+   "As duas são iguais, porque as tiras são do mesmo tamanho",
+   "Não dá para comparar frações diferentes"
+  ]
+ },
+ {
+  "chave": "mt043",
+  "texto_base": "Numa receita, a medida 2/3 de xícara pode ser trocada por uma fração equivalente.",
+  "enunciado": "Qual fração é equivalente a 2/3?",
+  "alternativas": [
+   "3/4",
+   "6/9",
+   "4/9",
+   "2/6"
+  ]
+ },
+ {
+  "chave": "mt044",
+  "texto_base": "As frações 3/5, 3/8 e 3/4 representam partes de uma mesma pizza.",
+  "enunciado": "Qual é a ordem do maior para o menor pedaço?",
+  "alternativas": [
+   "3/5, 3/4, 3/8",
+   "3/8, 3/5, 3/4",
+   "3/4, 3/5, 3/8",
+   "3/4, 3/8, 3/5"
+  ]
+ },
+ {
+  "chave": "mt045",
+  "texto_base": "Maria comeu 2/5 de uma torta e Pedro comeu 3/10 da mesma torta.",
+  "enunciado": "Quem comeu mais, e por quê?",
+  "alternativas": [
+   "Pedro, porque 10 é maior que 5",
+   "Pedro, porque 3 é maior que 2",
+   "Maria, porque 2/5 = 4/10, que é mais que 3/10",
+   "Os dois comeram igual, porque 2 + 3 = 5"
+  ]
+ },
+ {
+  "chave": "mt051",
+  "texto_base": "Meio real é o mesmo que 50 centavos.",
+  "enunciado": "Como se escreve 1/2 na forma decimal?",
+  "alternativas": [
+   "0,12",
+   "1,2",
+   "0,5",
+   "2,1"
+  ]
+ },
+ {
+  "chave": "mt052",
+  "texto_base": "Uma moeda de 25 centavos vale 1/4 de real.",
+  "enunciado": "Qual é a forma decimal de 3/4?",
+  "alternativas": [
+   "3,4",
+   "0,34",
+   "0,75",
+   "0,25"
+  ]
+ },
+ {
+  "chave": "mt053",
+  "texto_base": "Na reta numérica abaixo, o intervalo de 0 a 1 foi dividido em 5 partes iguais, e o ponto P está na 3ª marca depois do 0.",
+  "enunciado": "Que número o ponto P representa?",
+  "alternativas": [
+   "1/3 = 0,3",
+   "3/5 = 0,35",
+   "3/5 = 0,6",
+   "5/3 = 1,6"
+  ],
+  "figura": "figura-mt053.png"
+ },
+ {
+  "chave": "mt054",
+  "texto_base": "A mãe de Léo comprou 1,25 kg de carne.",
+  "enunciado": "Qual fração representa essa quantidade?",
+  "alternativas": [
+   "4/5 kg",
+   "1/25 kg",
+   "125/10 kg",
+   "5/4 kg"
+  ]
+ },
+ {
+  "chave": "mt055",
+  "texto_base": "Bia disse que 3/5 é menor que 0,58.",
+  "enunciado": "Bia está certa?",
+  "alternativas": [
+   "Sim: frações são sempre menores que decimais",
+   "Sim: 3 é menor que 58",
+   "Não: 3/5 = 0,60, que é maior que 0,58",
+   "Não: os dois são iguais"
+  ]
+ },
+ {
+  "chave": "mt061",
+  "texto_base": "Tiago tem 12 figurinhas e deu 1/3 delas ao irmão.",
+  "enunciado": "Quantas figurinhas ele deu?",
+  "alternativas": [
+   "9",
+   "3",
+   "36",
+   "4"
+  ]
+ },
+ {
+  "chave": "mt062",
+  "texto_base": "A turma tem 40 alunos, e 3/4 deles foram ao passeio.",
+  "enunciado": "Quantos alunos foram ao passeio?",
+  "alternativas": [
+   "30",
+   "10",
+   "13",
+   "120"
+  ]
+ },
+ {
+  "chave": "mt063",
+  "texto_base": "Um celular custa R$ 900,00. Na compra a prazo, a entrada é 2/5 do preço.",
+  "enunciado": "Qual é o valor da entrada?",
+  "alternativas": [
+   "R$ 450,00",
+   "R$ 180,00",
+   "R$ 360,00",
+   "R$ 540,00"
+  ]
+ },
+ {
+  "chave": "mt064",
+  "texto_base": "Numa escola de 600 alunos, 1/3 estuda de manhã, 1/2 estuda à tarde e o resto estuda à noite.",
+  "enunciado": "Quantos alunos estudam à noite?",
+  "alternativas": [
+   "500",
+   "200",
+   "300",
+   "100"
+  ]
+ },
+ {
+  "chave": "mt065",
+  "texto_base": "Lucas recebeu R$ 120,00. Gastou 1/4 no mercado e, depois, 1/3 do que sobrou na farmácia.",
+  "enunciado": "Quanto dinheiro sobrou?",
+  "alternativas": [
+   "R$ 90,00",
+   "R$ 50,00",
+   "R$ 60,00",
+   "R$ 30,00"
+  ]
+ },
+ {
+  "chave": "mt071",
+  "texto_base": "Numa pizza dividida em 8 pedaços iguais, Ana comeu 2/8 e Lia comeu 3/8.",
+  "enunciado": "Que fração da pizza as duas comeram juntas?",
+  "alternativas": [
+   "1/8",
+   "5/16",
+   "6/8",
+   "5/8"
+  ]
+ },
+ {
+  "chave": "mt072",
+  "texto_base": "De uma garrafa com 7/10 de suco, Tom bebeu 4/10.",
+  "enunciado": "Que fração de suco ficou na garrafa?",
+  "alternativas": [
+   "3/10",
+   "3/0",
+   "11/10",
+   "4/7"
+  ]
+ },
+ {
+  "chave": "mt073",
+  "texto_base": "Uma receita pede 1/2 xícara de açúcar e 1/4 de xícara de leite em pó.",
+  "enunciado": "Quantas xícaras são, ao todo?",
+  "alternativas": [
+   "2/4",
+   "2/6",
+   "1/6",
+   "3/4"
+  ]
+ },
+ {
+  "chave": "mt074",
+  "texto_base": "Paulo pintou 1/3 de um muro de manhã e 1/2 à tarde.",
+  "enunciado": "Que fração do muro falta pintar?",
+  "alternativas": [
+   "3/5",
+   "5/6",
+   "2/5",
+   "1/6"
+  ]
+ },
+ {
+  "chave": "mt075",
+  "texto_base": "Carla escreveu: 1/2 + 1/3 = 2/5.",
+  "enunciado": "Qual argumento mostra que a conta está errada?",
+  "alternativas": [
+   "Não dá para somar frações de denominadores diferentes",
+   "O certo é 1/2 + 1/3 = 2/6",
+   "O certo é 1/2 + 1/3 = 1/5",
+   "2/5 é menor que 1/2, mas somar 1/3 a 1/2 tem de dar mais que 1/2"
+  ]
+ },
+ {
+  "chave": "mt081",
+  "texto_base": "Na cantina, Duda comprou um suco de R$ 3,50 e um salgado de R$ 4,75.",
+  "enunciado": "Quanto ela gastou?",
+  "alternativas": [
+   "R$ 7,25",
+   "R$ 8,25",
+   "R$ 8,15",
+   "R$ 5,10"
+  ]
+ },
+ {
+  "chave": "mt082",
+  "texto_base": "O quilo do feijão custa R$ 8,40. Rita comprou 3 kg.",
+  "enunciado": "Quanto ela pagou?",
+  "alternativas": [
+   "R$ 11,40",
+   "R$ 24,12",
+   "R$ 25,20",
+   "R$ 2,80"
+  ]
+ },
+ {
+  "chave": "mt083",
+  "texto_base": "Quatro amigos dividiram igualmente uma conta de R$ 58,00.",
+  "enunciado": "Quanto cada um pagou?",
+  "alternativas": [
+   "R$ 15,00",
+   "R$ 14,05",
+   "R$ 145,00",
+   "R$ 14,50"
+  ]
+ },
+ {
+  "chave": "mt084",
+  "texto_base": "Um pacote de 2 kg de arroz custa R$ 11,80 e um de 5 kg custa R$ 27,50.",
+  "enunciado": "Qual sai mais barato por quilo, e quanto custa o quilo nele?",
+  "alternativas": [
+   "O de 5 kg, com o quilo a R$ 5,50",
+   "O de 2 kg, com o quilo a R$ 5,90",
+   "O de 5 kg, com o quilo a R$ 5,90",
+   "O de 2 kg, com o quilo a R$ 5,50"
+  ]
+ },
+ {
+  "chave": "mt085",
+  "texto_base": "Para somar 2,5 + 1,25, Gil armou a conta alinhando os números pela direita e achou 1,50.",
+  "enunciado": "Qual é o erro de Gil e qual é o resultado certo?",
+  "alternativas": [
+   "Ele não alinhou as vírgulas; o certo é 3,75",
+   "Ele errou o \"vai 1\"; o certo é 1,75",
+   "Ele não errou; o certo é 1,50",
+   "Ele deveria ter multiplicado; o certo é 3,125"
+  ]
+ },
+ {
+  "chave": "mt091",
+  "texto_base": "Uma blusa custa R$ 80,00 e está com 50% de desconto.",
+  "enunciado": "Qual é o valor do desconto?",
+  "alternativas": [
+   "R$ 8,00",
+   "R$ 50,00",
+   "R$ 30,00",
+   "R$ 40,00"
+  ]
+ },
+ {
+  "chave": "mt092",
+  "texto_base": "Numa turma de 40 alunos, 25% usam óculos.",
+  "enunciado": "Quantos alunos usam óculos?",
+  "alternativas": [
+   "25",
+   "10",
+   "15",
+   "4"
+  ]
+ },
+ {
+  "chave": "mt093",
+  "texto_base": "Um tênis custa R$ 150,00 e está com 20% de desconto.",
+  "enunciado": "Quanto ele custa com o desconto?",
+  "alternativas": [
+   "R$ 30,00",
+   "R$ 130,00",
+   "R$ 120,00",
+   "R$ 148,00"
+  ]
+ },
+ {
+  "chave": "mt094",
+  "texto_base": "Uma pesquisa com 200 alunos mostrou que 30% preferem futebol e 15% preferem vôlei.",
+  "enunciado": "Quantos alunos a mais preferem futebol do que vôlei?",
+  "alternativas": [
+   "60",
+   "15",
+   "30",
+   "90"
+  ]
+ },
+ {
+  "chave": "mt095",
+  "texto_base": "Loja P: \"Caderno de R$ 10,00 com 20% de desconto.\"\n  Loja Q: \"Leve 5 cadernos de R$ 10,00 e pague 4.\"",
+  "enunciado": "Para quem vai comprar 5 cadernos, qual oferta é melhor?",
+  "alternativas": [
+   "A loja P, que sai por R$ 30,00",
+   "A loja P, porque 20% é muito desconto",
+   "A loja Q, porque dá um caderno de graça",
+   "As duas dão o mesmo total, R$ 40,00"
+  ]
+ },
+ {
+  "chave": "mt101",
+  "texto_base": "Uma balança de pratos está equilibrada, com 3 laranjas iguais num prato e 6 limões iguais no outro.",
+  "enunciado": "Se tirarmos 1 laranja de um lado, o que precisa sair do outro para a balança continuar equilibrada?",
+  "alternativas": [
+   "2 limões",
+   "1 limão",
+   "3 limões",
+   "Nada"
+  ]
+ },
+ {
+  "chave": "mt102",
+  "texto_base": "Complete a igualdade: 12 + 5 = __ + 8.",
+  "enunciado": "Qual número completa a igualdade?",
+  "alternativas": [
+   "9",
+   "17",
+   "25",
+   "13"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Complete a igualdade: 3 × 8 = 48 ÷ __.",
+  "enunciado": "Qual número completa a igualdade?",
+  "alternativas": [
+   "2",
+   "24",
+   "6",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt104",
+  "texto_base": "Sabe-se que 25 + 17 = 42.",
+  "enunciado": "Qual destas igualdades também é verdadeira?",
+  "alternativas": [
+   "(25 + 17) × 2 = 42",
+   "25 + 17 + 8 = 42",
+   "25 + 17 = 42 + 8",
+   "25 + 17 + 8 = 42 + 8"
+  ]
+ },
+ {
+  "chave": "mt105",
+  "texto_base": "Numa balança equilibrada, um prato tem uma caixa e 3 pesos de 1 kg; o outro tem 8 pesos de 1 kg.",
+  "enunciado": "Quanto pesa a caixa?",
+  "alternativas": [
+   "11 kg",
+   "5 kg",
+   "8 kg",
+   "3 kg"
+  ]
+ },
+ {
+  "chave": "mt111",
+  "texto_base": "Gabi e Rui dividiram 15 bombons na regra \"1 para Gabi, 2 para Rui\", até acabar.",
+  "enunciado": "Quantos bombons Rui recebeu?",
+  "alternativas": [
+   "10",
+   "5",
+   "7",
+   "2"
+  ]
+ },
+ {
+  "chave": "mt112",
+  "texto_base": "Numa partilha, para cada 2 reais de Ana, Beto recebe 3 reais.",
+  "enunciado": "Que fração do total Ana recebe?",
+  "alternativas": [
+   "2/3",
+   "2/5",
+   "3/5",
+   "1/2"
+  ]
+ },
+ {
+  "chave": "mt113",
+  "texto_base": "Dois irmãos vão dividir um prêmio de R$ 60,00 na razão de 2 para 3: o mais novo recebe 2 partes e o mais velho, 3 partes.",
+  "enunciado": "Quanto recebe o mais velho?",
+  "alternativas": [
+   "R$ 36,00",
+   "R$ 24,00",
+   "R$ 30,00",
+   "R$ 20,00"
+  ]
+ },
+ {
+  "chave": "mt114",
+  "texto_base": "Uma tinta é feita com 1 lata de branco para cada 4 latas de azul. Para pintar a quadra, serão usadas 20 latas ao todo.",
+  "enunciado": "Quantas latas de branco serão usadas?",
+  "alternativas": [
+   "5",
+   "4",
+   "16",
+   "10"
+  ]
+ },
+ {
+  "chave": "mt115",
+  "texto_base": "Duas amigas dividiram o dinheiro de uma rifa na razão de 3 para 5. Quem ficou com a parte maior recebeu R$ 40,00.",
+  "enunciado": "Qual era o valor total da rifa?",
+  "alternativas": [
+   "R$ 80,00",
+   "R$ 24,00",
+   "R$ 64,00",
+   "R$ 120,00"
+  ]
+ },
+ {
+  "chave": "mt121",
+  "texto_base": "No plano cartesiano abaixo, está marcado o ponto P.",
+  "enunciado": "Quais são as coordenadas de P?",
+  "alternativas": [
+   "(2, 2)",
+   "(2, 4)",
+   "(4, 4)",
+   "(4, 2)"
+  ],
+  "figura": "figura-mt121.png"
+ },
+ {
+  "chave": "mt122",
+  "texto_base": "Num mapa desenhado no plano cartesiano, a escola fica no ponto (3, 5).",
+  "enunciado": "Como se chega à escola, saindo da origem (0, 0)?",
+  "alternativas": [
+   "Andando 5 unidades para a direita e 3 para cima",
+   "Andando 3 unidades para a direita e 5 para cima",
+   "Andando 3 unidades para cima e 5 para a direita",
+   "Andando 8 unidades para a direita"
+  ]
+ },
+ {
+  "chave": "mt123",
+  "texto_base": "Os pontos P(1, 1), Q(5, 1) e R(5, 4) são três vértices de um retângulo.",
+  "enunciado": "Quais são as coordenadas do quarto vértice?",
+  "alternativas": [
+   "(4, 5)",
+   "(4, 1)",
+   "(5, 5)",
+   "(1, 4)"
+  ],
+  "figura": "figura-mt123.png"
+ },
+ {
+  "chave": "mt124",
+  "texto_base": "No plano cartesiano, um robô está no ponto (2, 3). Ele anda 4 unidades para a direita e 1 para cima.",
+  "enunciado": "Em que ponto ele para?",
+  "alternativas": [
+   "(4, 1)",
+   "(3, 7)",
+   "(6, 3)",
+   "(6, 4)"
+  ]
+ },
+ {
+  "chave": "mt125",
+  "texto_base": "Os pontos (1, 2), (3, 2) e (5, 2) foram marcados no plano cartesiano.",
+  "enunciado": "O que eles têm em comum?",
+  "alternativas": [
+   "Estão todos na mesma linha horizontal, na altura y = 2",
+   "Estão todos na mesma linha vertical",
+   "Estão todos sobre o eixo x",
+   "Formam um triângulo"
+  ]
+ },
+ {
+  "chave": "mt131",
+  "texto_base": "Um dado tem a forma de um cubo.",
+  "enunciado": "Quantas faces, arestas e vértices tem um cubo?",
+  "alternativas": [
+   "6 faces, 6 arestas e 6 vértices",
+   "6 faces, 8 arestas e 12 vértices",
+   "4 faces, 12 arestas e 8 vértices",
+   "6 faces, 12 arestas e 8 vértices"
+  ]
+ },
+ {
+  "chave": "mt132",
+  "texto_base": "Uma pirâmide tem a base quadrada.",
+  "enunciado": "Quantas faces ela tem?",
+  "alternativas": [
+   "4",
+   "5",
+   "8",
+   "6"
+  ]
+ },
+ {
+  "chave": "mt133",
+  "texto_base": "Um prisma tem a base em forma de triângulo, como uma barraca de camping.",
+  "enunciado": "Quantas arestas ele tem?",
+  "alternativas": [
+   "9",
+   "6",
+   "5",
+   "12"
+  ]
+ },
+ {
+  "chave": "mt134",
+  "texto_base": "Numa tabela, a turma anotou: prisma de base triangular, 6 vértices; base quadrada, 8 vértices; base pentagonal, 10 vértices.",
+  "enunciado": "Quantos vértices tem um prisma de base hexagonal (6 lados)?",
+  "alternativas": [
+   "6",
+   "11",
+   "12",
+   "18"
+  ]
+ },
+ {
+  "chave": "mt135",
+  "texto_base": "Uma pirâmide tem 7 faces ao todo.",
+  "enunciado": "Qual é a forma da base dessa pirâmide?",
+  "alternativas": [
+   "Pentágono (5 lados)",
+   "Heptágono (7 lados)",
+   "Hexágono (6 lados)",
+   "Quadrado"
+  ]
+ },
+ {
+  "chave": "mt141",
+  "texto_base": "Polígono é uma figura plana fechada, formada só por segmentos de reta.",
+  "enunciado": "Qual destas figuras é um polígono?",
+  "alternativas": [
+   "Uma figura em forma de letra \"c\"",
+   "Um círculo",
+   "Um hexágono",
+   "Uma figura com um lado curvo"
+  ]
+ },
+ {
+  "chave": "mt142",
+  "texto_base": "Um triângulo tem lados de 5 cm, 5 cm e 3 cm.",
+  "enunciado": "Como ele se classifica quanto aos lados?",
+  "alternativas": [
+   "Retângulo",
+   "Equilátero",
+   "Escaleno",
+   "Isósceles"
+  ]
+ },
+ {
+  "chave": "mt143",
+  "texto_base": "Um triângulo tem um ângulo de 90° e lados de 3 cm, 4 cm e 5 cm.",
+  "enunciado": "Como ele se classifica quanto aos ângulos e quanto aos lados?",
+  "alternativas": [
+   "Acutângulo e escaleno",
+   "Retângulo e isósceles",
+   "Retângulo e escaleno",
+   "Obtusângulo e equilátero"
+  ]
+ },
+ {
+  "chave": "mt144",
+  "texto_base": "Uma placa de trânsito de \"pare\" tem a forma de um polígono regular de 8 lados.",
+  "enunciado": "Quantos vértices tem esse polígono?",
+  "alternativas": [
+   "8",
+   "16",
+   "4",
+   "6"
+  ]
+ },
+ {
+  "chave": "mt145",
+  "texto_base": "Na turma, combinou-se: triângulo isósceles é o que tem pelo menos dois lados iguais. Duda disse: \"Todo triângulo equilátero também é isósceles.\"",
+  "enunciado": "Duda está certa?",
+  "alternativas": [
+   "Sim: todo triângulo é isósceles",
+   "Não: o isósceles tem só dois lados iguais e o equilátero tem três",
+   "Não: o equilátero é sempre retângulo",
+   "Sim: o equilátero tem três lados iguais, então tem pelo menos dois lados iguais"
+  ]
+ },
+ {
+  "chave": "mt151",
+  "texto_base": "Um quadrilátero tem quatro lados iguais e quatro ângulos retos.",
+  "enunciado": "Que quadrilátero é esse?",
+  "alternativas": [
+   "Retângulo que não é quadrado",
+   "Trapézio",
+   "Quadrado",
+   "Losango que não é quadrado"
+  ]
+ },
+ {
+  "chave": "mt152",
+  "texto_base": "Duas ruas paralelas nunca se encontram, e duas ruas perpendiculares se cruzam formando ângulos retos.",
+  "enunciado": "Num retângulo, como são os lados vizinhos?",
+  "alternativas": [
+   "Paralelos",
+   "Perpendiculares",
+   "Iguais sempre",
+   "Curvos"
+  ]
+ },
+ {
+  "chave": "mt153",
+  "texto_base": "Um quadrilátero tem os lados opostos paralelos, os quatro lados iguais, dois ângulos de 60° e dois de 120°.",
+  "enunciado": "Que quadrilátero é esse?",
+  "alternativas": [
+   "Retângulo",
+   "Quadrado",
+   "Losango",
+   "Trapézio"
+  ]
+ },
+ {
+  "chave": "mt154",
+  "texto_base": "Um trapézio é um quadrilátero com apenas um par de lados paralelos.",
+  "enunciado": "Qual destas figuras pode ser um trapézio?",
+  "alternativas": [
+   "Um retângulo",
+   "Um quadrado",
+   "Um quadrilátero com a base de cima menor que a de baixo, as duas paralelas, e os lados inclinados",
+   "Um losango"
+  ]
+ },
+ {
+  "chave": "mt155",
+  "texto_base": "Lembre: retângulo é o quadrilátero com quatro ângulos retos, e losango é o quadrilátero com quatro lados iguais. Na aula, três alunos disseram: Ana: \"Todo quadrado é retângulo.\" Bia: \"Todo retângulo é quadrado.\" Caio: \"Todo quadrado é losango.\"",
+  "enunciado": "Quem está certo?",
+  "alternativas": [
+   "Ana e Caio",
+   "Só Ana",
+   "Só Bia",
+   "Os três"
+  ]
+ },
+ {
+  "chave": "mt161",
+  "texto_base": "Uma pessoa de frente para a escola dá meia volta.",
+  "enunciado": "Quantos graus ela girou?",
+  "alternativas": [
+   "360°",
+   "90°",
+   "180°",
+   "45°"
+  ]
+ },
+ {
+  "chave": "mt162",
+  "texto_base": "O canto de uma folha de caderno forma um ângulo reto.",
+  "enunciado": "Um ângulo de 120° é:",
+  "alternativas": [
+   "agudo, mais fechado que o canto do caderno",
+   "obtuso, mais aberto que o canto do caderno",
+   "reto",
+   "raso, igual a meia volta"
+  ]
+ },
+ {
+  "chave": "mt163",
+  "texto_base": "O ponteiro dos minutos de um relógio dá uma volta completa em 60 minutos.",
+  "enunciado": "Quantos graus ele gira em 15 minutos?",
+  "alternativas": [
+   "90°",
+   "15°",
+   "180°",
+   "60°"
+  ]
+ },
+ {
+  "chave": "mt164",
+  "texto_base": "Ao medir um ângulo agudo com o transferidor, Léo leu 110°.",
+  "enunciado": "O que provavelmente aconteceu?",
+  "alternativas": [
+   "Ele mediu certo, porque ângulo agudo passa de 90°",
+   "O ângulo mede mesmo 110°",
+   "Ele deveria ter somado 90°; o ângulo mede 200°",
+   "Ele leu a escala errada do transferidor; o ângulo mede 70°"
+  ]
+ },
+ {
+  "chave": "mt165",
+  "texto_base": "Num relógio de ponteiros, são exatamente 4 horas.",
+  "enunciado": "Qual é o menor ângulo entre os ponteiros?",
+  "alternativas": [
+   "240°",
+   "40°",
+   "90°",
+   "120°"
+  ]
+ },
+ {
+  "chave": "mt171",
+  "texto_base": "Uma corda tem 3 metros.",
+  "enunciado": "Quantos centímetros tem a corda?",
+  "alternativas": [
+   "3 cm",
+   "30 cm",
+   "3 000 cm",
+   "300 cm"
+  ]
+ },
+ {
+  "chave": "mt172",
+  "texto_base": "O ônibus saiu de Arapiraca às 7h40 e chegou a Maceió às 9h25.",
+  "enunciado": "Quanto tempo durou a viagem?",
+  "alternativas": [
+   "2 h 45 min",
+   "2 h 15 min",
+   "1 h 45 min",
+   "1 h 15 min"
+  ]
+ },
+ {
+  "chave": "mt173",
+  "texto_base": "Uma receita de bolo usa 750 g de farinha. A mãe de Rui vai fazer 4 bolos.",
+  "enunciado": "Quantos quilos de farinha ela vai usar?",
+  "alternativas": [
+   "0,3 kg",
+   "30 kg",
+   "3 kg",
+   "3 000 kg"
+  ]
+ },
+ {
+  "chave": "mt174",
+  "texto_base": "Uma garrafa tem 1,5 litro de refrigerante. Ana serviu copos de 250 mL.",
+  "enunciado": "Quantos copos ela encheu?",
+  "alternativas": [
+   "15",
+   "4",
+   "60",
+   "6"
+  ]
+ },
+ {
+  "chave": "mt175",
+  "texto_base": "Um canteiro retangular tem 3 m de largura e 5 m de comprimento. Cada metro quadrado precisa de 2 kg de adubo.",
+  "enunciado": "Quantos quilos de adubo são necessários?",
+  "alternativas": [
+   "10 kg",
+   "16 kg",
+   "15 kg",
+   "30 kg"
+  ]
+ },
+ {
+  "chave": "mt181",
+  "texto_base": "Na malha quadriculada, um quadrado tem lado de 2 quadradinhos.",
+  "enunciado": "Quantos quadradinhos cabem dentro dele?",
+  "alternativas": [
+   "4",
+   "8",
+   "2",
+   "6"
+  ],
+  "figura": "figura-mt181.png"
+ },
+ {
+  "chave": "mt182",
+  "texto_base": "Um quadrado tem 3 cm de lado. Outro quadrado tem 6 cm de lado.",
+  "enunciado": "O que acontece com o perímetro quando o lado passa de 3 cm para 6 cm?",
+  "alternativas": [
+   "Aumenta só 3 cm",
+   "Quadruplica: passa de 12 cm para 48 cm",
+   "Fica igual",
+   "Dobra: passa de 12 cm para 24 cm"
+  ]
+ },
+ {
+  "chave": "mt183",
+  "texto_base": "Um canteiro quadrado tem lado de 2 m. A escola vai fazer outro canteiro quadrado com o dobro do lado.",
+  "enunciado": "Quantas vezes a área do novo canteiro é maior?",
+  "alternativas": [
+   "2 vezes",
+   "4 vezes",
+   "8 vezes",
+   "É igual"
+  ]
+ },
+ {
+  "chave": "mt184",
+  "texto_base": "Na malha, um desenho de casinha tem 3 quadradinhos de largura e 4 de altura. Bia vai ampliar o desenho, dobrando as medidas.",
+  "enunciado": "Quais serão a largura e a altura do desenho ampliado?",
+  "alternativas": [
+   "9 e 16 quadradinhos",
+   "5 e 6 quadradinhos",
+   "6 e 4 quadradinhos",
+   "6 e 8 quadradinhos"
+  ]
+ },
+ {
+  "chave": "mt185",
+  "texto_base": "Rui disse: \"Se eu triplicar o lado de um quadrado, a área também triplica.\"",
+  "enunciado": "Rui está certo?",
+  "alternativas": [
+   "Não: a área fica 6 vezes maior",
+   "Sim: tudo triplica junto",
+   "Não: a área fica 9 vezes maior, porque os dois lados triplicam",
+   "Não: a área continua igual"
+  ]
+ },
+ {
+  "chave": "mt191",
+  "texto_base": "Uma caixa tem 3 bolas vermelhas e 2 azuis, todas iguais ao toque. Sorteia-se uma bola sem olhar.",
+  "enunciado": "Qual é a probabilidade de sair uma bola azul?",
+  "alternativas": [
+   "1/2",
+   "2/3",
+   "3/5",
+   "2/5"
+  ]
+ },
+ {
+  "chave": "mt192",
+  "texto_base": "Lança-se um dado comum, de 6 faces numeradas de 1 a 6.",
+  "enunciado": "Qual é a probabilidade de sair o número 6?",
+  "alternativas": [
+   "6/6",
+   "1/6",
+   "1/2",
+   "6"
+  ]
+ },
+ {
+  "chave": "mt193",
+  "texto_base": "Num sorteio, há 20 papéis com os nomes dos alunos da turma: 12 meninas e 8 meninos.",
+  "enunciado": "Qual é a probabilidade de sair o nome de um menino, em porcentagem?",
+  "alternativas": [
+   "60%",
+   "8%",
+   "40%",
+   "80%"
+  ]
+ },
+ {
+  "chave": "mt194",
+  "texto_base": "Uma roleta está dividida em 8 partes iguais: 4 azuis, 3 verdes e 1 amarela.",
+  "enunciado": "Qual afirmação está correta?",
+  "alternativas": [
+   "Amarelo é impossível",
+   "A chance de sair amarelo é 1/3",
+   "Verde e azul têm a mesma chance",
+   "A chance de sair azul é 1/2"
+  ]
+ },
+ {
+  "chave": "mt195",
+  "texto_base": "Lia jogou uma moeda 10 vezes e saiu cara 7 vezes. Ela concluiu: \"A moeda tem 7/10 de chance de dar cara.\"",
+  "enunciado": "O que se pode dizer sobre a conclusão de Lia?",
+  "alternativas": [
+   "Com poucos lançamentos, a frequência pode se afastar de 1/2; seria preciso lançar muitas vezes",
+   "Ela está certa, porque 7 de 10 é 7/10",
+   "A moeda está viciada com certeza",
+   "Na próxima vez vai sair coroa, para compensar"
+  ]
+ },
+ {
+  "chave": "mt201",
+  "texto_base": "O gráfico mostra o lixo recolhido na escola em uma semana.",
+  "enunciado": "Em que dia foi recolhido mais lixo?",
+  "alternativas": [
+   "Quarta-feira",
+   "Sexta-feira",
+   "Segunda-feira",
+   "Terça-feira"
+  ],
+  "figura": "figura-mt201.png"
+ },
+ {
+  "chave": "mt202",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola.",
+  "enunciado": "O que o eixo vertical do gráfico informa?",
+  "alternativas": [
+   "A quantidade de lixo, em quilogramas",
+   "Os dias da semana",
+   "O número de alunos",
+   "A hora da coleta"
+  ],
+  "figura": "figura-mt202.png"
+ },
+ {
+  "chave": "mt203",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola.",
+  "enunciado": "Quantos quilos de lixo foram recolhidos na semana toda?",
+  "alternativas": [
+   "5 kg",
+   "16 kg",
+   "50 kg",
+   "60 kg"
+  ],
+  "figura": "figura-mt203.png"
+ },
+ {
+  "chave": "mt204",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola.",
+  "enunciado": "Quantos quilos a mais foram recolhidos na quarta do que na terça?",
+  "alternativas": [
+   "16 kg",
+   "24 kg",
+   "2 kg",
+   "8 kg"
+  ],
+  "figura": "figura-mt204.png"
+ },
+ {
+  "chave": "mt205",
+  "texto_base": "Observe o gráfico do lixo recolhido na escola. Um aluno concluiu: \"O lixo aumentou todos os dias da semana.\"",
+  "enunciado": "A conclusão está correta?",
+  "alternativas": [
+   "Não: houve dias de queda, como de segunda para terça e de quarta para quinta",
+   "Sim: a sexta teve mais lixo que a segunda",
+   "Sim: o total da semana foi alto",
+   "Não: o lixo diminuiu todos os dias"
+  ],
+  "figura": "figura-mt205.png"
+ }
+]

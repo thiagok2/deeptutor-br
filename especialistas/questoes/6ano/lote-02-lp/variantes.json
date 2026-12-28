@@ -1,0 +1,268 @@
+[
+ {
+  "chave": "lp063",
+  "id": "N6-LP-063",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF67LP04",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Notícia: \"A nova creche do bairro tem capacidade para 120 crianças. 'É a melhor notícia do ano', disse uma mãe.\n  A creche funciona das 7h às 17h.\"",
+  "enunciado": "Qual trecho apresenta uma opinião?",
+  "alternativas": [
+   "\"Funciona das 7h às 17h\"",
+   "\"Tem capacidade para 120 crianças\"",
+   "\"É a melhor notícia do ano\"",
+   "\"A nova creche do bairro\""
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF67LP04 (nível 2: no caminho). A fala da mãe é uma avaliação dela (C). B e A são dados que podem ser conferidos. D só nomeia o assunto."
+ },
+ {
+  "chave": "lp094",
+  "id": "N6-LP-094",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Verso: \"O rato roeu a rede rasgada do rio.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima no fim dos versos",
+   "A repetição do som de \"r\" (aliteração)",
+   "Repetição de uma palavra inteira"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 2: no caminho). Rato, roeu, rede, rasgada, rio: o som de \"r\" se repete (C). B: é um verso só. A: nenhuma palavra imita um som. D: nenhuma palavra se repete."
+ },
+ {
+  "chave": "lp124",
+  "id": "N6-LP-124",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP12",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "O peixe-boi vive no litoral de Alagoas. O mamífero pode passar até seis horas por dia se alimentando. Esse gigante\n  gentil está ameaçado de extinção.",
+  "enunciado": "As expressões \"O mamífero\" e \"Esse gigante gentil\" retomam:",
+  "alternativas": [
+   "duas espécies diferentes",
+   "o litoral de Alagoas",
+   "o peixe-boi",
+   "as seis horas"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06LP12 (nível 2: no caminho). As duas expressões são sinônimos usados para não repetir \"peixe-boi\" (C). B é o lugar. A confunde retomada com novo referente. D é tempo."
+ },
+ {
+  "chave": "lp125",
+  "id": "N6-LP-125",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP12",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Trecho de conto, em discurso direto:\n  — Não vou! — gritou Tina, batendo a porta.\n  Reescrita em discurso indireto: Tina disse que não ia.",
+  "enunciado": "O que se perde na reescrita em discurso indireto?",
+  "alternativas": [
+   "A força da fala: o grito e a raiva de Tina",
+   "A informação de que Tina não ia",
+   "O nome da personagem",
+   "Nada: as duas versões têm o mesmo efeito"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF06LP12 (nível 3: avançando). A reescrita mantém o conteúdo, mas troca \"gritou\" por \"disse\" e apaga a porta batida (A). B e C continuam na reescrita. D ignora a perda."
+ },
+ {
+  "chave": "lp143",
+  "id": "N6-LP-143",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP04",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Amanhã nós visitaremos o museu.\"",
+  "enunciado": "O verbo \"visitaremos\" está em que pessoa e em que tempo?",
+  "alternativas": [
+   "3ª pessoa do singular, futuro",
+   "3ª pessoa do plural, passado",
+   "1ª pessoa do singular, presente",
+   "1ª pessoa do plural, futuro"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06LP04 (nível 2: no caminho). \"Nós\" é 1ª pessoa do plural, e \"amanhã\" e a terminação \"-remos\" indicam futuro (D). B, C e A erram a pessoa, o tempo ou os dois."
+ },
+ {
+  "chave": "lp144",
+  "id": "N6-LP-144",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP04",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Comprei um sapatão para o meu irmão e um sapatinho para o bebê.\"",
+  "enunciado": "O que as terminações \"-ão\" e \"-inho\" indicam nessas palavras?",
+  "alternativas": [
+   "O tempo: passado e futuro",
+   "O gênero: masculino e feminino",
+   "O número: singular e plural",
+   "O grau: aumentativo e diminutivo"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF06LP04 (nível 2: no caminho). \"-ão\" aumenta e \"-inho\" diminui o tamanho (D). B e C são outras flexões do substantivo. A é flexão do verbo."
+ },
+ {
+  "chave": "lp173",
+  "id": "N6-LP-173",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP07",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Período: \"Corri, tropecei, levantei, continuei.\"",
+  "enunciado": "Como as orações desse período estão ligadas?",
+  "alternativas": [
+   "Pela palavra \"mas\"",
+   "Pela palavra \"e\"",
+   "Por vírgulas, sem palavras de ligação",
+   "Não há orações no período"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF06LP07 (nível 2: no caminho). São quatro orações separadas só por vírgulas (C). B e A apontam conectivos que não aparecem. D ignora os verbos."
+ },
+ {
+  "chave": "lp174",
+  "id": "N6-LP-174",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP08",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Período: \"Quando o sinal tocou, os alunos saíram correndo para o recreio.\"",
+  "enunciado": "Qual é o verbo de cada oração do período?",
+  "alternativas": [
+   "\"sinal\" e \"alunos\"",
+   "\"tocou\" e \"saíram\"",
+   "\"correndo\" e \"recreio\"",
+   "só \"saíram\""
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06LP08 (nível 2: no caminho). As duas orações se organizam em torno de \"tocou\" e \"saíram\" (B). A são substantivos. C mistura uma forma verbal que acompanha \"saíram\" com um substantivo. D esquece a primeira oração."
+ },
+ {
+  "chave": "lp193",
+  "id": "N6-LP-193",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF67LP35",
+  "nivel": 2,
+  "bloom": "ENTENDER",
+  "texto_base": "Palavras: \"pedreiro\", \"couve-flor\", \"infeliz\", \"pontapé\".",
+  "enunciado": "Quais são formadas por derivação, com prefixo ou sufixo?",
+  "alternativas": [
+   "pedreiro e pontapé",
+   "couve-flor e pontapé",
+   "pedreiro e infeliz",
+   "todas"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF67LP35 (nível 2: no caminho). \"Pedr-\" + \"-eiro\" e \"in-\" + \"feliz\" acrescentam afixos (C). B são compostas. A mistura uma derivada e uma composta. D ignora a diferença."
+ },
+ {
+  "chave": "lp204",
+  "id": "N6-LP-204",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 2,
+  "bloom": "AVALIAR",
+  "texto_base": "Numa apresentação, um aluno de Santana do Ipanema disse \"arretado\", e um colega de outra cidade riu.",
+  "enunciado": "Qual é a atitude mais adequada diante dessa situação?",
+  "alternativas": [
+   "Entender que \"arretado\" faz parte da variedade nordestina e não merece riso",
+   "Dizer que o aluno falou errado",
+   "Pedir que o aluno pare de usar palavras da sua região",
+   "Rir junto, porque é só uma brincadeira"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 2: no caminho). Rir do jeito de falar de alguém é preconceito linguístico (A). B, C e D tratam a variedade regional como erro ou motivo de piada."
+ },
+ {
+  "chave": "lp035",
+  "id": "N6-LP-035",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF06LP02",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "A cantina da escola vai fechar. A turma do 6º ano quer publicar no jornal da cidade um texto em que um aluno, assinando\n  o nome, diz o que pensa sobre o fechamento e pede que a decisão seja revista, sem usar humor.",
+  "enunciado": "Qual gênero atende melhor ao que a turma quer?",
+  "alternativas": [
+   "Notícia",
+   "Carta do leitor",
+   "Charge",
+   "Entrevista"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF06LP02 (nível 3: avançando). A carta do leitor traz a opinião assinada de quem lê o jornal e pode fazer pedidos (B). A informa o fato, sem a opinião do aluno. C daria opinião, mas com humor e desenho. D traria as respostas de alguém a perguntas de um jornalista, e não o texto do próprio aluno."
+ },
+ {
+  "chave": "lp103",
+  "id": "N6-LP-103",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP42",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "As abelhas são essenciais para a produção de alimentos. Ao voar de flor em flor, levam o pólen de uma planta para outra,\n  o que permite que as plantas formem frutos. Sem elas, frutas como a acerola e o maracujá ficariam raras.",
+  "enunciado": "Por que o texto cita a acerola e o maracujá?",
+  "alternativas": [
+   "Para mostrar que as abelhas só visitam essas frutas",
+   "Para ensinar a plantar essas frutas",
+   "Para dar exemplos conhecidos do leitor que mostram a importância das abelhas",
+   "Para contar uma história sobre um pomar"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP42 (nível 2: no caminho). Textos de divulgação usam exemplos do dia a dia para tornar a explicação concreta (C). B não aparece no texto. A generaliza: são só exemplos. D: o texto não é narrativo."
+ },
+ {
+  "chave": "lp181",
+  "id": "N6-LP-181",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF67LP33",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Ana quer saber se a amiga irá à festa e escreveu a pergunta no bilhete, mas esqueceu a pontuação final: \"Você vai à\n  festa amanhã\"",
+  "enunciado": "Qual sinal deve terminar a frase de Ana?",
+  "alternativas": [
+   "Vírgula",
+   "Ponto final",
+   "Ponto de interrogação",
+   "Dois-pontos"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF67LP33 (nível 1: precisa de apoio). Ana está perguntando, então a frase pede ponto de interrogação (C). B serviria para uma afirmação. A e D não fecham frases."
+ },
+ {
+  "chave": "lp014",
+  "id": "N6-LP-014",
+  "componente": "LP",
+  "ano_avaliado": "6º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um filhote de tartaruga-marinha foi encontrado preso numa rede de pesca na praia de Jatiúca, em Maceió. Banhistas\n  chamaram o instituto de proteção, que soltou o animal no mar. Por causa do caso, o instituto vai fazer palestras com\n  pescadores da região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "O instituto vai fazer palestras com pescadores",
+   "O filhote estava preso numa rede",
+   "O fato aconteceu na praia de Jatiúca",
+   "O animal era um filhote de tartaruga-marinha"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 2: no caminho). As palestras vêm depois e por causa do caso (A). B é o próprio fato. C é o lugar. D identifica o animal, um dado do próprio fato."
+ }
+]

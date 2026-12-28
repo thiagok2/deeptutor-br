@@ -1,0 +1,82 @@
+[
+ {
+  "chave": "mt053",
+  "texto_base": "Na reta numérica abaixo, o intervalo de 0 a 1 foi dividido em 5 partes iguais, e o ponto P está na 3ª marca depois do 0.",
+  "enunciado": "Que número o ponto P representa?",
+  "alternativas": [
+   "2/5 = 0,4",
+   "3/5 = 0,35",
+   "3/5 = 0,6",
+   "5/3 = 1,6"
+  ],
+  "figura": "figura-mt053.png"
+ },
+ {
+  "chave": "mt105",
+  "texto_base": "Numa balança equilibrada, um prato tem 2 caixas iguais e 3 pesos de 1 kg; o outro prato tem 11 pesos de 1 kg.",
+  "enunciado": "Quanto pesa cada caixa?",
+  "alternativas": [
+   "8 kg",
+   "4 kg",
+   "7 kg",
+   "5,5 kg"
+  ]
+ },
+ {
+  "chave": "mt144",
+  "texto_base": "Um polígono tem 5 vértices, e todos os seus lados medem 12 cm.",
+  "enunciado": "Qual é o nome do polígono e qual é o seu perímetro?",
+  "alternativas": [
+   "Pentágono, 60 cm",
+   "Hexágono, 60 cm",
+   "Pentágono, 12 cm",
+   "Pentágono, 72 cm"
+  ]
+ },
+ {
+  "chave": "mt181",
+  "texto_base": "Na malha, há dois quadrados pintados: o da esquerda tem lado de 1 quadradinho, e o da direita tem lado de 2 quadradinhos.",
+  "enunciado": "Quantas vezes a área do quadrado da direita é maior que a do quadrado da esquerda?",
+  "alternativas": [
+   "4 vezes",
+   "2 vezes",
+   "8 vezes",
+   "É igual"
+  ],
+  "figura": "figura-mt181.png"
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Na balança da sala, Rui escreveu no quadro uma igualdade com um espaço vazio: 3 × 8 = 48 ÷ __ .",
+  "enunciado": "Que número deve ocupar o espaço para que os dois lados tenham o mesmo valor?",
+  "alternativas": [
+   "2",
+   "24",
+   "6",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt145",
+  "texto_base": "Na turma, combinou-se: triângulo isósceles é o que tem pelo menos dois lados iguais. Duda disse: \"Todo triângulo\n  equilátero também é isósceles.\"",
+  "enunciado": "Duda está certa?",
+  "alternativas": [
+   "Sim: todo triângulo é isósceles",
+   "Não: o isósceles tem só dois lados iguais e o equilátero tem três",
+   "Não: o equilátero é sempre retângulo",
+   "Sim: o equilátero tem três lados iguais, então tem pelo menos dois lados iguais"
+  ]
+ },
+ {
+  "chave": "mt204",
+  "texto_base": "No gráfico do lixo recolhido na escola, compare as colunas de quarta e de terça-feira.",
+  "enunciado": "Quantos quilos a mais foram recolhidos na quarta do que na terça?",
+  "alternativas": [
+   "16 kg",
+   "24 kg",
+   "2 kg",
+   "8 kg"
+  ],
+  "figura": "figura-mt204.png"
+ }
+]

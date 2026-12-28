@@ -1,0 +1,604 @@
+{
+ "lp011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp012": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp013": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp014": {
+  "resposta": "A",
+  "ambiguo": true,
+  "outras_corretas": [
+   "D"
+  ],
+  "obs": "O texto marca A com 'por causa do caso'; mas D (banhistas chamaram o instituto) também decorre do filhote ter sido achado preso, se o 'fato principal' for o encontro."
+ },
+ "lp015": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp021": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp022": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp023": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp025": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp031": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp032": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp033": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp034": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp035": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp041": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp042": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp043": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp044": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp045": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp051": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp053": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp054": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp055": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp061": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp062": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp063": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp065": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp071": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp073": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp074": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Parte 3 junta a busca (tensão) e o reencontro (solução); ok como clímax, mas aluno pode hesitar com a 2 (complicação)."
+ },
+ "lp075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp081": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp082": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp083": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp084": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp085": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp091": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp093": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp095": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp101": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp102": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp103": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp104": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp105": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp111": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp112": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp113": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp115": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp121": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp122": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp123": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp124": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp133": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp134": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp135": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp141": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp142": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp143": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp144": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp145": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp151": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp152": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp153": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp154": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp161": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp165": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp171": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp172": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp174": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp175": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp181": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp182": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp183": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp185": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp191": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp194": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp195": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp202": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp203": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp204": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ },
+ "lp205": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Única alternativa sustentada pelo texto/regra; distratores claramente errados."
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/mt-6ano/MT6-05-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Naturais e decimais: ler e comparar",
+   "habilidade": "EF06MA01 (com EF06MA02). Comparar, ordenar, ler e escrever naturais e decimais, inclusive na reta.",
+   "atividade_por_nivel": {
+    "apoio": "quadro de ordens com fichas: montar e ler números com zero no meio (3 050, 40 207).",
+    "caminho": "ordenar populações de cidades de Alagoas e preços com centavos; localizar decimais numa régua.",
+    "avancando": "achar um decimal entre 0,3 e 0,4 e explicar por que sempre existe outro entre dois decimais."
+   },
+   "questoes": [
+    "N6-MT-011",
+    "N6-MT-012",
+    "N6-MT-013",
+    "N6-MT-014",
+    "N6-MT-015"
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "As quatro operações com naturais",
+   "habilidade": "EF06MA03 (com EF06MA12). Resolver problemas com as quatro operações, estimando antes de calcular.",
+   "atividade_por_nivel": {
+    "apoio": "problemas de uma etapa com dinheiro de brincadeira; estimar o resultado antes de fazer a conta.",
+    "caminho": "problemas de duas etapas (compra parcelada, divisão de despesas) com conferência pela estimativa.",
+    "avancando": "achar o erro numa divisão com zero no quociente e explicar como a estimativa denuncia o erro."
+   },
+   "questoes": [
+    "N6-MT-021",
+    "N6-MT-022",
+    "N6-MT-023",
+    "N6-MT-024",
+    "N6-MT-025"
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Múltiplos, divisores e primos",
+   "habilidade": "EF06MA05 (com EF06MA04 e EF06MA06). Usar critérios de divisibilidade, primos e compostos, múltiplos e divisores.",
+   "atividade_por_nivel": {
+    "apoio": "separar tampinhas em grupos iguais e anotar quando não sobra nada (divisores de 12, 18, 20).",
+    "caminho": "critérios de divisibilidade por 2, 3, 5 e 10; crivo de Eratóstenes até 50.",
+    "avancando": "problemas de eventos que se repetem e de pacotes iguais; dizer se a resposta é múltiplo ou divisor."
+   },
+   "questoes": [
+    "N6-MT-031",
+    "N6-MT-032",
+    "N6-MT-033",
+    "N6-MT-034",
+    "N6-MT-035"
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Frações: partes e equivalência",
+   "habilidade": "EF06MA07. Compreender, comparar e ordenar frações; frações equivalentes.",
+   "atividade_por_nivel": {
+    "apoio": "tiras de papel dobradas em 2, 4 e 8 partes: pintar e comparar 1/2, 2/4 e 4/8.",
+    "caminho": "comparar frações com o mesmo numerador ou o mesmo denominador; achar frações equivalentes.",
+    "avancando": "ordenar frações quaisquer usando equivalentes e explicar o caminho."
+   },
+   "questoes": [
+    "N6-MT-041",
+    "N6-MT-042",
+    "N6-MT-043",
+    "N6-MT-044",
+    "N6-MT-045"
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "Fração e decimal",
+   "habilidade": "EF06MA08. Escrever o mesmo número como fração e como decimal e localizá-lo na reta.",
+   "atividade_por_nivel": {
+    "apoio": "dinheiro: 1/2 real = 0,50; 1/4 de real = 0,25; montar com moedas.",
+    "caminho": "transformar frações de denominador 10, 100, 2, 4 e 5 em decimais e marcar na reta de 0 a 2.",
+    "avancando": "comparar 3/5 e 0,58 e explicar por que a fração vira decimal pela divisão."
+   },
+   "questoes": [
+    "N6-MT-051",
+    "N6-MT-052",
+    "N6-MT-053",
+    "N6-MT-054",
+    "N6-MT-055"
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Fração de uma quantidade",
+   "habilidade": "EF06MA09. Calcular a fração de uma quantidade.",
+   "atividade_por_nivel": {
+    "apoio": "1/3 e 2/3 de 12 tampinhas, separando em grupos.",
+    "caminho": "frações de valores em dinheiro e de turmas (3/4 de 40 alunos).",
+    "avancando": "problemas de \"quanto sobrou\": gastou 1/4 do dinheiro e depois 1/3 do resto."
+   },
+   "questoes": [
+    "N6-MT-061",
+    "N6-MT-062",
+    "N6-MT-063",
+    "N6-MT-064",
+    "N6-MT-065"
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "Somar e subtrair frações",
+   "habilidade": "EF06MA10. Resolver problemas de adição e subtração de frações.",
+   "atividade_por_nivel": {
+    "apoio": "tiras de fração para somar 1/4 + 2/4 e 1/2 + 1/4.",
+    "caminho": "receitas com 1/2 e 1/3 de xícara: achar o denominador comum com as tiras e depois no papel.",
+    "avancando": "achar o erro em \"1/2 + 1/3 = 2/5\" e explicar com um desenho."
+   },
+   "questoes": [
+    "N6-MT-071",
+    "N6-MT-072",
+    "N6-MT-073",
+    "N6-MT-074",
+    "N6-MT-075"
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "Operações com decimais",
+   "habilidade": "EF06MA11. Resolver problemas com operações de decimais.",
+   "atividade_por_nivel": {
+    "apoio": "encarte de supermercado: somar dois preços e calcular o troco de uma nota de 20.",
+    "caminho": "preço por quilo (multiplicar decimal por natural) e divisão de conta entre amigos.",
+    "avancando": "comparar o preço do litro em embalagens diferentes e decidir qual compensa."
+   },
+   "questoes": [
+    "N6-MT-081",
+    "N6-MT-082",
+    "N6-MT-083",
+    "N6-MT-084",
+    "N6-MT-085"
+   ]
+  },
+  {
+   "numero": 9,
+   "titulo": "Porcentagem",
+   "habilidade": "EF06MA13. Resolver problemas de porcentagem pela proporcionalidade.",
+   "atividade_por_nivel": {
+    "apoio": "50%, 25% e 10% de 100, de 200 e de 40, com desenho de barras.",
+    "caminho": "descontos de encarte (10%, 20%, 30%) a partir dos 10%.",
+    "avancando": "comparar \"20% de desconto\" com \"leve 5, pague 4\" e explicar qual é melhor."
+   },
+   "questoes": [
+    "N6-MT-091",
+    "N6-MT-092",
+    "N6-MT-093",
+    "N6-MT-094",
+    "N6-MT-095"
+   ]
+  },
+  {
+   "numero": 10,
+   "titulo": "Igualdade e balança",
+   "habilidade": "EF06MA14. Reconhecer que a igualdade se mantém quando se faz o mesmo dos dois lados.",
+   "atividade_por_nivel": {
+    "apoio": "balança de pratos (ou desenho) com objetos: o que acontece se tirar um só de um lado?",
+    "caminho": "completar igualdades como 12 + 5 = __ + 8 e 3 × 4 = 24 ÷ __.",
+    "avancando": "descobrir o peso de uma caixa na balança equilibrada, tirando o mesmo dos dois pratos."
+   },
+   "questoes": [
+    "N6-MT-101",
+    "N6-MT-102",
+    "N6-MT-103",
+    "N6-MT-104",
+    "N6-MT-105"
+   ]
+  },
+  {
+   "numero": 11,
+   "titulo": "Partilha em partes desiguais",
+   "habilidade": "EF06MA15. Resolver problemas de partilha em duas partes desiguais.",
+   "atividade_por_nivel": {
+    "apoio": "dividir 15 tampinhas entre dois colegas na regra \"1 para mim, 2 para você\".",
+    "caminho": "dividir um prêmio de 60 reais entre dois irmãos na razão de 2 para 3.",
+    "avancando": "descobrir o total sabendo uma das partes e a razão (\"ganhou 24, que era 3 de cada 5 partes\")."
+   },
+   "questoes": [
+    "N6-MT-111",
+    "N6-MT-112",
+    "N6-MT-113",
+    "N6-MT-114",
+    "N6-MT-115"
+   ]
+  },
+  {
+   "numero": 12,
+   "titulo": "Plano cartesiano",
+   "habilidade": "EF06MA16. Associar pares ordenados a pontos do plano cartesiano.",
+   "atividade_por_nivel": {
+    "apoio": "batalha naval na malha: dizer e marcar pontos.",
+    "caminho": "marcar pontos e ligar para formar uma figura; escrever as coordenadas dos vértices.",
+    "avancando": "descobrir o quarto vértice de um retângulo dados três vértices."
+   },
+   "questoes": [
+    "N6-MT-121",
+    "N6-MT-122",
+    "N6-MT-123",
+    "N6-MT-124",
+    "N6-MT-125"
+   ]
+  },
+  {
+   "numero": 13,
+   "titulo": "Prismas e pirâmides",
+   "habilidade": "EF06MA17. Relacionar vértices, faces e arestas de prismas e pirâmides.",
+   "atividade_por_nivel": {
+    "apoio": "montar caixas com planificações e contar faces, arestas e vértices.",
+    "caminho": "completar a tabela de vários prismas e pirâmides e achar regularidades.",
+    "avancando": "descobrir quantas arestas tem um prisma de base com 8 lados, sem desenhar."
+   },
+   "questoes": [
+    "N6-MT-131",
+    "N6-MT-132",
+    "N6-MT-133",
+    "N6-MT-134",
+    "N6-MT-135"
+   ]
+  },
+  {
+   "numero": 14,
+   "titulo": "Polígonos e triângulos",
+   "habilidade": "EF06MA19 (com EF06MA18). Reconhecer polígonos e classificar triângulos por lados e ângulos.",
+   "atividade_por_nivel": {
+    "apoio": "separar figuras recortadas em polígonos e não polígonos; contar lados.",
+    "caminho": "classificar triângulos com régua e esquadro (equilátero, isósceles, escaleno; retângulo, acutângulo, obtusângulo).",
+    "avancando": "dizer se existe um triângulo retângulo equilátero e explicar."
+   },
+   "questoes": [
+    "N6-MT-141",
+    "N6-MT-142",
+    "N6-MT-143",
+    "N6-MT-144",
+    "N6-MT-145"
+   ]
+  },
+  {
+   "numero": 15,
+   "titulo": "Quadriláteros",
+   "habilidade": "EF06MA20 (com EF06MA22). Classificar quadriláteros e traçar paralelas e perpendiculares.",
+   "atividade_por_nivel": {
+    "apoio": "achar lados paralelos em figuras recortadas, com régua e esquadro.",
+    "caminho": "classificar quadriláteros num diagrama (trapézio, paralelogramo, retângulo, losango, quadrado).",
+    "avancando": "responder e justificar: \"todo quadrado é losango?\", \"todo retângulo é quadrado?\"."
+   },
+   "questoes": [
+    "N6-MT-151",
+    "N6-MT-152",
+    "N6-MT-153",
+    "N6-MT-154",
+    "N6-MT-155"
+   ]
+  },
+  {
+   "numero": 16,
+   "titulo": "Ângulos",
+   "habilidade": "EF06MA27 (com EF06MA25 e EF06MA26). Reconhecer ângulos como giro e medir com transferidor.",
+   "atividade_por_nivel": {
+    "apoio": "giros com o corpo (um quarto de volta, meia volta) e o canto do caderno como ângulo reto.",
+    "caminho": "medir ângulos com transferidor e classificar em agudo, reto e obtuso.",
+    "avancando": "ângulo entre os ponteiros do relógio em várias horas."
+   },
+   "questoes": [
+    "N6-MT-161",
+    "N6-MT-162",
+    "N6-MT-163",
+    "N6-MT-164",
+    "N6-MT-165"
+   ]
+  },
+  {
+   "numero": 17,
+   "titulo": "Medidas do dia a dia",
+   "habilidade": "EF06MA24. Resolver problemas com medidas de comprimento, massa, tempo, capacidade e área.",
+   "atividade_por_nivel": {
+    "apoio": "medir objetos da sala com régua e trena; converter metros em centímetros.",
+    "caminho": "horários do ônibus (duração de viagens) e receitas (gramas e quilos, mililitros e litros).",
+    "avancando": "problemas de várias etapas com conversão de unidades."
+   },
+   "questoes": [
+    "N6-MT-171",
+    "N6-MT-172",
+    "N6-MT-173",
+    "N6-MT-174",
+    "N6-MT-175"
+   ]
+  },
+  {
+   "numero": 18,
+   "titulo": "Ampliar e reduzir: perímetro e área",
+   "habilidade": "EF06MA29 (com EF06MA21). Ver o que muda no perímetro e na área ao ampliar ou reduzir.",
+   "atividade_por_nivel": {
+    "apoio": "desenhar na malha quadrados de lado 1, 2 e 3 e contar quadradinhos.",
+    "caminho": "tabela lado × perímetro × área; perceber que o perímetro dobra e a área quadruplica.",
+    "avancando": "ampliar um desenho na malha e prever a área antes de contar."
+   },
+   "questoes": [
+    "N6-MT-181",
+    "N6-MT-182",
+    "N6-MT-183",
+    "N6-MT-184",
+    "N6-MT-185"
+   ]
+  },
+  {
+   "numero": 19,
+   "titulo": "Probabilidade",
+   "habilidade": "EF06MA30. Calcular a probabilidade de um evento e comparar com a frequência.",
+   "atividade_por_nivel": {
+    "apoio": "sorteio de papéis numa caixa: quais resultados podem sair?",
+    "caminho": "probabilidade no dado e na roleta como fração; lançar 30 vezes e comparar.",
+    "avancando": "montar uma roleta em que a chance do azul seja 1/4 e testar."
+   },
+   "questoes": [
+    "N6-MT-191",
+    "N6-MT-192",
+    "N6-MT-193",
+    "N6-MT-194",
+    "N6-MT-195"
+   ]
+  },
+  {
+   "numero": 20,
+   "titulo": "Tabelas e gráficos",
+   "habilidade": "EF06MA32 (com EF06MA31). Ler tabelas e gráficos e escrever conclusões.",
+   "atividade_por_nivel": {
+    "apoio": "achar no gráfico de barras o maior e o menor valor; ler título e eixos.",
+    "caminho": "comparar dados de um gráfico do jornal (lixo, água, trânsito) e escrever uma frase de conclusão.",
+    "avancando": "achar o problema de um gráfico com eixo cortado ou sem fonte."
+   },
+   "questoes": [
+    "N6-MT-201",
+    "N6-MT-202",
+    "N6-MT-203",
+    "N6-MT-204",
+    "N6-MT-205"
+   ]
+  }
+ ]
+}

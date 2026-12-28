@@ -1,0 +1,604 @@
+{
+ "mt011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3 050"
+ },
+ "mt012": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "18 420 é o maior"
+ },
+ "mt013": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "14,08 é o menor tempo"
+ },
+ "mt014": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2,35 está entre 2,3 e 2,4"
+ },
+ "mt015": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,70 > 0,65"
+ },
+ "mt021": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6 x 48 = 288"
+ },
+ "mt022": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20 + 20 + 50 = 90"
+ },
+ "mt023": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1260 / 35 = 36"
+ },
+ "mt024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "36 + 8 = 44; troco 6"
+ },
+ "mt025": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2400/6 = 400"
+ },
+ "mt031": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "13 é primo"
+ },
+ "mt032": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2+3+1 = 6"
+ },
+ "mt033": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mdc(24,36) = 12"
+ },
+ "mt034": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mmc(15,20) = 60 min"
+ },
+ "mt035": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "9 é ímpar e não primo"
+ },
+ "mt041": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/8"
+ },
+ "mt042": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "menos partes, parte maior"
+ },
+ "mt043": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6/9 = 2/3"
+ },
+ "mt044": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/4 > 3/5 > 3/8"
+ },
+ "mt045": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4/10 > 3/10"
+ },
+ "mt051": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,5"
+ },
+ "mt052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,75"
+ },
+ "mt053": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3ª de 5 marcas = 3/5 = 0,6 (conferido na figura)"
+ },
+ "mt054": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1,25 = 5/4"
+ },
+ "mt055": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/5 = 0,60 > 0,58"
+ },
+ "mt061": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12/3 = 4"
+ },
+ "mt062": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/4 de 40 = 30"
+ },
+ "mt063": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2/5 de 900 = 360"
+ },
+ "mt064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "600 - 200 - 300 = 100"
+ },
+ "mt065": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "120 - 30 = 90; 90 - 30 = 60"
+ },
+ "mt071": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5/8"
+ },
+ "mt072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/10"
+ },
+ "mt073": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/2 + 1/4 = 3/4"
+ },
+ "mt074": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 - 5/6 = 1/6"
+ },
+ "mt075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "soma deve passar de 1/2 (certo é 5/6)"
+ },
+ "mt081": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8,25"
+ },
+ "mt082": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3 x 8,40 = 25,20"
+ },
+ "mt083": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "58/4 = 14,50"
+ },
+ "mt084": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "27,50/5 = 5,50 < 5,90"
+ },
+ "mt085": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "alinhar vírgulas: 3,75"
+ },
+ "mt091": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "50% de 80 = 40"
+ },
+ "mt092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "25% de 40 = 10"
+ },
+ "mt093": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "150 - 30 = 120"
+ },
+ "mt094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60 - 30 = 30"
+ },
+ "mt095": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "P: 5 x 8 = 40; Q: 4 x 10 = 40"
+ },
+ "mt101": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 laranja = 2 limões"
+ },
+ "mt102": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "17 - 8 = 9"
+ },
+ "mt103": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "48/2 = 24"
+ },
+ "mt104": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "somar 8 dos dois lados mantém a igualdade"
+ },
+ "mt105": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8 - 3 = 5"
+ },
+ "mt111": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "15 = 5 rodadas de 3; Rui 10"
+ },
+ "mt112": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2/(2+3)"
+ },
+ "mt113": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60/5 x 3 = 36"
+ },
+ "mt114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20/5 = 4"
+ },
+ "mt115": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "parte = 8; total 8 x 8 = 64"
+ },
+ "mt121": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "P em x=4, y=2 (figura)"
+ },
+ "mt122": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "primeiro x, depois y"
+ },
+ "mt123": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(1, 4)"
+ },
+ "mt124": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(6, 4)"
+ },
+ "mt125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "todos com y = 2"
+ },
+ "mt131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6 F, 12 A, 8 V"
+ },
+ "mt132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "base + 4 laterais"
+ },
+ "mt133": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3 + 3 + 3 = 9"
+ },
+ "mt134": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2 x 6 = 12"
+ },
+ "mt135": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7 - 1 = 6 laterais"
+ },
+ "mt141": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "hexágono"
+ },
+ "mt142": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "dois lados iguais"
+ },
+ "mt143": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "90° e lados diferentes"
+ },
+ "mt144": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8 lados, 8 vértices"
+ },
+ "mt145": {
+  "resposta": "D",
+  "ambiguo": true,
+  "outras_corretas": [
+   "B"
+  ],
+  "obs": "D com definição inclusiva (mais usada); B vale se o livro adotar isósceles = exatamente dois lados iguais"
+ },
+ "mt151": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "quadrado"
+ },
+ "mt152": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "lados vizinhos perpendiculares"
+ },
+ "mt153": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "losango"
+ },
+ "mt154": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "só um par paralelo"
+ },
+ "mt155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Ana e Caio pelas definições inclusivas; se o material usar definição exclusiva de losango, 'Só Ana' poderia ser defendida"
+ },
+ "mt161": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "meia volta = 180°"
+ },
+ "mt162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "obtuso"
+ },
+ "mt163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/4 de 360 = 90"
+ },
+ "mt164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "180 - 110 = 70"
+ },
+ "mt165": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4 x 30 = 120"
+ },
+ "mt171": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "300 cm"
+ },
+ "mt172": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7h40 a 9h25 = 1h45"
+ },
+ "mt173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4 x 750 g = 3 kg"
+ },
+ "mt174": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1500/250 = 6"
+ },
+ "mt175": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "15 m² x 2 = 30"
+ },
+ "mt181": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2 x 2 = 4 (figura)"
+ },
+ "mt182": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "perímetro dobra"
+ },
+ "mt183": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "área 4 vezes"
+ },
+ "mt184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6 e 8"
+ },
+ "mt185": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3 x 3 = 9"
+ },
+ "mt191": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2/5"
+ },
+ "mt192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/6"
+ },
+ "mt193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8/20 = 40%"
+ },
+ "mt194": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4/8 = 1/2"
+ },
+ "mt195": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "poucos lançamentos"
+ },
+ "mt201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "quarta = 16 kg"
+ },
+ "mt202": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "eixo em quilogramas"
+ },
+ "mt203": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12+8+16+10+14 = 60"
+ },
+ "mt204": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "16 - 8 = 8"
+ },
+ "mt205": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "quedas seg-ter e qua-qui"
+ }
+}

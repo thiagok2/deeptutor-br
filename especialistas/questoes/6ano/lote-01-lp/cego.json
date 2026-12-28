@@ -1,0 +1,1102 @@
+[
+ {
+  "chave": "lp011",
+  "texto_base": "PENEDO. A Biblioteca Municipal recebeu, na terça-feira, uma doação de 2 mil livros feita por uma editora de Recife.\n  Os livros vão ficar à disposição dos estudantes a partir do mês que vem.",
+  "enunciado": "O que aconteceu, segundo a notícia?",
+  "alternativas": [
+   "A biblioteca recebeu uma doação de 2 mil livros",
+   "Uma editora abriu uma loja em Penedo",
+   "Os estudantes doaram livros à biblioteca",
+   "A biblioteca fechou por um mês"
+  ]
+ },
+ {
+  "chave": "lp012",
+  "texto_base": "DELMIRO GOUVEIA. Uma forte ventania derrubou, na noite de sábado, a cobertura da feira livre da cidade. Ninguém se\n  feriu. A prefeitura informou que a feira vai funcionar normalmente na segunda.",
+  "enunciado": "Quando a ventania derrubou a cobertura?",
+  "alternativas": [
+   "Durante a feira",
+   "Na segunda-feira",
+   "Na manhã de domingo",
+   "Na noite de sábado"
+  ]
+ },
+ {
+  "chave": "lp013",
+  "texto_base": "Alunos de uma escola de Arapiraca criaram um aplicativo que avisa quando o ônibus escolar está chegando. A ideia\n  surgiu porque muitos estudantes esperavam até uma hora no ponto, debaixo de sol. O aplicativo já é usado por 300\n  famílias.",
+  "enunciado": "Qual informação explica por que o aplicativo foi criado?",
+  "alternativas": [
+   "Já é usado por 300 famílias",
+   "O aplicativo avisa quando o ônibus está chegando",
+   "Muitos estudantes esperavam até uma hora no ponto",
+   "Foi criado por alunos de Arapiraca"
+  ]
+ },
+ {
+  "chave": "lp014",
+  "texto_base": "Um filhote de tartaruga-marinha foi encontrado preso numa rede de pesca na praia de Jatiúca, em Maceió. Banhistas\n  chamaram o instituto de proteção, que soltou o animal no mar. Por causa do caso, o instituto vai fazer palestras com\n  pescadores da região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "O instituto vai fazer palestras com pescadores",
+   "O filhote estava preso numa rede",
+   "O fato aconteceu na praia de Jatiúca",
+   "O animal era um filhote de tartaruga-marinha"
+  ]
+ },
+ {
+  "chave": "lp015",
+  "texto_base": "Moradores do bairro do Jacintinho, em Maceió, plantaram 150 mudas de árvores nativas numa praça abandonada, no\n  domingo. A ação foi organizada pela associação de moradores, com mudas doadas por um viveiro. Segundo a associação, a\n  praça era usada como depósito de lixo havia dois anos.",
+  "enunciado": "Qual título resume a notícia com mais precisão?",
+  "alternativas": [
+   "Viveiro doa mudas de árvores em Maceió",
+   "Moradores do Jacintinho plantam 150 mudas em praça abandonada",
+   "Praça do Jacintinho é usada como depósito de lixo",
+   "Árvores nativas são as melhores para Maceió"
+  ]
+ },
+ {
+  "chave": "lp021",
+  "texto_base": "Dois jornais noticiaram o mesmo jogo.\n  Jornal 1: \"CSA vence o CRB por 1 a 0 com gol no último minuto.\"\n  Jornal 2: \"CRB domina o clássico, mas perde para o CSA no último minuto.\"",
+  "enunciado": "O que a comparação mostra?",
+  "alternativas": [
+   "Um dos jornais errou o placar",
+   "O mesmo fato pode ser contado destacando aspectos diferentes",
+   "Os jornais falam de jogos diferentes",
+   "Notícias são sempre iguais"
+  ]
+ },
+ {
+  "chave": "lp022",
+  "texto_base": "Notícia: \"Prefeitura inaugura nova escola no bairro.\" O texto fala da festa de inauguração e do discurso do\n  prefeito, mas não diz que a obra atrasou dois anos.",
+  "enunciado": "O que essa escolha mostra sobre o relato?",
+  "alternativas": [
+   "Que não houve festa",
+   "Que a obra não atrasou",
+   "Que o jornal é sempre neutro",
+   "Que o jornal escolheu o que mostrar e o que deixar de fora"
+  ]
+ },
+ {
+  "chave": "lp023",
+  "texto_base": "Relato 1: \"A greve dos motoristas de ônibus deixou milhares de trabalhadores a pé.\"\n  Relato 2: \"Os motoristas de ônibus entraram em greve depois de três meses sem receber salário.\"",
+  "enunciado": "Qual é a diferença entre os dois relatos?",
+  "alternativas": [
+   "Os dois destacam a mesma coisa",
+   "O 1 destaca o transtorno dos passageiros; o 2, o motivo dos motoristas",
+   "O 1 explica o motivo da greve; o 2, o transtorno",
+   "O 2 é contra os motoristas"
+  ]
+ },
+ {
+  "chave": "lp024",
+  "texto_base": "Duas manchetes sobre a mesma pesquisa:\n  1. \"Metade dos alunos da rede lê pelo menos um livro por mês.\"\n  2. \"Metade dos alunos da rede não lê nem um livro por mês.\"",
+  "enunciado": "Por que as manchetes parecem dizer coisas diferentes?",
+  "alternativas": [
+   "Uma delas inventou os dados",
+   "Cada uma destaca uma metade do mesmo resultado",
+   "As pesquisas são diferentes",
+   "A primeira usa números e a segunda não"
+  ]
+ },
+ {
+  "chave": "lp025",
+  "texto_base": "Uma notícia sobre a chegada de uma fábrica a uma cidade do Agreste ouviu só o dono da fábrica e o prefeito. Nenhum\n  morador foi entrevistado.",
+  "enunciado": "Qual crítica a esse relato é mais adequada?",
+  "alternativas": [
+   "O relato não deveria ter ouvido ninguém",
+   "O relato é neutro, porque ouviu duas pessoas",
+   "Ao ouvir só um lado, o relato deixa de fora outros pontos de vista, como o dos moradores",
+   "O relato está errado, porque fábricas são sempre ruins"
+  ]
+ },
+ {
+  "chave": "lp031",
+  "texto_base": "Numa página de jornal há: uma notícia sobre a falta de merenda numa escola, uma charge sobre o mesmo assunto e uma\n  carta de uma mãe reclamando da situação.",
+  "enunciado": "Qual desses textos é o ponto de partida para os outros?",
+  "alternativas": [
+   "A notícia, que informa o fato",
+   "A charge, que faz rir",
+   "A carta da mãe",
+   "Nenhum: os três são independentes"
+  ]
+ },
+ {
+  "chave": "lp032",
+  "texto_base": "\"Senhor editor, li a notícia sobre o buraco na Rua do Sol e quero dizer que moro lá há dez anos e o problema nunca\n  foi resolvido. — Joana, moradora do bairro.\"",
+  "enunciado": "Que gênero é esse texto?",
+  "alternativas": [
+   "Notícia",
+   "Carta do leitor",
+   "Charge",
+   "Anúncio"
+  ]
+ },
+ {
+  "chave": "lp033",
+  "texto_base": "Depois da notícia sobre a reabertura do cinema da cidade, o jornal publicou uma entrevista com o dono do cinema.",
+  "enunciado": "Para que serve a entrevista, em relação à notícia?",
+  "alternativas": [
+   "Para vender ingressos",
+   "Para desmentir a notícia",
+   "Para aprofundar o fato, com a voz de quem está envolvido",
+   "Para fazer o leitor rir do cinema"
+  ]
+ },
+ {
+  "chave": "lp034",
+  "texto_base": "Um jornal publicou, no mesmo dia: (1) uma notícia sobre o aumento da passagem de ônibus; (2) uma charge em que um\n  passageiro paga a passagem com um rim; (3) um artigo de um economista explicando o reajuste.",
+  "enunciado": "O que os três textos têm em comum?",
+  "alternativas": [
+   "Todos são notícias",
+   "Todos partem do mesmo fato: o aumento da passagem",
+   "Todos têm o objetivo de fazer rir",
+   "Todos foram escritos pelo mesmo autor"
+  ]
+ },
+ {
+  "chave": "lp035",
+  "texto_base": "A turma quer publicar no jornal da escola um texto sobre a nova horta, para que os leitores saibam o que aconteceu,\n  quando e quem participou.",
+  "enunciado": "Qual gênero é mais adequado para isso?",
+  "alternativas": [
+   "Charge",
+   "Notícia",
+   "Carta do leitor",
+   "Anúncio publicitário"
+  ]
+ },
+ {
+  "chave": "lp041",
+  "texto_base": "Tirinha em três quadros. 1: a mãe diz: \"Arrume o quarto!\" 2: o filho passa horas no quarto. 3: a mãe abre a porta e\n  vê tudo bagunçado; o filho diz: \"Arrumei as músicas da minha playlist.\"",
+  "enunciado": "Onde está o humor da tirinha?",
+  "alternativas": [
+   "A mãe gosta de bagunça",
+   "O filho entende \"arrumar\" de um jeito diferente do que a mãe queria",
+   "O filho arrumou o quarto direitinho",
+   "A playlist estava vazia"
+  ]
+ },
+ {
+  "chave": "lp042",
+  "texto_base": "Charge: uma placa diz \"Rua recém-asfaltada\", e logo ao lado um carro está afundado num buraco enorme.",
+  "enunciado": "O que a charge critica?",
+  "alternativas": [
+   "Obras públicas malfeitas",
+   "Motoristas que dirigem rápido",
+   "O excesso de placas",
+   "Os carros velhos"
+  ]
+ },
+ {
+  "chave": "lp043",
+  "texto_base": "Tirinha em três quadros. 1: um menino diz ao amigo: \"Vou estudar duas horas hoje!\" 2: ele senta, abre o caderno e\n  pega o celular \"só um minutinho\". 3: a mãe chama para jantar; o caderno continua aberto na mesma página.",
+  "enunciado": "Qual é a crítica da tirinha?",
+  "alternativas": [
+   "A distração com o celular, que faz o tempo de estudo passar sem render",
+   "A mãe, que interrompe o estudo",
+   "Os cadernos, que são chatos",
+   "O jantar, que sai cedo demais"
+  ]
+ },
+ {
+  "chave": "lp044",
+  "texto_base": "Meme: foto de um gato dormindo em cima do teclado do computador. Legenda: \"Eu ajudando no home office.\"",
+  "enunciado": "Que recurso produz o humor do meme?",
+  "alternativas": [
+   "Uma rima entre as palavras",
+   "A ironia: o gato atrapalha, mas a legenda diz que ele está ajudando",
+   "Dados sobre o trabalho em casa",
+   "A comparação entre dois gatos"
+  ]
+ },
+ {
+  "chave": "lp045",
+  "texto_base": "Charge: numa sala de espera de posto de saúde, um esqueleto está sentado com uma senha na mão. A atendente chama:\n  \"Senha 15!\" O esqueleto segura a senha 432.",
+  "enunciado": "Para entender a crítica, o leitor precisa perceber que:",
+  "alternativas": [
+   "o esqueleto representa alguém que esperou tanto que virou esqueleto, o que exagera a demora do atendimento",
+   "o posto atende esqueletos",
+   "a atendente errou o número da senha",
+   "a sala de espera estava vazia"
+  ]
+ },
+ {
+  "chave": "lp051",
+  "texto_base": "Anúncio: \"Experimente o novo sabonete Brisa. Sua pele mais macia em 7 dias!\"",
+  "enunciado": "Qual palavra é usada para convencer o leitor a agir?",
+  "alternativas": [
+   "Experimente",
+   "sabonete",
+   "pele",
+   "dias"
+  ]
+ },
+ {
+  "chave": "lp052",
+  "texto_base": "Anúncio: \"Tênis Raio. O tênis dos campeões.\" Ao lado, a foto de um atleta famoso usando o tênis.",
+  "enunciado": "Por que o anúncio usa a foto do atleta?",
+  "alternativas": [
+   "Para mostrar como se lava o tênis",
+   "Para informar o preço do tênis",
+   "Para ligar o produto à imagem de quem vence",
+   "Para criticar o atleta"
+  ]
+ },
+ {
+  "chave": "lp053",
+  "texto_base": "Anúncio: \"Só hoje! Últimas unidades do celular Zap com 40% de desconto. Corra!\"",
+  "enunciado": "Que estratégia o anúncio usa para convencer?",
+  "alternativas": [
+   "Compara o produto com o do concorrente",
+   "Cria pressa, sugerindo que a oferta vai acabar",
+   "Explica como o celular funciona",
+   "Mostra a opinião de clientes"
+  ]
+ },
+ {
+  "chave": "lp054",
+  "texto_base": "Anúncio de iogurte: \"Iogurte Vida: o carinho de mãe em cada pote.\" A imagem mostra uma mãe servindo o iogurte ao\n  filho.",
+  "enunciado": "Que sentimento o anúncio tenta despertar no leitor?",
+  "alternativas": [
+   "Afeto e cuidado com a família",
+   "Medo de ficar doente",
+   "Pressa para comprar",
+   "Vontade de praticar esportes"
+  ]
+ },
+ {
+  "chave": "lp055",
+  "texto_base": "Anúncio: \"Refrigerante Gelo: 9 entre 10 jovens preferem!\" Em letras bem pequenas, no rodapé: \"Pesquisa feita com 10\n  funcionários da empresa.\"",
+  "enunciado": "O que um leitor atento deve perceber?",
+  "alternativas": [
+   "O dado parece forte, mas vem de uma pesquisa pequena e feita com gente da própria empresa",
+   "O refrigerante é o melhor do país, porque 9 em 10 preferem",
+   "O anúncio não usa nenhuma estratégia de persuasão",
+   "A letra pequena serve para dar destaque à pesquisa"
+  ]
+ },
+ {
+  "chave": "lp061",
+  "texto_base": "Frases sobre a feira de ciências da escola.",
+  "enunciado": "Qual destas frases é uma opinião?",
+  "alternativas": [
+   "O projeto do 6º B foi o mais criativo da feira.",
+   "A feira teve 25 projetos.",
+   "A feira aconteceu na sexta-feira.",
+   "Os projetos ficaram expostos no pátio."
+  ]
+ },
+ {
+  "chave": "lp062",
+  "texto_base": "Trecho: \"O rio São Francisco passa por cinco estados. Ele é o rio mais bonito do Brasil.\"",
+  "enunciado": "Qual parte do trecho é um fato?",
+  "alternativas": [
+   "As duas partes",
+   "É o rio mais bonito do Brasil",
+   "O rio passa por cinco estados",
+   "Nenhuma das partes"
+  ]
+ },
+ {
+  "chave": "lp063",
+  "texto_base": "Notícia: \"A nova creche do bairro tem capacidade para 120 crianças. 'É a melhor notícia do ano', disse uma mãe.\n  A creche funciona das 7h às 17h.\"",
+  "enunciado": "Qual trecho apresenta uma opinião?",
+  "alternativas": [
+   "\"Funciona das 7h às 17h\"",
+   "\"Tem capacidade para 120 crianças\"",
+   "\"É a melhor notícia do ano\"",
+   "\"A nova creche do bairro\""
+  ]
+ },
+ {
+  "chave": "lp064",
+  "texto_base": "Frase: \"Com certeza, o filme que estreou ontem é o mais emocionante do ano.\"",
+  "enunciado": "A expressão \"com certeza\" transforma a frase em fato?",
+  "alternativas": [
+   "Não: a frase é uma pergunta",
+   "Sim: quem fala tem certeza, então é fato",
+   "Sim: o filme estreou ontem",
+   "Não: continua sendo uma opinião, apenas dita com mais força"
+  ]
+ },
+ {
+  "chave": "lp065",
+  "texto_base": "Um aluno escreveu, num relatório de visita ao museu: \"O museu é muito chato e tem peças velhas demais.\"",
+  "enunciado": "Como reescrever a frase de modo que ela apresente só fatos?",
+  "alternativas": [
+   "O museu é o lugar mais interessante da cidade.",
+   "O museu tem 300 peças, a mais antiga do século XVIII.",
+   "O museu é chato, mas as peças são lindas.",
+   "Infelizmente, o museu tem peças velhas demais."
+  ]
+ },
+ {
+  "chave": "lp071",
+  "texto_base": "Começo de conto: \"Era uma noite de São João em Piranhas. Enquanto a cidade dançava quadrilha, Zé Miúdo procurava\n  sua sanfona, que tinha sumido do terreiro.\"",
+  "enunciado": "Quando se passa a história?",
+  "alternativas": [
+   "Numa manhã de Natal",
+   "Numa noite de São João",
+   "Num dia de chuva",
+   "No carnaval"
+  ]
+ },
+ {
+  "chave": "lp072",
+  "texto_base": "Trecho: \"Marina abriu a janela e viu que o barco do pai ainda não tinha voltado. Ela pegou o lampião e desceu até a\n  praia.\"",
+  "enunciado": "Quem narra a história?",
+  "alternativas": [
+   "Um narrador que observa, em 3ª pessoa",
+   "Marina, em 1ª pessoa",
+   "O pai de Marina",
+   "O barco"
+  ]
+ },
+ {
+  "chave": "lp073",
+  "texto_base": "Toda tarde, Seu Pedro alimentava os pombos da praça. Um dia, a prefeitura colocou uma placa: \"Proibido alimentar os\n  pombos\". Seu Pedro ficou parado diante da placa, com o saco de milho na mão.",
+  "enunciado": "Qual é o conflito da história?",
+  "alternativas": [
+   "Seu Pedro quer manter seu costume, mas agora há uma proibição",
+   "Seu Pedro não gosta de pombos",
+   "A praça foi fechada",
+   "O milho acabou"
+  ]
+ },
+ {
+  "chave": "lp074",
+  "texto_base": "Resumo de um conto: (1) Lia ganha um cachorro. (2) O cachorro foge no dia da chuva. (3) Lia procura pelo bairro\n  inteiro e o encontra abrigado na padaria. (4) O padeiro passa a guardar pão para o cachorro todo dia.",
+  "enunciado": "Qual parte é o clímax, o momento de maior tensão que leva à solução?",
+  "alternativas": [
+   "A parte 1",
+   "A parte 3",
+   "A parte 2",
+   "A parte 4"
+  ]
+ },
+ {
+  "chave": "lp075",
+  "texto_base": "Trecho: \"Eu juro que não fui eu que quebrei a janela. Tá bom, eu estava com a bola. E tá bom, eu chutei. Mas foi o\n  vento que levou a bola para lá.\"",
+  "enunciado": "Que efeito o narrador em 1ª pessoa cria nesse trecho?",
+  "alternativas": [
+   "Ele fala dos sentimentos de outra personagem",
+   "Ele prova que é inocente",
+   "Ele conta a história com neutralidade",
+   "Ele tenta se defender, mas acaba revelando que foi o culpado, o que produz humor"
+  ]
+ },
+ {
+  "chave": "lp081",
+  "texto_base": "Fábula (Esopo, recontada): Uma lebre zombava da lentidão da tartaruga. As duas apostaram uma corrida. A lebre, certa de\n  que ganharia, parou para dormir no caminho. A tartaruga seguiu devagar, sem parar, e cruzou a linha de chegada\n  primeiro.",
+  "enunciado": "Qual é a lição da fábula?",
+  "alternativas": [
+   "A persistência vale mais que a confiança exagerada",
+   "Quem é rápido sempre vence",
+   "Dormir faz bem à saúde",
+   "Tartarugas correm mais que lebres"
+  ]
+ },
+ {
+  "chave": "lp082",
+  "texto_base": "Lenda contada no Sertão: a Caipora protege os bichos da mata e engana os caçadores que matam mais do que precisam,\n  fazendo-os se perder.",
+  "enunciado": "Que valor a lenda transmite?",
+  "alternativas": [
+   "O respeito aos animais e à natureza",
+   "A coragem dos caçadores",
+   "O gosto por se perder na mata",
+   "A caça como esporte"
+  ]
+ },
+ {
+  "chave": "lp083",
+  "texto_base": "O menino encontrou uma carteira com dinheiro na calçada. Dentro havia um documento com endereço. Ele andou meia hora\n  até a casa indicada. A dona, uma senhora, abriu a porta e chorou: era o dinheiro do remédio do mês.",
+  "enunciado": "Que valor o texto destaca, sem dizê-lo diretamente?",
+  "alternativas": [
+   "A esperteza para ganhar dinheiro",
+   "A honestidade e o cuidado com o outro",
+   "A importância de caminhar todo dia",
+   "O medo de estranhos"
+  ]
+ },
+ {
+  "chave": "lp084",
+  "texto_base": "Fábula: Um corvo achou um queijo e pousou numa árvore. A raposa, querendo o queijo, elogiou a voz do corvo e pediu\n  que ele cantasse. O corvo abriu o bico para cantar, e o queijo caiu na boca da raposa.",
+  "enunciado": "Que comportamento a fábula critica?",
+  "alternativas": [
+   "Comer queijo",
+   "Cantar em público",
+   "Deixar-se enganar por elogios",
+   "Morar em árvores"
+  ]
+ },
+ {
+  "chave": "lp085",
+  "texto_base": "Fábula 1: \"A união faz a força\": sozinhas, as varas se quebram; juntas, ninguém as quebra.\n  Fábula 2: \"Quem anda sozinho anda mais rápido\": o cavalo que se soltou da carroça chegou antes dos outros.",
+  "enunciado": "Como se pode entender a relação entre as duas lições?",
+  "alternativas": [
+   "Só a primeira está certa",
+   "As duas dizem exatamente a mesma coisa",
+   "Elas valorizam coisas diferentes, e cada uma vale para um tipo de situação",
+   "As fábulas não têm lição"
+  ]
+ },
+ {
+  "chave": "lp091",
+  "texto_base": "Cordel:\n  No Sertão de Alagoas\n  tem sanfona e tem baião,\n  tem a festa de São Pedro\n  e fogueira no chão.",
+  "enunciado": "Quais palavras rimam no fim dos versos?",
+  "alternativas": [
+   "baião e chão",
+   "Alagoas e Pedro",
+   "sanfona e festa",
+   "Sertão e Alagoas"
+  ]
+ },
+ {
+  "chave": "lp092",
+  "texto_base": "Verso: \"Plic, plic, plic, a goteira não para.\"",
+  "enunciado": "O \"plic, plic, plic\" é:",
+  "alternativas": [
+   "uma rima",
+   "uma onomatopeia que imita o som da goteira",
+   "o nome de um objeto",
+   "uma palavra estrangeira"
+  ]
+ },
+ {
+  "chave": "lp093",
+  "texto_base": "Poema:\n  Corre, corre, carrossel,\n  gira, gira, sem parar,\n  roda a roda, céu a céu,\n  quem me dera não parar.",
+  "enunciado": "Que efeito as repetições produzem?",
+  "alternativas": [
+   "Deixam o poema triste e lento",
+   "Mostram que o carrossel está quebrado",
+   "Imitam o movimento giratório e contínuo do carrossel",
+   "Não produzem efeito"
+  ]
+ },
+ {
+  "chave": "lp094",
+  "texto_base": "Verso: \"O rato roeu a rede rasgada do rio.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima no fim dos versos",
+   "A repetição do som de \"r\" (aliteração)",
+   "Repetição de uma palavra inteira"
+  ]
+ },
+ {
+  "chave": "lp095",
+  "texto_base": "Poema:\n  Silêncio.\n  A casa dorme.\n  Só o relógio\n  tic…\n  tac…",
+  "enunciado": "Que efeito os versos curtos e o \"tic… tac…\" separado produzem?",
+  "alternativas": [
+   "Fazem o leitor \"ouvir\" o silêncio da casa, quebrado só pelo relógio",
+   "Mostram uma casa cheia de barulho",
+   "Indicam que o relógio está quebrado",
+   "Não têm efeito: são só versos curtos"
+  ]
+ },
+ {
+  "chave": "lp101",
+  "texto_base": "Verbete: \"Jangada: embarcação feita de troncos ou tábuas, com uma vela triangular, usada por pescadores do litoral do\n  Nordeste. Não tem casco fechado.\"",
+  "enunciado": "Segundo o verbete, quem usa a jangada?",
+  "alternativas": [
+   "O verbete não informa",
+   "Turistas de todo o Brasil",
+   "Marinheiros de navios grandes",
+   "Pescadores do litoral do Nordeste"
+  ]
+ },
+ {
+  "chave": "lp102",
+  "texto_base": "Verbete: \"Caranguejo-uçá: crustáceo que vive nos manguezais. Tem carapaça azulada e garras fortes. É importante para a\n  renda de muitas famílias do litoral.\"",
+  "enunciado": "Como as informações do verbete estão organizadas?",
+  "alternativas": [
+   "Primeiro diz o que o animal é e onde vive; depois, como é; por fim, sua importância",
+   "Conta uma história com começo, meio e fim",
+   "Apresenta a opinião do autor com argumentos",
+   "Dá instruções em passos numerados"
+  ]
+ },
+ {
+  "chave": "lp103",
+  "texto_base": "As abelhas são essenciais para a produção de alimentos. Ao voar de flor em flor, levam o pólen de uma planta para outra,\n  o que permite que as plantas formem frutos. Sem elas, frutas como a acerola e o maracujá ficariam raras.",
+  "enunciado": "Qual é a ideia principal do texto?",
+  "alternativas": [
+   "As abelhas voam de flor em flor",
+   "A acerola é uma fruta rara",
+   "As abelhas são essenciais para a produção de alimentos",
+   "O maracujá precisa de água"
+  ]
+ },
+ {
+  "chave": "lp104",
+  "texto_base": "Infográfico \"O caminho da água até a sua casa\": 1. captação no rio → 2. estação de tratamento → 3. reservatório → 4.\n  canos da rua → 5. torneira.",
+  "enunciado": "Por que o infográfico usa números e setas?",
+  "alternativas": [
+   "Para indicar qual etapa é mais cara",
+   "Para comparar preços de água",
+   "Para mostrar as etapas de um processo, na ordem",
+   "Só para enfeitar"
+  ]
+ },
+ {
+  "chave": "lp105",
+  "texto_base": "Você já ouviu dizer que o raio não cai duas vezes no mesmo lugar? Pois cai. Prédios altos e para-raios são atingidos\n  muitas vezes por ano, porque atraem as descargas elétricas.",
+  "enunciado": "Que estratégia o texto usa para explicar o fenômeno?",
+  "alternativas": [
+   "Defende que se construam menos prédios",
+   "Conta uma lenda sobre raios",
+   "Parte de um ditado popular e o corrige com uma explicação científica",
+   "Dá instruções para se proteger da chuva"
+  ]
+ },
+ {
+  "chave": "lp111",
+  "texto_base": "Frase: \"O gato espiou o passarinho por trás da cortina.\"",
+  "enunciado": "O verbo \"espiou\" indica que o gato olhou:",
+  "alternativas": [
+   "de longe, sem interesse",
+   "com raiva",
+   "escondido, sem ser visto",
+   "rapidamente e foi embora"
+  ]
+ },
+ {
+  "chave": "lp112",
+  "texto_base": "Os verbos \"falar\", \"cochichar\" e \"gritar\" são parecidos, mas não iguais.",
+  "enunciado": "Qual frase usa \"cochichar\" de forma adequada?",
+  "alternativas": [
+   "O vendedor cochichou as ofertas no alto-falante.",
+   "No estádio, a torcida cochichou o nome do time.",
+   "O professor cochichou a aula para a turma toda ouvir.",
+   "Na biblioteca, Ana cochichou o segredo no ouvido da amiga."
+  ]
+ },
+ {
+  "chave": "lp113",
+  "texto_base": "Frase 1: \"O menino andou até a escola.\"\n  Frase 2: \"O menino se arrastou até a escola.\"",
+  "enunciado": "O que a troca de \"andou\" por \"se arrastou\" acrescenta?",
+  "alternativas": [
+   "Nada: os dois verbos dizem o mesmo",
+   "A ideia de pressa",
+   "A ideia de alegria",
+   "A ideia de cansaço ou falta de vontade"
+  ]
+ },
+ {
+  "chave": "lp114",
+  "texto_base": "Num bilhete para a diretora, um aluno escreveu: \"Peço que a senhora libere a quadra para o treino.\" Depois, pensou\n  em trocar \"peço\" por outro verbo.",
+  "enunciado": "Qual troca mudaria o tom do bilhete para uma ordem, inadequada para a situação?",
+  "alternativas": [
+   "Solicito",
+   "Exijo",
+   "Gostaria de pedir",
+   "Venho pedir"
+  ]
+ },
+ {
+  "chave": "lp115",
+  "texto_base": "Trecho de uma notícia: \"O prefeito ___ que a obra ficará pronta em março.\" O jornal quer relatar a fala com\n  neutralidade, sem mostrar se acredita ou não nela.",
+  "enunciado": "Qual verbo completa a frase de forma mais neutra?",
+  "alternativas": [
+   "alegou",
+   "garantiu",
+   "prometeu de novo",
+   "afirmou"
+  ]
+ },
+ {
+  "chave": "lp121",
+  "texto_base": "Caio adotou uma cachorrinha. Ela se chama Pipoca e adora correr na praia.",
+  "enunciado": "A palavra \"Ela\" se refere a:",
+  "alternativas": [
+   "Caio",
+   "a cachorrinha",
+   "a praia",
+   "Pipoca e Caio"
+  ]
+ },
+ {
+  "chave": "lp122",
+  "texto_base": "Discurso direto: Lucas disse: \"Eu vou chegar atrasado.\"",
+  "enunciado": "Qual é a forma em discurso indireto?",
+  "alternativas": [
+   "Lucas disse que ia chegar atrasado.",
+   "Lucas disse: eu vou chegar atrasado.",
+   "Eu disse que Lucas ia chegar atrasado.",
+   "Lucas: \"Vou chegar atrasado\"."
+  ]
+ },
+ {
+  "chave": "lp123",
+  "texto_base": "Texto com repetição: \"A professora trouxe um mapa. A professora pendurou o mapa no quadro. A professora explicou o\n  mapa para a turma.\"",
+  "enunciado": "Qual reescrita evita as repetições sem mudar o sentido?",
+  "alternativas": [
+   "A professora trouxe um mapa, pendurou-o no quadro e explicou-o para a turma.",
+   "Ela trouxe ele, pendurou ele e explicou ele.",
+   "A professora trouxe. Pendurou. Explicou.",
+   "A professora trouxe um mapa. O mapa explicou a professora para a turma."
+  ]
+ },
+ {
+  "chave": "lp124",
+  "texto_base": "O peixe-boi vive no litoral de Alagoas. O mamífero pode passar até seis horas por dia se alimentando. Esse gigante\n  gentil está ameaçado de extinção.",
+  "enunciado": "As expressões \"O mamífero\" e \"Esse gigante gentil\" retomam:",
+  "alternativas": [
+   "duas espécies diferentes",
+   "o litoral de Alagoas",
+   "o peixe-boi",
+   "as seis horas"
+  ]
+ },
+ {
+  "chave": "lp125",
+  "texto_base": "Trecho de conto, em discurso direto:\n  — Não vou! — gritou Tina, batendo a porta.\n  Reescrita em discurso indireto: Tina disse que não ia.",
+  "enunciado": "O que se perde na reescrita em discurso indireto?",
+  "alternativas": [
+   "A força da fala: o grito e a raiva de Tina",
+   "A informação de que Tina não ia",
+   "O nome da personagem",
+   "Nada: as duas versões têm o mesmo efeito"
+  ]
+ },
+ {
+  "chave": "lp131",
+  "texto_base": "Frase: \"Eu já te falei isso um milhão de vezes!\"",
+  "enunciado": "Que figura de linguagem aparece na frase?",
+  "alternativas": [
+   "Nenhuma: a frase é literal",
+   "Comparação",
+   "Personificação",
+   "Hipérbole, um exagero para dar ênfase"
+  ]
+ },
+ {
+  "chave": "lp132",
+  "texto_base": "Frase: \"O vento assobiava na janela.\"",
+  "enunciado": "Por que essa frase tem personificação?",
+  "alternativas": [
+   "Porque compara o vento a um apito",
+   "Porque dá ao vento uma ação humana, assobiar",
+   "Porque exagera a força do vento",
+   "Porque usa palavras difíceis"
+  ]
+ },
+ {
+  "chave": "lp133",
+  "texto_base": "Frase 1: \"Os olhos dela brilhavam como estrelas.\"\n  Frase 2: \"Os olhos dela eram duas estrelas.\"",
+  "enunciado": "Qual é a diferença entre as duas frases?",
+  "alternativas": [
+   "Nenhuma: as duas são literais",
+   "As duas são hipérboles",
+   "A 1 é metáfora e a 2 é comparação",
+   "A 1 é comparação, com \"como\"; a 2 é metáfora, sem palavra de ligação"
+  ]
+ },
+ {
+  "chave": "lp134",
+  "texto_base": "Verso de um poema: \"A cidade acordou espreguiçando as ruas.\"",
+  "enunciado": "Que efeito a figura produz?",
+  "alternativas": [
+   "Mostra que a cidade estava em obras",
+   "Mostra a cidade começando o dia devagar, como uma pessoa que acorda",
+   "Diz que as ruas são compridas",
+   "Mostra que a cidade dormiu mal"
+  ]
+ },
+ {
+  "chave": "lp135",
+  "texto_base": "Trecho: \"A sala de aula era um forno. Os ventiladores, coitados, giravam sem fôlego, e os alunos derretiam nas\n  cadeiras.\"",
+  "enunciado": "Quais figuras de linguagem aparecem no trecho?",
+  "alternativas": [
+   "Comparação (sala como forno) e onomatopeia",
+   "Só comparação",
+   "Só metáfora",
+   "Metáfora (sala é forno), personificação (ventiladores sem fôlego) e hipérbole (alunos derretiam)"
+  ]
+ },
+ {
+  "chave": "lp141",
+  "texto_base": "Frase: \"A menina alegre ganhou um livro novo.\"",
+  "enunciado": "Quais palavras são substantivos?",
+  "alternativas": [
+   "menina e livro",
+   "alegre e novo",
+   "ganhou",
+   "A e um"
+  ]
+ },
+ {
+  "chave": "lp142",
+  "texto_base": "Frase no singular: \"O pescador cansado voltou do mar.\"",
+  "enunciado": "Como fica a frase no plural?",
+  "alternativas": [
+   "Os pescador cansado voltou do mar.",
+   "Os pescadores cansados voltaram do mar.",
+   "O pescadores cansados voltaram do mar.",
+   "Os pescadores cansado voltou do mar."
+  ]
+ },
+ {
+  "chave": "lp143",
+  "texto_base": "Frase: \"Amanhã nós visitaremos o museu.\"",
+  "enunciado": "O verbo \"visitaremos\" está em que pessoa e em que tempo?",
+  "alternativas": [
+   "3ª pessoa do singular, futuro",
+   "3ª pessoa do plural, passado",
+   "1ª pessoa do singular, presente",
+   "1ª pessoa do plural, futuro"
+  ]
+ },
+ {
+  "chave": "lp144",
+  "texto_base": "Frase: \"Comprei um sapatão para o meu irmão e um sapatinho para o bebê.\"",
+  "enunciado": "O que as terminações \"-ão\" e \"-inho\" indicam nessas palavras?",
+  "alternativas": [
+   "O tempo: passado e futuro",
+   "O gênero: masculino e feminino",
+   "O número: singular e plural",
+   "O grau: aumentativo e diminutivo"
+  ]
+ },
+ {
+  "chave": "lp145",
+  "texto_base": "Frase 1: \"Ele é um grande homem.\"\n  Frase 2: \"Ele é um homem grande.\"",
+  "enunciado": "Que diferença de sentido a posição do adjetivo cria?",
+  "alternativas": [
+   "Na 1, \"grande\" fala do valor da pessoa; na 2, do tamanho",
+   "Nenhuma: as duas dizem o mesmo",
+   "Na 1, fala do tamanho; na 2, do valor",
+   "Na 2, o homem é baixo"
+  ]
+ },
+ {
+  "chave": "lp151",
+  "texto_base": "Placa na escola: \"Feche a torneira depois de usar.\"",
+  "enunciado": "O verbo \"feche\" está no imperativo porque:",
+  "alternativas": [
+   "descreve a torneira",
+   "conta um fato que já aconteceu",
+   "expressa uma dúvida",
+   "dá uma orientação ao leitor"
+  ]
+ },
+ {
+  "chave": "lp152",
+  "texto_base": "Frase 1: \"Ana estuda todos os dias.\"\n  Frase 2: \"Talvez Ana estude hoje.\"",
+  "enunciado": "Qual frase expressa uma possibilidade, e não uma certeza?",
+  "alternativas": [
+   "A 2",
+   "A 1",
+   "As duas",
+   "Nenhuma"
+  ]
+ },
+ {
+  "chave": "lp153",
+  "texto_base": "Receita: \"Misture a farinha, acrescente os ovos e leve ao forno por 30 minutos.\"",
+  "enunciado": "Por que a receita usa o imperativo?",
+  "alternativas": [
+   "Porque descreve o sabor do bolo",
+   "Porque conta como a avó fazia o bolo",
+   "Porque expressa um desejo de quem escreve",
+   "Porque orienta o leitor, passo a passo, sobre o que fazer"
+  ]
+ },
+ {
+  "chave": "lp154",
+  "texto_base": "Frase 1: \"Quando você chegar, me ligue.\"\n  Frase 2: \"Quando você chegou, me ligou.\"",
+  "enunciado": "Qual é a diferença de sentido entre as frases?",
+  "alternativas": [
+   "Nenhuma diferença",
+   "As duas falam do passado",
+   "A 1 fala do passado e a 2 do futuro",
+   "A 1 fala de algo que ainda vai acontecer; a 2, de algo que já aconteceu"
+  ]
+ },
+ {
+  "chave": "lp155",
+  "texto_base": "Aviso no mural: \"Não corram nos corredores.\" A diretora quer um aviso com o mesmo objetivo, mas com tom mais\n  gentil.",
+  "enunciado": "Qual reescrita atende melhor a esse pedido?",
+  "alternativas": [
+   "Por favor, vamos caminhar nos corredores para evitar acidentes.",
+   "É PROIBIDO CORRER NOS CORREDORES!",
+   "Quem correr nos corredores será punido.",
+   "Corredores: não corram, não corram, não corram."
+  ]
+ },
+ {
+  "chave": "lp161",
+  "texto_base": "Frase incompleta: \"As meninas ___ cedo para a escola.\"",
+  "enunciado": "Qual forma completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "chegou",
+   "chegaram",
+   "cheguei",
+   "chegamos"
+  ]
+ },
+ {
+  "chave": "lp162",
+  "texto_base": "Frase incompleta: \"Comprei duas canetas ___.\"",
+  "enunciado": "Qual adjetivo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "vermelha",
+   "vermelhas",
+   "vermelho",
+   "vermelhos"
+  ]
+ },
+ {
+  "chave": "lp163",
+  "texto_base": "Um aluno escreveu: \"Faltou dois alunos na aula de hoje.\"",
+  "enunciado": "Qual é o problema da frase, segundo a norma-padrão?",
+  "alternativas": [
+   "O verbo deveria estar no plural: \"Faltaram dois alunos\"",
+   "\"Alunos\" deveria estar no singular",
+   "\"Dois\" deveria ser \"duas\"",
+   "A frase não tem problema"
+  ]
+ },
+ {
+  "chave": "lp164",
+  "texto_base": "Frase: \"O pai e a mãe de Rui chegaram cansados da feira.\"",
+  "enunciado": "Por que o adjetivo \"cansados\" está no masculino plural?",
+  "alternativas": [
+   "Deveria estar no feminino: \"cansadas\"",
+   "Porque \"feira\" é masculino",
+   "Porque só o pai estava cansado",
+   "Porque se refere a dois seres, um masculino e um feminino"
+  ]
+ },
+ {
+  "chave": "lp165",
+  "texto_base": "Mensagem de um adolescente para o amigo: \"Os menino já chegou no campo, bora?\"",
+  "enunciado": "Qual afirmação sobre a frase é mais adequada?",
+  "alternativas": [
+   "Ela não pode ser entendida por ninguém",
+   "Ela funciona na conversa entre amigos, mas num texto formal seria \"Os meninos já chegaram ao campo\"",
+   "Ela segue a norma-padrão",
+   "Num texto formal, bastaria trocar \"bora\" por \"vamos\""
+  ]
+ },
+ {
+  "chave": "lp171",
+  "texto_base": "Período: \"Cheguei em casa, tomei banho e jantei.\"",
+  "enunciado": "Quantas orações tem esse período?",
+  "alternativas": [
+   "2",
+   "1",
+   "3",
+   "5"
+  ]
+ },
+ {
+  "chave": "lp172",
+  "texto_base": "Frases:\n  1. A chuva caiu forte.\n  2. A chuva caiu, a rua alagou, o ônibus atrasou.",
+  "enunciado": "Como se classificam os períodos?",
+  "alternativas": [
+   "1 é simples; 2 é composto",
+   "Os dois são simples",
+   "Os dois são compostos",
+   "1 é composto; 2 é simples"
+  ]
+ },
+ {
+  "chave": "lp173",
+  "texto_base": "Período: \"Corri, tropecei, levantei, continuei.\"",
+  "enunciado": "Como as orações desse período estão ligadas?",
+  "alternativas": [
+   "Pela palavra \"mas\"",
+   "Pela palavra \"e\"",
+   "Por vírgulas, sem palavras de ligação",
+   "Não há orações no período"
+  ]
+ },
+ {
+  "chave": "lp174",
+  "texto_base": "Período: \"Quando o sinal tocou, os alunos saíram correndo para o recreio.\"",
+  "enunciado": "Qual é o verbo de cada oração do período?",
+  "alternativas": [
+   "\"sinal\" e \"alunos\"",
+   "\"tocou\" e \"saíram\"",
+   "\"correndo\" e \"recreio\"",
+   "só \"saíram\""
+  ]
+ },
+ {
+  "chave": "lp175",
+  "texto_base": "Versão 1: \"O jogo começou. O time atacou. A bola entrou. A torcida gritou.\"\n  Versão 2: \"O jogo começou, o time atacou, a bola entrou, a torcida gritou.\"",
+  "enunciado": "Que efeito a versão 2 produz em relação à 1?",
+  "alternativas": [
+   "As ações parecem mais lentas e separadas",
+   "As ações parecem mais rápidas e encadeadas, como num lance só",
+   "A versão 2 muda os fatos narrados",
+   "Nenhum: as duas têm o mesmo ritmo"
+  ]
+ },
+ {
+  "chave": "lp181",
+  "texto_base": "Frase sem pontuação final: \"Você vai à festa amanhã\"",
+  "enunciado": "Qual sinal deve terminar a frase?",
+  "alternativas": [
+   "Vírgula",
+   "Ponto final",
+   "Ponto de interrogação",
+   "Dois-pontos"
+  ]
+ },
+ {
+  "chave": "lp182",
+  "texto_base": "Frase: \"Na feira comprei banana laranja manga e caju.\"",
+  "enunciado": "Onde devem ficar as vírgulas?",
+  "alternativas": [
+   "Entre banana, laranja e manga: \"banana, laranja, manga e caju\"",
+   "Depois de \"e\"",
+   "Antes de \"comprei\" e de \"caju\"",
+   "A frase não precisa de vírgula"
+  ]
+ },
+ {
+  "chave": "lp183",
+  "texto_base": "Trecho de conto:\n  — Você viu meu caderno? — perguntou Lia.\n  — Está na mesa — respondeu o irmão.",
+  "enunciado": "Para que servem os travessões no trecho?",
+  "alternativas": [
+   "Para marcar as falas das personagens e separar a fala da voz do narrador",
+   "Para indicar uma pergunta",
+   "Para separar os itens de uma lista",
+   "Para terminar as frases"
+  ]
+ },
+ {
+  "chave": "lp184",
+  "texto_base": "Frase: \"Os alunos do 6º ano, foram ao museu.\"",
+  "enunciado": "Qual é o problema da vírgula na frase?",
+  "alternativas": [
+   "Não há problema",
+   "Falta outra vírgula depois de \"museu\"",
+   "A vírgula deveria estar depois de \"Os\"",
+   "Ela separa o sujeito do verbo, o que a norma-padrão não aceita"
+  ]
+ },
+ {
+  "chave": "lp185",
+  "texto_base": "Bilhete 1: \"Não, espere por mim.\"\n  Bilhete 2: \"Não espere por mim.\"",
+  "enunciado": "Que diferença de sentido a vírgula cria?",
+  "alternativas": [
+   "No 1, a pessoa pede que espere; no 2, pede que não espere",
+   "Nenhuma diferença",
+   "No 1, a pessoa pede que não espere; no 2, que espere",
+   "Os dois pedem que a pessoa saia"
+  ]
+ },
+ {
+  "chave": "lp191",
+  "texto_base": "Palavras: \"feliz\", \"leal\", \"possível\".",
+  "enunciado": "Qual opção forma o antônimo das três palavras com prefixo?",
+  "alternativas": [
+   "refeliz, releal, repossível",
+   "felizinho, lealzão, possivelmente",
+   "infeliz, desleal, impossível",
+   "feliz, leal, possível"
+  ]
+ },
+ {
+  "chave": "lp192",
+  "texto_base": "Palavras: \"guarda-chuva\", \"passatempo\", \"girassol\".",
+  "enunciado": "Como essas palavras foram formadas?",
+  "alternativas": [
+   "Pelo acréscimo de prefixo",
+   "Pela junção de duas palavras (composição)",
+   "Pelo acréscimo de sufixo",
+   "São palavras estrangeiras"
+  ]
+ },
+ {
+  "chave": "lp193",
+  "texto_base": "Palavras: \"pedreiro\", \"couve-flor\", \"infeliz\", \"pontapé\".",
+  "enunciado": "Quais são formadas por derivação, com prefixo ou sufixo?",
+  "alternativas": [
+   "pedreiro e pontapé",
+   "couve-flor e pontapé",
+   "pedreiro e infeliz",
+   "todas"
+  ]
+ },
+ {
+  "chave": "lp194",
+  "texto_base": "Quem trabalha com jardim é jardineiro. Quem trabalha com sapato é sapateiro.",
+  "enunciado": "Seguindo o mesmo modelo, quem trabalha com leite é:",
+  "alternativas": [
+   "leiteiro",
+   "leitor",
+   "leitaria",
+   "leitoso"
+  ]
+ },
+ {
+  "chave": "lp195",
+  "texto_base": "Num texto sobre lixo, aparece a palavra nova \"desplastificar\": \"É preciso desplastificar as praias.\"",
+  "enunciado": "Como a palavra foi formada e o que ela significa?",
+  "alternativas": [
+   "Não dá para saber o sentido de uma palavra nova",
+   "Por composição: \"des\" + \"plástico\", significa muito plástico",
+   "Por derivação: significa colocar mais plástico",
+   "Por derivação: \"des-\" + \"plastificar\", significa retirar o plástico"
+  ]
+ },
+ {
+  "chave": "lp201",
+  "texto_base": "No Nordeste, muita gente diz \"jerimum\"; em outras regiões, diz-se \"abóbora\".",
+  "enunciado": "O que essas palavras mostram?",
+  "alternativas": [
+   "Que a língua varia de região para região",
+   "Que só uma delas está certa",
+   "Que são alimentos diferentes",
+   "Que uma delas é estrangeira"
+  ]
+ },
+ {
+  "chave": "lp202",
+  "texto_base": "Fala de um jovem para o amigo: \"Mano, o show foi massa demais!\"",
+  "enunciado": "Essa forma de falar é mais adequada:",
+  "alternativas": [
+   "numa prova de redação",
+   "num ofício à prefeitura",
+   "numa notícia de jornal",
+   "numa conversa entre amigos"
+  ]
+ },
+ {
+  "chave": "lp203",
+  "texto_base": "Fala 1 (avó, contando uma história): \"Nós ia pra roça de madrugadinha.\"\n  Fala 2 (livro de história): \"As famílias iam para a roça ainda de madrugada.\"",
+  "enunciado": "O que explica a diferença entre as duas falas?",
+  "alternativas": [
+   "A situação: uma conversa informal em família e um texto escrito formal",
+   "A avó não sabe falar português",
+   "O livro está errado",
+   "As falas contam fatos diferentes"
+  ]
+ },
+ {
+  "chave": "lp204",
+  "texto_base": "Numa apresentação, um aluno de Santana do Ipanema disse \"arretado\", e um colega de outra cidade riu.",
+  "enunciado": "Qual é a atitude mais adequada diante dessa situação?",
+  "alternativas": [
+   "Entender que \"arretado\" faz parte da variedade nordestina e não merece riso",
+   "Dizer que o aluno falou errado",
+   "Pedir que o aluno pare de usar palavras da sua região",
+   "Rir junto, porque é só uma brincadeira"
+  ]
+ },
+ {
+  "chave": "lp205",
+  "texto_base": "Recado no grupo da turma: \"Galera, amanhã num tem aula não, a profe avisou!\" A coordenação quer publicar a mesma\n  informação no site da escola.",
+  "enunciado": "Qual versão é mais adequada para o site?",
+  "alternativas": [
+   "Galera, amanhã não tem aula, a profe avisou!",
+   "Informamos que não haverá aula amanhã, conforme aviso da professora.",
+   "Amanhã num tem aula não.",
+   "Informamos que amanhã num tem aula não, galera."
+  ]
+ }
+]

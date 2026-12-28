@@ -1,0 +1,156 @@
+[
+ {
+  "chave": "lp063",
+  "texto_base": "Notícia: \"A nova creche do bairro tem capacidade para 120 crianças. 'É a melhor notícia do ano', disse uma mãe.\n  A creche funciona das 7h às 17h.\"",
+  "enunciado": "Qual trecho apresenta uma opinião?",
+  "alternativas": [
+   "\"Funciona das 7h às 17h\"",
+   "\"Tem capacidade para 120 crianças\"",
+   "\"É a melhor notícia do ano\"",
+   "\"A nova creche do bairro\""
+  ]
+ },
+ {
+  "chave": "lp094",
+  "texto_base": "Verso: \"O rato roeu a rede rasgada do rio.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima no fim dos versos",
+   "A repetição do som de \"r\" (aliteração)",
+   "Repetição de uma palavra inteira"
+  ]
+ },
+ {
+  "chave": "lp124",
+  "texto_base": "O peixe-boi vive no litoral de Alagoas. O mamífero pode passar até seis horas por dia se alimentando. Esse gigante\n  gentil está ameaçado de extinção.",
+  "enunciado": "As expressões \"O mamífero\" e \"Esse gigante gentil\" retomam:",
+  "alternativas": [
+   "duas espécies diferentes",
+   "o litoral de Alagoas",
+   "o peixe-boi",
+   "as seis horas"
+  ]
+ },
+ {
+  "chave": "lp125",
+  "texto_base": "Trecho de conto, em discurso direto:\n  — Não vou! — gritou Tina, batendo a porta.\n  Reescrita em discurso indireto: Tina disse que não ia.",
+  "enunciado": "O que se perde na reescrita em discurso indireto?",
+  "alternativas": [
+   "A força da fala: o grito e a raiva de Tina",
+   "A informação de que Tina não ia",
+   "O nome da personagem",
+   "Nada: as duas versões têm o mesmo efeito"
+  ]
+ },
+ {
+  "chave": "lp143",
+  "texto_base": "Frase: \"Amanhã nós visitaremos o museu.\"",
+  "enunciado": "O verbo \"visitaremos\" está em que pessoa e em que tempo?",
+  "alternativas": [
+   "3ª pessoa do singular, futuro",
+   "3ª pessoa do plural, passado",
+   "1ª pessoa do singular, presente",
+   "1ª pessoa do plural, futuro"
+  ]
+ },
+ {
+  "chave": "lp144",
+  "texto_base": "Frase: \"Comprei um sapatão para o meu irmão e um sapatinho para o bebê.\"",
+  "enunciado": "O que as terminações \"-ão\" e \"-inho\" indicam nessas palavras?",
+  "alternativas": [
+   "O tempo: passado e futuro",
+   "O gênero: masculino e feminino",
+   "O número: singular e plural",
+   "O grau: aumentativo e diminutivo"
+  ]
+ },
+ {
+  "chave": "lp173",
+  "texto_base": "Período: \"Corri, tropecei, levantei, continuei.\"",
+  "enunciado": "Como as orações desse período estão ligadas?",
+  "alternativas": [
+   "Pela palavra \"mas\"",
+   "Pela palavra \"e\"",
+   "Por vírgulas, sem palavras de ligação",
+   "Não há orações no período"
+  ]
+ },
+ {
+  "chave": "lp174",
+  "texto_base": "Período: \"Quando o sinal tocou, os alunos saíram correndo para o recreio.\"",
+  "enunciado": "Qual é o verbo de cada oração do período?",
+  "alternativas": [
+   "\"sinal\" e \"alunos\"",
+   "\"tocou\" e \"saíram\"",
+   "\"correndo\" e \"recreio\"",
+   "só \"saíram\""
+  ]
+ },
+ {
+  "chave": "lp193",
+  "texto_base": "Palavras: \"pedreiro\", \"couve-flor\", \"infeliz\", \"pontapé\".",
+  "enunciado": "Quais são formadas por derivação, com prefixo ou sufixo?",
+  "alternativas": [
+   "pedreiro e pontapé",
+   "couve-flor e pontapé",
+   "pedreiro e infeliz",
+   "todas"
+  ]
+ },
+ {
+  "chave": "lp204",
+  "texto_base": "Numa apresentação, um aluno de Santana do Ipanema disse \"arretado\", e um colega de outra cidade riu.",
+  "enunciado": "Qual é a atitude mais adequada diante dessa situação?",
+  "alternativas": [
+   "Entender que \"arretado\" faz parte da variedade nordestina e não merece riso",
+   "Dizer que o aluno falou errado",
+   "Pedir que o aluno pare de usar palavras da sua região",
+   "Rir junto, porque é só uma brincadeira"
+  ]
+ },
+ {
+  "chave": "lp035",
+  "texto_base": "A cantina da escola vai fechar. A turma do 6º ano quer publicar no jornal da cidade um texto em que um aluno, assinando\n  o nome, diz o que pensa sobre o fechamento e pede que a decisão seja revista, sem usar humor.",
+  "enunciado": "Qual gênero atende melhor ao que a turma quer?",
+  "alternativas": [
+   "Notícia",
+   "Carta do leitor",
+   "Charge",
+   "Entrevista"
+  ]
+ },
+ {
+  "chave": "lp103",
+  "texto_base": "As abelhas são essenciais para a produção de alimentos. Ao voar de flor em flor, levam o pólen de uma planta para outra,\n  o que permite que as plantas formem frutos. Sem elas, frutas como a acerola e o maracujá ficariam raras.",
+  "enunciado": "Por que o texto cita a acerola e o maracujá?",
+  "alternativas": [
+   "Para mostrar que as abelhas só visitam essas frutas",
+   "Para ensinar a plantar essas frutas",
+   "Para dar exemplos conhecidos do leitor que mostram a importância das abelhas",
+   "Para contar uma história sobre um pomar"
+  ]
+ },
+ {
+  "chave": "lp181",
+  "texto_base": "Ana quer saber se a amiga irá à festa e escreveu a pergunta no bilhete, mas esqueceu a pontuação final: \"Você vai à\n  festa amanhã\"",
+  "enunciado": "Qual sinal deve terminar a frase de Ana?",
+  "alternativas": [
+   "Vírgula",
+   "Ponto final",
+   "Ponto de interrogação",
+   "Dois-pontos"
+  ]
+ },
+ {
+  "chave": "lp014",
+  "texto_base": "Um filhote de tartaruga-marinha foi encontrado preso numa rede de pesca na praia de Jatiúca, em Maceió. Banhistas\n  chamaram o instituto de proteção, que soltou o animal no mar. Por causa do caso, o instituto vai fazer palestras com\n  pescadores da região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "O instituto vai fazer palestras com pescadores",
+   "O filhote estava preso numa rede",
+   "O fato aconteceu na praia de Jatiúca",
+   "O animal era um filhote de tartaruga-marinha"
+  ]
+ }
+]

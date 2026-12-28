@@ -1,0 +1,9 @@
+{
+ "mt053": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "3 de 5 partes: 3/5 = 0,6. A (2/5) erra a contagem; B tem decimal errado; D inverte a fração."},
+ "mt105": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "2x + 3 = 11 → 2x = 8 → x = 4 kg."},
+ "mt144": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "5 vértices = pentágono; 5 × 12 = 60 cm."},
+ "mt181": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "Áreas 1 e 4 quadradinhos (figura confirma): 4 vezes."},
+ "mt103": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "3 × 8 = 24; 48 ÷ 2 = 24. 'Na balança da sala' é contexto estranho, mas não atrapalha."},
+ "mt145": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "Pela definição combinada (pelo menos dois lados iguais), equilátero é isósceles."},
+ "mt204": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "Quarta 16 kg, terça 8 kg (figura): 16 − 8 = 8 kg."}
+}

@@ -29,7 +29,7 @@ TIPO_DO_ANO: dict[str, TipoDoAno] = {
     "9": "prova",
 }
 
-ANOS_COM_PRATICA: tuple[str, ...] = ("3", "4", "5", "7", "8", "9")
+ANOS_COM_PRATICA: tuple[str, ...] = ("3", "4", "5", "6", "7", "8", "9")
 
 
 def numero_do_ano(ano_escolar: str | None) -> str | None:

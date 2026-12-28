@@ -1,0 +1,346 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/lp-6ano/LP6-05-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "O fato central da notícia",
+   "habilidade": "EF69LP03. Identificar, em notícias, o fato central, suas circunstâncias e decorrências.",
+   "atividade_por_nivel": {
+    "apoio": "numa notícia curta da cidade, responder o quê, quem, quando e onde.",
+    "caminho": "separar o fato principal dos detalhes e das consequências.",
+    "avancando": "escrever um título que resuma a notícia em até oito palavras."
+   },
+   "questoes": [
+    "N6-LP-011",
+    "N6-LP-012",
+    "N6-LP-013",
+    "N6-LP-014",
+    "N6-LP-015"
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "Nenhum relato é neutro",
+   "habilidade": "EF06LP01. Reconhecer que o recorte e as escolhas de um relato mostram um ponto de vista.",
+   "atividade_por_nivel": {
+    "apoio": "contar o mesmo jogo do ponto de vista de cada time e comparar.",
+    "caminho": "ler duas notícias do mesmo fato e marcar o que cada uma conta e o que deixa de fora.",
+    "avancando": "reescrever uma notícia com outro recorte e explicar o que mudou para o leitor."
+   },
+   "questoes": [
+    "N6-LP-021",
+    "N6-LP-022",
+    "N6-LP-023",
+    "N6-LP-024",
+    "N6-LP-025"
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Os gêneros do jornal",
+   "habilidade": "EF06LP02. Relacionar os gêneros do jornal e perceber que a notícia é o centro deles.",
+   "atividade_por_nivel": {
+    "apoio": "separar recortes de jornal em notícia, charge, anúncio e carta do leitor.",
+    "caminho": "ligar uma notícia aos textos que nasceram dela (entrevista, charge, carta do leitor).",
+    "avancando": "a partir de uma notícia da escola, escrever uma carta do leitor sobre ela."
+   },
+   "questoes": [
+    "N6-LP-031",
+    "N6-LP-032",
+    "N6-LP-033",
+    "N6-LP-034",
+    "N6-LP-035"
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Humor em tirinhas e charges",
+   "habilidade": "EF69LP05. Inferir o efeito de humor, ironia ou crítica em charges, memes e tirinhas.",
+   "atividade_por_nivel": {
+    "apoio": "numa tirinha de três quadros, achar o quadro em que está a graça.",
+    "caminho": "explicar a quebra de expectativa e o que a charge critica.",
+    "avancando": "criar a fala do último quadro de uma tirinha para produzir humor."
+   },
+   "questoes": [
+    "N6-LP-041",
+    "N6-LP-042",
+    "N6-LP-043",
+    "N6-LP-044",
+    "N6-LP-045"
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "A persuasão nos anúncios",
+   "habilidade": "EF69LP04. Identificar os recursos que reforçam a persuasão nos textos publicitários.",
+   "atividade_por_nivel": {
+    "apoio": "num anúncio, achar o produto, o slogan e o verbo que dá ordem ao leitor.",
+    "caminho": "listar as promessas do anúncio e o que a imagem sugere.",
+    "avancando": "comparar dois anúncios do mesmo produto e dizer qual convence mais e por quê."
+   },
+   "questoes": [
+    "N6-LP-051",
+    "N6-LP-052",
+    "N6-LP-053",
+    "N6-LP-054",
+    "N6-LP-055"
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Fato e opinião",
+   "habilidade": "EF67LP04. Distinguir fato de opinião num texto.",
+   "atividade_por_nivel": {
+    "apoio": "separar frases sobre a festa da escola em \"dá para conferir\" e \"é o que alguém acha\".",
+    "caminho": "marcar, numa notícia com depoimentos, onde aparece opinião.",
+    "avancando": "reescrever uma frase de opinião como fato e um fato com opinião."
+   },
+   "questoes": [
+    "N6-LP-061",
+    "N6-LP-062",
+    "N6-LP-063",
+    "N6-LP-064",
+    "N6-LP-065"
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "Os elementos da narrativa",
+   "habilidade": "EF69LP47. Analisar narrador, personagens, tempo, espaço e conflito.",
+   "atividade_por_nivel": {
+    "apoio": "num conto curto, dizer quem, onde e quando.",
+    "caminho": "achar o conflito e o desfecho; dizer se o narrador participa da história.",
+    "avancando": "recontar um trecho com outro narrador e comparar."
+   },
+   "questoes": [
+    "N6-LP-071",
+    "N6-LP-072",
+    "N6-LP-073",
+    "N6-LP-074",
+    "N6-LP-075"
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "A lição das fábulas e lendas",
+   "habilidade": "EF69LP44. Inferir valores e visões de mundo em textos literários.",
+   "atividade_por_nivel": {
+    "apoio": "ler uma fábula e escolher, entre três frases, a que combina com a moral.",
+    "caminho": "dizer que valor uma lenda da região transmite e como se sabe.",
+    "avancando": "comparar a moral de duas fábulas que parecem dizer o contrário."
+   },
+   "questoes": [
+    "N6-LP-081",
+    "N6-LP-082",
+    "N6-LP-083",
+    "N6-LP-084",
+    "N6-LP-085"
+   ]
+  },
+  {
+   "numero": 9,
+   "titulo": "A música dos poemas",
+   "habilidade": "EF69LP54. Analisar efeitos de rimas, ritmo, repetições e sons em poemas.",
+   "atividade_por_nivel": {
+    "apoio": "achar as rimas de um cordel e ler marcando o ritmo com palmas.",
+    "caminho": "explicar o efeito de uma repetição ou de uma onomatopeia no poema.",
+    "avancando": "escrever uma estrofe usando repetição de sons para criar um clima."
+   },
+   "questoes": [
+    "N6-LP-091",
+    "N6-LP-092",
+    "N6-LP-093",
+    "N6-LP-094",
+    "N6-LP-095"
+   ]
+  },
+  {
+   "numero": 10,
+   "titulo": "Textos de divulgação científica",
+   "habilidade": "EF69LP42. Analisar a construção de textos de divulgação científica.",
+   "atividade_por_nivel": {
+    "apoio": "num verbete, achar a definição e uma característica do ser descrito.",
+    "caminho": "ler um infográfico e dizer a ordem das etapas que ele mostra.",
+    "avancando": "escrever um verbete sobre um animal da caatinga ou do mangue."
+   },
+   "questoes": [
+    "N6-LP-101",
+    "N6-LP-102",
+    "N6-LP-103",
+    "N6-LP-104",
+    "N6-LP-105"
+   ]
+  },
+  {
+   "numero": 11,
+   "titulo": "Sinônimos não são iguais",
+   "habilidade": "EF06LP03. Analisar diferenças de sentido entre palavras de uma série de sinônimos.",
+   "atividade_por_nivel": {
+    "apoio": "completar frases com \"olhar\", \"espiar\" e \"observar\" e dizer qual combina.",
+    "caminho": "trocar um verbo do texto por sinônimos e explicar a mudança de sentido.",
+    "avancando": "escolher o sinônimo mais adequado para um texto formal e para um bilhete."
+   },
+   "questoes": [
+    "N6-LP-111",
+    "N6-LP-112",
+    "N6-LP-113",
+    "N6-LP-114",
+    "N6-LP-115"
+   ]
+  },
+  {
+   "numero": 12,
+   "titulo": "Retomadas e vozes no texto",
+   "habilidade": "EF06LP12. Usar retomadas por nomes e pronomes e o discurso direto e indireto.",
+   "atividade_por_nivel": {
+    "apoio": "ligar cada pronome do texto à palavra que ele retoma.",
+    "caminho": "trocar repetições por pronomes e sinônimos sem perder o sentido.",
+    "avancando": "passar um diálogo do discurso direto para o indireto e comparar o efeito."
+   },
+   "questoes": [
+    "N6-LP-121",
+    "N6-LP-122",
+    "N6-LP-123",
+    "N6-LP-124",
+    "N6-LP-125"
+   ]
+  },
+  {
+   "numero": 13,
+   "titulo": "Figuras de linguagem",
+   "habilidade": "EF67LP38. Analisar o efeito de comparação, metáfora, personificação e hipérbole.",
+   "atividade_por_nivel": {
+    "apoio": "separar frases ditas \"ao pé da letra\" de frases com sentido figurado.",
+    "caminho": "dizer o que a figura quer dizer e por que ela foi usada.",
+    "avancando": "escrever a descrição de um lugar usando duas figuras diferentes."
+   },
+   "questoes": [
+    "N6-LP-131",
+    "N6-LP-132",
+    "N6-LP-133",
+    "N6-LP-134",
+    "N6-LP-135"
+   ]
+  },
+  {
+   "numero": 14,
+   "titulo": "Substantivos, adjetivos e verbos",
+   "habilidade": "EF06LP04. Analisar a função e as flexões de substantivos, adjetivos e verbos.",
+   "atividade_por_nivel": {
+    "apoio": "sublinhar, num trecho, nomes de seres, características e ações.",
+    "caminho": "flexionar palavras em gênero, número e grau e verbos em pessoa e tempo.",
+    "avancando": "reescrever um texto passando do singular para o plural e do presente para o passado."
+   },
+   "questoes": [
+    "N6-LP-141",
+    "N6-LP-142",
+    "N6-LP-143",
+    "N6-LP-144",
+    "N6-LP-145"
+   ]
+  },
+  {
+   "numero": 15,
+   "titulo": "Os modos do verbo",
+   "habilidade": "EF06LP05. Identificar os efeitos de sentido dos modos verbais.",
+   "atividade_por_nivel": {
+    "apoio": "separar frases que dão ordem, que contam um fato e que expressam desejo.",
+    "caminho": "dizer por que receitas usam o imperativo e por que desejos usam o subjuntivo.",
+    "avancando": "reescrever um aviso trocando o imperativo por outra forma e comparar o tom."
+   },
+   "questoes": [
+    "N6-LP-151",
+    "N6-LP-152",
+    "N6-LP-153",
+    "N6-LP-154",
+    "N6-LP-155"
+   ]
+  },
+  {
+   "numero": 16,
+   "titulo": "Concordância",
+   "habilidade": "EF06LP06. Empregar as regras de concordância nominal e verbal.",
+   "atividade_por_nivel": {
+    "apoio": "completar frases com o verbo e o adjetivo na forma certa.",
+    "caminho": "achar e corrigir os erros de concordância de um texto.",
+    "avancando": "explicar a concordância com o sujeito depois do verbo e com sujeito composto."
+   },
+   "questoes": [
+    "N6-LP-161",
+    "N6-LP-162",
+    "N6-LP-163",
+    "N6-LP-164",
+    "N6-LP-165"
+   ]
+  },
+  {
+   "numero": 17,
+   "titulo": "Oração e período",
+   "habilidade": "EF06LP08 (com EF06LP07 e EF06LP09). Identificar orações pelos verbos e classificar períodos.",
+   "atividade_por_nivel": {
+    "apoio": "sublinhar os verbos de frases curtas e contar as orações.",
+    "caminho": "classificar períodos em simples e compostos.",
+    "avancando": "juntar frases curtas num período composto por vírgulas e comparar o ritmo."
+   },
+   "questoes": [
+    "N6-LP-171",
+    "N6-LP-172",
+    "N6-LP-173",
+    "N6-LP-174",
+    "N6-LP-175"
+   ]
+  },
+  {
+   "numero": 18,
+   "titulo": "Pontuação",
+   "habilidade": "EF67LP33. Pontuar textos adequadamente.",
+   "atividade_por_nivel": {
+    "apoio": "colocar ponto final e de interrogação num texto sem pontuação, lendo em voz alta.",
+    "caminho": "usar vírgula em enumerações e travessão nas falas.",
+    "avancando": "mostrar como a vírgula muda o sentido de uma frase."
+   },
+   "questoes": [
+    "N6-LP-181",
+    "N6-LP-182",
+    "N6-LP-183",
+    "N6-LP-184",
+    "N6-LP-185"
+   ]
+  },
+  {
+   "numero": 19,
+   "titulo": "Formação de palavras",
+   "habilidade": "EF67LP35 (com EF67LP34). Distinguir derivação e composição e formar antônimos com prefixos.",
+   "atividade_por_nivel": {
+    "apoio": "separar palavras em \"acrescentou pedaço\" e \"juntou duas palavras\".",
+    "caminho": "formar antônimos com \"in-\", \"des-\" e \"im-\".",
+    "avancando": "inventar uma palavra nova por derivação e explicar o sentido."
+   },
+   "questoes": [
+    "N6-LP-191",
+    "N6-LP-192",
+    "N6-LP-193",
+    "N6-LP-194",
+    "N6-LP-195"
+   ]
+  },
+  {
+   "numero": 20,
+   "titulo": "Variação linguística",
+   "habilidade": "EF69LP55. Reconhecer as variedades da língua e a norma-padrão, sem preconceito linguístico.",
+   "atividade_por_nivel": {
+    "apoio": "listar palavras diferentes para a mesma coisa em lugares diferentes.",
+    "caminho": "comparar uma conversa entre amigos e uma notícia sobre o mesmo assunto.",
+    "avancando": "reescrever um recado informal para uma situação formal."
+   },
+   "questoes": [
+    "N6-LP-201",
+    "N6-LP-202",
+    "N6-LP-203",
+    "N6-LP-204",
+    "N6-LP-205"
+   ]
+  }
+ ]
+}

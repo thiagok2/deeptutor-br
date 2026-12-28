@@ -267,7 +267,8 @@ def test_login_concede_normas_e_as_refaz_a_cada_vez(monkeypatch):
         "parceiro-de-matem-tica-4-ano", "parceiro-de-l-ngua-portuguesa-4-ano",
         "parceiro-de-matem-tica-3-ano", "parceiro-de-l-ngua-portuguesa-3-ano",
         "parceiro-de-matem-tica-8-ano", "parceiro-de-l-ngua-portuguesa-8-ano",
-        "parceiro-de-matem-tica-7-ano", "parceiro-de-l-ngua-portuguesa-7-ano", NORMAS,
+        "parceiro-de-matem-tica-7-ano", "parceiro-de-l-ngua-portuguesa-7-ano",
+        "parceiro-de-matem-tica-6-ano", "parceiro-de-l-ngua-portuguesa-6-ano", NORMAS,
     ]
     refeitos = catalogo.refeitos_no_login()
     assert NORMAS in refeitos and "parceiro-do-gestor-maceio" in refeitos

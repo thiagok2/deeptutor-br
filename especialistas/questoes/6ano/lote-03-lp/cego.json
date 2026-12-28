@@ -1,0 +1,46 @@
+[
+ {
+  "chave": "lp094",
+  "texto_base": "Verso: \"O rato roeu a rede rasgada do rio.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima",
+   "Aliteração",
+   "Hipérbole"
+  ]
+ },
+ {
+  "chave": "lp124",
+  "texto_base": "O peixe-boi vive no litoral de Alagoas. O mamífero pode passar até seis horas por dia se alimentando. Esse gigante\n  gentil está ameaçado de extinção.",
+  "enunciado": "As expressões \"O mamífero\" e \"Esse gigante gentil\" retomam:",
+  "alternativas": [
+   "duas espécies diferentes",
+   "o litoral de Alagoas",
+   "o peixe-boi",
+   "as seis horas"
+  ]
+ },
+ {
+  "chave": "lp204",
+  "texto_base": "Num relatório de ciências sobre a horta da escola, um aluno de Arapiraca escreveu: \"Plantamos jerimum e\n  macaxeira.\" O relatório vai ser lido também por uma escola parceira do Sul do país.",
+  "enunciado": "Qual comentário sobre a frase é mais adequado?",
+  "alternativas": [
+   "As palavras são da variedade regional e podem ficar; vale pôr \"abóbora\" e \"mandioca\" entre parênteses para os leitores de fora",
+   "As palavras estão erradas; o certo é \"abóbora\" e \"mandioca\"",
+   "São gírias e não podem aparecer em texto escrito",
+   "O aluno deve trocar o relatório por um desenho da horta"
+  ]
+ },
+ {
+  "chave": "lp014",
+  "texto_base": "Um filhote de tartaruga-marinha foi encontrado preso numa rede de pesca na praia de Jatiúca, em Maceió. Banhistas\n  chamaram o instituto de proteção, que soltou o animal no mar. Por causa do caso, o instituto vai fazer palestras com\n  pescadores da região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "O instituto vai fazer palestras com pescadores",
+   "O filhote estava preso numa rede",
+   "O fato aconteceu na praia de Jatiúca",
+   "O animal era um filhote de tartaruga-marinha"
+  ]
+ }
+]

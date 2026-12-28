@@ -1,0 +1,16 @@
+{
+  "lp063": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Distingue opinião de fato em notícia; gabarito único e nota correta."},
+  "lp094": {"mesmo_descritor": true, "mesmo_nivel": false, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "A alternativa C já explica o recurso ('repetição do som de r'), o que entrega a resposta: item de nível 1, não 2."},
+  "lp124": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": false, "adequado_6ano": true, "motivo": "Gabarito certo, mas a nota chama as expressões de sinônimos; 'mamífero' é hiperônimo e 'gigante gentil' é expressão descritiva."},
+  "lp125": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Analisa o efeito da passagem do discurso direto para o indireto; bem construída."},
+  "lp143": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Flexão verbal de pessoa e tempo; distratores combinam erros distintos."},
+  "lp144": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Grau do substantivo; distratores são outras flexões, plausíveis."},
+  "lp173": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Período por coordenação sem conectivos, exatamente o EF06LP07."},
+  "lp174": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Núcleo verbal das orações; ok, embora 'correndo' possa ser lido como oração reduzida (não afeta o gabarito)."},
+  "lp193": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Derivação x composição; gabarito único e nota correta."},
+  "lp204": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": false, "adequado_6ano": true, "motivo": "Distratores pouco plausíveis (resposta socialmente óbvia) e a nota associa '(A)' à frase sobre preconceito, de forma confusa."},
+  "lp035": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Escolha do gênero por critérios explícitos; distratores bem justificados."},
+  "lp103": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Função dos exemplos na divulgação científica; bem construída."},
+  "lp181": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_6ano": true, "motivo": "Aplicar a pontuação de pergunta; simples, condiz com nível 1."},
+  "lp014": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": false, "distratores_ok": true, "adequado_6ano": true, "motivo": "A consequência vem sinalizada ('Por causa do caso'); é identificar/classificar a informação, ou seja, ENTENDER, não ANALISAR."}
+}
