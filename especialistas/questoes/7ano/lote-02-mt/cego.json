@@ -1,0 +1,156 @@
+[
+ {
+  "chave": "mt021",
+  "texto_base": "Num dia de inverno, quatro cidades registraram as temperaturas: −3 °C, 5 °C, −8 °C e 0 °C.",
+  "enunciado": "Qual foi a temperatura mais fria?",
+  "alternativas": [
+   "5 °C",
+   "−3 °C",
+   "0 °C",
+   "−8 °C"
+  ]
+ },
+ {
+  "chave": "mt035",
+  "texto_base": "Um mergulhador estava a 18 m abaixo do nível do mar (−18 m). Subiu 7 m, desceu 12 m e depois subiu 5 m.",
+  "enunciado": "Em que posição ele terminou?",
+  "alternativas": [
+   "−42 m",
+   "18 m",
+   "−18 m",
+   "0 m"
+  ]
+ },
+ {
+  "chave": "mt044",
+  "texto_base": "Na turma de Lia, 3 chocolates iguais foram divididos igualmente entre 4 crianças. Na turma de Rui, 2 chocolates iguais\n  aos primeiros foram divididos igualmente entre 3 crianças.",
+  "enunciado": "Em qual turma cada criança recebeu mais chocolate?",
+  "alternativas": [
+   "Igual nas duas, porque nos dois casos há uma criança a mais que chocolates",
+   "Na de Rui, porque havia menos crianças para dividir",
+   "Na de Lia, porque 3/4 é maior que 2/3",
+   "Na de Rui, porque 2/3 é maior que 3/4"
+  ]
+ },
+ {
+  "chave": "mt051",
+  "texto_base": "Numa sala, há 2 meninas para cada 3 meninos.",
+  "enunciado": "Qual é a razão entre o número de meninas e o de meninos?",
+  "alternativas": [
+   "2/5",
+   "3/2",
+   "2/3",
+   "3/5"
+  ]
+ },
+ {
+  "chave": "mt052",
+  "texto_base": "Um suco é feito com 1 copo de concentrado para 4 copos de água.",
+  "enunciado": "Que fração da mistura é de concentrado?",
+  "alternativas": [
+   "4/5",
+   "1/4",
+   "1/5",
+   "4/1"
+  ]
+ },
+ {
+  "chave": "mt053",
+  "texto_base": "Numa turma de 30 alunos, há 2 meninas para cada 3 meninos.",
+  "enunciado": "Quantas meninas há na turma?",
+  "alternativas": [
+   "18",
+   "20",
+   "12",
+   "10"
+  ]
+ },
+ {
+  "chave": "mt054",
+  "texto_base": "Um time jogou 20 partidas, sem empates. A razão entre vitórias e derrotas foi de 3 para 2.",
+  "enunciado": "Quantas partidas o time venceu?",
+  "alternativas": [
+   "10",
+   "8",
+   "30",
+   "12"
+  ]
+ },
+ {
+  "chave": "mt055",
+  "texto_base": "Receita P: 1 copo de concentrado de caju para 4 copos de água.\n  Receita Q: 2 copos de concentrado de caju para 7 copos de água.",
+  "enunciado": "Qual receita deixa o suco com gosto mais forte de caju?",
+  "alternativas": [
+   "As duas são iguais, porque nas duas há mais água que concentrado",
+   "A P, porque usa menos água",
+   "A Q, porque o concentrado é 2/9 da mistura, mais que 1/5",
+   "A P, porque 1/4 é maior que 2/7"
+  ]
+ },
+ {
+  "chave": "mt071",
+  "texto_base": "Na papelaria, Júlia comprou um caderno de R$ 12,50 e uma caneta de R$ 4,75. Pagou com uma nota de R$ 20,00.",
+  "enunciado": "Quanto ela recebeu de troco?",
+  "alternativas": [
+   "R$ 2,25",
+   "R$ 17,25",
+   "R$ 3,75",
+   "R$ 2,75"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "No refeitório, mesas quadradas são colocadas em fila: 1 mesa tem 4 lugares, 2 mesas juntas têm 6 lugares e 3 mesas\n  juntas têm 8 lugares.",
+  "enunciado": "Qual expressão dá o número de lugares com n mesas em fila?",
+  "alternativas": [
+   "2n + 2",
+   "4n",
+   "n + 4",
+   "2n"
+  ]
+ },
+ {
+  "chave": "mt105",
+  "texto_base": "Para a sequência 7, 11, 15, 19, …, Ana escreveu o termo geral 4n + 3 e Bia escreveu 4(n + 1) − 1.",
+  "enunciado": "Quem está certa?",
+  "alternativas": [
+   "Só Ana",
+   "As duas, porque as expressões são equivalentes",
+   "Só Bia",
+   "Nenhuma das duas"
+  ]
+ },
+ {
+  "chave": "mt131",
+  "texto_base": "Duas retas paralelas foram cortadas por uma reta transversal, formando oito ângulos.",
+  "enunciado": "Como são os ângulos correspondentes formados nesse caso?",
+  "alternativas": [
+   "Sempre retos",
+   "Suplementares (somam 180°)",
+   "Complementares (somam 90°)",
+   "Iguais"
+  ]
+ },
+ {
+  "chave": "mt132",
+  "texto_base": "Duas ruas paralelas são cortadas por uma avenida. No primeiro cruzamento, o ângulo entre a avenida e a rua, do lado de\n  cima e à direita, mede 65°.",
+  "enunciado": "Quanto mede o ângulo correspondente a ele no segundo cruzamento?",
+  "alternativas": [
+   "115°",
+   "65°",
+   "25°",
+   "130°"
+  ]
+ },
+ {
+  "chave": "mt162",
+  "texto_base": "Na malha cartesiana, Ana desenhou o ponto (−3, 5) e quer o simétrico dele em relação ao eixo y.",
+  "enunciado": "Qual é o ponto simétrico?",
+  "alternativas": [
+   "(−3, −5)",
+   "(3, 5)",
+   "(3, −5)",
+   "(5, −3)"
+  ]
+ }
+]

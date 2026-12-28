@@ -1,0 +1,602 @@
+{
+ "lp011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp012": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp013": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp014": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp015": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp021": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp022": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp023": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp025": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp031": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp032": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp033": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp034": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp035": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp041": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp042": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp043": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp044": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp045": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp051": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp053": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp054": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp055": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp061": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp062": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp063": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp065": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp071": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp073": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp074": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp081": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp082": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp083": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp084": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp085": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp091": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp093": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp095": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp101": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp102": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp103": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp104": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp105": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp111": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp112": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp113": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp115": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp121": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp122": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp123": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp124": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp133": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp134": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp135": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp141": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp142": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp143": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp144": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp145": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp151": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'de sorriso fácil' também caracteriza (locução adjetiva), mas não aparece como opção."
+ },
+ "lp152": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp153": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp154": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp161": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp165": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp171": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp172": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp174": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp175": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp181": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp182": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp183": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp185": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp191": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "'era' indica estado, não ação repetida; 'fazia'/'ficava' sustentam C. Leve imprecisão, sem rival."
+ },
+ "lp194": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp195": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp202": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp203": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp204": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ },
+ "lp205": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Gabarito claro; distratores implausíveis."
+ }
+}

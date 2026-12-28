@@ -1,0 +1,16 @@
+{
+  "mt021": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "−8 é o menor número da lista."},
+  "mt035": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "−18 + 7 − 12 + 5 = −18."},
+  "mt044": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "3/4 = 0,75 > 2/3 ≈ 0,67; Lia."},
+  "mt051": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "Meninas:meninos = 2:3 = 2/3."},
+  "mt052": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "1 de 5 copos: 1/5."},
+  "mt053": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "2/5 de 30 = 12."},
+  "mt054": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "3/5 de 20 = 12."},
+  "mt055": {"resposta": "C", "ambiguo": false, "outras_corretas": [], "obs": "P: 1/5 = 0,20; Q: 2/9 ≈ 0,22; Q mais forte."},
+  "mt071": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "12,50 + 4,75 = 17,25; 20 − 17,25 = 2,75."},
+  "mt103": {"resposta": "A", "ambiguo": false, "outras_corretas": [], "obs": "Começa em 4 e cresce 2: 2n + 2."},
+  "mt105": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "4(n+1) − 1 = 4n + 3; ambas geram 7, 11, 15, 19."},
+  "mt131": {"resposta": "D", "ambiguo": false, "outras_corretas": [], "obs": "Correspondentes em paralelas são congruentes."},
+  "mt132": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "Correspondente tem a mesma medida: 65°."},
+  "mt162": {"resposta": "B", "ambiguo": false, "outras_corretas": [], "obs": "Simetria no eixo y troca o sinal de x: (3, 5)."}
+}

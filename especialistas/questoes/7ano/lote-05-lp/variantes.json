@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "lp085",
+    "id": "N7-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Seu Bené vende tapioca na mesma esquina de Penedo há trinta anos. Já lhe ofereceram um ponto no shopping, com\n  ar-condicionado e o dobro de fregueses. Ele recusou. — Lá eu ia vender mais — explicou. — Mas quem ia dar bom-dia à dona\n  Zefa quando ela passa para a missa?",
+    "enunciado": "Que visão de mundo a resposta de Seu Bené revela?",
+    "alternativas": [
+      "Ele recusou porque no shopping venderia menos tapioca",
+      "Ele tem medo de mudar e prefere ficar onde sempre esteve",
+      "Os laços com as pessoas do lugar valem mais para ele do que ganhar mais",
+      "A religião é o que mais importa para ele, por isso fica perto da igreja"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP44 (nível 3: avançando). Seu Bené admite que venderia mais no shopping e, mesmo assim, escolhe ficar pelo convívio com os vizinhos (C). B atribui a ele um medo que o texto não mostra: é uma escolha pensada. A contraria a fala \"lá eu ia vender mais\". D toma a missa da vizinha, um detalhe, como o motivo da escolha."
+  }
+]

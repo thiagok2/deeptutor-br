@@ -1,0 +1,42 @@
+[
+  {
+    "chave": "mt135",
+    "id": "N7-MT-135",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas ruas, r e s, correm lado a lado, sem nunca se encontrar, e a avenida t corta as duas. No cruzamento de cima, o\n  ângulo assinalado entre r e t tem 60°.",
+    "enunciado": "Qual é a medida do ângulo x, assinalado no cruzamento de baixo, entre s e t?",
+    "alternativas": [
+      "30°",
+      "60°",
+      "120°",
+      "90°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 3: avançando). Em s, o ângulo à direita de t, acima da rua, é correspondente ao de 60°; x fica do outro lado de t e forma com ele meia volta: 180° − 60° = 120° (C). B acha que todos os ângulos da figura são iguais. A usa o complemento. D supõe um ângulo reto, que a figura não tem.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#fff\"/><line x1=\"40\" y1=\"90\" x2=\"480\" y2=\"90\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"210\" x2=\"480\" y2=\"210\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"204.22291236000336\" y1=\"281.5541752799933\" x2=\"335.77708763999664\" y2=\"18.445824720006726\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"490\" y=\"95\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">r</text><text x=\"490\" y=\"215\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">s</text><text x=\"345.51609730299725\" y=\"30.967805394005545\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">t</text><path d=\"M 332 90 A 32 32 0 0 0 314.31083505599867 61.37832988800269\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"352\" y=\"76\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">60°</text><path d=\"M 254.31083505599867 181.3783298880027 A 32 32 0 0 0 208 210\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"206\" y=\"180\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text></svg>",
+    "figura_descricao": "Duas retas horizontais paralelas, r em cima e s embaixo, cortadas por uma reta inclinada t. Em r, o ângulo acima de r e à direita de t está marcado com 60°. Em s, o ângulo acima de s e à esquerda de t está marcado com x."
+  },
+  {
+    "chave": "mt035",
+    "id": "N7-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Um mergulhador estava a 18 m abaixo do nível do mar (−18 m). Subiu 7 m, desceu 12 m e depois subiu 5 m.",
+    "enunciado": "Em que posição ele terminou?",
+    "alternativas": [
+      "−42 m",
+      "18 m",
+      "−18 m",
+      "0 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 3: avançando). −18 + 7 − 12 + 5 = −18: as subidas (12 m) e a descida (12 m) se anulam (C). B esquece o sinal da posição inicial. A trata todos os movimentos como descidas. D calcula só os movimentos e esquece a posição inicial."
+  }
+]

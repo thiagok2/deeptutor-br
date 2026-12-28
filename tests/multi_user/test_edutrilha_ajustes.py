@@ -47,7 +47,7 @@ def test_resumo_da_pratica(prof, monkeypatch):
 
 
 def test_resumo_de_turma_que_nao_e_de_nono_ano(prof, monkeypatch):
-    monkeypatch.setattr(repositorio, "turma", lambda tid: {"turma_id": tid, "nome": "7º A", "ano_escolar": "7º ano"})
+    monkeypatch.setattr(repositorio, "turma", lambda tid: {"turma_id": tid, "nome": "2º A", "ano_escolar": "2º ano"})
     assert prof.get(f"/api/edutrilha/pratica/turmas/{TURMA}/resumo-da-pratica").json() == {
         "tem_pratica": False, "nono_ano": False, "pronta": False, "quizzes_abertos": 0, "respostas_7d": 0}
 

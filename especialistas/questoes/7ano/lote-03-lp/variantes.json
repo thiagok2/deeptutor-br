@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "lp085",
+    "id": "N7-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de crônica: \"Meu avô nunca aprendeu a ler. Mas sabia a hora pelo sol, o tempo da chuva pelas formigas e o nome\n  de cada passarinho do sítio. Eu, que leio tanto, não sei nada disso. Às vezes acho que a gente estuda o mundo nos livros\n  e esquece de olhar para ele.\"",
+    "enunciado": "Que visão de mundo o narrador expressa?",
+    "alternativas": [
+      "Os livros ensinam errado sobre a natureza, por isso o neto não sabe nada",
+      "O avô sabia mais do que o neto porque nunca precisou estudar",
+      "O saber que vem da observação da natureza tem valor, e quem só aprende nos livros pode perder isso",
+      "O neto se arrepende de ter estudado e preferia viver no sítio"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP44 (nível 3: avançando). O narrador valoriza o saber do avô e faz uma crítica a si mesmo, sem desprezar a leitura (C). B transforma a admiração em regra (\"não precisou estudar\"). A diz que os livros ensinam errado, o que o texto não afirma. D exagera o lamento do narrador, que não diz que se arrepende."
+  }
+]

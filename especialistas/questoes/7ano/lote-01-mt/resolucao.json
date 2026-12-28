@@ -1,0 +1,602 @@
+{
+ "mt011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "múltiplos 6·1..6·5"
+ },
+ "mt012": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "divisores de 12"
+ },
+ "mt013": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mmc(15,20)=60 min → 8h"
+ },
+ "mt014": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mdc(18,24)=6"
+ },
+ "mt015": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mmc(4,6,10)=60"
+ },
+ "mt021": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−8 é o menor"
+ },
+ "mt022": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "oposto de −7 é 7"
+ },
+ "mt023": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−6<−4<−1<0<2"
+ },
+ "mt024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: P está em −3"
+ },
+ "mt025": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(−7+5)/2=−1"
+ },
+ "mt031": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−50+80=30"
+ },
+ "mt032": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(−)·(−)=+12"
+ },
+ "mt033": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "9−(−2)=11"
+ },
+ "mt034": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−15+8+4=−3"
+ },
+ "mt035": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−18+7−12+5=−18"
+ },
+ "mt041": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1/3>1/5"
+ },
+ "mt042": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6/9=2/3"
+ },
+ "mt043": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0,5<0,6<0,67"
+ },
+ "mt044": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3÷4=3/4"
+ },
+ "mt045": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/4=0,75 < 5/6≈0,83"
+ },
+ "mt051": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20/4=5"
+ },
+ "mt052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/4·200=150"
+ },
+ "mt053": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2/5·35=14"
+ },
+ "mt054": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "faltam 3/8·360=135"
+ },
+ "mt055": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1−(4/12+3/12)=5/12"
+ },
+ "mt061": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−0,5 está à direita de −2"
+ },
+ "mt062": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: P no meio de −2 e −1 = −1,5"
+ },
+ "mt063": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−0,75<−0,5<0,25<0,6"
+ },
+ "mt064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−1,3 entre −2 e −1"
+ },
+ "mt065": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "−0,25 entre −0,3 e −0,2"
+ },
+ "mt071": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20−16,25=3,75"
+ },
+ "mt072": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2/4+1/4=3/4"
+ },
+ "mt073": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3/4·3/2=9/8"
+ },
+ "mt074": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4,5/0,75=6"
+ },
+ "mt075": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60−24−15=21"
+ },
+ "mt081": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "70/10=7"
+ },
+ "mt082": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20% de 400=80"
+ },
+ "mt083": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1500+90=1590"
+ },
+ "mt084": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "70% de 40=28"
+ },
+ "mt085": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20/80=25%"
+ },
+ "mt091": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2x+7"
+ },
+ "mt092": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4x"
+ },
+ "mt093": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "15−8=7"
+ },
+ "mt094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "distributiva 3x+6"
+ },
+ "mt095": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "contraexemplo x=2: 7≠10"
+ },
+ "mt101": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "×2"
+ },
+ "mt102": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3n"
+ },
+ "mt103": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2n+2 (4,6,8)"
+ },
+ "mt104": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4·15−1=59"
+ },
+ "mt105": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4(n+1)−1=4n+3"
+ },
+ "mt111": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "15−9=6"
+ },
+ "mt112": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12/3=4"
+ },
+ "mt113": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2x=12, x=6"
+ },
+ "mt114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3x−4=20, x=8"
+ },
+ "mt115": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2L+2(L+5)=50 → L=10"
+ },
+ "mt121": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6 cada ·5=30"
+ },
+ "mt122": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mais pintores, menos dias"
+ },
+ "mt123": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "240 km/120=2 h"
+ },
+ "mt124": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7·2=14"
+ },
+ "mt125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6·10/4=15"
+ },
+ "mt131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "correspondentes são iguais"
+ },
+ "mt132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "opostos pelo vértice iguais"
+ },
+ "mt133": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: correspondentes, 60°"
+ },
+ "mt134": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "180−110=70"
+ },
+ "mt135": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: x entre t (para cima) e s (à esquerda) = 180−60=120"
+ },
+ "mt141": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "180−120=60"
+ },
+ "mt142": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "7<4+5"
+ },
+ "mt143": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(180−40)/2=70"
+ },
+ "mt144": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "90−35=55"
+ },
+ "mt145": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "90+90=180, sobra 0"
+ },
+ "mt151": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2·180=360"
+ },
+ "mt152": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "180/3=60"
+ },
+ "mt153": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4 triângulos ·180=720"
+ },
+ "mt154": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "720/6=120"
+ },
+ "mt155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "60·6, 90·4, 120·3 =360"
+ },
+ "mt161": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(4,−2)"
+ },
+ "mt162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(3,5)"
+ },
+ "mt163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ampliação ×2, semelhante"
+ },
+ "mt164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(−2,−3)"
+ },
+ "mt165": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4·3²=36"
+ },
+ "mt171": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "raio 5 → diâmetro 10"
+ },
+ "mt172": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "C/d"
+ },
+ "mt173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "3,14·60=188,4"
+ },
+ "mt174": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "31,4/10, 18,8/6≈3,13, 47,1/15"
+ },
+ "mt175": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6≤8 e 8≤8; 10>8"
+ },
+ "mt181": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8·5=40"
+ },
+ "mt182": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "12·7/2=42"
+ },
+ "mt183": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(10+6)·4/2=32"
+ },
+ "mt184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "figura: 2·2 + 5·2 = 14 quadradinhos"
+ },
+ "mt185": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "(24+6)/2=15"
+ },
+ "mt191": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "20/50=40%"
+ },
+ "mt192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "poucos lançamentos variam"
+ },
+ "mt193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "68/400=0,17"
+ },
+ "mt194": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "30/100=30%"
+ },
+ "mt195": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mais lançamentos, mais confiável"
+ },
+ "mt201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "metade de 100%=50%"
+ },
+ "mt202": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "400/4=100"
+ },
+ "mt203": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "25% de 360=90"
+ },
+ "mt204": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "40% de 200=80"
+ },
+ "mt205": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "nota 1 é discrepante"
+ }
+}

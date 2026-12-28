@@ -1,0 +1,25 @@
+[
+ {
+  "chave": "mt135",
+  "texto_base": "Duas ruas, r e s, correm lado a lado, sem nunca se encontrar, e a avenida t corta as duas. No cruzamento de cima, o\n  ângulo assinalado entre r e t tem 60°.",
+  "enunciado": "Qual é a medida do ângulo x, assinalado no cruzamento de baixo, entre s e t?",
+  "alternativas": [
+   "30°",
+   "60°",
+   "120°",
+   "90°"
+  ],
+  "figura": "figura-mt135.png"
+ },
+ {
+  "chave": "mt035",
+  "texto_base": "Um mergulhador estava a 18 m abaixo do nível do mar (−18 m). Subiu 7 m, desceu 12 m e depois subiu 5 m.",
+  "enunciado": "Em que posição ele terminou?",
+  "alternativas": [
+   "−42 m",
+   "18 m",
+   "−18 m",
+   "0 m"
+  ]
+ }
+]

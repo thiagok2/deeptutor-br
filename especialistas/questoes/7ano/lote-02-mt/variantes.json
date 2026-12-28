@@ -1,0 +1,268 @@
+[
+  {
+    "chave": "mt021",
+    "id": "N7-MT-021",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num dia de inverno, quatro cidades registraram as temperaturas: −3 °C, 5 °C, −8 °C e 0 °C.",
+    "enunciado": "Qual foi a temperatura mais fria?",
+    "alternativas": [
+      "5 °C",
+      "−3 °C",
+      "0 °C",
+      "−8 °C"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA03 (nível 1: precisa de apoio). Entre os negativos, quanto mais longe do zero, mais frio: −8 °C é a menor temperatura (D). B acha que −3 é menor porque o 3 é menor que o 8. C acha que o zero é o menor número. A escolhe a temperatura mais quente, trocando \"mais fria\" por \"maior número\"."
+  },
+  {
+    "chave": "mt035",
+    "id": "N7-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um mergulhador estava a 18 m abaixo do nível do mar (−18 m). Subiu 7 m, desceu 12 m e depois subiu 5 m.",
+    "enunciado": "Em que posição ele terminou?",
+    "alternativas": [
+      "−42 m",
+      "18 m",
+      "−18 m",
+      "0 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 3: avançando). −18 + 7 − 12 + 5 = −18: as subidas (12 m) e a descida (12 m) se anulam (C). B esquece o sinal da posição inicial. A trata todos os movimentos como descidas. D calcula só os movimentos e esquece a posição inicial."
+  },
+  {
+    "chave": "mt044",
+    "id": "N7-MT-044",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA08",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Na turma de Lia, 3 chocolates iguais foram divididos igualmente entre 4 crianças. Na turma de Rui, 2 chocolates iguais\n  aos primeiros foram divididos igualmente entre 3 crianças.",
+    "enunciado": "Em qual turma cada criança recebeu mais chocolate?",
+    "alternativas": [
+      "Igual nas duas, porque nos dois casos há uma criança a mais que chocolates",
+      "Na de Rui, porque havia menos crianças para dividir",
+      "Na de Lia, porque 3/4 é maior que 2/3",
+      "Na de Rui, porque 2/3 é maior que 3/4"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA08 (nível 2: no caminho). Cada criança recebe 3/4 na turma de Lia e 2/3 na de Rui; 3/4 = 9/12 e 2/3 = 8/12 (C). B olha só o número de crianças. A compara pela diferença, não pela fração. D compara as frações errado."
+  },
+  {
+    "chave": "mt051",
+    "id": "N7-MT-051",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa sala, há 2 meninas para cada 3 meninos.",
+    "enunciado": "Qual é a razão entre o número de meninas e o de meninos?",
+    "alternativas": [
+      "2/5",
+      "3/2",
+      "2/3",
+      "3/5"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 1: precisa de apoio). A razão meninas para meninos é 2 para 3, ou 2/3 (C). B inverte a ordem. A é a fração de meninas na turma toda, não a razão entre meninas e meninos. D é a fração de meninos na turma toda."
+  },
+  {
+    "chave": "mt052",
+    "id": "N7-MT-052",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um suco é feito com 1 copo de concentrado para 4 copos de água.",
+    "enunciado": "Que fração da mistura é de concentrado?",
+    "alternativas": [
+      "4/5",
+      "1/4",
+      "1/5",
+      "4/1"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 1: precisa de apoio). A mistura tem 1 + 4 = 5 copos, e 1 deles é de concentrado: 1/5 (C). B é a razão entre concentrado e água, não a fração da mistura. A é a fração de água. D inverte a razão."
+  },
+  {
+    "chave": "mt053",
+    "id": "N7-MT-053",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa turma de 30 alunos, há 2 meninas para cada 3 meninos.",
+    "enunciado": "Quantas meninas há na turma?",
+    "alternativas": [
+      "18",
+      "20",
+      "12",
+      "10"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 2: no caminho). Cada grupo de 5 alunos tem 2 meninas: as meninas são 2/5 da turma, e 2/5 de 30 = 12 (C). B calcula 2/3 de 30, usando a razão como se fosse a fração da turma. A é o número de meninos. D divide a turma em três partes iguais."
+  },
+  {
+    "chave": "mt054",
+    "id": "N7-MT-054",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um time jogou 20 partidas, sem empates. A razão entre vitórias e derrotas foi de 3 para 2.",
+    "enunciado": "Quantas partidas o time venceu?",
+    "alternativas": [
+      "10",
+      "8",
+      "30",
+      "12"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 2: no caminho). Cada grupo de 5 jogos tem 3 vitórias: as vitórias são 3/5 dos jogos, e 3/5 de 20 = 12 (D). B é o número de derrotas. C multiplica 20 por 3/2. A divide os jogos ao meio, sem usar a razão."
+  },
+  {
+    "chave": "mt055",
+    "id": "N7-MT-055",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Receita P: 1 copo de concentrado de caju para 4 copos de água.\n  Receita Q: 2 copos de concentrado de caju para 7 copos de água.",
+    "enunciado": "Qual receita deixa o suco com gosto mais forte de caju?",
+    "alternativas": [
+      "As duas são iguais, porque nas duas há mais água que concentrado",
+      "A P, porque usa menos água",
+      "A Q, porque o concentrado é 2/9 da mistura, mais que 1/5",
+      "A P, porque 1/4 é maior que 2/7"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 3: avançando). O concentrado é 1/5 = 0,20 da mistura P e 2/9 ≈ 0,22 da mistura Q (C). B olha só a quantidade de água. A não compara as razões. D compara as razões, mas erra: 1/4 = 0,25 é menor que 2/7 ≈ 0,29."
+  },
+  {
+    "chave": "mt071",
+    "id": "N7-MT-071",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA12",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na papelaria, Júlia comprou um caderno de R$ 12,50 e uma caneta de R$ 4,75. Pagou com uma nota de R$ 20,00.",
+    "enunciado": "Quanto ela recebeu de troco?",
+    "alternativas": [
+      "R$ 2,25",
+      "R$ 17,25",
+      "R$ 3,75",
+      "R$ 2,75"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA12 (nível 1: precisa de apoio). 12,50 + 4,75 = 17,25; 20,00 − 17,25 = 2,75 (D). B é o total da compra. C erra a subtração nos reais. A erra a subtração nos centavos."
+  },
+  {
+    "chave": "mt103",
+    "id": "N7-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA15",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No refeitório, mesas quadradas são colocadas em fila: 1 mesa tem 4 lugares, 2 mesas juntas têm 6 lugares e 3 mesas\n  juntas têm 8 lugares.",
+    "enunciado": "Qual expressão dá o número de lugares com n mesas em fila?",
+    "alternativas": [
+      "2n + 2",
+      "4n",
+      "n + 4",
+      "2n"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA15 (nível 2: no caminho). A cada mesa entram 2 lugares, e as pontas dão mais 2: 2n + 2 (confere: 4, 6, 8) (A). B conta 4 lugares por mesa, sem perceber que os lados encostados somem: só acerta a primeira. C parte dos 4 lugares e soma só 1 por mesa. D esquece as pontas."
+  },
+  {
+    "chave": "mt105",
+    "id": "N7-MT-105",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA16",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Para a sequência 7, 11, 15, 19, …, Ana escreveu o termo geral 4n + 3 e Bia escreveu 4(n + 1) − 1.",
+    "enunciado": "Quem está certa?",
+    "alternativas": [
+      "Só Ana",
+      "As duas, porque as expressões são equivalentes",
+      "Só Bia",
+      "Nenhuma das duas"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA16 (nível 3: avançando). 4(n + 1) − 1 = 4n + 4 − 1 = 4n + 3: as expressões são equivalentes, e as duas dão 7, 11, 15, 19 (B). A e C não percebem a equivalência. D não testa as expressões."
+  },
+  {
+    "chave": "mt131",
+    "id": "N7-MT-131",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Duas retas paralelas foram cortadas por uma reta transversal, formando oito ângulos.",
+    "enunciado": "Como são os ângulos correspondentes formados nesse caso?",
+    "alternativas": [
+      "Sempre retos",
+      "Suplementares (somam 180°)",
+      "Complementares (somam 90°)",
+      "Iguais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 1: precisa de apoio). Ângulos correspondentes ocupam a mesma posição em cada cruzamento e têm a mesma medida (D). B vale para os colaterais. C não vale em geral. A só aconteceria se a transversal fosse perpendicular."
+  },
+  {
+    "chave": "mt132",
+    "id": "N7-MT-132",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Duas ruas paralelas são cortadas por uma avenida. No primeiro cruzamento, o ângulo entre a avenida e a rua, do lado de\n  cima e à direita, mede 65°.",
+    "enunciado": "Quanto mede o ângulo correspondente a ele no segundo cruzamento?",
+    "alternativas": [
+      "115°",
+      "65°",
+      "25°",
+      "130°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 1: precisa de apoio). Com ruas paralelas, os ângulos correspondentes são iguais: 65° (B). A é o ângulo vizinho (180° − 65°). C é o complemento (90° − 65°). D é o dobro."
+  },
+  {
+    "chave": "mt162",
+    "id": "N7-MT-162",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na malha cartesiana, Ana desenhou o ponto (−3, 5) e quer o simétrico dele em relação ao eixo y.",
+    "enunciado": "Qual é o ponto simétrico?",
+    "alternativas": [
+      "(−3, −5)",
+      "(3, 5)",
+      "(3, −5)",
+      "(5, −3)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA20 (nível 1: precisa de apoio). O simétrico em relação ao eixo y tem o x com sinal trocado: (3, 5) (B). A reflete no eixo x. C troca os dois sinais (simétrico em relação à origem). D troca as coordenadas de lugar."
+  }
+]

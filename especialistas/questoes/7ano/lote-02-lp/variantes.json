@@ -1,0 +1,287 @@
+[
+  {
+    "chave": "lp085",
+    "id": "N7-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de crônica: \"Meu avô nunca aprendeu a ler. Mas sabia a hora pelo sol, o tempo da chuva pelas formigas e o nome\n  de cada passarinho do sítio. Eu, que leio tanto, não sei nada disso.\"",
+    "enunciado": "Que ideia o narrador defende?",
+    "alternativas": [
+      "Ler é inútil",
+      "Quem não lê não sabe nada",
+      "Existem diferentes tipos de saber, e o do avô também tem valor",
+      "O avô deveria ter estudado mais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP44 (nível 3: avançando). O narrador reconhece um saber que ele mesmo não tem (C). B é o contrário do texto. A exagera: ele não despreza a leitura. D julga o avô, o que o texto não faz."
+  },
+  {
+    "chave": "lp135",
+    "id": "N7-LP-135",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas manchetes:\n  1. \"Prefeitura fecha praia por causa de óleo.\"\n  2. \"Praia é fechada pela prefeitura por causa de óleo.\"",
+    "enunciado": "O que muda na manchete 2 em relação à 1?",
+    "alternativas": [
+      "A praia deixa de ser fechada",
+      "A prefeitura deixa de aparecer",
+      "O motivo do fechamento muda",
+      "A praia passa a ser o sujeito e ganha destaque no início"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07LP07 (nível 3: avançando). Na 2, \"praia\" vira o sujeito, e a manchete chama a atenção para o lugar (D). B: a prefeitura continua (\"pela prefeitura\"). C e A: o fato e o motivo são os mesmos."
+  },
+  {
+    "chave": "lp141",
+    "id": "N7-LP-141",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Duas frases: \"Ana comprou.\" e \"Ana chegou.\"",
+    "enunciado": "Qual verbo deixa a frase incompleta, pedindo um complemento?",
+    "alternativas": [
+      "comprou, porque quem compra compra alguma coisa",
+      "chegou, porque falta dizer quem chegou",
+      "os dois verbos",
+      "nenhum dos dois"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07LP05 (nível 1: precisa de apoio). \"Comprou\" pede um complemento (o quê?), e \"chegou\" faz sentido sozinho (A). B ignora o sujeito \"Ana\". C e D não percebem a diferença."
+  },
+  {
+    "chave": "lp142",
+    "id": "N7-LP-142",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"O bebê dormiu.\"",
+    "enunciado": "Por que a frase está completa?",
+    "alternativas": [
+      "Porque o sujeito é um bebê",
+      "Porque o verbo \"dormir\" não precisa de complemento",
+      "Porque a frase é curta",
+      "Porque não tem adjetivo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07LP05 (nível 1: precisa de apoio). \"Dormir\" já tem sentido completo (B). A, C e D apontam características da frase que não explicam o sentido completo."
+  },
+  {
+    "chave": "lp143",
+    "id": "N7-LP-143",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase: \"Os alunos entregaram o trabalho à professora.\"",
+    "enunciado": "Os complementos do verbo \"entregaram\" são:",
+    "alternativas": [
+      "o verbo não tem complemento",
+      "\"Os alunos\" e \"o trabalho\"",
+      "só \"à professora\"",
+      "\"o trabalho\" (o quê) e \"à professora\" (a quem)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07LP05 (nível 2: no caminho). Quem entrega, entrega algo a alguém: o verbo pede os dois complementos (D). B inclui o sujeito. C esquece \"o trabalho\". A ignora os dois."
+  },
+  {
+    "chave": "lp144",
+    "id": "N7-LP-144",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Frases:\n  1. As crianças correram no parque.\n  2. O time venceu o campeonato.\n  3. A chuva caiu à tarde.\n  4. Meu avô consertou a rede.",
+    "enunciado": "Em quais frases o verbo pede complemento?",
+    "alternativas": [
+      "3 e 4",
+      "1 e 3",
+      "1 e 2",
+      "2 e 4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07LP05 (nível 2: no caminho). Vencer algo e consertar algo pedem complemento (D). Em 1 e 3, \"no parque\" e \"à tarde\" só indicam lugar e tempo; os verbos já têm sentido completo. C e A misturam os dois tipos."
+  },
+  {
+    "chave": "lp145",
+    "id": "N7-LP-145",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: \"Meu irmão desenha.\"\n  Frase 2: \"Meu irmão desenha mapas.\"",
+    "enunciado": "Que diferença de sentido o complemento cria?",
+    "alternativas": [
+      "A 1 fala de uma habilidade em geral; a 2 diz o que ele desenha",
+      "Nenhuma diferença",
+      "A 1 está errada, porque falta o complemento",
+      "Na 2, o irmão não desenha mais"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07LP05 (nível 3: avançando). Sem complemento, o verbo fala de uma capacidade; com ele, fica específico (A). B ignora a mudança. C: a frase 1 está correta. D contraria a frase."
+  },
+  {
+    "chave": "lp165",
+    "id": "N7-LP-165",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Trecho de notícia: \"O incêndio foi controlado.\"\n  Versões:\n  1. O incêndio foi controlado rapidamente.\n  2. O incêndio foi finalmente controlado.",
+    "enunciado": "Que diferença de sentido os advérbios criam?",
+    "alternativas": [
+      "As duas sugerem que o controle foi rápido",
+      "A 1 sugere ação ágil; a 2 sugere que o controle demorou",
+      "A 2 sugere ação ágil; a 1 sugere demora",
+      "Os advérbios não mudam o sentido"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07LP09 (nível 3: avançando). \"Rapidamente\" indica rapidez, e \"finalmente\" indica espera longa (B). A e C leem errado o \"finalmente\". D ignora o efeito."
+  },
+  {
+    "chave": "lp175",
+    "id": "N7-LP-175",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP03",
+    "nivel": 3,
+    "bloom": "APLICAR",
+    "texto_base": "Num texto sobre lixo, aparece a palavra nova \"desplastificar\": \"É preciso desplastificar as praias de Alagoas.\"",
+    "enunciado": "Pelo modo como foi formada, a palavra quer dizer:",
+    "alternativas": [
+      "colocar mais plástico nas praias",
+      "retirar o plástico das praias",
+      "fabricar plástico",
+      "a palavra não tem sentido"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07LP03 (nível 3: avançando). \"Des-\" indica retirar, e \"plastificar\" é cobrir de plástico: o leitor entende pela formação (B). A inverte o prefixo. C ignora o prefixo. D: palavras novas podem ter sentido claro."
+  },
+  {
+    "chave": "lp195",
+    "id": "N7-LP-195",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Duas frases de um aviso da escola:\n  1. A reunião será no sábado.\n  2. A reunião seria no sábado.",
+    "enunciado": "Que diferença de sentido a troca do verbo cria?",
+    "alternativas": [
+      "A 1 fala de uma reunião que já aconteceu",
+      "Nenhuma diferença",
+      "A 2 confirma a reunião; a 1 sugere dúvida",
+      "A 1 confirma a reunião; a 2 sugere que o plano mudou ou é incerto"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07LP10 (nível 3: avançando). \"Será\" afirma o futuro; \"seria\" indica algo previsto que pode não acontecer (D). B ignora a mudança. C inverte. A: \"será\" é futuro."
+  },
+  {
+    "chave": "lp024",
+    "id": "N7-LP-024",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP02",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Sobre o mesmo fato, um jornal publicou dois textos.\n  Notícia: \"Feira de ciências reúne 40 projetos em escola de Coruripe.\"\n  Reportagem: \"Feira de ciências de Coruripe: dos 40 projetos, 12 tratam da falta de água na região. Alunos, professores e\n  um engenheiro da companhia de saneamento explicam por que o tema domina as pesquisas.\"",
+    "enunciado": "O que a reportagem faz que a notícia não faz?",
+    "alternativas": [
+      "Informa o número de projetos da feira",
+      "Investiga um aspecto do fato e ouve várias pessoas para explicá-lo",
+      "Diz em que cidade a feira aconteceu",
+      "Conta o fato de forma mais curta"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07LP02 (nível 2: no caminho). A reportagem aprofunda o tema (por que a água domina) e reúne vozes diferentes (B). A e C estão nos dois textos. D: a reportagem é mais longa."
+  },
+  {
+    "chave": "lp083",
+    "id": "N7-LP-083",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 2,
+    "bloom": "ANALISAR",
+    "texto_base": "Caio tinha ingresso para o show da sua banda preferida, no sábado. Na sexta, a avó, que morava sozinha, caiu e machucou\n  o pé. Caio deu o ingresso ao primo e passou o fim de semana com ela, jogando dominó e ouvindo as histórias de quando ela\n  era moça.",
+    "enunciado": "Que valor a história destaca?",
+    "alternativas": [
+      "O gosto pela música",
+      "O cuidado com a família, acima da própria diversão",
+      "A competição no jogo de dominó",
+      "A esperteza para conseguir ingressos"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF69LP44 (nível 2: no caminho). Caio abre mão do show para cuidar da avó: a história valoriza o cuidado com quem precisa (B). A fica no show, que ele deixa de lado. C e D tomam detalhes como o centro da história."
+  },
+  {
+    "chave": "lp101",
+    "id": "N7-LP-101",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP42",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Verbete: \"Peixe-boi-marinho: mamífero aquático herbívoro que vive em águas rasas do litoral. Pode medir até 4 metros e\n  pesar 600 quilos. Está ameaçado de extinção.\"",
+    "enunciado": "Como as informações do verbete estão organizadas?",
+    "alternativas": [
+      "Dá instruções em passos numerados",
+      "Conta uma história com começo, meio e fim",
+      "Apresenta a opinião do autor e argumentos",
+      "Primeiro diz o que o animal é; depois traz tamanho e peso; por fim, a situação da espécie"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF69LP42 (nível 1: precisa de apoio). O verbete começa pela definição, segue com características e termina com uma informação sobre a espécie (D). B é narrativa. C é texto de opinião. A é texto de instrução."
+  },
+  {
+    "chave": "lp113",
+    "id": "N7-LP-113",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Texto com repetição: \"O professor trouxe um livro novo. O livro novo conta a história de um pescador. O pescador mora\n  em Penedo.\"",
+    "enunciado": "Qual reescrita evita as repetições sem mudar o sentido e sem deixar dúvida?",
+    "alternativas": [
+      "Ele trouxe um novo. Conta a história de um que mora lá.",
+      "O professor trouxe um livro novo. Ele conta a história dele, que mora em Penedo.",
+      "O professor trouxe um livro. O livro conta a história. A história mora em Penedo.",
+      "O professor trouxe um livro novo, que conta a história de um pescador de Penedo."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07LP12 (nível 2: no caminho). \"Que\" retoma o livro, e \"de Penedo\" diz onde vive o pescador, sem dúvida (D). B cria ambiguidade: \"Ele\" e \"dele\" podem ser o professor. C diz que a história mora em Penedo. A apaga informações e deixa o leitor sem saber de quem se fala."
+  },
+  {
+    "chave": "lp115",
+    "id": "N7-LP-115",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07LP12",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Recado da mãe na geladeira: \"Lucas e Pedro passaram a tarde na casa da vó. Ele esqueceu o boné lá. Ele precisa\n  buscar.\"",
+    "enunciado": "Qual reescrita resolve a dúvida do recado?",
+    "alternativas": [
+      "Eles passaram a tarde na casa da vó. Ele esqueceu o boné lá. Ele precisa buscar.",
+      "Lucas e Pedro passaram a tarde na casa da vó. Ele esqueceu o boné lá e precisa buscar.",
+      "Lucas e Pedro passaram a tarde lá. Ele esqueceu o boné na casa dela e ele precisa buscar.",
+      "Lucas e Pedro passaram a tarde na casa da vó. Pedro esqueceu o boné lá e precisa buscar."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07LP12 (nível 3: avançando). Com dois meninos citados, \"Ele\" não diz quem esqueceu o boné; trocar o pronome pelo nome resolve (D). B junta as frases, mas mantém o pronome ambíguo. C mantém \"Ele\" e ainda apaga a vó. A troca os nomes por \"Eles\" e deixa a dúvida maior."
+  }
+]

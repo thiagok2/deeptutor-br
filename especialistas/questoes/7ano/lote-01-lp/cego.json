@@ -1,0 +1,1102 @@
+[
+ {
+  "chave": "lp011",
+  "texto_base": "SÃO MIGUEL DOS CAMPOS. Na manhã de ontem, cerca de 300 alunos da rede municipal participaram de uma corrida de rua\n  para comemorar os 50 anos da escola mais antiga da cidade. A prova teve percursos de 2 e de 5 quilômetros.",
+  "enunciado": "Quando aconteceu a corrida?",
+  "alternativas": [
+   "Na manhã de ontem",
+   "Há 50 anos",
+   "No aniversário da cidade",
+   "À tarde, depois da aula"
+  ]
+ },
+ {
+  "chave": "lp012",
+  "texto_base": "MARECHAL DEODORO. Pescadores da lagoa Manguaba organizaram, no domingo, um mutirão para retirar lixo das margens. Em\n  quatro horas, eles recolheram mais de duas toneladas de garrafas e sacolas.",
+  "enunciado": "Quem organizou o mutirão?",
+  "alternativas": [
+   "Alunos de uma escola da cidade",
+   "A prefeitura de Marechal Deodoro",
+   "Turistas que visitavam a lagoa",
+   "Pescadores da lagoa Manguaba"
+  ]
+ },
+ {
+  "chave": "lp013",
+  "texto_base": "Um cão que vivia na rua foi adotado pelos funcionários de um posto de saúde de Palmeira dos Índios. Batizado de\n  Doutor, ele agora recebe os pacientes na porta e virou atração da cidade. O posto atende cerca de 200 pessoas por dia.",
+  "enunciado": "Qual é o fato central da notícia?",
+  "alternativas": [
+   "Palmeira dos Índios ganhou um posto de saúde novo",
+   "O posto atende cerca de 200 pessoas por dia",
+   "Um cão de rua foi adotado pelos funcionários de um posto de saúde",
+   "Um médico chamado Doutor passou a atender na cidade"
+  ]
+ },
+ {
+  "chave": "lp014",
+  "texto_base": "Depois de três anos fechado para reforma, o teatro municipal de uma cidade do Agreste reabre nesta sexta-feira com um\n  espetáculo de dança. Os ingressos serão gratuitos na primeira semana.",
+  "enunciado": "Qual título resume melhor a notícia?",
+  "alternativas": [
+   "Teatro municipal reabre após reforma com espetáculo gratuito",
+   "Dança é a arte preferida no Agreste",
+   "Teatro fecha para reforma de três anos",
+   "Ingressos de teatro ficam mais caros"
+  ]
+ },
+ {
+  "chave": "lp015",
+  "texto_base": "Uma forte chuva de granizo atingiu a cidade de Água Branca, no Sertão, na tarde de quarta-feira. Telhados de 40 casas\n  foram danificados. A Defesa Civil distribuiu lonas aos moradores. Segundo meteorologistas, o fenômeno é raro na\n  região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "A chuva caiu na tarde de quarta-feira",
+   "Telhados de 40 casas foram danificados",
+   "O fenômeno é raro na região",
+   "A cidade fica no Sertão"
+  ]
+ },
+ {
+  "chave": "lp021",
+  "texto_base": "A turma comparou uma notícia e uma reportagem sobre o mesmo tema: a falta de água nas escolas da região.",
+  "enunciado": "Qual característica é mais típica da reportagem?",
+  "alternativas": [
+   "É sempre mais curta que a notícia",
+   "Traz entrevistas, dados e explica causas e consequências com mais profundidade",
+   "Conta só o fato do dia, sem explicar",
+   "Não tem título"
+  ]
+ },
+ {
+  "chave": "lp022",
+  "texto_base": "Texto 1: \"Escola de Arapiraca fica sem água por dois dias; aulas são suspensas.\"\n  Texto 2: \"Em três meses, 12 escolas do Agreste ficaram sem água pelo menos uma vez. Especialistas ouvidos pela\n  reportagem apontam a falta de manutenção das caixas d'água como a principal causa.\"",
+  "enunciado": "Qual dos textos é um trecho de reportagem?",
+  "alternativas": [
+   "O texto 1, porque é mais curto",
+   "O texto 1, porque fala de uma escola só",
+   "Os dois, porque falam de falta de água",
+   "O texto 2, porque reúne dados de várias escolas e ouve especialistas"
+  ]
+ },
+ {
+  "chave": "lp023",
+  "texto_base": "Notícia: \"Ônibus escolar quebra e 30 alunos chegam atrasados.\"\n  Reportagem: \"Metade dos ônibus escolares da região tem mais de 15 anos de uso, mostra levantamento. Motoristas relatam\n  quebras frequentes; a secretaria diz que vai renovar a frota.\"",
+  "enunciado": "O que a reportagem acrescenta em relação à notícia?",
+  "alternativas": [
+   "Diz o número exato de alunos atrasados",
+   "Mostra que o problema é geral e ouve mais de um lado",
+   "Conta a história de um aluno específico",
+   "Nada: as duas dão as mesmas informações"
+  ]
+ },
+ {
+  "chave": "lp024",
+  "texto_base": "A reportagem \"O lixo que vira renda\" tem quatro partes, cada uma com um subtítulo: \"Quem são os catadores\",\n  \"Quanto ganham\", \"O que dizem os especialistas\" e \"O que pode mudar\".",
+  "enunciado": "Para que servem os subtítulos nessa reportagem?",
+  "alternativas": [
+   "Para deixar o texto mais curto",
+   "Para organizar um texto longo em partes e guiar o leitor",
+   "Para separar notícias de assuntos diferentes",
+   "Para esconder informações do leitor"
+  ]
+ },
+ {
+  "chave": "lp025",
+  "texto_base": "Um jornal publicou a notícia \"Incêndio atinge reserva de mata no litoral norte\". Uma semana depois, publicou uma\n  reportagem sobre o mesmo fato.",
+  "enunciado": "Qual título combina melhor com a reportagem?",
+  "alternativas": [
+   "Bombeiros apagam fogo em uma hora",
+   "Incêndio atinge reserva de mata no litoral",
+   "Uma semana depois do fogo: as causas, os prejuízos e o que falta para proteger a mata",
+   "Mata pega fogo no litoral norte"
+  ]
+ },
+ {
+  "chave": "lp031",
+  "texto_base": "Duas manchetes sobre o mesmo assunto:\n  1. Casos de gripe aumentam 15% em Maceió.\n  2. PÂNICO! Gripe se espalha e ameaça a cidade inteira!",
+  "enunciado": "Qual manchete é sensacionalista?",
+  "alternativas": [
+   "A 2, porque exagera e quer causar medo",
+   "A 1, porque traz um número",
+   "As duas",
+   "Nenhuma das duas"
+  ]
+ },
+ {
+  "chave": "lp032",
+  "texto_base": "Manchete de um site: \"TERROR na praia: tubarão GIGANTE assusta banhistas!!!\"",
+  "enunciado": "Que recursos mostram o sensacionalismo da manchete?",
+  "alternativas": [
+   "O uso de dados e de fontes",
+   "Letras maiúsculas, palavras exageradas e várias exclamações",
+   "A linguagem neutra",
+   "A citação de especialistas"
+  ]
+ },
+ {
+  "chave": "lp033",
+  "texto_base": "Manchete sensacionalista: \"Chuvarada DESTRÓI cidade e deixa moradores em DESESPERO!\"",
+  "enunciado": "Qual reescrita dá a mesma notícia de forma informativa?",
+  "alternativas": [
+   "Desespero total na cidade depois da chuva!",
+   "Chuva destrói tudo e moradores entram em desespero",
+   "Chuva forte causa alagamentos em quatro bairros",
+   "Cidade é destruída pela chuva"
+  ]
+ },
+ {
+  "chave": "lp034",
+  "texto_base": "Um site de notícias costuma usar manchetes como: \"Você não vai acreditar no que aconteceu nesta escola!\"",
+  "enunciado": "Por que um site pode preferir manchetes assim?",
+  "alternativas": [
+   "Para informar o fato com mais precisão",
+   "Para despertar curiosidade e ganhar mais cliques",
+   "Para ser mais neutro",
+   "Para diminuir o número de leitores"
+  ]
+ },
+ {
+  "chave": "lp035",
+  "texto_base": "Site 1: \"Aluno é flagrado colando na prova; escola diz que vai conversar com a família.\"\n  Site 2: \"VERGONHA: aluno é pego colando e vira piada na escola!\"",
+  "enunciado": "Que problema a versão do site 2 apresenta?",
+  "alternativas": [
+   "Dá informação demais sobre a prova",
+   "Expõe e ridiculariza o aluno, em vez de só informar o fato",
+   "É mais curta que a do site 1",
+   "Não usa letras maiúsculas"
+  ]
+ },
+ {
+  "chave": "lp041",
+  "texto_base": "Tirinha em três quadros. No 1º, o professor diz: \"Hoje vamos falar sobre economia de água.\" No 2º, um aluno levanta a\n  mão. No 3º, o aluno pergunta: \"Então posso pular o banho hoje, professor?\"",
+  "enunciado": "Onde está o humor da tirinha?",
+  "alternativas": [
+   "No tema da aula",
+   "Na conclusão do aluno, que usa a aula como desculpa para não tomar banho",
+   "No fato de o professor falar",
+   "No aluno levantar a mão"
+  ]
+ },
+ {
+  "chave": "lp042",
+  "texto_base": "Charge: um semáforo com as três luzes apagadas e um motorista parado, esperando. Ao lado, uma placa: \"Semáforo\n  inteligente\".",
+  "enunciado": "O que a charge critica?",
+  "alternativas": [
+   "Equipamentos anunciados como modernos que não funcionam",
+   "Motoristas que não respeitam o sinal",
+   "A falta de carros nas ruas",
+   "O excesso de semáforos na cidade"
+  ]
+ },
+ {
+  "chave": "lp043",
+  "texto_base": "Tirinha em três quadros. No 1º, um menino olha o celular: \"100% de bateria!\". No 2º, ele joga no celular por horas.\n  No 3º, a mãe diz: \"Hora de fazer a pesquisa da escola.\" Ele olha o celular: \"1% de bateria…\"",
+  "enunciado": "Qual é a crítica da tirinha?",
+  "alternativas": [
+   "O uso do celular mais para jogos do que para estudar",
+   "A má qualidade das baterias de celular",
+   "A mãe que cobra demais as tarefas",
+   "O preço alto dos celulares"
+  ]
+ },
+ {
+  "chave": "lp044",
+  "texto_base": "Charge: numa sala de aula, o ventilador de teto está parado e coberto de teias de aranha. Os alunos se abanam com os\n  cadernos. No quadro, está escrito: \"Tema da redação: o calor no Nordeste\".",
+  "enunciado": "Que recurso produz o humor e a crítica da charge?",
+  "alternativas": [
+   "O exagero no tamanho dos alunos",
+   "A ironia entre o tema da redação e a sala sem ventilação",
+   "Uma fala engraçada do professor",
+   "A comparação entre duas escolas"
+  ]
+ },
+ {
+  "chave": "lp045",
+  "texto_base": "Meme: foto de uma pessoa enrolada em vários cobertores, só com o rosto de fora. Legenda: \"Maceió quando a temperatura\n  cai para 24 graus.\"",
+  "enunciado": "O humor do meme depende de o leitor saber que:",
+  "alternativas": [
+   "Maceió costuma ser quente, e 24 graus é uma temperatura amena",
+   "Maceió tem neve no inverno",
+   "24 graus é muito frio em qualquer lugar",
+   "as pessoas de Maceió não têm cobertores"
+  ]
+ },
+ {
+  "chave": "lp051",
+  "texto_base": "Anúncio: \"Sorvete Gelato: o sabor que refresca o seu verão. Experimente!\"",
+  "enunciado": "Qual é a finalidade do anúncio?",
+  "alternativas": [
+   "Convencer o leitor a comprar o sorvete",
+   "Ensinar a fazer sorvete",
+   "Informar a temperatura do verão",
+   "Alertar sobre o excesso de açúcar"
+  ]
+ },
+ {
+  "chave": "lp052",
+  "texto_base": "Cartaz na areia da praia: \"Lugar de lixo é no lixo. Mantenha a praia limpa.\"",
+  "enunciado": "A quem o cartaz se dirige?",
+  "alternativas": [
+   "Aos donos de fábricas de lixeiras",
+   "Aos garis que limpam a praia",
+   "Aos frequentadores da praia",
+   "Apenas aos turistas estrangeiros"
+  ]
+ },
+ {
+  "chave": "lp053",
+  "texto_base": "Peça 1 (anúncio de loja): \"Tênis Veloz: corra mais rápido que todos!\"\n  Peça 2 (cartaz da Secretaria de Esportes): \"Caminhe 30 minutos por dia. Seu coração agradece.\"",
+  "enunciado": "Qual é a diferença entre as duas peças?",
+  "alternativas": [
+   "As duas querem vender tênis",
+   "A 1 quer vender um produto; a 2 quer mudar um hábito, pela saúde",
+   "A 1 é campanha de saúde e a 2 vende um produto",
+   "As duas falam de corrida profissional"
+  ]
+ },
+ {
+  "chave": "lp054",
+  "texto_base": "Slogan de uma campanha da biblioteca municipal: \"Leia mais. Viaje sem sair do lugar.\"",
+  "enunciado": "O que o slogan sugere sobre a leitura?",
+  "alternativas": [
+   "Que ler leva a imaginação a outros lugares e histórias",
+   "Que a biblioteca organiza viagens",
+   "Que ler cansa como uma viagem longa",
+   "Que é proibido sair da biblioteca"
+  ]
+ },
+ {
+  "chave": "lp055",
+  "texto_base": "Um anúncio de refrigerante mostra um atleta famoso bebendo o produto logo depois de vencer uma corrida, com a frase\n  \"A energia dos campeões\".",
+  "enunciado": "Que estratégia de persuasão o anúncio usa?",
+  "alternativas": [
+   "Associa o produto ao sucesso e à imagem de alguém admirado",
+   "Apresenta dados científicos sobre o produto",
+   "Informa os ingredientes do refrigerante",
+   "Critica os concorrentes pelo nome"
+  ]
+ },
+ {
+  "chave": "lp061",
+  "texto_base": "Um aluno anotou quatro frases de um texto sobre a festa de São João da escola.",
+  "enunciado": "Qual dessas frases expressa uma opinião?",
+  "alternativas": [
+   "A festa deste ano foi a melhor de todas.",
+   "A festa teve 20 quadrilhas.",
+   "A festa aconteceu em junho.",
+   "A festa foi na quadra da escola."
+  ]
+ },
+ {
+  "chave": "lp062",
+  "texto_base": "Frase de um torcedor numa entrevista: \"Certamente o nosso time vai vencer amanhã.\"",
+  "enunciado": "A palavra \"certamente\" expressa:",
+  "alternativas": [
+   "uma ordem",
+   "dúvida",
+   "certeza de quem fala",
+   "o tempo da ação"
+  ]
+ },
+ {
+  "chave": "lp063",
+  "texto_base": "Frase de uma notícia: \"Infelizmente, a biblioteca do bairro vai fechar por falta de verba.\"",
+  "enunciado": "O que a palavra \"infelizmente\" revela?",
+  "alternativas": [
+   "A data do fechamento",
+   "O motivo do fechamento",
+   "A avaliação negativa de quem escreve sobre o fechamento",
+   "Que a biblioteca não vai mais fechar"
+  ]
+ },
+ {
+  "chave": "lp064",
+  "texto_base": "Trecho: \"O novo parque tem 3 quilômetros de pista de caminhada. É, sem dúvida, o lugar mais agradável da cidade.\"",
+  "enunciado": "O que é fato e o que é opinião nesse trecho?",
+  "alternativas": [
+   "As duas frases são opiniões",
+   "As duas frases são fatos",
+   "A primeira é opinião; a segunda é fato",
+   "A primeira frase é fato; a segunda é opinião"
+  ]
+ },
+ {
+  "chave": "lp065",
+  "texto_base": "Duas frases sobre uma obra:\n  1. Talvez a obra fique pronta em março.\n  2. A obra ficará pronta em março.",
+  "enunciado": "Se a obra atrasar, qual frase terá sido mais imprudente, e por quê?",
+  "alternativas": [
+   "A 1, porque usa \"talvez\"",
+   "A 2, porque afirmou com certeza, sem deixar margem para atraso",
+   "As duas, da mesma forma",
+   "Nenhuma, porque previsões nunca comprometem quem fala"
+  ]
+ },
+ {
+  "chave": "lp071",
+  "texto_base": "Começo de um conto: \"Numa vila de pescadores de Barra de São Miguel, vivia uma menina chamada Iara, que tinha medo do\n  mar.\"",
+  "enunciado": "Onde se passa a história?",
+  "alternativas": [
+   "No fundo do mar",
+   "Numa vila de pescadores de Barra de São Miguel",
+   "Numa cidade grande",
+   "Numa escola"
+  ]
+ },
+ {
+  "chave": "lp072",
+  "texto_base": "Trecho de um conto: \"Fui eu quem achou a carteira na calçada. Fiquei olhando para ela um tempão, sem saber o que\n  fazer.\"",
+  "enunciado": "Como é o narrador desse trecho?",
+  "alternativas": [
+   "Personagem, contando em 1ª pessoa",
+   "Observador, contando em 3ª pessoa",
+   "A dona da carteira",
+   "O autor do livro, falando da própria vida"
+  ]
+ },
+ {
+  "chave": "lp073",
+  "texto_base": "Davi treinou o ano inteiro para a final do campeonato de xadrez da escola. Na véspera, descobriu que o adversário\n  seria seu melhor amigo, Léo, que precisava da vitória para ganhar uma bolsa de estudos.",
+  "enunciado": "Qual é o conflito de Davi?",
+  "alternativas": [
+   "Querer vencer a final, mas saber que a vitória prejudica o amigo",
+   "Não saber jogar xadrez",
+   "Ter brigado com Léo",
+   "Não conseguir chegar à final"
+  ]
+ },
+ {
+  "chave": "lp074",
+  "texto_base": "Resumo de um conto, em quatro partes:\n  1. Tom perde o cachorro na feira.\n  2. Procura em todas as barracas.\n  3. Ouve um latido na barraca de peixe e encontra o cão comendo sardinha.\n  4. Os dois voltam para casa rindo.",
+  "enunciado": "Qual parte é o desfecho da história?",
+  "alternativas": [
+   "A parte 1",
+   "A parte 4",
+   "A parte 2",
+   "A parte 3"
+  ]
+ },
+ {
+  "chave": "lp075",
+  "texto_base": "Trecho de um conto em 1ª pessoa: \"Eu sabia que o vaso ia cair. Juro que sabia. Mas ninguém acredita em mim nesta\n  casa.\"",
+  "enunciado": "Que efeito o narrador em 1ª pessoa produz nesse trecho?",
+  "alternativas": [
+   "Afasta o leitor da história",
+   "Garante que tudo o que ele diz é verdade",
+   "Mostra o ponto de vista de todos da casa",
+   "Aproxima o leitor dos sentimentos do personagem, que se sente injustiçado"
+  ]
+ },
+ {
+  "chave": "lp081",
+  "texto_base": "Fábula (Esopo, recontada): A formiga trabalhou o verão inteiro guardando comida. A cigarra passou o verão cantando e,\n  quando chegou o inverno, ficou sem nada para comer.",
+  "enunciado": "Que atitude a fábula valoriza?",
+  "alternativas": [
+   "O trabalho e o cuidado com o futuro",
+   "A preguiça",
+   "A música acima de tudo",
+   "A esperteza para enganar os outros"
+  ]
+ },
+ {
+  "chave": "lp082",
+  "texto_base": "Lenda: contam os mais velhos que o Boitatá, uma cobra de fogo, protege as matas e persegue quem as queima.",
+  "enunciado": "Que valor a lenda transmite?",
+  "alternativas": [
+   "O cuidado com a natureza",
+   "O medo de cobras",
+   "O gosto pelo fogo",
+   "A caça de animais"
+  ]
+ },
+ {
+  "chave": "lp083",
+  "texto_base": "Dona Lurdes guardou o bolo para a visita do neto. Ele não veio. À noite, ela cortou uma fatia, pôs no prato da frente\n  e ficou conversando com a cadeira vazia até a vela acabar.",
+  "enunciado": "O que o texto sugere, sem dizer diretamente?",
+  "alternativas": [
+   "Que o neto chegou atrasado",
+   "A solidão e a saudade de Dona Lurdes",
+   "Que Dona Lurdes não gosta de visitas",
+   "Que a casa ficou sem luz por causa de uma tempestade"
+  ]
+ },
+ {
+  "chave": "lp084",
+  "texto_base": "Na escola nova, ninguém se sentava perto de Amina, que tinha chegado da Guiné-Bissau e falava um português\n  \"diferente\". Até o dia em que Júlia trocou de lugar, sentou ao lado dela e perguntou como se dizia \"amiga\" no crioulo\n  de lá.",
+  "enunciado": "Que atitude o conto valoriza?",
+  "alternativas": [
+   "A competição entre colegas",
+   "A obediência às regras da escola",
+   "O acolhimento de quem é diferente",
+   "O isolamento como forma de proteção"
+  ]
+ },
+ {
+  "chave": "lp085",
+  "texto_base": "Trecho de crônica: \"Meu avô nunca aprendeu a ler. Mas sabia a hora pelo sol, o tempo da chuva pelas formigas e o nome\n  de cada passarinho do sítio. Eu, que leio tanto, não sei nada disso.\"",
+  "enunciado": "Que ideia o narrador defende?",
+  "alternativas": [
+   "Ler é inútil",
+   "Quem não lê não sabe nada",
+   "Existem diferentes tipos de saber, e o do avô também tem valor",
+   "O avô deveria ter estudado mais"
+  ]
+ },
+ {
+  "chave": "lp091",
+  "texto_base": "Poema:\n  O sapo pula na lagoa,\n  a garça voa sem pressa,\n  a tarde cai devagar,\n  e a noite logo começa.",
+  "enunciado": "Quais palavras do fim dos versos rimam entre si?",
+  "alternativas": [
+   "pressa e começa",
+   "lagoa e devagar",
+   "sapo e garça",
+   "tarde e noite"
+  ]
+ },
+ {
+  "chave": "lp092",
+  "texto_base": "Verso de um poema sobre o coco de roda: \"Tum, tum, tum, bate o zabumba no terreiro.\"",
+  "enunciado": "O \"tum, tum, tum\" é:",
+  "alternativas": [
+   "uma rima",
+   "uma onomatopeia que imita o som do zabumba",
+   "um erro de digitação",
+   "o nome do instrumento"
+  ]
+ },
+ {
+  "chave": "lp093",
+  "texto_base": "Poema:\n  Sossega, sossega, menino,\n  o mar já foi se deitar,\n  a lua acende a candeia\n  pra noite poder sonhar.",
+  "enunciado": "Que clima a repetição de \"sossega\" e os sons suaves criam?",
+  "alternativas": [
+   "Medo e suspense",
+   "Pressa e agitação",
+   "Calma, como numa canção de ninar",
+   "Raiva"
+  ]
+ },
+ {
+  "chave": "lp094",
+  "texto_base": "Verso de um poema: \"Sapato sujo, sola solta, sobe e some.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima no fim de cada verso",
+   "A repetição do som de \"s\" (aliteração)",
+   "Nenhum recurso sonoro"
+  ]
+ },
+ {
+  "chave": "lp095",
+  "texto_base": "Poema:\n  Chuva.\n  Chuva.\n  Mais chuva.\n  E a roupa\n  no varal.",
+  "enunciado": "Que efeito os versos curtos e a repetição de \"chuva\" produzem?",
+  "alternativas": [
+   "Mostram uma chuva que não para e a frustração de quem tem roupa no varal",
+   "Mostram que a chuva acabou",
+   "Descrevem um dia de sol",
+   "Nenhum: são só versos curtos"
+  ]
+ },
+ {
+  "chave": "lp101",
+  "texto_base": "Verbete: \"Peixe-boi-marinho: mamífero aquático herbívoro que vive em águas rasas do litoral. Pode medir até 4 metros e\n  pesar 600 quilos. Está ameaçado de extinção.\"",
+  "enunciado": "Segundo o verbete, do que o peixe-boi se alimenta?",
+  "alternativas": [
+   "O verbete não informa",
+   "De outros peixes",
+   "De pequenos mamíferos",
+   "De plantas, porque é herbívoro"
+  ]
+ },
+ {
+  "chave": "lp102",
+  "texto_base": "Verbete: \"Mandacaru: cacto típico da caatinga, com caule verde e espinhos. Floresce à noite, e seus frutos servem de\n  alimento para aves.\"",
+  "enunciado": "Qual é a finalidade de um verbete como esse?",
+  "alternativas": [
+   "Definir e descrever um ser de forma objetiva",
+   "Contar uma história com personagens",
+   "Convencer o leitor a plantar cactos",
+   "Dar a opinião do autor sobre o mandacaru"
+  ]
+ },
+ {
+  "chave": "lp103",
+  "texto_base": "Os manguezais são berçários da vida marinha. Entre suas raízes, muitos peixes, caranguejos e camarões nascem e crescem\n  protegidos. Na lagoa Mundaú, por exemplo, o sururu depende do mangue para se reproduzir.",
+  "enunciado": "Qual é a ideia principal do texto?",
+  "alternativas": [
+   "Os caranguejos têm raízes",
+   "O sururu vive na lagoa Mundaú",
+   "Os manguezais são importantes para a reprodução de muitos animais marinhos",
+   "Os manguezais são lugares perigosos"
+  ]
+ },
+ {
+  "chave": "lp104",
+  "texto_base": "Infográfico \"Como o lixo chega ao mar\": 1. lixo jogado na rua → 2. a chuva leva o lixo para o bueiro → 3. o bueiro\n  deságua no rio → 4. o rio leva o lixo para o mar.",
+  "enunciado": "Por que o infográfico usa números e setas?",
+  "alternativas": [
+   "Para indicar qual lixo é mais perigoso",
+   "Para comparar preços",
+   "Para mostrar as etapas de um processo, em ordem",
+   "Só para enfeitar a página"
+  ]
+ },
+ {
+  "chave": "lp105",
+  "texto_base": "Muita gente acha que os morcegos são cegos. Na verdade, eles enxergam, e muitos se orientam também pela ecolocalização:\n  emitem sons e ouvem o eco que volta dos objetos.",
+  "enunciado": "Que estratégia o texto usa para explicar?",
+  "alternativas": [
+   "Defende que os morcegos sejam eliminados",
+   "Conta uma história de terror com morcegos",
+   "Apresenta uma crença comum e a corrige com uma explicação científica",
+   "Compara os morcegos com os pássaros"
+  ]
+ },
+ {
+  "chave": "lp111",
+  "texto_base": "Rita ganhou uma bicicleta no aniversário. Ela pedala até a escola todos os dias.",
+  "enunciado": "Na segunda frase, a palavra \"Ela\" se refere a:",
+  "alternativas": [
+   "escola",
+   "bicicleta",
+   "Rita",
+   "aniversário"
+  ]
+ },
+ {
+  "chave": "lp112",
+  "texto_base": "O tamanduá-bandeira vive no cerrado. O animal se alimenta de formigas e cupins, que captura com a língua comprida.",
+  "enunciado": "A expressão \"O animal\" retoma:",
+  "alternativas": [
+   "a língua",
+   "o cerrado",
+   "as formigas",
+   "o tamanduá-bandeira"
+  ]
+ },
+ {
+  "chave": "lp113",
+  "texto_base": "Texto com repetição: \"O professor trouxe um livro novo. O livro novo conta a história de um pescador. O pescador mora\n  em Penedo.\"",
+  "enunciado": "Qual reescrita evita as repetições sem mudar o sentido?",
+  "alternativas": [
+   "Ele trouxe um novo. Conta a história de um que mora lá.",
+   "O professor trouxe um livro novo. Ele conta a história dele, que mora em Penedo.",
+   "O professor trouxe um livro. O livro conta a história. A história mora em Penedo.",
+   "O professor trouxe um livro novo. Ele conta a história de um pescador que mora em Penedo."
+  ]
+ },
+ {
+  "chave": "lp114",
+  "texto_base": "A lagoa Mundaú é cercada por bairros de Maceió. Nas suas margens, centenas de famílias vivem da pesca do sururu. Esse\n  marisco é tão importante para a cidade que virou patrimônio imaterial de Alagoas.",
+  "enunciado": "As expressões \"suas\" e \"Esse marisco\" retomam, respectivamente:",
+  "alternativas": [
+   "Maceió e as famílias",
+   "a lagoa Mundaú e o sururu",
+   "as famílias e a pesca",
+   "Alagoas e a lagoa"
+  ]
+ },
+ {
+  "chave": "lp115",
+  "texto_base": "Bilhete: \"Lucas, o Pedro deixou o caderno dele na sua mochila. Ele vai buscar amanhã.\"",
+  "enunciado": "Por que a segunda frase pode confundir quem lê?",
+  "alternativas": [
+   "Porque o bilhete não tem assinatura",
+   "Porque falta o nome da escola",
+   "Porque \"amanhã\" não indica o dia",
+   "Porque \"Ele\" pode se referir ao Pedro ou ao Lucas"
+  ]
+ },
+ {
+  "chave": "lp121",
+  "texto_base": "Frase: \"Choveu muito, mas o jogo aconteceu.\"",
+  "enunciado": "O conector \"mas\" liga as duas ideias indicando:",
+  "alternativas": [
+   "soma",
+   "oposição",
+   "causa",
+   "tempo"
+  ]
+ },
+ {
+  "chave": "lp122",
+  "texto_base": "Frase incompleta: \"Ana estudou a semana toda ___ tirou nota boa na prova.\"",
+  "enunciado": "Qual conector completa a frase com sentido de soma?",
+  "alternativas": [
+   "e",
+   "mas",
+   "porém",
+   "no entanto"
+  ]
+ },
+ {
+  "chave": "lp123",
+  "texto_base": "Frase 1: \"O ônibus atrasou e eu cheguei tarde.\"\n  Frase 2: \"O ônibus atrasou, mas eu cheguei na hora.\"",
+  "enunciado": "O que muda com a troca do conector?",
+  "alternativas": [
+   "Na 2, o resultado é o contrário do esperado depois do atraso",
+   "Nada, as duas dizem a mesma coisa",
+   "Na 1, a pessoa chegou na hora",
+   "Na 2, o ônibus não atrasou"
+  ]
+ },
+ {
+  "chave": "lp124",
+  "texto_base": "Frase: \"O passeio à praia do Francês estava marcado para sábado; porém, a previsão é de chuva forte.\"",
+  "enunciado": "Qual conector pode substituir \"porém\" sem mudar o sentido?",
+  "alternativas": [
+   "porque",
+   "e",
+   "mas",
+   "então"
+  ]
+ },
+ {
+  "chave": "lp125",
+  "texto_base": "Um aluno escreveu: \"O celular ajuda nas pesquisas da escola e pode atrapalhar a atenção na aula.\"",
+  "enunciado": "Qual reescrita marca melhor o contraste entre as duas ideias?",
+  "alternativas": [
+   "O celular ajuda nas pesquisas da escola, mas pode atrapalhar a atenção na aula.",
+   "O celular ajuda nas pesquisas da escola e também ajuda a atenção na aula.",
+   "O celular ajuda nas pesquisas da escola, então atrapalha a atenção na aula.",
+   "O celular ajuda nas pesquisas da escola porque atrapalha a atenção na aula."
+  ]
+ },
+ {
+  "chave": "lp131",
+  "texto_base": "Frase: \"Os pescadores saíram cedo para o mar.\"",
+  "enunciado": "Qual é o sujeito da frase?",
+  "alternativas": [
+   "para o mar",
+   "saíram",
+   "cedo",
+   "Os pescadores"
+  ]
+ },
+ {
+  "chave": "lp132",
+  "texto_base": "Frase: \"A professora corrigiu as redações.\"",
+  "enunciado": "Qual é o predicado da frase?",
+  "alternativas": [
+   "A professora",
+   "corrigiu as redações",
+   "as redações",
+   "A professora corrigiu"
+  ]
+ },
+ {
+  "chave": "lp133",
+  "texto_base": "Frase: \"Chegaram ontem à escola os livros novos da biblioteca.\"",
+  "enunciado": "Qual é o sujeito da frase?",
+  "alternativas": [
+   "Chegaram",
+   "a escola",
+   "ontem",
+   "os livros novos da biblioteca"
+  ]
+ },
+ {
+  "chave": "lp134",
+  "texto_base": "Frase: \"O menino de boné azul, que estava no fundo da sala, levantou a mão.\"",
+  "enunciado": "Qual é o núcleo do sujeito?",
+  "alternativas": [
+   "boné",
+   "menino",
+   "sala",
+   "mão"
+  ]
+ },
+ {
+  "chave": "lp135",
+  "texto_base": "Duas manchetes:\n  1. \"Prefeitura fecha praia por causa de óleo.\"\n  2. \"Praia é fechada pela prefeitura por causa de óleo.\"",
+  "enunciado": "O que muda na manchete 2 em relação à 1?",
+  "alternativas": [
+   "A praia deixa de ser fechada",
+   "A prefeitura deixa de aparecer",
+   "O motivo do fechamento muda",
+   "A praia passa a ser o sujeito e ganha destaque no início"
+  ]
+ },
+ {
+  "chave": "lp141",
+  "texto_base": "Duas frases: \"Ana comprou.\" e \"Ana chegou.\"",
+  "enunciado": "Qual verbo deixa a frase incompleta, pedindo um complemento?",
+  "alternativas": [
+   "comprou, porque quem compra compra alguma coisa",
+   "chegou, porque falta dizer quem chegou",
+   "os dois verbos",
+   "nenhum dos dois"
+  ]
+ },
+ {
+  "chave": "lp142",
+  "texto_base": "Frase: \"O bebê dormiu.\"",
+  "enunciado": "Por que a frase está completa?",
+  "alternativas": [
+   "Porque o sujeito é um bebê",
+   "Porque o verbo \"dormir\" não precisa de complemento",
+   "Porque a frase é curta",
+   "Porque não tem adjetivo"
+  ]
+ },
+ {
+  "chave": "lp143",
+  "texto_base": "Frase: \"Os alunos entregaram o trabalho à professora.\"",
+  "enunciado": "Os complementos do verbo \"entregaram\" são:",
+  "alternativas": [
+   "o verbo não tem complemento",
+   "\"Os alunos\" e \"o trabalho\"",
+   "só \"à professora\"",
+   "\"o trabalho\" (o quê) e \"à professora\" (a quem)"
+  ]
+ },
+ {
+  "chave": "lp144",
+  "texto_base": "Frases:\n  1. As crianças correram no parque.\n  2. O time venceu o campeonato.\n  3. A chuva caiu à tarde.\n  4. Meu avô consertou a rede.",
+  "enunciado": "Em quais frases o verbo pede complemento?",
+  "alternativas": [
+   "3 e 4",
+   "1 e 3",
+   "1 e 2",
+   "2 e 4"
+  ]
+ },
+ {
+  "chave": "lp145",
+  "texto_base": "Frase 1: \"Meu irmão desenha.\"\n  Frase 2: \"Meu irmão desenha mapas.\"",
+  "enunciado": "Que diferença de sentido o complemento cria?",
+  "alternativas": [
+   "A 1 fala de uma habilidade em geral; a 2 diz o que ele desenha",
+   "Nenhuma diferença",
+   "A 1 está errada, porque falta o complemento",
+   "Na 2, o irmão não desenha mais"
+  ]
+ },
+ {
+  "chave": "lp151",
+  "texto_base": "Descrição: \"Seu Zé era um pescador alto e magro, que morava perto do rio.\"",
+  "enunciado": "Quais palavras são adjetivos que caracterizam o pescador?",
+  "alternativas": [
+   "um e de",
+   "Seu Zé e pescador",
+   "era e sorriso",
+   "alto e magro"
+  ]
+ },
+ {
+  "chave": "lp152",
+  "texto_base": "Frase: \"Comprei uma rede colorida na feira de artesanato.\"",
+  "enunciado": "A palavra \"colorida\" caracteriza:",
+  "alternativas": [
+   "a rede",
+   "a feira",
+   "o artesanato",
+   "quem comprou"
+  ]
+ },
+ {
+  "chave": "lp153",
+  "texto_base": "Descrição de uma personagem: \"Dona Cida tinha cabelos brancos, mãos enrugadas e um coração generoso.\"",
+  "enunciado": "Qual adjetivo mostra uma avaliação de quem descreve, e não só uma característica física?",
+  "alternativas": [
+   "nenhum",
+   "brancos",
+   "enrugadas",
+   "generoso"
+  ]
+ },
+ {
+  "chave": "lp154",
+  "texto_base": "Frase 1: \"Moramos numa casa pequena.\"\n  Frase 2: \"Moramos numa casa aconchegante.\"",
+  "enunciado": "O que muda com a troca do adjetivo?",
+  "alternativas": [
+   "A 1 é mais positiva",
+   "A 2 diz que a casa é maior",
+   "As duas dão a mesma impressão",
+   "A 2 dá uma impressão positiva da casa"
+  ]
+ },
+ {
+  "chave": "lp155",
+  "texto_base": "Um aluno quer descrever o vilão de um conto para que o leitor tenha medo dele.",
+  "enunciado": "Qual descrição cumpre melhor esse objetivo?",
+  "alternativas": [
+   "Um homem de olhos frios, voz rouca e riso cruel.",
+   "Um homem de olhos castanhos, voz grave e riso alto.",
+   "Um homem de olhos claros, voz calma e riso doce.",
+   "Um homem alto, de camisa azul e sapato preto."
+  ]
+ },
+ {
+  "chave": "lp161",
+  "texto_base": "Frase: \"O caranguejo andou rapidamente para a toca.\"",
+  "enunciado": "A palavra \"rapidamente\" indica:",
+  "alternativas": [
+   "o lugar para onde ele foi",
+   "o modo como o caranguejo andou",
+   "quando ele andou",
+   "quem andou"
+  ]
+ },
+ {
+  "chave": "lp162",
+  "texto_base": "Frase: \"Amanhã a turma vai visitar o museu.\"",
+  "enunciado": "Qual palavra indica tempo?",
+  "alternativas": [
+   "turma",
+   "Amanhã",
+   "visitar",
+   "museu"
+  ]
+ },
+ {
+  "chave": "lp163",
+  "texto_base": "Frase: \"Com muito cuidado, o pescador desembaraçou a rede.\"",
+  "enunciado": "A expressão \"com muito cuidado\" acrescenta ao verbo uma ideia de:",
+  "alternativas": [
+   "modo",
+   "lugar",
+   "tempo",
+   "causa"
+  ]
+ },
+ {
+  "chave": "lp164",
+  "texto_base": "Frase 1: \"Ela fala.\"\n  Frase 2: \"Ela fala baixinho.\"\n  Frase 3: \"Ela não fala.\"",
+  "enunciado": "O que os advérbios mudam nas frases 2 e 3?",
+  "alternativas": [
+   "Na 3, indicam o lugar",
+   "Nada, as três têm o mesmo sentido",
+   "Na 2, mudam quem fala",
+   "Na 2, mostram como ela fala; na 3, negam a ação"
+  ]
+ },
+ {
+  "chave": "lp165",
+  "texto_base": "Trecho de notícia: \"O incêndio foi controlado.\"\n  Versões:\n  1. O incêndio foi controlado rapidamente.\n  2. O incêndio foi finalmente controlado.",
+  "enunciado": "Que diferença de sentido os advérbios criam?",
+  "alternativas": [
+   "As duas sugerem que o controle foi rápido",
+   "A 1 sugere ação ágil; a 2 sugere que o controle demorou",
+   "A 2 sugere ação ágil; a 1 sugere demora",
+   "Os advérbios não mudam o sentido"
+  ]
+ },
+ {
+  "chave": "lp171",
+  "texto_base": "Palavra: \"infeliz\".",
+  "enunciado": "O prefixo \"in-\" acrescenta à palavra \"feliz\" a ideia de:",
+  "alternativas": [
+   "tamanho grande",
+   "repetição",
+   "negação",
+   "posição"
+  ]
+ },
+ {
+  "chave": "lp172",
+  "texto_base": "Palavras: \"casinha\", \"livrinho\", \"barquinho\".",
+  "enunciado": "O que o sufixo \"-inho(a)\" indica nessas palavras?",
+  "alternativas": [
+   "Tamanho pequeno",
+   "Tamanho grande",
+   "Lugar onde se vende algo",
+   "Profissão"
+  ]
+ },
+ {
+  "chave": "lp173",
+  "texto_base": "Quem trabalha com sorvete é sorveteiro. Quem trabalha com sapato é sapateiro.",
+  "enunciado": "Seguindo o mesmo modelo, quem trabalha com pão é:",
+  "alternativas": [
+   "pãozeiro",
+   "paneiro",
+   "padeiro",
+   "padaria"
+  ]
+ },
+ {
+  "chave": "lp174",
+  "texto_base": "Palavras: \"refazer\", \"reler\", \"reescrever\".",
+  "enunciado": "O que as três palavras têm em comum?",
+  "alternativas": [
+   "O sufixo \"-er\", que indica profissão",
+   "O prefixo \"re-\", que indica repetir a ação",
+   "O prefixo \"re-\", que indica negação",
+   "Nenhuma parte em comum"
+  ]
+ },
+ {
+  "chave": "lp175",
+  "texto_base": "Num texto sobre lixo, aparece a palavra nova \"desplastificar\": \"É preciso desplastificar as praias de Alagoas.\"",
+  "enunciado": "Pelo modo como foi formada, a palavra quer dizer:",
+  "alternativas": [
+   "colocar mais plástico nas praias",
+   "retirar o plástico das praias",
+   "fabricar plástico",
+   "a palavra não tem sentido"
+  ]
+ },
+ {
+  "chave": "lp181",
+  "texto_base": "Frase incompleta: \"Os meninos ___ futebol na praia.\"",
+  "enunciado": "Qual forma do verbo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "jogo",
+   "jogou",
+   "jogaram",
+   "jogamos"
+  ]
+ },
+ {
+  "chave": "lp182",
+  "texto_base": "Frase incompleta: \"Comprei duas blusas ___.\"",
+  "enunciado": "Qual adjetivo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "amarelas",
+   "amarelo",
+   "amarela",
+   "amarelos"
+  ]
+ },
+ {
+  "chave": "lp183",
+  "texto_base": "Um aluno escreveu: \"Chegou as provas corrigidas.\"",
+  "enunciado": "Qual é o problema da frase, segundo a norma-padrão?",
+  "alternativas": [
+   "O verbo deveria estar no plural: \"Chegaram\"",
+   "\"Provas\" deveria estar no singular",
+   "\"Corrigidas\" deveria estar no masculino",
+   "A frase não tem problema"
+  ]
+ },
+ {
+  "chave": "lp184",
+  "texto_base": "Frase: \"A turma do 7º ano e a do 8º ano visitaram o museu.\"",
+  "enunciado": "Por que o verbo está no plural?",
+  "alternativas": [
+   "O verbo deveria estar no singular",
+   "Porque \"museu\" está no plural",
+   "Porque \"turma\" é sempre plural",
+   "Porque o sujeito tem dois núcleos, as duas turmas"
+  ]
+ },
+ {
+  "chave": "lp185",
+  "texto_base": "Mensagem num grupo da família: \"Nós vai na casa da vó no domingo.\"",
+  "enunciado": "Qual afirmação sobre a frase é mais adequada?",
+  "alternativas": [
+   "Ela se comunica bem entre família, mas num texto formal seria \"Nós vamos\"",
+   "Ela está errada em qualquer situação e não pode ser entendida",
+   "Ela segue a norma-padrão",
+   "Num texto formal, bastaria trocar \"vó\" por \"avó\""
+  ]
+ },
+ {
+  "chave": "lp191",
+  "texto_base": "Frase: \"Amanhã eu viajarei para Penedo.\"",
+  "enunciado": "O verbo \"viajarei\" está em qual tempo?",
+  "alternativas": [
+   "Presente",
+   "Passado",
+   "Futuro",
+   "Não tem tempo"
+  ]
+ },
+ {
+  "chave": "lp192",
+  "texto_base": "Receita: \"Misture a farinha com o leite e leve ao forno.\"",
+  "enunciado": "Por que os verbos estão nessa forma?",
+  "alternativas": [
+   "Porque contam o que aconteceu no passado",
+   "Porque dão instruções ao leitor",
+   "Porque expressam dúvida",
+   "Porque descrevem uma personagem"
+  ]
+ },
+ {
+  "chave": "lp193",
+  "texto_base": "Trecho de conto: \"Quando eu era criança, todo domingo minha avó fazia cuscuz e a casa ficava cheirosa.\"",
+  "enunciado": "Que ideia os verbos \"fazia\" e \"ficava\", junto com \"todo domingo\", expressam?",
+  "alternativas": [
+   "Ações que vão acontecer",
+   "Uma ação única, que aconteceu uma vez",
+   "Ações que se repetiam no passado",
+   "Ordens dadas ao leitor"
+  ]
+ },
+ {
+  "chave": "lp194",
+  "texto_base": "Frase incompleta: \"Se eu ___ dinheiro, compraria uma bicicleta.\"",
+  "enunciado": "Qual forma do verbo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "tivesse",
+   "tenho",
+   "terei",
+   "tive"
+  ]
+ },
+ {
+  "chave": "lp195",
+  "texto_base": "Duas frases de um aviso da escola:\n  1. A reunião será no sábado.\n  2. A reunião seria no sábado.",
+  "enunciado": "Que diferença de sentido a troca do verbo cria?",
+  "alternativas": [
+   "A 1 fala de uma reunião que já aconteceu",
+   "Nenhuma diferença",
+   "A 2 confirma a reunião; a 1 sugere dúvida",
+   "A 1 confirma a reunião; a 2 sugere que o plano mudou ou é incerto"
+  ]
+ },
+ {
+  "chave": "lp201",
+  "texto_base": "Em algumas regiões do Brasil se diz \"macaxeira\"; em outras, \"aipim\" ou \"mandioca\".",
+  "enunciado": "O que essas palavras mostram?",
+  "alternativas": [
+   "Que a língua varia de região para região",
+   "Que só uma delas está certa",
+   "Que são alimentos diferentes",
+   "Que são palavras estrangeiras"
+  ]
+ },
+ {
+  "chave": "lp202",
+  "texto_base": "Mensagem de um adolescente para o amigo: \"E aí, mano, bora pro jogo mais tarde?\"",
+  "enunciado": "Essa forma de falar é mais adequada:",
+  "alternativas": [
+   "numa prova de redação",
+   "num requerimento à diretora",
+   "numa notícia de jornal",
+   "numa conversa entre amigos"
+  ]
+ },
+ {
+  "chave": "lp203",
+  "texto_base": "Um aluno de Arapiraca, em São Paulo, disse \"oxente\" e um colega riu dele.",
+  "enunciado": "Qual é a atitude mais adequada diante dessa situação?",
+  "alternativas": [
+   "Entender que \"oxente\" faz parte da variedade nordestina e não merece riso",
+   "Dizer que o aluno fala errado",
+   "Pedir que o aluno pare de usar palavras da sua região",
+   "Rir junto, porque é só uma brincadeira"
+  ]
+ },
+ {
+  "chave": "lp204",
+  "texto_base": "Fala 1 (avô, contando uma história): \"Naquele tempo a gente ia pra feira de carro de boi.\"\n  Fala 2 (jornal): \"Antigamente, os moradores se deslocavam à feira em carros de boi.\"",
+  "enunciado": "O que explica a diferença entre as duas falas?",
+  "alternativas": [
+   "A situação: uma conversa informal e um texto jornalístico formal",
+   "O avô não sabe falar português",
+   "O jornal está errado",
+   "As duas falas contam fatos diferentes"
+  ]
+ },
+ {
+  "chave": "lp205",
+  "texto_base": "Um aluno vai apresentar um trabalho sobre a cultura de Alagoas para a turma e para convidados de outras cidades. Ele\n  quer usar algumas palavras típicas da região, como \"arretado\" e \"oxente\".",
+  "enunciado": "Qual é a orientação mais adequada?",
+  "alternativas": [
+   "Ele deve evitar qualquer palavra regional, porque estão erradas",
+   "Ele pode usar as palavras regionais, explicando o sentido delas quando for preciso",
+   "Ele deve falar só com gírias, para ficar mais próximo do público",
+   "Ele deve apresentar sem falar, só com cartazes"
+  ]
+ }
+]

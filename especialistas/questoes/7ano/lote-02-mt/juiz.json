@@ -1,0 +1,16 @@
+{
+  "mt021": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Comparar inteiros (EF07MA03); distratores mapeiam erros clássicos de ordem dos negativos."},
+  "mt035": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": false, "distratores_ok": true, "adequado_7ano": true, "motivo": "Soma encadeada de inteiros é cálculo de rotina (APLICAR), não ANALISAR; distratores e nota corretos."},
+  "mt044": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Fração como quociente e comparação (EF07MA08); justificativas nas alternativas bem construídas."},
+  "mt051": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Razão parte-parte vs. parte-todo bem explorada; nota correta."},
+  "mt052": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Distingue razão 1:4 de fração 1/5 da mistura; distratores plausíveis."},
+  "mt053": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "2/5 de 30 = 12; distratores (20, 18, 10) correspondem aos erros descritos."},
+  "mt054": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "3/5 de 20 = 12; distratores (8, 30, 10) conferem com a nota."},
+  "mt055": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Comparação de concentrações exige julgar razões; nota correta inclusive sobre o erro de D."},
+  "mt071": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Problema com decimais (EF07MA12); erros de empréstimo em reais e centavos plausíveis."},
+  "mt103": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Regularidade em sequência por expressão algébrica (EF07MA15); gabarito confere com 4, 6, 8."},
+  "mt105": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Equivalência de expressões (EF07MA16) em contexto de sequência; único gabarito."},
+  "mt131": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Propriedade dos correspondentes (EF07MA23), recordação direta; nota correta sobre colaterais e perpendicular."},
+  "mt132": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Aplicação direta de correspondentes iguais; distratores (suplemento, complemento, dobro) plausíveis."},
+  "mt162": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "distratores_ok": true, "adequado_7ano": true, "motivo": "Simetria em relação ao eixo y (EF07MA20); distratores cobrem eixo x, origem e troca de coordenadas."}
+}

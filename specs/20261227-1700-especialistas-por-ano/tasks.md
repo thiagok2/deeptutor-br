@@ -157,6 +157,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     alfabetização), almas `mt-3ano` e `lp-3ano`, MT 3 e LP 3 no mapa, JSON das quinzenas.
   - 8º ano feito (28/12): `base/mt-8ano/` e `base/lp-8ano/` (5 partes, 20 quinzenas; ponte para os descritores do Saeb
     do 9º), almas `mt-8ano` e `lp-8ano`, MT 8 e LP 8 no mapa, JSON das quinzenas.
+  - 7º ano feito (28/12): `base/mt-7ano/` e `base/lp-7ano/` (5 partes, 20 quinzenas), almas `mt-7ano` e `lp-7ano`,
+    MT 7 e LP 7 no mapa, JSON das quinzenas. O teste de "sem parceiro" passou a usar uma turma do ensino médio.
 - [ ] 26. Questões de cada ano leve: cerca de 100 por componente (5 por quinzena, nos 3 níveis; pedido de 27/12: 30 era
   pouco), `TUTOR_NOVO` com código BNCC. Em rodadas: a 1ª cobre as 20 quinzenas, as seguintes aumentam. Mesmo fluxo da tarefa 17
   (eu escrevo, um subagente resolve, outro julga, o script carrega). Depois de cada ano, o ano entra em `ANOS_COM_PRATICA`
@@ -169,6 +171,10 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     quinzenas; 3º aberto em `ANOS_COM_PRATICA`. O juiz grava `adequado_<ano>ano` (o carregador deriva do ano).
   - 8º ano (28/12): MT 100 (lotes 01–03) e LP 100 (lotes 01–02) em `especialistas/questoes/8ano/`, só no banco local; ids nas
     quinzenas; 8º aberto em `ANOS_COM_PRATICA`. Cada questão de LP com texto próprio (texto longo repetido cai como cópia).
+  - 7º ano (28/12): MT 100 (lotes 01–03) e LP 100 (lotes 01–05) em `especialistas/questoes/7ano/`, só no banco local; ids
+    nas quinzenas; 7º aberto em `ANOS_COM_PRATICA`. O juiz achou dois códigos errados na base, corrigidos: EF07MA09 é razão e
+    fração (não fração de quantidade) e a predicação verbal é EF07LP05 (não EF07LP04). Os testes que usavam o 7º como ano
+    sem prática passaram a usar o 2º.
 - [ ] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
   - _Requirements: R2, R10_
 

@@ -1,0 +1,1912 @@
+[
+  {
+    "chave": "mt011",
+    "id": "N7-MT-011",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula sobre múltiplos, a professora pediu a lista dos múltiplos de 6.",
+    "enunciado": "Quais são os cinco primeiros múltiplos de 6, sem contar o zero?",
+    "alternativas": [
+      "6, 12, 18, 24, 30",
+      "1, 2, 3, 6",
+      "6, 7, 8, 9, 10",
+      "2, 4, 6, 8, 10"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA01 (nível 1: precisa de apoio). Múltiplos de 6 são 6 · 1, 6 · 2, 6 · 3…: 6, 12, 18, 24, 30 (A). B lista os divisores de 6. C conta de 1 em 1 a partir do 6. D lista os múltiplos de 2."
+  },
+  {
+    "chave": "mt012",
+    "id": "N7-MT-012",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lucas quer repartir 12 figurinhas em grupos iguais, sem sobrar nenhuma.",
+    "enunciado": "Quais são todos os divisores de 12?",
+    "alternativas": [
+      "2, 4, 6, 8, 10 e 12",
+      "12, 24, 36 e 48",
+      "2, 3, 4 e 6",
+      "1, 2, 3, 4, 6 e 12"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA01 (nível 1: precisa de apoio). Os divisores de 12 são os números que dividem 12 sem resto: 1, 2, 3, 4, 6 e 12 (D). B lista múltiplos. C esquece o 1 e o próprio 12. A lista os pares até 12, mas 8 e 10 não dividem 12."
+  },
+  {
+    "chave": "mt013",
+    "id": "N7-MT-013",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No terminal, o ônibus da linha 1 sai a cada 15 minutos e o da linha 2, a cada 20 minutos. Às 7h, os dois saíram juntos.",
+    "enunciado": "A que horas eles vão sair juntos de novo?",
+    "alternativas": [
+      "Às 7h35",
+      "Às 8h",
+      "Às 7h05",
+      "Às 12h"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA01 (nível 2: no caminho). O primeiro múltiplo comum de 15 e 20 é 60 (MMC): 60 minutos depois das 7h, às 8h (B). A soma os intervalos. C usa a diferença. D multiplica 15 por 20 (300 minutos), que é múltiplo comum, mas não o primeiro."
+  },
+  {
+    "chave": "mt014",
+    "id": "N7-MT-014",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A escola tem 18 lápis e 24 borrachas para montar kits iguais, com o maior número possível de kits e sem sobrar nada.",
+    "enunciado": "Quantos kits a escola consegue montar?",
+    "alternativas": [
+      "3 kits",
+      "72 kits",
+      "6 kits",
+      "42 kits"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA01 (nível 2: no caminho). O maior divisor comum de 18 e 24 é 6 (MDC): 6 kits, cada um com 3 lápis e 4 borrachas (C). B usa o MMC. A usa um divisor comum, mas não o maior. D soma os itens."
+  },
+  {
+    "chave": "mt015",
+    "id": "N7-MT-015",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Três luzes de Natal piscam: a vermelha a cada 4 segundos, a verde a cada 6 e a azul a cada 10. Agora as três piscaram juntas.",
+    "enunciado": "Daqui a quantos segundos as três vão piscar juntas de novo?",
+    "alternativas": [
+      "2 segundos",
+      "240 segundos",
+      "20 segundos",
+      "60 segundos"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA01 (nível 3: avançando). O MMC de 4, 6 e 10 é 60 (D). B multiplica os três números: é múltiplo comum, mas não o menor. C soma os tempos. A é o MDC, que dá um divisor comum, não um múltiplo."
+  },
+  {
+    "chave": "mt021",
+    "id": "N7-MT-021",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num dia de inverno, quatro cidades registraram as temperaturas: −3 °C, 5 °C, −8 °C e 0 °C.",
+    "enunciado": "Qual foi a temperatura mais fria?",
+    "alternativas": [
+      "5 °C",
+      "−3 °C",
+      "0 °C",
+      "−8 °C"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA03 (nível 1: precisa de apoio). Entre os negativos, quanto maior o número depois do sinal, mais frio: −8 °C é a menor temperatura (D). B acha que −3 é menor porque o 3 é menor que o 8. C acha que o zero é o menor número. A escolhe o menor número sem sinal."
+  },
+  {
+    "chave": "mt022",
+    "id": "N7-MT-022",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica, o oposto (ou simétrico) de um número fica à mesma distância do zero, do outro lado.",
+    "enunciado": "Qual é o oposto de −7?",
+    "alternativas": [
+      "7",
+      "−7",
+      "0",
+      "−1/7"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA03 (nível 1: precisa de apoio). −7 está a 7 unidades do zero, à esquerda; o oposto está a 7 unidades, à direita: 7 (A). B repete o número. C confunde com o zero, que é o centro. D confunde oposto com inverso."
+  },
+  {
+    "chave": "mt023",
+    "id": "N7-MT-023",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Os saldos de cinco jogadores num jogo de pontos foram: −4, 2, −1, 0 e −6.",
+    "enunciado": "Qual é a ordem do menor saldo para o maior?",
+    "alternativas": [
+      "0, −1, 2, −4, −6",
+      "−1, −4, −6, 0, 2",
+      "2, 0, −1, −4, −6",
+      "−6, −4, −1, 0, 2"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA03 (nível 2: no caminho). Na reta, da esquerda para a direita: −6, −4, −1, 0, 2 (D). B ordena os negativos como se fossem positivos. C está do maior para o menor. A ordena pela distância até o zero, ignorando o sinal."
+  },
+  {
+    "chave": "mt024",
+    "id": "N7-MT-024",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na reta numérica da figura, os pontos P, Q, R e S marcam alguns números inteiros.",
+    "enunciado": "Qual ponto representa o número −3?",
+    "alternativas": [
+      "Q",
+      "P",
+      "R",
+      "S"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA03 (nível 2: no caminho). Contando 3 marcas à esquerda do zero, chega-se em P (B). Q está em 3, do lado positivo. R está em −2: erra a contagem começando no zero. S está em −4: erra a contagem para o outro lado.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 130\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"130\" fill=\"#fff\"/><line x1=\"25\" y1=\"70\" x2=\"615\" y2=\"70\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"54\" x2=\"50.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">−4</text><line x1=\"117.5\" y1=\"54\" x2=\"117.5\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"117.5\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">−3</text><line x1=\"185.0\" y1=\"54\" x2=\"185.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"185.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">−2</text><line x1=\"252.5\" y1=\"54\" x2=\"252.5\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"252.5\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">−1</text><line x1=\"320.0\" y1=\"54\" x2=\"320.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"320.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">0</text><line x1=\"387.5\" y1=\"54\" x2=\"387.5\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"387.5\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><line x1=\"455.0\" y1=\"54\" x2=\"455.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"455.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">2</text><line x1=\"522.5\" y1=\"54\" x2=\"522.5\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"522.5\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">3</text><line x1=\"590.0\" y1=\"54\" x2=\"590.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"590.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">4</text><circle cx=\"117.5\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"117.5\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text><circle cx=\"522.5\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"522.5\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Q</text><circle cx=\"185.0\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"185.0\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">R</text><circle cx=\"50.0\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"50.0\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">S</text></svg>",
+    "figura_descricao": "Reta numérica com marcas de −4 a 4. O ponto P está em −3, o ponto Q em 3, o ponto R em −2 e o ponto S em −4."
+  },
+  {
+    "chave": "mt025",
+    "id": "N7-MT-025",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Num jogo, a ficha de Rui está no −7 e a de Lia no 5 de uma reta numérica. Elas vão se encontrar exatamente no meio do caminho.",
+    "enunciado": "Em que número fica o meio do caminho entre −7 e 5?",
+    "alternativas": [
+      "1",
+      "−1",
+      "−2",
+      "6"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA03 (nível 3: avançando). De −7 a 5 são 12 unidades; a metade é 6; −7 + 6 = −1 (B). A erra o sinal. C soma os dois números sem dividir por 2. D é a metade da distância, não o ponto."
+  },
+  {
+    "chave": "mt031",
+    "id": "N7-MT-031",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A conta de Joana estava com saldo de −50 reais (devendo ao banco). Ela depositou 80 reais.",
+    "enunciado": "Qual é o novo saldo?",
+    "alternativas": [
+      "130 reais",
+      "−130 reais",
+      "30 reais",
+      "−30 reais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 1: precisa de apoio). −50 + 80 = 30: o depósito paga a dívida e sobram 30 reais (C). B soma os valores e mantém o sinal de menos. A ignora a dívida. D acerta o valor, mas erra o sinal."
+  },
+  {
+    "chave": "mt032",
+    "id": "N7-MT-032",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula de regra de sinais, a professora escreveu: (−3) · (−4).",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "7",
+      "−12",
+      "−7",
+      "12"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 1: precisa de apoio). Multiplicação de dois números negativos dá positivo: 3 · 4 = 12 (D). B erra o sinal. C soma os números com sinal. A soma os valores sem sinal."
+  },
+  {
+    "chave": "mt033",
+    "id": "N7-MT-033",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa cidade da serra, a temperatura de manhã era −2 °C e à tarde chegou a 9 °C.",
+    "enunciado": "Quantos graus a temperatura subiu?",
+    "alternativas": [
+      "11 °C",
+      "7 °C",
+      "−11 °C",
+      "−7 °C"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 2: no caminho). De −2 até 0 são 2 graus, e de 0 até 9 são mais 9: 9 − (−2) = 11 (A). B faz 9 − 2. C e D põem sinal negativo numa subida."
+  },
+  {
+    "chave": "mt034",
+    "id": "N7-MT-034",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na lição de casa, apareceu a expressão −15 + 8 − (−4).",
+    "enunciado": "Qual é o valor da expressão?",
+    "alternativas": [
+      "−3",
+      "−11",
+      "−27",
+      "3"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 2: no caminho). −15 + 8 = −7; subtrair −4 é somar 4: −7 + 4 = −3 (A). B trata −(−4) como −4. C trata tudo como subtração. D acerta o valor e erra o sinal."
+  },
+  {
+    "chave": "mt035",
+    "id": "N7-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um mergulhador estava a 18 m abaixo do nível do mar (−18 m). Subiu 7 m, desceu 12 m e depois subiu 5 m.",
+    "enunciado": "Em que posição ele terminou?",
+    "alternativas": [
+      "−42 m",
+      "18 m",
+      "−18 m",
+      "−8 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA04 (nível 3: avançando). −18 + 7 − 12 + 5 = −18: as subidas (12 m) e a descida (12 m) se anulam (C). B esquece o sinal da posição inicial. A trata todos os movimentos como descidas. D troca subidas e descidas."
+  },
+  {
+    "chave": "mt041",
+    "id": "N7-MT-041",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Duas pizzas iguais: uma foi dividida em 3 partes iguais e a outra em 5 partes iguais. Tiago pegou 1/3 da primeira e Davi, 1/5 da segunda.",
+    "enunciado": "Quem pegou o pedaço maior?",
+    "alternativas": [
+      "Os dois pegaram pedaços iguais",
+      "Davi, com 1/5",
+      "Tiago, com 1/3",
+      "Não dá para comparar"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA08 (nível 1: precisa de apoio). Quanto mais partes, menores os pedaços: 1/3 é maior que 1/5 (C). B acha que o 5, por ser maior, dá pedaço maior. A acha que um pedaço é sempre igual a outro. D acha que denominadores diferentes não se comparam."
+  },
+  {
+    "chave": "mt042",
+    "id": "N7-MT-042",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA08",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Frações equivalentes representam a mesma parte do inteiro.",
+    "enunciado": "Qual fração é equivalente a 2/3?",
+    "alternativas": [
+      "6/9",
+      "3/4",
+      "4/5",
+      "2/6"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA08 (nível 1: precisa de apoio). Multiplicando numerador e denominador por 3: 2/3 = 6/9 (A). B soma 1 aos dois. C soma 2 aos dois. D muda só o denominador."
+  },
+  {
+    "chave": "mt043",
+    "id": "N7-MT-043",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Três amigos comeram partes de barras de cereal iguais: Ana comeu 3/5, Beto comeu 2/3 e Caio comeu 1/2 da barra.",
+    "enunciado": "Qual é a ordem das frações, da menor para a maior?",
+    "alternativas": [
+      "1/2, 2/3, 3/5",
+      "1/2, 3/5, 2/3",
+      "2/3, 3/5, 1/2",
+      "3/5, 2/3, 1/2"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA08 (nível 2: no caminho). Com denominador 30: 1/2 = 15/30, 3/5 = 18/30 e 2/3 = 20/30 (B). A ordena pelo denominador (2, 3, 5). C está da maior para a menor. D acha que, quanto maior o denominador, menor a fração, e ordena por isso."
+  },
+  {
+    "chave": "mt044",
+    "id": "N7-MT-044",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA08",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Três chocolates iguais vão ser divididos igualmente entre 4 crianças.",
+    "enunciado": "Que fração de chocolate cada criança recebe?",
+    "alternativas": [
+      "1/4",
+      "4/3",
+      "3/4",
+      "3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA08 (nível 2: no caminho). A fração é o resultado da divisão: 3 ÷ 4 = 3/4 (C). B inverte a divisão. A dá só um quarto de um chocolate. D dá os 3 chocolates para cada uma."
+  },
+  {
+    "chave": "mt045",
+    "id": "N7-MT-045",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "No grupo 1, 3 pizzas foram divididas igualmente entre 4 pessoas. No grupo 2, 5 pizzas foram divididas igualmente entre 6 pessoas.",
+    "enunciado": "Em qual grupo cada pessoa comeu mais pizza?",
+    "alternativas": [
+      "Comeram igual, porque nos dois grupos há uma pessoa a mais que pizzas",
+      "No grupo 1",
+      "No grupo 2",
+      "No grupo 1, porque tem menos pessoas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA08 (nível 3: avançando). Grupo 1: 3/4 = 9/12; grupo 2: 5/6 = 10/12. No grupo 2 cada um come mais (C). B erra a comparação. A acha que a diferença de uma pessoa decide. D olha só o número de pessoas e esquece as pizzas."
+  },
+  {
+    "chave": "mt051",
+    "id": "N7-MT-051",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Marta tem 20 bolinhas de gude e vai dar 1/4 delas ao irmão.",
+    "enunciado": "Quantas bolinhas ela vai dar?",
+    "alternativas": [
+      "4",
+      "80",
+      "5",
+      "16"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 1: precisa de apoio). 1/4 de 20 é 20 ÷ 4 = 5 (C). B multiplica por 4. A dá o denominador. D tira 4 de 20."
+  },
+  {
+    "chave": "mt052",
+    "id": "N7-MT-052",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Paulo recebeu R$ 200,00 e guardou 3/4 desse valor.",
+    "enunciado": "Quanto Paulo guardou?",
+    "alternativas": [
+      "cerca de R$ 266,67",
+      "R$ 50,00",
+      "R$ 150,00",
+      "R$ 600,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 1: precisa de apoio). 200 ÷ 4 = 50 (um quarto) e 50 · 3 = 150 (três quartos) (C). B calcula só um quarto. A divide por 3 e multiplica por 4. D só multiplica por 3."
+  },
+  {
+    "chave": "mt053",
+    "id": "N7-MT-053",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa turma de 35 alunos, 2/5 vão de bicicleta para a escola.",
+    "enunciado": "Quantos alunos vão de bicicleta?",
+    "alternativas": [
+      "21",
+      "7",
+      "14",
+      "70"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 2: no caminho). 35 ÷ 5 = 7 (um quinto) e 7 · 2 = 14 (C). B calcula só um quinto. A calcula os 3/5 que não vão de bicicleta. D multiplica 35 por 2 e esquece o 5."
+  },
+  {
+    "chave": "mt054",
+    "id": "N7-MT-054",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma família vai viajar 360 km. Até a parada do almoço, já percorreu 5/8 do caminho.",
+    "enunciado": "Quantos quilômetros ainda faltam?",
+    "alternativas": [
+      "576 km",
+      "225 km",
+      "45 km",
+      "135 km"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 2: no caminho). 5/8 de 360 é 225 km; faltam 360 − 225 = 135 km, que são 3/8 do caminho (D). B dá o que já foi percorrido. C dá só 1/8. A divide por 5 e multiplica por 8."
+  },
+  {
+    "chave": "mt055",
+    "id": "N7-MT-055",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Seu Jorge gastou 1/3 do salário com o aluguel e 1/4 com o mercado.",
+    "enunciado": "Que fração do salário sobrou?",
+    "alternativas": [
+      "7/12",
+      "5/7",
+      "5/12",
+      "1/12"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA09 (nível 3: avançando). Gastou 1/3 + 1/4 = 4/12 + 3/12 = 7/12; sobrou 1 − 7/12 = 5/12 (C). B soma as frações somando numeradores e denominadores (2/7) e tira de 1. A dá a fração gasta. D subtrai as frações em vez de somar."
+  },
+  {
+    "chave": "mt061",
+    "id": "N7-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica, os números ficam maiores da esquerda para a direita.",
+    "enunciado": "Qual número é maior: −0,5 ou −2?",
+    "alternativas": [
+      "Não dá para comparar números negativos",
+      "−2",
+      "Os dois são iguais",
+      "−0,5"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA10 (nível 1: precisa de apoio). −0,5 está mais perto do zero, à direita de −2, então é maior (D). B compara 2 com 0,5 e esquece o sinal. C e A não usam a reta."
+  },
+  {
+    "chave": "mt062",
+    "id": "N7-MT-062",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A reta numérica da figura vai de −2 a 2, com uma marca no meio de cada intervalo.",
+    "enunciado": "Que número o ponto P representa?",
+    "alternativas": [
+      "−1,5",
+      "1,5",
+      "−2,5",
+      "−0,5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA10 (nível 1: precisa de apoio). P está no meio entre −2 e −1: −1,5 (A). B esquece o sinal. C passa do −2. D fica no meio entre −1 e 0.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 130\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"130\" fill=\"#fff\"/><line x1=\"25\" y1=\"70\" x2=\"615\" y2=\"70\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"54\" x2=\"50.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">−2</text><line x1=\"117.5\" y1=\"61\" x2=\"117.5\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"185.0\" y1=\"54\" x2=\"185.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"185.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">−1</text><line x1=\"252.5\" y1=\"61\" x2=\"252.5\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"320.0\" y1=\"54\" x2=\"320.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"320.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">0</text><line x1=\"387.5\" y1=\"61\" x2=\"387.5\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"455.0\" y1=\"54\" x2=\"455.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"455.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><line x1=\"522.5\" y1=\"61\" x2=\"522.5\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"590.0\" y1=\"54\" x2=\"590.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"590.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">2</text><circle cx=\"117.5\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"117.5\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text></svg>",
+    "figura_descricao": "Reta numérica com marcas em −2, −1, 0, 1 e 2 e uma marca menor no meio de cada intervalo. O ponto P está na marca menor entre −2 e −1."
+  },
+  {
+    "chave": "mt063",
+    "id": "N7-MT-063",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No quadro, a professora escreveu quatro números: −0,75; 1/4; −1/2; 0,6.",
+    "enunciado": "Qual é a ordem do menor para o maior?",
+    "alternativas": [
+      "0,6; 1/4; −1/2; −0,75",
+      "−1/2; −0,75; 1/4; 0,6",
+      "−0,75; −1/2; 1/4; 0,6",
+      "1/4; −1/2; 0,6; −0,75"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA10 (nível 2: no caminho). Em decimais: −0,75; −0,5; 0,25; 0,6 (C). B ordena os negativos como se fossem positivos. A está do maior para o menor. D ordena pela distância até o zero, ignorando o sinal."
+  },
+  {
+    "chave": "mt064",
+    "id": "N7-MT-064",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um termômetro marca temperaturas com uma casa decimal. A temperatura de uma câmara fria ficou entre −2 °C e −1 °C.",
+    "enunciado": "Qual destas temperaturas pode ter sido registrada?",
+    "alternativas": [
+      "−2,5 °C",
+      "−0,5 °C",
+      "1,5 °C",
+      "−1,3 °C"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA10 (nível 2: no caminho). −1,3 está entre −2 e −1 na reta (D). B está entre −1 e 0. C é positivo. A é menor que −2."
+  },
+  {
+    "chave": "mt065",
+    "id": "N7-MT-065",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bia diz que não existe nenhum número entre −0,3 e −0,2, porque eles são \"vizinhos\".",
+    "enunciado": "Qual destes números está entre −0,3 e −0,2?",
+    "alternativas": [
+      "−0,15",
+      "−0,35",
+      "−0,25",
+      "Nenhum: Bia está certa"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA10 (nível 3: avançando). −0,25 fica no meio de −0,3 e −0,2; entre dois racionais sempre existe outro (C). B é menor que −0,3. A é maior que −0,2. D repete a ideia de Bia."
+  },
+  {
+    "chave": "mt071",
+    "id": "N7-MT-071",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA12",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na papelaria, Júlia comprou um caderno de R$ 12,50 e uma caneta de R$ 3,75. Pagou com uma nota de R$ 20,00.",
+    "enunciado": "Quanto ela recebeu de troco?",
+    "alternativas": [
+      "R$ 3,25",
+      "R$ 16,25",
+      "R$ 4,25",
+      "R$ 3,75"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA12 (nível 1: precisa de apoio). 12,50 + 3,75 = 16,25; 20,00 − 16,25 = 3,75 (D). B dá o total da compra. C e A erram a subtração dos centavos."
+  },
+  {
+    "chave": "mt072",
+    "id": "N7-MT-072",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa receita, vai 1/2 xícara de leite e mais 1/4 de xícara de água.",
+    "enunciado": "Quanto líquido vai, ao todo, na receita?",
+    "alternativas": [
+      "3/4 de xícara",
+      "2/6 de xícara",
+      "1/6 de xícara",
+      "2/4 de xícara"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA12 (nível 1: precisa de apoio). 1/2 = 2/4; 2/4 + 1/4 = 3/4 (A). B soma numeradores e denominadores. C soma só os denominadores. D soma os numeradores e mantém o 4."
+  },
+  {
+    "chave": "mt073",
+    "id": "N7-MT-073",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma receita de bolo usa 3/4 de xícara de açúcar. Dona Rosa vai fazer uma vez e meia a receita.",
+    "enunciado": "Quanto açúcar ela vai usar?",
+    "alternativas": [
+      "4 e 1/2 xícaras",
+      "3/8 de xícara",
+      "1 e 1/4 de xícara",
+      "9/8 de xícara"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA11 (nível 2: no caminho). 3/4 · 1,5 = 3/4 + 3/8 = 9/8 de xícara (D). B calcula só a metade da receita. C soma meia xícara em vez da metade de 3/4. A multiplica 3 por 1,5 e esquece o denominador."
+  },
+  {
+    "chave": "mt074",
+    "id": "N7-MT-074",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma fita de 4,5 m vai ser cortada em pedaços de 0,75 m cada.",
+    "enunciado": "Quantos pedaços vão sair?",
+    "alternativas": [
+      "5,25",
+      "3,375",
+      "60",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA11 (nível 2: no caminho). 4,5 ÷ 0,75 = 6, e 6 · 0,75 = 4,5 confere (D). B multiplica em vez de dividir. C erra a vírgula. A soma."
+  },
+  {
+    "chave": "mt075",
+    "id": "N7-MT-075",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma caixa d'água tinha 60 litros. De manhã foram usados 2/5 do total e, à tarde, 0,25 do total.",
+    "enunciado": "Quantos litros sobraram?",
+    "alternativas": [
+      "36 litros",
+      "27 litros",
+      "39 litros",
+      "21 litros"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA12 (nível 3: avançando). 2/5 de 60 = 24 e 0,25 de 60 = 15; 60 − 24 − 15 = 21 litros (D). B calcula o 0,25 sobre o que sobrou de manhã, e não sobre o total. C dá o que foi gasto. A esquece o gasto da tarde."
+  },
+  {
+    "chave": "mt081",
+    "id": "N7-MT-081",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Para calcular 10% de um valor, basta dividir o valor por 10.",
+    "enunciado": "Quanto é 10% de 70?",
+    "alternativas": [
+      "10",
+      "7",
+      "60",
+      "0,7"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA02 (nível 1: precisa de apoio). 70 ÷ 10 = 7 (B). A toma 10% como o número 10. C subtrai 10 de 70. D divide por 100."
+  },
+  {
+    "chave": "mt082",
+    "id": "N7-MT-082",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma bicicleta de R$ 400,00 está com 20% de desconto.",
+    "enunciado": "De quanto é o desconto?",
+    "alternativas": [
+      "R$ 320,00",
+      "R$ 20,00",
+      "R$ 80,00",
+      "R$ 8,00"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA02 (nível 1: precisa de apoio). 10% de 400 é 40; 20% é o dobro: 80 reais (C). B toma 20% como 20 reais. A dá o preço com desconto, não o desconto. D erra uma casa decimal."
+  },
+  {
+    "chave": "mt083",
+    "id": "N7-MT-083",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O salário de Dona Lúcia era de R$ 1.500,00 e teve um aumento de 6%.",
+    "enunciado": "Qual é o novo salário?",
+    "alternativas": [
+      "R$ 2.400,00",
+      "R$ 1.506,00",
+      "R$ 90,00",
+      "R$ 1.590,00"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA02 (nível 2: no caminho). 6% de 1 500 = 90; 1 500 + 90 = 1 590 (D). B soma 6 reais. C dá só o aumento. A multiplica por 1,6, como se fosse 60%."
+  },
+  {
+    "chave": "mt084",
+    "id": "N7-MT-084",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa turma de 40 alunos, 30% usam óculos.",
+    "enunciado": "Quantos alunos NÃO usam óculos?",
+    "alternativas": [
+      "28",
+      "12",
+      "10",
+      "30"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA02 (nível 2: no caminho). 30% de 40 = 12 usam óculos; 40 − 12 = 28 não usam (A). B dá quem usa. C subtrai 30 de 40. D toma 30% como 30 alunos."
+  },
+  {
+    "chave": "mt085",
+    "id": "N7-MT-085",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um tênis custava R$ 80,00 e, na promoção, passou a custar R$ 60,00.",
+    "enunciado": "De quantos por cento foi o desconto?",
+    "alternativas": [
+      "25%",
+      "20%",
+      "cerca de 33%",
+      "75%"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA02 (nível 3: avançando). O desconto foi de 20 reais; 20 em 80 é 1/4, ou 25% (A). B toma os 20 reais como 20%. C calcula 20 sobre o preço novo (60). D dá a porcentagem do preço que ainda se paga."
+  },
+  {
+    "chave": "mt091",
+    "id": "N7-MT-091",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na aula de álgebra, a professora pediu para escrever com letras: \"o dobro de um número, mais 7\".",
+    "enunciado": "Qual expressão representa essa frase?",
+    "alternativas": [
+      "x + 2 + 7",
+      "x² + 7",
+      "2(x + 7)",
+      "2x + 7"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA13 (nível 1: precisa de apoio). O dobro de x é 2x; mais 7: 2x + 7 (D). B confunde dobro com quadrado. C dobra o número já somado com 7. A soma 2 em vez de dobrar."
+  },
+  {
+    "chave": "mt092",
+    "id": "N7-MT-092",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA13",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na papelaria, cada caderno custa x reais.",
+    "enunciado": "Que expressão dá o preço de 4 cadernos?",
+    "alternativas": [
+      "x + 4",
+      "4x",
+      "x⁴",
+      "x/4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA13 (nível 1: precisa de apoio). 4 cadernos de x reais custam 4 · x = 4x (B). A soma 4 reais. C eleva a 4. D divide por 4."
+  },
+  {
+    "chave": "mt093",
+    "id": "N7-MT-093",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA13",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na expressão 3a − 2b, as letras a e b representam números.",
+    "enunciado": "Qual é o valor de 3a − 2b quando a = 5 e b = 4?",
+    "alternativas": [
+      "23",
+      "11",
+      "7",
+      "−7"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA13 (nível 2: no caminho). 3 · 5 − 2 · 4 = 15 − 8 = 7 (C). B junta os algarismos (35 − 24). A soma as partes. D erra o sinal."
+  },
+  {
+    "chave": "mt094",
+    "id": "N7-MT-094",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA16",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Duas expressões são equivalentes quando dão o mesmo valor para qualquer número que se coloque no lugar da letra.",
+    "enunciado": "Qual expressão é equivalente a 3(x + 2)?",
+    "alternativas": [
+      "x + 6",
+      "3x + 2",
+      "3x + 6",
+      "5x"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA16 (nível 2: no caminho). O 3 multiplica as duas parcelas: 3 · x + 3 · 2 = 3x + 6 (C). B multiplica só o x. A multiplica só o 2. D junta 3 e 2 com o x."
+  },
+  {
+    "chave": "mt095",
+    "id": "N7-MT-095",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA16",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Rafa disse que 2x + 3 e 5x são expressões equivalentes, porque, com x = 1, as duas dão 5.",
+    "enunciado": "Rafa está certo?",
+    "alternativas": [
+      "Não, porque expressões com letras nunca são equivalentes",
+      "Sim, porque deram o mesmo resultado com x = 1",
+      "Sim, porque 2 + 3 = 5",
+      "Não: com x = 2, a primeira dá 7 e a segunda dá 10"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA16 (nível 3: avançando). Equivalentes têm de dar o mesmo valor para todo x; com x = 2 já dão valores diferentes (D). B generaliza a partir de um só valor. C soma coeficiente com número sem letra. A esquece que existem expressões equivalentes, como 3(x + 2) e 3x + 6."
+  },
+  {
+    "chave": "mt101",
+    "id": "N7-MT-101",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma sequência começa assim: 2, 4, 8, 16, …",
+    "enunciado": "Como cada termo é obtido a partir do anterior?",
+    "alternativas": [
+      "Multiplicando por 2",
+      "Somando 2",
+      "Somando 4",
+      "Elevando ao quadrado"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA14 (nível 1: precisa de apoio). 2 · 2 = 4, 4 · 2 = 8, 8 · 2 = 16 (A). B só vale do primeiro para o segundo termo. C não vale para nenhum passo. D daria 4, 16, 256."
+  },
+  {
+    "chave": "mt102",
+    "id": "N7-MT-102",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Os múltiplos de 3 formam a sequência 3, 6, 9, 12, …, em que n é a posição do termo.",
+    "enunciado": "Qual expressão dá o termo da posição n?",
+    "alternativas": [
+      "3n",
+      "n + 3",
+      "3n + 3",
+      "n³"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA15 (nível 1: precisa de apoio). Cada termo é 3 vezes a posição: 3 · 1, 3 · 2, 3 · 3… (A). B só acerta o primeiro termo. C dá 6 na primeira posição. D eleva ao cubo."
+  },
+  {
+    "chave": "mt103",
+    "id": "N7-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA15",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No refeitório, mesas quadradas são colocadas em fila: 1 mesa tem 4 lugares, 2 mesas juntas têm 6 lugares e 3 mesas juntas têm 8 lugares.",
+    "enunciado": "Qual expressão dá o número de lugares com n mesas em fila?",
+    "alternativas": [
+      "2n + 2",
+      "4n",
+      "n + 4",
+      "2n"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA15 (nível 2: no caminho). A cada mesa entram 2 lugares, e as pontas dão mais 2: 2n + 2 (confere: 4, 6, 8) (A). B conta 4 lugares por mesa, sem perceber que os lados encostados somem. C só acerta a primeira. D esquece as pontas."
+  },
+  {
+    "chave": "mt104",
+    "id": "N7-MT-104",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA15",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O termo geral de uma sequência é 4n − 1, em que n é a posição.",
+    "enunciado": "Qual é o 15º termo?",
+    "alternativas": [
+      "61",
+      "60",
+      "14",
+      "59"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA15 (nível 2: no caminho). 4 · 15 − 1 = 60 − 1 = 59 (D). B esquece o −1. C faz só 15 − 1. A soma 1 em vez de subtrair."
+  },
+  {
+    "chave": "mt105",
+    "id": "N7-MT-105",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA15",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Para a sequência 7, 11, 15, 19, …, Ana escreveu o termo geral 4n + 3 e Bia escreveu 4(n + 1) − 1.",
+    "enunciado": "Quem está certa?",
+    "alternativas": [
+      "Só Ana",
+      "As duas, porque as expressões são equivalentes",
+      "Só Bia",
+      "Nenhuma das duas"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA15 (nível 3: avançando). 4(n + 1) − 1 = 4n + 4 − 1 = 4n + 3: é a mesma expressão, e as duas dão 7, 11, 15, 19 (B). A e C não percebem a equivalência. D não testa as expressões."
+  },
+  {
+    "chave": "mt111",
+    "id": "N7-MT-111",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA18",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Resolver uma equação é achar o número que torna a igualdade verdadeira.",
+    "enunciado": "Qual é a solução da equação x + 9 = 15?",
+    "alternativas": [
+      "6",
+      "24",
+      "−6",
+      "9"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA18 (nível 1: precisa de apoio). 6 + 9 = 15 (A). B soma 9 em vez de subtrair. C erra o sinal. D repete o número da equação."
+  },
+  {
+    "chave": "mt112",
+    "id": "N7-MT-112",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA18",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa balança de dois pratos em equilíbrio, de um lado há 3 pacotes iguais de arroz e, do outro, pesos que somam 12 kg.",
+    "enunciado": "Quanto pesa cada pacote?",
+    "alternativas": [
+      "36 kg",
+      "4 kg",
+      "9 kg",
+      "15 kg"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA18 (nível 1: precisa de apoio). 3 pacotes = 12 kg, então cada um pesa 12 ÷ 3 = 4 kg (B). A multiplica. C subtrai 3 de 12. D soma 3 a 12."
+  },
+  {
+    "chave": "mt113",
+    "id": "N7-MT-113",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA18",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No caderno de Ana está a equação 2x + 5 = 17.",
+    "enunciado": "Qual é o valor de x?",
+    "alternativas": [
+      "6",
+      "12",
+      "11",
+      "8,5"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA18 (nível 2: no caminho). Tirando 5 dos dois lados: 2x = 12; dividindo por 2: x = 6 (A). B para em 2x = 12 e esquece de dividir. C soma 5 em vez de subtrair (22 ÷ 2). D divide 17 por 2 sem tirar o 5."
+  },
+  {
+    "chave": "mt114",
+    "id": "N7-MT-114",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA18",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Diego disse: \"Pensei num número, multipliquei por 3 e subtraí 4. Deu 20.\"",
+    "enunciado": "Em que número Diego pensou?",
+    "alternativas": [
+      "cerca de 5,3",
+      "8",
+      "56",
+      "72"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA18 (nível 2: no caminho). 3x − 4 = 20; 3x = 24; x = 8. Confere: 3 · 8 − 4 = 20 (B). A subtrai 4 em vez de somar ((20 − 4) ÷ 3). C faz as operações na ordem do enunciado sobre o 20 (20 · 3 − 4). D soma 4 e multiplica por 3 em vez de dividir."
+  },
+  {
+    "chave": "mt115",
+    "id": "N7-MT-115",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA18",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um terreno retangular tem perímetro de 50 m. O comprimento tem 5 m a mais que a largura.",
+    "enunciado": "Quanto mede a largura do terreno?",
+    "alternativas": [
+      "12,5 m",
+      "22,5 m",
+      "10 m",
+      "15 m"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA18 (nível 3: avançando). Com largura x: 2x + 2(x + 5) = 50, então 4x + 10 = 50 e x = 10 m (confere: 10, 15, 10, 15) (C). B tira 5 de 50 e divide por 2. A divide 50 por 4, como num quadrado. D dá o comprimento."
+  },
+  {
+    "chave": "mt121",
+    "id": "N7-MT-121",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA17",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na papelaria, 3 cadernos iguais custam R$ 18,00.",
+    "enunciado": "Quanto custam 5 desses cadernos?",
+    "alternativas": [
+      "R$ 6,00",
+      "R$ 20,00",
+      "R$ 90,00",
+      "R$ 30,00"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA17 (nível 1: precisa de apoio). Cada caderno custa 18 ÷ 3 = 6; 5 cadernos custam 30 (D). B soma 2 ao preço. C multiplica 18 por 5. A dá o preço de um caderno."
+  },
+  {
+    "chave": "mt122",
+    "id": "N7-MT-122",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA17",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Em grandezas inversamente proporcionais, quando uma dobra, a outra cai pela metade.",
+    "enunciado": "Qual situação mostra grandezas inversamente proporcionais?",
+    "alternativas": [
+      "Quilos de arroz e preço pago",
+      "Número de pintores e dias para pintar o mesmo muro",
+      "Lado do quadrado e perímetro",
+      "Litros de gasolina e quilômetros rodados"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA17 (nível 1: precisa de apoio). Com o dobro de pintores, o muro fica pronto na metade dos dias (B). A, C e D são diretamente proporcionais: as duas grandezas dobram juntas."
+  },
+  {
+    "chave": "mt123",
+    "id": "N7-MT-123",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um carro a 80 km/h leva 3 horas para ir de uma cidade a outra.",
+    "enunciado": "Quanto tempo levaria, no mesmo caminho, a 120 km/h?",
+    "alternativas": [
+      "1,5 hora",
+      "4,5 horas",
+      "3 horas",
+      "2 horas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA17 (nível 2: no caminho). A distância é 80 · 3 = 240 km; 240 ÷ 120 = 2 horas (D). B usa a proporção direta. C acha que o tempo não muda. A acha que a velocidade dobrou e divide 3 por 2."
+  },
+  {
+    "chave": "mt124",
+    "id": "N7-MT-124",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA17",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Num mapa, cada 1 cm representa 2 km. Duas cidades estão a 7 cm de distância no mapa.",
+    "enunciado": "Qual é a distância real entre as cidades?",
+    "alternativas": [
+      "70 km",
+      "3,5 km",
+      "9 km",
+      "14 km"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA17 (nível 2: no caminho). 7 · 2 = 14 km (D). B divide em vez de multiplicar. C soma. A erra a escala por um zero."
+  },
+  {
+    "chave": "mt125",
+    "id": "N7-MT-125",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Seis pintores, no mesmo ritmo, pintam uma escola em 10 dias.",
+    "enunciado": "Em quantos dias 4 pintores, no mesmo ritmo, pintariam a mesma escola?",
+    "alternativas": [
+      "15 dias",
+      "cerca de 6,7 dias",
+      "8 dias",
+      "12 dias"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA17 (nível 3: avançando). Menos pintores, mais dias: o trabalho é 6 · 10 = 60 dias de pintor; 60 ÷ 4 = 15 (A). B usa a proporção direta. C tira 2 dias porque há 2 pintores a menos. D soma 2 dias pelo mesmo motivo."
+  },
+  {
+    "chave": "mt131",
+    "id": "N7-MT-131",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Duas retas paralelas foram cortadas por uma reta transversal, formando oito ângulos.",
+    "enunciado": "Como são os ângulos correspondentes nessa figura?",
+    "alternativas": [
+      "Sempre retos",
+      "Suplementares (somam 180°)",
+      "Complementares (somam 90°)",
+      "Iguais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 1: precisa de apoio). Ângulos correspondentes ocupam a mesma posição em cada cruzamento e têm a mesma medida (D). B vale para os colaterais. C não vale em geral. A só aconteceria se a transversal fosse perpendicular."
+  },
+  {
+    "chave": "mt132",
+    "id": "N7-MT-132",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Duas retas se cruzam e formam quatro ângulos. Um deles mede 65°.",
+    "enunciado": "Quanto mede o ângulo oposto pelo vértice a ele?",
+    "alternativas": [
+      "115°",
+      "65°",
+      "25°",
+      "295°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 1: precisa de apoio). Ângulos opostos pelo vértice são iguais (B). A é o ângulo vizinho (180° − 65°). C é o complemento (90° − 65°). D é 360° − 65°."
+  },
+  {
+    "chave": "mt133",
+    "id": "N7-MT-133",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na figura, as retas r e s são paralelas e a reta t é transversal. O ângulo marcado em r mede 60°.",
+    "enunciado": "Quanto mede o ângulo x, marcado em s, na mesma posição?",
+    "alternativas": [
+      "60°",
+      "120°",
+      "30°",
+      "90°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 2: no caminho). Os dois ângulos estão na mesma posição (acima da paralela, à direita da transversal): são correspondentes e iguais (A). B é o suplemento, que vale para o ângulo vizinho. C é o complemento. D supõe um ângulo reto que a figura não tem.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#fff\"/><line x1=\"40\" y1=\"90\" x2=\"480\" y2=\"90\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"210\" x2=\"480\" y2=\"210\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"204.22291236000336\" y1=\"281.5541752799933\" x2=\"335.77708763999664\" y2=\"18.445824720006726\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"490\" y=\"95\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">r</text><text x=\"490\" y=\"215\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">s</text><text x=\"345.51609730299725\" y=\"30.967805394005545\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">t</text><path d=\"M 332 90 A 32 32 0 0 0 314.31083505599867 61.37832988800269\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"352\" y=\"76\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">60°</text><path d=\"M 272 210 A 32 32 0 0 0 254.31083505599867 181.3783298880027\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"292\" y=\"196\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text></svg>",
+    "figura_descricao": "Duas retas horizontais paralelas, r em cima e s embaixo, cortadas por uma reta inclinada t. Em r, o ângulo acima de r e à direita de t está marcado com 60°. Em s, o ângulo acima de s e à direita de t está marcado com x."
+  },
+  {
+    "chave": "mt134",
+    "id": "N7-MT-134",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa figura com duas paralelas cortadas por uma transversal, um ângulo colateral interno mede 110°.",
+    "enunciado": "Quanto mede o outro ângulo colateral interno?",
+    "alternativas": [
+      "250°",
+      "110°",
+      "70°",
+      "20°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 2: no caminho). Colaterais internos somam 180°: 180° − 110° = 70° (C). B acha que são iguais. A usa 360°. D subtrai de 90°."
+  },
+  {
+    "chave": "mt135",
+    "id": "N7-MT-135",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA23",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na figura, as retas r e s são paralelas e a reta t é transversal. O ângulo marcado em r mede 60°.",
+    "enunciado": "Quanto mede o ângulo x, marcado em s?",
+    "alternativas": [
+      "30°",
+      "60°",
+      "120°",
+      "90°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA23 (nível 3: avançando). Em s, o ângulo à direita de t, acima da reta, é correspondente ao de 60°; x fica do outro lado de t e forma com ele meia volta: 180° − 60° = 120° (C). B acha que todos os ângulos da figura são iguais. A usa o complemento. D supõe um ângulo reto, que a figura não tem.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#fff\"/><line x1=\"40\" y1=\"90\" x2=\"480\" y2=\"90\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"210\" x2=\"480\" y2=\"210\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"204.22291236000336\" y1=\"281.5541752799933\" x2=\"335.77708763999664\" y2=\"18.445824720006726\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"490\" y=\"95\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">r</text><text x=\"490\" y=\"215\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">s</text><text x=\"345.51609730299725\" y=\"30.967805394005545\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">t</text><path d=\"M 332 90 A 32 32 0 0 0 314.31083505599867 61.37832988800269\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"352\" y=\"76\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">60°</text><path d=\"M 254.31083505599867 181.3783298880027 A 32 32 0 0 0 208 210\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"206\" y=\"180\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">x</text></svg>",
+    "figura_descricao": "Duas retas horizontais paralelas, r em cima e s embaixo, cortadas por uma reta inclinada t. Em r, o ângulo acima de r e à direita de t está marcado com 60°. Em s, o ângulo acima de s e à esquerda de t está marcado com x."
+  },
+  {
+    "chave": "mt141",
+    "id": "N7-MT-141",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num triângulo, dois ângulos medem 50° e 70°.",
+    "enunciado": "Quanto mede o terceiro ângulo?",
+    "alternativas": [
+      "240°",
+      "120°",
+      "60°",
+      "20°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA24 (nível 1: precisa de apoio). A soma dos ângulos internos é 180°: 180° − 50° − 70° = 60° (C). B soma os dois ângulos dados. A usa 360°. D faz a diferença entre os dois."
+  },
+  {
+    "chave": "mt142",
+    "id": "N7-MT-142",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Num triângulo, cada lado precisa ser menor que a soma dos outros dois.",
+    "enunciado": "Com quais medidas é possível construir um triângulo?",
+    "alternativas": [
+      "3 cm, 3 cm e 8 cm",
+      "2 cm, 3 cm e 7 cm",
+      "1 cm, 2 cm e 3 cm",
+      "4 cm, 5 cm e 7 cm"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA24 (nível 1: precisa de apoio). 4 + 5 = 9, maior que 7 (D). B: 2 + 3 = 5, menor que 7. C: 1 + 2 = 3, igual ao maior, e os lados ficam deitados. A: 3 + 3 = 6, menor que 8."
+  },
+  {
+    "chave": "mt143",
+    "id": "N7-MT-143",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Num triângulo isósceles, o ângulo entre os dois lados iguais mede 40°.",
+    "enunciado": "Quanto mede cada um dos outros dois ângulos?",
+    "alternativas": [
+      "140°",
+      "40°",
+      "70°",
+      "50°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA24 (nível 2: no caminho). Os dois ângulos da base são iguais: (180° − 40°) ÷ 2 = 70° (C). B acha que os três são iguais. A não divide por 2. D usa 90° − 40°."
+  },
+  {
+    "chave": "mt144",
+    "id": "N7-MT-144",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um triângulo retângulo tem um ângulo agudo de 35°.",
+    "enunciado": "Quanto mede o outro ângulo agudo?",
+    "alternativas": [
+      "55°",
+      "145°",
+      "35°",
+      "125°"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA24 (nível 2: no caminho). 180° − 90° − 35° = 55° (A). B esquece o ângulo reto. C acha que os agudos são iguais. D soma 90° e 35°."
+  },
+  {
+    "chave": "mt145",
+    "id": "N7-MT-145",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA24",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Caio disse que desenhou um triângulo com dois ângulos retos.",
+    "enunciado": "Por que isso não é possível?",
+    "alternativas": [
+      "Porque todo triângulo tem os três ângulos iguais",
+      "Porque ângulos retos só existem em quadrados",
+      "Porque a soma dos ângulos seria 360°",
+      "Porque os dois ângulos retos já somam 180°, e o terceiro ficaria com 0°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA24 (nível 3: avançando). 90° + 90° = 180°, a soma toda; não sobra nada para o terceiro ângulo (D). B esquece o triângulo retângulo. C erra a soma dos ângulos do triângulo. A só vale para o equilátero."
+  },
+  {
+    "chave": "mt151",
+    "id": "N7-MT-151",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Uma diagonal divide um quadrilátero em dois triângulos.",
+    "enunciado": "Quanto vale a soma dos ângulos internos de um quadrilátero?",
+    "alternativas": [
+      "540°",
+      "180°",
+      "360°",
+      "90°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA27 (nível 1: precisa de apoio). Dois triângulos: 2 · 180° = 360° (C). B é a soma de um triângulo. A é a soma do pentágono. D é um ângulo só do quadrado."
+  },
+  {
+    "chave": "mt152",
+    "id": "N7-MT-152",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O triângulo equilátero é um polígono regular: tem os três lados e os três ângulos iguais.",
+    "enunciado": "Quanto mede cada ângulo interno do triângulo equilátero?",
+    "alternativas": [
+      "180°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA27 (nível 1: precisa de apoio). 180° ÷ 3 = 60° (B). A é a soma dos três. C é o ângulo do quadrado. D é o ângulo do hexágono regular."
+  },
+  {
+    "chave": "mt153",
+    "id": "N7-MT-153",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Traçando as diagonais a partir de um mesmo vértice, um hexágono fica dividido em triângulos.",
+    "enunciado": "Quanto vale a soma dos ângulos internos do hexágono?",
+    "alternativas": [
+      "360°",
+      "1 080°",
+      "720°",
+      "900°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA27 (nível 2: no caminho). De um vértice saem 3 diagonais, formando 4 triângulos: 4 · 180° = 720° (C). B conta um triângulo por lado (6). A usa a soma do quadrilátero. D conta 5 triângulos."
+  },
+  {
+    "chave": "mt154",
+    "id": "N7-MT-154",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Os favos de mel têm a forma de hexágonos regulares.",
+    "enunciado": "Quanto mede cada ângulo interno de um hexágono regular?",
+    "alternativas": [
+      "720°",
+      "60°",
+      "120°",
+      "108°"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA27 (nível 2: no caminho). A soma é 720°; com 6 ângulos iguais, cada um mede 120° (C). B divide 360° por 6, que dá o ângulo central. A é a soma de todos. D é o ângulo do pentágono regular."
+  },
+  {
+    "chave": "mt155",
+    "id": "N7-MT-155",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA27",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Para cobrir o chão com ladrilhos de um só tipo, sem buracos, os ângulos que se encontram num vértice precisam somar 360°.",
+    "enunciado": "Quais polígonos regulares conseguem fazer isso sozinhos?",
+    "alternativas": [
+      "Triângulo equilátero, quadrado e hexágono regular",
+      "Pentágono, hexágono e octógono regulares",
+      "Todos os polígonos regulares",
+      "Só o quadrado"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA27 (nível 3: avançando). 60°, 90° e 120° dividem 360° (6, 4 e 3 ladrilhos por vértice) (A). B inclui o pentágono (108°) e o octógono (135°), que não dividem 360°. C generaliza demais. D esquece o triângulo e o hexágono."
+  },
+  {
+    "chave": "mt161",
+    "id": "N7-MT-161",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reflexão em relação ao eixo x, cada ponto vai para o outro lado do eixo x, à mesma distância.",
+    "enunciado": "Para onde vai o ponto (4, 2)?",
+    "alternativas": [
+      "(−4, −2)",
+      "(−4, 2)",
+      "(4, −2)",
+      "(2, 4)"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA20 (nível 1: precisa de apoio). Refletir no eixo x troca o sinal do y: (4, −2) (C). B reflete no eixo y. A troca os dois sinais. D troca as coordenadas de lugar."
+  },
+  {
+    "chave": "mt162",
+    "id": "N7-MT-162",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na malha cartesiana, Ana desenhou o ponto (−3, 5) e quer o simétrico dele em relação ao eixo y.",
+    "enunciado": "Qual é o ponto simétrico?",
+    "alternativas": [
+      "(−3, −5)",
+      "(3, 5)",
+      "(3, −5)",
+      "(5, −3)"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA20 (nível 1: precisa de apoio). O simétrico em relação ao eixo y tem o x com sinal trocado: (3, 5) (B). A reflete no eixo x. C troca os dois sinais. D troca as coordenadas de lugar e um sinal."
+  },
+  {
+    "chave": "mt163",
+    "id": "N7-MT-163",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um triângulo tem vértices (1, 1), (3, 1) e (1, 2). As coordenadas de todos os vértices foram multiplicadas por 2.",
+    "enunciado": "O que acontece com o triângulo?",
+    "alternativas": [
+      "Os lados ficam com o dobro do tamanho e a forma se mantém",
+      "Os lados ficam 4 vezes maiores",
+      "Os lados ficam iguais e só muda a posição",
+      "A figura fica deformada"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA19 (nível 2: no caminho). Multiplicar todas as coordenadas por 2 é uma ampliação: os lados dobram e os ângulos ficam iguais (A). B confunde com a área, que fica 4 vezes maior. C confunde com translação. D acha que a forma muda."
+  },
+  {
+    "chave": "mt164",
+    "id": "N7-MT-164",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A simetria em relação à origem leva cada ponto para o lado oposto, passando pelo ponto (0, 0).",
+    "enunciado": "Qual é o simétrico de (2, 3) em relação à origem?",
+    "alternativas": [
+      "(3, 2)",
+      "(2, −3)",
+      "(−2, 3)",
+      "(−2, −3)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA20 (nível 2: no caminho). Em relação à origem, as duas coordenadas trocam de sinal (D). B reflete no eixo x. C reflete no eixo y. A troca as coordenadas de lugar."
+  },
+  {
+    "chave": "mt165",
+    "id": "N7-MT-165",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Um quadrado tem vértices (1, 1), (3, 1), (3, 3) e (1, 3), com área de 4 unidades. As coordenadas foram multiplicadas por 3.",
+    "enunciado": "Qual é a área do novo quadrado?",
+    "alternativas": [
+      "24",
+      "12",
+      "4",
+      "36"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA19 (nível 3: avançando). O lado passa de 2 para 6, e a área de 4 para 36: fica 9 vezes maior (D). B multiplica a área por 3. C acha que a área não muda. A calcula o novo perímetro (4 · 6)."
+  },
+  {
+    "chave": "mt171",
+    "id": "N7-MT-171",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Com o compasso aberto em 5 cm, Lia traçou uma circunferência.",
+    "enunciado": "Quanto mede o diâmetro dessa circunferência?",
+    "alternativas": [
+      "15,7 cm",
+      "2,5 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA22 (nível 1: precisa de apoio). A abertura do compasso é o raio; o diâmetro é o dobro: 10 cm (D). B divide o raio por 2. C confunde raio com diâmetro. A calcula metade do comprimento da circunferência."
+  },
+  {
+    "chave": "mt172",
+    "id": "N7-MT-172",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "O número π (pi) aparece quando se mede qualquer circunferência.",
+    "enunciado": "π é a razão entre:",
+    "alternativas": [
+      "a área e o raio",
+      "o raio e o diâmetro",
+      "o comprimento da circunferência e o diâmetro",
+      "o diâmetro e o comprimento da circunferência"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA33 (nível 1: precisa de apoio). Comprimento ÷ diâmetro dá sempre cerca de 3,14 (C). B dá sempre 1/2. A muda com o tamanho. D inverte a razão e dá cerca de 0,32."
+  },
+  {
+    "chave": "mt173",
+    "id": "N7-MT-173",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A roda de uma bicicleta tem 60 cm de diâmetro. Use π ≈ 3,14.",
+    "enunciado": "Quanto a bicicleta anda a cada volta completa da roda?",
+    "alternativas": [
+      "94,2 cm",
+      "376,8 cm",
+      "188,4 cm",
+      "11 304 cm"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA33 (nível 2: no caminho). Uma volta é o comprimento da roda: π · diâmetro = 3,14 · 60 = 188,4 cm (C). B usa o dobro do diâmetro. A usa o raio no lugar do diâmetro. D calcula π · 60², que não é comprimento."
+  },
+  {
+    "chave": "mt174",
+    "id": "N7-MT-174",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA33",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Alunos mediram tampas com barbante: 31,4 cm de contorno e 10 cm de diâmetro; 18,8 cm e 6 cm; 47,1 cm e 15 cm.",
+    "enunciado": "Dividindo o contorno pelo diâmetro em cada tampa, o resultado fica sempre perto de:",
+    "alternativas": [
+      "valores bem diferentes em cada tampa",
+      "10",
+      "2",
+      "3,14"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA33 (nível 2: no caminho). 31,4 ÷ 10 = 3,14; 18,8 ÷ 6 ≈ 3,13; 47,1 ÷ 15 = 3,14: é o número π (D). B é o diâmetro da primeira tampa. C confunde com a razão entre diâmetro e raio. A acha que a razão muda com o tamanho."
+  },
+  {
+    "chave": "mt175",
+    "id": "N7-MT-175",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma antena de internet alcança 8 km em todas as direções. A casa de Rita fica a 6 km da antena; a escola, a 10 km; o posto, a 8 km.",
+    "enunciado": "Quais lugares estão dentro do alcance da antena (inclusive na borda)?",
+    "alternativas": [
+      "Os três lugares",
+      "Só a casa de Rita",
+      "Só a escola",
+      "A casa de Rita e o posto"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA22 (nível 3: avançando). O alcance forma um círculo de raio 8 km: 6 km está dentro e 8 km está na borda; 10 km fica fora (D). B esquece quem está na borda. C acha que mais longe é melhor. A esquece o limite de 8 km."
+  },
+  {
+    "chave": "mt181",
+    "id": "N7-MT-181",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Um terreno tem a forma de paralelogramo, com base de 8 m e altura de 5 m.",
+    "enunciado": "Qual é a área do terreno?",
+    "alternativas": [
+      "40 m²",
+      "26 m²",
+      "20 m²",
+      "13 m²"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA31 (nível 1: precisa de apoio). Área do paralelogramo = base · altura = 8 · 5 = 40 m² (A). B calcula 2 · (8 + 5), como um perímetro. C divide por 2, como num triângulo. D soma as medidas."
+  },
+  {
+    "chave": "mt182",
+    "id": "N7-MT-182",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A empena de um telhado tem forma de triângulo, com base de 12 m e altura de 7 m.",
+    "enunciado": "Qual é a área desse triângulo?",
+    "alternativas": [
+      "9,5 m²",
+      "84 m²",
+      "19 m²",
+      "42 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA31 (nível 1: precisa de apoio). 12 · 7 ÷ 2 = 42 m² (D). B esquece de dividir por 2. C soma as medidas. A soma e divide por 2."
+  },
+  {
+    "chave": "mt183",
+    "id": "N7-MT-183",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA31",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um canteiro tem forma de trapézio, com bases de 10 m e 6 m e altura de 4 m.",
+    "enunciado": "Qual é a área do canteiro?",
+    "alternativas": [
+      "64 m²",
+      "32 m²",
+      "240 m²",
+      "20 m²"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA31 (nível 2: no caminho). (10 + 6) · 4 ÷ 2 = 32 m² (B). A esquece de dividir por 2. C multiplica as três medidas. D soma as três medidas."
+  },
+  {
+    "chave": "mt184",
+    "id": "N7-MT-184",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A figura mostra a planta de um quarto em forma de L desenhada na malha. Cada quadradinho representa 1 m².",
+    "enunciado": "Qual é a área do quarto?",
+    "alternativas": [
+      "12 m²",
+      "20 m²",
+      "18 m²",
+      "14 m²"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA32 (nível 2: no caminho). Decompondo: um retângulo de 2 por 4 (8 m²) e outro de 3 por 2 (6 m²): 14 m² (D). B calcula o retângulo inteiro de 5 por 4, sem tirar o canto vazio. C calcula o perímetro. A erra a contagem de uma das partes.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"200\" fill=\"#fff\"/><rect x=\"20\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"60\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"20\" y=\"20\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"180\" y=\"140\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"60\" y=\"60\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"20\" y=\"140\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"180\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"100\" y=\"140\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"20\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"140\" y=\"140\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"100\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"60\" y=\"20\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"140\" y=\"100\" width=\"40\" height=\"40\" fill=\"#bbb\"/><rect x=\"60\" y=\"140\" width=\"40\" height=\"40\" fill=\"#bbb\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"20\" y1=\"60\" x2=\"20\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"20\" y1=\"20\" x2=\"60\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"180\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"220\" y1=\"140\" x2=\"220\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"60\" x2=\"100\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"20\" y1=\"180\" x2=\"60\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"20\" y1=\"140\" x2=\"20\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"180\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"220\" y1=\"100\" x2=\"220\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"180\" x2=\"140\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"20\" y1=\"100\" x2=\"20\" y2=\"140\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"140\" y1=\"180\" x2=\"180\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"100\" x2=\"140\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"20\" x2=\"100\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"140\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"180\" x2=\"100\" y2=\"180\" stroke=\"#000\" stroke-width=\"3\"/></svg>",
+    "figura_descricao": "Malha quadriculada de 5 colunas por 4 linhas. A figura pintada tem forma de L: as duas colunas da esquerda inteiras (8 quadradinhos) e, nas duas linhas de baixo, as três colunas da direita (6 quadradinhos). O canto de cima à direita, de 3 por 2, fica vazio."
+  },
+  {
+    "chave": "mt185",
+    "id": "N7-MT-185",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA32",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma sala em forma de L é formada por um retângulo de 6 m por 4 m e outro de 3 m por 2 m. Cada caixa de piso cobre 2 m².",
+    "enunciado": "Quantas caixas de piso são necessárias para cobrir a sala?",
+    "alternativas": [
+      "30 caixas",
+      "12 caixas",
+      "15 caixas",
+      "18 caixas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA32 (nível 3: avançando). Área: 6 · 4 + 3 · 2 = 24 + 6 = 30 m²; 30 ÷ 2 = 15 caixas (C). B cobre só o retângulo maior. A dá a área, não as caixas. D multiplica os dois lados maiores (6 · 3)."
+  },
+  {
+    "chave": "mt191",
+    "id": "N7-MT-191",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA34",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Joana lançou uma tampinha de garrafa 50 vezes. Ela caiu com a boca para cima 20 vezes.",
+    "enunciado": "Qual foi a frequência relativa de \"boca para cima\"?",
+    "alternativas": [
+      "50%",
+      "20%",
+      "60%",
+      "40%"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA34 (nível 1: precisa de apoio). 20 em 50 = 20/50 = 40% (D). B usa o 20 como porcentagem. C dá a frequência de \"boca para baixo\". A acha que são sempre metade e metade."
+  },
+  {
+    "chave": "mt192",
+    "id": "N7-MT-192",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA34",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma moeda comum foi lançada 10 vezes e deu cara 7 vezes.",
+    "enunciado": "Isso prova que a moeda é viciada?",
+    "alternativas": [
+      "Sim, porque deveria dar exatamente 5 caras",
+      "Não: em poucos lançamentos, a frequência pode se afastar bastante de 1/2",
+      "Sim, porque cara passou a ter mais chance",
+      "Não, porque coroa saiu 7 vezes"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF07MA34 (nível 1: precisa de apoio). Com poucos lançamentos, resultados como 7 em 10 acontecem com moedas comuns; só muitos lançamentos dão uma estimativa confiável (B). A espera um resultado exato. C acha que a chance mudou. D lê o resultado errado."
+  },
+  {
+    "chave": "mt193",
+    "id": "N7-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA34",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A turma juntou os resultados de 400 lançamentos de um mesmo dado. O número 6 saiu 68 vezes.",
+    "enunciado": "Pela frequência, qual é a estimativa da probabilidade de sair 6 com esse dado?",
+    "alternativas": [
+      "6/400",
+      "1/68",
+      "0,17",
+      "0,68"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF07MA34 (nível 2: no caminho). 68 ÷ 400 = 0,17, perto de 1/6 (C). B inverte a contagem. A usa o número da face. D erra a vírgula."
+  },
+  {
+    "chave": "mt194",
+    "id": "N7-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA34",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Numa caixa há bolas brancas e pretas, mas não se sabe quantas de cada. Foram feitos 100 sorteios, devolvendo a bola a cada vez, e saiu bola preta 30 vezes.",
+    "enunciado": "Qual é a estimativa da probabilidade de sortear bola preta?",
+    "alternativas": [
+      "3%",
+      "70%",
+      "50%",
+      "30%"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA34 (nível 2: no caminho). 30 em 100 = 30% (D). B dá a estimativa para branca. C acha que com duas cores é sempre metade. A erra a conta."
+  },
+  {
+    "chave": "mt195",
+    "id": "N7-MT-195",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA34",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Para estimar a chance de cara de uma moeda, o grupo 1 fez 20 lançamentos e tirou 14 caras; o grupo 2 fez 1 000 lançamentos e tirou 512 caras.",
+    "enunciado": "Qual estimativa é mais confiável?",
+    "alternativas": [
+      "A do grupo 2, porque tem muito mais lançamentos",
+      "A do grupo 1, porque deu mais cara",
+      "As duas são igualmente confiáveis",
+      "Nenhuma: só o cálculo 1/2 vale"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA34 (nível 3: avançando). Quanto mais repetições, mais a frequência se aproxima da probabilidade (A). B confunde mais caras com mais confiança. C ignora o número de lançamentos. D despreza o experimento, que é a forma de estimar quando não se sabe a probabilidade."
+  },
+  {
+    "chave": "mt201",
+    "id": "N7-MT-201",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA37",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Num gráfico de setores, o círculo inteiro representa 100% dos dados.",
+    "enunciado": "Metade do círculo representa:",
+    "alternativas": [
+      "50%",
+      "25%",
+      "100%",
+      "180%"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA37 (nível 1: precisa de apoio). Metade de 100% é 50% (A). B é um quarto do círculo. C é o círculo inteiro. D confunde a porcentagem com os 180° da metade do círculo."
+  },
+  {
+    "chave": "mt202",
+    "id": "N7-MT-202",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA35",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Em quatro meses, choveu 120 mm, 80 mm, 60 mm e 140 mm numa cidade.",
+    "enunciado": "Qual foi a média de chuva por mês?",
+    "alternativas": [
+      "100 mm",
+      "400 mm",
+      "70 mm",
+      "130 mm"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA35 (nível 1: precisa de apoio). (120 + 80 + 60 + 140) ÷ 4 = 400 ÷ 4 = 100 mm (A). B dá a soma, sem dividir. C faz a média só dos dois do meio. D faz a média só dos dois maiores."
+  },
+  {
+    "chave": "mt203",
+    "id": "N7-MT-203",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA37",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma família gasta 25% do salário com aluguel e vai mostrar isso num gráfico de setores.",
+    "enunciado": "Qual deve ser o ângulo do setor do aluguel?",
+    "alternativas": [
+      "180°",
+      "25°",
+      "45°",
+      "90°"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA37 (nível 2: no caminho). 25% é um quarto do círculo: 360° ÷ 4 = 90° (D). B usa a porcentagem como ângulo. C usa a metade de 90°. A é a metade do círculo."
+  },
+  {
+    "chave": "mt204",
+    "id": "N7-MT-204",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA37",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Num gráfico de setores sobre o esporte preferido de 200 alunos, o setor do futebol representa 40%.",
+    "enunciado": "Quantos alunos preferem futebol?",
+    "alternativas": [
+      "160",
+      "40",
+      "120",
+      "80"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF07MA37 (nível 2: no caminho). 40% de 200 = 80 (D). B toma a porcentagem como número de alunos. C dá os que não preferem futebol. A dobra os 80."
+  },
+  {
+    "chave": "mt205",
+    "id": "N7-MT-205",
+    "componente": "MT",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF07MA35",
+    "nivel": 3,
+    "bloom": "AVALIAR",
+    "texto_base": "Numa prova, cinco alunos tiraram 9, 8, 9, 10 e 1. A média da turma foi 7,4.",
+    "enunciado": "A média representa bem o desempenho da maioria desses alunos?",
+    "alternativas": [
+      "Não muito: a nota 1 puxa a média para baixo, e quase todos tiraram 8 ou mais",
+      "Sim: a média sempre representa bem os dados",
+      "Sim: 7,4 foi a nota da maioria",
+      "Não, porque a média deveria ser 10"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF07MA35 (nível 3: avançando). Quatro alunos tiraram 8 ou mais; um valor muito baixo afasta a média do que é típico (A). B esquece o efeito de valores extremos. C erra: ninguém tirou 7,4. D confunde média com nota máxima."
+  }
+]

@@ -78,6 +78,7 @@ ESP = [
         "parceiro-de-matem-tica-4-ano", "parceiro-de-l-ngua-portuguesa-4-ano",
         "parceiro-de-matem-tica-3-ano", "parceiro-de-l-ngua-portuguesa-3-ano",
         "parceiro-de-matem-tica-8-ano", "parceiro-de-l-ngua-portuguesa-8-ano",
+        "parceiro-de-matem-tica-7-ano", "parceiro-de-l-ngua-portuguesa-7-ano",
 ]
 
 

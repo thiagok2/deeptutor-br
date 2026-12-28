@@ -1,0 +1,802 @@
+{
+ "mt011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Lista de múltiplos, direta; distratores cobrem divisores, contagem e múltiplos de 2."
+ },
+ "mt012": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Divisores de 12 em contexto simples; distratores com erros típicos bem descritos."
+ },
+ "mt013": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Problema de MMC em contexto de horários; distratores (soma, diferença, produto) corretos."
+ },
+ "mt014": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Problema de MDC com kits; distratores MMC, divisor não máximo e soma corretos."
+ },
+ "mt015": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "MMC de três números, mais exigente; distratores produto, soma e MDC corretos."
+ },
+ "mt021": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_7ano": true,
+  "motivo": "Nota errada sobre A: 5 °C não é 'o menor número sem sinal' (é o maior, a mais quente); justificativa do distrator A não procede."
+ },
+ "mt022": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Oposto de inteiro na reta; distratores distintos (repetir, zero, inverso)."
+ },
+ "mt023": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ordenação de inteiros; distratores coerentes com a nota."
+ },
+ "mt024": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Figura confere: P em −3, R em −2, S em −4, Q em 3."
+ },
+ "mt025": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ponto médio entre inteiros na reta, exigente; distratores bem descritos."
+ },
+ "mt031": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Adição de inteiros em contexto de saldo; distratores corretos."
+ },
+ "mt032": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Regra de sinais direta; distratores coerentes."
+ },
+ "mt033": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Subtração de inteiros com temperatura; distratores corretos."
+ },
+ "mt034": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Expressão com inteiros; distratores (−11, −27, 3) conferem."
+ },
+ "mt035": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_7ano": true,
+  "motivo": "Nota errada sobre D: trocar subidas e descidas dá −18 + (−7) + 12 − 5 = −18, não −8; o distrator D não corresponde ao erro descrito."
+ },
+ "mt041": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Comparação de frações unitárias com apoio visual; distratores plausíveis."
+ },
+ "mt042": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Equivalência como base para comparar frações; distratores conferem."
+ },
+ "mt043": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ordenar frações com denominadores diferentes; distratores conferem."
+ },
+ "mt044": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": false,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Só interpreta fração como divisão (3 ÷ 4), sem comparar nem ordenar frações como pede EF07MA08; tarefa direta, de nível 1, não 2."
+ },
+ "mt045": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Compara frações como resultado de divisão; distratores com raciocínios distintos."
+ },
+ "mt051": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Fração de quantidade (fração como operador), sem associar razão e fração; não é EF07MA09 (seria EF06MA09/EF07MA08)."
+ },
+ "mt052": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Fração de quantidade (operador), sem a associação razão–fração pedida em EF07MA09."
+ },
+ "mt053": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Fração de quantidade; não trabalha a fração como razão entre partes, núcleo de EF07MA09."
+ },
+ "mt054": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Fração de quantidade com complemento; não trabalha razão expressa por fração (EF07MA09)."
+ },
+ "mt055": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Soma e subtração de frações (operações com racionais, EF07MA12), não associação razão–fração de EF07MA09."
+ },
+ "mt061": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Comparar racionais negativos na reta; adequado ao nível 1."
+ },
+ "mt062": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Figura confere: P no meio entre −2 e −1 (−1,5)."
+ },
+ "mt063": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ordenar racionais em frações e decimais; distratores conferem."
+ },
+ "mt064": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Localizar decimal negativo entre inteiros; distratores corretos."
+ },
+ "mt065": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Densidade dos racionais, exigente; distratores conferem."
+ },
+ "mt071": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_7ano": true,
+  "motivo": "O gabarito R$ 3,75 é igual ao preço da caneta citado no texto: o aluno pode acertar copiando um número do enunciado."
+ },
+ "mt072": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Soma de frações simples em receita; distratores conferem."
+ },
+ "mt073": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Multiplicação de fração por 1,5; distratores conferem."
+ },
+ "mt074": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Divisão de decimais; distratores (produto, vírgula, soma) conferem."
+ },
+ "mt075": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Problema com fração e decimal em duas etapas; distratores conferem."
+ },
+ "mt081": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "10% de valor, direto; distratores conferem."
+ },
+ "mt082": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Desconto de 20%; distratores conferem."
+ },
+ "mt083": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Acréscimo de 6%; distratores conferem."
+ },
+ "mt084": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Porcentagem com complemento; distratores conferem."
+ },
+ "mt085": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Taxa de desconto a partir de preços, exigente; distratores conferem."
+ },
+ "mt091": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Tradução de frase em expressão com variável; distratores conferem."
+ },
+ "mt092": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Variável relacionando quantidade e preço; distratores conferem."
+ },
+ "mt093": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Valor numérico de expressão; distratores conferem."
+ },
+ "mt094": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Equivalência de expressões (distributiva); sem contexto de sequência, mas no núcleo da habilidade."
+ },
+ "mt095": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Avaliar equivalência com contraexemplo; distratores conferem (sem sequência, mas no núcleo da habilidade)."
+ },
+ "mt101": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Identificar a regra recursiva de uma sequência; distratores conferem."
+ },
+ "mt102": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Termo geral de múltiplos de 3; distratores conferem."
+ },
+ "mt103": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_7ano": true,
+  "motivo": "Nota errada: C (n + 4) dá 5 com 1 mesa, não acerta a primeira; quem acerta só a primeira é B (4n)."
+ },
+ "mt104": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Calcular termo pela expressão; distratores conferem."
+ },
+ "mt105": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Item decide se duas expressões da mesma sequência são equivalentes: é exatamente EF07MA16, não EF07MA15."
+ },
+ "mt111": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Equação de um passo; distratores conferem."
+ },
+ "mt112": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Equação com balança; distratores conferem."
+ },
+ "mt113": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Equação de dois passos; distratores conferem."
+ },
+ "mt114": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Problema que vira equação 3x − 4 = 20; distratores conferem."
+ },
+ "mt115": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Equação com perímetro, exigente; distratores conferem."
+ },
+ "mt121": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Proporcionalidade direta simples; distratores plausíveis."
+ },
+ "mt122": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Reconhecer grandezas inversamente proporcionais; distratores conferem."
+ },
+ "mt123": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Proporção inversa velocidade/tempo; distratores conferem."
+ },
+ "mt124": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Escala como proporcionalidade direta; distratores conferem."
+ },
+ "mt125": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Proporção inversa pintores/dias, exigente; distratores conferem."
+ },
+ "mt131": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulos correspondentes iguais; ok, mas o enunciado diz 'nessa figura' sem haver figura (ajuste de redação)."
+ },
+ "mt132": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulos opostos pelo vértice sem retas paralelas nem transversal; não avalia EF07MA23."
+ },
+ "mt133": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Figura confere: 60° e x correspondentes (acima, à direita de t)."
+ },
+ "mt134": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Colaterais internos suplementares; distratores conferem."
+ },
+ "mt135": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Figura confere: x acima de s, à esquerda de t, vale 120°."
+ },
+ "mt141": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Soma dos ângulos do triângulo, direta; distratores conferem."
+ },
+ "mt142": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Condição de existência do triângulo; distratores conferem."
+ },
+ "mt143": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulos da base do isósceles; distratores conferem."
+ },
+ "mt144": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulos agudos do triângulo retângulo; distratores conferem."
+ },
+ "mt145": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Justificar impossibilidade com a soma 180°; distratores conferem."
+ },
+ "mt151": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Soma dos ângulos do quadrilátero; distratores conferem."
+ },
+ "mt152": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulo do triângulo equilátero; distratores conferem."
+ },
+ "mt153": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Soma dos ângulos do hexágono por triangulação; distratores conferem."
+ },
+ "mt154": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulo interno do hexágono regular; distratores conferem."
+ },
+ "mt155": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ladrilhamento com polígonos regulares, exigente; distratores conferem."
+ },
+ "mt161": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Reflexão no eixo x; distratores conferem."
+ },
+ "mt162": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_7ano": true,
+  "motivo": "Nota errada sobre D: (5, −3) só troca as coordenadas de lugar de (−3, 5), sem trocar sinal."
+ },
+ "mt163": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Multiplicação de coordenadas por 2 (ampliação); distratores conferem."
+ },
+ "mt164": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Simetria em relação à origem; distratores conferem."
+ },
+ "mt165": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ampliação por 3 e efeito na área, exigente; distratores conferem."
+ },
+ "mt171": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Raio e diâmetro com compasso; distratores conferem."
+ },
+ "mt172": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "π como razão comprimento/diâmetro; distratores conferem."
+ },
+ "mt173": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Comprimento da roda com π; distratores conferem."
+ },
+ "mt174": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Razão contorno/diâmetro experimental; distratores conferem."
+ },
+ "mt175": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Circunferência como lugar geométrico (alcance); distratores conferem."
+ },
+ "mt181": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Área do paralelogramo; distratores conferem."
+ },
+ "mt182": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Área do triângulo; distratores conferem."
+ },
+ "mt183": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Área do trapézio; distratores conferem."
+ },
+ "mt184": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Figura confere: 4 + 10 = 14 m²; perímetro 18 e retângulo 20 conferem."
+ },
+ "mt185": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Área por decomposição e número de caixas; distratores conferem."
+ },
+ "mt191": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Frequência relativa; distratores conferem."
+ },
+ "mt192": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Variabilidade em poucos lançamentos; distratores conferem."
+ },
+ "mt193": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Estimativa de probabilidade por frequência; distratores aceitáveis."
+ },
+ "mt194": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Estimativa por frequência em sorteios; distratores conferem."
+ },
+ "mt195": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Confiabilidade e número de repetições; distratores conferem."
+ },
+ "mt201": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Metade do gráfico de setores = 50%; distratores conferem."
+ },
+ "mt202": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Cálculo de média; distratores conferem."
+ },
+ "mt203": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Ângulo do setor para 25%; distratores conferem."
+ },
+ "mt204": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Leitura de porcentagem em gráfico de setores; distratores conferem."
+ },
+ "mt205": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_7ano": true,
+  "motivo": "Média afetada por valor extremo, exigente; distratores conferem."
+ }
+}

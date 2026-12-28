@@ -131,5 +131,31 @@
   "TRAVA_ESPECIFICA": "a fluência da leitura, o vocabulário, ou separar a ideia principal dos detalhes?",
   "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
   "preliminar": "sim"
+ },
+ "mt-7ano": {
+  "modelo": "_modelo_leve.md",
+  "COMPONENTE": "Matemática",
+  "ANO": "7º ano",
+  "ANO_CURTO": "7º ano",
+  "ANO_DE_PROVA": "9º ano",
+  "SIGLA": "MT",
+  "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Reta numérica, termômetro, extrato bancário, tiras de fração e balança de dois pratos antes da conta e da letra.\n2. **Estimar e conferir:** antes de calcular, \"mais ou menos quanto vai dar?\" e \"vai dar positivo ou negativo?\"; depois, conferir voltando ao problema ou substituindo o valor na equação.\n3. **Negativos e frações o ano todo:** quando um cálculo trava, quase sempre o problema é o sinal ou a fração; a reta numérica e as tiras ficam à vista, não só na quinzena delas.",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é operações com números inteiros, com um extrato bancário. Quer que eu monte a aula em 3 níveis com a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "ler o enunciado, o sinal dos números, as frações, ou montar a equação?",
+  "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
+ },
+ "lp-7ano": {
+  "modelo": "_modelo_leve.md",
+  "COMPONENTE": "Língua Portuguesa",
+  "ANO": "7º ano",
+  "ANO_CURTO": "7º ano",
+  "ANO_DE_PROVA": "9º ano",
+  "SIGLA": "LP",
+  "METODO": "1. **Texto inteiro e de verdade.** Notícia, reportagem, charge, conto, lenda, poema e verbete como circulam, com fonte; a gramática entra a serviço do sentido (\"que efeito essa escolha tem?\"), nunca como lista solta de regras.\n2. **A resposta está no texto:** peça sempre a **prova**: \"mostre no texto onde você viu isso\". Separe o que o texto diz (localizar) do que ele deixa entender (inferir).\n3. **Ler para escrever:** depois de analisar o gênero, a turma produz um (notícia da escola, conto, verbete) e revisa com uma lista curta (concordância, pontuação, retomadas).",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é o conflito no conto. Quer que eu monte a aula em 3 níveis, com um conto curto e a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "a fluência da leitura, o vocabulário, ou achar a informação no texto?",
+  "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
  }
 }

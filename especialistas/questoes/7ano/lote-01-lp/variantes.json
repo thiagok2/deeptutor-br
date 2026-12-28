@@ -1,0 +1,1902 @@
+[
+ {
+  "chave": "lp011",
+  "id": "N7-LP-011",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "SÃO MIGUEL DOS CAMPOS. Na manhã de ontem, cerca de 300 alunos da rede municipal participaram de uma corrida de rua\n  para comemorar os 50 anos da escola mais antiga da cidade. A prova teve percursos de 2 e de 5 quilômetros.",
+  "enunciado": "Quando aconteceu a corrida?",
+  "alternativas": [
+   "Na manhã de ontem",
+   "Há 50 anos",
+   "No aniversário da cidade",
+   "À tarde, depois da aula"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 1: precisa de apoio). A notícia diz \"na manhã de ontem\" (A). B confunde a data da corrida com a idade da escola. C troca o aniversário da escola pelo da cidade. D não está no texto."
+ },
+ {
+  "chave": "lp012",
+  "id": "N7-LP-012",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "MARECHAL DEODORO. Pescadores da lagoa Manguaba organizaram, no domingo, um mutirão para retirar lixo das margens. Em\n  quatro horas, eles recolheram mais de duas toneladas de garrafas e sacolas.",
+  "enunciado": "Quem organizou o mutirão?",
+  "alternativas": [
+   "Alunos de uma escola da cidade",
+   "A prefeitura de Marechal Deodoro",
+   "Turistas que visitavam a lagoa",
+   "Pescadores da lagoa Manguaba"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 1: precisa de apoio). O sujeito da primeira frase responde \"quem\": os pescadores (D). B, C e A não aparecem na notícia."
+ },
+ {
+  "chave": "lp013",
+  "id": "N7-LP-013",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um cão que vivia na rua foi adotado pelos funcionários de um posto de saúde de Palmeira dos Índios. Batizado de\n  Doutor, ele agora recebe os pacientes na porta e virou atração da cidade. O posto atende cerca de 200 pessoas por dia.",
+  "enunciado": "Qual é o fato central da notícia?",
+  "alternativas": [
+   "Palmeira dos Índios ganhou um posto de saúde novo",
+   "O posto atende cerca de 200 pessoas por dia",
+   "Um cão de rua foi adotado pelos funcionários de um posto de saúde",
+   "Um médico chamado Doutor passou a atender na cidade"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 2: no caminho). O acontecimento principal é a adoção do cão (C). B é um detalhe sobre o posto. A não está no texto. D confunde o nome do cão com um médico."
+ },
+ {
+  "chave": "lp014",
+  "id": "N7-LP-014",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Depois de três anos fechado para reforma, o teatro municipal de uma cidade do Agreste reabre nesta sexta-feira com um\n  espetáculo de dança. Os ingressos serão gratuitos na primeira semana.",
+  "enunciado": "Qual título resume melhor a notícia?",
+  "alternativas": [
+   "Teatro municipal reabre após reforma com espetáculo gratuito",
+   "Dança é a arte preferida no Agreste",
+   "Teatro fecha para reforma de três anos",
+   "Ingressos de teatro ficam mais caros"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 2: no caminho). O título traz o fato (a reabertura) e o detalhe mais importante para o leitor (A). B generaliza sem base. C conta o passado como se fosse a notícia. D contraria o texto."
+ },
+ {
+  "chave": "lp015",
+  "id": "N7-LP-015",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP03",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Uma forte chuva de granizo atingiu a cidade de Água Branca, no Sertão, na tarde de quarta-feira. Telhados de 40 casas\n  foram danificados. A Defesa Civil distribuiu lonas aos moradores. Segundo meteorologistas, o fenômeno é raro na\n  região.",
+  "enunciado": "Qual informação é uma consequência do fato principal?",
+  "alternativas": [
+   "A chuva caiu na tarde de quarta-feira",
+   "Telhados de 40 casas foram danificados",
+   "O fenômeno é raro na região",
+   "A cidade fica no Sertão"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP03 (nível 3: avançando). Os telhados danificados são resultado do granizo (B). A é circunstância de tempo. C é uma explicação de especialistas. D é circunstância de lugar."
+ },
+ {
+  "chave": "lp021",
+  "id": "N7-LP-021",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "A turma comparou uma notícia e uma reportagem sobre o mesmo tema: a falta de água nas escolas da região.",
+  "enunciado": "Qual característica é mais típica da reportagem?",
+  "alternativas": [
+   "É sempre mais curta que a notícia",
+   "Traz entrevistas, dados e explica causas e consequências com mais profundidade",
+   "Conta só o fato do dia, sem explicar",
+   "Não tem título"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP02 (nível 1: precisa de apoio). A reportagem aprofunda o tema, com várias fontes e dados (B). A e C descrevem a notícia. D: as duas têm título."
+ },
+ {
+  "chave": "lp022",
+  "id": "N7-LP-022",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Texto 1: \"Escola de Arapiraca fica sem água por dois dias; aulas são suspensas.\"\n  Texto 2: \"Em três meses, 12 escolas do Agreste ficaram sem água pelo menos uma vez. Especialistas ouvidos pela\n  reportagem apontam a falta de manutenção das caixas d'água como a principal causa.\"",
+  "enunciado": "Qual dos textos é um trecho de reportagem?",
+  "alternativas": [
+   "O texto 1, porque é mais curto",
+   "O texto 1, porque fala de uma escola só",
+   "Os dois, porque falam de falta de água",
+   "O texto 2, porque reúne dados de várias escolas e ouve especialistas"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP02 (nível 1: precisa de apoio). O texto 2 amplia o fato com dados e fontes (D). B e A tomam a notícia por reportagem. C ignora a diferença de profundidade."
+ },
+ {
+  "chave": "lp023",
+  "id": "N7-LP-023",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP02",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Notícia: \"Ônibus escolar quebra e 30 alunos chegam atrasados.\"\n  Reportagem: \"Metade dos ônibus escolares da região tem mais de 15 anos de uso, mostra levantamento. Motoristas relatam\n  quebras frequentes; a secretaria diz que vai renovar a frota.\"",
+  "enunciado": "O que a reportagem acrescenta em relação à notícia?",
+  "alternativas": [
+   "Diz o número exato de alunos atrasados",
+   "Mostra que o problema é geral e ouve mais de um lado",
+   "Conta a história de um aluno específico",
+   "Nada: as duas dão as mesmas informações"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP02 (nível 2: no caminho). A reportagem traz um levantamento, a voz dos motoristas e a da secretaria (B). A está só na notícia. C não aparece. D ignora o que foi acrescentado."
+ },
+ {
+  "chave": "lp024",
+  "id": "N7-LP-024",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP02",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "A reportagem \"O lixo que vira renda\" tem quatro partes, cada uma com um subtítulo: \"Quem são os catadores\",\n  \"Quanto ganham\", \"O que dizem os especialistas\" e \"O que pode mudar\".",
+  "enunciado": "Para que servem os subtítulos nessa reportagem?",
+  "alternativas": [
+   "Para deixar o texto mais curto",
+   "Para organizar um texto longo em partes e guiar o leitor",
+   "Para separar notícias de assuntos diferentes",
+   "Para esconder informações do leitor"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP02 (nível 2: no caminho). Os subtítulos dividem a reportagem por aspectos do mesmo tema (B). A: não encurtam o texto. C: o tema é um só. D contraria a função."
+ },
+ {
+  "chave": "lp025",
+  "id": "N7-LP-025",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP02",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Um jornal publicou a notícia \"Incêndio atinge reserva de mata no litoral norte\". Uma semana depois, publicou uma\n  reportagem sobre o mesmo fato.",
+  "enunciado": "Qual título combina melhor com a reportagem?",
+  "alternativas": [
+   "Bombeiros apagam fogo em uma hora",
+   "Incêndio atinge reserva de mata no litoral",
+   "Uma semana depois do fogo: as causas, os prejuízos e o que falta para proteger a mata",
+   "Mata pega fogo no litoral norte"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP02 (nível 3: avançando). O título anuncia um tratamento aprofundado (causas, prejuízos, soluções), típico da reportagem (C). B e D repetem o fato, como na notícia. A traz só um detalhe do dia."
+ },
+ {
+  "chave": "lp031",
+  "id": "N7-LP-031",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP01",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Duas manchetes sobre o mesmo assunto:\n  1. Casos de gripe aumentam 15% em Maceió.\n  2. PÂNICO! Gripe se espalha e ameaça a cidade inteira!",
+  "enunciado": "Qual manchete é sensacionalista?",
+  "alternativas": [
+   "A 2, porque exagera e quer causar medo",
+   "A 1, porque traz um número",
+   "As duas",
+   "Nenhuma das duas"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP01 (nível 1: precisa de apoio). O \"PÂNICO!\" e o \"ameaça a cidade inteira\" buscam emoção, não informação (A). B: o número informa. C e D ignoram a diferença."
+ },
+ {
+  "chave": "lp032",
+  "id": "N7-LP-032",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP01",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Manchete de um site: \"TERROR na praia: tubarão GIGANTE assusta banhistas!!!\"",
+  "enunciado": "Que recursos mostram o sensacionalismo da manchete?",
+  "alternativas": [
+   "O uso de dados e de fontes",
+   "Letras maiúsculas, palavras exageradas e várias exclamações",
+   "A linguagem neutra",
+   "A citação de especialistas"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP01 (nível 1: precisa de apoio). \"TERROR\", \"GIGANTE\" e \"!!!\" chamam a atenção pelo exagero (B). A, C e D são marcas de jornalismo informativo, que a manchete não tem."
+ },
+ {
+  "chave": "lp033",
+  "id": "N7-LP-033",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP01",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Manchete sensacionalista: \"Chuvarada DESTRÓI cidade e deixa moradores em DESESPERO!\"",
+  "enunciado": "Qual reescrita dá a mesma notícia de forma informativa?",
+  "alternativas": [
+   "Desespero total na cidade depois da chuva!",
+   "Chuva destrói tudo e moradores entram em desespero",
+   "Chuva forte causa alagamentos em quatro bairros",
+   "Cidade é destruída pela chuva"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP01 (nível 2: no caminho). A reescrita diz o que aconteceu, com precisão e sem exagero (C). B, A e D mantêm o exagero (\"destrói tudo\", \"desespero total\", \"destruída\")."
+ },
+ {
+  "chave": "lp034",
+  "id": "N7-LP-034",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP01",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um site de notícias costuma usar manchetes como: \"Você não vai acreditar no que aconteceu nesta escola!\"",
+  "enunciado": "Por que um site pode preferir manchetes assim?",
+  "alternativas": [
+   "Para informar o fato com mais precisão",
+   "Para despertar curiosidade e ganhar mais cliques",
+   "Para ser mais neutro",
+   "Para diminuir o número de leitores"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP01 (nível 2: no caminho). A manchete esconde o fato e provoca curiosidade, para o leitor clicar (B). A e C: ela não informa nem é neutra. D é o contrário do objetivo."
+ },
+ {
+  "chave": "lp035",
+  "id": "N7-LP-035",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP01",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Site 1: \"Aluno é flagrado colando na prova; escola diz que vai conversar com a família.\"\n  Site 2: \"VERGONHA: aluno é pego colando e vira piada na escola!\"",
+  "enunciado": "Que problema a versão do site 2 apresenta?",
+  "alternativas": [
+   "Dá informação demais sobre a prova",
+   "Expõe e ridiculariza o aluno, em vez de só informar o fato",
+   "É mais curta que a do site 1",
+   "Não usa letras maiúsculas"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP01 (nível 3: avançando). \"VERGONHA\" e \"vira piada\" julgam e expõem um adolescente, o que vai além de informar (B). A não aparece. C: tamanho não é o problema. D: ela usa maiúsculas."
+ },
+ {
+  "chave": "lp041",
+  "id": "N7-LP-041",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP05",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Tirinha em três quadros. No 1º, o professor diz: \"Hoje vamos falar sobre economia de água.\" No 2º, um aluno levanta a\n  mão. No 3º, o aluno pergunta: \"Então posso pular o banho hoje, professor?\"",
+  "enunciado": "Onde está o humor da tirinha?",
+  "alternativas": [
+   "No tema da aula",
+   "Na conclusão do aluno, que usa a aula como desculpa para não tomar banho",
+   "No fato de o professor falar",
+   "No aluno levantar a mão"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP05 (nível 1: precisa de apoio). A graça está na saída inesperada do último quadro (B). A, C e D preparam a piada, mas não são o humor."
+ },
+ {
+  "chave": "lp042",
+  "id": "N7-LP-042",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP05",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Charge: um semáforo com as três luzes apagadas e um motorista parado, esperando. Ao lado, uma placa: \"Semáforo\n  inteligente\".",
+  "enunciado": "O que a charge critica?",
+  "alternativas": [
+   "Equipamentos anunciados como modernos que não funcionam",
+   "Motoristas que não respeitam o sinal",
+   "A falta de carros nas ruas",
+   "O excesso de semáforos na cidade"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP05 (nível 1: precisa de apoio). O contraste entre \"inteligente\" e o semáforo apagado mostra a crítica (A). B: o motorista está obedecendo. C e D não aparecem na charge."
+ },
+ {
+  "chave": "lp043",
+  "id": "N7-LP-043",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP05",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Tirinha em três quadros. No 1º, um menino olha o celular: \"100% de bateria!\". No 2º, ele joga no celular por horas.\n  No 3º, a mãe diz: \"Hora de fazer a pesquisa da escola.\" Ele olha o celular: \"1% de bateria…\"",
+  "enunciado": "Qual é a crítica da tirinha?",
+  "alternativas": [
+   "O uso do celular mais para jogos do que para estudar",
+   "A má qualidade das baterias de celular",
+   "A mãe que cobra demais as tarefas",
+   "O preço alto dos celulares"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP05 (nível 2: no caminho). A bateria acaba no jogo e falta para a pesquisa: a crítica é ao uso do tempo (A). B lê a bateria ao pé da letra. C erra o alvo. D não aparece."
+ },
+ {
+  "chave": "lp044",
+  "id": "N7-LP-044",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP05",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Charge: numa sala de aula, o ventilador de teto está parado e coberto de teias de aranha. Os alunos se abanam com os\n  cadernos. No quadro, está escrito: \"Tema da redação: o calor no Nordeste\".",
+  "enunciado": "Que recurso produz o humor e a crítica da charge?",
+  "alternativas": [
+   "O exagero no tamanho dos alunos",
+   "A ironia entre o tema da redação e a sala sem ventilação",
+   "Uma fala engraçada do professor",
+   "A comparação entre duas escolas"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP05 (nível 2: no caminho). Pedir redação sobre o calor numa sala quente e sem ventilador é irônico e critica a estrutura da escola (B). A, C e D não aparecem na charge."
+ },
+ {
+  "chave": "lp045",
+  "id": "N7-LP-045",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP05",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Meme: foto de uma pessoa enrolada em vários cobertores, só com o rosto de fora. Legenda: \"Maceió quando a temperatura\n  cai para 24 graus.\"",
+  "enunciado": "O humor do meme depende de o leitor saber que:",
+  "alternativas": [
+   "Maceió costuma ser quente, e 24 graus é uma temperatura amena",
+   "Maceió tem neve no inverno",
+   "24 graus é muito frio em qualquer lugar",
+   "as pessoas de Maceió não têm cobertores"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP05 (nível 3: avançando). A graça está no exagero: tratar uma temperatura amena como frio intenso, por costume com o calor (A). B é falso. C contraria o exagero. D contraria a foto."
+ },
+ {
+  "chave": "lp051",
+  "id": "N7-LP-051",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Anúncio: \"Sorvete Gelato: o sabor que refresca o seu verão. Experimente!\"",
+  "enunciado": "Qual é a finalidade do anúncio?",
+  "alternativas": [
+   "Convencer o leitor a comprar o sorvete",
+   "Ensinar a fazer sorvete",
+   "Informar a temperatura do verão",
+   "Alertar sobre o excesso de açúcar"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP02 (nível 1: precisa de apoio). O nome do produto, o elogio e o \"Experimente!\" mostram que é para vender (A). B, C e D não aparecem no anúncio."
+ },
+ {
+  "chave": "lp052",
+  "id": "N7-LP-052",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP02",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Cartaz na areia da praia: \"Lugar de lixo é no lixo. Mantenha a praia limpa.\"",
+  "enunciado": "A quem o cartaz se dirige?",
+  "alternativas": [
+   "Aos donos de fábricas de lixeiras",
+   "Aos garis que limpam a praia",
+   "Aos frequentadores da praia",
+   "Apenas aos turistas estrangeiros"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP02 (nível 1: precisa de apoio). O pedido \"mantenha a praia limpa\" é para quem usa a praia (C). B: os garis já limpam. A não tem relação. D: o cartaz está em português e vale para todos."
+ },
+ {
+  "chave": "lp053",
+  "id": "N7-LP-053",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP02",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Peça 1 (anúncio de loja): \"Tênis Veloz: corra mais rápido que todos!\"\n  Peça 2 (cartaz da Secretaria de Esportes): \"Caminhe 30 minutos por dia. Seu coração agradece.\"",
+  "enunciado": "Qual é a diferença entre as duas peças?",
+  "alternativas": [
+   "As duas querem vender tênis",
+   "A 1 quer vender um produto; a 2 quer mudar um hábito, pela saúde",
+   "A 1 é campanha de saúde e a 2 vende um produto",
+   "As duas falam de corrida profissional"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP02 (nível 2: no caminho). A peça 1 tem marca e promessa de produto; a 2 é campanha pública, sem produto (B). A ignora a peça 2. C inverte as peças. D não aparece."
+ },
+ {
+  "chave": "lp054",
+  "id": "N7-LP-054",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP02",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Slogan de uma campanha da biblioteca municipal: \"Leia mais. Viaje sem sair do lugar.\"",
+  "enunciado": "O que o slogan sugere sobre a leitura?",
+  "alternativas": [
+   "Que ler leva a imaginação a outros lugares e histórias",
+   "Que a biblioteca organiza viagens",
+   "Que ler cansa como uma viagem longa",
+   "Que é proibido sair da biblioteca"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP02 (nível 2: no caminho). \"Viajar sem sair do lugar\" é uma metáfora da leitura (A). B lê a frase ao pé da letra. C inverte a ideia positiva. D lê \"sem sair\" como regra."
+ },
+ {
+  "chave": "lp055",
+  "id": "N7-LP-055",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP02",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Um anúncio de refrigerante mostra um atleta famoso bebendo o produto logo depois de vencer uma corrida, com a frase\n  \"A energia dos campeões\".",
+  "enunciado": "Que estratégia de persuasão o anúncio usa?",
+  "alternativas": [
+   "Associa o produto ao sucesso e à imagem de alguém admirado",
+   "Apresenta dados científicos sobre o produto",
+   "Informa os ingredientes do refrigerante",
+   "Critica os concorrentes pelo nome"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP02 (nível 3: avançando). Ligar o produto a um campeão faz o consumidor associá-lo a vitória (A). B, C e D não aparecem no anúncio."
+ },
+ {
+  "chave": "lp061",
+  "id": "N7-LP-061",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP14",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Um aluno anotou quatro frases de um texto sobre a festa de São João da escola.",
+  "enunciado": "Qual dessas frases expressa uma opinião?",
+  "alternativas": [
+   "A festa deste ano foi a melhor de todas.",
+   "A festa teve 20 quadrilhas.",
+   "A festa aconteceu em junho.",
+   "A festa foi na quadra da escola."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP14 (nível 1: precisa de apoio). \"A melhor de todas\" é um julgamento, que pode ser discutido (A). B, C e D podem ser conferidos."
+ },
+ {
+  "chave": "lp062",
+  "id": "N7-LP-062",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP14",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase de um torcedor numa entrevista: \"Certamente o nosso time vai vencer amanhã.\"",
+  "enunciado": "A palavra \"certamente\" expressa:",
+  "alternativas": [
+   "uma ordem",
+   "dúvida",
+   "certeza de quem fala",
+   "o tempo da ação"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP14 (nível 1: precisa de apoio). \"Certamente\" mostra que o torcedor tem certeza (C). B seria \"talvez\". A seria um verbo no imperativo. D seria \"amanhã\"."
+ },
+ {
+  "chave": "lp063",
+  "id": "N7-LP-063",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP14",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase de uma notícia: \"Infelizmente, a biblioteca do bairro vai fechar por falta de verba.\"",
+  "enunciado": "O que a palavra \"infelizmente\" revela?",
+  "alternativas": [
+   "A data do fechamento",
+   "O motivo do fechamento",
+   "A avaliação negativa de quem escreve sobre o fechamento",
+   "Que a biblioteca não vai mais fechar"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP14 (nível 2: no caminho). \"Infelizmente\" mostra o que o autor sente sobre o fato (C). B é \"por falta de verba\". A não aparece. D contraria a frase."
+ },
+ {
+  "chave": "lp064",
+  "id": "N7-LP-064",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP14",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Trecho: \"O novo parque tem 3 quilômetros de pista de caminhada. É, sem dúvida, o lugar mais agradável da cidade.\"",
+  "enunciado": "O que é fato e o que é opinião nesse trecho?",
+  "alternativas": [
+   "As duas frases são opiniões",
+   "As duas frases são fatos",
+   "A primeira é opinião; a segunda é fato",
+   "A primeira frase é fato; a segunda é opinião"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP14 (nível 2: no caminho). A extensão da pista pode ser medida; \"o lugar mais agradável\" é avaliação, mesmo com \"sem dúvida\" (D). B toma a avaliação por fato. C inverte. A toma a medida por opinião."
+ },
+ {
+  "chave": "lp065",
+  "id": "N7-LP-065",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP14",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Duas frases sobre uma obra:\n  1. Talvez a obra fique pronta em março.\n  2. A obra ficará pronta em março.",
+  "enunciado": "Se a obra atrasar, qual frase terá sido mais imprudente, e por quê?",
+  "alternativas": [
+   "A 1, porque usa \"talvez\"",
+   "A 2, porque afirmou com certeza, sem deixar margem para atraso",
+   "As duas, da mesma forma",
+   "Nenhuma, porque previsões nunca comprometem quem fala"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP14 (nível 3: avançando). A frase 2 garante o prazo; a 1 já indicava dúvida (B). A inverte o efeito do \"talvez\". C e D ignoram a diferença entre afirmar e supor."
+ },
+ {
+  "chave": "lp071",
+  "id": "N7-LP-071",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP47",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Começo de um conto: \"Numa vila de pescadores de Barra de São Miguel, vivia uma menina chamada Iara, que tinha medo do\n  mar.\"",
+  "enunciado": "Onde se passa a história?",
+  "alternativas": [
+   "No fundo do mar",
+   "Numa vila de pescadores de Barra de São Miguel",
+   "Numa cidade grande",
+   "Numa escola"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP47 (nível 1: precisa de apoio). O espaço é dito logo no início (B). A confunde o medo do mar com o lugar. C e D não aparecem."
+ },
+ {
+  "chave": "lp072",
+  "id": "N7-LP-072",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP47",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Trecho de um conto: \"Fui eu quem achou a carteira na calçada. Fiquei olhando para ela um tempão, sem saber o que\n  fazer.\"",
+  "enunciado": "Como é o narrador desse trecho?",
+  "alternativas": [
+   "Personagem, contando em 1ª pessoa",
+   "Observador, contando em 3ª pessoa",
+   "A dona da carteira",
+   "O autor do livro, falando da própria vida"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP47 (nível 1: precisa de apoio). \"Fui eu\" e \"fiquei\" mostram um narrador que participa da história (A). B seria \"ele achou\". C: quem achou não é a dona. D confunde narrador com autor."
+ },
+ {
+  "chave": "lp073",
+  "id": "N7-LP-073",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP47",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Davi treinou o ano inteiro para a final do campeonato de xadrez da escola. Na véspera, descobriu que o adversário\n  seria seu melhor amigo, Léo, que precisava da vitória para ganhar uma bolsa de estudos.",
+  "enunciado": "Qual é o conflito de Davi?",
+  "alternativas": [
+   "Querer vencer a final, mas saber que a vitória prejudica o amigo",
+   "Não saber jogar xadrez",
+   "Ter brigado com Léo",
+   "Não conseguir chegar à final"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP47 (nível 2: no caminho). O conflito é a escolha difícil entre a própria vitória e o bem do amigo (A). B contraria o treino de um ano. C não aparece. D: ele chegou à final."
+ },
+ {
+  "chave": "lp074",
+  "id": "N7-LP-074",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP47",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Resumo de um conto, em quatro partes:\n  1. Tom perde o cachorro na feira.\n  2. Procura em todas as barracas.\n  3. Ouve um latido na barraca de peixe e encontra o cão comendo sardinha.\n  4. Os dois voltam para casa rindo.",
+  "enunciado": "Qual parte é o desfecho da história?",
+  "alternativas": [
+   "A parte 1",
+   "A parte 4",
+   "A parte 2",
+   "A parte 3"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP47 (nível 2: no caminho). O desfecho é como a história termina, depois de o conflito se resolver (B). A é o conflito. C é o desenvolvimento. D é o clímax, o momento em que o cão é encontrado."
+ },
+ {
+  "chave": "lp075",
+  "id": "N7-LP-075",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP47",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Trecho de um conto em 1ª pessoa: \"Eu sabia que o vaso ia cair. Juro que sabia. Mas ninguém acredita em mim nesta\n  casa.\"",
+  "enunciado": "Que efeito o narrador em 1ª pessoa produz nesse trecho?",
+  "alternativas": [
+   "Afasta o leitor da história",
+   "Garante que tudo o que ele diz é verdade",
+   "Mostra o ponto de vista de todos da casa",
+   "Aproxima o leitor dos sentimentos do personagem, que se sente injustiçado"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF69LP47 (nível 3: avançando). O \"eu\", a repetição \"juro que sabia\" e a queixa final mostram o que o personagem sente (D). B: o narrador-personagem pode se enganar. C: só ele fala. A é o contrário do efeito."
+ },
+ {
+  "chave": "lp081",
+  "id": "N7-LP-081",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP44",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Fábula (Esopo, recontada): A formiga trabalhou o verão inteiro guardando comida. A cigarra passou o verão cantando e,\n  quando chegou o inverno, ficou sem nada para comer.",
+  "enunciado": "Que atitude a fábula valoriza?",
+  "alternativas": [
+   "O trabalho e o cuidado com o futuro",
+   "A preguiça",
+   "A música acima de tudo",
+   "A esperteza para enganar os outros"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP44 (nível 1: precisa de apoio). A formiga, que se preparou, termina bem; a cigarra, que não se preparou, fica sem nada (A). B é o que a fábula critica. C toma o canto como lição. D não aparece."
+ },
+ {
+  "chave": "lp082",
+  "id": "N7-LP-082",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP44",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Lenda: contam os mais velhos que o Boitatá, uma cobra de fogo, protege as matas e persegue quem as queima.",
+  "enunciado": "Que valor a lenda transmite?",
+  "alternativas": [
+   "O cuidado com a natureza",
+   "O medo de cobras",
+   "O gosto pelo fogo",
+   "A caça de animais"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP44 (nível 1: precisa de apoio). O Boitatá defende a mata e castiga quem a destrói (A). B fica na figura da cobra. C inverte: o fogo é o que se combate. D não aparece."
+ },
+ {
+  "chave": "lp083",
+  "id": "N7-LP-083",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP44",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Dona Lurdes guardou o bolo para a visita do neto. Ele não veio. À noite, ela cortou uma fatia, pôs no prato da frente\n  e ficou conversando com a cadeira vazia até a vela acabar.",
+  "enunciado": "O que o texto sugere, sem dizer diretamente?",
+  "alternativas": [
+   "Que o neto chegou atrasado",
+   "A solidão e a saudade de Dona Lurdes",
+   "Que Dona Lurdes não gosta de visitas",
+   "Que a casa ficou sem luz por causa de uma tempestade"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP44 (nível 2: no caminho). Conversar com a cadeira vazia mostra a falta que o neto faz (B). A contraria \"ele não veio\". C contraria o bolo guardado. D se prende à vela, que não é o centro do trecho."
+ },
+ {
+  "chave": "lp084",
+  "id": "N7-LP-084",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP44",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Na escola nova, ninguém se sentava perto de Amina, que tinha chegado da Guiné-Bissau e falava um português\n  \"diferente\". Até o dia em que Júlia trocou de lugar, sentou ao lado dela e perguntou como se dizia \"amiga\" no crioulo\n  de lá.",
+  "enunciado": "Que atitude o conto valoriza?",
+  "alternativas": [
+   "A competição entre colegas",
+   "A obediência às regras da escola",
+   "O acolhimento de quem é diferente",
+   "O isolamento como forma de proteção"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP44 (nível 2: no caminho). A virada da história é o gesto de Júlia, que aproxima e se interessa pela língua de Amina (C). B e A não aparecem. D é a situação que o conto critica."
+ },
+ {
+  "chave": "lp085",
+  "id": "N7-LP-085",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP44",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Trecho de crônica: \"Meu avô nunca aprendeu a ler. Mas sabia a hora pelo sol, o tempo da chuva pelas formigas e o nome\n  de cada passarinho do sítio. Eu, que leio tanto, não sei nada disso.\"",
+  "enunciado": "Que ideia o narrador defende?",
+  "alternativas": [
+   "Ler é inútil",
+   "Quem não lê não sabe nada",
+   "Existem diferentes tipos de saber, e o do avô também tem valor",
+   "O avô deveria ter estudado mais"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP44 (nível 3: avançando). O narrador reconhece um saber que ele mesmo não tem (C). B é o contrário do texto. A exagera: ele não despreza a leitura. D julga o avô, o que o texto não faz."
+ },
+ {
+  "chave": "lp091",
+  "id": "N7-LP-091",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Poema:\n  O sapo pula na lagoa,\n  a garça voa sem pressa,\n  a tarde cai devagar,\n  e a noite logo começa.",
+  "enunciado": "Quais palavras do fim dos versos rimam entre si?",
+  "alternativas": [
+   "pressa e começa",
+   "lagoa e devagar",
+   "sapo e garça",
+   "tarde e noite"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 1: precisa de apoio). \"Pressa\" e \"começa\" terminam com o mesmo som (A). B não rimam. C e D não estão no fim dos versos."
+ },
+ {
+  "chave": "lp092",
+  "id": "N7-LP-092",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Verso de um poema sobre o coco de roda: \"Tum, tum, tum, bate o zabumba no terreiro.\"",
+  "enunciado": "O \"tum, tum, tum\" é:",
+  "alternativas": [
+   "uma rima",
+   "uma onomatopeia que imita o som do zabumba",
+   "um erro de digitação",
+   "o nome do instrumento"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 1: precisa de apoio). A palavra reproduz o som do instrumento (B). A: não há rima. C ignora o recurso. D: o nome é \"zabumba\"."
+ },
+ {
+  "chave": "lp093",
+  "id": "N7-LP-093",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Poema:\n  Sossega, sossega, menino,\n  o mar já foi se deitar,\n  a lua acende a candeia\n  pra noite poder sonhar.",
+  "enunciado": "Que clima a repetição de \"sossega\" e os sons suaves criam?",
+  "alternativas": [
+   "Medo e suspense",
+   "Pressa e agitação",
+   "Calma, como numa canção de ninar",
+   "Raiva"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 2: no caminho). O pedido repetido para sossegar, o mar que \"se deita\" e a noite que sonha criam um clima de embalo (C). B, A e D contrariam o vocabulário do poema."
+ },
+ {
+  "chave": "lp094",
+  "id": "N7-LP-094",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Verso de um poema: \"Sapato sujo, sola solta, sobe e some.\"",
+  "enunciado": "Que recurso sonoro aparece no verso?",
+  "alternativas": [
+   "Onomatopeia",
+   "Rima no fim de cada verso",
+   "A repetição do som de \"s\" (aliteração)",
+   "Nenhum recurso sonoro"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 2: no caminho). Sapato, sujo, sola, solta, sobe, some: o som de \"s\" se repete no começo das palavras (C). B: é um verso só. A: nenhuma palavra imita um som. D ignora a repetição."
+ },
+ {
+  "chave": "lp095",
+  "id": "N7-LP-095",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP54",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Poema:\n  Chuva.\n  Chuva.\n  Mais chuva.\n  E a roupa\n  no varal.",
+  "enunciado": "Que efeito os versos curtos e a repetição de \"chuva\" produzem?",
+  "alternativas": [
+   "Mostram uma chuva que não para e a frustração de quem tem roupa no varal",
+   "Mostram que a chuva acabou",
+   "Descrevem um dia de sol",
+   "Nenhum: são só versos curtos"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP54 (nível 3: avançando). A repetição dá a sensação de chuva sem fim, e a roupa no varal mostra o problema (A). B e C contrariam o poema. D ignora o efeito da forma."
+ },
+ {
+  "chave": "lp101",
+  "id": "N7-LP-101",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP42",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Verbete: \"Peixe-boi-marinho: mamífero aquático herbívoro que vive em águas rasas do litoral. Pode medir até 4 metros e\n  pesar 600 quilos. Está ameaçado de extinção.\"",
+  "enunciado": "Segundo o verbete, do que o peixe-boi se alimenta?",
+  "alternativas": [
+   "O verbete não informa",
+   "De outros peixes",
+   "De pequenos mamíferos",
+   "De plantas, porque é herbívoro"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF69LP42 (nível 1: precisa de apoio). \"Herbívoro\" quer dizer que se alimenta de plantas (D). B e C não estão no texto. A ignora a palavra \"herbívoro\"."
+ },
+ {
+  "chave": "lp102",
+  "id": "N7-LP-102",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP42",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Verbete: \"Mandacaru: cacto típico da caatinga, com caule verde e espinhos. Floresce à noite, e seus frutos servem de\n  alimento para aves.\"",
+  "enunciado": "Qual é a finalidade de um verbete como esse?",
+  "alternativas": [
+   "Definir e descrever um ser de forma objetiva",
+   "Contar uma história com personagens",
+   "Convencer o leitor a plantar cactos",
+   "Dar a opinião do autor sobre o mandacaru"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP42 (nível 1: precisa de apoio). O verbete diz o que é e como é o mandacaru, sem opinião (A). B, C e D são finalidades de outros gêneros."
+ },
+ {
+  "chave": "lp103",
+  "id": "N7-LP-103",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP42",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Os manguezais são berçários da vida marinha. Entre suas raízes, muitos peixes, caranguejos e camarões nascem e crescem\n  protegidos. Na lagoa Mundaú, por exemplo, o sururu depende do mangue para se reproduzir.",
+  "enunciado": "Qual é a ideia principal do texto?",
+  "alternativas": [
+   "Os caranguejos têm raízes",
+   "O sururu vive na lagoa Mundaú",
+   "Os manguezais são importantes para a reprodução de muitos animais marinhos",
+   "Os manguezais são lugares perigosos"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP42 (nível 2: no caminho). A primeira frase traz a ideia que o resto explica e exemplifica (C). B é o exemplo. A lê errado: as raízes são do mangue. D não está no texto."
+ },
+ {
+  "chave": "lp104",
+  "id": "N7-LP-104",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP42",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Infográfico \"Como o lixo chega ao mar\": 1. lixo jogado na rua → 2. a chuva leva o lixo para o bueiro → 3. o bueiro\n  deságua no rio → 4. o rio leva o lixo para o mar.",
+  "enunciado": "Por que o infográfico usa números e setas?",
+  "alternativas": [
+   "Para indicar qual lixo é mais perigoso",
+   "Para comparar preços",
+   "Para mostrar as etapas de um processo, em ordem",
+   "Só para enfeitar a página"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP42 (nível 2: no caminho). Números e setas mostram a sequência do caminho do lixo (C). B e A não aparecem. D ignora a função das setas."
+ },
+ {
+  "chave": "lp105",
+  "id": "N7-LP-105",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP42",
+  "nivel": 3,
+  "bloom": "ANALISAR",
+  "texto_base": "Muita gente acha que os morcegos são cegos. Na verdade, eles enxergam, e muitos se orientam também pela ecolocalização:\n  emitem sons e ouvem o eco que volta dos objetos.",
+  "enunciado": "Que estratégia o texto usa para explicar?",
+  "alternativas": [
+   "Defende que os morcegos sejam eliminados",
+   "Conta uma história de terror com morcegos",
+   "Apresenta uma crença comum e a corrige com uma explicação científica",
+   "Compara os morcegos com os pássaros"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF69LP42 (nível 3: avançando). \"Muita gente acha\" e \"na verdade\" marcam a correção de uma ideia errada (C). B, A e D não aparecem no texto."
+ },
+ {
+  "chave": "lp111",
+  "id": "N7-LP-111",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP12",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Rita ganhou uma bicicleta no aniversário. Ela pedala até a escola todos os dias.",
+  "enunciado": "Na segunda frase, a palavra \"Ela\" se refere a:",
+  "alternativas": [
+   "escola",
+   "bicicleta",
+   "Rita",
+   "aniversário"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP12 (nível 1: precisa de apoio). Quem pedala é Rita: \"Ela\" retoma o nome da menina (C). B: a bicicleta não pedala. A e D não fazem sentido como quem pedala."
+ },
+ {
+  "chave": "lp112",
+  "id": "N7-LP-112",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP12",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "O tamanduá-bandeira vive no cerrado. O animal se alimenta de formigas e cupins, que captura com a língua comprida.",
+  "enunciado": "A expressão \"O animal\" retoma:",
+  "alternativas": [
+   "a língua",
+   "o cerrado",
+   "as formigas",
+   "o tamanduá-bandeira"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP12 (nível 1: precisa de apoio). \"O animal\" é um sinônimo usado para não repetir \"tamanduá-bandeira\" (D). B é lugar. C é o alimento. A é parte do corpo."
+ },
+ {
+  "chave": "lp113",
+  "id": "N7-LP-113",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP12",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Texto com repetição: \"O professor trouxe um livro novo. O livro novo conta a história de um pescador. O pescador mora\n  em Penedo.\"",
+  "enunciado": "Qual reescrita evita as repetições sem mudar o sentido?",
+  "alternativas": [
+   "Ele trouxe um novo. Conta a história de um que mora lá.",
+   "O professor trouxe um livro novo. Ele conta a história dele, que mora em Penedo.",
+   "O professor trouxe um livro. O livro conta a história. A história mora em Penedo.",
+   "O professor trouxe um livro novo. Ele conta a história de um pescador que mora em Penedo."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP12 (nível 2: no caminho). \"Ele\" retoma o livro e \"que\" retoma o pescador, sem dúvida (D). B cria ambiguidade: \"dele\" parece ser do professor. C diz que a história mora em Penedo. A apaga informações e deixa o leitor sem saber de quem se fala."
+ },
+ {
+  "chave": "lp114",
+  "id": "N7-LP-114",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP12",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "A lagoa Mundaú é cercada por bairros de Maceió. Nas suas margens, centenas de famílias vivem da pesca do sururu. Esse\n  marisco é tão importante para a cidade que virou patrimônio imaterial de Alagoas.",
+  "enunciado": "As expressões \"suas\" e \"Esse marisco\" retomam, respectivamente:",
+  "alternativas": [
+   "Maceió e as famílias",
+   "a lagoa Mundaú e o sururu",
+   "as famílias e a pesca",
+   "Alagoas e a lagoa"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP12 (nível 2: no caminho). As margens são da lagoa, e o marisco é o sururu, citado logo antes (B). A, C e D ligam as retomadas a palavras erradas do texto."
+ },
+ {
+  "chave": "lp115",
+  "id": "N7-LP-115",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP12",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Bilhete: \"Lucas, o Pedro deixou o caderno dele na sua mochila. Ele vai buscar amanhã.\"",
+  "enunciado": "Por que a segunda frase pode confundir quem lê?",
+  "alternativas": [
+   "Porque o bilhete não tem assinatura",
+   "Porque falta o nome da escola",
+   "Porque \"amanhã\" não indica o dia",
+   "Porque \"Ele\" pode se referir ao Pedro ou ao Lucas"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP12 (nível 3: avançando). Há dois homens citados antes, e o pronome não deixa claro quem vai buscar o caderno (D). B, C e A apontam faltas que não causam a dúvida de sentido do trecho."
+ },
+ {
+  "chave": "lp121",
+  "id": "N7-LP-121",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP11",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Choveu muito, mas o jogo aconteceu.\"",
+  "enunciado": "O conector \"mas\" liga as duas ideias indicando:",
+  "alternativas": [
+   "soma",
+   "oposição",
+   "causa",
+   "tempo"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP11 (nível 1: precisa de apoio). Era de esperar que a chuva cancelasse o jogo, e o \"mas\" mostra o contrário (B). A seria \"e\". C seria \"porque\". D seria \"quando\"."
+ },
+ {
+  "chave": "lp122",
+  "id": "N7-LP-122",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP11",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Frase incompleta: \"Ana estudou a semana toda ___ tirou nota boa na prova.\"",
+  "enunciado": "Qual conector completa a frase com sentido de soma?",
+  "alternativas": [
+   "e",
+   "mas",
+   "porém",
+   "no entanto"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP11 (nível 1: precisa de apoio). Estudar e tirar nota boa são ideias que se somam (A). B, C e D indicam oposição, que não combina com a frase."
+ },
+ {
+  "chave": "lp123",
+  "id": "N7-LP-123",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP11",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase 1: \"O ônibus atrasou e eu cheguei tarde.\"\n  Frase 2: \"O ônibus atrasou, mas eu cheguei na hora.\"",
+  "enunciado": "O que muda com a troca do conector?",
+  "alternativas": [
+   "Na 2, o resultado é o contrário do esperado depois do atraso",
+   "Nada, as duas dizem a mesma coisa",
+   "Na 1, a pessoa chegou na hora",
+   "Na 2, o ônibus não atrasou"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP11 (nível 2: no caminho). O \"mas\" anuncia um resultado inesperado (A). B ignora a mudança de sentido. C contraria a frase 1. D contraria a frase 2."
+ },
+ {
+  "chave": "lp124",
+  "id": "N7-LP-124",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP11",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase: \"O passeio à praia do Francês estava marcado para sábado; porém, a previsão é de chuva forte.\"",
+  "enunciado": "Qual conector pode substituir \"porém\" sem mudar o sentido?",
+  "alternativas": [
+   "porque",
+   "e",
+   "mas",
+   "então"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP11 (nível 2: no caminho). \"Porém\" e \"mas\" indicam oposição (C). B indica soma. A indica causa. D indica conclusão."
+ },
+ {
+  "chave": "lp125",
+  "id": "N7-LP-125",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP11",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Um aluno escreveu: \"O celular ajuda nas pesquisas da escola e pode atrapalhar a atenção na aula.\"",
+  "enunciado": "Qual reescrita marca melhor o contraste entre as duas ideias?",
+  "alternativas": [
+   "O celular ajuda nas pesquisas da escola, mas pode atrapalhar a atenção na aula.",
+   "O celular ajuda nas pesquisas da escola e também ajuda a atenção na aula.",
+   "O celular ajuda nas pesquisas da escola, então atrapalha a atenção na aula.",
+   "O celular ajuda nas pesquisas da escola porque atrapalha a atenção na aula."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP11 (nível 3: avançando). Uma ideia é positiva e a outra negativa: \"mas\" deixa a oposição clara (A). B muda o sentido da segunda ideia. C e D criam relações de conclusão e de causa que não existem."
+ },
+ {
+  "chave": "lp131",
+  "id": "N7-LP-131",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP07",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Os pescadores saíram cedo para o mar.\"",
+  "enunciado": "Qual é o sujeito da frase?",
+  "alternativas": [
+   "para o mar",
+   "saíram",
+   "cedo",
+   "Os pescadores"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP07 (nível 1: precisa de apoio). Quem saiu? Os pescadores (D). B é o verbo. C indica tempo. A indica lugar."
+ },
+ {
+  "chave": "lp132",
+  "id": "N7-LP-132",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP07",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"A professora corrigiu as redações.\"",
+  "enunciado": "Qual é o predicado da frase?",
+  "alternativas": [
+   "A professora",
+   "corrigiu as redações",
+   "as redações",
+   "A professora corrigiu"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP07 (nível 1: precisa de apoio). O predicado é o que se diz do sujeito: o verbo e seu complemento (B). A é o sujeito. C é só o complemento. D junta sujeito e verbo."
+ },
+ {
+  "chave": "lp133",
+  "id": "N7-LP-133",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP07",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase: \"Chegaram ontem à escola os livros novos da biblioteca.\"",
+  "enunciado": "Qual é o sujeito da frase?",
+  "alternativas": [
+   "Chegaram",
+   "a escola",
+   "ontem",
+   "os livros novos da biblioteca"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP07 (nível 2: no caminho). O que chegou? Os livros novos: o sujeito vem depois do verbo (D). B é o lugar. C é o tempo. A é o verbo."
+ },
+ {
+  "chave": "lp134",
+  "id": "N7-LP-134",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP07",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase: \"O menino de boné azul, que estava no fundo da sala, levantou a mão.\"",
+  "enunciado": "Qual é o núcleo do sujeito?",
+  "alternativas": [
+   "boné",
+   "menino",
+   "sala",
+   "mão"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP07 (nível 2: no caminho). O sujeito é \"O menino de boné azul, que estava no fundo da sala\"; a palavra principal é \"menino\" (B). A e C são detalhes dentro do sujeito. D é o complemento de \"levantou\"."
+ },
+ {
+  "chave": "lp135",
+  "id": "N7-LP-135",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP07",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Duas manchetes:\n  1. \"Prefeitura fecha praia por causa de óleo.\"\n  2. \"Praia é fechada pela prefeitura por causa de óleo.\"",
+  "enunciado": "O que muda na manchete 2 em relação à 1?",
+  "alternativas": [
+   "A praia deixa de ser fechada",
+   "A prefeitura deixa de aparecer",
+   "O motivo do fechamento muda",
+   "A praia passa a ser o sujeito e ganha destaque no início"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP07 (nível 3: avançando). Na 2, \"praia\" vira o sujeito, e a manchete chama a atenção para o lugar (D). B: a prefeitura continua (\"pela prefeitura\"). C e A: o fato e o motivo são os mesmos."
+ },
+ {
+  "chave": "lp141",
+  "id": "N7-LP-141",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP04",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Duas frases: \"Ana comprou.\" e \"Ana chegou.\"",
+  "enunciado": "Qual verbo deixa a frase incompleta, pedindo um complemento?",
+  "alternativas": [
+   "comprou, porque quem compra compra alguma coisa",
+   "chegou, porque falta dizer quem chegou",
+   "os dois verbos",
+   "nenhum dos dois"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP04 (nível 1: precisa de apoio). \"Comprou\" pede um complemento (o quê?), e \"chegou\" faz sentido sozinho (A). B ignora o sujeito \"Ana\". C e D não percebem a diferença."
+ },
+ {
+  "chave": "lp142",
+  "id": "N7-LP-142",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP04",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"O bebê dormiu.\"",
+  "enunciado": "Por que a frase está completa?",
+  "alternativas": [
+   "Porque o sujeito é um bebê",
+   "Porque o verbo \"dormir\" não precisa de complemento",
+   "Porque a frase é curta",
+   "Porque não tem adjetivo"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP04 (nível 1: precisa de apoio). \"Dormir\" já tem sentido completo (B). A, C e D apontam características da frase que não explicam o sentido completo."
+ },
+ {
+  "chave": "lp143",
+  "id": "N7-LP-143",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP04",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase: \"Os alunos entregaram o trabalho à professora.\"",
+  "enunciado": "Os complementos do verbo \"entregaram\" são:",
+  "alternativas": [
+   "o verbo não tem complemento",
+   "\"Os alunos\" e \"o trabalho\"",
+   "só \"à professora\"",
+   "\"o trabalho\" (o quê) e \"à professora\" (a quem)"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP04 (nível 2: no caminho). Quem entrega, entrega algo a alguém: o verbo pede os dois complementos (D). B inclui o sujeito. C esquece \"o trabalho\". A ignora os dois."
+ },
+ {
+  "chave": "lp144",
+  "id": "N7-LP-144",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP04",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frases:\n  1. As crianças correram no parque.\n  2. O time venceu o campeonato.\n  3. A chuva caiu à tarde.\n  4. Meu avô consertou a rede.",
+  "enunciado": "Em quais frases o verbo pede complemento?",
+  "alternativas": [
+   "3 e 4",
+   "1 e 3",
+   "1 e 2",
+   "2 e 4"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP04 (nível 2: no caminho). Vencer algo e consertar algo pedem complemento (D). Em 1 e 3, \"no parque\" e \"à tarde\" só indicam lugar e tempo; os verbos já têm sentido completo. C e A misturam os dois tipos."
+ },
+ {
+  "chave": "lp145",
+  "id": "N7-LP-145",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP04",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Frase 1: \"Meu irmão desenha.\"\n  Frase 2: \"Meu irmão desenha mapas.\"",
+  "enunciado": "Que diferença de sentido o complemento cria?",
+  "alternativas": [
+   "A 1 fala de uma habilidade em geral; a 2 diz o que ele desenha",
+   "Nenhuma diferença",
+   "A 1 está errada, porque falta o complemento",
+   "Na 2, o irmão não desenha mais"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP04 (nível 3: avançando). Sem complemento, o verbo fala de uma capacidade; com ele, fica específico (A). B ignora a mudança. C: a frase 1 está correta. D contraria a frase."
+ },
+ {
+  "chave": "lp151",
+  "id": "N7-LP-151",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP08",
+  "nivel": 1,
+  "bloom": "LEMBRAR",
+  "texto_base": "Descrição: \"Seu Zé era um pescador alto e magro, que morava perto do rio.\"",
+  "enunciado": "Quais palavras são adjetivos que caracterizam o pescador?",
+  "alternativas": [
+   "um e de",
+   "Seu Zé e pescador",
+   "era e sorriso",
+   "alto e magro"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP08 (nível 1: precisa de apoio). \"Alto\" e \"magro\" dão características ao substantivo \"pescador\" (D). B são nomes. C são verbo e substantivo. A são artigo e preposição."
+ },
+ {
+  "chave": "lp152",
+  "id": "N7-LP-152",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP08",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Comprei uma rede colorida na feira de artesanato.\"",
+  "enunciado": "A palavra \"colorida\" caracteriza:",
+  "alternativas": [
+   "a rede",
+   "a feira",
+   "o artesanato",
+   "quem comprou"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP08 (nível 1: precisa de apoio). \"Colorida\" está junto de \"rede\" e concorda com ela (A). B, C e D ligam o adjetivo a outros termos."
+ },
+ {
+  "chave": "lp153",
+  "id": "N7-LP-153",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP08",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Descrição de uma personagem: \"Dona Cida tinha cabelos brancos, mãos enrugadas e um coração generoso.\"",
+  "enunciado": "Qual adjetivo mostra uma avaliação de quem descreve, e não só uma característica física?",
+  "alternativas": [
+   "nenhum",
+   "brancos",
+   "enrugadas",
+   "generoso"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP08 (nível 2: no caminho). \"Generoso\" é um julgamento sobre o jeito de ser (D). B e C são características que se veem. A ignora a avaliação."
+ },
+ {
+  "chave": "lp154",
+  "id": "N7-LP-154",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP08",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase 1: \"Moramos numa casa pequena.\"\n  Frase 2: \"Moramos numa casa aconchegante.\"",
+  "enunciado": "O que muda com a troca do adjetivo?",
+  "alternativas": [
+   "A 1 é mais positiva",
+   "A 2 diz que a casa é maior",
+   "As duas dão a mesma impressão",
+   "A 2 dá uma impressão positiva da casa"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP08 (nível 2: no caminho). \"Aconchegante\" mostra que a casa é agradável (D). B: o tamanho não é dito. C ignora a mudança. A: \"pequena\" é neutra ou até negativa."
+ },
+ {
+  "chave": "lp155",
+  "id": "N7-LP-155",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP08",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Um aluno quer descrever o vilão de um conto para que o leitor tenha medo dele.",
+  "enunciado": "Qual descrição cumpre melhor esse objetivo?",
+  "alternativas": [
+   "Um homem de olhos frios, voz rouca e riso cruel.",
+   "Um homem de olhos castanhos, voz grave e riso alto.",
+   "Um homem de olhos claros, voz calma e riso doce.",
+   "Um homem alto, de camisa azul e sapato preto."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP08 (nível 3: avançando). \"Frios\", \"rouca\" e \"cruel\" criam uma imagem ameaçadora (A). B só descreve, sem causar medo. C dá impressão de bondade. D só traz roupas e altura."
+ },
+ {
+  "chave": "lp161",
+  "id": "N7-LP-161",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP09",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"O caranguejo andou rapidamente para a toca.\"",
+  "enunciado": "A palavra \"rapidamente\" indica:",
+  "alternativas": [
+   "o lugar para onde ele foi",
+   "o modo como o caranguejo andou",
+   "quando ele andou",
+   "quem andou"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP09 (nível 1: precisa de apoio). \"Rapidamente\" diz como foi a ação (B). A seria \"para a toca\". C não aparece. D é o sujeito."
+ },
+ {
+  "chave": "lp162",
+  "id": "N7-LP-162",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP09",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Amanhã a turma vai visitar o museu.\"",
+  "enunciado": "Qual palavra indica tempo?",
+  "alternativas": [
+   "turma",
+   "Amanhã",
+   "visitar",
+   "museu"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP09 (nível 1: precisa de apoio). \"Amanhã\" diz quando a visita acontece (B). A é o sujeito. C é o verbo. D é o complemento."
+ },
+ {
+  "chave": "lp163",
+  "id": "N7-LP-163",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP09",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase: \"Com muito cuidado, o pescador desembaraçou a rede.\"",
+  "enunciado": "A expressão \"com muito cuidado\" acrescenta ao verbo uma ideia de:",
+  "alternativas": [
+   "modo",
+   "lugar",
+   "tempo",
+   "causa"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP09 (nível 2: no caminho). A expressão diz como ele desembaraçou a rede (A). B, C e D seriam onde, quando e por quê."
+ },
+ {
+  "chave": "lp164",
+  "id": "N7-LP-164",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP09",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase 1: \"Ela fala.\"\n  Frase 2: \"Ela fala baixinho.\"\n  Frase 3: \"Ela não fala.\"",
+  "enunciado": "O que os advérbios mudam nas frases 2 e 3?",
+  "alternativas": [
+   "Na 3, indicam o lugar",
+   "Nada, as três têm o mesmo sentido",
+   "Na 2, mudam quem fala",
+   "Na 2, mostram como ela fala; na 3, negam a ação"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP09 (nível 2: no caminho). \"Baixinho\" indica modo, e \"não\" nega o verbo (D). B ignora as mudanças. C: o sujeito é o mesmo. A: \"não\" é negação."
+ },
+ {
+  "chave": "lp165",
+  "id": "N7-LP-165",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP09",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Trecho de notícia: \"O incêndio foi controlado.\"\n  Versões:\n  1. O incêndio foi controlado rapidamente.\n  2. O incêndio foi finalmente controlado.",
+  "enunciado": "Que diferença de sentido os advérbios criam?",
+  "alternativas": [
+   "As duas sugerem que o controle foi rápido",
+   "A 1 sugere ação ágil; a 2 sugere que o controle demorou",
+   "A 2 sugere ação ágil; a 1 sugere demora",
+   "Os advérbios não mudam o sentido"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP09 (nível 3: avançando). \"Rapidamente\" indica rapidez, e \"finalmente\" indica espera longa (B). A e C leem errado o \"finalmente\". D ignora o efeito."
+ },
+ {
+  "chave": "lp171",
+  "id": "N7-LP-171",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP03",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Palavra: \"infeliz\".",
+  "enunciado": "O prefixo \"in-\" acrescenta à palavra \"feliz\" a ideia de:",
+  "alternativas": [
+   "tamanho grande",
+   "repetição",
+   "negação",
+   "posição"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP03 (nível 1: precisa de apoio). \"Infeliz\" é o contrário de \"feliz\" (C). B seria \"re-\". A seria \"super-\". D seria \"sub-\" ou \"sobre-\"."
+ },
+ {
+  "chave": "lp172",
+  "id": "N7-LP-172",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP03",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Palavras: \"casinha\", \"livrinho\", \"barquinho\".",
+  "enunciado": "O que o sufixo \"-inho(a)\" indica nessas palavras?",
+  "alternativas": [
+   "Tamanho pequeno",
+   "Tamanho grande",
+   "Lugar onde se vende algo",
+   "Profissão"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP03 (nível 1: precisa de apoio). \"-inho\" forma o diminutivo (A). B seria \"-ão\". C seria \"-aria\". D seria \"-eiro\"."
+ },
+ {
+  "chave": "lp173",
+  "id": "N7-LP-173",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP03",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Quem trabalha com sorvete é sorveteiro. Quem trabalha com sapato é sapateiro.",
+  "enunciado": "Seguindo o mesmo modelo, quem trabalha com pão é:",
+  "alternativas": [
+   "pãozeiro",
+   "paneiro",
+   "padeiro",
+   "padaria"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP03 (nível 2: no caminho). O sufixo \"-eiro\" forma nomes de profissão, a partir de \"pad-\" (C). B e A não existem com esse sentido. D é o lugar, não a pessoa."
+ },
+ {
+  "chave": "lp174",
+  "id": "N7-LP-174",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP03",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Palavras: \"refazer\", \"reler\", \"reescrever\".",
+  "enunciado": "O que as três palavras têm em comum?",
+  "alternativas": [
+   "O sufixo \"-er\", que indica profissão",
+   "O prefixo \"re-\", que indica repetir a ação",
+   "O prefixo \"re-\", que indica negação",
+   "Nenhuma parte em comum"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP03 (nível 2: no caminho). Refazer é fazer de novo, reler é ler de novo (B). A: \"-er\" é a terminação do verbo. C: \"re-\" não nega. D ignora o prefixo."
+ },
+ {
+  "chave": "lp175",
+  "id": "N7-LP-175",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP03",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Num texto sobre lixo, aparece a palavra nova \"desplastificar\": \"É preciso desplastificar as praias de Alagoas.\"",
+  "enunciado": "Pelo modo como foi formada, a palavra quer dizer:",
+  "alternativas": [
+   "colocar mais plástico nas praias",
+   "retirar o plástico das praias",
+   "fabricar plástico",
+   "a palavra não tem sentido"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP03 (nível 3: avançando). \"Des-\" indica retirar, e \"plastificar\" é cobrir de plástico: o leitor entende pela formação (B). A inverte o prefixo. C ignora o prefixo. D: palavras novas podem ter sentido claro."
+ },
+ {
+  "chave": "lp181",
+  "id": "N7-LP-181",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP06",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Frase incompleta: \"Os meninos ___ futebol na praia.\"",
+  "enunciado": "Qual forma do verbo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "jogo",
+   "jogou",
+   "jogaram",
+   "jogamos"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP06 (nível 1: precisa de apoio). O sujeito \"os meninos\" está no plural, na 3ª pessoa (C). B é singular. A e D são de 1ª pessoa."
+ },
+ {
+  "chave": "lp182",
+  "id": "N7-LP-182",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP06",
+  "nivel": 1,
+  "bloom": "APLICAR",
+  "texto_base": "Frase incompleta: \"Comprei duas blusas ___.\"",
+  "enunciado": "Qual adjetivo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "amarelas",
+   "amarelo",
+   "amarela",
+   "amarelos"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP06 (nível 1: precisa de apoio). O adjetivo concorda com \"blusas\": feminino e plural (A). B e D ficam no masculino. C fica no singular."
+ },
+ {
+  "chave": "lp183",
+  "id": "N7-LP-183",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP06",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um aluno escreveu: \"Chegou as provas corrigidas.\"",
+  "enunciado": "Qual é o problema da frase, segundo a norma-padrão?",
+  "alternativas": [
+   "O verbo deveria estar no plural: \"Chegaram\"",
+   "\"Provas\" deveria estar no singular",
+   "\"Corrigidas\" deveria estar no masculino",
+   "A frase não tem problema"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP06 (nível 2: no caminho). O sujeito \"as provas corrigidas\" está no plural, mesmo vindo depois do verbo (A). B e C mudam palavras que estão certas. D ignora o problema."
+ },
+ {
+  "chave": "lp184",
+  "id": "N7-LP-184",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP06",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Frase: \"A turma do 7º ano e a do 8º ano visitaram o museu.\"",
+  "enunciado": "Por que o verbo está no plural?",
+  "alternativas": [
+   "O verbo deveria estar no singular",
+   "Porque \"museu\" está no plural",
+   "Porque \"turma\" é sempre plural",
+   "Porque o sujeito tem dois núcleos, as duas turmas"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP06 (nível 2: no caminho). São duas turmas: o sujeito composto leva o verbo ao plural (D). B: \"museu\" está no singular e não é o sujeito. C: \"turma\" está no singular. A contraria a regra."
+ },
+ {
+  "chave": "lp185",
+  "id": "N7-LP-185",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP06",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Mensagem num grupo da família: \"Nós vai na casa da vó no domingo.\"",
+  "enunciado": "Qual afirmação sobre a frase é mais adequada?",
+  "alternativas": [
+   "Ela se comunica bem entre família, mas num texto formal seria \"Nós vamos\"",
+   "Ela está errada em qualquer situação e não pode ser entendida",
+   "Ela segue a norma-padrão",
+   "Num texto formal, bastaria trocar \"vó\" por \"avó\""
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP06 (nível 3: avançando). Num grupo da família a frase cumpre seu papel, mas a norma-padrão pede a concordância \"nós vamos\" (A). B exagera: todos entendem. C ignora a concordância. D corrige só a palavra e esquece o verbo."
+ },
+ {
+  "chave": "lp191",
+  "id": "N7-LP-191",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP10",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Frase: \"Amanhã eu viajarei para Penedo.\"",
+  "enunciado": "O verbo \"viajarei\" está em qual tempo?",
+  "alternativas": [
+   "Presente",
+   "Passado",
+   "Futuro",
+   "Não tem tempo"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP10 (nível 1: precisa de apoio). \"Amanhã\" e a terminação \"-rei\" indicam futuro (C). B seria \"viajei\". A seria \"viajo\". D ignora o tempo do verbo."
+ },
+ {
+  "chave": "lp192",
+  "id": "N7-LP-192",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP10",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Receita: \"Misture a farinha com o leite e leve ao forno.\"",
+  "enunciado": "Por que os verbos estão nessa forma?",
+  "alternativas": [
+   "Porque contam o que aconteceu no passado",
+   "Porque dão instruções ao leitor",
+   "Porque expressam dúvida",
+   "Porque descrevem uma personagem"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF07LP10 (nível 1: precisa de apoio). \"Misture\" e \"leve\" estão no imperativo, o modo das instruções (B). A, C e D descrevem outros usos dos verbos."
+ },
+ {
+  "chave": "lp193",
+  "id": "N7-LP-193",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP10",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Trecho de conto: \"Quando eu era criança, todo domingo minha avó fazia cuscuz e a casa ficava cheirosa.\"",
+  "enunciado": "Que ideia os verbos \"fazia\" e \"ficava\", junto com \"todo domingo\", expressam?",
+  "alternativas": [
+   "Ações que vão acontecer",
+   "Uma ação única, que aconteceu uma vez",
+   "Ações que se repetiam no passado",
+   "Ordens dadas ao leitor"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Habilidade EF07LP10 (nível 2: no caminho). O pretérito imperfeito, com \"todo domingo\", mostra hábito no passado (C). B seria \"fez\". A seria futuro. D seria imperativo."
+ },
+ {
+  "chave": "lp194",
+  "id": "N7-LP-194",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP10",
+  "nivel": 2,
+  "bloom": "APLICAR",
+  "texto_base": "Frase incompleta: \"Se eu ___ dinheiro, compraria uma bicicleta.\"",
+  "enunciado": "Qual forma do verbo completa a frase de acordo com a norma-padrão?",
+  "alternativas": [
+   "tivesse",
+   "tenho",
+   "terei",
+   "tive"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF07LP10 (nível 2: no caminho). A frase fala de uma hipótese, e \"compraria\" pede \"se eu tivesse\" (A). B, C e D não combinam com \"compraria\"."
+ },
+ {
+  "chave": "lp195",
+  "id": "N7-LP-195",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF07LP10",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Duas frases de um aviso da escola:\n  1. A reunião será no sábado.\n  2. A reunião seria no sábado.",
+  "enunciado": "Que diferença de sentido a troca do verbo cria?",
+  "alternativas": [
+   "A 1 fala de uma reunião que já aconteceu",
+   "Nenhuma diferença",
+   "A 2 confirma a reunião; a 1 sugere dúvida",
+   "A 1 confirma a reunião; a 2 sugere que o plano mudou ou é incerto"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF07LP10 (nível 3: avançando). \"Será\" afirma o futuro; \"seria\" indica algo previsto que pode não acontecer (D). B ignora a mudança. C inverte. A: \"será\" é futuro."
+ },
+ {
+  "chave": "lp201",
+  "id": "N7-LP-201",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Em algumas regiões do Brasil se diz \"macaxeira\"; em outras, \"aipim\" ou \"mandioca\".",
+  "enunciado": "O que essas palavras mostram?",
+  "alternativas": [
+   "Que a língua varia de região para região",
+   "Que só uma delas está certa",
+   "Que são alimentos diferentes",
+   "Que são palavras estrangeiras"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 1: precisa de apoio). As três palavras nomeiam a mesma raiz em lugares diferentes (A). B é preconceito linguístico. C contraria o texto. D: são palavras do português do Brasil."
+ },
+ {
+  "chave": "lp202",
+  "id": "N7-LP-202",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 1,
+  "bloom": "ENTENDER",
+  "texto_base": "Mensagem de um adolescente para o amigo: \"E aí, mano, bora pro jogo mais tarde?\"",
+  "enunciado": "Essa forma de falar é mais adequada:",
+  "alternativas": [
+   "numa prova de redação",
+   "num requerimento à diretora",
+   "numa notícia de jornal",
+   "numa conversa entre amigos"
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 1: precisa de apoio). A linguagem informal combina com a conversa entre amigos (D). B, C e A pedem linguagem formal."
+ },
+ {
+  "chave": "lp203",
+  "id": "N7-LP-203",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Um aluno de Arapiraca, em São Paulo, disse \"oxente\" e um colega riu dele.",
+  "enunciado": "Qual é a atitude mais adequada diante dessa situação?",
+  "alternativas": [
+   "Entender que \"oxente\" faz parte da variedade nordestina e não merece riso",
+   "Dizer que o aluno fala errado",
+   "Pedir que o aluno pare de usar palavras da sua região",
+   "Rir junto, porque é só uma brincadeira"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 2: no caminho). Rir do jeito de falar de alguém é preconceito linguístico (A). B, C e D tratam a variedade regional como erro ou motivo de piada."
+ },
+ {
+  "chave": "lp204",
+  "id": "N7-LP-204",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 2,
+  "bloom": "ANALISAR",
+  "texto_base": "Fala 1 (avô, contando uma história): \"Naquele tempo a gente ia pra feira de carro de boi.\"\n  Fala 2 (jornal): \"Antigamente, os moradores se deslocavam à feira em carros de boi.\"",
+  "enunciado": "O que explica a diferença entre as duas falas?",
+  "alternativas": [
+   "A situação: uma conversa informal e um texto jornalístico formal",
+   "O avô não sabe falar português",
+   "O jornal está errado",
+   "As duas falas contam fatos diferentes"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 2: no caminho). O mesmo fato é contado com linguagem informal e com linguagem formal, conforme a situação (A). B e C tratam uma das variedades como erro. D: o fato é o mesmo."
+ },
+ {
+  "chave": "lp205",
+  "id": "N7-LP-205",
+  "componente": "LP",
+  "ano_avaliado": "7º ano",
+  "descritor_codigo": "EF69LP55",
+  "nivel": 3,
+  "bloom": "AVALIAR",
+  "texto_base": "Um aluno vai apresentar um trabalho sobre a cultura de Alagoas para a turma e para convidados de outras cidades. Ele\n  quer usar algumas palavras típicas da região, como \"arretado\" e \"oxente\".",
+  "enunciado": "Qual é a orientação mais adequada?",
+  "alternativas": [
+   "Ele deve evitar qualquer palavra regional, porque estão erradas",
+   "Ele pode usar as palavras regionais, explicando o sentido delas quando for preciso",
+   "Ele deve falar só com gírias, para ficar mais próximo do público",
+   "Ele deve apresentar sem falar, só com cartazes"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Habilidade EF69LP55 (nível 3: avançando). As palavras regionais fazem parte da cultura apresentada; explicar o sentido garante que os convidados entendam (B). A é preconceito linguístico. C ignora a situação de apresentação. D foge da tarefa."
+ }
+]

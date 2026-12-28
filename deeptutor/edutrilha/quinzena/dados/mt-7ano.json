@@ -1,0 +1,346 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/mt-7ano/MT7-05-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Múltiplos e divisores",
+   "habilidade": "EF07MA01. Resolver problemas com múltiplos e divisores (MMC e MDC).",
+   "atividade_por_nivel": {
+    "apoio": "listar múltiplos de 4 e de 6 até 40 e pintar os que aparecem nas duas listas.",
+    "caminho": "problemas de ônibus que saem juntos (MMC) e de kits iguais sem sobra (MDC); dizer qual usar e por quê.",
+    "avancando": "criar um problema de MMC e um de MDC com a mesma dupla de números e trocar com o colega."
+   },
+   "questoes": [
+    "N7-MT-011",
+    "N7-MT-012",
+    "N7-MT-013",
+    "N7-MT-014",
+    "N7-MT-015"
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "Inteiros na reta numérica",
+   "habilidade": "EF07MA03. Comparar e ordenar números inteiros e associá-los a pontos da reta.",
+   "atividade_por_nivel": {
+    "apoio": "termômetro desenhado: marcar temperaturas de cidades frias e dizer qual é a mais fria.",
+    "caminho": "ordenar inteiros, achar o oposto e o módulo; localizar na reta de −10 a 10.",
+    "avancando": "descobrir o número que está no meio de −7 e 5 e explicar com a reta."
+   },
+   "questoes": [
+    "N7-MT-021",
+    "N7-MT-022",
+    "N7-MT-023",
+    "N7-MT-024",
+    "N7-MT-025"
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Operações com inteiros",
+   "habilidade": "EF07MA04. Resolver problemas com operações de números inteiros.",
+   "atividade_por_nivel": {
+    "apoio": "extrato bancário simples (depósitos e saques) e o saldo em cada dia, com a reta ao lado.",
+    "caminho": "adições, subtrações e multiplicações com sinais; a regra dos sinais pelo padrão.",
+    "avancando": "problemas de variação de temperatura e de saldo de gols com várias etapas."
+   },
+   "questoes": [
+    "N7-MT-031",
+    "N7-MT-032",
+    "N7-MT-033",
+    "N7-MT-034",
+    "N7-MT-035"
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Comparar frações",
+   "habilidade": "EF07MA08. Comparar e ordenar frações associadas a parte, quociente e razão.",
+   "atividade_por_nivel": {
+    "apoio": "tiras de papel divididas em 2, 3, 4, 6 e 8 partes para comparar frações.",
+    "caminho": "comparar frações com denominadores diferentes por frações equivalentes.",
+    "avancando": "3 chocolates para 4 crianças ou 2 chocolates para 3: quem recebe mais?"
+   },
+   "questoes": [
+    "N7-MT-041",
+    "N7-MT-042",
+    "N7-MT-043",
+    "N7-MT-044",
+    "N7-MT-045"
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "Razão e fração",
+   "habilidade": "EF07MA09. Usar a associação entre razão e fração para resolver problemas.",
+   "atividade_por_nivel": {
+    "apoio": "com tampinhas de duas cores, montar \"2 azuis para cada 3 vermelhas\" e escrever a razão 2/3.",
+    "caminho": "na turma com 2 meninas para cada 3 meninos, dizer que fração da turma são as meninas (2/5) e quantas são em 30 alunos.",
+    "avancando": "receitas de suco: comparar \"1 de concentrado para 4 de água\" com \"2 para 7\" e dizer qual fica mais forte."
+   },
+   "questoes": [
+    "N7-MT-051",
+    "N7-MT-052",
+    "N7-MT-053",
+    "N7-MT-054",
+    "N7-MT-055"
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Racionais na reta",
+   "habilidade": "EF07MA10. Comparar e ordenar números racionais e localizá-los na reta numérica.",
+   "atividade_por_nivel": {
+    "apoio": "reta de −2 a 2 dividida em meios: marcar 1/2, −1/2, 1,5 e −1,5.",
+    "caminho": "ordenar números como −0,75, 1/4, −1/2 e 0,6 usando a reta.",
+    "avancando": "achar um número entre −0,3 e −0,2 e explicar por que sempre existe outro entre dois racionais."
+   },
+   "questoes": [
+    "N7-MT-061",
+    "N7-MT-062",
+    "N7-MT-063",
+    "N7-MT-064",
+    "N7-MT-065"
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "Problemas com racionais",
+   "habilidade": "EF07MA12 (com EF07MA11). Resolver problemas com as operações de números racionais.",
+   "atividade_por_nivel": {
+    "apoio": "compras com decimais no encarte (somar preços e calcular troco).",
+    "caminho": "receita multiplicada por 1,5 e por 1/2; somar e subtrair frações com o desenho.",
+    "avancando": "problema com frações e decimais juntos em várias etapas."
+   },
+   "questoes": [
+    "N7-MT-071",
+    "N7-MT-072",
+    "N7-MT-073",
+    "N7-MT-074",
+    "N7-MT-075"
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "Porcentagem",
+   "habilidade": "EF07MA02. Resolver problemas de porcentagem, com acréscimos e decréscimos simples.",
+   "atividade_por_nivel": {
+    "apoio": "10%, 50% e 25% de valores redondos com o quadro \"100% é o todo\".",
+    "caminho": "preço com desconto e com acréscimo em encartes.",
+    "avancando": "qual porcentagem de desconto foi dada se o preço caiu de 80 para 60 reais?"
+   },
+   "questoes": [
+    "N7-MT-081",
+    "N7-MT-082",
+    "N7-MT-083",
+    "N7-MT-084",
+    "N7-MT-085"
+   ]
+  },
+  {
+   "numero": 9,
+   "titulo": "Letras no lugar de números",
+   "habilidade": "EF07MA13 (com EF07MA16). Usar letras para representar números e reconhecer expressões equivalentes.",
+   "atividade_por_nivel": {
+    "apoio": "escrever com letras frases como \"o dobro de um número\" e \"um número mais 7\".",
+    "caminho": "preço de x cadernos e y canetas; valor da expressão para valores dados.",
+    "avancando": "mostrar, com o retângulo dividido, que 3(x + 2) e 3x + 6 são equivalentes."
+   },
+   "questoes": [
+    "N7-MT-091",
+    "N7-MT-092",
+    "N7-MT-093",
+    "N7-MT-094",
+    "N7-MT-095"
+   ]
+  },
+  {
+   "numero": 10,
+   "titulo": "Sequências e expressões",
+   "habilidade": "EF07MA15 (com EF07MA14). Usar expressões algébricas para descrever a regularidade de sequências.",
+   "atividade_por_nivel": {
+    "apoio": "figuras de bolinhas que crescem: desenhar a próxima e contar.",
+    "caminho": "escrever a expressão do termo de posição n e calcular o 10º termo.",
+    "avancando": "dizer se a sequência é recursiva ou não e comparar duas expressões para a mesma sequência."
+   },
+   "questoes": [
+    "N7-MT-101",
+    "N7-MT-102",
+    "N7-MT-103",
+    "N7-MT-104",
+    "N7-MT-105"
+   ]
+  },
+  {
+   "numero": 11,
+   "titulo": "Equações do 1º grau",
+   "habilidade": "EF07MA18. Resolver problemas que levem a equações do 1º grau.",
+   "atividade_por_nivel": {
+    "apoio": "balança de dois pratos desenhada com pacotes e pesos; \"quanto pesa cada pacote?\".",
+    "caminho": "\"pensei num número\" traduzido em equação e resolvido.",
+    "avancando": "montar a equação de um problema de idades ou de perímetro e conferir a resposta."
+   },
+   "questoes": [
+    "N7-MT-111",
+    "N7-MT-112",
+    "N7-MT-113",
+    "N7-MT-114",
+    "N7-MT-115"
+   ]
+  },
+  {
+   "numero": 12,
+   "titulo": "Proporcionalidade",
+   "habilidade": "EF07MA17. Resolver problemas com grandezas direta ou inversamente proporcionais.",
+   "atividade_por_nivel": {
+    "apoio": "receita para o dobro e o triplo de pessoas numa tabela.",
+    "caminho": "decidir se é direta ou inversa e resolver (velocidade e tempo, pintores e dias).",
+    "avancando": "problema com escala de mapa e com consumo de combustível."
+   },
+   "questoes": [
+    "N7-MT-121",
+    "N7-MT-122",
+    "N7-MT-123",
+    "N7-MT-124",
+    "N7-MT-125"
+   ]
+  },
+  {
+   "numero": 13,
+   "titulo": "Paralelas cortadas por transversal",
+   "habilidade": "EF07MA23. Verificar relações entre ângulos formados por paralelas cortadas por transversal.",
+   "atividade_por_nivel": {
+    "apoio": "desenhar duas paralelas e uma transversal; medir os 8 ângulos com transferidor.",
+    "caminho": "achar ângulos desconhecidos usando os iguais e os que somam 180°.",
+    "avancando": "problemas com ângulos dados em expressões (2x e x + 30)."
+   },
+   "questoes": [
+    "N7-MT-131",
+    "N7-MT-132",
+    "N7-MT-133",
+    "N7-MT-134",
+    "N7-MT-135"
+   ]
+  },
+  {
+   "numero": 14,
+   "titulo": "Triângulos",
+   "habilidade": "EF07MA24. Construir triângulos, ver quando existem e usar a soma dos ângulos internos.",
+   "atividade_por_nivel": {
+    "apoio": "tentar montar triângulos com canudos de vários tamanhos e anotar quais fecham.",
+    "caminho": "calcular o terceiro ângulo de triângulos e classificar pelos lados e ângulos.",
+    "avancando": "explicar por que um triângulo não pode ter dois ângulos retos."
+   },
+   "questoes": [
+    "N7-MT-141",
+    "N7-MT-142",
+    "N7-MT-143",
+    "N7-MT-144",
+    "N7-MT-145"
+   ]
+  },
+  {
+   "numero": 15,
+   "titulo": "Polígonos regulares e ângulos",
+   "habilidade": "EF07MA27. Calcular medidas de ângulos internos de polígonos regulares.",
+   "atividade_por_nivel": {
+    "apoio": "dividir polígonos em triângulos a partir de um vértice e contar.",
+    "caminho": "soma dos ângulos internos e o ângulo de cada vértice no polígono regular.",
+    "avancando": "quais polígonos regulares cobrem o chão sem buracos? Testar com 360°."
+   },
+   "questoes": [
+    "N7-MT-151",
+    "N7-MT-152",
+    "N7-MT-153",
+    "N7-MT-154",
+    "N7-MT-155"
+   ]
+  },
+  {
+   "numero": 16,
+   "titulo": "Simetria no plano cartesiano",
+   "habilidade": "EF07MA20 (com EF07MA19). Representar figuras simétricas por reflexão em relação aos eixos e ampliar figuras.",
+   "atividade_por_nivel": {
+    "apoio": "espelhar figuras na malha quadriculada com um eixo desenhado.",
+    "caminho": "refletir pontos e polígonos em relação aos eixos x e y e dar as novas coordenadas.",
+    "avancando": "multiplicar as coordenadas por 2 e comparar lados e ângulos da figura nova."
+   },
+   "questoes": [
+    "N7-MT-161",
+    "N7-MT-162",
+    "N7-MT-163",
+    "N7-MT-164",
+    "N7-MT-165"
+   ]
+  },
+  {
+   "numero": 17,
+   "titulo": "Circunferência e o número π",
+   "habilidade": "EF07MA33 (com EF07MA22). Reconhecer π e os elementos da circunferência.",
+   "atividade_por_nivel": {
+    "apoio": "com o compasso, traçar circunferências e marcar centro, raio e diâmetro.",
+    "caminho": "medir o contorno de tampas com barbante e dividir pelo diâmetro.",
+    "avancando": "calcular o comprimento de pistas e rodas e explicar por que a razão é sempre a mesma."
+   },
+   "questoes": [
+    "N7-MT-171",
+    "N7-MT-172",
+    "N7-MT-173",
+    "N7-MT-174",
+    "N7-MT-175"
+   ]
+  },
+  {
+   "numero": 18,
+   "titulo": "Áreas de triângulos e quadriláteros",
+   "habilidade": "EF07MA31 (com EF07MA32). Calcular áreas de triângulos e quadriláteros, inclusive por decomposição.",
+   "atividade_por_nivel": {
+    "apoio": "contar quadradinhos na malha e recortar o retângulo pela diagonal.",
+    "caminho": "área do paralelogramo, do triângulo e do trapézio com as medidas.",
+    "avancando": "área de uma planta baixa em L decompondo em retângulos."
+   },
+   "questoes": [
+    "N7-MT-181",
+    "N7-MT-182",
+    "N7-MT-183",
+    "N7-MT-184",
+    "N7-MT-185"
+   ]
+  },
+  {
+   "numero": 19,
+   "titulo": "Probabilidade por frequência",
+   "habilidade": "EF07MA34. Planejar experimentos aleatórios e estimar a probabilidade pela frequência.",
+   "atividade_por_nivel": {
+    "apoio": "lançar uma moeda 20 vezes em dupla e anotar os resultados.",
+    "caminho": "juntar os resultados da turma e comparar a frequência com 1/2.",
+    "avancando": "lançar uma tampinha 50 vezes e estimar a chance de cair de boca para cima."
+   },
+   "questoes": [
+    "N7-MT-191",
+    "N7-MT-192",
+    "N7-MT-193",
+    "N7-MT-194",
+    "N7-MT-195"
+   ]
+  },
+  {
+   "numero": 20,
+   "titulo": "Média e gráfico de setores",
+   "habilidade": "EF07MA37 (com EF07MA35). Interpretar e construir gráficos de setores e usar a média.",
+   "atividade_por_nivel": {
+    "apoio": "ler um gráfico de setores dos gastos de uma família: maior e menor parte.",
+    "caminho": "transformar porcentagens em ângulos (25% = 90°) e montar o gráfico da turma.",
+    "avancando": "calcular a média de chuva de um semestre e discutir se ela representa bem os meses."
+   },
+   "questoes": [
+    "N7-MT-201",
+    "N7-MT-202",
+    "N7-MT-203",
+    "N7-MT-204",
+    "N7-MT-205"
+   ]
+  }
+ ]
+}

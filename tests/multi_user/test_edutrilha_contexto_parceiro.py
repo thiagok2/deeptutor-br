@@ -20,7 +20,7 @@ PARCEIRO = "parceiro-de-matem-tica-9-ano"
 def _ficha():
     turmas = (
         Turma(T9, "9º A", "ENSINO_FUNDAMENTAL", "9º ano", "e1", "", False, (Faixa("MT", "2", "Básico", None, 3),)),
-        Turma(T7, "7º A", "ENSINO_FUNDAMENTAL", "7º ano", "e1", "", False, (Faixa("MT", "2", "Básico", None, 3),)),
+        Turma(T7, "1ª A", "ENSINO_MEDIO", "1ª série", "e1", "", False, (Faixa("MT", "2", "Básico", None, 3),)),
         Turma(TMISTA, "9º B", "ENSINO_FUNDAMENTAL", "9º ano", "e1", "", False,
               (Faixa("MT", "2", "Básico", None, 1), Faixa("LP", "2", "Básico", None, 1))),
     )
@@ -48,7 +48,7 @@ def test_turma_com_dois_componentes_sem_estacao_fica_sem_parceiro():
 
 
 def test_sem_par_no_mapa_ou_sem_turma():
-    assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T7, "MT", "2")) is None  # 7º ano ainda não tem
+    assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T7, "MT", "2")) is None  # ensino médio ainda não tem (o 7º ano ganhou parceiro na spec 20261227-1700)
     assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T9, "CN", "2")) is None  # Ciências ainda não tem
     assert parceiro.parceiro_da_selecao(None, Selecao(T9)) is None
     assert parceiro.parceiro_da_selecao(_ficha(), Selecao()) is None

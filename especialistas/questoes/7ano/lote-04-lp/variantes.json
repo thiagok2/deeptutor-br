@@ -1,0 +1,21 @@
+[
+  {
+    "chave": "lp085",
+    "id": "N7-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "7º ano",
+    "descritor_codigo": "EF69LP44",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na casa de Dona Ivone, em Palmeira dos Índios, ninguém come antes de todos se sentarem. Davi, o neto que mora em Recife,\n  achava graça dessa regra: na casa dele, cada um almoça no sofá, de olho no celular. Neste ano, quando voltou das férias,\n  foi Davi quem passou a chamar os pais para a mesa na hora do jantar.",
+    "enunciado": "Que visão de mundo o texto sugere?",
+    "alternativas": [
+      "Quem mora em cidade grande não gosta de comer junto com a família",
+      "As regras da avó são antiquadas, e Davi estava certo em rir delas",
+      "Davi passa a valorizar a refeição em família de que antes achava graça",
+      "Davi passa a preferir a comida da avó à comida de Recife"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF69LP44 (nível 3: avançando). O texto não diz o que Davi sente, mas a mudança de atitude no fim mostra que ele passou a dar valor ao costume da avó (C). B fica só no começo da história e ignora a mudança. A transforma o caso de uma família numa regra geral. D desloca a mudança para a comida, de que o texto não fala."
+  }
+]

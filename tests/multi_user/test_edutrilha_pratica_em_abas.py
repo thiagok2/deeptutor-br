@@ -5,11 +5,11 @@ from __future__ import annotations
 from deeptutor.edutrilha.pratica import anos, repositorio
 
 
-def test_anos_com_pratica_hoje_terceiro_ao_quinto_oitavo_e_nono():
+def test_anos_com_pratica_hoje_terceiro_ao_quinto_setimo_ao_nono():
     assert anos.ano_tem_pratica("9º ano") and anos.ano_tem_pratica("9º Ano A") and anos.ano_tem_pratica("9")
     assert anos.ano_tem_pratica("5º ano") and anos.ano_tem_pratica("5º Ano B")  # spec 20261227-1700, tarefa 19
-    assert anos.ano_tem_pratica("4º ano") and anos.ano_tem_pratica("3º ano") and anos.ano_tem_pratica("8º ano")  # spec 20261227-1700, tarefa 26
-    assert not anos.ano_tem_pratica("7º ano") and not anos.ano_tem_pratica("") and not anos.ano_tem_pratica(None)
+    assert anos.ano_tem_pratica("4º ano") and anos.ano_tem_pratica("3º ano") and anos.ano_tem_pratica("8º ano") and anos.ano_tem_pratica("7º ano")  # spec 20261227-1700, tarefa 26
+    assert not anos.ano_tem_pratica("6º ano") and not anos.ano_tem_pratica("") and not anos.ano_tem_pratica(None)
     assert not anos.ano_tem_pratica("19º")  # número inteiro, não prefixo
     assert repositorio.tem_pratica({"ano_escolar": "9º ano"}) and not repositorio.tem_pratica(None)
 
@@ -30,9 +30,9 @@ def test_a_turma_da_home_traz_o_campo_pratica():
                                tipo_vinculo="", faixas=[])
 
     ficha = SimpleNamespace(nome_exibicao="P", cargo="", especialidade="", demonstracao=False, atual=True, escolas=[],
-                            turmas=[turma("t9", "9º ano"), turma("t7", "7º ano")])
+                            turmas=[turma("t9", "9º ano"), turma("t2", "2º ano")])
     dados = _ficha_dict(ficha)
-    assert [(t["id"], t["pratica"]) for t in dados["turmas"]] == [("t9", True), ("t7", False)]
+    assert [(t["id"], t["pratica"]) for t in dados["turmas"]] == [("t9", True), ("t2", False)]
 
 
 def test_tipo_do_ano_spec_1700():
