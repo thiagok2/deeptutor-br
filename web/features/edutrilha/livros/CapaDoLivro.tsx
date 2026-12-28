@@ -17,11 +17,31 @@ const VISUAL: Record<TipoDoLivro | "padrao", { icone: LucideIcon; fundo: string;
 };
 
 /** `cartao`: capa de 52×64 com etiqueta; `icone`: quadrado de 40 px, para caber onde hoje vai o ícone. */
-export function CapaDoLivro({ ficha, formato = "cartao" }: { ficha: FichaDoLivro; formato?: "cartao" | "icone" }) {
+export function CapaDoLivro({
+  ficha,
+  formato = "cartao",
+  imagem,
+}: {
+  ficha: FichaDoLivro;
+  formato?: "cartao" | "icone";
+  /** Spec 20261228-1625-capa-por-ia (R4.1): com a capa gerada, a miniatura mostra a imagem. */
+  imagem?: string | null;
+}) {
   const visual = VISUAL[ficha.tipo ?? "padrao"];
   const Icone = visual.icone;
   const etiqueta = etiquetaDaFicha(ficha);
   const titulo = [ficha.tipo ? ROTULO_DO_TIPO[ficha.tipo] : "Livro", etiqueta].filter(Boolean).join(" · ");
+  if (imagem && formato === "cartao") {
+    return (
+      <span
+        data-capa="imagem"
+        title={titulo}
+        className="relative block h-16 w-12 shrink-0 overflow-hidden rounded-r-md rounded-l-sm shadow-[0_6px_14px_-8px_rgba(30,58,138,0.5),inset_3px_0_0_rgba(15,23,42,0.12)]"
+      >
+        <img src={imagem} alt="" className="h-full w-full object-cover" />
+      </span>
+    );
+  }
   if (formato === "icone") {
     return (
       <span

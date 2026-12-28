@@ -1187,6 +1187,7 @@ function BookPageInner() {
                     page={selectedPage}
                     bookId={detail?.book.id}
                     bookLanguage={detail?.book.language}
+                    livroDaAbertura={detail?.book}
                     loading={!!compilingPageId && compilingPageId === selectedPage?.id}
                     onRegenerateBlock={
                       canEditBook ? block => void handleRegenerateBlock(block) : undefined

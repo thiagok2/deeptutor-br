@@ -9,6 +9,8 @@ import { PenLine, X } from "lucide-react";
 import { useState, type FormEvent } from "react";
 
 import { useVeTudo } from "../SoAdmin";
+import type { CapaGerada } from "./capa";
+import { CapaNaFicha } from "./CapaNaFicha";
 import { ROTULO_DO_TIPO, salvarFicha, type FichaDoLivro } from "./ficha";
 
 const CAMPO =
@@ -19,11 +21,16 @@ export function BotaoDaFicha({
   ficha,
   onSalvo,
   variante = "icone",
+  capa,
+  onCapa,
 }: {
   bookId: string;
   ficha: FichaDoLivro;
   onSalvo: (ficha: FichaDoLivro) => void;
   variante?: "icone" | "texto";
+  /** Spec 20261228-1625-capa-por-ia: com `capa` (mesmo null), o modal ganha a seção da capa. */
+  capa?: CapaGerada | null;
+  onCapa?: (capa: CapaGerada | null) => void;
 }) {
   const admin = useVeTudo();
   const [aberta, setAberta] = useState(false);
@@ -54,6 +61,8 @@ export function BotaoDaFicha({
         <ModalDaFicha
           bookId={bookId}
           ficha={ficha}
+          capa={capa}
+          onCapa={onCapa}
           fechar={() => setAberta(false)}
           onSalvo={(nova) => {
             onSalvo(nova);
@@ -70,15 +79,21 @@ function ModalDaFicha({
   ficha,
   fechar,
   onSalvo,
+  capa,
+  onCapa,
 }: {
   bookId: string;
   ficha: FichaDoLivro;
+  capa?: CapaGerada | null;
+  onCapa?: (capa: CapaGerada | null) => void;
   fechar: () => void;
   onSalvo: (ficha: FichaDoLivro) => void;
 }) {
   const [campos, setCampos] = useState<FichaDoLivro>(ficha);
   const [salvando, setSalvando] = useState(false);
   const [erro, setErro] = useState("");
+  const [gerandoCapa, setGerandoCapa] = useState(false);
+  const ocupado = salvando || gerandoCapa;
   const mudar = (nome: keyof FichaDoLivro) => (valor: string) =>
     setCampos((atual) => ({ ...atual, [nome]: valor || undefined }));
 
@@ -102,7 +117,7 @@ function ModalDaFicha({
       aria-modal="true"
       aria-label="Ficha do livro"
       onClick={() => {
-        if (!salvando) fechar();
+        if (!ocupado) fechar();
       }}
     >
       <form
@@ -115,7 +130,7 @@ function ModalDaFicha({
           <button
             type="button"
             onClick={fechar}
-            disabled={salvando}
+            disabled={ocupado}
             aria-label="Fechar"
             className="rounded-md p-1 text-[var(--muted-foreground)] hover:bg-[var(--background)] disabled:opacity-40"
           >
@@ -157,13 +172,16 @@ function ModalDaFicha({
             </label>
           </div>
         </div>
+        {capa !== undefined ? (
+          <CapaNaFicha bookId={bookId} capa={capa} onMudou={(nova) => onCapa?.(nova)} onOcupado={setGerandoCapa} />
+        ) : null}
         {erro ? (
           <p role="alert" className="mt-3 text-[12.5px] text-[var(--destructive)]">
             {erro}
           </p>
         ) : null}
         <div className="mt-5 flex justify-end gap-2">
-          <button type="button" onClick={fechar} disabled={salvando} className="rounded-lg px-3 py-1.5 text-[13px] text-[var(--muted-foreground)] hover:bg-[var(--muted)]">
+          <button type="button" onClick={fechar} disabled={ocupado} className="rounded-lg px-3 py-1.5 text-[13px] text-[var(--muted-foreground)] hover:bg-[var(--muted)]">
             Cancelar
           </button>
           <button type="submit" disabled={salvando} className="rounded-lg bg-[#2563eb] px-3 py-1.5 text-[13px] font-semibold text-white hover:bg-[#1d4ed8] disabled:opacity-60">

@@ -31,6 +31,7 @@ import Tooltip from "@/shared/ui/Tooltip";
 import BlockRenderer from "./blocks/BlockRenderer";
 import type { QuizAttemptArgs } from "./blocks/QuizBlock";
 import PageOutlineNav from "./PageOutlineNav";
+import { CapaNaAbertura } from "@/features/edutrilha/livros/CapaNaAbertura";
 
 const INSERTABLE_TYPES: BlockType[] = [
   "text",
@@ -102,6 +103,8 @@ export interface PageReaderProps {
   loading?: boolean;
   bookId?: string;
   bookLanguage?: string;
+  /** fork (EduTrilha): o livro, para a capa na abertura (spec 20261228-1625-capa-por-ia, R4.2). */
+  livroDaAbertura?: { id: string; title?: string; metadata?: Record<string, unknown> | null } | null;
   // ── Chapter navigation ──
   previousPage?: Page | null;
   nextPage?: Page | null;
@@ -138,6 +141,7 @@ export default function PageReader({
   loading = false,
   bookId,
   bookLanguage,
+  livroDaAbertura,
   previousPage,
   nextPage,
   onNavigate,
@@ -587,7 +591,8 @@ export default function PageReader({
             )}
           </div>
         ) : (
-          <article className="mx-auto flex w-full max-w-[78ch] flex-col gap-6 [&>:first-child]:mt-0">
+          <article className="et-folha-livro mx-auto flex w-full max-w-[calc(78ch+8rem)] flex-col gap-6 [&>:first-child]:mt-0">
+            {page.content_type === "overview" && <CapaNaAbertura book={livroDaAbertura} />}
             {hasFailedBlocks && (
               <div className="rounded-2xl border border-amber-300/70 bg-amber-50 px-4 py-3 text-sm text-amber-950 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-amber-100">
                 <div className="mb-2 flex items-center justify-between gap-3">

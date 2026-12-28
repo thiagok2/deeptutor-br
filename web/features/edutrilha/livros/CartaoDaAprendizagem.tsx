@@ -13,6 +13,7 @@ import { useTranslation } from "react-i18next";
 import { ProgressRing } from "@/components/space/learning/ProgressRing";
 import { formatRelativeTime } from "@/lib/relative-time";
 
+import { capaGerada, enderecoDaCapa, type CapaGerada } from "./capa";
 import { CapaDoLivro } from "./CapaDoLivro";
 import { fichaDoLivro, linhaDaFicha, type FichaDoLivro } from "./ficha";
 import { BotaoDaFicha } from "./FichaDoLivro";
@@ -58,6 +59,10 @@ export function CartaoDaAprendizagem({
   const [salva, setSalva] = useState<FichaDoLivro | null>(null);
   const ficha = doCartao ? fichaDoLivro(salva ? { ...doCartao.metadata, edutrilha_ficha: salva } : doCartao.metadata) : null;
   const linha = ficha ? linhaDaFicha(ficha) : "";
+  // Spec 20261228-1625-capa-por-ia (R4.1): a capa gerada aparece na miniatura do cartão.
+  const [capaNova, setCapaNova] = useState<{ capa: CapaGerada | null } | null>(null);
+  const capa = doCartao ? (capaNova ? capaNova.capa : capaGerada(doCartao.metadata)) : null;
+  const imagem = doCartao ? enderecoDaCapa(doCartao.id, capa) : null;
 
   return (
     <div className="group flex h-full rounded-2xl border border-[#dbe6fb] bg-gradient-to-br from-white to-[#f3f7ff] shadow-[0_8px_24px_-20px_rgba(30,58,138,0.35)] transition hover:-translate-y-0.5 hover:border-[#2563eb]/40 hover:shadow-[0_12px_30px_-18px_rgba(37,99,235,0.45)] dark:border-[#1e3a8a]/40 dark:from-[#1e3a8a]/20 dark:to-[#1e3a8a]/5">
@@ -68,7 +73,7 @@ export function CartaoDaAprendizagem({
         className="flex min-h-[96px] min-w-0 flex-1 items-center gap-4 rounded-2xl px-4 py-3.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#2563eb]"
       >
         {ficha ? (
-          <CapaDoLivro ficha={ficha} />
+          <CapaDoLivro ficha={ficha} imagem={imagem} />
         ) : (
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#dbe7fd] text-[#1d4ed8] dark:bg-[#1e3a8a]/40 dark:text-[#bfd3ff]">
             {icon}
@@ -92,7 +97,7 @@ export function CartaoDaAprendizagem({
       </Link>
       {doCartao && ficha ? (
         <div className="flex shrink-0 items-start py-2 pr-2">
-          <BotaoDaFicha bookId={doCartao.id} ficha={ficha} onSalvo={setSalva} />
+          <BotaoDaFicha bookId={doCartao.id} ficha={ficha} onSalvo={setSalva} capa={capa} onCapa={(nova) => setCapaNova({ capa: nova })} />
         </div>
       ) : null}
     </div>
