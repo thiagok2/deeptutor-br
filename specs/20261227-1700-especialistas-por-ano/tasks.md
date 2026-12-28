@@ -227,5 +227,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 - [ ] 31. Conferência na tela por você (uma turma de cada tipo) e rodada completa de pytest, vitest e tsc.
   - Parte automática em 28/12: pytest `-k edutrilha` 572 ok (3 pulados); tsc limpo; vitest 2074 ok e 3 falhas que já
     existiam (sidebar-lazy-history e 2 de chat-messages, registradas desde a spec 20261224-1643). Falta a conferência na tela.
-- [ ] 32. Commits por entrega (com ok). DDL de produção (`uso_ddl.sql`), sementes, questões, bases e parceiros em produção:
-  só com ok, depois do deploy.
+- [x] 32. Commits por entrega (com ok). DDL de produção (`uso_ddl.sql`), sementes, questões, bases e parceiros em produção:
+  só com ok, depois do deploy. **Feita em 28/12, com ok:** almas do 9º (`scripts/publicar_almas.py`); `uso_ddl.sql` e
+  1.186 questões (3º–8º e 5º; `scripts/copiar_questoes_prod.py`, só insert); deploy da imagem 734072888 (rollback
+  `rollback-20261228` e cópia do volume no servidor); 16 bases e 17 parceiros (`scripts/publicar_producao.py`), entre eles
+  o de LP do 9º com o id do mapa, que faltava em produção. Falta a conferência na tela (31).
