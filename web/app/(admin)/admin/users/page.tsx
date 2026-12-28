@@ -23,6 +23,7 @@ import { LearnerProfileEditor } from "@/features/multi-user/components/LearnerPr
 import { GuardianRelationshipsEditor } from "@/features/multi-user/components/GuardianRelationshipsEditor";
 import { UserAvatar } from "@/components/UserAvatar";
 import { DisableAccountButton } from "@/features/edutrilha/DisableAccountButton";
+import { RedefinirSenhaButton } from "@/features/edutrilha/RedefinirSenhaButton"; // Fork (EduTrilha)
 import { displayName } from "@/features/edutrilha/display-name";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { filterUsersByQuery } from "@/lib/admin-users";
@@ -668,6 +669,7 @@ export default function AdminUsersPage() {
                                 )}
                               </button>
                             </Tooltip>
+                            {/* Fork (EduTrilha) */}<RedefinirSenhaButton username={user.username} name={displayName(user)} isSelf={isSelf} linked={Boolean(user.linked)} />
                             <DisableAccountButton
                               username={user.username}
                               name={displayName(user)}
