@@ -276,8 +276,8 @@ def test_niveis_so_no_ano_leve(monkeypatch):
     assert api_professor._niveis_da_turma("t", {"ano_escolar": "5º ano"}) is None
 
 
-def test_4_ano_tem_alma_leve_mapa_e_20_quinzenas():
-    """Tarefa 25 (4º ano): alma do modelo leve, entrada no mapa e 20 quinzenas com os 3 níveis."""
+def test_anos_leves_tem_alma_leve_mapa_e_20_quinzenas():
+    """Tarefa 25 (4º e 3º ano): alma do modelo leve, entrada no mapa e 20 quinzenas com os 3 níveis."""
     from pathlib import Path
 
     from deeptutor.edutrilha.contexto import parceiro
@@ -287,8 +287,10 @@ def test_4_ano_tem_alma_leve_mapa_e_20_quinzenas():
     mapa = parceiro._mapa()
     assert mapa[("MT", "4")] == "parceiro-de-matem-tica-4-ano"
     assert mapa[("LP", "4")] == "parceiro-de-l-ngua-portuguesa-4-ano"
+    assert mapa[("MT", "3")] == "parceiro-de-matem-tica-3-ano"
+    assert mapa[("LP", "3")] == "parceiro-de-l-ngua-portuguesa-3-ano"
     raiz = Path(__file__).resolve().parents[2] / "especialistas" / "almas" / "geradas"
-    for nome, sigla in (("mt-4ano.md", "MT"), ("lp-4ano.md", "LP")):
+    for nome, sigla in (("mt-4ano.md", "MT"), ("lp-4ano.md", "LP"), ("mt-3ano.md", "MT"), ("lp-3ano.md", "LP")):
         texto = (raiz / nome).read_text(encoding="utf-8")
         assert "Versão preliminar, ainda não validada" in texto and "{{" not in texto
         assert "Precisa de apoio" in texto and "estações" in texto  # explica que não há estações

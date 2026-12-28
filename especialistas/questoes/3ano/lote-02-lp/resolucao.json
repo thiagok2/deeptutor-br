@@ -1,0 +1,356 @@
+{
+ "lp023": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "grafia correta: quilo (qu antes de i)"
+ },
+ "lp024": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "grafia correta: fogueira (gu antes de e)"
+ },
+ "lp032": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "texto todo trata de cuidados com os dentes"
+ },
+ "lp045": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "galinha, ninho, banho: todas com nh"
+ },
+ "lp051": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "asas, faz mel, mora na colmeia"
+ },
+ "lp052": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "molhado com guarda-chuva guardado: choveu e nao usou"
+ },
+ "lp064": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "frase interrogativa (Quando...)"
+ },
+ "lp065": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "pontuacao muda o sentido: informa, pergunta, surpresa"
+ },
+ "lp094": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "retomada do caranguejo (garras/pincas)"
+ },
+ "lp111": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "quadrinho 2: pula na poca"
+ },
+ "lp112": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "maos na cintura olhando roupa suja: brava"
+ },
+ "lp113": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "balao de nuvem = pensamento"
+ },
+ "lp114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "humor: menino busca a bolinha no lugar do cachorro"
+ },
+ "lp115": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "pula animado quando a prova e adiada: fingia doenca"
+ },
+ "lp121": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "chutou e o verbo/acao"
+ },
+ "lp122": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "A gata dormiu no sofa"
+ },
+ "lp123": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "gostoso e quentinho caracterizam o bolo"
+ },
+ "lp124": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cantam e a unica acao"
+ },
+ "lp125": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mudam os adjetivos e a imagem do cachorro"
+ },
+ "lp131": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Na lagoa"
+ },
+ "lp132": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "historia gira em torno de Zeca"
+ },
+ "lp133": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Zeca nao recebeu convite"
+ },
+ "lp134": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "tartaruga avisou, coruja pediu desculpas e mandou convite"
+ },
+ "lp135": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "tartaruga ajudou a resolver"
+ },
+ "lp141": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "sofa com acento agudo no a"
+ },
+ "lp142": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cafe com acento agudo no e"
+ },
+ "lp143": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "pai do pai = avo com circunflexo"
+ },
+ "lp144": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "jacare e pa tem acento"
+ },
+ "lp145": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "grupo 1 oxitonas, grupo 2 paroxitonas (simplificado)"
+ },
+ "lp151": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "namorador/cantador"
+ },
+ "lp152": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "dança forro na feira"
+ },
+ "lp153": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "namorador, cantador, fervor"
+ },
+ "lp154": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cordel: recitado com ritmo e rima"
+ },
+ "lp155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "bode com comportamento humano"
+ },
+ "lp161": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "100 mudas"
+ },
+ "lp162": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "No sabado de manha"
+ },
+ "lp163": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "noticia: informar fato da cidade"
+ },
+ "lp164": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "aspas marcam fala exata de Clara"
+ },
+ "lp165": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "aponta falta de torneira e pede cuidado da prefeitura"
+ },
+ "lp171": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "suco de caju"
+ },
+ "lp172": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "anuncio: convencer a comprar"
+ },
+ "lp173": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "gotinhas indicam suco gelado e desejo"
+ },
+ "lp174": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Peça ja! e chamada a acao"
+ },
+ "lp175": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "apelo a identidade/gosto regional para convencer"
+ },
+ "lp181": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "dia 5: raiz branca"
+ },
+ "lp182": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "tres feijoes"
+ },
+ "lp183": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "mostrar mudancas ao longo do tempo"
+ },
+ "lp184": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "casca rachou no dia 3, antes das demais opcoes"
+ },
+ "lp185": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "conclusao = o que se aprendeu"
+ },
+ "lp191": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "bor-bo-le-ta = 4"
+ },
+ "lp192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "sol = 1 silaba"
+ },
+ "lp193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ma-ca-co = 3"
+ },
+ "lp194": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ca-DEI-ra"
+ },
+ "lp195": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "LAM-pa-da proparoxitona"
+ },
+ "lp201": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "cavar buracos so no texto 2"
+ },
+ "lp202": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "goma de mandioca"
+ },
+ "lp203": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "ambos falam do sabia"
+ },
+ "lp204": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "texto 1 geral, texto 2 relato da crianca"
+ },
+ "lp205": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "moradores protegem ovos que tartarugas botam"
+ }
+}

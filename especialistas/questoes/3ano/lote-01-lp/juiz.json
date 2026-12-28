@@ -1,0 +1,402 @@
+{
+  "lp011": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp012": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp013": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp014": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp015": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp021": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp022": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp023": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Fácil demais para nível 2 (mais simples que os itens de nível 1, e 'bollo'/'bolho' não enganam): trocar por palavra com regra de contexto, ex.: 'Mamãe comprou um ___ de feijão' com quilo/qilo/kilo/quilu (gabarito quilo), ou reclassificar como nível 1/LEMBRAR."
+  },
+  "lp024": {
+    "mesmo_descritor": false,
+    "mesmo_nivel": false,
+    "mesmo_bloom": false,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Só pede achar as letras 'gu' na frase (busca visual, não regra de contexto): trocar por aplicação da regra g/gu, ex.: 'A ___ de São João' com fogeira/fogueira/foguera/fogera (gabarito fogueira), explicando na nota que antes de 'e' e 'i' o som de 'g' de 'gato' pede 'gu'."
+  },
+  "lp025": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp031": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Aprovada; sugestão: o São João da alternativa B não está no texto, então ajustar a nota para 'B fala só da fogueira, e o São João nem aparece'."
+  },
+  "lp032": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": false,
+    "motivo": "O texto-base já traz o título 'Escovar os dentes', e a pergunta pede o melhor título: tirar a linha do título do texto_base (ou perguntar o assunto principal)."
+  },
+  "lp033": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp034": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp035": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp041": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp042": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp043": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp044": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp045": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": false,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Achar a palavra sem 'lh/nh/ch' numa lista é localização simples, não análise de nível 3: reclassificar para nível 1/LEMBRAR ou trocar por tarefa de classificação, ex.: 'Em qual alternativa todas as palavras têm o mesmo dígrafo?' (ex.: palha, olho, telha)."
+  },
+  "lp051": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": false,
+    "adequado_3ano": true,
+    "motivo": "A nota diz que a formiga 'não tem asas', o que é falso (a tanajura tem asas): trocar por 'D não faz mel nem mora na colmeia'."
+  },
+  "lp052": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": false,
+    "adequado_3ano": true,
+    "motivo": "O gabarito 'esqueceu de abrir o guarda-chuva' é discutível, porque é normal fechar o guarda-chuva ao chegar: trocar C por 'Pegou chuva na rua' ou mudar o texto para 'com o guarda-chuva ainda dentro da mochila', e ajustar a nota."
+  },
+  "lp053": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp054": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp055": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp061": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp062": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp063": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp064": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": true,
+    "distratores_ok": false,
+    "adequado_3ano": true,
+    "motivo": "O enunciado entrega a resposta ('já que é uma pergunta'), mas sem essa pista 'Você vai à festa de Ana' também poderia ser afirmação: usar uma frase com palavra interrogativa ('Quando vai ser a festa de Ana') e perguntar só 'Qual sinal deve fechar a frase?'."
+  },
+  "lp065": {
+    "mesmo_descritor": false,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "A vírgula do vocativo não está em EF03LP07 (ponto final, interrogação, exclamação, dois-pontos e travessão): trocar por item com esses sinais, ex.: comparar 'Ana chegou.' / 'Ana chegou?' / 'Ana chegou!' e perguntar o que muda no sentido; ou mudar o descritor para um que inclua a vírgula."
+  },
+  "lp071": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp072": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp073": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp074": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp075": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp081": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Aprovada; sugestão: o 4 aparece como número de passo, então a nota pode dizer 'C é o número de um passo, não a quantidade de bananas'."
+  },
+  "lp082": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp083": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp084": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp085": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp091": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp092": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp093": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp094": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": false,
+    "adequado_3ano": true,
+    "motivo": "Gabarito discutível: o caranguejo também tem carapaça dura, e 'o bichinho' tende a retomar o último nome citado; além disso, B e D são o mesmo animal. Trocar por 'A dona do casco pesado cumprimentou o novo amigo', com as alternativas tartaruga, caranguejo, praia e onda."
+  },
+  "lp095": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp101": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp102": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp103": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp104": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  },
+  "lp105": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade no nível declarado; gabarito único, distratores plausíveis e nota com letras corretas."
+  }
+}

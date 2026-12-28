@@ -1,0 +1,154 @@
+[
+  {
+    "chave": "lp052",
+    "id": "N3-LP-052",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Lucas chegou da rua todo molhado. O guarda-chuva dele estava sequinho, guardado na mochila.",
+    "enunciado": "O que provavelmente aconteceu?",
+    "alternativas": [
+      "Fez muito sol.",
+      "Ele foi à praia.",
+      "Choveu e ele não usou o guarda-chuva.",
+      "Ele tomou banho de mangueira em casa."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 2: no caminho). Chegou da rua molhado, com o guarda-chuva seco na mochila: choveu e ele não o usou (C). B não combina com o guarda-chuva. A contradiz o \"molhado\". D contradiz \"chegou da rua\"."
+  },
+  {
+    "chave": "lp123",
+    "id": "N3-LP-123",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP09",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Vovó fez um bolo gostoso e quentinho.\"",
+    "enunciado": "Quais palavras dizem como era o bolo?",
+    "alternativas": [
+      "gostoso e quentinho",
+      "vovó e bolo",
+      "fez e bolo",
+      "bolo e quentinho"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP09 (nível 2: no caminho). \"Gostoso\" e \"quentinho\" são adjetivos: dizem como era o bolo (A). B são nomes. C mistura verbo e nome. D mistura um nome e um adjetivo."
+  },
+  {
+    "chave": "lp132",
+    "id": "N3-LP-132",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O menino e a pipa\n\nNo bairro do Jacintinho, Davi fez uma pipa azul. Quando ela subiu, a linha arrebentou e a pipa caiu no telhado da vizinha. Dona Lurdes pegou uma vassoura, empurrou a pipa e devolveu a Davi, que agradeceu muito.",
+    "enunciado": "Quem é a personagem principal da história?",
+    "alternativas": [
+      "Dona Lurdes",
+      "Davi",
+      "A vassoura",
+      "O bairro"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 1: precisa de apoio). A história gira em torno de Davi e da pipa dele (B). A ajuda a resolver o problema. C é um objeto. D é o lugar."
+  },
+  {
+    "chave": "lp133",
+    "id": "N3-LP-133",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A galinha Pintada\n\nNo sítio de Seu Mané, a galinha Pintada procurava seus pintinhos, que tinham sumido. Ela olhou no galinheiro e no curral. Por fim, achou os pintinhos dormindo dentro de uma bota velha.",
+    "enunciado": "Qual é o problema da história?",
+    "alternativas": [
+      "Seu Mané perdeu a bota.",
+      "A galinha estava doente.",
+      "O sítio pegou fogo.",
+      "Os pintinhos tinham sumido."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 2: no caminho). O conflito é o sumiço dos pintinhos (D). B e C não aparecem. A: a bota é onde eles estavam, ninguém a perdeu."
+  },
+  {
+    "chave": "lp152",
+    "id": "N3-LP-152",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "Qual destas palavras poderia terminar um verso novo, rimando com \"cantador\"?",
+    "alternativas": [
+      "calor",
+      "sertão",
+      "feira",
+      "céu"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 1: precisa de apoio). \"Calor\" termina com o mesmo som de \"cantador\" (A). B, C e D são palavras do cordel, mas não rimam com \"cantador\"."
+  },
+  {
+    "chave": "lp162",
+    "id": "N3-LP-162",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Feira de livros na escola\n\nNa quarta-feira à tarde, a Escola Estadual Rosalvo Ribeiro, em Penedo, fez uma feira de troca de livros. Cada aluno levou um livro usado e voltou para casa com outro.",
+    "enunciado": "Quando aconteceu a feira de livros?",
+    "alternativas": [
+      "No sábado de manhã",
+      "Na quarta-feira à tarde",
+      "Na segunda-feira",
+      "À noite"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP18 (nível 1: precisa de apoio). A notícia começa dizendo: \"Na quarta-feira à tarde\" (B). A, C e D não aparecem na notícia."
+  },
+  {
+    "chave": "lp182",
+    "id": "N3-LP-182",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+    "enunciado": "Quantos feijões foram colocados no copo?",
+    "alternativas": [
+      "3",
+      "5",
+      "8",
+      "1"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP24 (nível 1: precisa de apoio). O dia 1 diz: \"três feijões\" (A). B, C e D são números de dias, não de feijões."
+  },
+  {
+    "chave": "lp194",
+    "id": "N3-LP-194",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para achar a sílaba mais forte, a professora \"chamou\" a palavra de longe: \"ca-dei-ra!\"",
+    "enunciado": "Qual é a sílaba mais forte (tônica) de \"cadeira\"?",
+    "alternativas": [
+      "dei",
+      "ca",
+      "ra",
+      "todas iguais"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP06 (nível 2: no caminho). Chamando de longe, a força cai em \"dei\" (A). B e C são sílabas fracas. D ignora que toda palavra tem uma sílaba mais forte."
+  }
+]

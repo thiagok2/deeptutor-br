@@ -1,0 +1,202 @@
+{
+ "mt011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt023": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt043": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt061": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_3ano": true,
+  "motivo": "Nota de A ('erra a contagem e para 2 antes') não explica de onde vem o 22; trocar A por 23 com a nota 'A conta a partir do 18 incluindo-o (18, 19, 20, 21, 22, 23)'."
+ },
+ "mt074": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt103": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt104": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt112": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt114": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt123": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt124": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt133": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt134": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt135": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt142": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt152": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt153": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt154": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_3ano": true,
+  "motivo": "Nota de D ('erra a subtração das centenas') é vaga; reescrever como 'D conta para trás de 100 em 100 incluindo o 1 000 (1 000, 900, 800) e para no terceiro número'."
+ },
+ "mt155": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt165": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt183": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt192": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt193": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "adequado_3ano": true,
+  "motivo": "O gabarito (6) é igual ao valor da pega: quem lê só a coluna da pega acerta. Trocar a pergunta para 'bola do que corda': gabarito 8 (12 − 4), distratores 16 (soma), 12 (só a bola) e 3 (pipa − pega, coluna errada), e ajustar a nota."
+ },
+ "mt194": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ },
+ "mt204": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "adequado_3ano": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano."
+ }
+}

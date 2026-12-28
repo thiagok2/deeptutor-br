@@ -1,0 +1,474 @@
+{
+  "lp023": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp024": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp032": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp045": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp051": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp052": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Juntar duas pistas (chegou molhado + guarda-chuva seco na mochila) é inferência simples, não localização: mudar nivel para 2 (e ajustar 'nível 1' na nota para 'nível 2: no caminho')."
+  },
+  "lp064": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp065": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp094": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp111": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp112": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp113": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp114": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp115": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp121": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp122": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp123": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": false,
+    "motivo": "A alternativa D 'um e e' é confusa para quem está se alfabetizando: trocar D por 'bolo e quentinho' (meio certa, plausível) e ajustar a nota: 'D mistura um nome e um adjetivo'."
+  },
+  "lp124": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp125": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp131": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp132": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp133": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp134": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp135": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp141": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp142": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp143": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp144": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp145": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp151": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp152": {
+    "mesmo_descritor": false,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Localizar onde o bode dança é localização de informação explícita, não rima/ritmo do cordel: trocar por pergunta de rima de nível 1 (ex.: 'Qual palavra rima com cantador?' com fervor como gabarito e céu/feira/sertão como distratores) ou reclassificar para EF15LP03."
+  },
+  "lp153": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp154": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp155": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp161": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp162": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp163": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp164": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp165": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp171": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp172": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp173": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp174": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp175": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp181": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp182": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": false,
+    "adequado_3ano": true,
+    "motivo": "A nota diz 'D não aparece', mas '1' aparece no texto ('Dia 1'): corrigir para 'B, C e D são números de dias, não de feijões'."
+  },
+  "lp183": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp184": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp185": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp191": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp192": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp193": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp194": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "O texto-base já entrega a resposta ao escrever 'ca-DEI-ra' em maiúsculas: escrever 'ca-dei-ra' sem destaque (a professora chamou a palavra de longe) para que o aluno identifique a tônica."
+  },
+  "lp195": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp201": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp202": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp203": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp204": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  },
+  "lp205": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "distratores_ok": true,
+    "adequado_3ano": true,
+    "motivo": "Mede a habilidade declarada no nível certo, gabarito único e nota com letras corretas."
+  }
+}

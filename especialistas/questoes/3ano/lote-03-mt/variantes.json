@@ -1,0 +1,481 @@
+[
+  {
+    "chave": "mt011",
+    "id": "N3-MT-011",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na placa da estrada está escrito: Maceió, 1 250 metros.",
+    "enunciado": "Como se lê o número 1 250?",
+    "alternativas": [
+      "mil duzentos e cinquenta",
+      "cento e vinte e cinco",
+      "mil e vinte e cinco",
+      "doze mil e cinquenta"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA01 (nível 1: precisa de apoio). 1 250 tem 1 milhar, 2 centenas e 5 dezenas: mil duzentos e cinquenta (A). B lê só o 1, o 2 e o 5 como cento e vinte e cinco, ignorando o zero do fim. C troca as 2 centenas e 5 dezenas por 25 unidades. D lê \"12\" como doze mil."
+  },
+  {
+    "chave": "mt023",
+    "id": "N3-MT-023",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora escreveu no quadro: 5 milhares, 0 centenas, 8 dezenas e 2 unidades.",
+    "enunciado": "Que número é esse?",
+    "alternativas": [
+      "5 028",
+      "5 820",
+      "582",
+      "5 082"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA02 (nível 2: no caminho). 5 milhares (5 000) + 8 dezenas (80) + 2 unidades: 5 082, com zero nas centenas (D). B põe o 8 nas centenas. C esquece o zero das centenas e perde o milhar. A troca dezenas e unidades de lugar."
+  },
+  {
+    "chave": "mt043",
+    "id": "N3-MT-043",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na sala, a professora perguntou: \"Qual é o dobro de 7?\"",
+    "enunciado": "Qual é a resposta certa?",
+    "alternativas": [
+      "9",
+      "14",
+      "72",
+      "21"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA03 (nível 2: no caminho). O dobro de 7 é 7 + 7 = 14 (B). A soma 7 + 2. C escreve o 7 e o 2 juntos. D é o triplo (7 × 3)."
+  },
+  {
+    "chave": "mt061",
+    "id": "N3-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No ônibus havia 18 crianças. No ponto, subiram mais 6.",
+    "enunciado": "Quantas crianças estão no ônibus agora?",
+    "alternativas": [
+      "22",
+      "12",
+      "14",
+      "24"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 1: precisa de apoio). Acrescentar: 18 + 6 = 24 (D). B subtrai. C esquece o \"vai um\" (8 + 6 = 14, fica 4 e não leva a dezena). A erra a contagem e para 2 antes do resultado."
+  },
+  {
+    "chave": "mt074",
+    "id": "N3-MT-074",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um pacote tem 10 figurinhas. Rafa comprou 6 pacotes.",
+    "enunciado": "Quantas figurinhas Rafa comprou?",
+    "alternativas": [
+      "600",
+      "16",
+      "106",
+      "60"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA07 (nível 2: no caminho). 6 × 10 = 60 (D). B soma 10 + 6. C junta \"10\" e \"6\". A põe um zero a mais."
+  },
+  {
+    "chave": "mt103",
+    "id": "N3-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Bia guarda figurinhas numa caixa. Na segunda-feira ela tinha 4; na terça, 7; na quarta, 10; na quinta, 13. Ela ganha sempre a mesma quantidade por dia.",
+    "enunciado": "Quantas figurinhas Bia vai ter na sexta-feira?",
+    "alternativas": [
+      "16",
+      "15",
+      "18",
+      "14"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 2: no caminho). A cada dia ela ganha 3 (de 4 para 7, de 7 para 10): 13 + 3 = 16 (A). B soma 2. C soma 5. D soma 1."
+  },
+  {
+    "chave": "mt104",
+    "id": "N3-MT-104",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Observe a sequência: 100, 90, 80, ___, 60",
+    "enunciado": "Qual número está faltando?",
+    "alternativas": [
+      "50",
+      "75",
+      "90",
+      "70"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 2: no caminho). A sequência diminui de 10 em 10: depois do 80 vem 70, e depois o 60 (D). B diminui de 5. C soma 10 em vez de tirar. A pula o lugar vazio e continua depois do 60."
+  },
+  {
+    "chave": "mt112",
+    "id": "N3-MT-112",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na lousa está escrito: 5 + 5 = 8 + ___",
+    "enunciado": "Que número completa a igualdade?",
+    "alternativas": [
+      "10",
+      "2",
+      "18",
+      "3"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 1: precisa de apoio). 5 + 5 = 10; para 8 + ___ dar 10, falta 2 (B). A escreve o resultado do primeiro lado. C soma tudo. D conta 8, 9, 10, incluindo o 8, e acha 3."
+  },
+  {
+    "chave": "mt114",
+    "id": "N3-MT-114",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Ana tinha 20 balas e deu 5 para o irmão. Bia tem 18 balas e quer ficar com a mesma quantidade que Ana.",
+    "enunciado": "Quantas balas Bia precisa dar?",
+    "alternativas": [
+      "15",
+      "3",
+      "5",
+      "13"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 2: no caminho). Ana ficou com 20 − 5 = 15; Bia precisa de 18 − 3 = 15, então dá 3 (B). A é com quanto Ana ficou. C repete o que Ana deu. D tira 5 de 18."
+  },
+  {
+    "chave": "mt123",
+    "id": "N3-MT-123",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um caderno custa 7 reais. Ana pagou com uma nota de 10 reais.",
+    "enunciado": "Quanto Ana recebeu de troco?",
+    "alternativas": [
+      "2 reais",
+      "17 reais",
+      "7 reais",
+      "3 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 2: no caminho). Troco: 10 − 7 = 3 reais (D). B soma. C repete o preço. A conta 8, 9 a partir do 7 e para antes do 10."
+  },
+  {
+    "chave": "mt124",
+    "id": "N3-MT-124",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na feira, um quilo de banana custa 4 reais e um abacaxi custa 7 reais. Seu Pedro comprou os dois e pagou com uma nota de 20 reais.",
+    "enunciado": "Quanto Seu Pedro recebeu de troco?",
+    "alternativas": [
+      "11 reais",
+      "13 reais",
+      "16 reais",
+      "9 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 2: no caminho). A compra custou 4 + 7 = 11 reais; o troco é 20 − 11 = 9 reais (D). B desconta só o abacaxi. C desconta só a banana. A para no preço da compra e esquece o troco."
+  },
+  {
+    "chave": "mt133",
+    "id": "N3-MT-133",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A gincana da escola começou às 8h e terminou às 10h30.",
+    "enunciado": "Quanto tempo durou a gincana?",
+    "alternativas": [
+      "2 horas e meia",
+      "2 horas",
+      "3 horas e meia",
+      "30 minutos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA22 (nível 2: no caminho). De 8h a 10h são 2 horas; mais 30 minutos: 2 horas e meia (A). B esquece a meia hora. C conta as marcas 8, 9 e 10 como três horas. D olha só os minutos."
+  },
+  {
+    "chave": "mt134",
+    "id": "N3-MT-134",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O recreio começa às 9h30 e dura 20 minutos.",
+    "enunciado": "A que horas o recreio termina?",
+    "alternativas": [
+      "10h",
+      "9h10",
+      "9h50",
+      "11h30"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA22 (nível 2: no caminho). 9h30 + 20 minutos = 9h50 (C). B tira os 20 minutos em vez de somar. A arredonda para a hora cheia. D soma 2 horas."
+  },
+  {
+    "chave": "mt135",
+    "id": "N3-MT-135",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O passeio da turma começou às 8h15 e durou 2 horas e meia.",
+    "enunciado": "A que horas o passeio terminou?",
+    "alternativas": [
+      "10h30",
+      "10h15",
+      "10h45",
+      "8h45"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA22 (nível 3: avançando). 8h15 + 2 horas = 10h15; + meia hora (30 minutos) = 10h45 (C). B esquece a meia hora. A soma 2 horas e meia a 8h e esquece os 15 minutos. D soma só a meia hora."
+  },
+  {
+    "chave": "mt142",
+    "id": "N3-MT-142",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Gabi mediu uma borracha com a régua. Uma ponta da borracha ficou no 0 e a outra no 5.",
+    "enunciado": "Quanto mede a borracha?",
+    "alternativas": [
+      "50 centímetros",
+      "6 centímetros",
+      "4 centímetros",
+      "5 centímetros"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA19 (nível 1: precisa de apoio). Do 0 ao 5 da régua são 5 centímetros (D). B conta as marcas em vez dos espaços. C conta só as marcas 1, 2, 3 e 4. A confunde com milímetros."
+  },
+  {
+    "chave": "mt152",
+    "id": "N3-MT-152",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na feira, Seu Zé pesa as frutas na balança.",
+    "enunciado": "Qual destes tem cerca de 1 quilograma?",
+    "alternativas": [
+      "Uma formiga",
+      "Um pacote de feijão da feira",
+      "Um caminhão",
+      "Uma folha de papel"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 1: precisa de apoio). O pacote de feijão costuma ter 1 quilograma (B). A e D pesam muito menos que 1 quilograma. C pesa muito mais."
+  },
+  {
+    "chave": "mt153",
+    "id": "N3-MT-153",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma garrafa de suco tem 1 litro. Cada copo leva 250 mililitros. Um litro tem 1 000 mililitros.",
+    "enunciado": "Quantos copos dá para encher com a garrafa?",
+    "alternativas": [
+      "250 copos",
+      "2 copos",
+      "4 copos",
+      "3 copos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 2: no caminho). 250 + 250 + 250 + 250 = 1 000 mililitros: 4 copos (C). B pensa que 250 é metade de 1 000. A repete a medida do copo. D conta 250, 500, 750 e para antes de 1 000."
+  },
+  {
+    "chave": "mt154",
+    "id": "N3-MT-154",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um pacote de arroz tem 1 quilograma. No almoço, a mãe usou 300 gramas. Um quilograma tem 1 000 gramas.",
+    "enunciado": "Quantos gramas de arroz sobraram no pacote?",
+    "alternativas": [
+      "299 gramas",
+      "1 300 gramas",
+      "700 gramas",
+      "800 gramas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 2: no caminho). 1 quilograma = 1 000 gramas; 1 000 − 300 = 700 gramas (C). B soma. A tira 1 de 300, sem transformar o quilograma em gramas. D erra a subtração das centenas."
+  },
+  {
+    "chave": "mt155",
+    "id": "N3-MT-155",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma receita de bolo usa 500 mililitros de leite. Na geladeira há 2 litros de leite. Um litro tem 1 000 mililitros.",
+    "enunciado": "Quantos bolos dá para fazer com esse leite?",
+    "alternativas": [
+      "4 bolos",
+      "2 bolos",
+      "2 000 bolos",
+      "500 bolos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 3: avançando). 2 litros = 2 000 mililitros; 500 cabe 4 vezes em 2 000 (A). B usa a quantidade de litros. C transforma em mililitros e para aí. D repete a medida da receita."
+  },
+  {
+    "chave": "mt165",
+    "id": "N3-MT-165",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa malha, o pirata está na casa da 2ª coluna e 1ª linha. O tesouro está 3 casas para a direita e 2 casas para cima do pirata.",
+    "enunciado": "Em que casa está o tesouro?",
+    "alternativas": [
+      "5ª coluna e 2ª linha",
+      "3ª coluna e 2ª linha",
+      "4ª coluna e 3ª linha",
+      "5ª coluna e 3ª linha"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA12 (nível 3: avançando). Coluna: 2 + 3 = 5; linha: 1 + 2 = 3 (D). B usa os passos como posição. C conta a casa de partida nas colunas (2, 3, 4). A conta a casa de partida nas linhas (1, 2)."
+  },
+  {
+    "chave": "mt183",
+    "id": "N3-MT-183",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA15",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Bia comparou um quadrado e um retângulo que não é quadrado.",
+    "enunciado": "O que os dois têm de diferente?",
+    "alternativas": [
+      "O quadrado tem 4 lados e o retângulo tem 3.",
+      "No quadrado, os 4 lados têm a mesma medida; no retângulo, não.",
+      "O retângulo tem mais vértices porque é mais comprido.",
+      "São a mesma figura, só muda a posição."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA15 (nível 2: no caminho). Os dois têm 4 lados e 4 cantos retos; no quadrado os lados são todos iguais (B). A erra o número de lados do retângulo. C confunde tamanho com número de vértices: os dois têm 4. D ignora que os lados do retângulo não são todos iguais."
+  },
+  {
+    "chave": "mt192",
+    "id": "N3-MT-192",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA27",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na pesquisa, cada aluno do 3º ano votou numa brincadeira só. O resultado está no gráfico.",
+    "enunciado": "Quantos alunos escolheram corda?",
+    "alternativas": [
+      "6",
+      "4",
+      "9",
+      "12"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA27 (nível 1: precisa de apoio). A coluna da corda, a mais baixa, vai até o 4 (B). A é o pega. C é a pipa. D é a bola.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Brincadeira preferida do 3º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de alunos</text><rect x=\"93.0\" y=\"138.57142857142858\" width=\"69.0\" height=\"141.42857142857142\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pipa</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bola</text><rect x=\"323.0\" y=\"185.71428571428572\" width=\"69.0\" height=\"94.28571428571429\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pega</text><rect x=\"438.0\" y=\"217.14285714285714\" width=\"69.0\" height=\"62.857142857142854\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Corda</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Brincadeira preferida do 3º ano\": Pipa 9, Bola 12, Pega 6, Corda 4 alunos."
+  },
+  {
+    "chave": "mt193",
+    "id": "N3-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O professor quer comparar duas brincadeiras do gráfico da pesquisa.",
+    "enunciado": "Quantos alunos a mais votaram em bola do que em pega?",
+    "alternativas": [
+      "12",
+      "18",
+      "6",
+      "3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA26 (nível 2: no caminho). Bola 12, pega 6: 12 − 6 = 6 (C). B soma. A repete o valor da bola. D compara a coluna errada: pipa − pega = 3.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Brincadeira preferida do 3º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de alunos</text><rect x=\"93.0\" y=\"138.57142857142858\" width=\"69.0\" height=\"141.42857142857142\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pipa</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bola</text><rect x=\"323.0\" y=\"185.71428571428572\" width=\"69.0\" height=\"94.28571428571429\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pega</text><rect x=\"438.0\" y=\"217.14285714285714\" width=\"69.0\" height=\"62.857142857142854\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Corda</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Brincadeira preferida do 3º ano\": Pipa 9, Bola 12, Pega 6, Corda 4 alunos."
+  },
+  {
+    "chave": "mt194",
+    "id": "N3-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Tabela: lanche preferido por turma\n\nLanche | 3º A | 3º B\nFruta | 8 | 5\nSanduíche | 6 | 10\nBolo | 9 | 3",
+    "enunciado": "Quantos alunos a mais do 3º B do que do 3º A preferem sanduíche?",
+    "alternativas": [
+      "6",
+      "16",
+      "10",
+      "4"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA26 (nível 2: no caminho). Na linha do sanduíche: 3º B tem 10 e 3º A tem 6; 10 − 6 = 4 (D). B soma as duas turmas. C lê só o 3º B. A lê só o 3º A."
+  },
+  {
+    "chave": "mt204",
+    "id": "N3-MT-204",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Caio vai lançar uma moeda.",
+    "enunciado": "Quais são todos os resultados possíveis?",
+    "alternativas": [
+      "1, 2, 3, 4, 5 ou 6.",
+      "Só cara.",
+      "Cara, coroa ou 1 real.",
+      "Cara ou coroa."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA25 (nível 1: precisa de apoio). Uma moeda tem dois lados: cara ou coroa (D). B esquece um resultado. C inclui o valor da moeda, que não é resultado. A são os resultados do dado."
+  }
+]

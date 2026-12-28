@@ -1,0 +1,302 @@
+{
+  "mt111": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "6+4=10=7+3"
+  },
+  "mt112": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "10=8+2"
+  },
+  "mt113": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "15=8+7"
+  },
+  "mt114": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "15=18-3"
+  },
+  "mt115": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "7+5=12 ≠ 12+3=15; = indica igualdade"
+  },
+  "mt121": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "2x2+1=5"
+  },
+  "mt122": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4x50c=200c=2 reais"
+  },
+  "mt123": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "10-7=3"
+  },
+  "mt124": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "20-(4+6)=10"
+  },
+  "mt125": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "20:5=4"
+  },
+  "mt131": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "figura: ponteiro grande no 12, pequeno no 3"
+  },
+  "mt132": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "figura: ponteiro grande no 6, pequeno entre 8 e 9 = 8h30"
+  },
+  "mt133": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "9h->10h = 1 hora"
+  },
+  "mt134": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "9h30+20min=9h50"
+  },
+  "mt135": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "8h15+2h30=10h45"
+  },
+  "mt141": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "lápis mede-se em centímetros"
+  },
+  "mt142": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "de 0 a 5 = 5 cm"
+  },
+  "mt143": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "52-35=17"
+  },
+  "mt144": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "100-45=55"
+  },
+  "mt145": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "palmo maior cabe menos vezes (8<12)"
+  },
+  "mt151": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "capacidade em litros"
+  },
+  "mt152": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "melancia é a mais pesada"
+  },
+  "mt153": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "1000:250=4"
+  },
+  "mt154": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "5+2=7"
+  },
+  "mt155": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "2000:500=4"
+  },
+  "mt161": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "padaria na Rua do Sol"
+  },
+  "mt162": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "primeira esquina à direita"
+  },
+  "mt163": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "direita + direita = meia-volta, de costas para a trave"
+  },
+  "mt164": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "segunda esquina à esquerda pela Rua das Flores"
+  },
+  "mt165": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "coluna 2+3=5, linha 1+2=3"
+  },
+  "mt171": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "bola = esfera"
+  },
+  "mt172": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "chapéu de bico = cone"
+  },
+  "mt173": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "cubo tem 6 faces"
+  },
+  "mt174": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "lata = cilindro"
+  },
+  "mt175": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "2 quadrados + 4 retângulos = bloco retangular (não cubo)"
+  },
+  "mt181": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3 lados = triângulo"
+  },
+  "mt182": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4 lados e 4 vértices"
+  },
+  "mt183": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "quadrado tem 4 lados iguais"
+  },
+  "mt184": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "quadrado, retângulo e trapézio = 3"
+  },
+  "mt185": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "girar não muda a figura"
+  },
+  "mt191": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "figura: Bola 12 é a maior barra"
+  },
+  "mt192": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "figura: Pipa = 9"
+  },
+  "mt193": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "figura: Bola 12 - Pega 6 = 6"
+  },
+  "mt194": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3º B sanduíche = 10"
+  },
+  "mt195": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "sanduíche 6+10=16; fruta 13; bolo 12"
+  },
+  "mt201": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "8 azuis > 2 vermelhas"
+  },
+  "mt202": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "dado não tem 7"
+  },
+  "mt203": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3 de 4 partes amarelas"
+  },
+  "mt204": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "cara ou coroa"
+  },
+  "mt205": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3+2=5 vermelhas = 5 azuis"
+  }
+}

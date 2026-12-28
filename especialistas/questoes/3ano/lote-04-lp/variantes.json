@@ -1,0 +1,40 @@
+[
+  {
+    "chave": "lp152",
+    "id": "N3-LP-152",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "Qual destas palavras poderia terminar um verso novo, rimando com \"cantador\"?",
+    "alternativas": [
+      "calor",
+      "sertão",
+      "feira",
+      "céu"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 2: no caminho). \"Calor\" termina com o mesmo som de \"cantador\" (A). B, C e D são palavras do cordel, mas não rimam com \"cantador\"."
+  },
+  {
+    "chave": "lp194",
+    "id": "N3-LP-194",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para achar a sílaba mais forte, a professora \"chamou\" a palavra de longe: \"ca-dei-ra!\"",
+    "enunciado": "Qual é a sílaba mais forte (tônica) de \"cadeira\"?",
+    "alternativas": [
+      "dei",
+      "ca",
+      "ra",
+      "todas iguais"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP06 (nível 2: no caminho). Chamando de longe, a força cai em \"dei\" (A). B e C são sílabas fracas. D: em \"cadeira\", uma sílaba soa mais forte que as outras."
+  }
+]

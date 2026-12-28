@@ -1,0 +1,36 @@
+[
+ {
+  "chave": "mt061",
+  "texto_base": "No ônibus havia 18 crianças. No ponto, subiram mais 6.",
+  "enunciado": "Quantas crianças estão no ônibus agora?",
+  "alternativas": [
+   "23",
+   "12",
+   "14",
+   "24"
+  ]
+ },
+ {
+  "chave": "mt154",
+  "texto_base": "Um pacote de arroz tem 1 quilograma. No almoço, a mãe usou 300 gramas. Um quilograma tem 1 000 gramas.",
+  "enunciado": "Quantos gramas de arroz sobraram no pacote?",
+  "alternativas": [
+   "299 gramas",
+   "1 300 gramas",
+   "700 gramas",
+   "800 gramas"
+  ]
+ },
+ {
+  "chave": "mt193",
+  "texto_base": "O professor quer comparar duas brincadeiras do gráfico da pesquisa.",
+  "enunciado": "Quantos alunos a mais votaram em bola do que em corda?",
+  "alternativas": [
+   "12",
+   "16",
+   "8",
+   "3"
+  ],
+  "figura": "figura-mt193.png"
+ }
+]

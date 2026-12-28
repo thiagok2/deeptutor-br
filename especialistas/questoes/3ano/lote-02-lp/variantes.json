@@ -1,0 +1,1123 @@
+[
+  {
+    "chave": "lp023",
+    "id": "N3-LP-023",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Complete a frase: \"Mamãe comprou um ___ de feijão na feira.\" (medida que tem 1 000 gramas)",
+    "enunciado": "Qual palavra completa a frase com a escrita correta?",
+    "alternativas": [
+      "qilo",
+      "quilo",
+      "kilo",
+      "quilu"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP01 (nível 2: no caminho). Antes de \"i\", o som de \"k\" se escreve com \"qu\": quilo (B). A esquece o \"u\". C usa \"k\", que não se usa nessa palavra. D escreve \"u\" no fim, como se fala."
+  },
+  {
+    "chave": "lp024",
+    "id": "N3-LP-024",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Complete a frase: \"A ___ de São João estava bem alta.\"",
+    "enunciado": "Qual palavra completa a frase com a escrita correta?",
+    "alternativas": [
+      "fogeira",
+      "fogueira",
+      "foguera",
+      "fogera"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP01 (nível 2: no caminho). Antes de \"e\" e \"i\", o som de \"g\" de \"gato\" pede \"gu\"; e a palavra tem \"ei\": fogueira (B). A, sem o \"u\", seria lida com som de \"j\". C tira o \"i\" do \"ei\", como se fala. D erra as duas coisas."
+  },
+  {
+    "chave": "lp032",
+    "id": "N3-LP-032",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP03",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Devemos escovar os dentes depois de cada refeição. A escova tira os restos de comida e ajuda a evitar as cáries. Também é importante usar o fio dental e trocar a escova a cada três meses.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "alternativas": [
+      "O fio dental",
+      "Cuidar dos dentes",
+      "As refeições do dia",
+      "Três meses"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP03 (nível 1: precisa de apoio). O texto todo ensina a cuidar dos dentes (B). A é só um detalhe. C e D não são o assunto do texto."
+  },
+  {
+    "chave": "lp045",
+    "id": "N3-LP-045",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "A professora pediu para separar as palavras pelo dígrafo: \"lh\", \"nh\" ou \"ch\".",
+    "enunciado": "Em qual grupo todas as palavras têm o mesmo dígrafo?",
+    "alternativas": [
+      "galinha, ninho, banho",
+      "milho, chuva, ninho",
+      "chave, palha, sonho",
+      "telha, chão, unha"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP03 (nível 3: avançando). Galinha, ninho e banho têm \"nh\" (A). B mistura \"lh\", \"ch\" e \"nh\". C mistura \"ch\", \"lh\" e \"nh\". D mistura \"lh\", \"ch\" e \"nh\"."
+  },
+  {
+    "chave": "lp051",
+    "id": "N3-LP-051",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Adivinha\n\nTenho asas, mas não sou pássaro.\nFaço mel e moro na colmeia.\nQuem sou eu?",
+    "enunciado": "Qual é a resposta da adivinha?",
+    "alternativas": [
+      "A abelha",
+      "O passarinho",
+      "A borboleta",
+      "A formiga"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 1: precisa de apoio). Quem faz mel e mora na colmeia é a abelha (A). B é o que a adivinha diz que não é. C tem asas, mas não faz mel. D não faz mel nem mora na colmeia."
+  },
+  {
+    "chave": "lp052",
+    "id": "N3-LP-052",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Lucas chegou da rua todo molhado. O guarda-chuva dele estava sequinho, guardado na mochila.",
+    "enunciado": "O que provavelmente aconteceu?",
+    "alternativas": [
+      "Fez muito sol.",
+      "Ele foi à praia.",
+      "Choveu e ele não usou o guarda-chuva.",
+      "Ele tomou banho de mangueira em casa."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP04 (nível 1: precisa de apoio). Chegou da rua molhado, com o guarda-chuva seco na mochila: choveu e ele não o usou (C). B não combina com o guarda-chuva. A contradiz o \"molhado\". D contradiz \"chegou da rua\"."
+  },
+  {
+    "chave": "lp064",
+    "id": "N3-LP-064",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase sem pontuação no fim: \"Quando vai ser a festa de Ana\"",
+    "enunciado": "Qual sinal deve fechar a frase?",
+    "alternativas": [
+      "Vírgula (,)",
+      "Ponto final (.)",
+      "Ponto de exclamação (!)",
+      "Ponto de interrogação (?)"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP07 (nível 2: no caminho). A palavra \"Quando\" mostra que a frase pergunta algo: fecha com ponto de interrogação (D). B seria uma afirmação. C mostraria emoção. A não fecha frase."
+  },
+  {
+    "chave": "lp065",
+    "id": "N3-LP-065",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Frase 1: Ana chegou.\nFrase 2: Ana chegou?\nFrase 3: Ana chegou!",
+    "enunciado": "O que muda entre as três frases?",
+    "alternativas": [
+      "Nada muda, porque as palavras são as mesmas.",
+      "O sentido: a 1 informa, a 2 pergunta e a 3 mostra surpresa ou alegria.",
+      "Muda quem chegou.",
+      "Só muda o tamanho da frase."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP07 (nível 3: avançando). Os sinais mudam o sentido: ponto final informa, interrogação pergunta, exclamação mostra emoção (B). A ignora o papel dos sinais. C: é sempre Ana. D: as três frases têm o mesmo tamanho."
+  },
+  {
+    "chave": "lp094",
+    "id": "N3-LP-094",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP06",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A tartaruga encontrou um caranguejo na praia. O bicho de garras vermelhas abriu as pinças e cumprimentou a nova amiga.",
+    "enunciado": "No texto, \"o bicho de garras vermelhas\" é:",
+    "alternativas": [
+      "a praia.",
+      "a tartaruga.",
+      "o caranguejo.",
+      "o peixe."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF35LP06 (nível 2: no caminho). Garras e pinças são do caranguejo, e \"a nova amiga\" é a tartaruga (C). B é a nova amiga. A não é bicho. D não aparece no texto."
+  },
+  {
+    "chave": "lp111",
+    "id": "N3-LP-111",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Tito vê uma poça de lama e sorri.\nQuadrinho 2: Tito pula na poça, e a lama espirra para todo lado.\nQuadrinho 3: a mãe aparece com as mãos na cintura, olhando a roupa suja de Tito.",
+    "enunciado": "O que Tito fez no segundo quadrinho?",
+    "alternativas": [
+      "Lavou a roupa.",
+      "Tomou banho.",
+      "Pulou na poça de lama.",
+      "Correu da mãe."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF15LP14 (nível 1: precisa de apoio). O segundo quadrinho mostra Tito pulando na poça (C). B e A não aparecem. D não acontece na tirinha."
+  },
+  {
+    "chave": "lp112",
+    "id": "N3-LP-112",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Tito vê uma poça de lama e sorri.\nQuadrinho 2: Tito pula na poça, e a lama espirra para todo lado.\nQuadrinho 3: a mãe aparece com as mãos na cintura, olhando a roupa suja de Tito.",
+    "enunciado": "As mãos na cintura mostram que a mãe estava:",
+    "alternativas": [
+      "com pressa de sair.",
+      "feliz com a brincadeira.",
+      "com frio.",
+      "brava com a sujeira."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF15LP14 (nível 1: precisa de apoio). Mãos na cintura e o olhar para a roupa suja mostram que ela ficou brava (D). B contradiz a cena. C e A não têm pista."
+  },
+  {
+    "chave": "lp113",
+    "id": "N3-LP-113",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: dentro de um balão em forma de nuvem, Lua pensa: \"Será que hoje tem bolo?\"\nQuadrinho 2: Lua abre a geladeira e vê um bolo de chocolate.",
+    "enunciado": "O balão em forma de nuvem mostra que Lua:",
+    "alternativas": [
+      "estava cantando.",
+      "estava gritando.",
+      "estava cochichando.",
+      "estava pensando."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF15LP14 (nível 2: no caminho). Balão em forma de nuvem é balão de pensamento (D). B seria balão em zigue-zague. C seria balão tracejado. A teria notas musicais."
+  },
+  {
+    "chave": "lp114",
+    "id": "N3-LP-114",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: o menino diz ao cachorro: \"Busca a bolinha, Rex!\" e joga a bolinha longe.\nQuadrinho 2: Rex olha a bolinha, deita no chão e fecha os olhos.\nQuadrinho 3: o menino corre e busca a bolinha ele mesmo.",
+    "enunciado": "Por que a tirinha é engraçada?",
+    "alternativas": [
+      "Porque o cachorro pega a bolinha rapidinho.",
+      "Porque quem acaba buscando a bolinha é o menino, e não o cachorro.",
+      "Porque o menino não tem cachorro.",
+      "Porque a bolinha estourou."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF15LP14 (nível 2: no caminho). A graça está na troca: o cachorro dorme e o menino é quem busca a bolinha (B). A contradiz o segundo quadrinho. C e D não aparecem."
+  },
+  {
+    "chave": "lp115",
+    "id": "N3-LP-115",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF15LP14",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: a professora diz: \"Amanhã tem prova de Matemática!\"\nQuadrinho 2: Juca aparece de pijama na cama, com um termômetro na boca, falando: \"Acho que vou ficar doente amanhã...\"\nQuadrinho 3: a professora diz: \"A prova foi adiada para segunda.\" Juca pula da cama, todo animado.",
+    "enunciado": "O que o último quadrinho revela sobre Juca?",
+    "alternativas": [
+      "Que a professora estava doente.",
+      "Que ele melhorou com o remédio.",
+      "Que ele gosta muito de prova.",
+      "Que ele não estava doente: só queria fugir da prova."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF15LP14 (nível 3: avançando). Juca \"fica bom\" na hora em que a prova é adiada: a doença era desculpa (D). B não tem pista de remédio. C contradiz o segundo quadrinho. A não aparece."
+  },
+  {
+    "chave": "lp121",
+    "id": "N3-LP-121",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP08",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Frase: \"O menino chutou a bola.\"",
+    "enunciado": "Qual palavra da frase mostra a ação?",
+    "alternativas": [
+      "menino",
+      "chutou",
+      "bola",
+      "o"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP08 (nível 1: precisa de apoio). \"Chutou\" é o verbo: diz o que o menino fez (B). A é quem fez a ação. C é o que recebeu a ação. D acompanha o nome."
+  },
+  {
+    "chave": "lp122",
+    "id": "N3-LP-122",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP08",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Frase: \"A gata dormiu no sofá.\"",
+    "enunciado": "Quem dormiu no sofá?",
+    "alternativas": [
+      "A gata",
+      "O sofá",
+      "O menino",
+      "A dona"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP08 (nível 1: precisa de apoio). Quem faz a ação de dormir é a gata (A). B é onde ela dormiu. C e D não aparecem na frase."
+  },
+  {
+    "chave": "lp123",
+    "id": "N3-LP-123",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP09",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Frase: \"Vovó fez um bolo gostoso e quentinho.\"",
+    "enunciado": "Quais palavras dizem como era o bolo?",
+    "alternativas": [
+      "gostoso e quentinho",
+      "vovó e bolo",
+      "fez e bolo",
+      "um e e"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP09 (nível 2: no caminho). \"Gostoso\" e \"quentinho\" são adjetivos: dizem como era o bolo (A). B são nomes. C mistura verbo e nome. D são palavras que ligam ou acompanham."
+  },
+  {
+    "chave": "lp124",
+    "id": "N3-LP-124",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Frase incompleta: \"Os pássaros ___ no galho da mangueira.\"",
+    "enunciado": "Qual palavra completa a frase com uma ação?",
+    "alternativas": [
+      "árvore",
+      "bonitos",
+      "cantam",
+      "verdes"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03LP08 (nível 2: no caminho). A frase precisa de um verbo, uma ação dos pássaros: \"cantam\" (C). B e D são adjetivos. A é um nome e não combina com a frase."
+  },
+  {
+    "chave": "lp125",
+    "id": "N3-LP-125",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto 1: \"O cachorro grande e bravo latiu.\"\nTexto 2: \"O cachorro pequeno e manso latiu.\"",
+    "enunciado": "O que muda do texto 1 para o texto 2?",
+    "alternativas": [
+      "Mudam as palavras que dizem como é o cachorro, e a ideia que a gente faz dele muda também.",
+      "Muda a ação do cachorro.",
+      "Muda o animal.",
+      "Nada muda."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP09 (nível 3: avançando). Só os adjetivos mudam (grande e bravo, pequeno e manso), e com eles a imagem do cachorro (A). B: a ação continua \"latiu\". C: continua cachorro. D ignora a diferença."
+  },
+  {
+    "chave": "lp131",
+    "id": "N3-LP-131",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+    "enunciado": "Onde a história acontece?",
+    "alternativas": [
+      "Na cidade",
+      "Na escola",
+      "Na floresta",
+      "Na lagoa"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 1: precisa de apoio). A primeira frase diz: \"Na lagoa\" (D). B, C e A não aparecem no conto."
+  },
+  {
+    "chave": "lp132",
+    "id": "N3-LP-132",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+    "enunciado": "Quem é a personagem principal da história?",
+    "alternativas": [
+      "A coruja",
+      "O sapo Zeca",
+      "A tartaruga",
+      "Os bichos da lagoa"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 1: precisa de apoio). A história gira em torno do problema de Zeca (B). A dá a festa. C ajuda Zeca. D são personagens sem destaque."
+  },
+  {
+    "chave": "lp133",
+    "id": "N3-LP-133",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+    "enunciado": "Qual é o problema da história?",
+    "alternativas": [
+      "A tartaruga perdeu o convite.",
+      "A coruja ficou doente.",
+      "A lagoa secou.",
+      "O sapo não foi convidado para a festa."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 2: no caminho). O conflito é Zeca ficar sem convite (D). B, C e A não aparecem no conto."
+  },
+  {
+    "chave": "lp134",
+    "id": "N3-LP-134",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+    "enunciado": "Como o problema foi resolvido?",
+    "alternativas": [
+      "O sapo foi à festa sem convite.",
+      "A tartaruga avisou a coruja, que pediu desculpas e mandou o convite.",
+      "A festa foi cancelada.",
+      "O sapo fez outra festa."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 2: no caminho). A tartaruga conta à coruja, que se desculpa e convida Zeca (B). A, C e D não acontecem na história."
+  },
+  {
+    "chave": "lp135",
+    "id": "N3-LP-135",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP29",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+    "enunciado": "Qual foi a importância da tartaruga na história?",
+    "alternativas": [
+      "Ela esqueceu de convidar Zeca.",
+      "Ela organizou a festa.",
+      "Ela foi a única que não foi à festa.",
+      "Ela foi quem ajudou a resolver o problema de Zeca."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP29 (nível 3: avançando). Sem a tartaruga, a coruja não saberia do esquecimento: ela resolve o conflito (D). B é a coruja. C não aparece. A foi a coruja que esqueceu."
+  },
+  {
+    "chave": "lp141",
+    "id": "N3-LP-141",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP04",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Ditado da turma: o nome do móvel da sala onde a família senta para ver televisão.",
+    "enunciado": "Qual é a escrita correta?",
+    "alternativas": [
+      "sofá",
+      "sofa",
+      "sófa",
+      "sofã"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP04 (nível 1: precisa de apoio). \"Sofá\" é oxítona terminada em \"a\": leva acento agudo (A). B esquece o acento. C acentua a sílaba errada. D troca o acento agudo pelo til."
+  },
+  {
+    "chave": "lp142",
+    "id": "N3-LP-142",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP04",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Ditado da turma: a bebida preta que os adultos tomam de manhã.",
+    "enunciado": "Qual é a escrita correta?",
+    "alternativas": [
+      "cafe",
+      "café",
+      "cáfe",
+      "cafê"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP04 (nível 1: precisa de apoio). \"Café\" é oxítona terminada em \"e\": leva acento agudo (B). A esquece o acento. C acentua a sílaba errada. D usa o acento circunflexo, que muda o som."
+  },
+  {
+    "chave": "lp143",
+    "id": "N3-LP-143",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Complete a frase: \"Meu ___ mora em Penedo e faz o melhor cuscuz do mundo.\" (pai do meu pai)",
+    "enunciado": "Qual palavra completa a frase com a escrita correta?",
+    "alternativas": [
+      "ávo",
+      "avo",
+      "avó",
+      "avô"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP04 (nível 2: no caminho). O pai do pai é o \"avô\", com acento circunflexo (D). B esquece o acento. C é a avó, mãe do pai, com acento agudo. A acentua a sílaba errada."
+  },
+  {
+    "chave": "lp144",
+    "id": "N3-LP-144",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Lista de palavras: jacaré, mesa, pá, bola",
+    "enunciado": "Quais palavras da lista têm acento?",
+    "alternativas": [
+      "pá e bola",
+      "mesa e bola",
+      "jacaré e mesa",
+      "jacaré e pá"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP04 (nível 2: no caminho). \"Jacaré\" é oxítona terminada em \"e\" e \"pá\" é monossílabo tônico em \"a\": as duas têm acento (D). B, C e A incluem palavras sem acento: \"mesa\" e \"bola\" têm a sílaba forte no começo."
+  },
+  {
+    "chave": "lp145",
+    "id": "N3-LP-145",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Grupo 1: sofá, café, cipó\nGrupo 2: casa, bolo, dente",
+    "enunciado": "Por que as palavras do grupo 1 têm acento e as do grupo 2 não têm?",
+    "alternativas": [
+      "No grupo 1, a sílaba mais forte é a última; no grupo 2, é a do começo.",
+      "As palavras do grupo 1 são mais curtas.",
+      "As palavras do grupo 2 estão escritas erradas.",
+      "Só as palavras de comida têm acento."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP04 (nível 3: avançando). As oxítonas terminadas em \"a\", \"e\" e \"o\" (so-FÁ, ca-FÉ, ci-PÓ) levam acento; no grupo 2, a força está na primeira sílaba (A). B: o tamanho não define o acento. C: as do grupo 2 estão certas. D: \"sofá\" e \"cipó\" não são comida."
+  },
+  {
+    "chave": "lp151",
+    "id": "N3-LP-151",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "Qual palavra rima com \"namorador\"?",
+    "alternativas": [
+      "céu",
+      "Alagoas",
+      "feira",
+      "cantador"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 1: precisa de apoio). \"Namorador\" e \"cantador\" terminam com o mesmo som (D). B, C e A não rimam com \"namorador\"."
+  },
+  {
+    "chave": "lp152",
+    "id": "N3-LP-152",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "Segundo o cordel, onde o bode dança forró?",
+    "alternativas": [
+      "Na feira",
+      "No céu",
+      "Na praia",
+      "Na escola"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 1: precisa de apoio). O cordel diz que ele \"dança forró na feira\" (A). B é onde o sol se põe. C e D não aparecem."
+  },
+  {
+    "chave": "lp153",
+    "id": "N3-LP-153",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "Quais palavras do cordel rimam entre si?",
+    "alternativas": [
+      "feira, céu e sol",
+      "sertão, feira e céu",
+      "Alagoas, bode e forró",
+      "namorador, cantador e fervor"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 2: no caminho). As três terminam em \"or\" e fecham os versos pares (D). B, C e A juntam palavras que não rimam."
+  },
+  {
+    "chave": "lp154",
+    "id": "N3-LP-154",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "O cordel é um texto para:",
+    "alternativas": [
+      "pedir uma coisa a uma autoridade.",
+      "ensinar a fazer uma receita.",
+      "dar uma notícia de jornal.",
+      "ser recitado em voz alta, com ritmo e rima."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 2: no caminho). O cordel é poesia popular, feita para ser recitada com ritmo e rima (D). B é receita. C é notícia. A é carta de reclamação."
+  },
+  {
+    "chave": "lp155",
+    "id": "N3-LP-155",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP27",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+    "enunciado": "O que torna o bode do cordel engraçado?",
+    "alternativas": [
+      "Ele faz coisas de gente, como dançar forró e cantar.",
+      "Ele é um animal muito bravo.",
+      "Ele vive no mar.",
+      "Ele não sabe cantar."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP27 (nível 3: avançando). O humor vem do bode com atitudes humanas: namorar, dançar forró e cantar (A). B não aparece. C contradiz \"sertão\". D contradiz \"cantador\"."
+  },
+  {
+    "chave": "lp161",
+    "id": "N3-LP-161",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+    "enunciado": "Quantas mudas as crianças plantaram?",
+    "alternativas": [
+      "8",
+      "100",
+      "50",
+      "10"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP18 (nível 1: precisa de apoio). A notícia diz \"100 mudas\" (B). A é a idade de Clara. C e D não aparecem."
+  },
+  {
+    "chave": "lp162",
+    "id": "N3-LP-162",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+    "enunciado": "Quando as crianças plantaram as mudas?",
+    "alternativas": [
+      "No domingo à tarde",
+      "No sábado de manhã",
+      "Na segunda-feira",
+      "À noite"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP18 (nível 1: precisa de apoio). A notícia começa dizendo: \"No sábado de manhã\" (B). A, C e D não aparecem."
+  },
+  {
+    "chave": "lp163",
+    "id": "N3-LP-163",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+    "enunciado": "Para que serve esse texto?",
+    "alternativas": [
+      "Para informar um fato que aconteceu na cidade.",
+      "Para ensinar a plantar uma árvore.",
+      "Para contar uma história inventada.",
+      "Para vender mudas de árvore."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP18 (nível 2: no caminho). A notícia informa um fato real: o quê, quem, onde e quando (A). B seria instrução. C seria conto. D seria anúncio."
+  },
+  {
+    "chave": "lp164",
+    "id": "N3-LP-164",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+    "enunciado": "As aspas na frase de Clara servem para mostrar:",
+    "alternativas": [
+      "uma palavra errada.",
+      "o título da notícia.",
+      "o nome da escola.",
+      "as palavras exatas que a aluna disse."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP18 (nível 2: no caminho). Na notícia, as aspas marcam a fala de alguém, do jeito que foi dita (D). B, C e A não são a função das aspas aqui."
+  },
+  {
+    "chave": "lp165",
+    "id": "N3-LP-165",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP18",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Carta de leitor\n\nSenhor editor,\nli a notícia sobre as mudas plantadas na Praça Central. Achei muito bonita a atitude das crianças! Mas peço que a prefeitura cuide das mudas, porque a praça não tem torneira para regar.\nSeu Raimundo, morador do bairro",
+    "enunciado": "O que Seu Raimundo faz na carta, além de elogiar as crianças?",
+    "alternativas": [
+      "Conta uma história inventada.",
+      "Aponta um problema e pede uma providência à prefeitura.",
+      "Ensina a plantar árvores.",
+      "Agradece ao editor pelo jornal."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP18 (nível 3: avançando). Depois do elogio, ele aponta a falta de torneira e pede cuidado com as mudas (B). A: a carta trata de um fato real. C não aparece. D não é o que a carta faz."
+  },
+  {
+    "chave": "lp171",
+    "id": "N3-LP-171",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+    "enunciado": "O que o anúncio quer vender?",
+    "alternativas": [
+      "Copos",
+      "Uma fazenda",
+      "Suco de caju",
+      "Sorvete"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03LP19 (nível 1: precisa de apoio). O anúncio é do \"Suco de caju da Fazenda Boa Vista\" (C). B é o nome da marca. A e D não são o produto."
+  },
+  {
+    "chave": "lp172",
+    "id": "N3-LP-172",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+    "enunciado": "Para que serve esse texto?",
+    "alternativas": [
+      "Para convencer as pessoas a comprar o suco.",
+      "Para ensinar a fazer suco.",
+      "Para contar uma história.",
+      "Para dar uma notícia."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP19 (nível 1: precisa de apoio). Anúncio quer convencer a comprar: \"Peça já!\" (A). B seria receita. C seria conto. D seria notícia."
+  },
+  {
+    "chave": "lp173",
+    "id": "N3-LP-173",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+    "enunciado": "Por que o anúncio mostra o copo com gotinhas escorrendo?",
+    "alternativas": [
+      "Para mostrar que está chovendo.",
+      "Porque o copo está quebrado.",
+      "Para mostrar que o suco está geladinho e dar vontade de beber.",
+      "Porque o suco está quente."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03LP19 (nível 2: no caminho). As gotinhas mostram que o copo está gelado: a imagem desperta vontade (C). B, A e D não combinam com o anúncio."
+  },
+  {
+    "chave": "lp174",
+    "id": "N3-LP-174",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+    "enunciado": "Qual frase do anúncio chama o leitor a agir?",
+    "alternativas": [
+      "\"Natural, geladinho e sem conservante.\"",
+      "\"Peça já!\"",
+      "\"O sabor do Nordeste no seu copo!\"",
+      "\"Suco de caju da Fazenda Boa Vista\""
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP19 (nível 2: no caminho). \"Peça já!\" é uma ordem que chama o leitor para comprar (B). A elogia o produto. C é o slogan. D é o nome do produto."
+  },
+  {
+    "chave": "lp175",
+    "id": "N3-LP-175",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+    "enunciado": "Por que o anúncio usa a frase \"O sabor do Nordeste no seu copo!\"?",
+    "alternativas": [
+      "Para informar onde fica a fazenda.",
+      "Para ligar o suco a algo que o leitor conhece e de que gosta, e assim convencer.",
+      "Para ensinar o nome da região.",
+      "Para dizer que o suco é vendido só no Nordeste."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP19 (nível 3: avançando). O slogan cria um sentimento bom (o sabor da terra) para convencer a comprar (B). A, C e D tratam a frase como informação, mas a função dela é convencer."
+  },
+  {
+    "chave": "lp181",
+    "id": "N3-LP-181",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+    "enunciado": "O que aconteceu no dia 5?",
+    "alternativas": [
+      "Os feijões incharam.",
+      "Nasceram as folhinhas verdes.",
+      "Apareceu uma raiz branca em cada feijão.",
+      "Os feijões foram colocados no copo."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03LP24 (nível 1: precisa de apoio). O registro do dia 5 fala da raiz branca (C). B é do dia 8. A é do dia 3. D é do dia 1."
+  },
+  {
+    "chave": "lp182",
+    "id": "N3-LP-182",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+    "enunciado": "Quantos feijões foram colocados no copo?",
+    "alternativas": [
+      "3",
+      "5",
+      "8",
+      "1"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP24 (nível 1: precisa de apoio). O dia 1 diz: \"três feijões\" (A). B e C são números de dias. D não aparece."
+  },
+  {
+    "chave": "lp183",
+    "id": "N3-LP-183",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+    "enunciado": "Por que o relato é organizado por dias?",
+    "alternativas": [
+      "Para mostrar as mudanças do feijão ao longo do tempo.",
+      "Para ensinar os dias da semana.",
+      "Porque cada dia tem um feijão diferente.",
+      "Para contar uma história inventada."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP24 (nível 2: no caminho). O relato de observação registra o que muda com o passar dos dias (A). B, C e D não explicam a organização do texto."
+  },
+  {
+    "chave": "lp184",
+    "id": "N3-LP-184",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+    "enunciado": "O que aconteceu primeiro?",
+    "alternativas": [
+      "O feijão virou plantinha.",
+      "Nasceram as folhinhas.",
+      "Apareceu a raiz.",
+      "A casca do feijão rachou."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP24 (nível 2: no caminho). A casca rachou no dia 3, antes da raiz (dia 5) e das folhas (dia 8) (D). B, C e A aconteceram depois."
+  },
+  {
+    "chave": "lp185",
+    "id": "N3-LP-185",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP24",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+    "enunciado": "Qual é a função da \"Conclusão\" no relato?",
+    "alternativas": [
+      "Dizer o que a turma aprendeu com a observação.",
+      "Contar o que aconteceu no dia 8.",
+      "Dar a lista de materiais.",
+      "Convidar para uma feira de ciências."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP24 (nível 3: avançando). A conclusão junta as observações e diz o que se aprendeu: com água, o feijão germina (A). B repete um registro. C e D não estão no texto."
+  },
+  {
+    "chave": "lp191",
+    "id": "N3-LP-191",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP05",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "A turma bateu palmas para cada sílaba da palavra \"borboleta\".",
+    "enunciado": "Quantas sílabas tem \"borboleta\"?",
+    "alternativas": [
+      "5",
+      "3",
+      "4",
+      "9"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03LP05 (nível 1: precisa de apoio). Bor-bo-le-ta: 4 sílabas (C). B esquece uma sílaba. A conta uma a mais. D conta as letras."
+  },
+  {
+    "chave": "lp192",
+    "id": "N3-LP-192",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP05",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Palavras: sol, casa, sapato, borboleta",
+    "enunciado": "Qual palavra é monossílaba (tem uma sílaba só)?",
+    "alternativas": [
+      "casa",
+      "sol",
+      "sapato",
+      "borboleta"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03LP05 (nível 1: precisa de apoio). \"Sol\" tem uma sílaba só (B). A tem 2. C tem 3. D tem 4."
+  },
+  {
+    "chave": "lp193",
+    "id": "N3-LP-193",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Palavras: pé, bola, macaco, abacaxi",
+    "enunciado": "Qual palavra é trissílaba (tem três sílabas)?",
+    "alternativas": [
+      "bola",
+      "pé",
+      "macaco",
+      "abacaxi"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03LP05 (nível 2: no caminho). Ma-ca-co: 3 sílabas (C). B tem 1. A tem 2. D tem 4 (a-ba-ca-xi)."
+  },
+  {
+    "chave": "lp194",
+    "id": "N3-LP-194",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Para achar a sílaba mais forte, a professora \"chamou\" a palavra de longe: \"ca-DEI-ra!\"",
+    "enunciado": "Qual é a sílaba mais forte (tônica) de \"cadeira\"?",
+    "alternativas": [
+      "dei",
+      "ca",
+      "ra",
+      "todas iguais"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03LP06 (nível 2: no caminho). Chamando de longe, a força cai em \"dei\" (A). B e C são sílabas fracas. D ignora que toda palavra tem uma sílaba mais forte."
+  },
+  {
+    "chave": "lp195",
+    "id": "N3-LP-195",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03LP06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Palavras: café, mesa, lâmpada",
+    "enunciado": "Em qual palavra a sílaba mais forte é a antepenúltima (a terceira de trás para a frente)?",
+    "alternativas": [
+      "Em nenhuma delas.",
+      "café",
+      "mesa",
+      "lâmpada"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03LP06 (nível 3: avançando). Lâm-pa-da: a força está em \"lâm\", a terceira de trás para a frente; é proparoxítona (D). B tem a força na última. C na penúltima. A ignora \"lâmpada\"."
+  },
+  {
+    "chave": "lp201",
+    "id": "N3-LP-201",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Texto 1: \"O tatu tem uma carapaça dura que protege o corpo.\"\nTexto 2: \"O tatu cava buracos no chão para morar e fugir do perigo.\"",
+    "enunciado": "Qual informação aparece só no texto 2?",
+    "alternativas": [
+      "O tatu cava buracos no chão.",
+      "O tatu tem carapaça dura.",
+      "A carapaça protege o corpo.",
+      "O tatu come frutas."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP17 (nível 1: precisa de apoio). Os buracos só aparecem no texto 2 (A). B e C estão no texto 1. D não aparece."
+  },
+  {
+    "chave": "lp202",
+    "id": "N3-LP-202",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Texto 1: \"A tapioca é feita com goma de mandioca.\"\nTexto 2: \"Em Maceió, a tapioca é vendida na orla, com recheio de coco e queijo.\"",
+    "enunciado": "De que é feita a tapioca, segundo o texto 1?",
+    "alternativas": [
+      "De milho.",
+      "De coco e queijo.",
+      "De farinha de trigo.",
+      "De goma de mandioca."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF35LP17 (nível 1: precisa de apoio). O texto 1 diz que é feita \"com goma de mandioca\" (D). B é o recheio, do texto 2. C e A não aparecem."
+  },
+  {
+    "chave": "lp203",
+    "id": "N3-LP-203",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto 1: \"O sabiá é um pássaro que canta muito bonito.\"\nTexto 2: \"O sabiá-laranjeira tem a barriga cor de laranja e é a ave símbolo do Brasil.\"",
+    "enunciado": "Que informação aparece nos dois textos?",
+    "alternativas": [
+      "Os dois falam do sabiá.",
+      "Os dois falam da cor da barriga do pássaro.",
+      "Os dois dizem que o sabiá é símbolo do Brasil.",
+      "Os dois falam do canto do pássaro."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP17 (nível 2: no caminho). O assunto comum é o sabiá (A). B e C estão só no texto 2. D está só no texto 1."
+  },
+  {
+    "chave": "lp204",
+    "id": "N3-LP-204",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Texto 1 (de um livro de Ciências): \"A formiga vive em grupos chamados formigueiros.\"\nTexto 2 (do diário de uma criança): \"Hoje vi uma fila enorme de formigas carregando folhas no quintal!\"",
+    "enunciado": "Qual é a diferença entre os dois textos?",
+    "alternativas": [
+      "O texto 1 dá uma informação geral; o texto 2 conta o que a criança viu.",
+      "Os dois contam o que uma criança viu.",
+      "O texto 2 é de um livro de Ciências.",
+      "O texto 1 fala do quintal da criança."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF35LP17 (nível 2: no caminho). O livro informa de forma geral; o diário relata uma experiência pessoal (A). B ignora o texto 1. C e D trocam os textos."
+  },
+  {
+    "chave": "lp205",
+    "id": "N3-LP-205",
+    "componente": "LP",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF35LP17",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto 1: \"A tartaruga-marinha bota os ovos na areia da praia.\"\nTexto 2: \"Na praia do Pontal, os moradores cercam os ninhos para que ninguém pise nos ovos.\"",
+    "enunciado": "Lendo os dois textos juntos, o leitor entende que:",
+    "alternativas": [
+      "as tartarugas cercam os ninhos.",
+      "os moradores protegem os ovos que as tartarugas botam na areia.",
+      "os moradores botam os ovos na praia.",
+      "as tartarugas não botam ovos."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF35LP17 (nível 3: avançando). O texto 1 diz onde ficam os ovos e o texto 2 conta como eles são protegidos: juntos, explicam o cuidado com os ninhos (B). A e C trocam quem faz o quê. D contradiz o texto 1."
+  }
+]

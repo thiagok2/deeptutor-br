@@ -1,0 +1,962 @@
+[
+  {
+    "chave": "mt111",
+    "id": "N3-MT-111",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na balança de dois pratos, de um lado estão 6 + 4 tampinhas.",
+    "enunciado": "Qual conta deixa o outro prato com a mesma quantidade?",
+    "alternativas": [
+      "7 + 3",
+      "6 + 5",
+      "4 + 4",
+      "10 + 1"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 1: precisa de apoio). 6 + 4 = 10 e 7 + 3 = 10: a balança fica equilibrada (A). B dá 11. C dá 8. D dá 11."
+  },
+  {
+    "chave": "mt112",
+    "id": "N3-MT-112",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na lousa está escrito: 5 + 5 = 8 + ___",
+    "enunciado": "Que número completa a igualdade?",
+    "alternativas": [
+      "10",
+      "2",
+      "18",
+      "3"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 1: precisa de apoio). 5 + 5 = 10; para 8 + ___ dar 10, falta 2 (B). A escreve o resultado do primeiro lado. C soma tudo. D erra a conta."
+  },
+  {
+    "chave": "mt113",
+    "id": "N3-MT-113",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na lousa está escrito: 9 + 6 = ___ + 7",
+    "enunciado": "Que número completa a igualdade?",
+    "alternativas": [
+      "8",
+      "15",
+      "22",
+      "9"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 2: no caminho). 9 + 6 = 15; para ___ + 7 dar 15, falta 8 (A). B escreve o resultado do primeiro lado, como se o \"=\" fosse \"a resposta é\". C soma todos os números. D repete o 9."
+  },
+  {
+    "chave": "mt114",
+    "id": "N3-MT-114",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na lousa está escrito: 20 − 5 = 18 − ___",
+    "enunciado": "Que número completa a igualdade?",
+    "alternativas": [
+      "15",
+      "3",
+      "5",
+      "13"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 2: no caminho). 20 − 5 = 15; para 18 − ___ dar 15, é preciso tirar 3 (B). A escreve o resultado do primeiro lado. C repete o 5. D tira 5 de 18."
+  },
+  {
+    "chave": "mt115",
+    "id": "N3-MT-115",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA11",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa escreveu: 7 + 5 = 12 + 3 = 15.",
+    "enunciado": "Por que o que Rafa escreveu está errado?",
+    "alternativas": [
+      "Porque 12 + 3 não dá 15.",
+      "Porque 7 + 5 não dá 12.",
+      "Porque 7 + 5 não é igual a 12 + 3; o \"=\" diz que os dois lados valem o mesmo.",
+      "Não está errado: o \"=\" serve para mostrar a resposta seguinte."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA11 (nível 3: avançando). 7 + 5 vale 12 e 12 + 3 vale 15: a frase diz que 12 é igual a 15, o que é falso (C). B e A erram contas que estão certas. D é a ideia errada que a questão quer desfazer: o \"=\" é igualdade, não \"e a resposta é\"."
+  },
+  {
+    "chave": "mt121",
+    "id": "N3-MT-121",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na cantina, Bia pagou um suco com 2 notas de 2 reais e 1 moeda de 1 real.",
+    "enunciado": "Quanto Bia pagou?",
+    "alternativas": [
+      "7 reais",
+      "3 reais",
+      "4 reais",
+      "5 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 1: precisa de apoio). 2 + 2 + 1 = 5 reais (D). B conta cada nota como 1 real. C esquece a moeda. A soma uma nota a mais."
+  },
+  {
+    "chave": "mt122",
+    "id": "N3-MT-122",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Caio tem 4 moedas de 50 centavos.",
+    "enunciado": "Quanto Caio tem?",
+    "alternativas": [
+      "4 reais",
+      "2 reais",
+      "50 centavos",
+      "1 real"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 1: precisa de apoio). Duas moedas de 50 centavos formam 1 real; quatro formam 2 reais (B). A conta cada moeda como 1 real. C conta uma moeda só. D conta só duas moedas."
+  },
+  {
+    "chave": "mt123",
+    "id": "N3-MT-123",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um caderno custa 7 reais. Ana pagou com uma nota de 10 reais.",
+    "enunciado": "Quanto Ana recebeu de troco?",
+    "alternativas": [
+      "2 reais",
+      "17 reais",
+      "7 reais",
+      "3 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 2: no caminho). Troco: 10 − 7 = 3 reais (D). B soma. C repete o preço. A erra a subtração."
+  },
+  {
+    "chave": "mt124",
+    "id": "N3-MT-124",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na feira, um quilo de banana custa 4 reais e um abacaxi custa 6 reais. Seu Pedro comprou os dois e pagou com uma nota de 20 reais.",
+    "enunciado": "Quanto Seu Pedro recebeu de troco?",
+    "alternativas": [
+      "30 reais",
+      "14 reais",
+      "16 reais",
+      "10 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 2: no caminho). A compra custou 4 + 6 = 10 reais; o troco é 20 − 10 = 10 reais (D). B desconta só o abacaxi. C desconta só a banana. A soma tudo."
+  },
+  {
+    "chave": "mt125",
+    "id": "N3-MT-125",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA24",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia quer trocar uma nota de 20 reais por notas de 5 reais.",
+    "enunciado": "Quantas notas de 5 reais ela vai receber?",
+    "alternativas": [
+      "4 notas",
+      "5 notas",
+      "2 notas",
+      "15 notas"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA24 (nível 3: avançando). Quantas vezes o 5 cabe em 20: 5 + 5 + 5 + 5 = 20, são 4 notas (A). B usa o valor da nota como quantidade. C divide por 10. D subtrai 20 − 5."
+  },
+  {
+    "chave": "mt131",
+    "id": "N3-MT-131",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe o relógio da sala de aula.",
+    "enunciado": "Que horas o relógio está marcando?",
+    "alternativas": [
+      "12 horas",
+      "12 horas e 15 minutos",
+      "3 horas e 12 minutos",
+      "3 horas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA23 (nível 1: precisa de apoio). O ponteiro pequeno aponta para o 3 e o grande para o 12: 3 horas em ponto (D). B troca os ponteiros. C lê o 12 do ponteiro grande como 12 minutos. A lê só o ponteiro grande.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"280\" fill=\"#fff\"/><circle cx=\"140\" cy=\"140\" r=\"120\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"140.0\" y1=\"34.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"151.81171634924485\" y1=\"27.619025823385115\" x2=\"152.3343586655831\" y2=\"22.646416346543745\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"163.49402106240683\" y1=\"29.46932111707997\" x2=\"164.53357951649562\" y2=\"24.578583113410943\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"174.91892036436906\" y1=\"32.53061365864765\" x2=\"176.46400533624382\" y2=\"27.775331077171884\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"185.96124066756542\" y1=\"36.769363286386096\" x2=\"187.99492388294442\" y2=\"32.2016359981731\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"48.201307198849506\" x2=\"199.0\" y2=\"37.80900235343624\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"206.41973350904948\" y1=\"48.58107963563094\" x2=\"209.35865977051185\" y2=\"44.5359946637562\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"215.61175851855097\" y1=\"56.024634721054454\" x2=\"218.95741155034528\" y2=\"52.30891059366748\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"223.97536527894556\" y1=\"64.38824148144901\" x2=\"227.69108940633254\" y2=\"61.04258844965473\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.41892036436906\" y1=\"73.58026649095054\" x2=\"235.46400533624382\" y2=\"70.64134022948816\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.7986928011505\" y1=\"87.0\" x2=\"242.19099764656377\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"243.2306367136139\" y1=\"94.03875933243458\" x2=\"247.79836400182688\" y2=\"92.00507611705558\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"247.46938634135233\" y1=\"105.08107963563094\" x2=\"252.22466892282813\" y2=\"103.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250.53067888292003\" y1=\"116.5059789375932\" x2=\"255.42141688658907\" y2=\"115.4664204835044\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"252.38097417661487\" y1=\"128.18828365075515\" x2=\"257.35358365345627\" y2=\"127.66564133441689\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"140.0\" x2=\"258.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"252.38097417661487\" y1=\"151.81171634924485\" x2=\"257.35358365345627\" y2=\"152.33435866558312\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250.53067888292003\" y1=\"163.4940210624068\" x2=\"255.42141688658907\" y2=\"164.5335795164956\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"247.46938634135233\" y1=\"174.91892036436906\" x2=\"252.22466892282813\" y2=\"176.4640053362438\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"243.2306367136139\" y1=\"185.96124066756542\" x2=\"247.79836400182688\" y2=\"187.99492388294442\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.7986928011505\" y1=\"193.0\" x2=\"242.19099764656377\" y2=\"199.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"231.41892036436906\" y1=\"206.41973350904948\" x2=\"235.46400533624382\" y2=\"209.35865977051185\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"223.97536527894556\" y1=\"215.61175851855097\" x2=\"227.69108940633254\" y2=\"218.95741155034528\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"215.61175851855097\" y1=\"223.97536527894556\" x2=\"218.95741155034528\" y2=\"227.69108940633254\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"206.41973350904948\" y1=\"231.41892036436906\" x2=\"209.35865977051185\" y2=\"235.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"231.79869280115048\" x2=\"199.0\" y2=\"242.19099764656374\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"185.96124066756542\" y1=\"243.2306367136139\" x2=\"187.99492388294442\" y2=\"247.79836400182688\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"174.91892036436906\" y1=\"247.46938634135233\" x2=\"176.46400533624382\" y2=\"252.22466892282813\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"163.49402106240683\" y1=\"250.53067888292003\" x2=\"164.53357951649562\" y2=\"255.42141688658904\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"151.81171634924485\" y1=\"252.38097417661487\" x2=\"152.3343586655831\" y2=\"257.35358365345627\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"246.0\" x2=\"140.0\" y2=\"258.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"128.18828365075515\" y1=\"252.38097417661487\" x2=\"127.66564133441688\" y2=\"257.35358365345627\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"116.5059789375932\" y1=\"250.53067888292003\" x2=\"115.4664204835044\" y2=\"255.42141688658907\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"105.08107963563094\" y1=\"247.46938634135236\" x2=\"103.53599466375621\" y2=\"252.22466892282813\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"94.03875933243458\" y1=\"243.2306367136139\" x2=\"92.00507611705557\" y2=\"247.79836400182688\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"87.00000000000001\" y1=\"231.7986928011505\" x2=\"81.00000000000003\" y2=\"242.19099764656377\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"73.58026649095055\" y1=\"231.41892036436906\" x2=\"70.64134022948818\" y2=\"235.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.38824148144901\" y1=\"223.97536527894556\" x2=\"61.04258844965473\" y2=\"227.69108940633254\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.02463472105447\" y1=\"215.611758518551\" x2=\"52.308910593667505\" y2=\"218.95741155034528\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.58107963563096\" y1=\"206.41973350904948\" x2=\"44.53599466375621\" y2=\"209.35865977051185\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.20130719884949\" y1=\"193.0\" x2=\"37.80900235343623\" y2=\"199.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"36.76936328638611\" y1=\"185.96124066756545\" x2=\"32.20163599817312\" y2=\"187.99492388294445\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"32.53061365864765\" y1=\"174.91892036436906\" x2=\"27.775331077171884\" y2=\"176.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.469321117079957\" y1=\"163.4940210624068\" x2=\"24.57858311341093\" y2=\"164.5335795164956\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.619025823385115\" y1=\"151.81171634924488\" x2=\"22.646416346543745\" y2=\"152.33435866558315\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"140.0\" x2=\"22.0\" y2=\"140.00000000000003\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"27.619025823385115\" y1=\"128.18828365075515\" x2=\"22.646416346543745\" y2=\"127.66564133441689\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.46932111707997\" y1=\"116.50597893759317\" x2=\"24.578583113410943\" y2=\"115.46642048350438\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"32.53061365864764\" y1=\"105.08107963563096\" x2=\"27.77533107717187\" y2=\"103.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"36.769363286386096\" y1=\"94.03875933243458\" x2=\"32.2016359981731\" y2=\"92.00507611705558\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.201307198849506\" y1=\"86.99999999999999\" x2=\"37.80900235343624\" y2=\"80.99999999999999\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"48.58107963563094\" y1=\"73.58026649095055\" x2=\"44.5359946637562\" y2=\"70.64134022948818\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.024634721054454\" y1=\"64.38824148144901\" x2=\"52.30891059366748\" y2=\"61.04258844965473\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.38824148144903\" y1=\"56.02463472105444\" x2=\"61.042588449654744\" y2=\"52.30891059366746\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"73.58026649095052\" y1=\"48.58107963563096\" x2=\"70.64134022948815\" y2=\"44.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"86.99999999999994\" y1=\"48.201307198849534\" x2=\"80.99999999999994\" y2=\"37.80900235343627\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"94.03875933243458\" y1=\"36.769363286386096\" x2=\"92.00507611705558\" y2=\"32.20163599817309\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"105.08107963563093\" y1=\"32.53061365864765\" x2=\"103.53599466375618\" y2=\"27.775331077171884\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"116.50597893759314\" y1=\"29.46932111707997\" x2=\"115.46642048350435\" y2=\"24.578583113410943\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"128.18828365075518\" y1=\"27.6190258233851\" x2=\"127.6656413344169\" y2=\"22.646416346543745\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"184.0\" y=\"70.7897644669694\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><text x=\"216.2102355330306\" y=\"103.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">2</text><text x=\"228.0\" y=\"147.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">3</text><text x=\"216.2102355330306\" y=\"191.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">4</text><text x=\"184.0\" y=\"223.21023553303058\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">5</text><text x=\"140.0\" y=\"235.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">6</text><text x=\"96.00000000000001\" y=\"223.2102355330306\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">7</text><text x=\"63.78976446696939\" y=\"191.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">8</text><text x=\"52.0\" y=\"147.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">9</text><text x=\"63.7897644669694\" y=\"103.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">10</text><text x=\"95.99999999999996\" y=\"70.78976446696942\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">11</text><text x=\"139.99999999999997\" y=\"59.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">12</text><line x1=\"140\" y1=\"140\" x2=\"140.0\" y2=\"64.0\" stroke=\"#000\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"140\" x2=\"205.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"140\" r=\"7\" fill=\"#000\"/></svg>",
+    "figura_descricao": "Relógio de ponteiros. O ponteiro pequeno (das horas) aponta para o 3. O ponteiro grande (dos minutos) aponta para o 12."
+  },
+  {
+    "chave": "mt132",
+    "id": "N3-MT-132",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA23",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe o relógio da cozinha da escola.",
+    "enunciado": "Que horas o relógio está marcando?",
+    "alternativas": [
+      "6 horas e 40 minutos",
+      "8 horas e meia",
+      "8 horas e 6 minutos",
+      "9 horas e meia"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA23 (nível 1: precisa de apoio). O ponteiro grande no 6 marca 30 minutos (meia hora); o pequeno está entre o 8 e o 9: 8 horas e meia (B). A troca os ponteiros. C lê o 6 como 6 minutos. D lê a hora seguinte.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"280\" fill=\"#fff\"/><circle cx=\"140\" cy=\"140\" r=\"120\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"140.0\" y1=\"34.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"151.81171634924485\" y1=\"27.619025823385115\" x2=\"152.3343586655831\" y2=\"22.646416346543745\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"163.49402106240683\" y1=\"29.46932111707997\" x2=\"164.53357951649562\" y2=\"24.578583113410943\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"174.91892036436906\" y1=\"32.53061365864765\" x2=\"176.46400533624382\" y2=\"27.775331077171884\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"185.96124066756542\" y1=\"36.769363286386096\" x2=\"187.99492388294442\" y2=\"32.2016359981731\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"48.201307198849506\" x2=\"199.0\" y2=\"37.80900235343624\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"206.41973350904948\" y1=\"48.58107963563094\" x2=\"209.35865977051185\" y2=\"44.5359946637562\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"215.61175851855097\" y1=\"56.024634721054454\" x2=\"218.95741155034528\" y2=\"52.30891059366748\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"223.97536527894556\" y1=\"64.38824148144901\" x2=\"227.69108940633254\" y2=\"61.04258844965473\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.41892036436906\" y1=\"73.58026649095054\" x2=\"235.46400533624382\" y2=\"70.64134022948816\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.7986928011505\" y1=\"87.0\" x2=\"242.19099764656377\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"243.2306367136139\" y1=\"94.03875933243458\" x2=\"247.79836400182688\" y2=\"92.00507611705558\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"247.46938634135233\" y1=\"105.08107963563094\" x2=\"252.22466892282813\" y2=\"103.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250.53067888292003\" y1=\"116.5059789375932\" x2=\"255.42141688658907\" y2=\"115.4664204835044\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"252.38097417661487\" y1=\"128.18828365075515\" x2=\"257.35358365345627\" y2=\"127.66564133441689\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"140.0\" x2=\"258.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"252.38097417661487\" y1=\"151.81171634924485\" x2=\"257.35358365345627\" y2=\"152.33435866558312\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250.53067888292003\" y1=\"163.4940210624068\" x2=\"255.42141688658907\" y2=\"164.5335795164956\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"247.46938634135233\" y1=\"174.91892036436906\" x2=\"252.22466892282813\" y2=\"176.4640053362438\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"243.2306367136139\" y1=\"185.96124066756542\" x2=\"247.79836400182688\" y2=\"187.99492388294442\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"231.7986928011505\" y1=\"193.0\" x2=\"242.19099764656377\" y2=\"199.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"231.41892036436906\" y1=\"206.41973350904948\" x2=\"235.46400533624382\" y2=\"209.35865977051185\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"223.97536527894556\" y1=\"215.61175851855097\" x2=\"227.69108940633254\" y2=\"218.95741155034528\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"215.61175851855097\" y1=\"223.97536527894556\" x2=\"218.95741155034528\" y2=\"227.69108940633254\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"206.41973350904948\" y1=\"231.41892036436906\" x2=\"209.35865977051185\" y2=\"235.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"231.79869280115048\" x2=\"199.0\" y2=\"242.19099764656374\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"185.96124066756542\" y1=\"243.2306367136139\" x2=\"187.99492388294442\" y2=\"247.79836400182688\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"174.91892036436906\" y1=\"247.46938634135233\" x2=\"176.46400533624382\" y2=\"252.22466892282813\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"163.49402106240683\" y1=\"250.53067888292003\" x2=\"164.53357951649562\" y2=\"255.42141688658904\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"151.81171634924485\" y1=\"252.38097417661487\" x2=\"152.3343586655831\" y2=\"257.35358365345627\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"246.0\" x2=\"140.0\" y2=\"258.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"128.18828365075515\" y1=\"252.38097417661487\" x2=\"127.66564133441688\" y2=\"257.35358365345627\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"116.5059789375932\" y1=\"250.53067888292003\" x2=\"115.4664204835044\" y2=\"255.42141688658907\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"105.08107963563094\" y1=\"247.46938634135236\" x2=\"103.53599466375621\" y2=\"252.22466892282813\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"94.03875933243458\" y1=\"243.2306367136139\" x2=\"92.00507611705557\" y2=\"247.79836400182688\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"87.00000000000001\" y1=\"231.7986928011505\" x2=\"81.00000000000003\" y2=\"242.19099764656377\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"73.58026649095055\" y1=\"231.41892036436906\" x2=\"70.64134022948818\" y2=\"235.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.38824148144901\" y1=\"223.97536527894556\" x2=\"61.04258844965473\" y2=\"227.69108940633254\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.02463472105447\" y1=\"215.611758518551\" x2=\"52.308910593667505\" y2=\"218.95741155034528\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.58107963563096\" y1=\"206.41973350904948\" x2=\"44.53599466375621\" y2=\"209.35865977051185\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.20130719884949\" y1=\"193.0\" x2=\"37.80900235343623\" y2=\"199.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"36.76936328638611\" y1=\"185.96124066756545\" x2=\"32.20163599817312\" y2=\"187.99492388294445\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"32.53061365864765\" y1=\"174.91892036436906\" x2=\"27.775331077171884\" y2=\"176.46400533624382\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.469321117079957\" y1=\"163.4940210624068\" x2=\"24.57858311341093\" y2=\"164.5335795164956\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"27.619025823385115\" y1=\"151.81171634924488\" x2=\"22.646416346543745\" y2=\"152.33435866558315\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"34.0\" y1=\"140.0\" x2=\"22.0\" y2=\"140.00000000000003\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"27.619025823385115\" y1=\"128.18828365075515\" x2=\"22.646416346543745\" y2=\"127.66564133441689\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"29.46932111707997\" y1=\"116.50597893759317\" x2=\"24.578583113410943\" y2=\"115.46642048350438\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"32.53061365864764\" y1=\"105.08107963563096\" x2=\"27.77533107717187\" y2=\"103.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"36.769363286386096\" y1=\"94.03875933243458\" x2=\"32.2016359981731\" y2=\"92.00507611705558\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"48.201307198849506\" y1=\"86.99999999999999\" x2=\"37.80900235343624\" y2=\"80.99999999999999\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"48.58107963563094\" y1=\"73.58026649095055\" x2=\"44.5359946637562\" y2=\"70.64134022948818\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"56.024634721054454\" y1=\"64.38824148144901\" x2=\"52.30891059366748\" y2=\"61.04258844965473\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"64.38824148144903\" y1=\"56.02463472105444\" x2=\"61.042588449654744\" y2=\"52.30891059366746\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"73.58026649095052\" y1=\"48.58107963563096\" x2=\"70.64134022948815\" y2=\"44.53599466375621\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"86.99999999999994\" y1=\"48.201307198849534\" x2=\"80.99999999999994\" y2=\"37.80900235343627\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"94.03875933243458\" y1=\"36.769363286386096\" x2=\"92.00507611705558\" y2=\"32.20163599817309\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"105.08107963563093\" y1=\"32.53061365864765\" x2=\"103.53599466375618\" y2=\"27.775331077171884\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"116.50597893759314\" y1=\"29.46932111707997\" x2=\"115.46642048350435\" y2=\"24.578583113410943\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"128.18828365075518\" y1=\"27.6190258233851\" x2=\"127.6656413344169\" y2=\"22.646416346543745\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"184.0\" y=\"70.7897644669694\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">1</text><text x=\"216.2102355330306\" y=\"103.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">2</text><text x=\"228.0\" y=\"147.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">3</text><text x=\"216.2102355330306\" y=\"191.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">4</text><text x=\"184.0\" y=\"223.21023553303058\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">5</text><text x=\"140.0\" y=\"235.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">6</text><text x=\"96.00000000000001\" y=\"223.2102355330306\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">7</text><text x=\"63.78976446696939\" y=\"191.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">8</text><text x=\"52.0\" y=\"147.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">9</text><text x=\"63.7897644669694\" y=\"103.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">10</text><text x=\"95.99999999999996\" y=\"70.78976446696942\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">11</text><text x=\"139.99999999999997\" y=\"59.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">12</text><line x1=\"140\" y1=\"140\" x2=\"140.0\" y2=\"216.0\" stroke=\"#000\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"140\" x2=\"77.21482129121057\" y2=\"156.82323793166387\" stroke=\"#000\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"140\" r=\"7\" fill=\"#000\"/></svg>",
+    "figura_descricao": "Relógio de ponteiros. O ponteiro pequeno (das horas) está entre o 8 e o 9. O ponteiro grande (dos minutos) aponta para o 6."
+  },
+  {
+    "chave": "mt133",
+    "id": "N3-MT-133",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A aula de Educação Física começou às 9h e terminou às 10h.",
+    "enunciado": "Quanto tempo durou a aula?",
+    "alternativas": [
+      "1 hora",
+      "2 horas",
+      "19 horas",
+      "10 minutos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA22 (nível 2: no caminho). De 9h até 10h passa 1 hora (A). B conta as marcas 9 e 10 como duas horas. C soma 9 + 10. D confunde o horário com minutos."
+  },
+  {
+    "chave": "mt134",
+    "id": "N3-MT-134",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA22",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O recreio começa às 9h30 e dura 20 minutos.",
+    "enunciado": "A que horas o recreio termina?",
+    "alternativas": [
+      "10h",
+      "9h20",
+      "9h50",
+      "11h30"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA22 (nível 2: no caminho). 9h30 + 20 minutos = 9h50 (C). B tira os 20 minutos. A arredonda para a hora cheia. D soma 2 horas."
+  },
+  {
+    "chave": "mt135",
+    "id": "N3-MT-135",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA22",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O passeio da turma começou às 8h15 e durou 2 horas e meia.",
+    "enunciado": "A que horas o passeio terminou?",
+    "alternativas": [
+      "10h30",
+      "10h15",
+      "10h45",
+      "8h45"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA22 (nível 3: avançando). 8h15 + 2 horas = 10h15; + meia hora (30 minutos) = 10h45 (C). B esquece a meia hora. A troca a hora final pela duração. D soma só a meia hora."
+  },
+  {
+    "chave": "mt141",
+    "id": "N3-MT-141",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA19",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na sala, a professora vai medir o comprimento de um lápis.",
+    "enunciado": "Qual unidade de medida é a mais adequada?",
+    "alternativas": [
+      "Litro",
+      "Quilômetro",
+      "Centímetro",
+      "Quilograma"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA19 (nível 1: precisa de apoio). Objeto pequeno se mede em centímetros (C). B serve para distâncias grandes. A mede capacidade. D mede massa."
+  },
+  {
+    "chave": "mt142",
+    "id": "N3-MT-142",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA19",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Gabi mediu uma borracha com a régua. Uma ponta da borracha ficou no 0 e a outra no 5.",
+    "enunciado": "Quanto mede a borracha?",
+    "alternativas": [
+      "50 centímetros",
+      "6 centímetros",
+      "4 centímetros",
+      "5 centímetros"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA19 (nível 1: precisa de apoio). Do 0 ao 5 da régua são 5 centímetros (D). B conta as marcas em vez dos espaços. C erra a contagem. A confunde com milímetros."
+  },
+  {
+    "chave": "mt143",
+    "id": "N3-MT-143",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um barbante vermelho mede 35 centímetros e um azul mede 52 centímetros.",
+    "enunciado": "Quantos centímetros o azul tem a mais que o vermelho?",
+    "alternativas": [
+      "23 centímetros",
+      "87 centímetros",
+      "17 centímetros",
+      "27 centímetros"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA19 (nível 2: no caminho). 52 − 35 = 17 centímetros (C). B soma. A subtrai o menor do maior em cada coluna (5 − 2 = 3 e 5 − 3 = 2, ao contrário). D erra a troca."
+  },
+  {
+    "chave": "mt144",
+    "id": "N3-MT-144",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA19",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Lucas mediu a mesa e achou 1 metro. Ele sabe que 1 metro tem 100 centímetros. Depois mediu a cadeira e achou 45 centímetros.",
+    "enunciado": "Quantos centímetros a mesa tem a mais que a cadeira?",
+    "alternativas": [
+      "55 centímetros",
+      "44 centímetros",
+      "145 centímetros",
+      "65 centímetros"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA19 (nível 2: no caminho). 1 metro = 100 centímetros; 100 − 45 = 55 centímetros (A). B faz 45 − 1, sem transformar o metro. C soma. D erra a troca na subtração."
+  },
+  {
+    "chave": "mt145",
+    "id": "N3-MT-145",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA19",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Ana mediu a lousa com palmos e achou 12 palmos. O professor mediu a mesma lousa com os palmos dele e achou 8 palmos.",
+    "enunciado": "Por que os resultados foram diferentes?",
+    "alternativas": [
+      "Porque o palmo de Ana é maior que o do professor.",
+      "Porque Ana mediu errado.",
+      "Porque a lousa mudou de tamanho.",
+      "Porque o palmo do professor é maior que o de Ana."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA19 (nível 3: avançando). Com uma unidade maior, cabem menos vezes: o palmo do professor é maior, por isso deu 8 (D). B não explica a diferença. C é impossível. A inverte a relação entre o tamanho da unidade e o número."
+  },
+  {
+    "chave": "mt151",
+    "id": "N3-MT-151",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na cozinha da escola, a merendeira quer saber quanto leite cabe na jarra.",
+    "enunciado": "Qual unidade ela deve usar?",
+    "alternativas": [
+      "Quilograma",
+      "Metro",
+      "Litro",
+      "Hora"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 1: precisa de apoio). Quanto cabe num recipiente é capacidade, medida em litros (C). B mede comprimento. A mede massa. D mede tempo."
+  },
+  {
+    "chave": "mt152",
+    "id": "N3-MT-152",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na feira, Seu Zé pesa as frutas na balança.",
+    "enunciado": "Qual destes objetos é mais pesado?",
+    "alternativas": [
+      "Uma uva",
+      "Uma melancia",
+      "Uma folha de papel",
+      "Uma pena"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 1: precisa de apoio). Dos quatro, a melancia tem mais massa (B). A, C e D são objetos leves."
+  },
+  {
+    "chave": "mt153",
+    "id": "N3-MT-153",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma garrafa de suco tem 1 litro. Cada copo leva 250 mililitros. Um litro tem 1 000 mililitros.",
+    "enunciado": "Quantos copos dá para encher com a garrafa?",
+    "alternativas": [
+      "250 copos",
+      "2 copos",
+      "4 copos",
+      "5 copos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 2: no caminho). 250 + 250 + 250 + 250 = 1 000 mililitros: 4 copos (C). B pensa que 250 é metade de 1 000. A repete a medida do copo. D erra a conta."
+  },
+  {
+    "chave": "mt154",
+    "id": "N3-MT-154",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um pacote de arroz tem 5 quilogramas e um de feijão tem 2 quilogramas.",
+    "enunciado": "Quantos quilogramas os dois pacotes têm juntos?",
+    "alternativas": [
+      "10 quilogramas",
+      "3 quilogramas",
+      "7 quilogramas",
+      "52 quilogramas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 2: no caminho). 5 + 2 = 7 quilogramas (C). B subtrai. A multiplica. D escreve os números juntos."
+  },
+  {
+    "chave": "mt155",
+    "id": "N3-MT-155",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma receita de bolo usa 500 mililitros de leite. Na geladeira há 2 litros de leite. Um litro tem 1 000 mililitros.",
+    "enunciado": "Quantos bolos dá para fazer com esse leite?",
+    "alternativas": [
+      "4 bolos",
+      "2 bolos",
+      "1 bolo",
+      "500 bolos"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 3: avançando). 2 litros = 2 000 mililitros; 500 cabe 4 vezes em 2 000 (A). B usa a quantidade de litros. C acha que 500 é muito. D repete a medida da receita."
+  },
+  {
+    "chave": "mt161",
+    "id": "N3-MT-161",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Croqui do bairro: a escola fica na Rua das Flores. Saindo da escola e andando para a frente, a primeira esquina à\ndireita é a Rua do Sol, onde fica a padaria. Seguindo em frente pela Rua das Flores, na segunda esquina à esquerda fica a\nRua da Praia, onde fica a praça.",
+    "enunciado": "Em que rua fica a padaria?",
+    "alternativas": [
+      "Rua da Praia",
+      "Rua das Flores",
+      "Rua do Sol",
+      "Rua da Escola"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA12 (nível 1: precisa de apoio). O croqui diz que a padaria fica na Rua do Sol (C). B é a rua da escola. A é a rua da praça. D não existe no croqui."
+  },
+  {
+    "chave": "mt162",
+    "id": "N3-MT-162",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA12",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Croqui do bairro: a escola fica na Rua das Flores. Saindo da escola e andando para a frente, a primeira esquina à\ndireita é a Rua do Sol, onde fica a padaria. Seguindo em frente pela Rua das Flores, na segunda esquina à esquerda fica a\nRua da Praia, onde fica a praça.",
+    "enunciado": "Saindo da escola para ir à padaria, Tiago deve virar em qual esquina?",
+    "alternativas": [
+      "Na primeira esquina, à esquerda.",
+      "Na primeira esquina, à direita.",
+      "Na segunda esquina, à esquerda.",
+      "Na segunda esquina, à direita."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA12 (nível 1: precisa de apoio). A Rua do Sol é a primeira esquina à direita (B). A troca o lado. C é o caminho da praça. D mistura os dois."
+  },
+  {
+    "chave": "mt163",
+    "id": "N3-MT-163",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na quadra, Lia está de frente para a trave do gol. A professora pede: \"Vire à direita e ande 3 passos.\" Depois: \"Vire à direita de novo.\"",
+    "enunciado": "Para onde Lia fica virada no fim?",
+    "alternativas": [
+      "De costas para a trave do gol.",
+      "De frente para a trave do gol.",
+      "Virada para a direita da trave.",
+      "Virada para a esquerda da trave."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA12 (nível 2: no caminho). Duas viradas à direita fazem meia-volta: Lia fica de costas para a trave (A). B acha que voltou à posição inicial. C e D contam uma virada só."
+  },
+  {
+    "chave": "mt164",
+    "id": "N3-MT-164",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA12",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Croqui do bairro: a escola fica na Rua das Flores. Saindo da escola e andando para a frente, a primeira esquina à\ndireita é a Rua do Sol, onde fica a padaria. Seguindo em frente pela Rua das Flores, na segunda esquina à esquerda fica a\nRua da Praia, onde fica a praça.",
+    "enunciado": "Saindo da escola, como chegar à praça?",
+    "alternativas": [
+      "Virar na primeira esquina à esquerda.",
+      "Virar na primeira esquina à direita.",
+      "Seguir em frente e virar na segunda esquina à direita.",
+      "Seguir em frente pela Rua das Flores e virar na segunda esquina à esquerda."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA12 (nível 2: no caminho). A praça fica na Rua da Praia, segunda esquina à esquerda (D). B é o caminho da padaria. C troca o lado. A troca a esquina e o lado."
+  },
+  {
+    "chave": "mt165",
+    "id": "N3-MT-165",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA12",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa malha, o pirata está na casa da 2ª coluna e 1ª linha. O tesouro está 3 casas para a direita e 2 casas para cima do pirata.",
+    "enunciado": "Em que casa está o tesouro?",
+    "alternativas": [
+      "5ª coluna e 2ª linha",
+      "3ª coluna e 2ª linha",
+      "4ª coluna e 3ª linha",
+      "5ª coluna e 3ª linha"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA12 (nível 3: avançando). Coluna: 2 + 3 = 5; linha: 1 + 2 = 3 (D). B usa os passos como posição. C erra a contagem das colunas. A erra a contagem das linhas."
+  },
+  {
+    "chave": "mt171",
+    "id": "N3-MT-171",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA13",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na caixa de embalagens da sala há uma bola de futebol.",
+    "enunciado": "Com qual figura geométrica a bola se parece?",
+    "alternativas": [
+      "Cone",
+      "Cubo",
+      "Cilindro",
+      "Esfera"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA13 (nível 1: precisa de apoio). A bola é redonda por todos os lados, como a esfera (D). B tem faces quadradas. C tem duas bases redondas, como uma lata. A tem ponta, como o chapéu de festa."
+  },
+  {
+    "chave": "mt172",
+    "id": "N3-MT-172",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA13",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Para a festa junina, a turma usou chapéus de festa de bico fino.",
+    "enunciado": "Com qual figura geométrica o chapéu se parece?",
+    "alternativas": [
+      "Cubo",
+      "Esfera",
+      "Cone",
+      "Bloco retangular"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA13 (nível 1: precisa de apoio). Base redonda e uma ponta: cone (C). B não tem ponta. A e D têm faces planas e cantos."
+  },
+  {
+    "chave": "mt173",
+    "id": "N3-MT-173",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA14",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora desmontou uma caixa em forma de cubo e abriu no papel.",
+    "enunciado": "Quantas faces a caixa tinha?",
+    "alternativas": [
+      "8",
+      "4",
+      "6",
+      "12"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA14 (nível 2: no caminho). O cubo tem 6 faces quadradas (C). B conta só as faces de lado. A confunde com os vértices (8). D confunde com as arestas (12)."
+  },
+  {
+    "chave": "mt174",
+    "id": "N3-MT-174",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA13",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na caixa de embalagens: uma lata de leite em pó, uma caixa de sapato, uma bola e um dado.",
+    "enunciado": "Qual embalagem tem a forma de um cilindro?",
+    "alternativas": [
+      "O dado",
+      "A caixa de sapato",
+      "A bola",
+      "A lata de leite em pó"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA13 (nível 2: no caminho). A lata tem duas bases redondas e rola deitada: cilindro (D). B é bloco retangular. C é esfera. A é cubo."
+  },
+  {
+    "chave": "mt175",
+    "id": "N3-MT-175",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA14",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rafa vai montar uma caixa. A planificação tem 2 quadrados e 4 retângulos.",
+    "enunciado": "Que figura Rafa vai montar?",
+    "alternativas": [
+      "Um cilindro",
+      "Um cubo",
+      "Uma pirâmide",
+      "Um bloco retangular"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA14 (nível 3: avançando). 6 faces, sendo 4 retângulos e 2 quadrados nas pontas: bloco retangular (D). B teria 6 quadrados. C teria triângulos. A teria círculos."
+  },
+  {
+    "chave": "mt181",
+    "id": "N3-MT-181",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA15",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "No geoplano, Ana montou uma figura com 3 lados.",
+    "enunciado": "Que figura Ana montou?",
+    "alternativas": [
+      "Triângulo",
+      "Quadrado",
+      "Retângulo",
+      "Círculo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA15 (nível 1: precisa de apoio). Figura plana com 3 lados é o triângulo (A). B e C têm 4 lados. D não tem lados retos."
+  },
+  {
+    "chave": "mt182",
+    "id": "N3-MT-182",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA15",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora desenhou um quadrado na lousa.",
+    "enunciado": "Quantos lados e quantos vértices (cantos) o quadrado tem?",
+    "alternativas": [
+      "2 lados e 4 vértices",
+      "4 lados e 8 vértices",
+      "3 lados e 3 vértices",
+      "4 lados e 4 vértices"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA15 (nível 1: precisa de apoio). O quadrado tem 4 lados e 4 vértices (D). B dobra os vértices. C é o triângulo. A conta só os lados de cima e de baixo."
+  },
+  {
+    "chave": "mt183",
+    "id": "N3-MT-183",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA15",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Bia comparou um quadrado e um retângulo que não é quadrado.",
+    "enunciado": "O que os dois têm de diferente?",
+    "alternativas": [
+      "O quadrado tem 4 lados e o retângulo tem 3.",
+      "No quadrado, os 4 lados têm a mesma medida; no retângulo, não.",
+      "O retângulo não tem vértices.",
+      "O quadrado é redondo nos cantos."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA15 (nível 2: no caminho). Os dois têm 4 lados e 4 cantos retos; no quadrado os lados são todos iguais (B). A, C e D descrevem as figuras errado."
+  },
+  {
+    "chave": "mt184",
+    "id": "N3-MT-184",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA15",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Na malha, Caio desenhou um triângulo, um quadrado, um retângulo e um trapézio.",
+    "enunciado": "Quantas dessas figuras têm 4 lados?",
+    "alternativas": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA15 (nível 2: no caminho). Quadrado, retângulo e trapézio têm 4 lados; o triângulo tem 3 (D). B conta o triângulo. C esquece o trapézio. A conta só o quadrado."
+  },
+  {
+    "chave": "mt185",
+    "id": "N3-MT-185",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA15",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia girou um quadrado de papel e ele ficou \"de ponta\", parecendo um losango.",
+    "enunciado": "O que aconteceu com a figura?",
+    "alternativas": [
+      "Virou um retângulo.",
+      "Virou um triângulo.",
+      "Continua sendo um quadrado: os lados e os cantos não mudaram.",
+      "Perdeu um lado."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA15 (nível 3: avançando). Girar não muda a figura: continua com 4 lados iguais e 4 cantos retos (C). B, A e D mudam o número ou a medida dos lados, o que girar não faz."
+  },
+  {
+    "chave": "mt191",
+    "id": "N3-MT-191",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA27",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma fez uma pesquisa e montou o gráfico.",
+    "enunciado": "Qual brincadeira foi a mais votada?",
+    "alternativas": [
+      "Corda",
+      "Pipa",
+      "Pega",
+      "Bola"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA27 (nível 1: precisa de apoio). A coluna mais alta é a da bola, com 12 votos (D). B é a segunda. C e A têm menos votos.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Brincadeira preferida do 3º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de alunos</text><rect x=\"93.0\" y=\"138.57142857142858\" width=\"69.0\" height=\"141.42857142857142\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pipa</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bola</text><rect x=\"323.0\" y=\"185.71428571428572\" width=\"69.0\" height=\"94.28571428571429\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pega</text><rect x=\"438.0\" y=\"217.14285714285714\" width=\"69.0\" height=\"62.857142857142854\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Corda</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Brincadeira preferida do 3º ano\": Pipa 9, Bola 12, Pega 6, Corda 4 alunos."
+  },
+  {
+    "chave": "mt192",
+    "id": "N3-MT-192",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA27",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A turma fez uma pesquisa e montou o gráfico.",
+    "enunciado": "Quantos alunos votaram em pipa?",
+    "alternativas": [
+      "12",
+      "9",
+      "6",
+      "4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA27 (nível 1: precisa de apoio). A coluna da pipa vai até o 9 (B). A é a bola. C é o pega. D é a corda.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Brincadeira preferida do 3º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de alunos</text><rect x=\"93.0\" y=\"138.57142857142858\" width=\"69.0\" height=\"141.42857142857142\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pipa</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bola</text><rect x=\"323.0\" y=\"185.71428571428572\" width=\"69.0\" height=\"94.28571428571429\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pega</text><rect x=\"438.0\" y=\"217.14285714285714\" width=\"69.0\" height=\"62.857142857142854\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Corda</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Brincadeira preferida do 3º ano\": Pipa 9, Bola 12, Pega 6, Corda 4 alunos."
+  },
+  {
+    "chave": "mt193",
+    "id": "N3-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A turma fez uma pesquisa e montou o gráfico.",
+    "enunciado": "Quantos alunos a mais votaram em bola do que em pega?",
+    "alternativas": [
+      "12",
+      "18",
+      "6",
+      "3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA26 (nível 2: no caminho). Bola 12, pega 6: 12 − 6 = 6 (C). B soma. A repete o valor da bola. D erra a leitura.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Brincadeira preferida do 3º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de alunos</text><rect x=\"93.0\" y=\"138.57142857142858\" width=\"69.0\" height=\"141.42857142857142\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pipa</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bola</text><rect x=\"323.0\" y=\"185.71428571428572\" width=\"69.0\" height=\"94.28571428571429\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pega</text><rect x=\"438.0\" y=\"217.14285714285714\" width=\"69.0\" height=\"62.857142857142854\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Corda</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Brincadeira preferida do 3º ano\": Pipa 9, Bola 12, Pega 6, Corda 4 alunos."
+  },
+  {
+    "chave": "mt194",
+    "id": "N3-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Tabela: lanche preferido por turma\n\nLanche | 3º A | 3º B\nFruta | 8 | 5\nSanduíche | 6 | 10\nBolo | 9 | 3",
+    "enunciado": "Quantos alunos do 3º B preferem sanduíche?",
+    "alternativas": [
+      "16",
+      "6",
+      "5",
+      "10"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA26 (nível 2: no caminho). Linha do sanduíche, coluna do 3º B: 10 (D). B lê a coluna do 3º A. C lê a linha da fruta. A soma as duas turmas."
+  },
+  {
+    "chave": "mt195",
+    "id": "N3-MT-195",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA26",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Tabela: lanche preferido por turma\n\nLanche | 3º A | 3º B\nFruta | 8 | 5\nSanduíche | 6 | 10\nBolo | 9 | 3",
+    "enunciado": "Juntando as duas turmas, qual lanche teve mais votos?",
+    "alternativas": [
+      "Sanduíche, com 16 votos.",
+      "Bolo, com 9 votos.",
+      "Fruta, com 13 votos.",
+      "Bolo, com 12 votos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA26 (nível 3: avançando). Fruta 8 + 5 = 13; sanduíche 6 + 10 = 16; bolo 9 + 3 = 12: o sanduíche teve mais votos (A). B olha só o maior número do 3º A. C é o segundo colocado. D soma certo o bolo, mas ele não é o mais votado."
+  },
+  {
+    "chave": "mt201",
+    "id": "N3-MT-201",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Numa sacola há 8 tampinhas azuis e 2 vermelhas. Sem olhar, Davi vai tirar uma.",
+    "enunciado": "Qual cor tem mais chance de sair?",
+    "alternativas": [
+      "Azul",
+      "Vermelha",
+      "As duas têm a mesma chance.",
+      "Verde"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA25 (nível 1: precisa de apoio). Há mais tampinhas azuis (8) do que vermelhas (2) (A). B tem menos. C ignora as quantidades. D nem está na sacola."
+  },
+  {
+    "chave": "mt202",
+    "id": "N3-MT-202",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA25",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Bia vai jogar um dado comum, com as faces de 1 a 6.",
+    "enunciado": "Qual destes resultados é impossível?",
+    "alternativas": [
+      "Sair o número 7.",
+      "Sair o número 1.",
+      "Sair um número par.",
+      "Sair o número 6."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA25 (nível 1: precisa de apoio). O dado só tem números de 1 a 6: o 7 nunca sai (A). B, C e D podem acontecer."
+  },
+  {
+    "chave": "mt203",
+    "id": "N3-MT-203",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Uma roleta tem 4 partes iguais: 3 amarelas e 1 verde.",
+    "enunciado": "O que é mais provável ao girar a roleta?",
+    "alternativas": [
+      "Parar fora da roleta.",
+      "Parar no verde.",
+      "Parar no vermelho.",
+      "Parar no amarelo."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA25 (nível 2: no caminho). 3 das 4 partes são amarelas: o amarelo tem mais chance (D). B tem só uma parte. C e A são impossíveis."
+  },
+  {
+    "chave": "mt204",
+    "id": "N3-MT-204",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA25",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Caio vai lançar uma moeda.",
+    "enunciado": "Quais são todos os resultados possíveis?",
+    "alternativas": [
+      "1, 2, 3, 4, 5 ou 6.",
+      "Só cara.",
+      "Cara, coroa ou 1 real.",
+      "Cara ou coroa."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA25 (nível 2: no caminho). Uma moeda tem dois lados: cara ou coroa (D). B esquece um resultado. C inclui o valor da moeda, que não é resultado. A são os resultados do dado."
+  },
+  {
+    "chave": "mt205",
+    "id": "N3-MT-205",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA25",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa sacola há 5 tampinhas azuis e 3 vermelhas. Lia quer que as duas cores tenham a mesma chance de sair.",
+    "enunciado": "O que Lia pode fazer?",
+    "alternativas": [
+      "Colocar mais 2 tampinhas vermelhas.",
+      "Colocar mais 2 tampinhas azuis.",
+      "Tirar 1 tampinha vermelha.",
+      "Colocar 1 tampinha verde."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA25 (nível 3: avançando). Com mais 2 vermelhas, ficam 5 azuis e 5 vermelhas: chances iguais (A). B aumenta a diferença. C também aumenta a diferença. D não iguala azuis e vermelhas."
+  }
+]

@@ -1,0 +1,152 @@
+{
+ "mt011": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1 250 = mil duzentos e cinquenta"
+ },
+ "mt023": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "5000+0+80+2=5082"
+ },
+ "mt043": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2x7=14"
+ },
+ "mt061": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "18+6=24"
+ },
+ "mt074": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "6x10=60"
+ },
+ "mt103": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "+3 por dia: 13+3=16"
+ },
+ "mt104": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "-10: 70"
+ },
+ "mt112": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10=8+2"
+ },
+ "mt114": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "Ana 20-5=15; 18-15=3"
+ },
+ "mt123": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "10-7=3"
+ },
+ "mt124": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "4+7=11; 20-11=9"
+ },
+ "mt133": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8h a 10h30 = 2h30"
+ },
+ "mt134": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "9h30+20min=9h50"
+ },
+ "mt135": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "8h15+2h30=10h45"
+ },
+ "mt142": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "0 a 5 = 5 cm"
+ },
+ "mt152": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "pacote de feijão ~1 kg"
+ },
+ "mt153": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1000/250=4"
+ },
+ "mt154": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "1000-300=700"
+ },
+ "mt155": {
+  "resposta": "A",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "2000/500=4"
+ },
+ "mt165": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "col 2+3=5, linha 1+2=3"
+ },
+ "mt183": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "quadrado tem 4 lados iguais"
+ },
+ "mt192": {
+  "resposta": "B",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "gráfico: corda = 4"
+ },
+ "mt193": {
+  "resposta": "C",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "bola 12 - pega 6 = 6"
+ },
+ "mt194": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "sanduíche 3ºB 10 - 3ºA 6 = 4"
+ },
+ "mt204": {
+  "resposta": "D",
+  "ambiguo": false,
+  "outras_corretas": [],
+  "obs": "moeda: cara ou coroa"
+ }
+}

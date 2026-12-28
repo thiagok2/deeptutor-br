@@ -1,0 +1,954 @@
+[
+  {
+    "chave": "mt011",
+    "id": "N3-MT-011",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na placa da estrada está escrito: Maceió, 1 250 metros.",
+    "enunciado": "Como se lê o número 1 250?",
+    "alternativas": [
+      "mil duzentos e cinquenta",
+      "cento e vinte e cinco",
+      "mil e vinte e cinco",
+      "doze mil e cinquenta"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA01 (nível 1: precisa de apoio). 1 250 tem 1 milhar, 2 centenas e 5 dezenas: mil duzentos e cinquenta (A). B esquece o milhar. C troca as 2 centenas e 5 dezenas por 25 unidades. D lê \"12\" como doze mil."
+  },
+  {
+    "chave": "mt012",
+    "id": "N3-MT-012",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A professora ditou: três mil e quarenta.",
+    "enunciado": "Como esse número é escrito com algarismos?",
+    "alternativas": [
+      "30 040",
+      "3 400",
+      "340",
+      "3 040"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA01 (nível 1: precisa de apoio). Três mil (3 000) e quarenta (40): 3 040, com zero nas centenas (D). B põe o 4 nas centenas. C esquece o milhar. A escreve \"30\" e \"040\" juntos."
+  },
+  {
+    "chave": "mt013",
+    "id": "N3-MT-013",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Quatro amigos contaram quantas figurinhas têm: Ana tem 1 098, Beto tem 989, Caio tem 1 102 e Davi tem 1 089.",
+    "enunciado": "Quem tem mais figurinhas?",
+    "alternativas": [
+      "Ana",
+      "Caio",
+      "Beto",
+      "Davi"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA01 (nível 2: no caminho). Três números têm 1 milhar; nas centenas, 1 102 tem 1 e os outros têm 0, então Caio tem mais (B). A atrai quem vê o 9 e acha que 1 098 é maior. C atrai quem olha só os noves de 989, que nem chega a mil. D atrai quem compara só o último algarismo."
+  },
+  {
+    "chave": "mt014",
+    "id": "N3-MT-014",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "No ônibus escolar, as linhas têm números de 4 algarismos. Lia anotou: 2 315, 2 153, 2 513 e 2 135.",
+    "enunciado": "Qual é a ordem do menor para o maior?",
+    "alternativas": [
+      "2 513, 2 315, 2 153, 2 135",
+      "2 153, 2 135, 2 315, 2 513",
+      "2 135, 2 153, 2 315, 2 513",
+      "2 135, 2 315, 2 153, 2 513"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA01 (nível 2: no caminho). Todos têm 2 milhares; olhando as centenas (1, 1, 3, 5) e, no empate, as dezenas (3 antes de 5): 2 135, 2 153, 2 315, 2 513 (C). B erra o empate das centenas. A está do maior para o menor. D mistura a ordem no meio."
+  },
+  {
+    "chave": "mt015",
+    "id": "N3-MT-015",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA01",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Rui tem quatro cartões com os algarismos 6, 0, 8 e 3. Ele quer formar o maior número possível usando os quatro cartões, uma vez cada.",
+    "enunciado": "Qual número Rui deve formar?",
+    "alternativas": [
+      "6 830",
+      "3 068",
+      "8 603",
+      "8 630"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA01 (nível 3: avançando). Para o maior número, os algarismos vão do maior para o menor: 8, 6, 3, 0, formando 8 630 (D). B é o menor número que dá para formar sem começar com zero. C troca o 3 e o 0 no fim. A não começa pelo maior algarismo."
+  },
+  {
+    "chave": "mt021",
+    "id": "N3-MT-021",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "No quadro de ordens, Júlia montou o número 2 435.",
+    "enunciado": "Quanto vale o algarismo 4 em 2 435?",
+    "alternativas": [
+      "4 000",
+      "4",
+      "40",
+      "400"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA02 (nível 1: precisa de apoio). O 4 está na casa das centenas: vale 4 centenas, ou seja, 400 (D). B olha o algarismo sozinho. C põe o 4 nas dezenas. A põe o 4 nos milhares."
+  },
+  {
+    "chave": "mt022",
+    "id": "N3-MT-022",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Com fichas sobrepostas, Pedro juntou as fichas 3 000, 600, 20 e 7.",
+    "enunciado": "Que número Pedro formou?",
+    "alternativas": [
+      "3 627",
+      "3 000 627",
+      "36 207",
+      "3 267"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA02 (nível 1: precisa de apoio). 3 000 + 600 + 20 + 7 = 3 627 (A). B escreve as fichas uma ao lado da outra. C coloca um zero a mais. D troca as centenas e as dezenas."
+  },
+  {
+    "chave": "mt023",
+    "id": "N3-MT-023",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A professora escreveu no quadro: 5 milhares, 0 centenas, 8 dezenas e 2 unidades.",
+    "enunciado": "Que número é esse?",
+    "alternativas": [
+      "5 802",
+      "5 820",
+      "582",
+      "5 082"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA02 (nível 2: no caminho). 5 milhares (5 000) + 8 dezenas (80) + 2 unidades: 5 082, com zero nas centenas (D). B põe o 8 nas centenas. C esquece o zero das centenas e perde o milhar. A troca dezenas e unidades de lugar."
+  },
+  {
+    "chave": "mt024",
+    "id": "N3-MT-024",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Rita decompôs um número assim: 4 000 + 70 + 9.",
+    "enunciado": "Que número Rita decompôs?",
+    "alternativas": [
+      "4 790",
+      "4 079",
+      "479",
+      "4 709"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA02 (nível 2: no caminho). 4 000 + 70 + 9 = 4 079: não há centenas, então a casa das centenas fica com zero (B). A põe o 7 nas centenas e o 9 nas dezenas. C esquece o zero e vira centenas. D põe o 7 nas centenas."
+  },
+  {
+    "chave": "mt025",
+    "id": "N3-MT-025",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA02",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na charada da turma: \"Tenho 3 milhares, nenhuma centena e 15 unidades.\"",
+    "enunciado": "Que número é esse?",
+    "alternativas": [
+      "3 150",
+      "3 015",
+      "3 105",
+      "315"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA02 (nível 3: avançando). 3 milhares são 3 000; 15 unidades são 1 dezena e 5 unidades; juntando: 3 015 (B). A lê 15 como dezenas. C põe o 1 nas centenas, mas a charada diz que não há centenas. D esquece o zero e perde o milhar."
+  },
+  {
+    "chave": "mt031",
+    "id": "N3-MT-031",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, os números vão de 10 em 10, de 0 a 100. A letra P está marcada.",
+    "enunciado": "Que número está no lugar da letra P?",
+    "alternativas": [
+      "7",
+      "60",
+      "70",
+      "80"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA04 (nível 1: precisa de apoio). Contando de 10 em 10 a partir do 0, P está no sétimo salto: 70 (C). B e D são os vizinhos, erro de contar um salto a menos ou a mais. A conta os saltos sem multiplicar por 10.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 130\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"130\" fill=\"#fff\"/><line x1=\"25\" y1=\"70\" x2=\"615\" y2=\"70\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"54\" x2=\"50.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">0</text><line x1=\"104.0\" y1=\"54\" x2=\"104.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"104.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">10</text><line x1=\"158.0\" y1=\"54\" x2=\"158.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"158.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">20</text><line x1=\"212.0\" y1=\"54\" x2=\"212.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"212.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">30</text><line x1=\"266.0\" y1=\"54\" x2=\"266.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"266.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">40</text><line x1=\"320.0\" y1=\"54\" x2=\"320.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"320.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">50</text><line x1=\"374.0\" y1=\"54\" x2=\"374.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"374.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">60</text><line x1=\"428.0\" y1=\"54\" x2=\"428.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"428.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">70</text><line x1=\"482.0\" y1=\"54\" x2=\"482.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"482.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">80</text><line x1=\"536.0\" y1=\"54\" x2=\"536.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"536.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">90</text><line x1=\"590.0\" y1=\"54\" x2=\"590.0\" y2=\"86\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"590.0\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">100</text><circle cx=\"428.0\" cy=\"70\" r=\"5\" fill=\"#000\"/><text x=\"428.0\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">P</text></svg>",
+    "figura_descricao": "Reta numérica de 0 a 100, marcada de 10 em 10. O ponto P está na marca do 70, sem o número escrito."
+  },
+  {
+    "chave": "mt032",
+    "id": "N3-MT-032",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da sala, os números vão de 1 em 1.",
+    "enunciado": "Qual número vem logo depois do 99?",
+    "alternativas": [
+      "1 000",
+      "98",
+      "990",
+      "100"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA04 (nível 1: precisa de apoio). Logo depois do 99 vem o 100 (D). B vem antes. C escreve \"99\" com um zero. A pula para mil."
+  },
+  {
+    "chave": "mt033",
+    "id": "N3-MT-033",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na reta numérica, estão marcados o 300 e o 400.",
+    "enunciado": "Qual destes números fica entre 300 e 400?",
+    "alternativas": [
+      "356",
+      "298",
+      "403",
+      "530"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA04 (nível 2: no caminho). 356 é maior que 300 e menor que 400 (A). B é menor que 300. C passa de 400. D troca a ordem dos algarismos 3 e 5."
+  },
+  {
+    "chave": "mt034",
+    "id": "N3-MT-034",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na reta numérica, Lucas estava no 45 e deu 3 saltos de 10 para a frente.",
+    "enunciado": "Em que número Lucas parou?",
+    "alternativas": [
+      "75",
+      "48",
+      "55",
+      "85"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA04 (nível 2: no caminho). 3 saltos de 10 são 30; 45 + 30 = 75 (A). B anda 3 de 1 em 1. C dá só um salto de 10. D dá 4 saltos."
+  },
+  {
+    "chave": "mt035",
+    "id": "N3-MT-035",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA04",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na reta numérica, os números 200 e 300 estão marcados. Ana marcou o 280 e o 230.",
+    "enunciado": "Qual dos dois números está mais perto do 300?",
+    "alternativas": [
+      "Os dois estão à mesma distância do 300.",
+      "230, que está a 30 do 200.",
+      "280, que está a 20 do 300.",
+      "230, porque o 3 está nas dezenas."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA04 (nível 3: avançando). De 280 até 300 faltam 20; de 230 até 300 faltam 70, então 280 está mais perto (C). B mede a distância até o número errado. A não calcula as distâncias. D usa o algarismo 3 como se fosse o 300."
+  },
+  {
+    "chave": "mt041",
+    "id": "N3-MT-041",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "No jogo de dados, Bia tirou 6 e 4.",
+    "enunciado": "Quanto é 6 + 4?",
+    "alternativas": [
+      "24",
+      "2",
+      "10",
+      "9"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA03 (nível 1: precisa de apoio). 6 + 4 = 10, um fato básico (C). B subtrai. A multiplica. D conta um a menos."
+  },
+  {
+    "chave": "mt042",
+    "id": "N3-MT-042",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 1,
+    "bloom": "LEMBRAR",
+    "texto_base": "Na tabela do 5, a turma recitou: 5, 10, 15, 20…",
+    "enunciado": "Quanto é 5 × 4?",
+    "alternativas": [
+      "20",
+      "9",
+      "54",
+      "25"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA03 (nível 1: precisa de apoio). 5 × 4 é 4 vezes o 5: 5, 10, 15, 20 (A). B soma 5 + 4. C escreve os dois algarismos juntos. D conta uma vez a mais."
+  },
+  {
+    "chave": "mt043",
+    "id": "N3-MT-043",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na sala, a professora perguntou: \"Qual é o dobro de 7?\"",
+    "enunciado": "Qual é a resposta certa?",
+    "alternativas": [
+      "9",
+      "14",
+      "17",
+      "21"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA03 (nível 2: no caminho). O dobro de 7 é 7 + 7 = 14 (B). A soma 7 + 2. C junta 1 e 7. D é o triplo (7 × 3)."
+  },
+  {
+    "chave": "mt044",
+    "id": "N3-MT-044",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Caio sabe que 3 × 4 = 12.",
+    "enunciado": "Usando o que Caio sabe, quanto é 3 × 8?",
+    "alternativas": [
+      "12",
+      "16",
+      "24",
+      "11"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA03 (nível 2: no caminho). 8 é o dobro de 4, então 3 × 8 é o dobro de 12: 24 (C). B soma 12 + 4. A repete o resultado. D soma 3 + 8."
+  },
+  {
+    "chave": "mt045",
+    "id": "N3-MT-045",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA03",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia somou 8 + 7 assim: \"8 + 2 = 10, e 7 − 2 = 5. Então 10 + 5 = 15.\"",
+    "enunciado": "O que Lia fez para calcular?",
+    "alternativas": [
+      "Multiplicou 8 por 7.",
+      "Contou de 1 em 1 a partir do 8.",
+      "Completou 10 com uma parte do 7 e depois somou o resto.",
+      "Errou, porque 8 + 7 = 16."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA03 (nível 3: avançando). Ela tirou 2 do 7 para completar 10 com o 8 e somou os 5 que sobraram: estratégia de completar a dezena (C). B não é o que ela escreveu. A confunde com multiplicação. D erra o resultado: 8 + 7 = 15."
+  },
+  {
+    "chave": "mt051",
+    "id": "N3-MT-051",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na feira, Seu Zé vendeu 23 cocos de manhã e 14 à tarde.",
+    "enunciado": "Quantos cocos ele vendeu no dia?",
+    "alternativas": [
+      "27",
+      "9",
+      "37",
+      "47"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA05 (nível 1: precisa de apoio). 23 + 14 = 37 (C). B subtrai. A soma só as unidades e esquece uma dezena. D soma uma dezena a mais."
+  },
+  {
+    "chave": "mt052",
+    "id": "N3-MT-052",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Joana tinha 58 balas e deu 25 para os primos.",
+    "enunciado": "Com quantas balas Joana ficou?",
+    "alternativas": [
+      "23",
+      "83",
+      "33",
+      "43"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA05 (nível 1: precisa de apoio). 58 − 25 = 33 (C). B soma. A tira uma dezena a mais. D tira uma dezena a menos."
+  },
+  {
+    "chave": "mt053",
+    "id": "N3-MT-053",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A escola recebeu 47 livros numa caixa e 38 em outra.",
+    "enunciado": "Quantos livros a escola recebeu?",
+    "alternativas": [
+      "715",
+      "75",
+      "85",
+      "95"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA05 (nível 2: no caminho). 7 + 8 = 15: fica 5 e vai 1 dezena; 4 + 3 + 1 = 8 dezenas; total 85 (C). B esquece o \"vai um\". A escreve o 15 sem fazer a troca. D soma uma dezena a mais."
+  },
+  {
+    "chave": "mt054",
+    "id": "N3-MT-054",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na rifa da escola, havia 72 números. Já foram vendidos 35.",
+    "enunciado": "Quantos números ainda faltam vender?",
+    "alternativas": [
+      "107",
+      "43",
+      "47",
+      "37"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA05 (nível 2: no caminho). 72 − 35: troca 1 dezena por 10 unidades, 12 − 5 = 7 e 6 − 3 = 3; resposta 37 (D). B subtrai o menor do maior em cada coluna (5 − 2 = 3). C erra a dezena depois da troca. A soma."
+  },
+  {
+    "chave": "mt055",
+    "id": "N3-MT-055",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA05",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Bruno calculou 64 − 28 e achou 44. Para conferir, ele somou 44 + 28.",
+    "enunciado": "O que a conferência mostra?",
+    "alternativas": [
+      "Que não dá para conferir uma subtração com uma adição.",
+      "Que a conta está certa, porque 44 + 28 = 64.",
+      "Que a conta está errada, porque 44 + 28 = 72, e não 64.",
+      "Que o certo seria 64 + 28 = 92."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA05 (nível 3: avançando). Se 64 − 28 desse 44, então 44 + 28 teria de dar 64; como dá 72, a conta está errada (o certo é 36) (C). B erra a soma da conferência. A nega a relação entre adição e subtração. D troca a conta pedida."
+  },
+  {
+    "chave": "mt061",
+    "id": "N3-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No ônibus havia 18 crianças. No ponto, subiram mais 6.",
+    "enunciado": "Quantas crianças estão no ônibus agora?",
+    "alternativas": [
+      "22",
+      "12",
+      "14",
+      "24"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 1: precisa de apoio). Acrescentar: 18 + 6 = 24 (D). B subtrai. C esquece o \"vai um\" (8 + 6 = 14, fica 4 e não leva a dezena). A erra a contagem e passa do resultado."
+  },
+  {
+    "chave": "mt062",
+    "id": "N3-MT-062",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Davi tinha 30 bolinhas de gude. Perdeu 12 no jogo.",
+    "enunciado": "Com quantas bolinhas Davi ficou?",
+    "alternativas": [
+      "18",
+      "42",
+      "22",
+      "28"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 1: precisa de apoio). Retirar: 30 − 12 = 18 (A). B soma. C subtrai o menor do maior em cada coluna. D tira só 2."
+  },
+  {
+    "chave": "mt063",
+    "id": "N3-MT-063",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Ana tem 12 lápis de cor. Bia tem 20.",
+    "enunciado": "Quantos lápis Bia tem a mais que Ana?",
+    "alternativas": [
+      "12",
+      "32",
+      "8",
+      "20"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 2: no caminho). Comparar: a diferença é 20 − 12 = 8 (C). B soma, erro de quem vê \"a mais\" e soma. A e D repetem um dos números."
+  },
+  {
+    "chave": "mt064",
+    "id": "N3-MT-064",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O álbum de figurinhas tem 50 espaços. Gabi já colou 34 figurinhas.",
+    "enunciado": "Quantas figurinhas faltam para completar o álbum?",
+    "alternativas": [
+      "24",
+      "84",
+      "26",
+      "16"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 2: no caminho). Completar: de 34 até 50 faltam 16 (D). B soma. C erra a dezena depois da troca. A subtrai o menor do maior em cada coluna (4 − 0 = 4 e 5 − 3 = 2)."
+  },
+  {
+    "chave": "mt065",
+    "id": "N3-MT-065",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Tiago ganhou algumas figurinhas do primo e ficou com 45. Antes de ganhar, ele tinha 28.",
+    "enunciado": "Quantas figurinhas Tiago ganhou?",
+    "alternativas": [
+      "45",
+      "73",
+      "17",
+      "27"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 3: avançando). Ele tinha 28 e chegou a 45: o que ganhou é 45 − 28 = 17 (C). B soma, porque \"ganhou\" lembra adição. A repete o total. D erra a troca na subtração."
+  },
+  {
+    "chave": "mt071",
+    "id": "N3-MT-071",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Na festa, a merendeira pôs 4 pratos na mesa, com 3 coxinhas em cada prato.",
+    "enunciado": "Quantas coxinhas há na mesa?",
+    "alternativas": [
+      "43",
+      "7",
+      "4",
+      "12"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA07 (nível 1: precisa de apoio). 4 grupos de 3: 3 + 3 + 3 + 3 = 4 × 3 = 12 (D). B soma 4 + 3. C conta só os pratos. A escreve os números juntos."
+  },
+  {
+    "chave": "mt072",
+    "id": "N3-MT-072",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Cada triciclo tem 3 rodas. Na garagem há 5 triciclos.",
+    "enunciado": "Quantas rodas há ao todo?",
+    "alternativas": [
+      "15",
+      "8",
+      "53",
+      "10"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA07 (nível 1: precisa de apoio). 5 grupos de 3 rodas: 5 × 3 = 15 (A). B soma. C escreve os números juntos. D pensa em 2 rodas, como bicicleta."
+  },
+  {
+    "chave": "mt073",
+    "id": "N3-MT-073",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "As carteiras da sala estão em 4 fileiras, com 5 carteiras em cada fileira.",
+    "enunciado": "Quantas carteiras há na sala?",
+    "alternativas": [
+      "45",
+      "9",
+      "25",
+      "20"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA07 (nível 2: no caminho). Organização retangular: 4 fileiras de 5 = 4 × 5 = 20 (D). B soma. C faz 5 × 5. A escreve os números juntos."
+  },
+  {
+    "chave": "mt074",
+    "id": "N3-MT-074",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um pacote tem 10 figurinhas. Rafa comprou 6 pacotes.",
+    "enunciado": "Quantas figurinhas Rafa comprou?",
+    "alternativas": [
+      "61",
+      "16",
+      "106",
+      "60"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA07 (nível 2: no caminho). 6 × 10 = 60 (D). B soma 10 + 6. C junta \"10\" e \"6\". A soma 1 ao resultado certo."
+  },
+  {
+    "chave": "mt075",
+    "id": "N3-MT-075",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA07",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Na cantina, um suco custa 4 reais. Lucas comprou 3 sucos e Maria comprou 2 sucos.",
+    "enunciado": "Quanto os dois gastaram juntos?",
+    "alternativas": [
+      "24 reais",
+      "9 reais",
+      "12 reais",
+      "20 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA07 (nível 3: avançando). Juntos compraram 5 sucos: 5 × 4 = 20 reais (ou 12 + 8) (D). B soma 4 + 3 + 2. C conta só os sucos de Lucas. A multiplica 4 × 3 × 2."
+  },
+  {
+    "chave": "mt081",
+    "id": "N3-MT-081",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "A professora tem 12 lápis para repartir igualmente entre 3 grupos.",
+    "enunciado": "Quantos lápis cada grupo vai receber?",
+    "alternativas": [
+      "9",
+      "4",
+      "15",
+      "36"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA08 (nível 1: precisa de apoio). Repartir 12 em 3 partes iguais: 12 ÷ 3 = 4 (B). A subtrai. C soma. D multiplica."
+  },
+  {
+    "chave": "mt082",
+    "id": "N3-MT-082",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "Vovó fez 10 bolinhos e quer pôr 2 em cada pratinho.",
+    "enunciado": "Quantos pratinhos ela vai usar?",
+    "alternativas": [
+      "12",
+      "8",
+      "5",
+      "20"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA08 (nível 1: precisa de apoio). Quantos grupos de 2 cabem em 10: 10 ÷ 2 = 5 (C). B subtrai. A soma. D multiplica."
+  },
+  {
+    "chave": "mt083",
+    "id": "N3-MT-083",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Na gincana, 24 crianças vão formar equipes de 4.",
+    "enunciado": "Quantas equipes vão ser formadas?",
+    "alternativas": [
+      "8",
+      "20",
+      "28",
+      "6"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA08 (nível 2: no caminho). Quantas vezes o 4 cabe em 24: 24 ÷ 4 = 6 (D). B subtrai. C soma. A divide por 3."
+  },
+  {
+    "chave": "mt084",
+    "id": "N3-MT-084",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Bia tem 17 balas e vai pôr 5 balas em cada saquinho.",
+    "enunciado": "Quantos saquinhos ela consegue completar e quantas balas sobram?",
+    "alternativas": [
+      "3 saquinhos e sobram 2 balas.",
+      "4 saquinhos e não sobra nada.",
+      "3 saquinhos e sobram 3 balas.",
+      "2 saquinhos e sobram 7 balas."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA08 (nível 2: no caminho). 3 saquinhos de 5 usam 15 balas; sobram 17 − 15 = 2 (A). B arredonda para cima, mas o quarto saquinho não fica completo. C erra o resto. D para antes: com 7 balas ainda dá outro saquinho."
+  },
+  {
+    "chave": "mt085",
+    "id": "N3-MT-085",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA08",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma van leva 8 crianças por viagem. A turma tem 26 crianças e todas vão ao passeio.",
+    "enunciado": "Quantas viagens a van precisa fazer, no mínimo?",
+    "alternativas": [
+      "4 viagens",
+      "3 viagens",
+      "2 viagens",
+      "34 viagens"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA08 (nível 3: avançando). 3 viagens levam 24 crianças; sobram 2, que precisam de mais uma viagem: 4 (A). B esquece as 2 crianças que sobram. C erra a divisão. D soma 26 + 8."
+  },
+  {
+    "chave": "mt091",
+    "id": "N3-MT-091",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Pedro tem 10 carrinhos e deu a metade para o irmão.",
+    "enunciado": "Quantos carrinhos Pedro deu?",
+    "alternativas": [
+      "20",
+      "2",
+      "8",
+      "5"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA09 (nível 1: precisa de apoio). A metade de 10 é 10 ÷ 2 = 5 (D). B confunde metade com 2. C tira só 2. A calcula o dobro."
+  },
+  {
+    "chave": "mt092",
+    "id": "N3-MT-092",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Uma pizza foi cortada em 4 pedaços iguais.",
+    "enunciado": "Cada pedaço é que parte da pizza?",
+    "alternativas": [
+      "A metade",
+      "A quarta parte",
+      "A terça parte",
+      "A décima parte"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA09 (nível 1: precisa de apoio). 4 pedaços iguais: cada um é a quarta parte (B). A seria 2 pedaços. C seria 3 pedaços. D seria 10 pedaços."
+  },
+  {
+    "chave": "mt093",
+    "id": "N3-MT-093",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "A turma tem 12 alunos na roda. A terça parte deles está de camisa azul.",
+    "enunciado": "Quantos alunos estão de camisa azul?",
+    "alternativas": [
+      "6",
+      "3",
+      "4",
+      "9"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA09 (nível 2: no caminho). A terça parte de 12 é 12 ÷ 3 = 4 (C). B usa o 3 como resposta. A calcula a metade. D tira 3 de 12."
+  },
+  {
+    "chave": "mt094",
+    "id": "N3-MT-094",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Seu Antônio colheu 20 mangas e vendeu a quarta parte na feira.",
+    "enunciado": "Quantas mangas ele vendeu?",
+    "alternativas": [
+      "10",
+      "4",
+      "5",
+      "16"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA09 (nível 2: no caminho). A quarta parte de 20 é 20 ÷ 4 = 5 (C). B usa o 4 como resposta. A calcula a metade. D tira 4 de 20."
+  },
+  {
+    "chave": "mt095",
+    "id": "N3-MT-095",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA09",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Lia gastou a metade do seu dinheiro num livro. O livro custou 15 reais.",
+    "enunciado": "Quanto dinheiro Lia tinha antes de comprar o livro?",
+    "alternativas": [
+      "17 reais",
+      "15 reais",
+      "7 reais",
+      "30 reais"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA09 (nível 3: avançando). Se a metade é 15, o todo é o dobro: 15 + 15 = 30 reais (D). B confunde a metade com o todo. C calcula a metade de 15. A soma 2."
+  },
+  {
+    "chave": "mt101",
+    "id": "N3-MT-101",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe a sequência: 5, 10, 15, 20, ___",
+    "enunciado": "Qual número vem depois do 20?",
+    "alternativas": [
+      "25",
+      "21",
+      "30",
+      "22"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 1: precisa de apoio). A sequência pula de 5 em 5: 20 + 5 = 25 (A). B soma 1. C pula 10. D soma 2."
+  },
+  {
+    "chave": "mt102",
+    "id": "N3-MT-102",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe a sequência: 30, 28, 26, 24, ___",
+    "enunciado": "Qual número vem depois do 24?",
+    "alternativas": [
+      "22",
+      "26",
+      "20",
+      "23"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 1: precisa de apoio). A sequência diminui de 2 em 2: 24 − 2 = 22 (A). B volta para trás e repete o anterior. C tira 4. D tira 1."
+  },
+  {
+    "chave": "mt103",
+    "id": "N3-MT-103",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Observe a sequência: 4, 7, 10, 13, ___",
+    "enunciado": "Qual número vem depois do 13?",
+    "alternativas": [
+      "16",
+      "15",
+      "18",
+      "14"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 2: no caminho). A regra é somar 3: 13 + 3 = 16 (A). B soma 2. C soma 5. D soma 1."
+  },
+  {
+    "chave": "mt104",
+    "id": "N3-MT-104",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Observe a sequência: 100, 90, 80, ___, 60",
+    "enunciado": "Qual número está faltando?",
+    "alternativas": [
+      "50",
+      "75",
+      "85",
+      "70"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 2: no caminho). A sequência diminui de 10 em 10: depois do 80 vem 70, e depois o 60 (D). B diminui de 5. C erra o sentido. A pula o lugar vazio e continua depois do 60."
+  },
+  {
+    "chave": "mt105",
+    "id": "N3-MT-105",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA10",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Observe a sequência: 3, 8, ___, 18, ___, 28",
+    "enunciado": "Quais números completam a sequência?",
+    "alternativas": [
+      "12 e 22",
+      "13 e 23",
+      "13 e 24",
+      "10 e 20"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Habilidade EF03MA10 (nível 3: avançando). De 3 para 8 e de 18 para 28 (dois saltos) a regra é somar 5: 8 + 5 = 13 e 18 + 5 = 23 (B). A soma 4. C acerta o primeiro e erra o segundo. D usa os números \"redondos\" sem descobrir a regra."
+  }
+]

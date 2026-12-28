@@ -1,0 +1,557 @@
+[
+ {
+  "chave": "mt111",
+  "texto_base": "Na balança de dois pratos, de um lado estão 6 + 4 tampinhas.",
+  "enunciado": "Qual conta deixa o outro prato com a mesma quantidade?",
+  "alternativas": [
+   "7 + 3",
+   "6 + 5",
+   "4 + 4",
+   "10 + 1"
+  ]
+ },
+ {
+  "chave": "mt112",
+  "texto_base": "Na lousa está escrito: 5 + 5 = 8 + ___",
+  "enunciado": "Que número completa a igualdade?",
+  "alternativas": [
+   "10",
+   "2",
+   "18",
+   "3"
+  ]
+ },
+ {
+  "chave": "mt113",
+  "texto_base": "Na lousa está escrito: 9 + 6 = ___ + 7",
+  "enunciado": "Que número completa a igualdade?",
+  "alternativas": [
+   "8",
+   "15",
+   "22",
+   "9"
+  ]
+ },
+ {
+  "chave": "mt114",
+  "texto_base": "Na lousa está escrito: 20 − 5 = 18 − ___",
+  "enunciado": "Que número completa a igualdade?",
+  "alternativas": [
+   "15",
+   "3",
+   "5",
+   "13"
+  ]
+ },
+ {
+  "chave": "mt115",
+  "texto_base": "Rafa escreveu: 7 + 5 = 12 + 3 = 15.",
+  "enunciado": "Por que o que Rafa escreveu está errado?",
+  "alternativas": [
+   "Porque 12 + 3 não dá 15.",
+   "Porque 7 + 5 não dá 12.",
+   "Porque 7 + 5 não é igual a 12 + 3; o \"=\" diz que os dois lados valem o mesmo.",
+   "Não está errado: o \"=\" serve para mostrar a resposta seguinte."
+  ]
+ },
+ {
+  "chave": "mt121",
+  "texto_base": "Na cantina, Bia pagou um suco com 2 notas de 2 reais e 1 moeda de 1 real.",
+  "enunciado": "Quanto Bia pagou?",
+  "alternativas": [
+   "7 reais",
+   "3 reais",
+   "4 reais",
+   "5 reais"
+  ]
+ },
+ {
+  "chave": "mt122",
+  "texto_base": "Caio tem 4 moedas de 50 centavos.",
+  "enunciado": "Quanto Caio tem?",
+  "alternativas": [
+   "4 reais",
+   "2 reais",
+   "50 centavos",
+   "1 real"
+  ]
+ },
+ {
+  "chave": "mt123",
+  "texto_base": "Um caderno custa 7 reais. Ana pagou com uma nota de 10 reais.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "2 reais",
+   "17 reais",
+   "7 reais",
+   "3 reais"
+  ]
+ },
+ {
+  "chave": "mt124",
+  "texto_base": "Na feira, um quilo de banana custa 4 reais e um abacaxi custa 6 reais. Seu Pedro comprou os dois e pagou com uma nota de 20 reais.",
+  "enunciado": "Quanto Seu Pedro recebeu de troco?",
+  "alternativas": [
+   "30 reais",
+   "14 reais",
+   "16 reais",
+   "10 reais"
+  ]
+ },
+ {
+  "chave": "mt125",
+  "texto_base": "Lia quer trocar uma nota de 20 reais por notas de 5 reais.",
+  "enunciado": "Quantas notas de 5 reais ela vai receber?",
+  "alternativas": [
+   "4 notas",
+   "5 notas",
+   "2 notas",
+   "15 notas"
+  ]
+ },
+ {
+  "chave": "mt131",
+  "texto_base": "Observe o relógio da sala de aula.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "12 horas",
+   "12 horas e 15 minutos",
+   "3 horas e 12 minutos",
+   "3 horas"
+  ],
+  "figura": "figura-mt131.png"
+ },
+ {
+  "chave": "mt132",
+  "texto_base": "Observe o relógio da cozinha da escola.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "6 horas e 40 minutos",
+   "8 horas e meia",
+   "8 horas e 6 minutos",
+   "9 horas e meia"
+  ],
+  "figura": "figura-mt132.png"
+ },
+ {
+  "chave": "mt133",
+  "texto_base": "A aula de Educação Física começou às 9h e terminou às 10h.",
+  "enunciado": "Quanto tempo durou a aula?",
+  "alternativas": [
+   "1 hora",
+   "2 horas",
+   "19 horas",
+   "10 minutos"
+  ]
+ },
+ {
+  "chave": "mt134",
+  "texto_base": "O recreio começa às 9h30 e dura 20 minutos.",
+  "enunciado": "A que horas o recreio termina?",
+  "alternativas": [
+   "10h",
+   "9h20",
+   "9h50",
+   "11h30"
+  ]
+ },
+ {
+  "chave": "mt135",
+  "texto_base": "O passeio da turma começou às 8h15 e durou 2 horas e meia.",
+  "enunciado": "A que horas o passeio terminou?",
+  "alternativas": [
+   "10h30",
+   "10h15",
+   "10h45",
+   "8h45"
+  ]
+ },
+ {
+  "chave": "mt141",
+  "texto_base": "Na sala, a professora vai medir o comprimento de um lápis.",
+  "enunciado": "Qual unidade de medida é a mais adequada?",
+  "alternativas": [
+   "Litro",
+   "Quilômetro",
+   "Centímetro",
+   "Quilograma"
+  ]
+ },
+ {
+  "chave": "mt142",
+  "texto_base": "Gabi mediu uma borracha com a régua. Uma ponta da borracha ficou no 0 e a outra no 5.",
+  "enunciado": "Quanto mede a borracha?",
+  "alternativas": [
+   "50 centímetros",
+   "6 centímetros",
+   "4 centímetros",
+   "5 centímetros"
+  ]
+ },
+ {
+  "chave": "mt143",
+  "texto_base": "Um barbante vermelho mede 35 centímetros e um azul mede 52 centímetros.",
+  "enunciado": "Quantos centímetros o azul tem a mais que o vermelho?",
+  "alternativas": [
+   "23 centímetros",
+   "87 centímetros",
+   "17 centímetros",
+   "27 centímetros"
+  ]
+ },
+ {
+  "chave": "mt144",
+  "texto_base": "Lucas mediu a mesa e achou 1 metro. Ele sabe que 1 metro tem 100 centímetros. Depois mediu a cadeira e achou 45 centímetros.",
+  "enunciado": "Quantos centímetros a mesa tem a mais que a cadeira?",
+  "alternativas": [
+   "55 centímetros",
+   "44 centímetros",
+   "145 centímetros",
+   "65 centímetros"
+  ]
+ },
+ {
+  "chave": "mt145",
+  "texto_base": "Ana mediu a lousa com palmos e achou 12 palmos. O professor mediu a mesma lousa com os palmos dele e achou 8 palmos.",
+  "enunciado": "Por que os resultados foram diferentes?",
+  "alternativas": [
+   "Porque o palmo de Ana é maior que o do professor.",
+   "Porque Ana mediu errado.",
+   "Porque a lousa mudou de tamanho.",
+   "Porque o palmo do professor é maior que o de Ana."
+  ]
+ },
+ {
+  "chave": "mt151",
+  "texto_base": "Na cozinha da escola, a merendeira quer saber quanto leite cabe na jarra.",
+  "enunciado": "Qual unidade ela deve usar?",
+  "alternativas": [
+   "Quilograma",
+   "Metro",
+   "Litro",
+   "Hora"
+  ]
+ },
+ {
+  "chave": "mt152",
+  "texto_base": "Na feira, Seu Zé pesa as frutas na balança.",
+  "enunciado": "Qual destes objetos é mais pesado?",
+  "alternativas": [
+   "Uma uva",
+   "Uma melancia",
+   "Uma folha de papel",
+   "Uma pena"
+  ]
+ },
+ {
+  "chave": "mt153",
+  "texto_base": "Uma garrafa de suco tem 1 litro. Cada copo leva 250 mililitros. Um litro tem 1 000 mililitros.",
+  "enunciado": "Quantos copos dá para encher com a garrafa?",
+  "alternativas": [
+   "250 copos",
+   "2 copos",
+   "4 copos",
+   "5 copos"
+  ]
+ },
+ {
+  "chave": "mt154",
+  "texto_base": "Um pacote de arroz tem 5 quilogramas e um de feijão tem 2 quilogramas.",
+  "enunciado": "Quantos quilogramas os dois pacotes têm juntos?",
+  "alternativas": [
+   "10 quilogramas",
+   "3 quilogramas",
+   "7 quilogramas",
+   "52 quilogramas"
+  ]
+ },
+ {
+  "chave": "mt155",
+  "texto_base": "Uma receita de bolo usa 500 mililitros de leite. Na geladeira há 2 litros de leite. Um litro tem 1 000 mililitros.",
+  "enunciado": "Quantos bolos dá para fazer com esse leite?",
+  "alternativas": [
+   "4 bolos",
+   "2 bolos",
+   "1 bolo",
+   "500 bolos"
+  ]
+ },
+ {
+  "chave": "mt161",
+  "texto_base": "Croqui do bairro: a escola fica na Rua das Flores. Saindo da escola e andando para a frente, a primeira esquina à\ndireita é a Rua do Sol, onde fica a padaria. Seguindo em frente pela Rua das Flores, na segunda esquina à esquerda fica a\nRua da Praia, onde fica a praça.",
+  "enunciado": "Em que rua fica a padaria?",
+  "alternativas": [
+   "Rua da Praia",
+   "Rua das Flores",
+   "Rua do Sol",
+   "Rua da Escola"
+  ]
+ },
+ {
+  "chave": "mt162",
+  "texto_base": "Croqui do bairro: a escola fica na Rua das Flores. Saindo da escola e andando para a frente, a primeira esquina à\ndireita é a Rua do Sol, onde fica a padaria. Seguindo em frente pela Rua das Flores, na segunda esquina à esquerda fica a\nRua da Praia, onde fica a praça.",
+  "enunciado": "Saindo da escola para ir à padaria, Tiago deve virar em qual esquina?",
+  "alternativas": [
+   "Na primeira esquina, à esquerda.",
+   "Na primeira esquina, à direita.",
+   "Na segunda esquina, à esquerda.",
+   "Na segunda esquina, à direita."
+  ]
+ },
+ {
+  "chave": "mt163",
+  "texto_base": "Na quadra, Lia está de frente para a trave do gol. A professora pede: \"Vire à direita e ande 3 passos.\" Depois: \"Vire à direita de novo.\"",
+  "enunciado": "Para onde Lia fica virada no fim?",
+  "alternativas": [
+   "De costas para a trave do gol.",
+   "De frente para a trave do gol.",
+   "Virada para a direita da trave.",
+   "Virada para a esquerda da trave."
+  ]
+ },
+ {
+  "chave": "mt164",
+  "texto_base": "Croqui do bairro: a escola fica na Rua das Flores. Saindo da escola e andando para a frente, a primeira esquina à\ndireita é a Rua do Sol, onde fica a padaria. Seguindo em frente pela Rua das Flores, na segunda esquina à esquerda fica a\nRua da Praia, onde fica a praça.",
+  "enunciado": "Saindo da escola, como chegar à praça?",
+  "alternativas": [
+   "Virar na primeira esquina à esquerda.",
+   "Virar na primeira esquina à direita.",
+   "Seguir em frente e virar na segunda esquina à direita.",
+   "Seguir em frente pela Rua das Flores e virar na segunda esquina à esquerda."
+  ]
+ },
+ {
+  "chave": "mt165",
+  "texto_base": "Numa malha, o pirata está na casa da 2ª coluna e 1ª linha. O tesouro está 3 casas para a direita e 2 casas para cima do pirata.",
+  "enunciado": "Em que casa está o tesouro?",
+  "alternativas": [
+   "5ª coluna e 2ª linha",
+   "3ª coluna e 2ª linha",
+   "4ª coluna e 3ª linha",
+   "5ª coluna e 3ª linha"
+  ]
+ },
+ {
+  "chave": "mt171",
+  "texto_base": "Na caixa de embalagens da sala há uma bola de futebol.",
+  "enunciado": "Com qual figura geométrica a bola se parece?",
+  "alternativas": [
+   "Cone",
+   "Cubo",
+   "Cilindro",
+   "Esfera"
+  ]
+ },
+ {
+  "chave": "mt172",
+  "texto_base": "Para a festa junina, a turma usou chapéus de festa de bico fino.",
+  "enunciado": "Com qual figura geométrica o chapéu se parece?",
+  "alternativas": [
+   "Cubo",
+   "Esfera",
+   "Cone",
+   "Bloco retangular"
+  ]
+ },
+ {
+  "chave": "mt173",
+  "texto_base": "A professora desmontou uma caixa em forma de cubo e abriu no papel.",
+  "enunciado": "Quantas faces a caixa tinha?",
+  "alternativas": [
+   "8",
+   "4",
+   "6",
+   "12"
+  ]
+ },
+ {
+  "chave": "mt174",
+  "texto_base": "Na caixa de embalagens: uma lata de leite em pó, uma caixa de sapato, uma bola e um dado.",
+  "enunciado": "Qual embalagem tem a forma de um cilindro?",
+  "alternativas": [
+   "O dado",
+   "A caixa de sapato",
+   "A bola",
+   "A lata de leite em pó"
+  ]
+ },
+ {
+  "chave": "mt175",
+  "texto_base": "Rafa vai montar uma caixa. A planificação tem 2 quadrados e 4 retângulos.",
+  "enunciado": "Que figura Rafa vai montar?",
+  "alternativas": [
+   "Um cilindro",
+   "Um cubo",
+   "Uma pirâmide",
+   "Um bloco retangular"
+  ]
+ },
+ {
+  "chave": "mt181",
+  "texto_base": "No geoplano, Ana montou uma figura com 3 lados.",
+  "enunciado": "Que figura Ana montou?",
+  "alternativas": [
+   "Triângulo",
+   "Quadrado",
+   "Retângulo",
+   "Círculo"
+  ]
+ },
+ {
+  "chave": "mt182",
+  "texto_base": "A professora desenhou um quadrado na lousa.",
+  "enunciado": "Quantos lados e quantos vértices (cantos) o quadrado tem?",
+  "alternativas": [
+   "2 lados e 4 vértices",
+   "4 lados e 8 vértices",
+   "3 lados e 3 vértices",
+   "4 lados e 4 vértices"
+  ]
+ },
+ {
+  "chave": "mt183",
+  "texto_base": "Bia comparou um quadrado e um retângulo que não é quadrado.",
+  "enunciado": "O que os dois têm de diferente?",
+  "alternativas": [
+   "O quadrado tem 4 lados e o retângulo tem 3.",
+   "No quadrado, os 4 lados têm a mesma medida; no retângulo, não.",
+   "O retângulo não tem vértices.",
+   "O quadrado é redondo nos cantos."
+  ]
+ },
+ {
+  "chave": "mt184",
+  "texto_base": "Na malha, Caio desenhou um triângulo, um quadrado, um retângulo e um trapézio.",
+  "enunciado": "Quantas dessas figuras têm 4 lados?",
+  "alternativas": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "chave": "mt185",
+  "texto_base": "Lia girou um quadrado de papel e ele ficou \"de ponta\", parecendo um losango.",
+  "enunciado": "O que aconteceu com a figura?",
+  "alternativas": [
+   "Virou um retângulo.",
+   "Virou um triângulo.",
+   "Continua sendo um quadrado: os lados e os cantos não mudaram.",
+   "Perdeu um lado."
+  ]
+ },
+ {
+  "chave": "mt191",
+  "texto_base": "A turma fez uma pesquisa e montou o gráfico.",
+  "enunciado": "Qual brincadeira foi a mais votada?",
+  "alternativas": [
+   "Corda",
+   "Pipa",
+   "Pega",
+   "Bola"
+  ],
+  "figura": "figura-mt191.png"
+ },
+ {
+  "chave": "mt192",
+  "texto_base": "A turma fez uma pesquisa e montou o gráfico.",
+  "enunciado": "Quantos alunos votaram em pipa?",
+  "alternativas": [
+   "12",
+   "9",
+   "6",
+   "4"
+  ],
+  "figura": "figura-mt192.png"
+ },
+ {
+  "chave": "mt193",
+  "texto_base": "A turma fez uma pesquisa e montou o gráfico.",
+  "enunciado": "Quantos alunos a mais votaram em bola do que em pega?",
+  "alternativas": [
+   "12",
+   "18",
+   "6",
+   "3"
+  ],
+  "figura": "figura-mt193.png"
+ },
+ {
+  "chave": "mt194",
+  "texto_base": "Tabela: lanche preferido por turma\n\nLanche | 3º A | 3º B\nFruta | 8 | 5\nSanduíche | 6 | 10\nBolo | 9 | 3",
+  "enunciado": "Quantos alunos do 3º B preferem sanduíche?",
+  "alternativas": [
+   "16",
+   "6",
+   "5",
+   "10"
+  ]
+ },
+ {
+  "chave": "mt195",
+  "texto_base": "Tabela: lanche preferido por turma\n\nLanche | 3º A | 3º B\nFruta | 8 | 5\nSanduíche | 6 | 10\nBolo | 9 | 3",
+  "enunciado": "Juntando as duas turmas, qual lanche teve mais votos?",
+  "alternativas": [
+   "Sanduíche, com 16 votos.",
+   "Bolo, com 9 votos.",
+   "Fruta, com 13 votos.",
+   "Bolo, com 12 votos."
+  ]
+ },
+ {
+  "chave": "mt201",
+  "texto_base": "Numa sacola há 8 tampinhas azuis e 2 vermelhas. Sem olhar, Davi vai tirar uma.",
+  "enunciado": "Qual cor tem mais chance de sair?",
+  "alternativas": [
+   "Azul",
+   "Vermelha",
+   "As duas têm a mesma chance.",
+   "Verde"
+  ]
+ },
+ {
+  "chave": "mt202",
+  "texto_base": "Bia vai jogar um dado comum, com as faces de 1 a 6.",
+  "enunciado": "Qual destes resultados é impossível?",
+  "alternativas": [
+   "Sair o número 7.",
+   "Sair o número 1.",
+   "Sair um número par.",
+   "Sair o número 6."
+  ]
+ },
+ {
+  "chave": "mt203",
+  "texto_base": "Uma roleta tem 4 partes iguais: 3 amarelas e 1 verde.",
+  "enunciado": "O que é mais provável ao girar a roleta?",
+  "alternativas": [
+   "Parar fora da roleta.",
+   "Parar no verde.",
+   "Parar no vermelho.",
+   "Parar no amarelo."
+  ]
+ },
+ {
+  "chave": "mt204",
+  "texto_base": "Caio vai lançar uma moeda.",
+  "enunciado": "Quais são todos os resultados possíveis?",
+  "alternativas": [
+   "1, 2, 3, 4, 5 ou 6.",
+   "Só cara.",
+   "Cara, coroa ou 1 real.",
+   "Cara ou coroa."
+  ]
+ },
+ {
+  "chave": "mt205",
+  "texto_base": "Numa sacola há 5 tampinhas azuis e 3 vermelhas. Lia quer que as duas cores tenham a mesma chance de sair.",
+  "enunciado": "O que Lia pode fazer?",
+  "alternativas": [
+   "Colocar mais 2 tampinhas vermelhas.",
+   "Colocar mais 2 tampinhas azuis.",
+   "Tirar 1 tampinha vermelha.",
+   "Colocar 1 tampinha verde."
+  ]
+ }
+]

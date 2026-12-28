@@ -1,0 +1,61 @@
+[
+  {
+    "chave": "mt061",
+    "id": "N3-MT-061",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA06",
+    "nivel": 1,
+    "bloom": "APLICAR",
+    "texto_base": "No ônibus havia 18 crianças. No ponto, subiram mais 6.",
+    "enunciado": "Quantas crianças estão no ônibus agora?",
+    "alternativas": [
+      "23",
+      "12",
+      "14",
+      "24"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Habilidade EF03MA06 (nível 1: precisa de apoio). Acrescentar: 18 + 6 = 24 (D). B subtrai. C esquece o \"vai um\" (8 + 6 = 14, fica 4 e não leva a dezena). A conta a partir do 18, incluindo o 18 (18, 19, 20, 21, 22, 23)."
+  },
+  {
+    "chave": "mt154",
+    "id": "N3-MT-154",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA20",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "Um pacote de arroz tem 1 quilograma. No almoço, a mãe usou 300 gramas. Um quilograma tem 1 000 gramas.",
+    "enunciado": "Quantos gramas de arroz sobraram no pacote?",
+    "alternativas": [
+      "299 gramas",
+      "1 300 gramas",
+      "700 gramas",
+      "800 gramas"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA20 (nível 2: no caminho). 1 quilograma = 1 000 gramas; 1 000 − 300 = 700 gramas (C). B soma. A tira 1 de 300, sem transformar o quilograma em gramas. D conta para trás de 100 em 100 incluindo o 1 000 (1 000, 900, 800) e para no terceiro número."
+  },
+  {
+    "chave": "mt193",
+    "id": "N3-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "3º ano",
+    "descritor_codigo": "EF03MA26",
+    "nivel": 2,
+    "bloom": "APLICAR",
+    "texto_base": "O professor quer comparar duas brincadeiras do gráfico da pesquisa.",
+    "enunciado": "Quantos alunos a mais votaram em bola do que em corda?",
+    "alternativas": [
+      "12",
+      "16",
+      "8",
+      "3"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Habilidade EF03MA26 (nível 2: no caminho). Bola 12, corda 4: 12 − 4 = 8 (C). B soma. A repete o valor da bola. D compara a coluna errada: pipa − pega = 3.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"330\" fill=\"#fff\"/><text x=\"280.0\" y=\"28\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Brincadeira preferida do 3º ano</text><line x1=\"70\" y1=\"280.0\" x2=\"540\" y2=\"280.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"285.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">0</text><line x1=\"70\" y1=\"248.57142857142858\" x2=\"540\" y2=\"248.57142857142858\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"253.57142857142858\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">2</text><line x1=\"70\" y1=\"217.14285714285714\" x2=\"540\" y2=\"217.14285714285714\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"222.14285714285714\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">4</text><line x1=\"70\" y1=\"185.71428571428572\" x2=\"540\" y2=\"185.71428571428572\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"190.71428571428572\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">6</text><line x1=\"70\" y1=\"154.28571428571428\" x2=\"540\" y2=\"154.28571428571428\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"159.28571428571428\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">8</text><line x1=\"70\" y1=\"122.85714285714286\" x2=\"540\" y2=\"122.85714285714286\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"127.85714285714286\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">10</text><line x1=\"70\" y1=\"91.42857142857142\" x2=\"540\" y2=\"91.42857142857142\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"96.42857142857142\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">12</text><line x1=\"70\" y1=\"60.0\" x2=\"540\" y2=\"60.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"60\" y=\"65.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-weight=\"normal\">14</text><line x1=\"70\" y1=\"280\" x2=\"540\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"170.0\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 20 170.0)\">Número de alunos</text><rect x=\"93.0\" y=\"138.57142857142858\" width=\"69.0\" height=\"141.42857142857142\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"127.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pipa</text><rect x=\"208.0\" y=\"91.42857142857142\" width=\"69.0\" height=\"188.57142857142858\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Bola</text><rect x=\"323.0\" y=\"185.71428571428572\" width=\"69.0\" height=\"94.28571428571429\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"357.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Pega</text><rect x=\"438.0\" y=\"217.14285714285714\" width=\"69.0\" height=\"62.857142857142854\" fill=\"#888\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"472.5\" y=\"302\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"normal\">Corda</text></svg>",
+    "figura_descricao": "Gráfico de colunas \"Brincadeira preferida do 3º ano\": Pipa 9, Bola 12, Pega 6, Corda 4 alunos."
+  }
+]

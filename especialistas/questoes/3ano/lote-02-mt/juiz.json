@@ -1,0 +1,402 @@
+{
+ "mt111": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "6+4=10=7+3 (A); B e D dão 11, C dá 8; letras da nota corretas.",
+  "adequado_3ano": true
+ },
+ "mt112": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de D só diz 'erra a conta'; trocar por 'D conta 8, 9, 10 incluindo o 8 e acha 3'.",
+  "adequado_3ano": true
+ },
+ "mt113": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt114": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt115": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Ataca bem o uso do '=' como 'e a resposta é'; letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt121": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt122": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt123": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de A só diz 'erra a subtração'; trocar por 'A conta para cima a partir do 7 só até o 9 (8, 9) e acha 2'.",
+  "adequado_3ano": true
+ },
+ "mt124": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "O troco (10) é igual ao custo da compra (4+6=10): quem só soma e para acerta. Trocar o abacaxi para 7 reais: custo 11, troco 9 (gabarito); distratores 13 (20−7), 16 (20−4), 11 (só soma) e ajustar a nota.",
+  "adequado_3ano": true
+ },
+ "mt125": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "20÷5=4 (A), distratores com erros reais; Bloom ANALISAR é generoso (seria APLICAR), mas o nível 3 se sustenta pelo raciocínio inverso.",
+  "adequado_3ano": true
+ },
+ "mt131": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Figura confere (3h em ponto); troca de ponteiros dá 12h15 (B); letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt132": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Figura confere (ponteiro pequeno a meio caminho entre 8 e 9, grande no 6); 8h30 (B); letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt133": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": false,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "De 9h a 10h é um passo direto, nível 1; mudar nivel para 1 (ou, para manter nível 2, usar 8h às 10h30, gabarito 2 horas e meia, e refazer distratores).",
+  "adequado_3ano": true
+ },
+ "mt134": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de B está errada: tirar 20 minutos de 9h30 dá 9h10, não 9h20. Trocar a nota de B para 'B escreve os 20 minutos no lugar dos 30 (9h20)' ou mudar a alternativa B para 9h10.",
+  "adequado_3ano": true
+ },
+ "mt135": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de A ('troca a hora final pela duração') não explica o 10h30; trocar por 'A soma 2 horas e meia a 8h e esquece os 15 minutos'.",
+  "adequado_3ano": true
+ },
+ "mt141": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt142": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de C só diz 'erra a contagem'; trocar por 'C conta só as marcas do meio (1, 2, 3, 4), sem a última'.",
+  "adequado_3ano": true
+ },
+ "mt143": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "52−35=17 (C); A (23) e D (27) são erros reais de troca; letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt144": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "100−45=55 (A); B, C e D com erros reais; letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt145": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt151": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt152": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Comparar qual objeto é mais pesado não usa unidade de medida (é 1º/2º ano), não mede EF03MA20; trocar por 'Qual destes tem cerca de 1 quilograma?' (pacote de 1 kg de arroz; uva; melancia; pena) ou 'Qual unidade usar para pesar a melancia?' (quilograma; litro; metro; grama).",
+  "adequado_3ano": true
+ },
+ "mt153": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de D só diz 'erra a conta'; trocar D por 3 copos com a nota 'conta 250, 500, 750 e para antes de chegar a 1 000'.",
+  "adequado_3ano": true
+ },
+ "mt154": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": false,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "5+2=7 é um passo direto, nível 1; mudar nivel para 1 e bloom para ENTENDER/APLICAR nível 1 (ou, para nível 2, envolver gramas: 'pacote de 500 g e outro de 500 g somam quantos quilogramas?').",
+  "adequado_3ano": true
+ },
+ "mt155": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Distrator C (1 bolo, 'acha que 500 é muito') não é um erro de conta real; trocar C por '2 000 bolos' com a nota 'converte os litros em mililitros e para aí'.",
+  "adequado_3ano": true
+ },
+ "mt161": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt162": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt163": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Duas viradas à direita = meia-volta, de costas (A); letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt164": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt165": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Notas de C e A só dizem 'erra a contagem'; trocar por 'C conta a casa de partida nas colunas (2, 3, 4) e para na 4ª' e 'A conta a casa de partida nas linhas (1, 2) e para na 2ª'.",
+  "adequado_3ano": true
+ },
+ "mt171": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt172": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt173": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt174": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt175": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "2 quadrados + 4 retângulos = bloco retangular (D); letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt181": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt182": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt183": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Distratores C ('retângulo não tem vértices') e D ('quadrado redondo nos cantos') são absurdos e a nota não explica erro; trocar por equívocos reais, ex.: 'O retângulo tem mais vértices porque é mais comprido' e 'São a mesma figura, só muda a posição', e explicar cada letra na nota.",
+  "adequado_3ano": true
+ },
+ "mt184": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt185": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Girar não muda a figura (C); distratores um pouco fracos, mas aceitáveis para o 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt191": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Figura confere: Bola 12, Pipa 9, Pega 6, Corda 4; letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt192": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Figura confere: Pipa 9 (B); letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt193": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota de D só diz 'erra a leitura'; 3 sai de 9−6 (pipa − pega): trocar por 'D compara a coluna errada, pipa com pega'.",
+  "adequado_3ano": true
+ },
+ "mt194": {
+  "mesmo_descritor": false,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Só ler uma célula da tabela é EF03MA27 (ler e interpretar), não EF03MA26 (resolver problema); mudar descritor_codigo para EF03MA27 ou transformar em problema (ex.: 'quantos a mais no 3º B que no 3º A preferem sanduíche?', gabarito 4).",
+  "adequado_3ano": true
+ },
+ "mt195": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "13, 16 e 12: sanduíche (A); B, C e D com erros reais; letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt201": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt202": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt203": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Gabarito conferido, letras da nota batem, distratores plausíveis e adequada ao 3º ano.",
+  "adequado_3ano": true
+ },
+ "mt204": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": false,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Listar cara ou coroa é direto, mais fácil que a mt201 de nível 1; mudar nivel para 1 e bloom para ENTENDER.",
+  "adequado_3ano": true
+ },
+ "mt205": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Mais 2 vermelhas dá 5 e 5 (A), gabarito único; letras corretas.",
+  "adequado_3ano": true
+ }
+}

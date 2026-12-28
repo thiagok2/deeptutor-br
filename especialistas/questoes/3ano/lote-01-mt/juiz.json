@@ -1,0 +1,402 @@
+{
+ "mt011": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Gabarito A correto, mas a nota explica errado a B: 'cento e vinte e cinco' (125) não 'esquece o milhar', é ler só os algarismos 1, 2, 5 ignorando o zero final; corrigir a frase da B na nota.",
+  "adequado_3ano": true
+ },
+ "mt012": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt013": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt014": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt015": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt021": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt022": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt023": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota da A errada: 5 802 não troca dezenas e unidades (isso daria 5 028); A põe o 8 nas centenas e o zero nas dezenas (troca a posição do 0 e do 8); corrigir a nota da A.",
+  "adequado_3ano": true
+ },
+ "mt024": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt025": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt031": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Figura confere (P na marca do 70, sem número); gabarito C e nota corretos.",
+  "adequado_3ano": true
+ },
+ "mt032": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt033": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt034": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt035": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt041": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt042": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt043": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Distrator C (17) não vem de erro plausível ('junta 1 e 7' não tem origem na conta); trocar 17 por 72 (escreve 7 e 2 juntos) ou por 15 (7 + 8) e ajustar a nota.",
+  "adequado_3ano": true
+ },
+ "mt044": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt045": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt051": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt052": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt053": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt054": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt055": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt061": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota da A falsa: 22 é menor que 24, não 'passa do resultado'; reescrever como 'A erra a contagem nos dedos e para 2 antes (18 + 4)'.",
+  "adequado_3ano": true
+ },
+ "mt062": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt063": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt064": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt065": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt071": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt072": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt073": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt074": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Distrator A (61) = resposta certa + 1, não é erro de criança; trocar por 50 (conta um pacote a menos) ou 600 (põe zero a mais) e ajustar a nota.",
+  "adequado_3ano": true
+ },
+ "mt075": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt081": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt082": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt083": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt084": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt085": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt091": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt092": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt093": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt094": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt095": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt101": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt102": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt103": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ },
+ "mt104": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": false,
+  "motivo": "Nota da C não explica o 85 ('erra o sentido' daria 90); trocar 85 por 90 (soma 10 em vez de tirar) mantendo a nota, ou explicar o 85 de verdade.",
+  "adequado_3ano": true
+ },
+ "mt105": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "distratores_ok": true,
+  "motivo": "Descritor, nível, Bloom e gabarito conferidos; distratores plausíveis e nota com letras corretas.",
+  "adequado_3ano": true
+ }
+}

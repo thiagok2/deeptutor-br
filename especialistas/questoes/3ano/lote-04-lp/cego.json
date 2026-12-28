@@ -1,0 +1,24 @@
+[
+ {
+  "chave": "lp152",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "Qual destas palavras poderia terminar um verso novo, rimando com \"cantador\"?",
+  "alternativas": [
+   "calor",
+   "sertão",
+   "feira",
+   "céu"
+  ]
+ },
+ {
+  "chave": "lp194",
+  "texto_base": "Para achar a sílaba mais forte, a professora \"chamou\" a palavra de longe: \"ca-dei-ra!\"",
+  "enunciado": "Qual é a sílaba mais forte (tônica) de \"cadeira\"?",
+  "alternativas": [
+   "dei",
+   "ca",
+   "ra",
+   "todas iguais"
+  ]
+ }
+]

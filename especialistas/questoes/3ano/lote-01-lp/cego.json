@@ -1,0 +1,552 @@
+[
+ {
+  "chave": "lp011",
+  "texto_base": "Parlenda\n\nHoje é domingo,\npede cachimbo.\nO cachimbo é de barro,\nbate no jarro.",
+  "enunciado": "Segundo a parlenda, do que é feito o cachimbo?",
+  "alternativas": [
+   "De barro.",
+   "De jarro.",
+   "De madeira.",
+   "De domingo."
+  ]
+ },
+ {
+  "chave": "lp012",
+  "texto_base": "Bilhete\n\nNina,\no lanche está na geladeira.\nVolto às 5 horas.\nBeijos, papai.",
+  "enunciado": "Onde está o lanche de Nina?",
+  "alternativas": [
+   "Na escola.",
+   "Na mochila.",
+   "Na mesa.",
+   "Na geladeira."
+  ]
+ },
+ {
+  "chave": "lp013",
+  "texto_base": "O gato Fubá\n\nFubá é um gato amarelo. De manhã, ele dorme no sofá. À tarde, ele corre atrás das borboletas no quintal. De noite, ele mia na janela esperando a dona chegar.",
+  "enunciado": "O que Fubá faz à tarde?",
+  "alternativas": [
+   "Mia na janela.",
+   "Dorme no sofá.",
+   "Corre atrás das borboletas no quintal.",
+   "Come a ração."
+  ]
+ },
+ {
+  "chave": "lp014",
+  "texto_base": "A chuva\n\nChoveu a noite toda. De manhã, a rua estava cheia de poças. Os meninos foram para a escola de botas, pulando nas poças e rindo.",
+  "enunciado": "Por que a rua estava cheia de poças?",
+  "alternativas": [
+   "Porque choveu a noite toda.",
+   "Porque os meninos jogaram água.",
+   "Porque a rua foi lavada.",
+   "Porque as botas estavam molhadas."
+  ]
+ },
+ {
+  "chave": "lp015",
+  "texto_base": "O passeio\n\nA turma do 3º ano foi ao zoológico. Primeiro, viu os macacos. Depois, almoçou perto do lago. Por último, visitou o leão, que estava dormindo. Na volta, todos estavam cansados, mas felizes.",
+  "enunciado": "Qual foi a ordem do passeio?",
+  "alternativas": [
+   "Leão, macacos, almoço perto do lago.",
+   "Macacos, almoço perto do lago, leão.",
+   "Almoço perto do lago, leão, macacos.",
+   "Macacos, leão, almoço perto do lago."
+  ]
+ },
+ {
+  "chave": "lp021",
+  "texto_base": "Ditado da turma: a professora disse a palavra que nomeia o animal que late.",
+  "enunciado": "Qual é a escrita correta?",
+  "alternativas": [
+   "cachoro",
+   "cachorro",
+   "caxorro",
+   "cachorru"
+  ]
+ },
+ {
+  "chave": "lp022",
+  "texto_base": "Ditado da turma: a professora disse o nome do doce feito de leite condensado e chocolate.",
+  "enunciado": "Qual é a escrita correta?",
+  "alternativas": [
+   "brigaderro",
+   "brigadero",
+   "brigadeiru",
+   "brigadeiro"
+  ]
+ },
+ {
+  "chave": "lp023",
+  "texto_base": "Complete a frase: \"O menino comeu um pedaço de ___.\" (doce de massa assado no forno)",
+  "enunciado": "Qual palavra completa a frase com a escrita correta?",
+  "alternativas": [
+   "bolu",
+   "bolo",
+   "bollo",
+   "bolho"
+  ]
+ },
+ {
+  "chave": "lp024",
+  "texto_base": "Lia escreveu no caderno: \"A professora pediu para a gente guardar o material e pegar a mochila.\"",
+  "enunciado": "Qual palavra da frase tem as letras \"gu\" antes de \"a\"?",
+  "alternativas": [
+   "gente",
+   "guardar",
+   "pegar",
+   "professora"
+  ]
+ },
+ {
+  "chave": "lp025",
+  "texto_base": "Grupo 1: massa, osso, pássaro\nGrupo 2: mesa, casa, rosa",
+  "enunciado": "Por que as palavras do grupo 1 têm \"ss\" e as do grupo 2 têm um \"s\" só?",
+  "alternativas": [
+   "No grupo 2, as palavras estão escritas erradas.",
+   "As palavras do grupo 1 são maiores.",
+   "No grupo 1, o som entre vogais é de \"s\"; no grupo 2, o \"s\" entre vogais tem som de \"z\".",
+   "O \"ss\" só aparece no começo das palavras."
+  ]
+ },
+ {
+  "chave": "lp031",
+  "texto_base": "O cajueiro\n\nNo quintal da vovó tem um cajueiro. Em novembro, ele fica cheio de cajus amarelos e vermelhos. A vovó faz suco e doce de caju, e a castanha a gente assa na fogueira.",
+  "enunciado": "O texto fala principalmente sobre:",
+  "alternativas": [
+   "o cajueiro da vovó e o que se faz com o caju.",
+   "a fogueira do São João.",
+   "o mês de novembro.",
+   "as cores amarela e vermelha."
+  ]
+ },
+ {
+  "chave": "lp032",
+  "texto_base": "Escovar os dentes\n\nDevemos escovar os dentes depois de cada refeição. A escova tira os restos de comida e ajuda a evitar as cáries. Também é importante usar o fio dental e trocar a escova a cada três meses.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "alternativas": [
+   "O fio dental",
+   "Cuidar dos dentes",
+   "As refeições do dia",
+   "Três meses"
+  ]
+ },
+ {
+  "chave": "lp033",
+  "texto_base": "O peixe-boi\n\nO peixe-boi vive no mar de Alagoas, perto de Porto de Pedras. Ele é grande e come plantas do mar. Como era caçado, ficou quase extinto. Hoje, um projeto cuida dos filhotes e solta os animais no mar.",
+  "enunciado": "Qual é o assunto principal do texto?",
+  "alternativas": [
+   "A cidade de Porto de Pedras.",
+   "As plantas do mar.",
+   "O peixe-boi e o cuidado para ele não desaparecer.",
+   "Como se pesca no mar."
+  ]
+ },
+ {
+  "chave": "lp034",
+  "texto_base": "A horta da escola\n\nOs alunos do 3º ano plantaram alface, coentro e cebolinha. Cada dia um grupo rega as plantas. Depois de um mês, eles colheram as verduras e a merendeira fez uma salada.",
+  "enunciado": "Do que fala o texto?",
+  "alternativas": [
+   "Da merendeira da escola.",
+   "Da horta que os alunos plantaram e colheram.",
+   "De como se faz uma salada.",
+   "Dos grupos de alunos."
+  ]
+ },
+ {
+  "chave": "lp035",
+  "texto_base": "Os jangadeiros\n\nAntes de o sol nascer, os jangadeiros já estão na praia. Eles empurram a jangada para o mar e saem para pescar. Passam o dia inteiro no sol e no vento. No fim da tarde, voltam com os peixes que vão vender na feira. É um trabalho duro, que passa de pai para filho.",
+  "enunciado": "Qual frase resume melhor o texto?",
+  "alternativas": [
+   "Os jangadeiros vendem peixe na feira.",
+   "Os jangadeiros têm um trabalho duro de pesca, do amanhecer ao fim da tarde.",
+   "O sol nasce cedo na praia.",
+   "A jangada é empurrada para o mar."
+  ]
+ },
+ {
+  "chave": "lp041",
+  "texto_base": "A professora mostrou a figura de um passarinho dentro da casinha que ele fez na árvore.",
+  "enunciado": "Qual é a escrita correta da palavra que nomeia essa casinha?",
+  "alternativas": [
+   "ninio",
+   "ninho",
+   "nilho",
+   "nino"
+  ]
+ },
+ {
+  "chave": "lp042",
+  "texto_base": "Na feira, Seu João vende espigas amarelas para fazer pamonha e canjica.",
+  "enunciado": "Qual é a escrita correta do nome dessas espigas?",
+  "alternativas": [
+   "milho",
+   "milio",
+   "minho",
+   "milo"
+  ]
+ },
+ {
+  "chave": "lp043",
+  "texto_base": "Complete a frase: \"Ontem caiu muita ___ e a rua ficou molhada.\"",
+  "enunciado": "Qual palavra completa a frase com a escrita correta?",
+  "alternativas": [
+   "chuva",
+   "xuva",
+   "shuva",
+   "cuva"
+  ]
+ },
+ {
+  "chave": "lp044",
+  "texto_base": "Ana escreveu: \"A mola do brinquedo quebrou.\"\nBia escreveu: \"A chuva molha a roupa.\"",
+  "enunciado": "O que acontece com o sentido quando trocamos \"l\" por \"lh\" em mola e molha?",
+  "alternativas": [
+   "O sentido continua o mesmo.",
+   "A palavra muda de sentido: mola é um objeto, molha é uma ação.",
+   "As duas palavras estão erradas.",
+   "Molha é o plural de mola."
+  ]
+ },
+ {
+  "chave": "lp045",
+  "texto_base": "Lista de compras do Pedro:\n- galinha\n- alho\n- chocolate\n- banana",
+  "enunciado": "Qual palavra da lista NÃO tem \"lh\", \"nh\" ou \"ch\"?",
+  "alternativas": [
+   "banana",
+   "galinha",
+   "alho",
+   "chocolate"
+  ]
+ },
+ {
+  "chave": "lp051",
+  "texto_base": "Adivinha\n\nTenho asas, mas não sou pássaro.\nFaço mel e moro na colmeia.\nQuem sou eu?",
+  "enunciado": "Qual é a resposta da adivinha?",
+  "alternativas": [
+   "A abelha",
+   "O passarinho",
+   "A borboleta",
+   "A formiga"
+  ]
+ },
+ {
+  "chave": "lp052",
+  "texto_base": "Lucas chegou da rua todo molhado, com o guarda-chuva fechado na mão.",
+  "enunciado": "O que provavelmente aconteceu?",
+  "alternativas": [
+   "Fez muito sol.",
+   "Ele foi à praia.",
+   "Choveu e ele esqueceu de abrir o guarda-chuva.",
+   "Ele tomou banho de mangueira em casa."
+  ]
+ },
+ {
+  "chave": "lp053",
+  "texto_base": "Quando a mãe abriu a porta do quarto, viu brinquedos no chão, roupa em cima da cama e o tênis no meio do caminho. Ela respirou fundo e chamou: \"Pedrooo!\"",
+  "enunciado": "Como a mãe estava se sentindo?",
+  "alternativas": [
+   "Feliz com o quarto arrumado.",
+   "Chateada com a bagunça.",
+   "Com medo do escuro.",
+   "Com saudade de Pedro."
+  ]
+ },
+ {
+  "chave": "lp054",
+  "texto_base": "Bia olhou o boletim, deu um pulo e correu para abraçar a professora.",
+  "enunciado": "O que o boletim provavelmente mostrava?",
+  "alternativas": [
+   "Notas boas, que deixaram Bia feliz.",
+   "Notas baixas, que deixaram Bia triste.",
+   "Que Bia mudou de escola.",
+   "Que a professora estava doente."
+  ]
+ },
+ {
+  "chave": "lp055",
+  "texto_base": "Era noite de São João. Dona Rosa acendeu a fogueira, pôs o milho para assar e chamou os netos. Quando eles chegaram, só sobravam as palhas e os sabugos. O cachorro Totó estava deitado perto da fogueira, lambendo o focinho.",
+  "enunciado": "O que aconteceu com o milho?",
+  "alternativas": [
+   "O cachorro Totó comeu o milho.",
+   "Os netos comeram o milho.",
+   "O milho queimou na fogueira.",
+   "Dona Rosa guardou o milho."
+  ]
+ },
+ {
+  "chave": "lp061",
+  "texto_base": "Leia as frases:\n1. Que horas são?\n2. Que dia lindo!\n3. Hoje é sexta-feira.",
+  "enunciado": "Qual frase é uma pergunta?",
+  "alternativas": [
+   "A frase 1, que termina com ponto de interrogação.",
+   "A frase 2, que termina com ponto de exclamação.",
+   "A frase 3, que termina com ponto final.",
+   "Nenhuma das frases."
+  ]
+ },
+ {
+  "chave": "lp062",
+  "texto_base": "Quando viu o presente, Lia gritou: \"Que bicicleta linda!\"",
+  "enunciado": "O ponto de exclamação na fala de Lia mostra que ela estava:",
+  "alternativas": [
+   "com sono.",
+   "fazendo uma pergunta.",
+   "admirada e feliz.",
+   "contando um segredo."
+  ]
+ },
+ {
+  "chave": "lp063",
+  "texto_base": "A professora perguntou:\n— Quem trouxe o livro?\nPedro respondeu:\n— Eu trouxe!",
+  "enunciado": "Para que serve o travessão (—) no texto?",
+  "alternativas": [
+   "Para mostrar o fim do texto.",
+   "Para separar as sílabas.",
+   "Para mostrar o começo da fala de cada personagem.",
+   "Para indicar uma pergunta."
+  ]
+ },
+ {
+  "chave": "lp064",
+  "texto_base": "Frase sem pontuação no fim: \"Você vai à festa de Ana\"",
+  "enunciado": "Qual sinal deve fechar a frase, já que é uma pergunta?",
+  "alternativas": [
+   "Vírgula (,)",
+   "Ponto final (.)",
+   "Ponto de exclamação (!)",
+   "Ponto de interrogação (?)"
+  ]
+ },
+ {
+  "chave": "lp065",
+  "texto_base": "Frase 1: Vamos comer, vovó.\nFrase 2: Vamos comer vovó.",
+  "enunciado": "O que a vírgula muda no sentido das frases?",
+  "alternativas": [
+   "Nada: as duas frases dizem a mesma coisa.",
+   "Na frase 1, a vovó é chamada para comer; na frase 2, parece que vão comer a vovó.",
+   "Na frase 2, a vovó está chamando os netos.",
+   "A vírgula só mostra onde respirar."
+  ]
+ },
+ {
+  "chave": "lp071",
+  "texto_base": "O menino estava tão faminto que comeu três pratos de feijão.",
+  "enunciado": "Nesse texto, \"faminto\" quer dizer:",
+  "alternativas": [
+   "com muito sono.",
+   "com muita fome.",
+   "com muito frio.",
+   "com muita pressa."
+  ]
+ },
+ {
+  "chave": "lp072",
+  "texto_base": "A sala ficou silenciosa: ninguém falava, ninguém se mexia.",
+  "enunciado": "Nesse texto, \"silenciosa\" quer dizer:",
+  "alternativas": [
+   "sem barulho.",
+   "cheia de gente.",
+   "muito escura.",
+   "bem bagunçada."
+  ]
+ },
+ {
+  "chave": "lp073",
+  "texto_base": "Depois da corrida, Rafa estava exausto. Sentou no banco e não conseguia nem falar.",
+  "enunciado": "Nesse texto, \"exausto\" quer dizer:",
+  "alternativas": [
+   "muito cansado.",
+   "muito feliz.",
+   "muito rápido.",
+   "muito bravo."
+  ]
+ },
+ {
+  "chave": "lp074",
+  "texto_base": "Vovô é muito pão-duro: nunca gasta um centavo, nem para comprar um picolé.",
+  "enunciado": "Nesse texto, \"pão-duro\" quer dizer:",
+  "alternativas": [
+   "que come pão velho.",
+   "que não gosta de gastar dinheiro.",
+   "que é muito forte.",
+   "que trabalha numa padaria."
+  ]
+ },
+ {
+  "chave": "lp075",
+  "texto_base": "Quando a professora anunciou o passeio à praia, a turma ficou nas nuvens. Todo mundo pulava e batia palmas.",
+  "enunciado": "O que quer dizer \"ficou nas nuvens\" nesse texto?",
+  "alternativas": [
+   "Ficou com sono.",
+   "Subiu num avião.",
+   "Ficou com medo de chuva.",
+   "Ficou muito feliz."
+  ]
+ },
+ {
+  "chave": "lp081",
+  "texto_base": "Salada de frutas\n\nIngredientes:\n- 2 bananas\n- 1 mamão pequeno\n- 1 manga\n- suco de 2 laranjas\n\nModo de fazer:\n1. Lave bem as frutas.\n2. Descasque e corte as frutas em pedaços pequenos.\n3. Coloque tudo numa tigela.\n4. Jogue o suco de laranja por cima e misture.\n5. Leve à geladeira por 30 minutos e sirva.",
+  "enunciado": "Quantas bananas a receita usa?",
+  "alternativas": [
+   "2",
+   "1",
+   "4",
+   "30"
+  ]
+ },
+ {
+  "chave": "lp082",
+  "texto_base": "Salada de frutas\n\nIngredientes:\n- 2 bananas\n- 1 mamão pequeno\n- 1 manga\n- suco de 2 laranjas\n\nModo de fazer:\n1. Lave bem as frutas.\n2. Descasque e corte as frutas em pedaços pequenos.\n3. Coloque tudo numa tigela.\n4. Jogue o suco de laranja por cima e misture.\n5. Leve à geladeira por 30 minutos e sirva.",
+  "enunciado": "Para que serve esse texto?",
+  "alternativas": [
+   "Para ensinar a fazer uma salada de frutas.",
+   "Para contar uma história de frutas.",
+   "Para vender frutas na feira.",
+   "Para convidar para uma festa."
+  ]
+ },
+ {
+  "chave": "lp083",
+  "texto_base": "Salada de frutas\n\nIngredientes:\n- 2 bananas\n- 1 mamão pequeno\n- 1 manga\n- suco de 2 laranjas\n\nModo de fazer:\n1. Lave bem as frutas.\n2. Descasque e corte as frutas em pedaços pequenos.\n3. Coloque tudo numa tigela.\n4. Jogue o suco de laranja por cima e misture.\n5. Leve à geladeira por 30 minutos e sirva.",
+  "enunciado": "O que se deve fazer logo depois de colocar as frutas na tigela?",
+  "alternativas": [
+   "Lavar bem as frutas.",
+   "Jogar o suco de laranja por cima e misturar.",
+   "Levar à geladeira.",
+   "Cortar as frutas em pedaços."
+  ]
+ },
+ {
+  "chave": "lp084",
+  "texto_base": "Salada de frutas\n\nIngredientes:\n- 2 bananas\n- 1 mamão pequeno\n- 1 manga\n- suco de 2 laranjas\n\nModo de fazer:\n1. Lave bem as frutas.\n2. Descasque e corte as frutas em pedaços pequenos.\n3. Coloque tudo numa tigela.\n4. Jogue o suco de laranja por cima e misture.\n5. Leve à geladeira por 30 minutos e sirva.",
+  "enunciado": "As palavras \"lave\", \"descasque\" e \"coloque\" servem para:",
+  "alternativas": [
+   "contar o que aconteceu ontem.",
+   "dizer o nome das frutas.",
+   "dar ordens sobre o que fazer.",
+   "fazer perguntas ao leitor."
+  ]
+ },
+ {
+  "chave": "lp085",
+  "texto_base": "Salada de frutas\n\nIngredientes:\n- 2 bananas\n- 1 mamão pequeno\n- 1 manga\n- suco de 2 laranjas\n\nModo de fazer:\n1. Lave bem as frutas.\n2. Descasque e corte as frutas em pedaços pequenos.\n3. Coloque tudo numa tigela.\n4. Jogue o suco de laranja por cima e misture.\n5. Leve à geladeira por 30 minutos e sirva.",
+  "enunciado": "Por que é importante seguir os passos na ordem?",
+  "alternativas": [
+   "Porque a receita tem 5 passos.",
+   "Porque a ordem não faz diferença.",
+   "Porque, se cortar antes de lavar, por exemplo, a fruta pode ficar suja.",
+   "Porque as frutas são caras."
+  ]
+ },
+ {
+  "chave": "lp091",
+  "texto_base": "Maria ganhou uma boneca. Ela ficou muito feliz.",
+  "enunciado": "No texto, a palavra \"Ela\" se refere a:",
+  "alternativas": [
+   "Maria.",
+   "boneca.",
+   "mãe.",
+   "felicidade."
+  ]
+ },
+ {
+  "chave": "lp092",
+  "texto_base": "O sapo pulou na lagoa. Ele adora nadar.",
+  "enunciado": "No texto, a palavra \"Ele\" se refere a:",
+  "alternativas": [
+   "a lagoa.",
+   "o sapo.",
+   "o peixe.",
+   "o menino."
+  ]
+ },
+ {
+  "chave": "lp093",
+  "texto_base": "Pedro e a irmã foram à feira com a mãe. Eles compraram manga, caju e goiaba.",
+  "enunciado": "No texto, a palavra \"Eles\" se refere a:",
+  "alternativas": [
+   "as frutas.",
+   "só Pedro.",
+   "Pedro, a irmã e a mãe.",
+   "os feirantes."
+  ]
+ },
+ {
+  "chave": "lp094",
+  "texto_base": "A tartaruga encontrou um caranguejo na praia. O bichinho de carapaça dura cumprimentou o novo amigo.",
+  "enunciado": "No texto, \"o bichinho de carapaça dura\" é:",
+  "alternativas": [
+   "a praia.",
+   "o caranguejo.",
+   "a tartaruga.",
+   "o amigo da tartaruga."
+  ]
+ },
+ {
+  "chave": "lp095",
+  "texto_base": "Lia emprestou o lápis para Bia. Ela agradeceu e prometeu devolver depois da aula.",
+  "enunciado": "Quem agradeceu, e como você sabe?",
+  "alternativas": [
+   "Bia, porque quem recebe o empréstimo é quem agradece e promete devolver.",
+   "Lia, porque é o primeiro nome do texto.",
+   "Lia, porque ela é dona do lápis.",
+   "A professora, porque fala da aula."
+  ]
+ },
+ {
+  "chave": "lp101",
+  "texto_base": "Arapiraca, 15 de abril.\n\nQuerida prima Júlia,\n\nestou com muita saudade! Aqui em casa está tudo bem. Na escola, aprendi a fazer pipa e já soltei a minha no campinho. Nas férias, você vem para cá? Quero te ensinar.\n\nUm abraço apertado,\nCarlos",
+  "enunciado": "Quem escreveu a carta?",
+  "alternativas": [
+   "A mãe de Carlos",
+   "Júlia",
+   "A professora",
+   "Carlos"
+  ]
+ },
+ {
+  "chave": "lp102",
+  "texto_base": "Arapiraca, 15 de abril.\n\nQuerida prima Júlia,\n\nestou com muita saudade! Aqui em casa está tudo bem. Na escola, aprendi a fazer pipa e já soltei a minha no campinho. Nas férias, você vem para cá? Quero te ensinar.\n\nUm abraço apertado,\nCarlos",
+  "enunciado": "Em que cidade Carlos estava quando escreveu a carta?",
+  "alternativas": [
+   "Arapiraca",
+   "Maceió",
+   "Na escola",
+   "No campinho"
+  ]
+ },
+ {
+  "chave": "lp103",
+  "texto_base": "Arapiraca, 15 de abril.\n\nQuerida prima Júlia,\n\nestou com muita saudade! Aqui em casa está tudo bem. Na escola, aprendi a fazer pipa e já soltei a minha no campinho. Nas férias, você vem para cá? Quero te ensinar.\n\nUm abraço apertado,\nCarlos",
+  "enunciado": "Qual é o principal sentimento de Carlos na carta?",
+  "alternativas": [
+   "Medo da pipa.",
+   "Raiva da prima.",
+   "Saudade da prima.",
+   "Tristeza com a escola."
+  ]
+ },
+ {
+  "chave": "lp104",
+  "texto_base": "Arapiraca, 15 de abril.\n\nQuerida prima Júlia,\n\nestou com muita saudade! Aqui em casa está tudo bem. Na escola, aprendi a fazer pipa e já soltei a minha no campinho. Nas férias, você vem para cá? Quero te ensinar.\n\nUm abraço apertado,\nCarlos",
+  "enunciado": "Para que Carlos escreveu a carta?",
+  "alternativas": [
+   "Para ensinar a fazer pipa passo a passo.",
+   "Para reclamar de um problema da rua.",
+   "Para matar a saudade, contar novidades e convidar a prima.",
+   "Para vender uma pipa."
+  ]
+ },
+ {
+  "chave": "lp105",
+  "texto_base": "Diário de Ana\n\nSegunda-feira, 3 de maio.\nHoje foi um dia ruim. Choveu e não teve recreio no pátio. Mas, na hora da saída, a professora disse que amanhã vamos plantar feijão. Fui para casa animada!",
+  "enunciado": "Como o humor de Ana muda ao longo do dia?",
+  "alternativas": [
+   "Ela fica animada o dia todo.",
+   "Ela fica triste o dia todo.",
+   "Começa chateada por causa da chuva e termina animada com a notícia do feijão.",
+   "Começa animada e termina chateada."
+  ]
+ }
+]

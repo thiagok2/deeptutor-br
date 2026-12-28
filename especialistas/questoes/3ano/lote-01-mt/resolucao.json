@@ -1,0 +1,302 @@
+{
+  "mt011": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "lê-se mil duzentos e cinquenta"
+  },
+  "mt012": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "três mil e quarenta = 3 040"
+  },
+  "mt013": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "1 102 é o maior"
+  },
+  "mt014": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "2 135 < 2 153 < 2 315 < 2 513"
+  },
+  "mt015": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "algarismos em ordem decrescente: 8 630"
+  },
+  "mt021": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4 na casa das centenas = 400"
+  },
+  "mt022": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3000+600+20+7=3 627"
+  },
+  "mt023": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "5 milhares, 0 c, 8 d, 2 u = 5 082"
+  },
+  "mt024": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4000+70+9=4 079"
+  },
+  "mt025": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3000+15=3 015"
+  },
+  "mt031": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "figura: P sobre a marca 70"
+  },
+  "mt032": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "99+1=100"
+  },
+  "mt033": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "300<356<400"
+  },
+  "mt034": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "45+30=75"
+  },
+  "mt035": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "300-280=20 < 300-230=70"
+  },
+  "mt041": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "6+4=10"
+  },
+  "mt042": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "5x4=20"
+  },
+  "mt043": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "2x7=14"
+  },
+  "mt044": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "3x8 = dobro de 3x4 = 24"
+  },
+  "mt045": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "completou 10 (8+2) e somou o resto 5"
+  },
+  "mt051": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "23+14=37"
+  },
+  "mt052": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "58-25=33"
+  },
+  "mt053": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "47+38=85"
+  },
+  "mt054": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "72-35=37"
+  },
+  "mt055": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "44+28=72 ≠ 64, conta errada (certo 36)"
+  },
+  "mt061": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "18+6=24"
+  },
+  "mt062": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "30-12=18"
+  },
+  "mt063": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "20-12=8"
+  },
+  "mt064": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "50-34=16"
+  },
+  "mt065": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "45-28=17"
+  },
+  "mt071": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4x3=12"
+  },
+  "mt072": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "5x3=15"
+  },
+  "mt073": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4x5=20"
+  },
+  "mt074": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "6x10=60"
+  },
+  "mt075": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "(3+2)x4=20"
+  },
+  "mt081": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "12:3=4"
+  },
+  "mt082": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "10:2=5"
+  },
+  "mt083": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "24:4=6"
+  },
+  "mt084": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "17=3x5+2"
+  },
+  "mt085": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "26:8=3 resto 2 -> 4 viagens"
+  },
+  "mt091": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "10:2=5"
+  },
+  "mt092": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "4 partes iguais = quarta parte"
+  },
+  "mt093": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "12:3=4"
+  },
+  "mt094": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "20:4=5"
+  },
+  "mt095": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "2x15=30"
+  },
+  "mt101": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "+5: 25"
+  },
+  "mt102": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "-2: 22"
+  },
+  "mt103": {
+    "resposta": "A",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "+3: 16"
+  },
+  "mt104": {
+    "resposta": "D",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "-10: 70"
+  },
+  "mt105": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "obs": "+5: 13 e 23"
+  }
+}

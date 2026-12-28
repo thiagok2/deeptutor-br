@@ -1,0 +1,651 @@
+[
+ {
+  "chave": "lp023",
+  "texto_base": "Complete a frase: \"Mamãe comprou um ___ de feijão na feira.\" (medida que tem 1 000 gramas)",
+  "enunciado": "Qual palavra completa a frase com a escrita correta?",
+  "alternativas": [
+   "qilo",
+   "quilo",
+   "kilo",
+   "quilu"
+  ]
+ },
+ {
+  "chave": "lp024",
+  "texto_base": "Complete a frase: \"A ___ de São João estava bem alta.\"",
+  "enunciado": "Qual palavra completa a frase com a escrita correta?",
+  "alternativas": [
+   "fogeira",
+   "fogueira",
+   "foguera",
+   "fogera"
+  ]
+ },
+ {
+  "chave": "lp032",
+  "texto_base": "Devemos escovar os dentes depois de cada refeição. A escova tira os restos de comida e ajuda a evitar as cáries. Também é importante usar o fio dental e trocar a escova a cada três meses.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "alternativas": [
+   "O fio dental",
+   "Cuidar dos dentes",
+   "As refeições do dia",
+   "Três meses"
+  ]
+ },
+ {
+  "chave": "lp045",
+  "texto_base": "A professora pediu para separar as palavras pelo dígrafo: \"lh\", \"nh\" ou \"ch\".",
+  "enunciado": "Em qual grupo todas as palavras têm o mesmo dígrafo?",
+  "alternativas": [
+   "galinha, ninho, banho",
+   "milho, chuva, ninho",
+   "chave, palha, sonho",
+   "telha, chão, unha"
+  ]
+ },
+ {
+  "chave": "lp051",
+  "texto_base": "Adivinha\n\nTenho asas, mas não sou pássaro.\nFaço mel e moro na colmeia.\nQuem sou eu?",
+  "enunciado": "Qual é a resposta da adivinha?",
+  "alternativas": [
+   "A abelha",
+   "O passarinho",
+   "A borboleta",
+   "A formiga"
+  ]
+ },
+ {
+  "chave": "lp052",
+  "texto_base": "Lucas chegou da rua todo molhado. O guarda-chuva dele estava sequinho, guardado na mochila.",
+  "enunciado": "O que provavelmente aconteceu?",
+  "alternativas": [
+   "Fez muito sol.",
+   "Ele foi à praia.",
+   "Choveu e ele não usou o guarda-chuva.",
+   "Ele tomou banho de mangueira em casa."
+  ]
+ },
+ {
+  "chave": "lp064",
+  "texto_base": "Frase sem pontuação no fim: \"Quando vai ser a festa de Ana\"",
+  "enunciado": "Qual sinal deve fechar a frase?",
+  "alternativas": [
+   "Vírgula (,)",
+   "Ponto final (.)",
+   "Ponto de exclamação (!)",
+   "Ponto de interrogação (?)"
+  ]
+ },
+ {
+  "chave": "lp065",
+  "texto_base": "Frase 1: Ana chegou.\nFrase 2: Ana chegou?\nFrase 3: Ana chegou!",
+  "enunciado": "O que muda entre as três frases?",
+  "alternativas": [
+   "Nada muda, porque as palavras são as mesmas.",
+   "O sentido: a 1 informa, a 2 pergunta e a 3 mostra surpresa ou alegria.",
+   "Muda quem chegou.",
+   "Só muda o tamanho da frase."
+  ]
+ },
+ {
+  "chave": "lp094",
+  "texto_base": "A tartaruga encontrou um caranguejo na praia. O bicho de garras vermelhas abriu as pinças e cumprimentou a nova amiga.",
+  "enunciado": "No texto, \"o bicho de garras vermelhas\" é:",
+  "alternativas": [
+   "a praia.",
+   "a tartaruga.",
+   "o caranguejo.",
+   "o peixe."
+  ]
+ },
+ {
+  "chave": "lp111",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Tito vê uma poça de lama e sorri.\nQuadrinho 2: Tito pula na poça, e a lama espirra para todo lado.\nQuadrinho 3: a mãe aparece com as mãos na cintura, olhando a roupa suja de Tito.",
+  "enunciado": "O que Tito fez no segundo quadrinho?",
+  "alternativas": [
+   "Lavou a roupa.",
+   "Tomou banho.",
+   "Pulou na poça de lama.",
+   "Correu da mãe."
+  ]
+ },
+ {
+  "chave": "lp112",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: Tito vê uma poça de lama e sorri.\nQuadrinho 2: Tito pula na poça, e a lama espirra para todo lado.\nQuadrinho 3: a mãe aparece com as mãos na cintura, olhando a roupa suja de Tito.",
+  "enunciado": "As mãos na cintura mostram que a mãe estava:",
+  "alternativas": [
+   "com pressa de sair.",
+   "feliz com a brincadeira.",
+   "com frio.",
+   "brava com a sujeira."
+  ]
+ },
+ {
+  "chave": "lp113",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: dentro de um balão em forma de nuvem, Lua pensa: \"Será que hoje tem bolo?\"\nQuadrinho 2: Lua abre a geladeira e vê um bolo de chocolate.",
+  "enunciado": "O balão em forma de nuvem mostra que Lua:",
+  "alternativas": [
+   "estava cantando.",
+   "estava gritando.",
+   "estava cochichando.",
+   "estava pensando."
+  ]
+ },
+ {
+  "chave": "lp114",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: o menino diz ao cachorro: \"Busca a bolinha, Rex!\" e joga a bolinha longe.\nQuadrinho 2: Rex olha a bolinha, deita no chão e fecha os olhos.\nQuadrinho 3: o menino corre e busca a bolinha ele mesmo.",
+  "enunciado": "Por que a tirinha é engraçada?",
+  "alternativas": [
+   "Porque o cachorro pega a bolinha rapidinho.",
+   "Porque quem acaba buscando a bolinha é o menino, e não o cachorro.",
+   "Porque o menino não tem cachorro.",
+   "Porque a bolinha estourou."
+  ]
+ },
+ {
+  "chave": "lp115",
+  "texto_base": "Tirinha (descrição dos quadrinhos)\n\nQuadrinho 1: a professora diz: \"Amanhã tem prova de Matemática!\"\nQuadrinho 2: Juca aparece de pijama na cama, com um termômetro na boca, falando: \"Acho que vou ficar doente amanhã...\"\nQuadrinho 3: a professora diz: \"A prova foi adiada para segunda.\" Juca pula da cama, todo animado.",
+  "enunciado": "O que o último quadrinho revela sobre Juca?",
+  "alternativas": [
+   "Que a professora estava doente.",
+   "Que ele melhorou com o remédio.",
+   "Que ele gosta muito de prova.",
+   "Que ele não estava doente: só queria fugir da prova."
+  ]
+ },
+ {
+  "chave": "lp121",
+  "texto_base": "Frase: \"O menino chutou a bola.\"",
+  "enunciado": "Qual palavra da frase mostra a ação?",
+  "alternativas": [
+   "menino",
+   "chutou",
+   "bola",
+   "o"
+  ]
+ },
+ {
+  "chave": "lp122",
+  "texto_base": "Frase: \"A gata dormiu no sofá.\"",
+  "enunciado": "Quem dormiu no sofá?",
+  "alternativas": [
+   "A gata",
+   "O sofá",
+   "O menino",
+   "A dona"
+  ]
+ },
+ {
+  "chave": "lp123",
+  "texto_base": "Frase: \"Vovó fez um bolo gostoso e quentinho.\"",
+  "enunciado": "Quais palavras dizem como era o bolo?",
+  "alternativas": [
+   "gostoso e quentinho",
+   "vovó e bolo",
+   "fez e bolo",
+   "um e e"
+  ]
+ },
+ {
+  "chave": "lp124",
+  "texto_base": "Frase incompleta: \"Os pássaros ___ no galho da mangueira.\"",
+  "enunciado": "Qual palavra completa a frase com uma ação?",
+  "alternativas": [
+   "árvore",
+   "bonitos",
+   "cantam",
+   "verdes"
+  ]
+ },
+ {
+  "chave": "lp125",
+  "texto_base": "Texto 1: \"O cachorro grande e bravo latiu.\"\nTexto 2: \"O cachorro pequeno e manso latiu.\"",
+  "enunciado": "O que muda do texto 1 para o texto 2?",
+  "alternativas": [
+   "Mudam as palavras que dizem como é o cachorro, e a ideia que a gente faz dele muda também.",
+   "Muda a ação do cachorro.",
+   "Muda o animal.",
+   "Nada muda."
+  ]
+ },
+ {
+  "chave": "lp131",
+  "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+  "enunciado": "Onde a história acontece?",
+  "alternativas": [
+   "Na cidade",
+   "Na escola",
+   "Na floresta",
+   "Na lagoa"
+  ]
+ },
+ {
+  "chave": "lp132",
+  "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+  "enunciado": "Quem é a personagem principal da história?",
+  "alternativas": [
+   "A coruja",
+   "O sapo Zeca",
+   "A tartaruga",
+   "Os bichos da lagoa"
+  ]
+ },
+ {
+  "chave": "lp133",
+  "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+  "enunciado": "Qual é o problema da história?",
+  "alternativas": [
+   "A tartaruga perdeu o convite.",
+   "A coruja ficou doente.",
+   "A lagoa secou.",
+   "O sapo não foi convidado para a festa."
+  ]
+ },
+ {
+  "chave": "lp134",
+  "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+  "enunciado": "Como o problema foi resolvido?",
+  "alternativas": [
+   "O sapo foi à festa sem convite.",
+   "A tartaruga avisou a coruja, que pediu desculpas e mandou o convite.",
+   "A festa foi cancelada.",
+   "O sapo fez outra festa."
+  ]
+ },
+ {
+  "chave": "lp135",
+  "texto_base": "O sapo e a festa\n\nNa lagoa, todos os bichos foram convidados para a festa da coruja. Só o sapo Zeca não recebeu convite e ficou triste na beira da água. A tartaruga perguntou o que havia acontecido. Quando soube, foi falar com a coruja. A coruja tinha esquecido de chamar Zeca! Ela pediu desculpas e mandou o convite na mesma hora. Na festa, Zeca foi quem mais dançou.",
+  "enunciado": "Qual foi a importância da tartaruga na história?",
+  "alternativas": [
+   "Ela esqueceu de convidar Zeca.",
+   "Ela organizou a festa.",
+   "Ela foi a única que não foi à festa.",
+   "Ela foi quem ajudou a resolver o problema de Zeca."
+  ]
+ },
+ {
+  "chave": "lp141",
+  "texto_base": "Ditado da turma: o nome do móvel da sala onde a família senta para ver televisão.",
+  "enunciado": "Qual é a escrita correta?",
+  "alternativas": [
+   "sofá",
+   "sofa",
+   "sófa",
+   "sofã"
+  ]
+ },
+ {
+  "chave": "lp142",
+  "texto_base": "Ditado da turma: a bebida preta que os adultos tomam de manhã.",
+  "enunciado": "Qual é a escrita correta?",
+  "alternativas": [
+   "cafe",
+   "café",
+   "cáfe",
+   "cafê"
+  ]
+ },
+ {
+  "chave": "lp143",
+  "texto_base": "Complete a frase: \"Meu ___ mora em Penedo e faz o melhor cuscuz do mundo.\" (pai do meu pai)",
+  "enunciado": "Qual palavra completa a frase com a escrita correta?",
+  "alternativas": [
+   "ávo",
+   "avo",
+   "avó",
+   "avô"
+  ]
+ },
+ {
+  "chave": "lp144",
+  "texto_base": "Lista de palavras: jacaré, mesa, pá, bola",
+  "enunciado": "Quais palavras da lista têm acento?",
+  "alternativas": [
+   "pá e bola",
+   "mesa e bola",
+   "jacaré e mesa",
+   "jacaré e pá"
+  ]
+ },
+ {
+  "chave": "lp145",
+  "texto_base": "Grupo 1: sofá, café, cipó\nGrupo 2: casa, bolo, dente",
+  "enunciado": "Por que as palavras do grupo 1 têm acento e as do grupo 2 não têm?",
+  "alternativas": [
+   "No grupo 1, a sílaba mais forte é a última; no grupo 2, é a do começo.",
+   "As palavras do grupo 1 são mais curtas.",
+   "As palavras do grupo 2 estão escritas erradas.",
+   "Só as palavras de comida têm acento."
+  ]
+ },
+ {
+  "chave": "lp151",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "Qual palavra rima com \"namorador\"?",
+  "alternativas": [
+   "céu",
+   "Alagoas",
+   "feira",
+   "cantador"
+  ]
+ },
+ {
+  "chave": "lp152",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "Segundo o cordel, onde o bode dança forró?",
+  "alternativas": [
+   "Na feira",
+   "No céu",
+   "Na praia",
+   "Na escola"
+  ]
+ },
+ {
+  "chave": "lp153",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "Quais palavras do cordel rimam entre si?",
+  "alternativas": [
+   "feira, céu e sol",
+   "sertão, feira e céu",
+   "Alagoas, bode e forró",
+   "namorador, cantador e fervor"
+  ]
+ },
+ {
+  "chave": "lp154",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "O cordel é um texto para:",
+  "alternativas": [
+   "pedir uma coisa a uma autoridade.",
+   "ensinar a fazer uma receita.",
+   "dar uma notícia de jornal.",
+   "ser recitado em voz alta, com ritmo e rima."
+  ]
+ },
+ {
+  "chave": "lp155",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "O que torna o bode do cordel engraçado?",
+  "alternativas": [
+   "Ele faz coisas de gente, como dançar forró e cantar.",
+   "Ele é um animal muito bravo.",
+   "Ele vive no mar.",
+   "Ele não sabe cantar."
+  ]
+ },
+ {
+  "chave": "lp161",
+  "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+  "enunciado": "Quantas mudas as crianças plantaram?",
+  "alternativas": [
+   "8",
+   "100",
+   "50",
+   "10"
+  ]
+ },
+ {
+  "chave": "lp162",
+  "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+  "enunciado": "Quando as crianças plantaram as mudas?",
+  "alternativas": [
+   "No domingo à tarde",
+   "No sábado de manhã",
+   "Na segunda-feira",
+   "À noite"
+  ]
+ },
+ {
+  "chave": "lp163",
+  "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+  "enunciado": "Para que serve esse texto?",
+  "alternativas": [
+   "Para informar um fato que aconteceu na cidade.",
+   "Para ensinar a plantar uma árvore.",
+   "Para contar uma história inventada.",
+   "Para vender mudas de árvore."
+  ]
+ },
+ {
+  "chave": "lp164",
+  "texto_base": "Crianças plantam 100 mudas na praça\n\nNo sábado de manhã, alunos da Escola Municipal Graciliano Ramos, em Palmeira dos Índios, plantaram 100 mudas de árvores na Praça Central. A ação fez parte da Semana do Meio Ambiente. \"Agora a praça vai ter mais sombra\", disse a aluna Clara, de 8 anos.",
+  "enunciado": "As aspas na frase de Clara servem para mostrar:",
+  "alternativas": [
+   "uma palavra errada.",
+   "o título da notícia.",
+   "o nome da escola.",
+   "as palavras exatas que a aluna disse."
+  ]
+ },
+ {
+  "chave": "lp165",
+  "texto_base": "Carta de leitor\n\nSenhor editor,\nli a notícia sobre as mudas plantadas na Praça Central. Achei muito bonita a atitude das crianças! Mas peço que a prefeitura cuide das mudas, porque a praça não tem torneira para regar.\nSeu Raimundo, morador do bairro",
+  "enunciado": "O que Seu Raimundo faz na carta, além de elogiar as crianças?",
+  "alternativas": [
+   "Conta uma história inventada.",
+   "Aponta um problema e pede uma providência à prefeitura.",
+   "Ensina a plantar árvores.",
+   "Agradece ao editor pelo jornal."
+  ]
+ },
+ {
+  "chave": "lp171",
+  "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+  "enunciado": "O que o anúncio quer vender?",
+  "alternativas": [
+   "Copos",
+   "Uma fazenda",
+   "Suco de caju",
+   "Sorvete"
+  ]
+ },
+ {
+  "chave": "lp172",
+  "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+  "enunciado": "Para que serve esse texto?",
+  "alternativas": [
+   "Para convencer as pessoas a comprar o suco.",
+   "Para ensinar a fazer suco.",
+   "Para contar uma história.",
+   "Para dar uma notícia."
+  ]
+ },
+ {
+  "chave": "lp173",
+  "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+  "enunciado": "Por que o anúncio mostra o copo com gotinhas escorrendo?",
+  "alternativas": [
+   "Para mostrar que está chovendo.",
+   "Porque o copo está quebrado.",
+   "Para mostrar que o suco está geladinho e dar vontade de beber.",
+   "Porque o suco está quente."
+  ]
+ },
+ {
+  "chave": "lp174",
+  "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+  "enunciado": "Qual frase do anúncio chama o leitor a agir?",
+  "alternativas": [
+   "\"Natural, geladinho e sem conservante.\"",
+   "\"Peça já!\"",
+   "\"O sabor do Nordeste no seu copo!\"",
+   "\"Suco de caju da Fazenda Boa Vista\""
+  ]
+ },
+ {
+  "chave": "lp175",
+  "texto_base": "Anúncio\n\n(Desenho de um copo de suco de caju gelado, com gotinhas escorrendo, e de uma criança sorrindo.)\nSUCO DE CAJU DA FAZENDA BOA VISTA\nO sabor do Nordeste no seu copo!\nNatural, geladinho e sem conservante.\nPeça já!",
+  "enunciado": "Por que o anúncio usa a frase \"O sabor do Nordeste no seu copo!\"?",
+  "alternativas": [
+   "Para informar onde fica a fazenda.",
+   "Para ligar o suco a algo que o leitor conhece e de que gosta, e assim convencer.",
+   "Para ensinar o nome da região.",
+   "Para dizer que o suco é vendido só no Nordeste."
+  ]
+ },
+ {
+  "chave": "lp181",
+  "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+  "enunciado": "O que aconteceu no dia 5?",
+  "alternativas": [
+   "Os feijões incharam.",
+   "Nasceram as folhinhas verdes.",
+   "Apareceu uma raiz branca em cada feijão.",
+   "Os feijões foram colocados no copo."
+  ]
+ },
+ {
+  "chave": "lp182",
+  "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+  "enunciado": "Quantos feijões foram colocados no copo?",
+  "alternativas": [
+   "3",
+   "5",
+   "8",
+   "1"
+  ]
+ },
+ {
+  "chave": "lp183",
+  "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+  "enunciado": "Por que o relato é organizado por dias?",
+  "alternativas": [
+   "Para mostrar as mudanças do feijão ao longo do tempo.",
+   "Para ensinar os dias da semana.",
+   "Porque cada dia tem um feijão diferente.",
+   "Para contar uma história inventada."
+  ]
+ },
+ {
+  "chave": "lp184",
+  "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+  "enunciado": "O que aconteceu primeiro?",
+  "alternativas": [
+   "O feijão virou plantinha.",
+   "Nasceram as folhinhas.",
+   "Apareceu a raiz.",
+   "A casca do feijão rachou."
+  ]
+ },
+ {
+  "chave": "lp185",
+  "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+  "enunciado": "Qual é a função da \"Conclusão\" no relato?",
+  "alternativas": [
+   "Dizer o que a turma aprendeu com a observação.",
+   "Contar o que aconteceu no dia 8.",
+   "Dar a lista de materiais.",
+   "Convidar para uma feira de ciências."
+  ]
+ },
+ {
+  "chave": "lp191",
+  "texto_base": "A turma bateu palmas para cada sílaba da palavra \"borboleta\".",
+  "enunciado": "Quantas sílabas tem \"borboleta\"?",
+  "alternativas": [
+   "5",
+   "3",
+   "4",
+   "9"
+  ]
+ },
+ {
+  "chave": "lp192",
+  "texto_base": "Palavras: sol, casa, sapato, borboleta",
+  "enunciado": "Qual palavra é monossílaba (tem uma sílaba só)?",
+  "alternativas": [
+   "casa",
+   "sol",
+   "sapato",
+   "borboleta"
+  ]
+ },
+ {
+  "chave": "lp193",
+  "texto_base": "Palavras: pé, bola, macaco, abacaxi",
+  "enunciado": "Qual palavra é trissílaba (tem três sílabas)?",
+  "alternativas": [
+   "bola",
+   "pé",
+   "macaco",
+   "abacaxi"
+  ]
+ },
+ {
+  "chave": "lp194",
+  "texto_base": "Para achar a sílaba mais forte, a professora \"chamou\" a palavra de longe: \"ca-DEI-ra!\"",
+  "enunciado": "Qual é a sílaba mais forte (tônica) de \"cadeira\"?",
+  "alternativas": [
+   "dei",
+   "ca",
+   "ra",
+   "todas iguais"
+  ]
+ },
+ {
+  "chave": "lp195",
+  "texto_base": "Palavras: café, mesa, lâmpada",
+  "enunciado": "Em qual palavra a sílaba mais forte é a antepenúltima (a terceira de trás para a frente)?",
+  "alternativas": [
+   "Em nenhuma delas.",
+   "café",
+   "mesa",
+   "lâmpada"
+  ]
+ },
+ {
+  "chave": "lp201",
+  "texto_base": "Texto 1: \"O tatu tem uma carapaça dura que protege o corpo.\"\nTexto 2: \"O tatu cava buracos no chão para morar e fugir do perigo.\"",
+  "enunciado": "Qual informação aparece só no texto 2?",
+  "alternativas": [
+   "O tatu cava buracos no chão.",
+   "O tatu tem carapaça dura.",
+   "A carapaça protege o corpo.",
+   "O tatu come frutas."
+  ]
+ },
+ {
+  "chave": "lp202",
+  "texto_base": "Texto 1: \"A tapioca é feita com goma de mandioca.\"\nTexto 2: \"Em Maceió, a tapioca é vendida na orla, com recheio de coco e queijo.\"",
+  "enunciado": "De que é feita a tapioca, segundo o texto 1?",
+  "alternativas": [
+   "De milho.",
+   "De coco e queijo.",
+   "De farinha de trigo.",
+   "De goma de mandioca."
+  ]
+ },
+ {
+  "chave": "lp203",
+  "texto_base": "Texto 1: \"O sabiá é um pássaro que canta muito bonito.\"\nTexto 2: \"O sabiá-laranjeira tem a barriga cor de laranja e é a ave símbolo do Brasil.\"",
+  "enunciado": "Que informação aparece nos dois textos?",
+  "alternativas": [
+   "Os dois falam do sabiá.",
+   "Os dois falam da cor da barriga do pássaro.",
+   "Os dois dizem que o sabiá é símbolo do Brasil.",
+   "Os dois falam do canto do pássaro."
+  ]
+ },
+ {
+  "chave": "lp204",
+  "texto_base": "Texto 1 (de um livro de Ciências): \"A formiga vive em grupos chamados formigueiros.\"\nTexto 2 (do diário de uma criança): \"Hoje vi uma fila enorme de formigas carregando folhas no quintal!\"",
+  "enunciado": "Qual é a diferença entre os dois textos?",
+  "alternativas": [
+   "O texto 1 dá uma informação geral; o texto 2 conta o que a criança viu.",
+   "Os dois contam o que uma criança viu.",
+   "O texto 2 é de um livro de Ciências.",
+   "O texto 1 fala do quintal da criança."
+  ]
+ },
+ {
+  "chave": "lp205",
+  "texto_base": "Texto 1: \"A tartaruga-marinha bota os ovos na areia da praia.\"\nTexto 2: \"Na praia do Pontal, os moradores cercam os ninhos para que ninguém pise nos ovos.\"",
+  "enunciado": "Lendo os dois textos juntos, o leitor entende que:",
+  "alternativas": [
+   "as tartarugas cercam os ninhos.",
+   "os moradores protegem os ovos que as tartarugas botam na areia.",
+   "os moradores botam os ovos na praia.",
+   "as tartarugas não botam ovos."
+  ]
+ }
+]

@@ -1,0 +1,279 @@
+[
+ {
+  "chave": "mt011",
+  "texto_base": "Na placa da estrada está escrito: Maceió, 1 250 metros.",
+  "enunciado": "Como se lê o número 1 250?",
+  "alternativas": [
+   "mil duzentos e cinquenta",
+   "cento e vinte e cinco",
+   "mil e vinte e cinco",
+   "doze mil e cinquenta"
+  ]
+ },
+ {
+  "chave": "mt023",
+  "texto_base": "A professora escreveu no quadro: 5 milhares, 0 centenas, 8 dezenas e 2 unidades.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "5 028",
+   "5 820",
+   "582",
+   "5 082"
+  ]
+ },
+ {
+  "chave": "mt043",
+  "texto_base": "Na sala, a professora perguntou: \"Qual é o dobro de 7?\"",
+  "enunciado": "Qual é a resposta certa?",
+  "alternativas": [
+   "9",
+   "14",
+   "72",
+   "21"
+  ]
+ },
+ {
+  "chave": "mt061",
+  "texto_base": "No ônibus havia 18 crianças. No ponto, subiram mais 6.",
+  "enunciado": "Quantas crianças estão no ônibus agora?",
+  "alternativas": [
+   "22",
+   "12",
+   "14",
+   "24"
+  ]
+ },
+ {
+  "chave": "mt074",
+  "texto_base": "Um pacote tem 10 figurinhas. Rafa comprou 6 pacotes.",
+  "enunciado": "Quantas figurinhas Rafa comprou?",
+  "alternativas": [
+   "600",
+   "16",
+   "106",
+   "60"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Bia guarda figurinhas numa caixa. Na segunda-feira ela tinha 4; na terça, 7; na quarta, 10; na quinta, 13. Ela ganha sempre a mesma quantidade por dia.",
+  "enunciado": "Quantas figurinhas Bia vai ter na sexta-feira?",
+  "alternativas": [
+   "16",
+   "15",
+   "18",
+   "14"
+  ]
+ },
+ {
+  "chave": "mt104",
+  "texto_base": "Observe a sequência: 100, 90, 80, ___, 60",
+  "enunciado": "Qual número está faltando?",
+  "alternativas": [
+   "50",
+   "75",
+   "90",
+   "70"
+  ]
+ },
+ {
+  "chave": "mt112",
+  "texto_base": "Na lousa está escrito: 5 + 5 = 8 + ___",
+  "enunciado": "Que número completa a igualdade?",
+  "alternativas": [
+   "10",
+   "2",
+   "18",
+   "3"
+  ]
+ },
+ {
+  "chave": "mt114",
+  "texto_base": "Ana tinha 20 balas e deu 5 para o irmão. Bia tem 18 balas e quer ficar com a mesma quantidade que Ana.",
+  "enunciado": "Quantas balas Bia precisa dar?",
+  "alternativas": [
+   "15",
+   "3",
+   "5",
+   "13"
+  ]
+ },
+ {
+  "chave": "mt123",
+  "texto_base": "Um caderno custa 7 reais. Ana pagou com uma nota de 10 reais.",
+  "enunciado": "Quanto Ana recebeu de troco?",
+  "alternativas": [
+   "2 reais",
+   "17 reais",
+   "7 reais",
+   "3 reais"
+  ]
+ },
+ {
+  "chave": "mt124",
+  "texto_base": "Na feira, um quilo de banana custa 4 reais e um abacaxi custa 7 reais. Seu Pedro comprou os dois e pagou com uma nota de 20 reais.",
+  "enunciado": "Quanto Seu Pedro recebeu de troco?",
+  "alternativas": [
+   "11 reais",
+   "13 reais",
+   "16 reais",
+   "9 reais"
+  ]
+ },
+ {
+  "chave": "mt133",
+  "texto_base": "A gincana da escola começou às 8h e terminou às 10h30.",
+  "enunciado": "Quanto tempo durou a gincana?",
+  "alternativas": [
+   "2 horas e meia",
+   "2 horas",
+   "3 horas e meia",
+   "30 minutos"
+  ]
+ },
+ {
+  "chave": "mt134",
+  "texto_base": "O recreio começa às 9h30 e dura 20 minutos.",
+  "enunciado": "A que horas o recreio termina?",
+  "alternativas": [
+   "10h",
+   "9h10",
+   "9h50",
+   "11h30"
+  ]
+ },
+ {
+  "chave": "mt135",
+  "texto_base": "O passeio da turma começou às 8h15 e durou 2 horas e meia.",
+  "enunciado": "A que horas o passeio terminou?",
+  "alternativas": [
+   "10h30",
+   "10h15",
+   "10h45",
+   "8h45"
+  ]
+ },
+ {
+  "chave": "mt142",
+  "texto_base": "Gabi mediu uma borracha com a régua. Uma ponta da borracha ficou no 0 e a outra no 5.",
+  "enunciado": "Quanto mede a borracha?",
+  "alternativas": [
+   "50 centímetros",
+   "6 centímetros",
+   "4 centímetros",
+   "5 centímetros"
+  ]
+ },
+ {
+  "chave": "mt152",
+  "texto_base": "Na feira, Seu Zé pesa as frutas na balança.",
+  "enunciado": "Qual destes tem cerca de 1 quilograma?",
+  "alternativas": [
+   "Uma formiga",
+   "Um pacote de feijão da feira",
+   "Um caminhão",
+   "Uma folha de papel"
+  ]
+ },
+ {
+  "chave": "mt153",
+  "texto_base": "Uma garrafa de suco tem 1 litro. Cada copo leva 250 mililitros. Um litro tem 1 000 mililitros.",
+  "enunciado": "Quantos copos dá para encher com a garrafa?",
+  "alternativas": [
+   "250 copos",
+   "2 copos",
+   "4 copos",
+   "3 copos"
+  ]
+ },
+ {
+  "chave": "mt154",
+  "texto_base": "Um pacote de arroz tem 1 quilograma. No almoço, a mãe usou 300 gramas. Um quilograma tem 1 000 gramas.",
+  "enunciado": "Quantos gramas de arroz sobraram no pacote?",
+  "alternativas": [
+   "299 gramas",
+   "1 300 gramas",
+   "700 gramas",
+   "800 gramas"
+  ]
+ },
+ {
+  "chave": "mt155",
+  "texto_base": "Uma receita de bolo usa 500 mililitros de leite. Na geladeira há 2 litros de leite. Um litro tem 1 000 mililitros.",
+  "enunciado": "Quantos bolos dá para fazer com esse leite?",
+  "alternativas": [
+   "4 bolos",
+   "2 bolos",
+   "2 000 bolos",
+   "500 bolos"
+  ]
+ },
+ {
+  "chave": "mt165",
+  "texto_base": "Numa malha, o pirata está na casa da 2ª coluna e 1ª linha. O tesouro está 3 casas para a direita e 2 casas para cima do pirata.",
+  "enunciado": "Em que casa está o tesouro?",
+  "alternativas": [
+   "5ª coluna e 2ª linha",
+   "3ª coluna e 2ª linha",
+   "4ª coluna e 3ª linha",
+   "5ª coluna e 3ª linha"
+  ]
+ },
+ {
+  "chave": "mt183",
+  "texto_base": "Bia comparou um quadrado e um retângulo que não é quadrado.",
+  "enunciado": "O que os dois têm de diferente?",
+  "alternativas": [
+   "O quadrado tem 4 lados e o retângulo tem 3.",
+   "No quadrado, os 4 lados têm a mesma medida; no retângulo, não.",
+   "O retângulo tem mais vértices porque é mais comprido.",
+   "São a mesma figura, só muda a posição."
+  ]
+ },
+ {
+  "chave": "mt192",
+  "texto_base": "Na pesquisa, cada aluno do 3º ano votou numa brincadeira só. O resultado está no gráfico.",
+  "enunciado": "Quantos alunos escolheram corda?",
+  "alternativas": [
+   "6",
+   "4",
+   "9",
+   "12"
+  ],
+  "figura": "figura-mt192.png"
+ },
+ {
+  "chave": "mt193",
+  "texto_base": "O professor quer comparar duas brincadeiras do gráfico da pesquisa.",
+  "enunciado": "Quantos alunos a mais votaram em bola do que em pega?",
+  "alternativas": [
+   "12",
+   "18",
+   "6",
+   "3"
+  ],
+  "figura": "figura-mt193.png"
+ },
+ {
+  "chave": "mt194",
+  "texto_base": "Tabela: lanche preferido por turma\n\nLanche | 3º A | 3º B\nFruta | 8 | 5\nSanduíche | 6 | 10\nBolo | 9 | 3",
+  "enunciado": "Quantos alunos a mais do 3º B do que do 3º A preferem sanduíche?",
+  "alternativas": [
+   "6",
+   "16",
+   "10",
+   "4"
+  ]
+ },
+ {
+  "chave": "mt204",
+  "texto_base": "Caio vai lançar uma moeda.",
+  "enunciado": "Quais são todos os resultados possíveis?",
+  "alternativas": [
+   "1, 2, 3, 4, 5 ou 6.",
+   "Só cara.",
+   "Cara, coroa ou 1 real.",
+   "Cara ou coroa."
+  ]
+ }
+]

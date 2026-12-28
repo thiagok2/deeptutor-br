@@ -1,0 +1,90 @@
+[
+ {
+  "chave": "lp052",
+  "texto_base": "Lucas chegou da rua todo molhado. O guarda-chuva dele estava sequinho, guardado na mochila.",
+  "enunciado": "O que provavelmente aconteceu?",
+  "alternativas": [
+   "Fez muito sol.",
+   "Ele foi à praia.",
+   "Choveu e ele não usou o guarda-chuva.",
+   "Ele tomou banho de mangueira em casa."
+  ]
+ },
+ {
+  "chave": "lp123",
+  "texto_base": "Frase: \"Vovó fez um bolo gostoso e quentinho.\"",
+  "enunciado": "Quais palavras dizem como era o bolo?",
+  "alternativas": [
+   "gostoso e quentinho",
+   "vovó e bolo",
+   "fez e bolo",
+   "bolo e quentinho"
+  ]
+ },
+ {
+  "chave": "lp132",
+  "texto_base": "O menino e a pipa\n\nNo bairro do Jacintinho, Davi fez uma pipa azul. Quando ela subiu, a linha arrebentou e a pipa caiu no telhado da vizinha. Dona Lurdes pegou uma vassoura, empurrou a pipa e devolveu a Davi, que agradeceu muito.",
+  "enunciado": "Quem é a personagem principal da história?",
+  "alternativas": [
+   "Dona Lurdes",
+   "Davi",
+   "A vassoura",
+   "O bairro"
+  ]
+ },
+ {
+  "chave": "lp133",
+  "texto_base": "A galinha Pintada\n\nNo sítio de Seu Mané, a galinha Pintada procurava seus pintinhos, que tinham sumido. Ela olhou no galinheiro e no curral. Por fim, achou os pintinhos dormindo dentro de uma bota velha.",
+  "enunciado": "Qual é o problema da história?",
+  "alternativas": [
+   "Seu Mané perdeu a bota.",
+   "A galinha estava doente.",
+   "O sítio pegou fogo.",
+   "Os pintinhos tinham sumido."
+  ]
+ },
+ {
+  "chave": "lp152",
+  "texto_base": "Cordel\n\nLá no sertão de Alagoas\ntem um bode namorador,\nque dança forró na feira\ne ainda é cantador.\nQuando o sol se põe no céu,\nele canta com fervor.",
+  "enunciado": "Qual destas palavras poderia terminar um verso novo, rimando com \"cantador\"?",
+  "alternativas": [
+   "calor",
+   "sertão",
+   "feira",
+   "céu"
+  ]
+ },
+ {
+  "chave": "lp162",
+  "texto_base": "Feira de livros na escola\n\nNa quarta-feira à tarde, a Escola Estadual Rosalvo Ribeiro, em Penedo, fez uma feira de troca de livros. Cada aluno levou um livro usado e voltou para casa com outro.",
+  "enunciado": "Quando aconteceu a feira de livros?",
+  "alternativas": [
+   "No sábado de manhã",
+   "Na quarta-feira à tarde",
+   "Na segunda-feira",
+   "À noite"
+  ]
+ },
+ {
+  "chave": "lp182",
+  "texto_base": "Relato: o feijão no algodão\n\nDia 1: colocamos três feijões num copo com algodão molhado.\nDia 3: os feijões incharam e a casca rachou.\nDia 5: apareceu uma raiz branca em cada feijão.\nDia 8: nasceram as primeiras folhinhas verdes.\nConclusão: com água, o feijão germina e vira uma plantinha.",
+  "enunciado": "Quantos feijões foram colocados no copo?",
+  "alternativas": [
+   "3",
+   "5",
+   "8",
+   "1"
+  ]
+ },
+ {
+  "chave": "lp194",
+  "texto_base": "Para achar a sílaba mais forte, a professora \"chamou\" a palavra de longe: \"ca-dei-ra!\"",
+  "enunciado": "Qual é a sílaba mais forte (tônica) de \"cadeira\"?",
+  "alternativas": [
+   "dei",
+   "ca",
+   "ra",
+   "todas iguais"
+  ]
+ }
+]

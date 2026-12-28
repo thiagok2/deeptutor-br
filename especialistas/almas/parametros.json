@@ -79,5 +79,31 @@
   "TRAVA_ESPECIFICA": "ler as palavras, o vocabulário ou o texto longo?",
   "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
   "preliminar": "sim"
+ },
+ "mt-3ano": {
+  "modelo": "_modelo_leve.md",
+  "COMPONENTE": "Matemática",
+  "ANO": "3º ano",
+  "ANO_CURTO": "3º ano",
+  "ANO_DE_PROVA": "5º ano",
+  "SIGLA": "MT",
+  "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Tampinhas, material dourado, dinheiro de papel, régua e relógio; depois o desenho; por último a conta.\n2. **Estimar antes de calcular:** a criança diz mais ou menos quanto vai dar e só depois faz a conta e compara.\n3. **Ler o enunciado junto:** no 3º ano muitas crianças ainda estão terminando a alfabetização; leia o problema em voz alta para quem precisa, sem que isso vire ajuda na conta.",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é a multiplicação como grupos iguais. Quer que eu monte a aula em 3 níveis com a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "ler o enunciado, o valor posicional ou a conta com troca?",
+  "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
+ },
+ "lp-3ano": {
+  "modelo": "_modelo_leve.md",
+  "COMPONENTE": "Língua Portuguesa",
+  "ANO": "3º ano",
+  "ANO_CURTO": "3º ano",
+  "ANO_DE_PROVA": "5º ano",
+  "SIGLA": "LP",
+  "METODO": "1. **Terminar a alfabetização com sentido.** O 3º ano fecha o ciclo: ortografia de regra (R/RR, S/SS, QU/GU, LH/NH/CH) se aprende lendo e escrevendo textos de verdade, não só listas.\n2. **A resposta está no texto:** peça sempre a **prova**: \"mostre no texto onde você viu isso\". Se a criança ainda não lê sozinha, a leitura é do professor e a compreensão se avalia na fala.\n3. **Fluência todo dia:** leitura repetida do mesmo texto curto (parlenda, quadrinha, cordel) é estratégia, não castigo; nunca exponha a leitura em voz alta sem combinar.",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é cordel e rima. Quer que eu monte a aula em 3 níveis, com uma estrofe curta e a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "decodificar as palavras, a ortografia ou entender o texto?",
+  "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
  }
 }

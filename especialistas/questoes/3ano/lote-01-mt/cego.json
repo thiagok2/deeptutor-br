@@ -1,0 +1,553 @@
+[
+ {
+  "chave": "mt011",
+  "texto_base": "Na placa da estrada está escrito: Maceió, 1 250 metros.",
+  "enunciado": "Como se lê o número 1 250?",
+  "alternativas": [
+   "mil duzentos e cinquenta",
+   "cento e vinte e cinco",
+   "mil e vinte e cinco",
+   "doze mil e cinquenta"
+  ]
+ },
+ {
+  "chave": "mt012",
+  "texto_base": "A professora ditou: três mil e quarenta.",
+  "enunciado": "Como esse número é escrito com algarismos?",
+  "alternativas": [
+   "30 040",
+   "3 400",
+   "340",
+   "3 040"
+  ]
+ },
+ {
+  "chave": "mt013",
+  "texto_base": "Quatro amigos contaram quantas figurinhas têm: Ana tem 1 098, Beto tem 989, Caio tem 1 102 e Davi tem 1 089.",
+  "enunciado": "Quem tem mais figurinhas?",
+  "alternativas": [
+   "Ana",
+   "Caio",
+   "Beto",
+   "Davi"
+  ]
+ },
+ {
+  "chave": "mt014",
+  "texto_base": "No ônibus escolar, as linhas têm números de 4 algarismos. Lia anotou: 2 315, 2 153, 2 513 e 2 135.",
+  "enunciado": "Qual é a ordem do menor para o maior?",
+  "alternativas": [
+   "2 513, 2 315, 2 153, 2 135",
+   "2 153, 2 135, 2 315, 2 513",
+   "2 135, 2 153, 2 315, 2 513",
+   "2 135, 2 315, 2 153, 2 513"
+  ]
+ },
+ {
+  "chave": "mt015",
+  "texto_base": "Rui tem quatro cartões com os algarismos 6, 0, 8 e 3. Ele quer formar o maior número possível usando os quatro cartões, uma vez cada.",
+  "enunciado": "Qual número Rui deve formar?",
+  "alternativas": [
+   "6 830",
+   "3 068",
+   "8 603",
+   "8 630"
+  ]
+ },
+ {
+  "chave": "mt021",
+  "texto_base": "No quadro de ordens, Júlia montou o número 2 435.",
+  "enunciado": "Quanto vale o algarismo 4 em 2 435?",
+  "alternativas": [
+   "4 000",
+   "4",
+   "40",
+   "400"
+  ]
+ },
+ {
+  "chave": "mt022",
+  "texto_base": "Com fichas sobrepostas, Pedro juntou as fichas 3 000, 600, 20 e 7.",
+  "enunciado": "Que número Pedro formou?",
+  "alternativas": [
+   "3 627",
+   "3 000 627",
+   "36 207",
+   "3 267"
+  ]
+ },
+ {
+  "chave": "mt023",
+  "texto_base": "A professora escreveu no quadro: 5 milhares, 0 centenas, 8 dezenas e 2 unidades.",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "5 802",
+   "5 820",
+   "582",
+   "5 082"
+  ]
+ },
+ {
+  "chave": "mt024",
+  "texto_base": "Rita decompôs um número assim: 4 000 + 70 + 9.",
+  "enunciado": "Que número Rita decompôs?",
+  "alternativas": [
+   "4 790",
+   "4 079",
+   "479",
+   "4 709"
+  ]
+ },
+ {
+  "chave": "mt025",
+  "texto_base": "Na charada da turma: \"Tenho 3 milhares, nenhuma centena e 15 unidades.\"",
+  "enunciado": "Que número é esse?",
+  "alternativas": [
+   "3 150",
+   "3 015",
+   "3 105",
+   "315"
+  ]
+ },
+ {
+  "chave": "mt031",
+  "texto_base": "Na reta numérica da figura, os números vão de 10 em 10, de 0 a 100. A letra P está marcada.",
+  "enunciado": "Que número está no lugar da letra P?",
+  "alternativas": [
+   "7",
+   "60",
+   "70",
+   "80"
+  ],
+  "figura": "figura-mt031.png"
+ },
+ {
+  "chave": "mt032",
+  "texto_base": "Na reta numérica da sala, os números vão de 1 em 1.",
+  "enunciado": "Qual número vem logo depois do 99?",
+  "alternativas": [
+   "1 000",
+   "98",
+   "990",
+   "100"
+  ]
+ },
+ {
+  "chave": "mt033",
+  "texto_base": "Na reta numérica, estão marcados o 300 e o 400.",
+  "enunciado": "Qual destes números fica entre 300 e 400?",
+  "alternativas": [
+   "356",
+   "298",
+   "403",
+   "530"
+  ]
+ },
+ {
+  "chave": "mt034",
+  "texto_base": "Na reta numérica, Lucas estava no 45 e deu 3 saltos de 10 para a frente.",
+  "enunciado": "Em que número Lucas parou?",
+  "alternativas": [
+   "75",
+   "48",
+   "55",
+   "85"
+  ]
+ },
+ {
+  "chave": "mt035",
+  "texto_base": "Na reta numérica, os números 200 e 300 estão marcados. Ana marcou o 280 e o 230.",
+  "enunciado": "Qual dos dois números está mais perto do 300?",
+  "alternativas": [
+   "Os dois estão à mesma distância do 300.",
+   "230, que está a 30 do 200.",
+   "280, que está a 20 do 300.",
+   "230, porque o 3 está nas dezenas."
+  ]
+ },
+ {
+  "chave": "mt041",
+  "texto_base": "No jogo de dados, Bia tirou 6 e 4.",
+  "enunciado": "Quanto é 6 + 4?",
+  "alternativas": [
+   "24",
+   "2",
+   "10",
+   "9"
+  ]
+ },
+ {
+  "chave": "mt042",
+  "texto_base": "Na tabela do 5, a turma recitou: 5, 10, 15, 20…",
+  "enunciado": "Quanto é 5 × 4?",
+  "alternativas": [
+   "20",
+   "9",
+   "54",
+   "25"
+  ]
+ },
+ {
+  "chave": "mt043",
+  "texto_base": "Na sala, a professora perguntou: \"Qual é o dobro de 7?\"",
+  "enunciado": "Qual é a resposta certa?",
+  "alternativas": [
+   "9",
+   "14",
+   "17",
+   "21"
+  ]
+ },
+ {
+  "chave": "mt044",
+  "texto_base": "Caio sabe que 3 × 4 = 12.",
+  "enunciado": "Usando o que Caio sabe, quanto é 3 × 8?",
+  "alternativas": [
+   "12",
+   "16",
+   "24",
+   "11"
+  ]
+ },
+ {
+  "chave": "mt045",
+  "texto_base": "Lia somou 8 + 7 assim: \"8 + 2 = 10, e 7 − 2 = 5. Então 10 + 5 = 15.\"",
+  "enunciado": "O que Lia fez para calcular?",
+  "alternativas": [
+   "Multiplicou 8 por 7.",
+   "Contou de 1 em 1 a partir do 8.",
+   "Completou 10 com uma parte do 7 e depois somou o resto.",
+   "Errou, porque 8 + 7 = 16."
+  ]
+ },
+ {
+  "chave": "mt051",
+  "texto_base": "Na feira, Seu Zé vendeu 23 cocos de manhã e 14 à tarde.",
+  "enunciado": "Quantos cocos ele vendeu no dia?",
+  "alternativas": [
+   "27",
+   "9",
+   "37",
+   "47"
+  ]
+ },
+ {
+  "chave": "mt052",
+  "texto_base": "Joana tinha 58 balas e deu 25 para os primos.",
+  "enunciado": "Com quantas balas Joana ficou?",
+  "alternativas": [
+   "23",
+   "83",
+   "33",
+   "43"
+  ]
+ },
+ {
+  "chave": "mt053",
+  "texto_base": "A escola recebeu 47 livros numa caixa e 38 em outra.",
+  "enunciado": "Quantos livros a escola recebeu?",
+  "alternativas": [
+   "715",
+   "75",
+   "85",
+   "95"
+  ]
+ },
+ {
+  "chave": "mt054",
+  "texto_base": "Na rifa da escola, havia 72 números. Já foram vendidos 35.",
+  "enunciado": "Quantos números ainda faltam vender?",
+  "alternativas": [
+   "107",
+   "43",
+   "47",
+   "37"
+  ]
+ },
+ {
+  "chave": "mt055",
+  "texto_base": "Bruno calculou 64 − 28 e achou 44. Para conferir, ele somou 44 + 28.",
+  "enunciado": "O que a conferência mostra?",
+  "alternativas": [
+   "Que não dá para conferir uma subtração com uma adição.",
+   "Que a conta está certa, porque 44 + 28 = 64.",
+   "Que a conta está errada, porque 44 + 28 = 72, e não 64.",
+   "Que o certo seria 64 + 28 = 92."
+  ]
+ },
+ {
+  "chave": "mt061",
+  "texto_base": "No ônibus havia 18 crianças. No ponto, subiram mais 6.",
+  "enunciado": "Quantas crianças estão no ônibus agora?",
+  "alternativas": [
+   "22",
+   "12",
+   "14",
+   "24"
+  ]
+ },
+ {
+  "chave": "mt062",
+  "texto_base": "Davi tinha 30 bolinhas de gude. Perdeu 12 no jogo.",
+  "enunciado": "Com quantas bolinhas Davi ficou?",
+  "alternativas": [
+   "18",
+   "42",
+   "22",
+   "28"
+  ]
+ },
+ {
+  "chave": "mt063",
+  "texto_base": "Ana tem 12 lápis de cor. Bia tem 20.",
+  "enunciado": "Quantos lápis Bia tem a mais que Ana?",
+  "alternativas": [
+   "12",
+   "32",
+   "8",
+   "20"
+  ]
+ },
+ {
+  "chave": "mt064",
+  "texto_base": "O álbum de figurinhas tem 50 espaços. Gabi já colou 34 figurinhas.",
+  "enunciado": "Quantas figurinhas faltam para completar o álbum?",
+  "alternativas": [
+   "24",
+   "84",
+   "26",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt065",
+  "texto_base": "Tiago ganhou algumas figurinhas do primo e ficou com 45. Antes de ganhar, ele tinha 28.",
+  "enunciado": "Quantas figurinhas Tiago ganhou?",
+  "alternativas": [
+   "45",
+   "73",
+   "17",
+   "27"
+  ]
+ },
+ {
+  "chave": "mt071",
+  "texto_base": "Na festa, a merendeira pôs 4 pratos na mesa, com 3 coxinhas em cada prato.",
+  "enunciado": "Quantas coxinhas há na mesa?",
+  "alternativas": [
+   "43",
+   "7",
+   "4",
+   "12"
+  ]
+ },
+ {
+  "chave": "mt072",
+  "texto_base": "Cada triciclo tem 3 rodas. Na garagem há 5 triciclos.",
+  "enunciado": "Quantas rodas há ao todo?",
+  "alternativas": [
+   "15",
+   "8",
+   "53",
+   "10"
+  ]
+ },
+ {
+  "chave": "mt073",
+  "texto_base": "As carteiras da sala estão em 4 fileiras, com 5 carteiras em cada fileira.",
+  "enunciado": "Quantas carteiras há na sala?",
+  "alternativas": [
+   "45",
+   "9",
+   "25",
+   "20"
+  ]
+ },
+ {
+  "chave": "mt074",
+  "texto_base": "Um pacote tem 10 figurinhas. Rafa comprou 6 pacotes.",
+  "enunciado": "Quantas figurinhas Rafa comprou?",
+  "alternativas": [
+   "61",
+   "16",
+   "106",
+   "60"
+  ]
+ },
+ {
+  "chave": "mt075",
+  "texto_base": "Na cantina, um suco custa 4 reais. Lucas comprou 3 sucos e Maria comprou 2 sucos.",
+  "enunciado": "Quanto os dois gastaram juntos?",
+  "alternativas": [
+   "24 reais",
+   "9 reais",
+   "12 reais",
+   "20 reais"
+  ]
+ },
+ {
+  "chave": "mt081",
+  "texto_base": "A professora tem 12 lápis para repartir igualmente entre 3 grupos.",
+  "enunciado": "Quantos lápis cada grupo vai receber?",
+  "alternativas": [
+   "9",
+   "4",
+   "15",
+   "36"
+  ]
+ },
+ {
+  "chave": "mt082",
+  "texto_base": "Vovó fez 10 bolinhos e quer pôr 2 em cada pratinho.",
+  "enunciado": "Quantos pratinhos ela vai usar?",
+  "alternativas": [
+   "12",
+   "8",
+   "5",
+   "20"
+  ]
+ },
+ {
+  "chave": "mt083",
+  "texto_base": "Na gincana, 24 crianças vão formar equipes de 4.",
+  "enunciado": "Quantas equipes vão ser formadas?",
+  "alternativas": [
+   "8",
+   "20",
+   "28",
+   "6"
+  ]
+ },
+ {
+  "chave": "mt084",
+  "texto_base": "Bia tem 17 balas e vai pôr 5 balas em cada saquinho.",
+  "enunciado": "Quantos saquinhos ela consegue completar e quantas balas sobram?",
+  "alternativas": [
+   "3 saquinhos e sobram 2 balas.",
+   "4 saquinhos e não sobra nada.",
+   "3 saquinhos e sobram 3 balas.",
+   "2 saquinhos e sobram 7 balas."
+  ]
+ },
+ {
+  "chave": "mt085",
+  "texto_base": "Uma van leva 8 crianças por viagem. A turma tem 26 crianças e todas vão ao passeio.",
+  "enunciado": "Quantas viagens a van precisa fazer, no mínimo?",
+  "alternativas": [
+   "4 viagens",
+   "3 viagens",
+   "2 viagens",
+   "34 viagens"
+  ]
+ },
+ {
+  "chave": "mt091",
+  "texto_base": "Pedro tem 10 carrinhos e deu a metade para o irmão.",
+  "enunciado": "Quantos carrinhos Pedro deu?",
+  "alternativas": [
+   "20",
+   "2",
+   "8",
+   "5"
+  ]
+ },
+ {
+  "chave": "mt092",
+  "texto_base": "Uma pizza foi cortada em 4 pedaços iguais.",
+  "enunciado": "Cada pedaço é que parte da pizza?",
+  "alternativas": [
+   "A metade",
+   "A quarta parte",
+   "A terça parte",
+   "A décima parte"
+  ]
+ },
+ {
+  "chave": "mt093",
+  "texto_base": "A turma tem 12 alunos na roda. A terça parte deles está de camisa azul.",
+  "enunciado": "Quantos alunos estão de camisa azul?",
+  "alternativas": [
+   "6",
+   "3",
+   "4",
+   "9"
+  ]
+ },
+ {
+  "chave": "mt094",
+  "texto_base": "Seu Antônio colheu 20 mangas e vendeu a quarta parte na feira.",
+  "enunciado": "Quantas mangas ele vendeu?",
+  "alternativas": [
+   "10",
+   "4",
+   "5",
+   "16"
+  ]
+ },
+ {
+  "chave": "mt095",
+  "texto_base": "Lia gastou a metade do seu dinheiro num livro. O livro custou 15 reais.",
+  "enunciado": "Quanto dinheiro Lia tinha antes de comprar o livro?",
+  "alternativas": [
+   "17 reais",
+   "15 reais",
+   "7 reais",
+   "30 reais"
+  ]
+ },
+ {
+  "chave": "mt101",
+  "texto_base": "Observe a sequência: 5, 10, 15, 20, ___",
+  "enunciado": "Qual número vem depois do 20?",
+  "alternativas": [
+   "25",
+   "21",
+   "30",
+   "22"
+  ]
+ },
+ {
+  "chave": "mt102",
+  "texto_base": "Observe a sequência: 30, 28, 26, 24, ___",
+  "enunciado": "Qual número vem depois do 24?",
+  "alternativas": [
+   "22",
+   "26",
+   "20",
+   "23"
+  ]
+ },
+ {
+  "chave": "mt103",
+  "texto_base": "Observe a sequência: 4, 7, 10, 13, ___",
+  "enunciado": "Qual número vem depois do 13?",
+  "alternativas": [
+   "16",
+   "15",
+   "18",
+   "14"
+  ]
+ },
+ {
+  "chave": "mt104",
+  "texto_base": "Observe a sequência: 100, 90, 80, ___, 60",
+  "enunciado": "Qual número está faltando?",
+  "alternativas": [
+   "50",
+   "75",
+   "85",
+   "70"
+  ]
+ },
+ {
+  "chave": "mt105",
+  "texto_base": "Observe a sequência: 3, 8, ___, 18, ___, 28",
+  "enunciado": "Quais números completam a sequência?",
+  "alternativas": [
+   "12 e 22",
+   "13 e 23",
+   "13 e 24",
+   "10 e 20"
+  ]
+ }
+]
