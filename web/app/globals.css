@@ -580,6 +580,25 @@
   @apply bg-transparent text-inherit p-0;
 }
 
+/* EduTrilha: fórmula em destaque, para o professor ver de longe onde há conta (pedido de 28/12). */
+.katex-display {
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid color-mix(in srgb, #2563eb 18%, transparent);
+  border-left: 4px solid color-mix(in srgb, #2563eb 70%, transparent);
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, #2563eb 6%, var(--card));
+  box-shadow: 0 2px 8px -4px rgba(30, 58, 138, 0.18);
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+:not(.katex-display) > .katex {
+  padding: 0.08em 0.35em;
+  border-radius: 0.3rem;
+  background: color-mix(in srgb, #2563eb 8%, transparent);
+}
+
 .md-renderer .md-inline-code {
   @apply px-1.5 py-0.5 rounded text-sm font-mono;
   background: var(--muted);
