@@ -80,11 +80,24 @@ export function useAuthStatus(): AuthStatusState {
 
   useEffect(() => {
     let alive = true;
-    loadAuthStatus().then((next) => {
-      if (alive) setState(next);
-    });
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    // Fork (EduTrilha): um backend reiniciando no carregamento deixava a tela
+    // sem "Sair" até recarregar. Enquanto o status não vier, tenta de novo.
+    let delay = 1_500;
+    const attempt = () => {
+      loadAuthStatus().then((next) => {
+        if (!alive) return;
+        setState(next);
+        if (!next.statusAvailable) {
+          timer = setTimeout(attempt, delay);
+          delay = Math.min(delay * 2, 15_000);
+        }
+      });
+    };
+    attempt();
     return () => {
       alive = false;
+      if (timer) clearTimeout(timer);
     };
   }, []);
 

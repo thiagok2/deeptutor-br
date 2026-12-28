@@ -50,8 +50,17 @@ export default function WorkspaceSidebar() {
   >([]);
   const [loadingSessions, setLoadingSessions] = useState(false);
   const hasLoadedSessionsRef = useRef(false);
+  const retryRef = useRef<{ timer?: ReturnType<typeof setTimeout>; delay: number }>({ delay: 2_000 });
 
-  const refreshSessions = useCallback(async () => {
+  useEffect(() => () => {
+    if (retryRef.current.timer) clearTimeout(retryRef.current.timer);
+  }, []);
+
+  const refreshSessions = useCallback(async (): Promise<void> => {
+    if (retryRef.current.timer) {
+      clearTimeout(retryRef.current.timer);
+      retryRef.current.timer = undefined;
+    }
     if (!hasLoadedSessionsRef.current) {
       setLoadingSessions(true);
     }
@@ -69,8 +78,14 @@ export default function WorkspaceSidebar() {
       setMasteryTopics(nextTopics);
       setReadingCollections(nextCollections);
       hasLoadedSessionsRef.current = true;
+      retryRef.current.delay = 2_000;
     } catch (error) {
       console.error("Failed to load sessions", error);
+      // Fork (EduTrilha): backend reiniciando deixava a lista vazia até
+      // recarregar a página. Tenta de novo com espera crescente.
+      const retry = retryRef.current;
+      retry.timer = setTimeout(() => void refreshSessions(), retry.delay);
+      retry.delay = Math.min(retry.delay * 2, 30_000);
     } finally {
       setLoadingSessions(false);
     }
