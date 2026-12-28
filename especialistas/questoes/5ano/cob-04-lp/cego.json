@@ -1,0 +1,180 @@
+[
+ {
+  "chave": "q081",
+  "texto_base": "Escola ganha horta comunitária\n\nOs estudantes da Escola Municipal Pau-Brasil inauguraram, na última sexta-feira, uma horta no terreno ao lado da quadra. A ideia surgiu numa aula de Ciências, quando a turma estudou de onde vêm os alimentos. Os pais ajudaram a preparar os canteiros, e um agricultor do bairro doou mudas de alface, couve e cebolinha. As verduras colhidas vão para a merenda da escola. Nas férias, a horta será cuidada por voluntários da associação de moradores.",
+  "enunciado": "Quem vai cuidar da horta nas férias?",
+  "alternativas": [
+   "O agricultor que doou as mudas",
+   "Os estudantes da turma de Ciências",
+   "Os pais que prepararam os canteiros",
+   "Voluntários da associação de moradores"
+  ]
+ },
+ {
+  "chave": "q082",
+  "texto_base": "O peixe-boi\n\nO peixe-boi-marinho vive em águas rasas e calmas do litoral do Nordeste brasileiro. Apesar do nome, ele não é peixe: é um mamífero, respira fora da água e amamenta os filhotes. Um adulto pode medir até 4 metros e pesar mais de 400 quilos. Ele se alimenta de capim-agulha e de algas. A espécie corre risco de extinção, por isso existem projetos que resgatam filhotes perdidos e os devolvem ao mar.",
+  "enunciado": "De que o peixe-boi-marinho se alimenta?",
+  "alternativas": [
+   "Do leite da mãe a vida toda",
+   "De peixes pequenos do litoral",
+   "De capim-agulha e de algas",
+   "De folhas que caem no mar"
+  ]
+ },
+ {
+  "chave": "q083",
+  "texto_base": "Na volta da escola\n\nMariana chegou em casa com os sapatos encharcados e a mochila pingando. Pendurou o guarda-chuva quebrado atrás da porta e foi direto tomar um banho quente.",
+  "enunciado": "Como estava o tempo quando Mariana voltou da escola?",
+  "alternativas": [
+   "Estava chovendo",
+   "Estava muito calor",
+   "Estava ventando pouco",
+   "Estava fazendo sol"
+  ]
+ },
+ {
+  "chave": "q084",
+  "texto_base": "O presente\n\nVovô abriu o pacote, tirou o livro e ficou um tempão olhando a capa. Depois, tirou os óculos, enxugou os olhos com a manga da camisa e deu um abraço apertado na neta.",
+  "enunciado": "Como o avô se sentiu ao receber o presente?",
+  "alternativas": [
+   "Desapontado",
+   "Com raiva",
+   "Com sono",
+   "Emocionado"
+  ]
+ },
+ {
+  "chave": "q085",
+  "texto_base": "O campeão de xadrez\n\nTodo domingo, Seu Bento desafiava o neto para uma partida de xadrez na varanda. Todo domingo, o neto ganhava. Seu Bento coçava a barba, dizia que estava ficando velho e pedia revanche para a semana seguinte. Anos depois, já adulto, o neto entrou num campeonato da cidade e perdeu logo na primeira partida, para um rapaz que mal sabia mexer a torre. Naquela noite, ligou para o avô e disse só uma frase: “Agora eu entendi aqueles domingos.”",
+  "enunciado": "O que o neto entendeu sobre os domingos com o avô?",
+  "alternativas": [
+   "Que o avô o deixava ganhar de propósito",
+   "Que o avô ficava cada vez mais velho",
+   "Que o avô não gostava de jogar xadrez",
+   "Que o avô jogava melhor só na varanda"
+  ]
+ },
+ {
+  "chave": "q086",
+  "texto_base": "Bilhete na geladeira\n\n“Filho, o almoço está no forno. Não esqueça de tirar o lixo e de dar comida para o Tobias. A chave reserva continua no lugar de sempre, mas, por favor, desta vez lembre de devolvê-la depois. Beijos, mãe.”",
+  "enunciado": "Pelo bilhete, pode-se concluir que o filho",
+  "alternativas": [
+   "nunca usou a chave reserva da casa",
+   "já esqueceu de devolver a chave outra vez",
+   "costuma tirar o lixo todos os dias",
+   "vai almoçar fora de casa nesse dia"
+  ]
+ },
+ {
+  "chave": "q087",
+  "texto_base": "O jogo de domingo\n\nO time da escola treinou a semana inteira. Embora tenha jogado muito bem, perdeu a final nos pênaltis.",
+  "enunciado": "Na segunda frase, a palavra “Embora” indica que",
+  "alternativas": [
+   "jogar bem é a conclusão de perder a final",
+   "o time perdeu porque jogou muito bem",
+   "o time jogou bem depois de perder a final",
+   "perder contraria o que se esperava de quem jogou bem"
+  ]
+ },
+ {
+  "chave": "q088",
+  "texto_base": "A pipa\n\nO vento estava muito forte naquela tarde; portanto, a pipa de Davi subiu rápido e foi longe.",
+  "enunciado": "Na frase, a palavra “portanto” introduz",
+  "alternativas": [
+   "uma oposição ao vento forte",
+   "uma conclusão a partir do vento forte",
+   "o tempo em que a pipa subiu",
+   "uma comparação entre a pipa e o vento"
+  ]
+ },
+ {
+  "chave": "q089",
+  "texto_base": "A feira de Ciências\n\nOs estudantes montaram um vulcão de argila. Quando a professora jogou vinagre na cratera, a “lava” de espuma escorreu pela mesa.",
+  "enunciado": "No texto, a palavra “Quando” indica",
+  "alternativas": [
+   "o momento em que a espuma escorreu",
+   "a causa de os estudantes montarem o vulcão",
+   "uma oposição entre o vinagre e a argila",
+   "a finalidade de jogar o vinagre"
+  ]
+ },
+ {
+  "chave": "q090",
+  "texto_base": "Observe o cartaz feito pelos estudantes do 5º ano.",
+  "enunciado": "No cartaz, o desenho do termômetro marcando 8 °C serve para",
+  "alternativas": [
+   "avisar que a campanha termina quando esquentar",
+   "mostrar a temperatura da secretaria da escola",
+   "lembrar que faz frio e há quem precise de agasalho",
+   "ensinar a ler a temperatura num termômetro"
+  ],
+  "figura": "figura-q090.png"
+ },
+ {
+  "chave": "q091",
+  "texto_base": "Observe o cartaz afixado na porta da sala.",
+  "enunciado": "O número 15 circulado no calendário indica",
+  "alternativas": [
+   "a idade mínima para tomar a vacina na escola",
+   "o número de vacinas que cada estudante vai tomar",
+   "o dia em que a vacinação vai acontecer na escola",
+   "o último dia para devolver a caderneta"
+  ],
+  "figura": "figura-q091.png"
+ },
+ {
+  "chave": "q092",
+  "texto_base": "Oi, Clara!\n\nNo sábado, dia 12, vou fazer 10 anos e quero muito que você venha comemorar comigo. A festa começa às 15 horas, aqui em casa, na Rua das Flores, 45. Vai ter bolo de chocolate e brincadeiras no quintal!\n\nUm abraço,\nLuísa",
+  "enunciado": "Esse texto foi escrito para",
+  "alternativas": [
+   "ensinar a fazer bolo de chocolate",
+   "convidar Clara para uma festa",
+   "contar como foi o aniversário de Luísa",
+   "vender ingressos para uma festa"
+  ]
+ },
+ {
+  "chave": "q093",
+  "texto_base": "AVISO\n\nSenhores moradores, na próxima terça-feira, das 8h às 12h, a água do prédio será desligada para o conserto da caixa-d’água. Guardem água para usar durante a manhã.\n\nA administração",
+  "enunciado": "Qual é a finalidade desse texto?",
+  "alternativas": [
+   "Avisar que a água será desligada",
+   "Ensinar a consertar uma caixa-d’água",
+   "Convidar os moradores para uma reunião",
+   "Contar uma história sobre o prédio"
+  ]
+ },
+ {
+  "chave": "q094",
+  "texto_base": "Pedro,\n\nsaí para levar a Mel ao veterinário e volto antes do jantar. Pode, por favor, recolher a roupa do varal se começar a chover?\n\nMãe",
+  "enunciado": "A mãe escreveu esse bilhete principalmente para",
+  "alternativas": [
+   "pedir ajuda com a roupa do varal",
+   "explicar como cuidar da cachorra",
+   "informar o cardápio do jantar",
+   "contar uma notícia sobre o tempo"
+  ]
+ },
+ {
+  "chave": "q095",
+  "texto_base": "O teste\n\nA professora entregou as provas. Joca olhou a nota, olhou de novo, esfregou os olhos e disse baixinho:\n— Será que... será que eu tirei dez?",
+  "enunciado": "As reticências em “Será que... será que eu tirei dez?” mostram que Joca",
+  "alternativas": [
+   "hesita, quase sem acreditar",
+   "está bravo com a professora",
+   "faz uma pergunta para a turma",
+   "terminou de falar de repente"
+  ]
+ },
+ {
+  "chave": "q096",
+  "texto_base": "O passeio\n\nA turma esperou o mês inteiro pelo passeio ao parque. No dia marcado, acordou com um temporal. Lucas olhou pela janela, cruzou os braços e resmungou:\n— Ah, que maravilha! Choveu justo hoje!",
+  "enunciado": "Na fala de Lucas, os pontos de exclamação reforçam",
+  "alternativas": [
+   "a calma de quem já sabia",
+   "a alegria sincera com a chuva",
+   "uma dúvida sobre o passeio",
+   "a ironia de quem ficou chateado"
+  ]
+ }
+]

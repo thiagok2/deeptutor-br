@@ -1,0 +1,183 @@
+[
+ {
+  "chave": "q242",
+  "texto_base": "Às 6 horas, a temperatura numa cidade da serra era de −4 °C. Até as 10 horas, a temperatura caiu 3 °C a cada hora.",
+  "enunciado": "Qual era a temperatura às 10 horas?",
+  "alternativas": [
+   "8 °C",
+   "−7 °C",
+   "−16 °C",
+   "−12 °C"
+  ]
+ },
+ {
+  "chave": "q243",
+  "texto_base": "A conta de Rita estava com saldo de −120 reais. Ela fez 3 depósitos de 50 reais e depois pagou uma conta de 80 reais.",
+  "enunciado": "Qual ficou sendo o saldo da conta?",
+  "alternativas": [
+   "−50 reais",
+   "50 reais",
+   "110 reais",
+   "−350 reais"
+  ]
+ },
+ {
+  "chave": "q244",
+  "texto_base": "Num jogo, cada acerto vale +5 pontos e cada erro vale −3 pontos. Caio acertou 4 perguntas e errou 9.",
+  "enunciado": "Com quantos pontos Caio terminou o jogo?",
+  "alternativas": [
+   "−7",
+   "7",
+   "47",
+   "−47"
+  ]
+ },
+ {
+  "chave": "q245",
+  "texto_base": "Uma receita de bolo usa 3/4 de xícara de açúcar. Ana vai fazer duas receitas e meia.",
+  "enunciado": "Quantas xícaras de açúcar Ana vai usar?",
+  "alternativas": [
+   "1 1/2",
+   "1 7/8",
+   "2 1/4",
+   "3 1/4"
+  ]
+ },
+ {
+  "chave": "q246",
+  "texto_base": "Paulo comprou 2,5 kg de carne a R$ 38,40 o quilo e pagou com uma nota de R$ 100,00.",
+  "enunciado": "Quanto Paulo recebeu de troco?",
+  "alternativas": [
+   "R$ 61,60",
+   "R$ 4,00",
+   "R$ 23,20",
+   "R$ 19,36"
+  ]
+ },
+ {
+  "chave": "q247",
+  "texto_base": "Para pintar 6 m² de parede, um pintor gasta 2,4 kg de tinta. A quantidade de tinta é proporcional à área pintada.",
+  "enunciado": "Quantos quilos de tinta ele gasta para pintar 15 m²?",
+  "alternativas": [
+   "6 kg",
+   "37,5 kg",
+   "11,4 kg",
+   "5 kg"
+  ]
+ },
+ {
+  "chave": "q248",
+  "texto_base": "Com 5 litros de combustível, um carro percorre 62 km. A distância percorrida é proporcional ao combustível gasto.",
+  "enunciado": "Quantos quilômetros esse carro percorre com 18 litros?",
+  "alternativas": [
+   "248 km",
+   "75 km",
+   "186 km",
+   "223,2 km"
+  ]
+ },
+ {
+  "chave": "q249",
+  "texto_base": "Num estacionamento há carros e motos, ao todo 30 veículos e 100 rodas. Chame de x o número de carros e de y o número de motos.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "x + y = 30 e 4x + 2y = 100",
+   "x + y = 100 e 4x + 2y = 30",
+   "x + y = 30 e 2x + 4y = 100",
+   "x + y = 30 e 6xy = 100"
+  ]
+ },
+ {
+  "chave": "q250",
+  "texto_base": "Três cadernos e duas canetas custam juntos R$ 31,00. Um caderno custa R$ 7,00 a mais que uma caneta. Chame de c o preço do caderno e de p o preço da caneta.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "2c + 3p = 31 e c = p + 7",
+   "3c + 2p = 31 e p = c + 7",
+   "3c + 2p = 31 e c = p + 7",
+   "3c + 2p = 31 e c = 7p"
+  ]
+ },
+ {
+  "chave": "q251",
+  "texto_base": "Hoje, a idade de um pai é o triplo da idade do filho. Daqui a 10 anos, a idade do pai será o dobro da idade do filho. Chame de p a idade do pai e de f a idade do filho, hoje.",
+  "enunciado": "Qual sistema representa essa situação?",
+  "alternativas": [
+   "p = 3f e p + 10 = 2f + 10",
+   "p = 3f e p + 10 = 2(f + 10)",
+   "3p = f e p + 10 = 2(f + 10)",
+   "p = 3f e p + 10 = 2f"
+  ]
+ },
+ {
+  "chave": "q252",
+  "texto_base": "A figura mostra uma circunferência de centro O e três segmentos: OP, MN e RS.",
+  "enunciado": "Qual desses segmentos é um raio da circunferência?",
+  "alternativas": [
+   "MN",
+   "OP",
+   "RS",
+   "Nenhum dos três"
+  ],
+  "figura": "figura-q252.png"
+ },
+ {
+  "chave": "q253",
+  "texto_base": "Numa circunferência, todos os pontos ficam à mesma distância de um ponto chamado centro.",
+  "enunciado": "Como se chama essa distância do centro até a circunferência?",
+  "alternativas": [
+   "Perímetro",
+   "Diâmetro",
+   "Corda",
+   "Raio"
+  ]
+ },
+ {
+  "chave": "q254",
+  "texto_base": "A figura mostra uma caixa em forma de bloco retangular, com as medidas internas indicadas.",
+  "enunciado": "Qual é o volume dessa caixa?",
+  "alternativas": [
+   "3 000 cm³",
+   "45 cm³",
+   "300 cm³",
+   "650 cm³"
+  ],
+  "figura": "figura-q254.png"
+ },
+ {
+  "chave": "q255",
+  "texto_base": "Uma caixa vai ser cheia com cubinhos de 1 cm de aresta. No fundo cabe uma camada de cubinhos, como mostra a figura, e a caixa tem altura para 4 camadas iguais.",
+  "enunciado": "Quantos cubinhos cabem na caixa cheia?",
+  "alternativas": [
+   "60",
+   "15",
+   "19",
+   "20"
+  ],
+  "figura": "figura-q255.png"
+ },
+ {
+  "chave": "q256",
+  "texto_base": "O gráfico de setores mostra a fruta preferida de 60 estudantes de uma escola.",
+  "enunciado": "Qual tabela corresponde ao gráfico?",
+  "alternativas": [
+   "Maçã: 30; Banana: 10; Uva: 20",
+   "Maçã: 30; Banana: 20; Uva: 10",
+   "Maçã: 20; Banana: 30; Uva: 10",
+   "Maçã: 50; Banana: 33; Uva: 17"
+  ],
+  "figura": "figura-q256.png"
+ },
+ {
+  "chave": "q257",
+  "texto_base": "Numa turma de 40 estudantes, a cor preferida de 20 é azul, de 10 é verde, de 5 é rosa e de 5 é lilás. A figura mostra quatro gráficos de setores.",
+  "enunciado": "Qual gráfico representa esses dados?",
+  "alternativas": [
+   "Gráfico III",
+   "Gráfico II",
+   "Gráfico I",
+   "Gráfico IV"
+  ],
+  "figura": "figura-q257.png"
+ }
+]

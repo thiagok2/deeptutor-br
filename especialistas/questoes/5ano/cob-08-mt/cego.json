@@ -1,0 +1,164 @@
+[
+ {
+  "chave": "q191",
+  "texto_base": "Na reta numérica da figura, os números 10, 20, 30 e 40 estão marcados. O ponto P está exatamente no meio, entre 20 e 30.",
+  "enunciado": "Qual número corresponde ao ponto P?",
+  "alternativas": [
+   "35",
+   "20",
+   "30",
+   "25"
+  ],
+  "figura": "figura-q191.png"
+ },
+ {
+  "chave": "q192",
+  "texto_base": "Na reta numérica da figura, estão marcados os números 100 e 200. O ponto Q está exatamente no meio entre eles.",
+  "enunciado": "Qual número corresponde ao ponto Q?",
+  "alternativas": [
+   "150",
+   "100",
+   "120",
+   "200"
+  ],
+  "figura": "figura-q192.png"
+ },
+ {
+  "chave": "q193",
+  "texto_base": "Calcule a subtração abaixo.\n\n5 002 − 1 678",
+  "enunciado": "Qual é o resultado?",
+  "alternativas": [
+   "3 324",
+   "4 676",
+   "3 434",
+   "6 680"
+  ]
+ },
+ {
+  "chave": "q194",
+  "texto_base": "Calcule a subtração abaixo.\n\n10 000 − 3 456",
+  "enunciado": "Qual é o resultado?",
+  "alternativas": [
+   "6 554",
+   "6 544",
+   "7 544",
+   "13 456"
+  ]
+ },
+ {
+  "chave": "q195",
+  "texto_base": "Pedro juntou 315 reais. Ana juntou 128 reais a menos que Pedro.",
+  "enunciado": "Quantos reais Ana juntou?",
+  "alternativas": [
+   "213 reais",
+   "443 reais",
+   "187 reais",
+   "197 reais"
+  ]
+ },
+ {
+  "chave": "q196",
+  "texto_base": "A biblioteca de uma escola tinha 476 livros e recebeu uma doação de 158 livros.",
+  "enunciado": "Com quantos livros a biblioteca ficou?",
+  "alternativas": [
+   "624 livros",
+   "318 livros",
+   "634 livros",
+   "534 livros"
+  ]
+ },
+ {
+  "chave": "q197",
+  "texto_base": "A malha mostra alguns lugares de um bairro. Rui sai de casa, anda 4 quadradinhos para a direita e depois 3 quadradinhos para cima.",
+  "enunciado": "Aonde Rui chega?",
+  "alternativas": [
+   "Praça",
+   "Mercado",
+   "Escola",
+   "Posto"
+  ],
+  "figura": "figura-q197.png"
+ },
+ {
+  "chave": "q198",
+  "texto_base": "A malha mostra a planta de uma escola. Lia entra pelo portão, anda 3 quadradinhos para cima e depois 2 quadradinhos para a esquerda.",
+  "enunciado": "Aonde Lia chega?",
+  "alternativas": [
+   "Horta",
+   "Pátio",
+   "Quadra",
+   "Cantina"
+  ],
+  "figura": "figura-q198.png"
+ },
+ {
+  "chave": "q199",
+  "texto_base": "Joana recortou o molde da figura e dobrou nas linhas até as pontas dos triângulos se encontrarem.",
+  "enunciado": "Que sólido Joana formou?",
+  "alternativas": [
+   "Cubo",
+   "Pirâmide",
+   "Cone",
+   "Prisma"
+  ],
+  "figura": "figura-q199.png"
+ },
+ {
+  "chave": "q200",
+  "texto_base": "A figura mostra uma pirâmide de base quadrada.",
+  "enunciado": "Quantas faces triangulares tem essa pirâmide?",
+  "alternativas": [
+   "4",
+   "1",
+   "5",
+   "8"
+  ],
+  "figura": "figura-q200.png"
+ },
+ {
+  "chave": "q201",
+  "texto_base": "Na malha quadriculada, o retângulo II é uma ampliação do retângulo I: cada lado ficou com o dobro da medida.",
+  "enunciado": "O perímetro do retângulo II, comparado ao do retângulo I, é",
+  "alternativas": [
+   "o dobro",
+   "igual",
+   "o triplo",
+   "quatro vezes maior"
+  ],
+  "figura": "figura-q201.png"
+ },
+ {
+  "chave": "q202",
+  "texto_base": "Na malha quadriculada, Caio desenhou o retângulo I e depois o retângulo II, mudando só uma das medidas.",
+  "enunciado": "O que aconteceu com a altura e com o comprimento do retângulo I?",
+  "alternativas": [
+   "As duas medidas dobraram.",
+   "A altura dobrou e o comprimento ficou igual.",
+   "A altura ficou igual e o comprimento triplicou.",
+   "A altura e o comprimento ficaram iguais."
+  ],
+  "figura": "figura-q202.png"
+ },
+ {
+  "chave": "q203",
+  "texto_base": "Uma partida de vôlei muito disputada durou 150 minutos.",
+  "enunciado": "Quanto tempo durou a partida, em horas?",
+  "alternativas": [
+   "2 horas e 50 minutos",
+   "1 hora e 50 minutos",
+   "15 horas",
+   "2 horas e meia"
+  ]
+ },
+ {
+  "chave": "q204",
+  "texto_base": "Um filme começa e termina no mesmo dia e dura 90 minutos.",
+  "enunciado": "Quanto tempo dura o filme, em horas?",
+  "alternativas": [
+   "9 horas",
+   "1 hora e 90 minutos",
+   "1 hora e meia",
+   "1 hora e 9 minutos"
+  ]
+ }
+]

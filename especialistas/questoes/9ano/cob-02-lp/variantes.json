@@ -1,0 +1,420 @@
+[
+  {
+    "chave": "q022",
+    "id": "N9-LP-022",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "A praça\n\nToda tarde eu passo pela Praça da Matriz. Há bancos de madeira, um coreto e quatro ipês. Para mim, é o lugar mais bonito da cidade.",
+    "enunciado": "Qual trecho da crônica expressa uma opinião?",
+    "alternativas": [
+      "“e quatro ipês”",
+      "“Toda tarde eu passo pela Praça da Matriz”",
+      "“Há bancos de madeira, um coreto”",
+      "“é o lugar mais bonito da cidade”"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 1). “O lugar mais bonito” é um julgamento do narrador, marcado por “Para mim” (D). B, C e A são fatos que podem ser verificados."
+  },
+  {
+    "chave": "q023",
+    "id": "N9-LP-023",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Ponte é liberada após reforma\n\nA ponte sobre o Rio Mundaú foi liberada ontem, depois de oito meses de obras. Segundo motoristas, a reforma ficou excelente.",
+    "enunciado": "Qual trecho apresenta um fato?",
+    "alternativas": [
+      "“a reforma ficou excelente”",
+      "“A ponte foi liberada ontem”",
+      "“Segundo motoristas, ficou excelente”",
+      "“a reforma ficou ótima para todos”"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D14 (nível 2). A liberação da ponte, ontem, é um acontecimento que pode ser comprovado (B). A e C trazem a avaliação dos motoristas, uma opinião. D é outra opinião, que nem aparece no texto."
+  },
+  {
+    "chave": "q024",
+    "id": "N9-LP-024",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Biblioteca reabre com acervo novo\n\nA biblioteca municipal reabriu na segunda-feira com 3 mil livros novos. O prédio ganhou rampas de acesso e uma sala de leitura para crianças. A nova sala é, sem dúvida, o espaço mais acolhedor do prédio.",
+    "enunciado": "Qual trecho expressa uma opinião?",
+    "alternativas": [
+      "“é, sem dúvida, o espaço mais acolhedor”",
+      "“reabriu na segunda-feira”",
+      "“com 3 mil livros novos”",
+      "“ganhou rampas de acesso”"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 3). “Mais acolhedor” é uma avaliação, reforçada por “sem dúvida” (A). B, C e D informam fatos que podem ser conferidos."
+  },
+  {
+    "chave": "q025",
+    "id": "N9-LP-025",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Bicicleta na escola\n\nNa nossa cidade, 40% dos estudantes moram a menos de 2 quilômetros da escola. Mesmo assim, quase ninguém vai de bicicleta, porque não há bicicletário nem ciclovia. A prefeitura deveria construir ciclovias perto das escolas: seria a medida mais barata para melhorar a saúde dos jovens.",
+    "enunciado": "Qual trecho do artigo expressa uma opinião do autor?",
+    "alternativas": [
+      "“quase ninguém vai de bicicleta”",
+      "“40% dos estudantes moram a menos de 2 quilômetros”",
+      "“não há bicicletário nem ciclovia”",
+      "“A prefeitura deveria construir ciclovias perto das escolas”"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 4). “Deveria construir” expressa o que o autor defende (D). B traz um dado. C e A descrevem a situação observada, que pode ser verificada."
+  },
+  {
+    "chave": "q026",
+    "id": "N9-LP-026",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Feira de agricultura familiar cresce\n\nA feira de agricultura familiar do bairro Jatiúca passou de 12 para 30 barracas em dois anos. Ela funciona aos sábados, das 6h às 12h. “É a feira com o melhor preço da cidade”, afirma a dona de casa Neide Santos, que compra lá toda semana. A associação dos feirantes calcula que 2 mil pessoas visitam a feira por sábado.",
+    "enunciado": "Qual trecho da reportagem expressa uma opinião?",
+    "alternativas": [
+      "“2 mil pessoas visitam a feira por sábado”",
+      "“passou de 12 para 30 barracas em dois anos”",
+      "“funciona aos sábados, das 6h às 12h”",
+      "“É a feira com o melhor preço da cidade”"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 5). A fala da entrevistada é um julgamento pessoal sobre os preços (D). B e C são fatos verificáveis. A é uma estimativa atribuída à associação, apresentada como dado."
+  },
+  {
+    "chave": "q027",
+    "id": "N9-LP-027",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "Os jogos e a sala de aula\n\nUm levantamento feito em 120 escolas mostrou que turmas que usaram jogos nas aulas de Matemática tiveram média 8% maior nas provas. O resultado foi publicado neste mês pela secretaria de educação. Ele confirma o que todo bom professor já sabe: os jogos são a melhor forma de ensinar. As escolas participantes tinham, em média, 25 estudantes por turma.",
+    "enunciado": "Qual trecho é uma opinião, embora apareça no texto como se fosse uma informação comprovada?",
+    "alternativas": [
+      "“publicado neste mês pela secretaria”",
+      "“tiveram média 8% maior nas provas”",
+      "“os jogos são a melhor forma de ensinar”",
+      "“25 estudantes por turma, em média”"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D14 (nível 7). O levantamento mostra só uma média 8% maior; dizer que os jogos são “a melhor forma de ensinar” generaliza o dado e é um julgamento do autor, disfarçado de conclusão óbvia (“o que todo bom professor já sabe”) (C). B, A e D são informações que podem ser verificadas."
+  },
+  {
+    "chave": "q028",
+    "id": "N9-LP-028",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Aplicativo de transporte divide motoristas\n\nDesde janeiro, a cidade tem um aplicativo municipal de transporte por carro. A prefeitura informa que 1.200 motoristas se cadastraram. Para o sindicato dos taxistas, o aplicativo “vai acabar com a profissão”. Já a associação de moradores do bairro Benedito Bentes diz que o serviço “finalmente chegou a quem mora longe do centro”. A taxa cobrada dos motoristas é de 10% por corrida.",
+    "enunciado": "Qual alternativa contém apenas fatos?",
+    "alternativas": [
+      "O aplicativo vai acabar com a profissão de taxista.",
+      "Há 1.200 motoristas cadastrados e a taxa é de 10% por corrida.",
+      "O serviço finalmente chegou a quem mora longe do centro.",
+      "A taxa de 10% é justa para os motoristas cadastrados."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D14 (nível 8). O número de cadastrados e a taxa são dados que podem ser verificados (B). A é a previsão do sindicato e C é a avaliação da associação: opiniões diferentes sobre o mesmo fato. D junta um fato a um julgamento (“é justa”) que não está no texto."
+  },
+  {
+    "chave": "q029",
+    "id": "N9-LP-029",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "O leão e o rato\n\nUm rato acordou um leão sem querer. O leão ia devorá-lo, mas teve pena e o soltou. Dias depois, o leão caiu numa rede de caçadores. O rato ouviu os rugidos e roeu as cordas até libertá-lo.",
+    "enunciado": "Na última frase, a palavra “libertá-lo” se refere",
+    "alternativas": [
+      "às cordas",
+      "ao rato",
+      "aos caçadores",
+      "ao leão"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D2 (nível 2). Quem estava preso na rede era o leão; o rato roeu as cordas para soltá-lo (D). B é quem fez a ação. C e A não estavam presos."
+  },
+  {
+    "chave": "q030",
+    "id": "N9-LP-030",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Férias\n\nNas férias de julho, fomos para o sítio do meu tio, em Viçosa. Lá não tem internet, mas tem rio, cavalo e goiaba no pé.",
+    "enunciado": "No texto, a palavra “Lá” se refere",
+    "alternativas": [
+      "ao sítio do tio",
+      "às férias de julho",
+      "ao rio do sítio",
+      "à internet"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D2 (nível 2). “Lá” retoma o lugar citado antes: o sítio do tio, em Viçosa (A). B indica tempo, não lugar. C é algo que existe no sítio. D é o que falta no lugar."
+  },
+  {
+    "chave": "q031",
+    "id": "N9-LP-031",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "A pipa\n\nJoão emprestou a pipa ao irmão mais novo. O menino correu tanto que a linha arrebentou, e a pipa sumiu atrás do morro.",
+    "enunciado": "No texto, a expressão “O menino” se refere",
+    "alternativas": [
+      "a João",
+      "ao irmão mais novo",
+      "a um menino do morro",
+      "ao dono da linha"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D2 (nível 2). Quem estava com a pipa e correu era o irmão mais novo, que “O menino” retoma (B). A é quem emprestou a pipa. C e D não aparecem no texto."
+  },
+  {
+    "chave": "q032",
+    "id": "N9-LP-032",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Diário de Ana, 12 de maio\n\nHoje a professora Regina trouxe a filha para a aula. A menina tem cinco anos e passou a manhã desenhando no quadro. Na saída, ela me deu um desenho de presente: um sol com óculos escuros. Vou guardá-lo na capa do caderno.",
+    "enunciado": "No diário, a palavra “ela”, em “ela me deu um desenho”, se refere",
+    "alternativas": [
+      "à filha da professora",
+      "à professora Regina",
+      "à própria Ana",
+      "à manhã de aula"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D2 (nível 3). Quem desenhou a manhã toda e deu o desenho foi a menina, a filha da professora (A). B é a outra pessoa feminina do texto, mas não é ela quem desenha. C é quem recebe o desenho (“me”). D não é pessoa."
+  },
+  {
+    "chave": "q033",
+    "id": "N9-LP-033",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D2",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Água que se perde\n\nNo Brasil, cerca de 37% da água tratada se perde antes de chegar às torneiras, por vazamentos e ligações clandestinas. Isso significa que, de cada 10 litros produzidos, quase 4 não chegam a ninguém. Reduzir essas perdas seria mais barato do que construir novas estações de tratamento.",
+    "enunciado": "No artigo, a palavra “Isso” retoma",
+    "alternativas": [
+      "a perda de 37% da água tratada",
+      "os vazamentos nas torneiras",
+      "a construção de novas estações",
+      "as ligações clandestinas de água"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D2 (nível 4). “Isso” retoma toda a ideia da frase anterior: a perda de 37% da água, que a frase seguinte explica em litros (A). B e D são só as causas citadas. C aparece depois e não pode ser retomada por “Isso”."
+  },
+  {
+    "chave": "q034",
+    "id": "N9-LP-034",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D7",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Recreio sem celular\n\nO recreio deve ser um tempo sem celular. Nesses vinte minutos, os estudantes conversam, jogam bola, fazem amigos. Com a tela na mão, cada um fica no seu canto, em silêncio.",
+    "enunciado": "Qual é a tese do texto?",
+    "alternativas": [
+      "Os estudantes jogam bola no recreio.",
+      "O recreio deve ser um tempo sem celular.",
+      "O recreio dura vinte minutos.",
+      "Com o celular, cada um fica em silêncio."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D7 (nível 3). A primeira frase traz a ideia que o autor defende (B). A e C são informações do texto. D é um argumento usado para sustentar a tese."
+  },
+  {
+    "chave": "q035",
+    "id": "N9-LP-035",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D7",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Ler em voz alta\n\nTodo professor, de qualquer matéria, deveria ler em voz alta para a turma. A leitura em voz alta mostra como o texto soa, ensina a pontuar e aproxima quem ainda não gosta de ler.",
+    "enunciado": "A tese defendida no texto é que",
+    "alternativas": [
+      "a leitura ensina os estudantes a pontuar",
+      "todo professor deveria ler em voz alta para a turma",
+      "há estudantes que não gostam de ler",
+      "a leitura mostra como o texto soa"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D7 (nível 3). O autor defende que professores de todas as matérias leiam em voz alta (B). A e D são argumentos a favor da tese. C é uma situação citada no texto."
+  },
+  {
+    "chave": "q036",
+    "id": "N9-LP-036",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D7",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Uniforme escolar\n\nO uniforme escolar é uma boa ideia. Ele evita a competição por roupas de marca, facilita a identificação dos estudantes na rua e economiza o dinheiro das famílias.",
+    "enunciado": "Qual é a tese do texto?",
+    "alternativas": [
+      "O uniforme identifica os estudantes na rua.",
+      "O uniforme economiza o dinheiro das famílias.",
+      "Os estudantes competem por roupas de marca.",
+      "O uniforme escolar é uma boa ideia."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D7 (nível 3). A primeira frase é a posição defendida (D). B e A são argumentos que sustentam a tese. C é um problema citado como argumento, não a tese."
+  },
+  {
+    "chave": "q037",
+    "id": "N9-LP-037",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D7",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "As praças e a cidade\n\nNos últimos dez anos, a cidade ganhou três shoppings e perdeu duas praças, transformadas em estacionamento. No shopping, só entra quem pode pagar e só se fica enquanto se consome. Na praça, o idoso joga dominó, a criança aprende a andar de bicicleta e o vendedor de pipoca garante o sustento. Uma cidade que troca praças por estacionamentos escolhe ser um lugar de passagem, e não de convivência. Por isso, as praças que restam precisam ser protegidas por lei.",
+    "enunciado": "Qual é a tese defendida no artigo?",
+    "alternativas": [
+      "Na praça, as crianças aprendem a andar de bicicleta.",
+      "A cidade ganhou três shoppings em dez anos.",
+      "No shopping, só se fica enquanto se consome.",
+      "As praças que restam precisam ser protegidas por lei."
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D7 (nível 5). A tese aparece no fim, introduzida por “Por isso”, como conclusão dos argumentos (D). B é um fato do contexto. C e A são argumentos que comparam shopping e praça."
+  },
+  {
+    "chave": "q038",
+    "id": "N9-LP-038",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D7",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Lição de casa\n\nHá quem diga que a lição de casa é coisa do passado e só cansa as crianças. É verdade que lição demais, sem sentido, desanima. Mas uma tarefa curta, que retome o que se aprendeu em aula, ajuda a memória e cria o hábito de estudar sozinho. O problema, portanto, não está na lição de casa em si, mas no excesso e na falta de propósito.",
+    "enunciado": "A tese do autor é que",
+    "alternativas": [
+      "tarefas curtas ajudam a memória e criam o hábito de estudo",
+      "a lição de casa é coisa do passado e só cansa as crianças",
+      "o problema não é a lição de casa, e sim o excesso e a falta de propósito",
+      "lição demais, sem sentido, desanima os estudantes"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D7 (nível 5). A conclusão, marcada por “portanto”, resume a posição do autor (C). B é a opinião contrária, que o autor rebate. A é um argumento. D é uma concessão que o autor faz antes de defender a tese."
+  },
+  {
+    "chave": "q039",
+    "id": "N9-LP-039",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Mais árvores na escola\n\nA escola precisa plantar mais árvores no pátio. Hoje, na hora do recreio, o sol forte obriga todos a ficar apertados na pequena área coberta.",
+    "enunciado": "Qual argumento o autor usa para defender o plantio de árvores?",
+    "alternativas": [
+      "A escola tem poucas árvores frutíferas",
+      "O sol forte no pátio na hora do recreio",
+      "As árvores deixam o pátio mais bonito",
+      "O recreio deveria ser mais longo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 3). O autor justifica o plantio com o sol forte, que deixa todos apertados na área coberta (B). A, C e D não aparecem no texto como argumentos."
+  },
+  {
+    "chave": "q040",
+    "id": "N9-LP-040",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Hora de dormir\n\nAdolescentes precisam dormir pelo menos oito horas por noite. Pesquisas mostram que quem dorme pouco tem mais dificuldade de concentração e de memória na escola.",
+    "enunciado": "Para defender que adolescentes durmam oito horas, o autor argumenta que",
+    "alternativas": [
+      "adolescentes gostam de dormir até tarde",
+      "dormir pouco prejudica a concentração e a memória",
+      "as aulas começam muito cedo",
+      "pesquisas sobre o sono são recentes"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 3). O argumento é o resultado das pesquisas: pouco sono prejudica concentração e memória (B). A, C e D não aparecem no texto."
+  },
+  {
+    "chave": "q041",
+    "id": "N9-LP-041",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 4,
+    "bloom": "ANALISAR",
+    "texto_base": "Merenda sem ultraprocessados\n\nA merenda escolar deve ter menos biscoitos recheados e mais comida de verdade. Para muitas crianças, a merenda é a principal refeição do dia. Além disso, os hábitos formados na infância tendem a durar a vida toda.",
+    "enunciado": "Qual alternativa apresenta um argumento usado para sustentar a tese?",
+    "alternativas": [
+      "Para muitas crianças, a merenda é a principal refeição do dia.",
+      "A merenda deve ter menos biscoitos recheados.",
+      "As crianças preferem biscoitos recheados.",
+      "A comida de verdade custa menos que os biscoitos."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D8 (nível 4). A importância da merenda na alimentação das crianças sustenta a tese (A). B é a própria tese. C e D não aparecem no texto."
+  },
+  {
+    "chave": "q042",
+    "id": "N9-LP-042",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Leitura nas férias\n\nAs bibliotecas escolares deveriam abrir nas férias. Muitas famílias não têm dinheiro para comprar livros, e a biblioteca é, para elas, o único acesso à leitura. Além disso, estudos indicam que estudantes que não leem nas férias perdem parte do que aprenderam no ano. Há quem diga que faltariam funcionários; mas bastaria um rodízio entre os servidores da escola.",
+    "enunciado": "No texto, a frase “bastaria um rodízio entre os servidores da escola” serve para",
+    "alternativas": [
+      "apresentar a tese principal do texto",
+      "rebater uma objeção à tese do autor",
+      "mostrar um dado de pesquisa sobre leitura",
+      "explicar por que as famílias não compram livros"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 5). O autor antecipa a objeção (faltariam funcionários) e a responde com o rodízio, protegendo a tese (B). A: a tese é a abertura das bibliotecas. C é o argumento dos estudos. D é outro argumento."
+  },
+  {
+    "chave": "q043",
+    "id": "N9-LP-043",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D8",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Celular e estudo\n\nProibir o celular na escola é o caminho mais fácil, mas não o melhor. O estudante de hoje vai trabalhar num mundo cheio de telas e precisa aprender a usá-las com critério, e não a fingir que elas não existem. Uma escola que só proíbe deixa essa educação para o algoritmo das redes sociais. Regras claras sobre quando e como usar o aparelho ensinam mais do que a gaveta trancada.",
+    "enunciado": "Qual argumento o autor usa para defender regras de uso no lugar da proibição?",
+    "alternativas": [
+      "Proibir o celular é o caminho mais fácil para a escola.",
+      "O estudante precisa aprender a usar as telas com critério.",
+      "Os algoritmos das redes sociais são bem planejados.",
+      "A gaveta trancada impede o uso do celular na aula."
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D8 (nível 6). Para o autor, a escola deve preparar o estudante para um mundo de telas, ensinando-o a usá-las (B). A é uma concessão que o autor faz antes de discordar. C distorce a crítica ao algoritmo. D é o modelo que o autor critica."
+  }
+]

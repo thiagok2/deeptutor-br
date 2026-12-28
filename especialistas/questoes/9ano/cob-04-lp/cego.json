@@ -1,0 +1,239 @@
+[
+ {
+  "chave": "q065",
+  "texto_base": "Observe a charge.",
+  "enunciado": "A charge critica as pessoas que",
+  "alternativas": [
+   "desperdiçam água e culpam os outros pela falta",
+   "pedem ao governo que economize água",
+   "lavam a calçada só uma vez por semana",
+   "não sabem ler o cartaz de racionamento"
+  ],
+  "figura": "figura-q065.png"
+ },
+ {
+  "chave": "q066",
+  "texto_base": "Observe a tirinha.",
+  "enunciado": "No segundo quadro, o menino",
+  "alternativas": [
+   "adormeceu em cima do caderno",
+   "terminou rapidamente o dever",
+   "foi brincar com os amigos",
+   "está lendo com muita atenção"
+  ],
+  "figura": "figura-q066.png"
+ },
+ {
+  "chave": "q067",
+  "texto_base": "Observe a tirinha.",
+  "enunciado": "Pelos quadros 2 e 3, a menina percebe que",
+  "alternativas": [
+   "as plantas demoram para crescer",
+   "a semente estava estragada",
+   "regou a planta com água demais",
+   "o vaso era pequeno para a árvore"
+  ],
+  "figura": "figura-q067.png"
+ },
+ {
+  "chave": "q068",
+  "texto_base": "Observe a tirinha.",
+  "enunciado": "O humor da tirinha está no fato de o menino",
+  "alternativas": [
+   "fazer um bolo para a avó",
+   "não gostar de doces de festa",
+   "esquecer a festa da avó",
+   "adiar a promessa ao ver o bolo"
+  ],
+  "figura": "figura-q068.png"
+ },
+ {
+  "chave": "q069",
+  "texto_base": "Observe a tirinha.",
+  "enunciado": "A tirinha critica o pai porque ele",
+  "alternativas": [
+   "proíbe o filho de ler um livro",
+   "faz aquilo que critica nos jovens",
+   "não deixa o filho usar o celular",
+   "prepara o jantar e esquece no fogo"
+  ],
+  "figura": "figura-q069.png"
+ },
+ {
+  "chave": "q070",
+  "texto_base": "Observe a tirinha.",
+  "enunciado": "No último quadro, a fala “Lindo... lá fora”, junto com a janela ensolarada, sugere que",
+  "alternativas": [
+   "a janela do quarto precisa ser fechada",
+   "o sol forte vai atrapalhar a prova de segunda",
+   "ela prefere estudar a sair de casa no sábado",
+   "o dia bonito não é para ela, que precisa estudar"
+  ],
+  "figura": "figura-q070.png"
+ },
+ {
+  "chave": "q071",
+  "texto_base": "O galo e a pérola\n\nUm galo ciscava no terreiro quando encontrou uma pérola. Olhou para ela e disse: — Para quem sabe o valor de uma joia, você seria um tesouro. Para mim, um grão de milho valeria mais.\n\nMoral: cada coisa tem valor para quem sabe usá-la.",
+  "enunciado": "A principal finalidade dessa fábula é",
+  "alternativas": [
+   "ensinar a procurar joias nos terreiros",
+   "informar sobre a alimentação dos galos",
+   "descrever o valor das pérolas no mercado",
+   "transmitir um ensinamento por meio da história"
+  ]
+ },
+ {
+  "chave": "q072",
+  "texto_base": "O novo carteiro\n\nNo primeiro dia de trabalho, o novo carteiro do bairro tocou a campainha de Dona Zezé para entregar uma carta. Ela abriu, leu e começou a chorar. O carteiro, sem jeito, ofereceu um lenço e perguntou se era má notícia. — Não, meu filho — respondeu ela, rindo entre as lágrimas. — É que faz vinte anos que ninguém me escreve. É do banco, cobrando uma conta, mas é carta!",
+  "enunciado": "Esse conto foi escrito principalmente para",
+  "alternativas": [
+   "reclamar do serviço dos carteiros do bairro",
+   "informar como funciona a entrega de cartas",
+   "ensinar a pagar contas do banco em dia",
+   "divertir o leitor com uma situação inesperada"
+  ]
+ },
+ {
+  "chave": "q073",
+  "texto_base": "O menino que desenhava sombras\n\nNeste livro, a autora conta a história de Davi, um menino tímido que descobre no desenho uma forma de falar com o mundo. As ilustrações, feitas só em preto e branco, combinam com o clima delicado da narrativa. O final pode parecer apressado para alguns leitores, mas não tira o encanto da obra. Indicado para leitores a partir de 10 anos, é uma ótima escolha para quem gosta de histórias sobre amizade e coragem.",
+  "enunciado": "A finalidade principal dessa resenha é",
+  "alternativas": [
+   "avaliar o livro e recomendá-lo ao leitor",
+   "contar a história completa do menino Davi",
+   "ensinar o leitor a desenhar em preto e branco",
+   "anunciar a venda do livro numa livraria"
+  ]
+ },
+ {
+  "chave": "q074",
+  "texto_base": "Carta do leitor\n\nSou moradora do Conjunto Graciliano Ramos há doze anos e escrevo para registrar que a linha de ônibus 041 deixou de passar no bairro desde o mês passado, sem nenhum aviso. Muitos trabalhadores e estudantes agora andam mais de 2 quilômetros até a avenida. Peço que este jornal cobre uma resposta da Superintendência de Transportes.\n\nMarta Lins, Maceió",
+  "enunciado": "A leitora escreveu essa carta para",
+  "alternativas": [
+   "denunciar um problema e pedir que o jornal cobre uma solução",
+   "informar o itinerário completo da linha de ônibus 041",
+   "contar como é morar no conjunto há doze anos",
+   "agradecer à Superintendência pelo serviço de ônibus"
+  ]
+ },
+ {
+  "chave": "q075",
+  "texto_base": "A lenda da vitória-régia\n\nConta-se que uma jovem indígena, Naiá, apaixonou-se pela Lua e queria ir viver com ela no céu. Certa noite, viu o reflexo da Lua no rio e mergulhou para alcançá-la. Nunca mais voltou. Comovida, a Lua transformou Naiá numa flor enorme, que se abre à noite sobre as águas: a vitória-régia.",
+  "enunciado": "Qual é a finalidade dessa lenda?",
+  "alternativas": [
+   "descrever como a vitória-régia floresce à noite",
+   "ensinar que não se deve desejar o impossível",
+   "registrar um fato histórico do povo de Naiá",
+   "explicar de modo imaginário a origem de uma planta"
+  ]
+ },
+ {
+  "chave": "q076",
+  "texto_base": "Texto I (notícia)\nChoveu 120 milímetros em Maceió nas últimas 24 horas, o dobro do previsto para o período. A Defesa Civil registrou 15 pontos de alagamento.\n\nTexto II (poema)\nA chuva bateu na janela\ncomo quem pede para entrar.\nAbri, e ela trouxe o cheiro\nda terra que eu sei amar.",
+  "enunciado": "Ao tratar da chuva, os dois textos se diferenciam porque",
+  "alternativas": [
+   "o Texto I traz dados, e o Texto II expressa sentimentos",
+   "o Texto I expressa sentimentos, e o Texto II traz dados",
+   "os dois textos trazem dados sobre a quantidade de chuva",
+   "os dois textos falam dos alagamentos causados pela chuva"
+  ]
+ },
+ {
+  "chave": "q077",
+  "texto_base": "Texto I (verbete)\nCajueiro: árvore nativa do Brasil, de até 15 metros, cujo pseudofruto, o caju, é usado em sucos e doces; a castanha é o verdadeiro fruto.\n\nTexto II (crônica)\nNo quintal da minha infância havia um cajueiro torto. Subíamos nele para fugir dos adultos, e o cheiro do caju maduro ainda me volta quando passo por uma feira.",
+  "enunciado": "Comparando os textos, percebe-se que",
+  "alternativas": [
+   "os dois textos descrevem o cajueiro do quintal do autor",
+   "o verbete conta lembranças, e a crônica define o cajueiro",
+   "os dois textos explicam a diferença entre fruto e pseudofruto",
+   "o verbete define o cajueiro, e a crônica traz lembranças ligadas a ele"
+  ]
+ },
+ {
+  "chave": "q078",
+  "texto_base": "Texto I (anúncio)\nNOVO TÊNIS VELOZ: leve como uma pena, macio como uma nuvem. Você nunca correu assim! Na loja mais perto de você.\n\nTexto II (reportagem)\nUm teste com 40 corredores comparou cinco modelos de tênis. O modelo Veloz ficou em terceiro lugar em conforto e em quarto em durabilidade.",
+  "enunciado": "Os textos tratam do mesmo tênis de formas diferentes porque",
+  "alternativas": [
+   "o anúncio informa um teste, e a reportagem quer convencer a comprar",
+   "o anúncio quer convencer a comprar, e a reportagem informa um teste",
+   "os dois querem vender o tênis na loja mais perto",
+   "os dois mostram que o tênis Veloz é o melhor"
+  ]
+ },
+ {
+  "chave": "q079",
+  "texto_base": "Texto I\nA chegada do frio fez as vendas de cobertores crescerem 40% no comércio de Garanhuns, segundo a associação de lojistas. “Foi a melhor semana do ano”, comemorou um comerciante.\n\nTexto II\nCom a queda da temperatura em Garanhuns, a procura por abrigos para pessoas em situação de rua dobrou. Voluntários fazem campanha para arrecadar cobertores.",
+  "enunciado": "As duas notícias tratam do frio em Garanhuns, mas o Texto I destaca ___ e o Texto II destaca ___.",
+  "alternativas": [
+   "a temperatura exata / a previsão para a semana",
+   "a situação de quem não tem casa / o lucro do comércio",
+   "o lucro do comércio / a situação de quem não tem casa",
+   "a campanha de voluntários / a venda de cobertores"
+  ]
+ },
+ {
+  "chave": "q080",
+  "texto_base": "Texto I (editorial)\nA reforma da orla deve priorizar ciclovias e calçadas largas. Uma cidade que valoriza o pedestre é mais segura e mais saudável.\n\nTexto II (carta do leitor)\nMoro na orla e trabalho de carro. Com a reforma, perdemos 200 vagas de estacionamento. Ciclovia é bonita, mas quem tem filho pequeno e mora longe não vai trabalhar de bicicleta.",
+  "enunciado": "Os dois textos tratam da reforma da orla. Em relação ao tema, é correto afirmar que",
+  "alternativas": [
+   "o editorial pensa no pedestre; a carta, em quem usa carro",
+   "o editorial critica as ciclovias; a carta defende os pedestres",
+   "os dois defendem priorizar as vagas de estacionamento",
+   "os dois acham que a bicicleta serve a todos os moradores"
+  ]
+ },
+ {
+  "chave": "q081",
+  "texto_base": "Enquete: a escola deve ter aula aos sábados?\n\nLuana, 15 anos: “Não. O sábado é o dia que tenho para ajudar minha mãe na feira.”\nRenato, professor: “Sim, uma vez por mês, para recuperar o conteúdo dos feriados.”",
+  "enunciado": "Em que Luana e Renato discordam?",
+  "alternativas": [
+   "Sobre a idade dos estudantes",
+   "Sobre a importância da feira",
+   "Sobre a quantidade de feriados",
+   "Sobre ter aulas aos sábados"
+  ]
+ },
+ {
+  "chave": "q082",
+  "texto_base": "Ponto de vista\n\nPara a nutricionista Clara Melo, a cantina da escola não deveria vender refrigerantes: “Açúcar em excesso prejudica a atenção e a saúde”. Já o dono da cantina, Seu Ivo, acha que proibir não resolve: “O estudante compra na esquina. Melhor oferecer suco a preço baixo.”",
+  "enunciado": "As opiniões da nutricionista e do dono da cantina se diferenciam porque",
+  "alternativas": [
+   "os dois acham que o açúcar não faz mal",
+   "ela defende o suco, e ele defende o refrigerante",
+   "ela defende proibir, e ele prefere oferecer alternativas",
+   "os dois querem fechar a cantina da escola"
+  ]
+ },
+ {
+  "chave": "q083",
+  "texto_base": "Cartas de leitores\n\nCarta 1 — “A nova praça do bairro é uma vitória! Finalmente as crianças têm onde brincar.” (Rosa, Pinheiro)\nCarta 2 — “A praça ficou bonita, mas à noite não tem iluminação. Do jeito que está, ninguém vai usar depois das seis.” (Tiago, Pinheiro)",
+  "enunciado": "Comparando as cartas, percebe-se que",
+  "alternativas": [
+   "Rosa elogia a praça, e Tiago aponta um problema nela",
+   "Tiago elogia a praça, e Rosa aponta um problema nela",
+   "os dois reclamam da falta de iluminação",
+   "os dois acham a praça inútil para o bairro"
+  ]
+ },
+ {
+  "chave": "q084",
+  "texto_base": "Tempo de tela\n\nPara a pediatra Helena Costa, crianças de até 6 anos não deveriam usar telas mais de uma hora por dia: “O cérebro precisa de brincadeira, movimento e conversa.” O psicólogo André Lima concorda que o excesso faz mal, mas pondera: “Mais do que contar minutos, os pais devem olhar o que a criança assiste e assistir junto.”",
+  "enunciado": "Qual é a diferença entre as posições dos dois especialistas?",
+  "alternativas": [
+   "Os dois defendem que as crianças usem telas sem nenhum limite.",
+   "Ela acha as telas inofensivas; ele quer proibir as telas para crianças.",
+   "Ela pede que os pais assistam junto; ele defende contar os minutos.",
+   "Ela propõe um limite de tempo; ele valoriza o conteúdo e a companhia dos pais."
+  ]
+ },
+ {
+  "chave": "q085",
+  "texto_base": "Escola em tempo integral divide opiniões\n\nO município de Palmeira dos Índios vai transformar 10 escolas em escolas de tempo integral em 2027. A secretária de Educação afirma que a medida “vai melhorar a aprendizagem e tirar os jovens da rua”. O sindicato dos professores apoia a ideia, mas diz que, “sem refeitório e sem professores contratados, será só mais tempo na mesma sala”. Já um grupo de mães de estudantes que trabalham à tarde no comércio da família teme que os filhos tenham de largar a escola.",
+  "enunciado": "Qual alternativa descreve corretamente as posições apresentadas?",
+  "alternativas": [
+   "A secretária apoia; o sindicato, com ressalvas; as mães temem perdas.",
+   "A secretária e o sindicato rejeitam a medida; as mães a apoiam.",
+   "O sindicato rejeita a medida; a secretária e as mães apoiam com ressalvas.",
+   "Todos apoiam a medida, mas discordam do número de escolas."
+  ]
+ }
+]

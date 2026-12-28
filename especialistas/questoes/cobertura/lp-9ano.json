@@ -3,11 +3,16 @@
   {
    "codigo": "D1",
    "texto": "Localizar informações explícitas em um texto.",
-   "total": 18,
-   "distintas": 16,
+   "total": 24,
+   "distintas": 22,
    "com_figura": 0,
    "niveis": {
-    "2": 16
+    "2": 16,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
    },
    "meta": 8,
    "alvo": [
@@ -20,14 +25,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "3": 2,
-    "4": 1,
-    "5": 1,
-    "6": 1,
-    "7": 1
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -41,11 +40,17 @@
   {
    "codigo": "D3",
    "texto": "Inferir o sentido de uma palavra ou expressão.",
-   "total": 65,
-   "distintas": 55,
+   "total": 71,
+   "distintas": 61,
    "com_figura": 0,
    "niveis": {
+    "1": 1,
+    "2": 1,
     "3": 44,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
     "8": 11
    },
    "meta": 8,
@@ -59,15 +64,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "1": 1,
-    "2": 1,
-    "4": 1,
-    "5": 1,
-    "6": 1,
-    "7": 1
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -101,10 +99,11 @@
   {
    "codigo": "D4",
    "texto": "Inferir uma informação implícita em um texto.",
-   "total": 13,
-   "distintas": 11,
+   "total": 17,
+   "distintas": 15,
    "com_figura": 0,
    "niveis": {
+    "4": 4,
     "5": 11
    },
    "meta": 8,
@@ -118,10 +117,8 @@
     5,
     5
    ],
-   "faltam_niveis": {
-    "4": 4
-   },
-   "faltam": 4,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -135,11 +132,15 @@
   {
    "codigo": "D6",
    "texto": "Identificar o tema de um texto.",
-   "total": 53,
-   "distintas": 45,
+   "total": 58,
+   "distintas": 50,
    "com_figura": 0,
    "niveis": {
-    "2": 45
+    "2": 45,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -152,13 +153,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "3": 2,
-    "4": 1,
-    "5": 1,
-    "6": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -187,11 +183,18 @@
   {
    "codigo": "D14",
    "texto": "Distinguir um fato da opinião relativa a esse fato.",
-   "total": 13,
-   "distintas": 11,
+   "total": 20,
+   "distintas": 18,
    "com_figura": 0,
    "niveis": {
-    "6": 11
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 11,
+    "7": 1,
+    "8": 1
    },
    "meta": 8,
    "alvo": [
@@ -204,16 +207,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "1": 1,
-    "2": 1,
-    "3": 1,
-    "4": 1,
-    "5": 1,
-    "7": 1,
-    "8": 1
-   },
-   "faltam": 7,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -227,11 +222,14 @@
   {
    "codigo": "D2",
    "texto": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade dele.",
-   "total": 114,
-   "distintas": 98,
+   "total": 119,
+   "distintas": 103,
    "com_figura": 0,
    "niveis": {
-    "1": 98
+    "1": 98,
+    "2": 3,
+    "3": 1,
+    "4": 1
    },
    "meta": 8,
    "alvo": [
@@ -244,12 +242,8 @@
     3,
     4
    ],
-   "faltam_niveis": {
-    "2": 3,
-    "3": 1,
-    "4": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -298,11 +292,13 @@
   {
    "codigo": "D7",
    "texto": "Identificar a tese de um texto.",
-   "total": 13,
-   "distintas": 11,
+   "total": 18,
+   "distintas": 16,
    "com_figura": 0,
    "niveis": {
-    "4": 11
+    "3": 3,
+    "4": 11,
+    "5": 2
    },
    "meta": 8,
    "alvo": [
@@ -315,11 +311,8 @@
     5,
     5
    ],
-   "faltam_niveis": {
-    "3": 3,
-    "5": 2
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -333,11 +326,15 @@
   {
    "codigo": "D8",
    "texto": "Estabelecer relação entre a tese e os argumentos oferecidos para sustentá-la.",
-   "total": 52,
-   "distintas": 44,
+   "total": 57,
+   "distintas": 49,
    "com_figura": 0,
    "niveis": {
-    "2": 44
+    "2": 44,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -350,13 +347,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "3": 2,
-    "4": 1,
-    "5": 1,
-    "6": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -385,11 +377,15 @@
   {
    "codigo": "D9",
    "texto": "Diferenciar as partes principais das secundárias em um texto.",
-   "total": 104,
-   "distintas": 88,
+   "total": 109,
+   "distintas": 93,
    "com_figura": 0,
    "niveis": {
+    "3": 1,
+    "4": 2,
     "5": 44,
+    "6": 1,
+    "7": 1,
     "8": 44
    },
    "meta": 8,
@@ -403,13 +399,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "3": 1,
-    "4": 2,
-    "6": 1,
-    "7": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -458,11 +449,16 @@
   {
    "codigo": "D10",
    "texto": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa.",
-   "total": 52,
-   "distintas": 44,
+   "total": 58,
+   "distintas": 50,
    "com_figura": 0,
    "niveis": {
-    "6": 44
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 44,
+    "7": 1,
+    "8": 1
    },
    "meta": 8,
    "alvo": [
@@ -475,14 +471,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "3": 1,
-    "4": 1,
-    "5": 2,
-    "7": 1,
-    "8": 1
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -511,11 +501,15 @@
   {
    "codigo": "D11",
    "texto": "Estabelecer relação causa/consequência entre partes e elementos do texto.",
-   "total": 49,
-   "distintas": 41,
+   "total": 54,
+   "distintas": 46,
    "com_figura": 0,
    "niveis": {
-    "2": 41
+    "2": 41,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -528,13 +522,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "3": 2,
-    "4": 1,
-    "5": 1,
-    "6": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -563,12 +552,16 @@
   {
    "codigo": "D15",
    "texto": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc.",
-   "total": 98,
-   "distintas": 82,
+   "total": 103,
+   "distintas": 87,
    "com_figura": 0,
    "niveis": {
+    "2": 2,
     "3": 42,
-    "6": 40
+    "4": 1,
+    "5": 1,
+    "6": 40,
+    "7": 1
    },
    "meta": 8,
    "alvo": [
@@ -581,13 +574,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "2": 2,
-    "4": 1,
-    "5": 1,
-    "7": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -636,11 +624,15 @@
   {
    "codigo": "D5",
    "texto": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, fotos etc.).",
-   "total": 18,
-   "distintas": 10,
-   "com_figura": 10,
+   "total": 24,
+   "distintas": 16,
+   "com_figura": 16,
    "niveis": {
-    "4": 10
+    "2": 1,
+    "3": 2,
+    "4": 10,
+    "5": 2,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -653,13 +645,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "2": 1,
-    "3": 2,
-    "5": 2,
-    "6": 1
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": true,
    "na_quinzena": false,
    "repetidas": [
@@ -688,11 +675,15 @@
   {
    "codigo": "D12",
    "texto": "Identificar a finalidade de textos de diferentes gêneros.",
-   "total": 13,
-   "distintas": 11,
+   "total": 18,
+   "distintas": 16,
    "com_figura": 0,
    "niveis": {
-    "3": 11
+    "3": 11,
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "7": 1
    },
    "meta": 8,
    "alvo": [
@@ -705,13 +696,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "4": 2,
-    "5": 1,
-    "6": 1,
-    "7": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -725,11 +711,14 @@
   {
    "codigo": "D20",
    "texto": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que abordam o mesmo tema, em função das condições em que ele foi produzido e daquelas em que será recebido.",
-   "total": 50,
-   "distintas": 42,
+   "total": 55,
+   "distintas": 47,
    "com_figura": 0,
    "niveis": {
-    "3": 42
+    "3": 42,
+    "4": 3,
+    "5": 1,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -742,12 +731,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "4": 3,
-    "5": 1,
-    "6": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -776,11 +761,15 @@
   {
    "codigo": "D21",
    "texto": "Reconhecer posições distintas entre duas ou mais opiniões relativas ao mesmo fato ou ao mesmo tema.",
-   "total": 52,
-   "distintas": 44,
+   "total": 57,
+   "distintas": 49,
    "com_figura": 0,
    "niveis": {
-    "4": 44
+    "4": 44,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 1
    },
    "meta": 8,
    "alvo": [
@@ -793,13 +782,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "5": 2,
-    "6": 1,
-    "7": 1,
-    "8": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -828,11 +812,17 @@
   {
    "codigo": "D13",
    "texto": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto.",
-   "total": 18,
-   "distintas": 16,
+   "total": 24,
+   "distintas": 22,
    "com_figura": 0,
    "niveis": {
-    "1": 16
+    "1": 16,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
    },
    "meta": 8,
    "alvo": [
@@ -845,15 +835,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "2": 1,
-    "3": 1,
-    "4": 1,
-    "5": 1,
-    "6": 1,
-    "7": 1
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -867,10 +850,13 @@
   {
    "codigo": "D16",
    "texto": "Identificar efeitos de ironia ou humor em textos variados.",
-   "total": 11,
-   "distintas": 9,
+   "total": 16,
+   "distintas": 14,
    "com_figura": 0,
    "niveis": {
+    "4": 1,
+    "5": 1,
+    "6": 3,
     "7": 9
    },
    "meta": 8,
@@ -884,12 +870,8 @@
     7,
     7
    ],
-   "faltam_niveis": {
-    "4": 1,
-    "5": 1,
-    "6": 3
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -903,11 +885,15 @@
   {
    "codigo": "D17",
    "texto": "Reconhecer o efeito de sentido decorrente do uso da pontuação e de outras notações.",
-   "total": 51,
-   "distintas": 43,
+   "total": 57,
+   "distintas": 49,
    "com_figura": 0,
    "niveis": {
-    "5": 43
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 43,
+    "6": 2
    },
    "meta": 8,
    "alvo": [
@@ -920,13 +906,8 @@
     6,
     6
    ],
-   "faltam_niveis": {
-    "2": 1,
-    "3": 1,
-    "4": 2,
-    "6": 2
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -955,11 +936,16 @@
   {
    "codigo": "D18",
    "texto": "Reconhecer o efeito de sentido decorrente da escolha de uma determinada palavra ou expressão.",
-   "total": 114,
-   "distintas": 98,
+   "total": 120,
+   "distintas": 104,
    "com_figura": 0,
    "niveis": {
-    "1": 98
+    "1": 98,
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -972,14 +958,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "2": 2,
-    "3": 1,
-    "4": 1,
-    "5": 1,
-    "6": 1
-   },
-   "faltam": 6,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -1028,11 +1008,15 @@
   {
    "codigo": "D19",
    "texto": "Reconhecer o efeito de sentido decorrente da exploração de recursos ortográficos e/ou morfossintáticos.",
-   "total": 52,
-   "distintas": 44,
+   "total": 57,
+   "distintas": 49,
    "com_figura": 0,
    "niveis": {
-    "2": 44
+    "2": 44,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
    },
    "meta": 8,
    "alvo": [
@@ -1045,13 +1029,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "3": 2,
-    "4": 1,
-    "5": 1,
-    "6": 1
-   },
-   "faltam": 5,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -1079,5 +1058,5 @@
   }
  ],
  "fora_da_base": [],
- "faltam": 113
+ "faltam": 0
 }

@@ -1,0 +1,284 @@
+[
+  {
+    "chave": "q191",
+    "id": "N5-MT-191",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, os números 10, 20, 30 e 40 estão marcados. O ponto P está exatamente no meio, entre 20 e 30.",
+    "enunciado": "Qual número corresponde ao ponto P?",
+    "alternativas": [
+      "35",
+      "20",
+      "30",
+      "25"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 4). O meio entre 20 e 30 é 25 (D). B e C são os números vizinhos marcados. A é o meio entre 30 e 40.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"25.0\" y1=\"50.0\" x2=\"435.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"38.0\" x2=\"40.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"40.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">10</text><line x1=\"166.7\" y1=\"38.0\" x2=\"166.7\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"166.7\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">20</text><line x1=\"293.3\" y1=\"38.0\" x2=\"293.3\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"293.3\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">30</text><line x1=\"420.0\" y1=\"38.0\" x2=\"420.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"420.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">40</text><circle cx=\"230.0\" cy=\"50.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"230.0\" y=\"32.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">P</text></svg>",
+    "figura_descricao": "Reta numérica com os números 10, 20, 30 e 40 marcados em distâncias iguais. O ponto P fica no meio entre 20 e 30."
+  },
+  {
+    "chave": "q192",
+    "id": "N5-MT-192",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na reta numérica da figura, estão marcados os números 100 e 200. O ponto Q está exatamente no meio entre eles.",
+    "enunciado": "Qual número corresponde ao ponto Q?",
+    "alternativas": [
+      "150",
+      "100",
+      "120",
+      "200"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 4). O meio entre 100 e 200 é 150 (A). B e D são os números marcados nas pontas. C fica mais perto de 100 do que de 200.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 90\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"90\" fill=\"#fff\"/><line x1=\"45.0\" y1=\"50.0\" x2=\"415.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"38.0\" x2=\"60.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"60.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">100</text><line x1=\"400.0\" y1=\"38.0\" x2=\"400.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"400.0\" y=\"82.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">200</text><circle cx=\"230.0\" cy=\"50.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"230.0\" y=\"32.0\" font-family=\"Arial\" font-size=\"17\" text-anchor=\"middle\">Q</text></svg>",
+    "figura_descricao": "Reta numérica com os números 100 e 200 marcados. O ponto Q fica no meio entre 100 e 200."
+  },
+  {
+    "chave": "q193",
+    "id": "N5-MT-193",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "Calcule a subtração abaixo.\n\n5 002 − 1 678",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "3 324",
+      "4 676",
+      "3 434",
+      "6 680"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D17 (nível 8). Com recursos sucessivos sobre os zeros: 5 002 − 1 678 = 3 324 (A). B tira o algarismo menor do maior em cada ordem, sem recurso. C erra o recurso nas dezenas. D soma em vez de subtrair."
+  },
+  {
+    "chave": "q194",
+    "id": "N5-MT-194",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D17",
+    "nivel": 8,
+    "bloom": "APLICAR",
+    "texto_base": "Calcule a subtração abaixo.\n\n10 000 − 3 456",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "6 554",
+      "6 544",
+      "7 544",
+      "13 456"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D17 (nível 8). 10 000 − 3 456 = 6 544, com recurso em todas as ordens (B). A erra a subtração das dezenas (9 − 5 = 5). C esquece o recurso dos milhares (10 − 3 = 7). D soma em vez de subtrair."
+  },
+  {
+    "chave": "q195",
+    "id": "N5-MT-195",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D19",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Pedro juntou 315 reais. Ana juntou 128 reais a menos que Pedro.",
+    "enunciado": "Quantos reais Ana juntou?",
+    "alternativas": [
+      "213 reais",
+      "443 reais",
+      "187 reais",
+      "197 reais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D19 (nível 4). Comparação: 315 − 128 = 187 reais (C). B soma em vez de subtrair. A tira o algarismo menor do maior em cada ordem. D erra o recurso das dezenas."
+  },
+  {
+    "chave": "q196",
+    "id": "N5-MT-196",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D19",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A biblioteca de uma escola tinha 476 livros e recebeu uma doação de 158 livros.",
+    "enunciado": "Com quantos livros a biblioteca ficou?",
+    "alternativas": [
+      "624 livros",
+      "318 livros",
+      "634 livros",
+      "534 livros"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D19 (nível 4). Alteração positiva: 476 + 158 = 634 livros (C). B subtrai em vez de somar. A esquece a reserva das unidades. D esquece a reserva das dezenas."
+  },
+  {
+    "chave": "q197",
+    "id": "N5-MT-197",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A malha mostra alguns lugares de um bairro. Rui sai de casa, anda 4 quadradinhos para a direita e depois 3 quadradinhos para cima.",
+    "enunciado": "Aonde Rui chega?",
+    "alternativas": [
+      "Praça",
+      "Mercado",
+      "Escola",
+      "Posto"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D1 (nível 4). Saindo da casa, 4 para a direita chega à coluna da escola; 3 para cima chega à linha de cima: escola (C). B fica 2 quadradinhos à direita da casa. A fica 5 à direita. D fica na mesma linha da casa.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"250\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"76.0\" y1=\"20.0\" x2=\"76.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"132.0\" y1=\"20.0\" x2=\"132.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"188.0\" y1=\"20.0\" x2=\"188.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"20.0\" x2=\"300.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"356.0\" y1=\"20.0\" x2=\"356.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"356.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"76.0\" x2=\"356.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"132.0\" x2=\"356.0\" y2=\"132.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"188.0\" x2=\"356.0\" y2=\"188.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"244.0\" x2=\"356.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><rect x=\"23.0\" y=\"191.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"48.0\" y=\"220.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Casa</text><rect x=\"247.0\" y=\"23.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"272.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Escola</text><rect x=\"135.0\" y=\"23.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"160.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Mercado</text><rect x=\"303.0\" y=\"135.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"328.0\" y=\"164.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Praça</text><rect x=\"191.0\" y=\"191.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"216.0\" y=\"220.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Posto</text></svg>",
+    "figura_descricao": "Malha de 6 colunas por 4 linhas. Na linha de baixo: Casa (1ª coluna) e Posto (4ª coluna). Na linha de cima: Mercado (3ª coluna) e Escola (5ª coluna). Na terceira linha de cima para baixo: Praça (6ª coluna)."
+  },
+  {
+    "chave": "q198",
+    "id": "N5-MT-198",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A malha mostra a planta de uma escola. Lia entra pelo portão, anda 3 quadradinhos para cima e depois 2 quadradinhos para a esquerda.",
+    "enunciado": "Aonde Lia chega?",
+    "alternativas": [
+      "Horta",
+      "Pátio",
+      "Quadra",
+      "Cantina"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 4). Do portão, 3 para cima chega ao pátio; depois 2 para a esquerda chega à horta (A). B é onde ela está antes de virar à esquerda. C fica à direita, e não à esquerda. D fica acima e à direita do portão.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"320\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"20.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"76.0\" y1=\"20.0\" x2=\"76.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"132.0\" y1=\"20.0\" x2=\"132.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"188.0\" y1=\"20.0\" x2=\"188.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244.0\" y1=\"20.0\" x2=\"244.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"20.0\" x2=\"300.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"300.0\" y2=\"20.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"76.0\" x2=\"300.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"132.0\" x2=\"300.0\" y2=\"132.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"188.0\" x2=\"300.0\" y2=\"188.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"244.0\" x2=\"300.0\" y2=\"244.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"300.0\" x2=\"300.0\" y2=\"300.0\" stroke=\"#bbb\" stroke-width=\"1\"/><rect x=\"135.0\" y=\"247.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"160.0\" y=\"276.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Portão</text><rect x=\"23.0\" y=\"79.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"48.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Horta</text><rect x=\"247.0\" y=\"23.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"272.0\" y=\"52.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Quadra</text><rect x=\"135.0\" y=\"79.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"160.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Pátio</text><rect x=\"247.0\" y=\"191.0\" width=\"50\" height=\"50\" fill=\"#fff3c4\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"272.0\" y=\"220.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\">Cantina</text></svg>",
+    "figura_descricao": "Malha de 5 colunas por 5 linhas. Portão na linha de baixo, 3ª coluna. Pátio 3 quadradinhos acima do portão, na 3ª coluna. Horta na mesma linha do pátio, 1ª coluna. Quadra na linha de cima, 5ª coluna. Cantina na 4ª linha, 5ª coluna."
+  },
+  {
+    "chave": "q199",
+    "id": "N5-MT-199",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Joana recortou o molde da figura e dobrou nas linhas até as pontas dos triângulos se encontrarem.",
+    "enunciado": "Que sólido Joana formou?",
+    "alternativas": [
+      "Cubo",
+      "Pirâmide",
+      "Cone",
+      "Prisma"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D2 (nível 4). Uma base quadrada com quatro triângulos que se encontram num ponto forma uma pirâmide de base quadrada (B). A tem seis quadrados. C tem base circular. D tem duas bases iguais e faces retangulares.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"240\" fill=\"#fff\"/><polygon points=\"140.0,80.0 220.0,80.0 220.0,160.0 140.0,160.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"140.0,80.0 220.0,80.0 180.0,10.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"140.0,160.0 220.0,160.0 180.0,230.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"140.0,80.0 140.0,160.0 70.0,120.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"220.0,80.0 220.0,160.0 290.0,120.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+    "figura_descricao": "Molde com um quadrado no meio e um triângulo encostado em cada um dos quatro lados do quadrado."
+  },
+  {
+    "chave": "q200",
+    "id": "N5-MT-200",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D2",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "A figura mostra uma pirâmide de base quadrada.",
+    "enunciado": "Quantas faces triangulares tem essa pirâmide?",
+    "alternativas": [
+      "4",
+      "1",
+      "5",
+      "8"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D2 (nível 4). Cada lado da base quadrada tem uma face triangular: são 4 (A). B conta só a face da frente. C conta todas as faces, incluindo a base. D conta as arestas.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"200\" fill=\"#fff\"/><polygon points=\"60.0,170.0 180.0,170.0 220.0,140.0 130.0,30.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"30.0\" x2=\"180.0\" y2=\"170.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"64.0\" y2=\"167.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"67.2\" y1=\"164.6\" x2=\"71.2\" y2=\"161.6\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"74.4\" y1=\"159.2\" x2=\"78.4\" y2=\"156.2\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"81.6\" y1=\"153.8\" x2=\"85.6\" y2=\"150.8\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"88.8\" y1=\"148.4\" x2=\"92.8\" y2=\"145.4\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"96.0\" y1=\"143.0\" x2=\"100.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"140.0\" x2=\"105.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"140.0\" x2=\"114.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"118.0\" y1=\"140.0\" x2=\"123.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"127.0\" y1=\"140.0\" x2=\"132.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"136.0\" y1=\"140.0\" x2=\"141.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"145.0\" y1=\"140.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"154.0\" y1=\"140.0\" x2=\"159.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"163.0\" y1=\"140.0\" x2=\"168.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"172.0\" y1=\"140.0\" x2=\"177.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"181.0\" y1=\"140.0\" x2=\"186.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"140.0\" x2=\"195.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"199.0\" y1=\"140.0\" x2=\"204.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"208.0\" y1=\"140.0\" x2=\"213.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"217.0\" y1=\"140.0\" x2=\"220.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"30.0\" x2=\"128.7\" y2=\"34.8\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"127.6\" y1=\"38.7\" x2=\"126.3\" y2=\"43.5\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"125.3\" y1=\"47.4\" x2=\"123.9\" y2=\"52.2\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"122.9\" y1=\"56.0\" x2=\"121.6\" y2=\"60.9\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"120.5\" y1=\"64.7\" x2=\"119.2\" y2=\"69.6\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"118.2\" y1=\"73.4\" x2=\"116.8\" y2=\"78.2\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"115.8\" y1=\"82.1\" x2=\"114.5\" y2=\"86.9\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"113.4\" y1=\"90.8\" x2=\"112.1\" y2=\"95.6\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"111.1\" y1=\"99.5\" x2=\"109.7\" y2=\"104.3\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"108.7\" y1=\"108.1\" x2=\"107.4\" y2=\"113.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"106.3\" y1=\"116.8\" x2=\"105.0\" y2=\"121.7\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"104.0\" y1=\"125.5\" x2=\"102.6\" y2=\"130.3\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"101.6\" y1=\"134.2\" x2=\"100.3\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>",
+    "figura_descricao": "Desenho de uma pirâmide de base quadrada; as arestas escondidas aparecem tracejadas."
+  },
+  {
+    "chave": "q201",
+    "id": "N5-MT-201",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "Na malha quadriculada, o retângulo II é uma ampliação do retângulo I: cada lado ficou com o dobro da medida.",
+    "enunciado": "O perímetro do retângulo II, comparado ao do retângulo I, é",
+    "alternativas": [
+      "o dobro",
+      "igual",
+      "o triplo",
+      "quatro vezes maior"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D5 (nível 5). O retângulo I tem perímetro 3 + 2 + 3 + 2 = 10 lados de quadradinho; o II tem 6 + 4 + 6 + 4 = 20, o dobro (A). B acha que o perímetro se conserva. C usa outra razão. D confunde com a área, que fica quatro vezes maior.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 184\"><rect x=\"0\" y=\"0\" width=\"338\" height=\"184\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"32.0\" y1=\"10.0\" x2=\"32.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"10.0\" x2=\"54.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"76.0\" y1=\"10.0\" x2=\"76.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"10.0\" x2=\"98.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"10.0\" x2=\"120.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"10.0\" x2=\"142.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"10.0\" x2=\"164.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"10.0\" x2=\"186.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"208.0\" y1=\"10.0\" x2=\"208.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"10.0\" x2=\"230.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"252.0\" y1=\"10.0\" x2=\"252.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"296.0\" y1=\"10.0\" x2=\"296.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"318.0\" y1=\"10.0\" x2=\"318.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"318.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"32.0\" x2=\"318.0\" y2=\"32.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"54.0\" x2=\"318.0\" y2=\"54.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"76.0\" x2=\"318.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"98.0\" x2=\"318.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"120.0\" x2=\"318.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"142.0\" x2=\"318.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"164.0\" x2=\"318.0\" y2=\"164.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"32.0,54.0 98.0,54.0 98.0,98.0 32.0,98.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"0\"/><line x1=\"54.0\" y1=\"54.0\" x2=\"54.0\" y2=\"98.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"76.0\" y1=\"54.0\" x2=\"76.0\" y2=\"98.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"32.0\" y1=\"76.0\" x2=\"98.0\" y2=\"76.0\" stroke=\"#777\" stroke-width=\"1\"/><polygon points=\"32.0,54.0 98.0,54.0 98.0,98.0 32.0,98.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"142.0,32.0 274.0,32.0 274.0,120.0 142.0,120.0\" fill=\"#f6c177\" stroke=\"#000\" stroke-width=\"0\"/><line x1=\"164.0\" y1=\"32.0\" x2=\"164.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"32.0\" x2=\"186.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"208.0\" y1=\"32.0\" x2=\"208.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"32.0\" x2=\"230.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"252.0\" y1=\"32.0\" x2=\"252.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"54.0\" x2=\"274.0\" y2=\"54.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"76.0\" x2=\"274.0\" y2=\"76.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"98.0\" x2=\"274.0\" y2=\"98.0\" stroke=\"#777\" stroke-width=\"1\"/><polygon points=\"142.0,32.0 274.0,32.0 274.0,120.0 142.0,120.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"65.0\" y=\"120.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">I</text><text x=\"208.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">II</text></svg>",
+    "figura_descricao": "Malha quadriculada com dois retângulos: o I tem 3 quadradinhos de comprimento e 2 de altura; o II tem 6 quadradinhos de comprimento e 4 de altura."
+  },
+  {
+    "chave": "q202",
+    "id": "N5-MT-202",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Na malha quadriculada, Caio desenhou o retângulo I e depois o retângulo II, mudando só uma das medidas.",
+    "enunciado": "O que aconteceu com a altura e com o comprimento do retângulo I?",
+    "alternativas": [
+      "As duas medidas dobraram.",
+      "A altura dobrou e o comprimento ficou igual.",
+      "A altura ficou igual e o comprimento triplicou.",
+      "A altura e o comprimento ficaram iguais."
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D5 (nível 5). O retângulo I tem 2 de comprimento e 4 de altura; o II tem 6 de comprimento e 4 de altura: a altura se conservou e o comprimento ficou 3 vezes maior (C). B troca as medidas. A acha que tudo dobrou. D ignora a mudança do comprimento.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 162\"><rect x=\"0\" y=\"0\" width=\"316\" height=\"162\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"10.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"32.0\" y1=\"10.0\" x2=\"32.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"10.0\" x2=\"54.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"76.0\" y1=\"10.0\" x2=\"76.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"10.0\" x2=\"98.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"10.0\" x2=\"120.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"10.0\" x2=\"142.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"10.0\" x2=\"164.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"10.0\" x2=\"186.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"208.0\" y1=\"10.0\" x2=\"208.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"10.0\" x2=\"230.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"252.0\" y1=\"10.0\" x2=\"252.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274.0\" y1=\"10.0\" x2=\"274.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"296.0\" y1=\"10.0\" x2=\"296.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"10.0\" x2=\"296.0\" y2=\"10.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"32.0\" x2=\"296.0\" y2=\"32.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"54.0\" x2=\"296.0\" y2=\"54.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"76.0\" x2=\"296.0\" y2=\"76.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"98.0\" x2=\"296.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"120.0\" x2=\"296.0\" y2=\"120.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10.0\" y1=\"142.0\" x2=\"296.0\" y2=\"142.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"32.0,32.0 76.0,32.0 76.0,120.0 32.0,120.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"0\"/><line x1=\"54.0\" y1=\"32.0\" x2=\"54.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"32.0\" y1=\"54.0\" x2=\"76.0\" y2=\"54.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"32.0\" y1=\"76.0\" x2=\"76.0\" y2=\"76.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"32.0\" y1=\"98.0\" x2=\"76.0\" y2=\"98.0\" stroke=\"#777\" stroke-width=\"1\"/><polygon points=\"32.0,32.0 76.0,32.0 76.0,120.0 32.0,120.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><polygon points=\"142.0,32.0 274.0,32.0 274.0,120.0 142.0,120.0\" fill=\"#f6c177\" stroke=\"#000\" stroke-width=\"0\"/><line x1=\"164.0\" y1=\"32.0\" x2=\"164.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"32.0\" x2=\"186.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"208.0\" y1=\"32.0\" x2=\"208.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"32.0\" x2=\"230.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"252.0\" y1=\"32.0\" x2=\"252.0\" y2=\"120.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"54.0\" x2=\"274.0\" y2=\"54.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"76.0\" x2=\"274.0\" y2=\"76.0\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"98.0\" x2=\"274.0\" y2=\"98.0\" stroke=\"#777\" stroke-width=\"1\"/><polygon points=\"142.0,32.0 274.0,32.0 274.0,120.0 142.0,120.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"54.0\" y=\"139.8\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">I</text><text x=\"208.0\" y=\"139.8\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">II</text></svg>",
+    "figura_descricao": "Malha quadriculada com dois retângulos: o I tem 2 quadradinhos de comprimento e 4 de altura; o II tem 6 quadradinhos de comprimento e 4 de altura."
+  },
+  {
+    "chave": "q203",
+    "id": "N5-MT-203",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Uma partida de vôlei muito disputada durou 150 minutos.",
+    "enunciado": "Quanto tempo durou a partida, em horas?",
+    "alternativas": [
+      "2 horas e 50 minutos",
+      "1 hora e 50 minutos",
+      "15 horas",
+      "2 horas e meia"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D8 (nível 7). 150 minutos = 120 + 30 minutos = 2 horas e meia (D). B usa 100 minutos por hora. C usa 10 minutos por hora. A lê o 50 como minutos depois de 2 horas."
+  },
+  {
+    "chave": "q204",
+    "id": "N5-MT-204",
+    "componente": "MT",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D8",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Um filme começa e termina no mesmo dia e dura 90 minutos.",
+    "enunciado": "Quanto tempo dura o filme, em horas?",
+    "alternativas": [
+      "9 horas",
+      "1 hora e 90 minutos",
+      "1 hora e meia",
+      "1 hora e 9 minutos"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D8 (nível 7). 90 minutos = 60 + 30 minutos = 1 hora e meia (C). B não converte os minutos. A usa 10 minutos por hora. D lê 90 como 1 hora e 9 minutos."
+  }
+]

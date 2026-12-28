@@ -10,25 +10,25 @@ Gerado em 28/12/2026 a partir do banco local, com `scripts/cobertura_questoes.py
 | 3º | LP | 24 | 0 | 0 | 187 | 187 |
 | 4º | MT | 28 | 0 | 0 | 206 | 206 |
 | 4º | LP | 27 | 0 | 0 | 211 | 211 |
-| 5º | MT | 28 | 7 | 7 | 277 | 190 |
-| 5º | LP | 15 | 6 | 9 | 179 | 80 |
+| 5º | MT | 28 | 0 | 0 | 291 | 204 |
+| 5º | LP | 15 | 0 | 0 | 195 | 96 |
 | 6º | MT | 34 | 0 | 0 | 261 | 261 |
 | 6º | LP | 23 | 0 | 0 | 184 | 184 |
 | 7º | MT | 34 | 0 | 0 | 252 | 252 |
 | 7º | LP | 20 | 0 | 0 | 160 | 160 |
 | 8º | MT | 27 | 0 | 0 | 211 | 211 |
 | 8º | LP | 20 | 0 | 0 | 160 | 160 |
-| 9º | MT | 37 | 7 | 10 | 1 074 | 241 |
-| 9º | LP | 21 | 21 | 113 | 1 023 | 0 |
+| 9º | MT | 37 | 0 | 0 | 1 090 | 257 |
+| 9º | LP | 21 | 0 | 0 | 1 136 | 113 |
 
 ## Leitura
 
 - Anos leves (3º, 4º, 6º, 7º, 8º): todos os descritores com a meta de questões distintas e os níveis cobertos (R5). Quinzenas ligadas e conferidas (`montar_quinzenas.py --conferir` sem diferença).
-- Anos de prova, MT 9º, MT 5º e LP 5º: todos os descritores têm 8 ou mais questões distintas. As 26 que faltam (10 + 7 + 9) são só de distribuição pelos níveis da escala do Saeb: o juiz mudou o nível de questões escritas para esses níveis. Elas não foram declaradas lacuna (nenhuma foi reprovada 3 vezes), então **o P7 ainda não fecha**.
-  - MT 9º: D20 n2 ×3, D34 n4 ×2, D26 n6, D29 n7, D11 n5, D14 n6, D37 n3. Proposta pendente: tirar D20 n2 e D34 n4 de `niveis.json`, porque a escala não cita a habilidade nesses níveis.
-  - MT 5º: D14 n4, D17 n8, D19 n4, D1 n4, D2 n4, D5 n5, D8 n7.
-  - LP 5º: D1 n5, D4 n4 e n8, D12 n6 ×2, D5 n4, D9 n3 ×2, D14 n6.
-- LP 9º: tarefa 11a, deixada para o fim por decisão de 28/12. Faltam 113, só para cobrir níveis, porque o banco já tem 1 023 questões ativas.
+- Anos de prova: **P7 atendido** (28/12, rodada final). Todos os descritores com 8 ou mais distintas e todos os níveis da faixa cobertos.
+  - `niveis.json`: D20 do MT 9º passou de 2–4 para 3–4 e D34 de 4–6 para 5–6 (ok do Thiago), porque a escala não cita essas habilidades abaixo do N3 e do N5.
+  - Por nível: MT 9º `9ano/cob-10-mt` (N9-MT-242..257, 16), MT 5º `5ano/cob-08-mt` (N5-MT-191..204, 14), LP 5º `5ano/cob-04-lp` (N5-LP-081..096, 16). Duas candidatas por vaga, para o caso de o juiz mudar o nível.
+  - LP 9º (tarefa 11a): `9ano/cob-01..05-lp` (N9-LP-001..113), 113 questões, cada uma com texto próprio; 6 com tirinha ou charge em SVG.
+  - Resolução cega certa em todas; ajustes do juiz aplicados (alternativa correta mais longa, nível baixo para a faixa, distratores fracos, nota com letra trocada pelo embaralhador).
 
 ## Testes
 

@@ -138,28 +138,26 @@
   {
    "codigo": "D20",
    "texto": "Resolver problema com números inteiros envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
-   "total": 77,
-   "distintas": 69,
+   "total": 80,
+   "distintas": 72,
    "com_figura": 0,
    "niveis": {
     "3": 67,
-    "4": 2
+    "4": 5
    },
    "meta": 8,
    "alvo": [
-    2,
-    2,
-    2,
+    3,
     3,
     3,
     3,
     4,
+    4,
+    4,
     4
    ],
-   "faltam_niveis": {
-    "2": 3
-   },
-   "faltam": 3,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -413,13 +411,13 @@
   {
    "codigo": "D26",
    "texto": "Resolver problema com números racionais envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
-   "total": 9,
-   "distintas": 9,
+   "total": 11,
+   "distintas": 11,
    "com_figura": 0,
    "niveis": {
     "4": 1,
     "5": 2,
-    "6": 2,
+    "6": 4,
     "7": 4
    },
    "meta": 8,
@@ -433,10 +431,8 @@
     7,
     7
    ],
-   "faltam_niveis": {
-    "6": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": []
@@ -524,15 +520,15 @@
   {
    "codigo": "D29",
    "texto": "Resolver problema que envolva variação proporcional, direta ou inversa, entre grandezas.",
-   "total": 79,
-   "distintas": 71,
+   "total": 81,
+   "distintas": 73,
    "com_figura": 0,
    "niveis": {
     "3": 1,
     "4": 1,
     "5": 2,
     "6": 1,
-    "7": 1,
+    "7": 3,
     "8": 65
    },
    "meta": 8,
@@ -546,10 +542,8 @@
     8,
     8
    ],
-   "faltam_niveis": {
-    "7": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -734,29 +728,27 @@
   {
    "codigo": "D34",
    "texto": "Identificar um sistema de equações do 1º grau que expressa um problema.",
-   "total": 11,
-   "distintas": 11,
+   "total": 14,
+   "distintas": 14,
    "com_figura": 0,
    "niveis": {
     "4": 1,
     "5": 8,
-    "6": 2
+    "6": 5
    },
    "meta": 8,
    "alvo": [
-    4,
-    4,
-    4,
+    5,
     5,
     5,
     5,
     6,
+    6,
+    6,
     6
    ],
-   "faltam_niveis": {
-    "4": 2
-   },
-   "faltam": 2,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": []
@@ -1157,11 +1149,11 @@
   {
    "codigo": "D11",
    "texto": "Reconhecer círculo/circunferência, seus elementos e algumas de suas relações.",
-   "total": 8,
-   "distintas": 8,
-   "com_figura": 3,
+   "total": 10,
+   "distintas": 10,
+   "com_figura": 4,
    "niveis": {
-    "5": 2,
+    "5": 4,
     "6": 4,
     "7": 2
    },
@@ -1176,10 +1168,8 @@
     7,
     7
    ],
-   "faltam_niveis": {
-    "5": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": true,
    "na_quinzena": false,
    "repetidas": []
@@ -1264,12 +1254,12 @@
   {
    "codigo": "D14",
    "texto": "Resolver problema envolvendo noções de volume.",
-   "total": 11,
-   "distintas": 9,
-   "com_figura": 5,
+   "total": 13,
+   "distintas": 11,
+   "com_figura": 7,
    "niveis": {
     "5": 4,
-    "6": 2,
+    "6": 4,
     "7": 3
    },
    "meta": 8,
@@ -1283,10 +1273,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "6": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": true,
    "na_quinzena": false,
    "repetidas": [
@@ -1448,12 +1436,12 @@
   {
    "codigo": "D37",
    "texto": "Associar informações apresentadas em listas e/ou tabelas simples aos gráficos que as representam e vice-versa.",
-   "total": 21,
-   "distintas": 13,
-   "com_figura": 13,
+   "total": 23,
+   "distintas": 15,
+   "com_figura": 15,
    "niveis": {
     "2": 10,
-    "3": 3
+    "3": 5
    },
    "meta": 8,
    "alvo": [
@@ -1466,10 +1454,8 @@
     3,
     3
    ],
-   "faltam_niveis": {
-    "3": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": true,
    "na_quinzena": false,
    "repetidas": [
@@ -1497,5 +1483,5 @@
   }
  ],
  "fora_da_base": [],
- "faltam": 10
+ "faltam": 0
 }

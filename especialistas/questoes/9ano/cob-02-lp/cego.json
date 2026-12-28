@@ -1,0 +1,244 @@
+[
+ {
+  "chave": "q022",
+  "texto_base": "A praça\n\nToda tarde eu passo pela Praça da Matriz. Há bancos de madeira, um coreto e quatro ipês. Para mim, é o lugar mais bonito da cidade.",
+  "enunciado": "Qual trecho da crônica expressa uma opinião?",
+  "alternativas": [
+   "“e quatro ipês”",
+   "“Toda tarde eu passo pela Praça da Matriz”",
+   "“Há bancos de madeira, um coreto”",
+   "“é o lugar mais bonito da cidade”"
+  ]
+ },
+ {
+  "chave": "q023",
+  "texto_base": "Ponte é liberada após reforma\n\nA ponte sobre o Rio Mundaú foi liberada ontem, depois de oito meses de obras. Segundo motoristas, a reforma ficou excelente.",
+  "enunciado": "Qual trecho apresenta um fato?",
+  "alternativas": [
+   "“a reforma ficou excelente”",
+   "“A ponte foi liberada ontem”",
+   "“Segundo motoristas, ficou excelente”",
+   "“a reforma ficou ótima para todos”"
+  ]
+ },
+ {
+  "chave": "q024",
+  "texto_base": "Biblioteca reabre com acervo novo\n\nA biblioteca municipal reabriu na segunda-feira com 3 mil livros novos. O prédio ganhou rampas de acesso e uma sala de leitura para crianças. A nova sala é, sem dúvida, o espaço mais acolhedor do prédio.",
+  "enunciado": "Qual trecho expressa uma opinião?",
+  "alternativas": [
+   "“é, sem dúvida, o espaço mais acolhedor”",
+   "“reabriu na segunda-feira”",
+   "“com 3 mil livros novos”",
+   "“ganhou rampas de acesso”"
+  ]
+ },
+ {
+  "chave": "q025",
+  "texto_base": "Bicicleta na escola\n\nNa nossa cidade, 40% dos estudantes moram a menos de 2 quilômetros da escola. Mesmo assim, quase ninguém vai de bicicleta, porque não há bicicletário nem ciclovia. A prefeitura deveria construir ciclovias perto das escolas: seria a medida mais barata para melhorar a saúde dos jovens.",
+  "enunciado": "Qual trecho do artigo expressa uma opinião do autor?",
+  "alternativas": [
+   "“quase ninguém vai de bicicleta”",
+   "“40% dos estudantes moram a menos de 2 quilômetros”",
+   "“não há bicicletário nem ciclovia”",
+   "“A prefeitura deveria construir ciclovias perto das escolas”"
+  ]
+ },
+ {
+  "chave": "q026",
+  "texto_base": "Feira de agricultura familiar cresce\n\nA feira de agricultura familiar do bairro Jatiúca passou de 12 para 30 barracas em dois anos. Ela funciona aos sábados, das 6h às 12h. “É a feira com o melhor preço da cidade”, afirma a dona de casa Neide Santos, que compra lá toda semana. A associação dos feirantes calcula que 2 mil pessoas visitam a feira por sábado.",
+  "enunciado": "Qual trecho da reportagem expressa uma opinião?",
+  "alternativas": [
+   "“2 mil pessoas visitam a feira por sábado”",
+   "“passou de 12 para 30 barracas em dois anos”",
+   "“funciona aos sábados, das 6h às 12h”",
+   "“É a feira com o melhor preço da cidade”"
+  ]
+ },
+ {
+  "chave": "q027",
+  "texto_base": "Os jogos e a sala de aula\n\nUm levantamento feito em 120 escolas mostrou que turmas que usaram jogos nas aulas de Matemática tiveram média 8% maior nas provas. O resultado foi publicado neste mês pela secretaria de educação. Ele confirma o que todo bom professor já sabe: os jogos são a melhor forma de ensinar. As escolas participantes tinham, em média, 25 estudantes por turma.",
+  "enunciado": "Qual trecho é uma opinião, embora apareça no texto como se fosse uma informação comprovada?",
+  "alternativas": [
+   "“publicado neste mês pela secretaria”",
+   "“tiveram média 8% maior nas provas”",
+   "“os jogos são a melhor forma de ensinar”",
+   "“25 estudantes por turma, em média”"
+  ]
+ },
+ {
+  "chave": "q028",
+  "texto_base": "Aplicativo de transporte divide motoristas\n\nDesde janeiro, a cidade tem um aplicativo municipal de transporte por carro. A prefeitura informa que 1.200 motoristas se cadastraram. Para o sindicato dos taxistas, o aplicativo “vai acabar com a profissão”. Já a associação de moradores do bairro Benedito Bentes diz que o serviço “finalmente chegou a quem mora longe do centro”. A taxa cobrada dos motoristas é de 10% por corrida.",
+  "enunciado": "Qual alternativa contém apenas fatos?",
+  "alternativas": [
+   "O aplicativo vai acabar com a profissão de taxista.",
+   "Há 1.200 motoristas cadastrados e a taxa é de 10% por corrida.",
+   "O serviço finalmente chegou a quem mora longe do centro.",
+   "A taxa de 10% é justa para os motoristas cadastrados."
+  ]
+ },
+ {
+  "chave": "q029",
+  "texto_base": "O leão e o rato\n\nUm rato acordou um leão sem querer. O leão ia devorá-lo, mas teve pena e o soltou. Dias depois, o leão caiu numa rede de caçadores. O rato ouviu os rugidos e roeu as cordas até libertá-lo.",
+  "enunciado": "Na última frase, a palavra “libertá-lo” se refere",
+  "alternativas": [
+   "às cordas",
+   "ao rato",
+   "aos caçadores",
+   "ao leão"
+  ]
+ },
+ {
+  "chave": "q030",
+  "texto_base": "Férias\n\nNas férias de julho, fomos para o sítio do meu tio, em Viçosa. Lá não tem internet, mas tem rio, cavalo e goiaba no pé.",
+  "enunciado": "No texto, a palavra “Lá” se refere",
+  "alternativas": [
+   "ao sítio do tio",
+   "às férias de julho",
+   "ao rio do sítio",
+   "à internet"
+  ]
+ },
+ {
+  "chave": "q031",
+  "texto_base": "A pipa\n\nJoão emprestou a pipa ao irmão mais novo. O menino correu tanto que a linha arrebentou, e a pipa sumiu atrás do morro.",
+  "enunciado": "No texto, a expressão “O menino” se refere",
+  "alternativas": [
+   "a João",
+   "ao irmão mais novo",
+   "a um menino do morro",
+   "ao dono da linha"
+  ]
+ },
+ {
+  "chave": "q032",
+  "texto_base": "Diário de Ana, 12 de maio\n\nHoje a professora Regina trouxe a filha para a aula. A menina tem cinco anos e passou a manhã desenhando no quadro. Na saída, ela me deu um desenho de presente: um sol com óculos escuros. Vou guardá-lo na capa do caderno.",
+  "enunciado": "No diário, a palavra “ela”, em “ela me deu um desenho”, se refere",
+  "alternativas": [
+   "à filha da professora",
+   "à professora Regina",
+   "à própria Ana",
+   "à manhã de aula"
+  ]
+ },
+ {
+  "chave": "q033",
+  "texto_base": "Água que se perde\n\nNo Brasil, cerca de 37% da água tratada se perde antes de chegar às torneiras, por vazamentos e ligações clandestinas. Isso significa que, de cada 10 litros produzidos, quase 4 não chegam a ninguém. Reduzir essas perdas seria mais barato do que construir novas estações de tratamento.",
+  "enunciado": "No artigo, a palavra “Isso” retoma",
+  "alternativas": [
+   "a perda de 37% da água tratada",
+   "os vazamentos nas torneiras",
+   "a construção de novas estações",
+   "as ligações clandestinas de água"
+  ]
+ },
+ {
+  "chave": "q034",
+  "texto_base": "Recreio sem celular\n\nO recreio deve ser um tempo sem celular. Nesses vinte minutos, os estudantes conversam, jogam bola, fazem amigos. Com a tela na mão, cada um fica no seu canto, em silêncio.",
+  "enunciado": "Qual é a tese do texto?",
+  "alternativas": [
+   "Os estudantes jogam bola no recreio.",
+   "O recreio deve ser um tempo sem celular.",
+   "O recreio dura vinte minutos.",
+   "Com o celular, cada um fica em silêncio."
+  ]
+ },
+ {
+  "chave": "q035",
+  "texto_base": "Ler em voz alta\n\nTodo professor, de qualquer matéria, deveria ler em voz alta para a turma. A leitura em voz alta mostra como o texto soa, ensina a pontuar e aproxima quem ainda não gosta de ler.",
+  "enunciado": "A tese defendida no texto é que",
+  "alternativas": [
+   "a leitura ensina os estudantes a pontuar",
+   "todo professor deveria ler em voz alta para a turma",
+   "há estudantes que não gostam de ler",
+   "a leitura mostra como o texto soa"
+  ]
+ },
+ {
+  "chave": "q036",
+  "texto_base": "Uniforme escolar\n\nO uniforme escolar é uma boa ideia. Ele evita a competição por roupas de marca, facilita a identificação dos estudantes na rua e economiza o dinheiro das famílias.",
+  "enunciado": "Qual é a tese do texto?",
+  "alternativas": [
+   "O uniforme identifica os estudantes na rua.",
+   "O uniforme economiza o dinheiro das famílias.",
+   "Os estudantes competem por roupas de marca.",
+   "O uniforme escolar é uma boa ideia."
+  ]
+ },
+ {
+  "chave": "q037",
+  "texto_base": "As praças e a cidade\n\nNos últimos dez anos, a cidade ganhou três shoppings e perdeu duas praças, transformadas em estacionamento. No shopping, só entra quem pode pagar e só se fica enquanto se consome. Na praça, o idoso joga dominó, a criança aprende a andar de bicicleta e o vendedor de pipoca garante o sustento. Uma cidade que troca praças por estacionamentos escolhe ser um lugar de passagem, e não de convivência. Por isso, as praças que restam precisam ser protegidas por lei.",
+  "enunciado": "Qual é a tese defendida no artigo?",
+  "alternativas": [
+   "Na praça, as crianças aprendem a andar de bicicleta.",
+   "A cidade ganhou três shoppings em dez anos.",
+   "No shopping, só se fica enquanto se consome.",
+   "As praças que restam precisam ser protegidas por lei."
+  ]
+ },
+ {
+  "chave": "q038",
+  "texto_base": "Lição de casa\n\nHá quem diga que a lição de casa é coisa do passado e só cansa as crianças. É verdade que lição demais, sem sentido, desanima. Mas uma tarefa curta, que retome o que se aprendeu em aula, ajuda a memória e cria o hábito de estudar sozinho. O problema, portanto, não está na lição de casa em si, mas no excesso e na falta de propósito.",
+  "enunciado": "A tese do autor é que",
+  "alternativas": [
+   "tarefas curtas ajudam a memória e criam o hábito de estudo",
+   "a lição de casa é coisa do passado e só cansa as crianças",
+   "o problema não é a lição de casa, e sim o excesso e a falta de propósito",
+   "lição demais, sem sentido, desanima os estudantes"
+  ]
+ },
+ {
+  "chave": "q039",
+  "texto_base": "Mais árvores na escola\n\nA escola precisa plantar mais árvores no pátio. Hoje, na hora do recreio, o sol forte obriga todos a ficar apertados na pequena área coberta.",
+  "enunciado": "Qual argumento o autor usa para defender o plantio de árvores?",
+  "alternativas": [
+   "A escola tem poucas árvores frutíferas",
+   "O sol forte no pátio na hora do recreio",
+   "As árvores deixam o pátio mais bonito",
+   "O recreio deveria ser mais longo"
+  ]
+ },
+ {
+  "chave": "q040",
+  "texto_base": "Hora de dormir\n\nAdolescentes precisam dormir pelo menos oito horas por noite. Pesquisas mostram que quem dorme pouco tem mais dificuldade de concentração e de memória na escola.",
+  "enunciado": "Para defender que adolescentes durmam oito horas, o autor argumenta que",
+  "alternativas": [
+   "adolescentes gostam de dormir até tarde",
+   "dormir pouco prejudica a concentração e a memória",
+   "as aulas começam muito cedo",
+   "pesquisas sobre o sono são recentes"
+  ]
+ },
+ {
+  "chave": "q041",
+  "texto_base": "Merenda sem ultraprocessados\n\nA merenda escolar deve ter menos biscoitos recheados e mais comida de verdade. Para muitas crianças, a merenda é a principal refeição do dia. Além disso, os hábitos formados na infância tendem a durar a vida toda.",
+  "enunciado": "Qual alternativa apresenta um argumento usado para sustentar a tese?",
+  "alternativas": [
+   "Para muitas crianças, a merenda é a principal refeição do dia.",
+   "A merenda deve ter menos biscoitos recheados.",
+   "As crianças preferem biscoitos recheados.",
+   "A comida de verdade custa menos que os biscoitos."
+  ]
+ },
+ {
+  "chave": "q042",
+  "texto_base": "Leitura nas férias\n\nAs bibliotecas escolares deveriam abrir nas férias. Muitas famílias não têm dinheiro para comprar livros, e a biblioteca é, para elas, o único acesso à leitura. Além disso, estudos indicam que estudantes que não leem nas férias perdem parte do que aprenderam no ano. Há quem diga que faltariam funcionários; mas bastaria um rodízio entre os servidores da escola.",
+  "enunciado": "No texto, a frase “bastaria um rodízio entre os servidores da escola” serve para",
+  "alternativas": [
+   "apresentar a tese principal do texto",
+   "rebater uma objeção à tese do autor",
+   "mostrar um dado de pesquisa sobre leitura",
+   "explicar por que as famílias não compram livros"
+  ]
+ },
+ {
+  "chave": "q043",
+  "texto_base": "Celular e estudo\n\nProibir o celular na escola é o caminho mais fácil, mas não o melhor. O estudante de hoje vai trabalhar num mundo cheio de telas e precisa aprender a usá-las com critério, e não a fingir que elas não existem. Uma escola que só proíbe deixa essa educação para o algoritmo das redes sociais. Regras claras sobre quando e como usar o aparelho ensinam mais do que a gaveta trancada.",
+  "enunciado": "Qual argumento o autor usa para defender regras de uso no lugar da proibição?",
+  "alternativas": [
+   "Proibir o celular é o caminho mais fácil para a escola.",
+   "O estudante precisa aprender a usar as telas com critério.",
+   "Os algoritmos das redes sociais são bem planejados.",
+   "A gaveta trancada impede o uso do celular na aula."
+  ]
+ }
+]

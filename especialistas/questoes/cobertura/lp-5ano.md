@@ -3,25 +3,25 @@
 Gerado por `scripts/cobertura_questoes.py` (spec 20261228-1400). Distintas = grupos de quase iguais (similaridade > 0.8); variante que passou no portão conta como distinta.
 
 - Descritores na base: 15; com questão: 15; sem questão: 0
-- Abaixo da meta: 6; questões a escrever: **9**
+- Abaixo da meta: 0; questões a escrever: **0**
 
 | Descritor | Total | Distintas | Com figura | Níveis cobertos | Meta | Faltam | Níveis que faltam |
 | --- | ---: | ---: | ---: | --- | ---: | ---: | --- |
-| D1 | 14 | 12 | 0 | 1×3 2×3 3×3 4 6 7 | 8 | 1 | 5 |
+| D1 | 16 | 14 | 0 | 1×3 2×3 3×3 4 5×2 6 7 | 8 | 0 | — |
 | D3 | 9 | 8 | 0 | 3×3 4×3 5 6 | 8 | 0 | — |
-| D4 | 13 | 11 | 0 | 2×4 3 5 6×4 7 | 8 | 2 | 4 8 |
+| D4 | 17 | 15 | 0 | 2×4 3 4×2 5 6×4 7 8×2 | 8 | 0 | — |
 | D6 | 12 | 11 | 0 | 1×3 2 3 4 5×2 6 7 8 | 8 | 0 | — |
 | D11 | 13 | 11 | 0 | 4×2 5×3 6 7 8 9×3 | 8 | 0 | — |
 | D2 | 13 | 11 | 0 | 1×2 2 3 4×3 5 6 7 8 | 8 | 0 | — |
 | D7 | 14 | 12 | 0 | 1×3 2 3 4 5 6 7 8×3 | 8 | 0 | — |
 | D8 | 13 | 11 | 0 | 3×3 4×2 5 6 7 8×3 | 8 | 0 | — |
-| D12 | 12 | 10 | 0 | 5×5 7 8 9×3 | 8 | 2 | 6×2 |
-| D5 (figura) | 11 | 8 | 5 | 2×2 3×2 5 6×2 7 | 8 | 1 | 4 |
-| D9 | 12 | 10 | 0 | 2×5 4 5 6×3 | 8 | 2 | 3×2 |
+| D12 | 15 | 13 | 0 | 5×5 6×3 7 8 9×3 | 8 | 0 | — |
+| D5 (figura) | 13 | 10 | 7 | 2×2 3×2 4×2 5 6×2 7 | 8 | 0 | — |
+| D9 | 15 | 13 | 0 | 2×5 3×3 4 5 6×3 | 8 | 0 | — |
 | D15 | 10 | 9 | 0 | 4 5 6×2 7×3 8×2 | 8 | 0 | — |
 | D10 | 12 | 11 | 0 | 3×3 4×3 5×3 6×2 | 8 | 0 | — |
 | D13 | 9 | 8 | 0 | 4×3 5×3 6 7 | 8 | 0 | — |
-| D14 | 12 | 10 | 0 | 4×4 5×2 7×3 8 | 8 | 1 | 6 |
+| D14 | 14 | 12 | 0 | 4×4 5×2 6×2 7×3 8 | 8 | 0 | — |
 
 ## Quase iguais contadas uma vez
 

@@ -3,14 +3,15 @@
   {
    "codigo": "D1",
    "texto": "Localizar informações explícitas em um texto.",
-   "total": 14,
-   "distintas": 12,
+   "total": 16,
+   "distintas": 14,
    "com_figura": 0,
    "niveis": {
     "1": 3,
     "2": 3,
     "3": 3,
     "4": 1,
+    "5": 2,
     "6": 1,
     "7": 1
    },
@@ -25,10 +26,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "5": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -79,15 +78,17 @@
   {
    "codigo": "D4",
    "texto": "Inferir uma informação implícita em um texto.",
-   "total": 13,
-   "distintas": 11,
+   "total": 17,
+   "distintas": 15,
    "com_figura": 0,
    "niveis": {
     "2": 4,
     "3": 1,
+    "4": 2,
     "5": 1,
     "6": 4,
-    "7": 1
+    "7": 1,
+    "8": 2
    },
    "meta": 8,
    "alvo": [
@@ -100,11 +101,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "4": 1,
-    "8": 1
-   },
-   "faltam": 2,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -323,11 +321,12 @@
   {
    "codigo": "D12",
    "texto": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios etc.",
-   "total": 12,
-   "distintas": 10,
+   "total": 15,
+   "distintas": 13,
    "com_figura": 0,
    "niveis": {
     "5": 5,
+    "6": 3,
     "7": 1,
     "8": 1,
     "9": 3
@@ -343,10 +342,8 @@
     8,
     9
    ],
-   "faltam_niveis": {
-    "6": 2
-   },
-   "faltam": 2,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -363,12 +360,13 @@
   {
    "codigo": "D5",
    "texto": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, fotos etc.).",
-   "total": 11,
-   "distintas": 8,
-   "com_figura": 5,
+   "total": 13,
+   "distintas": 10,
+   "com_figura": 7,
    "niveis": {
     "2": 2,
     "3": 2,
+    "4": 2,
     "5": 1,
     "6": 2,
     "7": 1
@@ -384,10 +382,8 @@
     6,
     7
    ],
-   "faltam_niveis": {
-    "4": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": true,
    "na_quinzena": false,
    "repetidas": [
@@ -408,11 +404,12 @@
   {
    "codigo": "D9",
    "texto": "Identificar a finalidade de textos de diferentes gêneros.",
-   "total": 12,
-   "distintas": 10,
+   "total": 15,
+   "distintas": 13,
    "com_figura": 0,
    "niveis": {
     "2": 5,
+    "3": 3,
     "4": 1,
     "5": 1,
     "6": 3
@@ -428,10 +425,8 @@
     5,
     6
    ],
-   "faltam_niveis": {
-    "3": 2
-   },
-   "faltam": 2,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -551,12 +546,13 @@
   {
    "codigo": "D14",
    "texto": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações.",
-   "total": 12,
-   "distintas": 10,
+   "total": 14,
+   "distintas": 12,
    "com_figura": 0,
    "niveis": {
     "4": 4,
     "5": 2,
+    "6": 2,
     "7": 3,
     "8": 1
    },
@@ -571,10 +567,8 @@
     7,
     8
    ],
-   "faltam_niveis": {
-    "6": 1
-   },
-   "faltam": 1,
+   "faltam_niveis": {},
+   "faltam": 0,
    "pede_figura": false,
    "na_quinzena": false,
    "repetidas": [
@@ -590,5 +584,5 @@
   }
  ],
  "fora_da_base": [],
- "faltam": 9
+ "faltam": 0
 }

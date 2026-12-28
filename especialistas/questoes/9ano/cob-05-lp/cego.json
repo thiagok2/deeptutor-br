@@ -1,0 +1,310 @@
+[
+ {
+  "chave": "q086",
+  "texto_base": "Bilhete\n\nQuerida vovó,\nobrigada pelo bolo de milho! Comi três pedaços antes do almoço, mas não conta para a mamãe.\nBeijos da sua neta,\nIsa",
+  "enunciado": "A quem o bilhete é dirigido?",
+  "alternativas": [
+   "À mãe de Isa",
+   "À avó de Isa",
+   "À própria Isa",
+   "A uma amiga de Isa"
+  ]
+ },
+ {
+  "chave": "q087",
+  "texto_base": "Mensagem\n\nE aí, Léo! Tô chegando aí em dez minutos. A gente passa na padaria e depois vai pro jogo, beleza? Leva a bola!",
+  "enunciado": "As expressões “E aí”, “Tô” e “beleza” mostram que a mensagem foi escrita",
+  "alternativas": [
+   "para um cliente, em linguagem comercial",
+   "para um professor, em linguagem formal",
+   "para um jornal, em linguagem jornalística",
+   "para um amigo, em linguagem informal"
+  ]
+ },
+ {
+  "chave": "q088",
+  "texto_base": "Fala de personagem\n\n— Oxente, mainha! Vixe, que a chuva chegou mais cedo e eu deixei as roupas no varal!",
+  "enunciado": "As palavras “Oxente”, “mainha” e “Vixe” indicam que quem fala é, provavelmente,",
+  "alternativas": [
+   "uma pessoa do Sul",
+   "uma pessoa do Nordeste",
+   "um locutor de rádio",
+   "um estrangeiro aprendendo português"
+  ]
+ },
+ {
+  "chave": "q089",
+  "texto_base": "Lagarta ameaça plantações\n\nPesquisadores da Embrapa identificaram, no Agreste, um surto de Spodoptera frugiperda, a lagarta-do-cartucho. A espécie se alimenta principalmente do milho e pode reduzir a produtividade das lavouras em até 34%. Segundo os técnicos, o controle biológico, com o uso de inimigos naturais da praga, tem apresentado eficácia comprovada.",
+  "enunciado": "Qual trecho mostra uma marca da linguagem científica usada na reportagem?",
+  "alternativas": [
+   "“Spodoptera frugiperda”",
+   "“Pesquisadores da Embrapa”",
+   "“no Agreste”",
+   "“Segundo os técnicos”"
+  ]
+ },
+ {
+  "chave": "q090",
+  "texto_base": "Ofício\n\nExcelentíssimo Senhor Prefeito,\n\nOs estudantes do Grêmio da Escola Municipal Aurélio Buarque vêm, respeitosamente, solicitar a Vossa Excelência a reforma da quadra poliesportiva, interditada desde março.\n\nAtenciosamente,\nGrêmio Estudantil",
+  "enunciado": "As expressões “Excelentíssimo Senhor” e “Vossa Excelência” mostram que",
+  "alternativas": [
+   "o prefeito escreveu o texto para os estudantes do grêmio",
+   "os estudantes são amigos muito próximos do prefeito",
+   "o texto se dirige, formalmente, a uma autoridade",
+   "o texto é uma conversa informal entre colegas de escola"
+  ]
+ },
+ {
+  "chave": "q091",
+  "texto_base": "Letra de canção\n\nNóis vai pra roça cedinho,\nantes do galo cantá,\no fumo tá no ranchinho,\na enxada tá no lugá.",
+  "enunciado": "Na canção, “Nóis vai” e “cantá” são marcas que",
+  "alternativas": [
+   "indicam que a canção foi escrita para crianças",
+   "mostram erros que o compositor não percebeu",
+   "caracterizam o modo de falar de um locutor do campo",
+   "revelam uma linguagem técnica da agricultura"
+  ]
+ },
+ {
+  "chave": "q092",
+  "texto_base": "Anedota\n\nO paciente chega ao consultório:\n— Doutor, toda vez que tomo café sinto uma pontada no olho.\n— Já experimentou tirar a colher da xícara?",
+  "enunciado": "O humor da anedota está no fato de",
+  "alternativas": [
+   "o médico não saber tratar dores no olho",
+   "a dor ter uma causa boba, que ele não notou",
+   "o café fazer mal para a visão",
+   "o paciente tomar café em excesso"
+  ]
+ },
+ {
+  "chave": "q093",
+  "texto_base": "Anedota\n\nNa porta de um brechó, um cartaz dizia: “Vendem-se roupas de criança usadas.” Um menino leu, parou e comentou com a mãe:\n— Coitadas das crianças!",
+  "enunciado": "O humor do texto vem",
+  "alternativas": [
+   "da ambiguidade da frase do cartaz",
+   "do preço alto das roupas do brechó",
+   "da tristeza das crianças do brechó",
+   "do erro de ortografia do cartaz"
+  ]
+ },
+ {
+  "chave": "q094",
+  "texto_base": "O vizinho pontual\n\nMeu vizinho é um homem pontual. Toda sexta-feira, às onze da noite em ponto, começa a furar a parede. Às onze e meia, liga o liquidificador. À meia-noite, chama o cachorro aos gritos. Nunca falhou. Admiro tanta disciplina, sobretudo às sextas, quando tento dormir.",
+  "enunciado": "Na crônica, a palavra “pontual” e a frase “Admiro tanta disciplina” são usadas com sentido",
+  "alternativas": [
+   "irônico, para criticar o barulho do vizinho",
+   "literal, para elogiar a organização do vizinho",
+   "triste, para lamentar a solidão do vizinho",
+   "neutro, para descrever a rotina do bairro"
+  ]
+ },
+ {
+  "chave": "q095",
+  "texto_base": "Atraso\n\nO estagiário entrou na sala às onze da manhã, com a camisa amarrotada. A chefe olhou o relógio e sorriu:\n— Que bom que você veio! Ainda dá tempo de almoçar com a gente.",
+  "enunciado": "A fala da chefe deve ser entendida como",
+  "alternativas": [
+   "uma crítica irônica ao atraso",
+   "um convite sincero para o almoço",
+   "um elogio à roupa do estagiário",
+   "uma desculpa por ter chegado atrasada"
+  ]
+ },
+ {
+  "chave": "q096",
+  "texto_base": "Previsão\n\nO jornal da manhã garantiu: “Sol o dia inteiro, sem chance de chuva.” Deixei o guarda-chuva em casa. Às três da tarde, entrei no escritório encharcado até as meias e disse ao colega:\n— A meteorologia acertou de novo.",
+  "enunciado": "A fala do narrador no final do texto produz efeito de",
+  "alternativas": [
+   "dúvida, porque ele não viu a previsão",
+   "elogio, porque a previsão foi correta",
+   "alerta, porque vai chover amanhã",
+   "ironia, porque a previsão falhou"
+  ]
+ },
+ {
+  "chave": "q097",
+  "texto_base": "Mar\n\nQue imenso é o mar!\nQue azul, que brilho, que vento!\nFiquei parado a olhar\no mar entrando em mim por dentro.",
+  "enunciado": "No poema, os pontos de exclamação expressam",
+  "alternativas": [
+   "o encantamento diante do mar",
+   "uma pergunta sobre o tamanho do mar",
+   "uma ordem para olhar o mar",
+   "o fim da viagem ao mar"
+  ]
+ },
+ {
+  "chave": "q098",
+  "texto_base": "(Fragmento de romance)\n\nO trem parou na estação vazia. Carolina desceu com a mala e olhou em volta.\n— Tem alguém aí? — perguntou, baixinho.\nNinguém respondeu.",
+  "enunciado": "No fragmento, os travessões servem para",
+  "alternativas": [
+   "mostrar uma enumeração de objetos",
+   "indicar a fala da personagem",
+   "separar o título do texto",
+   "marcar uma pausa do narrador"
+  ]
+ },
+ {
+  "chave": "q099",
+  "texto_base": "A porta\n\nEra meia-noite. Marina ouviu passos no corredor. A maçaneta girou devagar... devagar... A porta se abriu e...\nEra o gato, que tinha aprendido a pular na maçaneta.",
+  "enunciado": "No conto, as reticências criam um efeito de",
+  "alternativas": [
+   "pressa de quem corre no corredor",
+   "alegria pela chegada do gato",
+   "dúvida sobre a hora da noite",
+   "suspense antes da revelação"
+  ]
+ },
+ {
+  "chave": "q100",
+  "texto_base": "Reunião\n\nO síndico anunciou que a “pequena” reforma do prédio ia durar só oito meses e custar apenas o dobro do previsto.",
+  "enunciado": "As aspas em “pequena” indicam que o narrador",
+  "alternativas": [
+   "acha a reforma curta e barata",
+   "está citando a fala de outro morador",
+   "não considera a reforma pequena",
+   "quer destacar o nome da reforma"
+  ]
+ },
+ {
+  "chave": "q101",
+  "texto_base": "Mudança\n\nCaixas, sacolas, panelas, livros, sapatos sem par, brinquedos esquecidos, cartas antigas, um vaso rachado, a bicicleta sem pneu: a casa inteira cabia num caminhão, e mesmo assim parecia não caber em lugar nenhum.",
+  "enunciado": "No trecho, a sequência de palavras separadas por vírgulas produz o efeito de",
+  "alternativas": [
+   "acúmulo, mostrando a quantidade de coisas da mudança",
+   "dúvida, mostrando que o narrador esqueceu objetos",
+   "ordem, mostrando como as caixas foram arrumadas",
+   "pausa, mostrando que o caminhão estava parado"
+  ]
+ },
+ {
+  "chave": "q102",
+  "texto_base": "O almoço de domingo\n\nVovó serviu a lasanha (a mesma de todo domingo, há quarenta anos) e esperou os elogios. Ninguém ousou comentar que estava salgada.",
+  "enunciado": "No trecho, os parênteses são usados para",
+  "alternativas": [
+   "indicar a fala da avó durante o almoço de domingo",
+   "inserir um comentário do narrador sobre o prato",
+   "separar o nome do prato do restante da frase",
+   "mostrar uma pergunta que foi feita aos netos"
+  ]
+ },
+ {
+  "chave": "q103",
+  "texto_base": "Lembrança\n\nA casinha da minha avó tinha janelas azuis e uma cadeira de balanço na varanda.",
+  "enunciado": "O uso de “casinha” no texto expressa, principalmente,",
+  "alternativas": [
+   "que a casa era muito pequena",
+   "carinho pela casa da avó",
+   "que a casa era de brinquedo",
+   "desprezo pela casa da avó"
+  ]
+ },
+ {
+  "chave": "q104",
+  "texto_base": "Verão\n\nQue calorão fez ontem! Ninguém aguentou ficar dentro de casa.",
+  "enunciado": "A palavra “calorão” indica",
+  "alternativas": [
+   "um frio inesperado",
+   "um calor agradável",
+   "um tempo nublado",
+   "um calor muito forte"
+  ]
+ },
+ {
+  "chave": "q105",
+  "texto_base": "Feriado\n\nNo feriado, milhares de turistas invadiram as praias do litoral norte. Não sobrou lugar nem para estender uma toalha.",
+  "enunciado": "Na notícia, o uso do verbo “invadiram” sugere que",
+  "alternativas": [
+   "as praias estavam fechadas",
+   "os turistas atacaram os moradores",
+   "os turistas entraram sem pagar",
+   "chegaram turistas demais às praias"
+  ]
+ },
+ {
+  "chave": "q106",
+  "texto_base": "Rotina\n\nTodo dia, a mesma batalha: o ônibus lotado, o empurra-empurra na porta, o motorista que freia sem aviso. Chego ao trabalho já cansado.",
+  "enunciado": "No texto, a palavra “batalha” foi escolhida para",
+  "alternativas": [
+   "dizer que o ônibus é muito rápido",
+   "indicar que há brigas dentro do ônibus",
+   "mostrar que o narrador é um soldado",
+   "realçar a dificuldade de usar o ônibus"
+  ]
+ },
+ {
+  "chave": "q107",
+  "texto_base": "Espera\n\nNa rodoviária, a menina esperou. Esperou o ônibus das seis, esperou o das sete, esperou o último, das dez. O pai não veio.",
+  "enunciado": "No texto, a repetição do verbo “esperar” produz o efeito de",
+  "alternativas": [
+   "indicar que a menina gostava de ônibus",
+   "mostrar a espera longa e inútil da menina",
+   "mostrar que os ônibus estavam atrasados",
+   "indicar que o pai chegou no último ônibus"
+  ]
+ },
+ {
+  "chave": "q108",
+  "texto_base": "Noturno\n\nA cidade fecha os olhos devagar,\napaga as janelas uma a uma,\ne o rio, cansado de correr,\ndeita-se na cama da lua.",
+  "enunciado": "No poema, expressões como “a cidade fecha os olhos” e “o rio, cansado de correr” produzem efeito de",
+  "alternativas": [
+   "oposição, mostrando que o rio e a cidade se odeiam",
+   "comparação, mostrando que a cidade é parecida com o rio",
+   "exagero, mostrando que a cidade é muito grande",
+   "personificação, dando ações humanas à cidade e ao rio"
+  ]
+ },
+ {
+  "chave": "q109",
+  "texto_base": "História em quadrinhos (descrição)\n\nO menino vê o cachorro correndo para a rua movimentada e grita: “VOLTA AQUI, TOTÓ!”",
+  "enunciado": "As letras maiúsculas na fala do menino indicam que ele",
+  "alternativas": [
+   "está cantando",
+   "está cochichando",
+   "está lendo uma placa",
+   "está gritando"
+  ]
+ },
+ {
+  "chave": "q110",
+  "texto_base": "Tirinha (descrição)\n\nA mãe anuncia que o passeio ao parque foi cancelado por causa da chuva. A filha responde: “Nããããão!”",
+  "enunciado": "A repetição da letra “ã” em “Nããããão” serve para",
+  "alternativas": [
+   "mostrar que a menina não sabe escrever",
+   "alongar o som e mostrar a decepção",
+   "indicar que a menina está com sono",
+   "representar o barulho da chuva"
+  ]
+ },
+ {
+  "chave": "q111",
+  "texto_base": "Comentário esportivo\n\nQue jogaço! O time virou o placar nos acréscimos, e a torcida não parou de cantar até o apito final.",
+  "enunciado": "O sufixo de “jogaço” dá à palavra o sentido de",
+  "alternativas": [
+   "um jogo sem graça",
+   "um jogo muito longo",
+   "um jogo violento",
+   "um jogo excelente"
+  ]
+ },
+ {
+  "chave": "q112",
+  "texto_base": "História em quadrinhos (descrição)\n\nDepois do treino, o goleiro se joga no banco e diz: “Tô morrrto... nem consigo levantá o braço.”",
+  "enunciado": "As grafias “Tô”, “morrrto” e “levantá” foram usadas para",
+  "alternativas": [
+   "imitar a fala cansada e informal do goleiro",
+   "corrigir o modo de falar do goleiro",
+   "mostrar que o goleiro é estrangeiro",
+   "indicar que o texto é uma notícia formal"
+  ]
+ },
+ {
+  "chave": "q113",
+  "texto_base": "Poema\n\nDe manhã, a amanhecência\nentra pela fresta da janela\ne acorda os móveis da sala,\num por um, com dedos de luz.",
+  "enunciado": "A palavra “amanhecência”, que não existe no dicionário, foi usada no poema para",
+  "alternativas": [
+   "criar uma imagem nova e poética do amanhecer",
+   "corrigir um erro na palavra “amanhecer”",
+   "dar o nome de um lugar onde o sol nasce",
+   "indicar a hora exata em que o sol nasce"
+  ]
+ }
+]

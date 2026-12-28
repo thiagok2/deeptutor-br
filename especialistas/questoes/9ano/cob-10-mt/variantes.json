@@ -1,0 +1,316 @@
+[
+  {
+    "chave": "q242",
+    "id": "N9-MT-242",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Às 6 horas, a temperatura numa cidade da serra era de −4 °C. Até as 10 horas, a temperatura caiu 3 °C a cada hora.",
+    "enunciado": "Qual era a temperatura às 10 horas?",
+    "alternativas": [
+      "8 °C",
+      "−7 °C",
+      "−16 °C",
+      "−12 °C"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D20 (nível 4). De 6 h às 10 h são 4 horas; a queda total é 4 × 3 = 12 graus; −4 − 12 = −16 graus (C). B considera só uma hora de queda. A soma a queda (−4 + 12). D usa só a queda, sem a temperatura inicial."
+  },
+  {
+    "chave": "q243",
+    "id": "N9-MT-243",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "A conta de Rita estava com saldo de −120 reais. Ela fez 3 depósitos de 50 reais e depois pagou uma conta de 80 reais.",
+    "enunciado": "Qual ficou sendo o saldo da conta?",
+    "alternativas": [
+      "−50 reais",
+      "50 reais",
+      "110 reais",
+      "−350 reais"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D20 (nível 4). −120 + 3 × 50 − 80 = −120 + 150 − 80 = −50 reais (A). B ignora o sinal do resultado. C soma o pagamento em vez de subtrair. D trata os depósitos como saídas."
+  },
+  {
+    "chave": "q244",
+    "id": "N9-MT-244",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D20",
+    "nivel": 4,
+    "bloom": "APLICAR",
+    "texto_base": "Num jogo, cada acerto vale +5 pontos e cada erro vale −3 pontos. Caio acertou 4 perguntas e errou 9.",
+    "enunciado": "Com quantos pontos Caio terminou o jogo?",
+    "alternativas": [
+      "−7",
+      "7",
+      "47",
+      "−47"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D20 (nível 4). Acertos: 4 × 5 = 20; erros: 9 × (−3) = −27; total: 20 − 27 = −7 (A). B esquece o sinal negativo. C soma os pontos dos erros como positivos. D trata os acertos também como negativos."
+  },
+  {
+    "chave": "q245",
+    "id": "N9-MT-245",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Uma receita de bolo usa 3/4 de xícara de açúcar. Ana vai fazer duas receitas e meia.",
+    "enunciado": "Quantas xícaras de açúcar Ana vai usar?",
+    "alternativas": [
+      "1 1/2",
+      "1 7/8",
+      "2 1/4",
+      "3 1/4"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D26 (nível 6). 3/4 × 5/2 = 15/8 = 1 7/8 xícara (B). A conta só duas receitas (3/4 × 2). C conta três receitas. D soma 3/4 com 2 1/2 em vez de multiplicar."
+  },
+  {
+    "chave": "q246",
+    "id": "N9-MT-246",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D26",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "Paulo comprou 2,5 kg de carne a R$ 38,40 o quilo e pagou com uma nota de R$ 100,00.",
+    "enunciado": "Quanto Paulo recebeu de troco?",
+    "alternativas": [
+      "R$ 61,60",
+      "R$ 4,00",
+      "R$ 23,20",
+      "R$ 19,36"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D26 (nível 6). 2,5 × 38,40 = 96,00; troco: 100,00 − 96,00 = 4,00 (B). A desconta só um quilo. C desconta só dois quilos. D calcula o meio quilo como 3,84 em vez de 19,20."
+  },
+  {
+    "chave": "q247",
+    "id": "N9-MT-247",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Para pintar 6 m² de parede, um pintor gasta 2,4 kg de tinta. A quantidade de tinta é proporcional à área pintada.",
+    "enunciado": "Quantos quilos de tinta ele gasta para pintar 15 m²?",
+    "alternativas": [
+      "6 kg",
+      "37,5 kg",
+      "11,4 kg",
+      "5 kg"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D29 (nível 7). Cada metro quadrado gasta 2,4 ÷ 6 = 0,4 kg; para 15 m²: 15 × 0,4 = 6 kg (A). B inverte a razão (15 × 6 ÷ 2,4). C soma a diferença de área à tinta (2,4 + 9). D erra a razão por metro quadrado."
+  },
+  {
+    "chave": "q248",
+    "id": "N9-MT-248",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D29",
+    "nivel": 7,
+    "bloom": "APLICAR",
+    "texto_base": "Com 5 litros de combustível, um carro percorre 62 km. A distância percorrida é proporcional ao combustível gasto.",
+    "enunciado": "Quantos quilômetros esse carro percorre com 18 litros?",
+    "alternativas": [
+      "248 km",
+      "75 km",
+      "186 km",
+      "223,2 km"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D29 (nível 7). Por litro, o carro faz 62 ÷ 5 = 12,4 km; com 18 litros: 18 × 12,4 = 223,2 km (D). B soma a diferença de litros à distância (62 + 13). C multiplica por 3, como se fossem 15 litros. A multiplica por 4, como se fossem 20 litros."
+  },
+  {
+    "chave": "q249",
+    "id": "N9-MT-249",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Num estacionamento há carros e motos, ao todo 30 veículos e 100 rodas. Chame de x o número de carros e de y o número de motos.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "x + y = 30 e 4x + 2y = 100",
+      "x + y = 100 e 4x + 2y = 30",
+      "x + y = 30 e 2x + 4y = 100",
+      "x + y = 30 e 6xy = 100"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D34 (nível 6). Veículos: x + y = 30; rodas: carro tem 4 e moto tem 2, então 4x + 2y = 100 (A). B troca o total de veículos com o de rodas. C troca as rodas de carro e de moto. D multiplica as variáveis."
+  },
+  {
+    "chave": "q250",
+    "id": "N9-MT-250",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Três cadernos e duas canetas custam juntos R$ 31,00. Um caderno custa R$ 7,00 a mais que uma caneta. Chame de c o preço do caderno e de p o preço da caneta.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "2c + 3p = 31 e c = p + 7",
+      "3c + 2p = 31 e p = c + 7",
+      "3c + 2p = 31 e c = p + 7",
+      "3c + 2p = 31 e c = 7p"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D34 (nível 6). O total dá 3c + 2p = 31, e o caderno é R$ 7 mais caro: c = p + 7 (C). B põe os 7 reais a mais na caneta. A troca as quantidades. D transforma \"7 a mais\" em \"7 vezes\"."
+  },
+  {
+    "chave": "q251",
+    "id": "N9-MT-251",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D34",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Hoje, a idade de um pai é o triplo da idade do filho. Daqui a 10 anos, a idade do pai será o dobro da idade do filho. Chame de p a idade do pai e de f a idade do filho, hoje.",
+    "enunciado": "Qual sistema representa essa situação?",
+    "alternativas": [
+      "p = 3f e p + 10 = 2f + 10",
+      "p = 3f e p + 10 = 2(f + 10)",
+      "3p = f e p + 10 = 2(f + 10)",
+      "p = 3f e p + 10 = 2f"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D34 (nível 6). Hoje, p = 3f; daqui a 10 anos, os dois terão 10 anos a mais: p + 10 = 2(f + 10) (B). A soma os 10 anos ao dobro, e não à idade do filho. C inverte o triplo. D esquece os 10 anos do filho."
+  },
+  {
+    "chave": "q252",
+    "id": "N9-MT-252",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D11",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "A figura mostra uma circunferência de centro O e três segmentos: OP, MN e RS.",
+    "enunciado": "Qual desses segmentos é um raio da circunferência?",
+    "alternativas": [
+      "MN",
+      "OP",
+      "RS",
+      "Nenhum dos três"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D11 (nível 5). O raio liga o centro a um ponto da circunferência: OP (B). A liga dois pontos da circunferência sem passar pelo centro (corda). C passa pelo centro e é um diâmetro. D não serve, porque OP é um raio.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"240\" fill=\"#fff\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"90.0\" fill=\"#eef5ff\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"150.0\" cy=\"120.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"144.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">O</text><line x1=\"150.0\" y1=\"120.0\" x2=\"218.9\" y2=\"62.1\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"230.9\" y=\"58.1\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">P</text><line x1=\"65.4\" y1=\"89.2\" x2=\"119.2\" y2=\"204.6\" stroke=\"#2c6fbb\" stroke-width=\"2.5\"/><text x=\"53.4\" y=\"93.2\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">M</text><text x=\"111.2\" y=\"222.6\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">N</text><line x1=\"72.1\" y1=\"165.0\" x2=\"227.9\" y2=\"75.0\" stroke=\"#27864a\" stroke-width=\"2.5\"/><text x=\"60.1\" y=\"161.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">R</text><text x=\"239.9\" y=\"87.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">S</text></svg>",
+    "figura_descricao": "Circunferência de centro O. O segmento OP vai do centro até a circunferência. O segmento MN liga dois pontos da circunferência, à esquerda, sem passar pelo centro. O segmento RS liga dois pontos da circunferência passando pelo centro O."
+  },
+  {
+    "chave": "q253",
+    "id": "N9-MT-253",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D11",
+    "nivel": 5,
+    "bloom": "LEMBRAR",
+    "texto_base": "Numa circunferência, todos os pontos ficam à mesma distância de um ponto chamado centro.",
+    "enunciado": "Como se chama essa distância do centro até a circunferência?",
+    "alternativas": [
+      "Perímetro",
+      "Diâmetro",
+      "Corda",
+      "Raio"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D11 (nível 5). A distância do centro a qualquer ponto da circunferência é o raio (D). B é o dobro dessa distância, de um lado ao outro passando pelo centro. C liga dois pontos quaisquer da circunferência. A é o comprimento do contorno."
+  },
+  {
+    "chave": "q254",
+    "id": "N9-MT-254",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "APLICAR",
+    "texto_base": "A figura mostra uma caixa em forma de bloco retangular, com as medidas internas indicadas.",
+    "enunciado": "Qual é o volume dessa caixa?",
+    "alternativas": [
+      "3 000 cm³",
+      "45 cm³",
+      "300 cm³",
+      "650 cm³"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 6). Volume do bloco retangular: comprimento × largura × altura = 20 × 15 × 10 = 3 000 cm³ (A). B soma as três medidas. C multiplica só duas medidas. D soma as áreas de três faces diferentes (300 + 200 + 150).",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 240\"><rect x=\"0\" y=\"0\" width=\"430\" height=\"240\" fill=\"#fff\"/><polygon points=\"60.0,100.0 260.0,100.0 260.0,200.0 60.0,200.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60.0,100.0 150.0,46.0 350.0,46.0 260.0,100.0\" fill=\"#e3eeff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"260.0,100.0 350.0,46.0 350.0,146.0 260.0,200.0\" fill=\"#b3d0f5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160.0\" y=\"222.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">20 cm</text><text x=\"48.0\" y=\"155.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"end\">10 cm</text><text x=\"362.0\" y=\"62.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\">15 cm</text></svg>",
+    "figura_descricao": "Caixa em forma de bloco retangular: 20 cm de comprimento (frente, embaixo), 10 cm de altura (lado esquerdo) e 15 cm de profundidade (aresta inclinada, em cima à direita)."
+  },
+  {
+    "chave": "q255",
+    "id": "N9-MT-255",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Uma caixa vai ser cheia com cubinhos de 1 cm de aresta. No fundo cabe uma camada de cubinhos, como mostra a figura, e a caixa tem altura para 4 camadas iguais.",
+    "enunciado": "Quantos cubinhos cabem na caixa cheia?",
+    "alternativas": [
+      "60",
+      "15",
+      "19",
+      "20"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 6). Uma camada tem 5 × 3 = 15 cubinhos; com 4 camadas: 15 × 4 = 60 (A). B conta só a camada do fundo. C soma as camadas em vez de multiplicar (15 + 4). D multiplica só o comprimento do fundo pelas camadas (5 × 4).",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"190\" fill=\"#fff\"/><polygon points=\"60.0,60.0 86.0,60.0 86.0,86.0 60.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,86.0 86.0,86.0 86.0,112.0 60.0,112.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"60.0,112.0 86.0,112.0 86.0,138.0 60.0,138.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"86.0,60.0 112.0,60.0 112.0,86.0 86.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"86.0,86.0 112.0,86.0 112.0,112.0 86.0,112.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"86.0,112.0 112.0,112.0 112.0,138.0 86.0,138.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"112.0,60.0 138.0,60.0 138.0,86.0 112.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"112.0,86.0 138.0,86.0 138.0,112.0 112.0,112.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"112.0,112.0 138.0,112.0 138.0,138.0 112.0,138.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"138.0,60.0 164.0,60.0 164.0,86.0 138.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"138.0,86.0 164.0,86.0 164.0,112.0 138.0,112.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"138.0,112.0 164.0,112.0 164.0,138.0 138.0,138.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,60.0 190.0,60.0 190.0,86.0 164.0,86.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,86.0 190.0,86.0 190.0,112.0 164.0,112.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"164.0,112.0 190.0,112.0 190.0,138.0 164.0,138.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"125.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Fundo da caixa visto de cima</text><polygon points=\"270.0,110.0 360.0,110.0 360.0,160.0 270.0,160.0\" fill=\"#cfe3ff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"270.0,110.0 310.0,86.0 400.0,86.0 360.0,110.0\" fill=\"#e3eeff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"360.0,110.0 400.0,86.0 400.0,136.0 360.0,160.0\" fill=\"#b3d0f5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330.0\" y=\"185.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Caixa</text></svg>",
+    "figura_descricao": "À esquerda, o fundo da caixa visto de cima: uma malha com 5 colunas e 3 linhas de quadradinhos (15 cubinhos). À direita, um desenho da caixa em forma de bloco retangular."
+  },
+  {
+    "chave": "q256",
+    "id": "N9-MT-256",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D37",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "O gráfico de setores mostra a fruta preferida de 60 estudantes de uma escola.",
+    "enunciado": "Qual tabela corresponde ao gráfico?",
+    "alternativas": [
+      "Maçã: 30; Banana: 10; Uva: 20",
+      "Maçã: 30; Banana: 20; Uva: 10",
+      "Maçã: 20; Banana: 30; Uva: 10",
+      "Maçã: 50; Banana: 33; Uva: 17"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D37 (nível 3). Maçã ocupa metade (30 de 60), banana um terço (20) e uva um sexto (10) (B). A troca banana com uva. C troca maçã com banana. D usa porcentagens como se fossem números de estudantes.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"200\" fill=\"#fff\"/><path d=\"M 130 90 L 130.0 15.0 A 75 75 0 0 1 130.0 165.0 Z\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"175.0\" y=\"94.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Maçã</text><path d=\"M 130 90 L 130.0 165.0 A 75 75 0 0 1 65.0 52.5 Z\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91.0\" y=\"116.5\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Banana</text><path d=\"M 130 90 L 65.0 52.5 A 75 75 0 0 1 130.0 15.0 Z\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"107.5\" y=\"55.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Uva</text><text x=\"130.0\" y=\"185.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Fruta preferida</text></svg>",
+    "figura_descricao": "Gráfico de setores \"Fruta preferida\": maçã ocupa metade do círculo; banana, um terço; uva, um sexto."
+  },
+  {
+    "chave": "q257",
+    "id": "N9-MT-257",
+    "componente": "MT",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D37",
+    "nivel": 3,
+    "bloom": "ANALISAR",
+    "texto_base": "Numa turma de 40 estudantes, a cor preferida de 20 é azul, de 10 é verde, de 5 é rosa e de 5 é lilás. A figura mostra quatro gráficos de setores.",
+    "enunciado": "Qual gráfico representa esses dados?",
+    "alternativas": [
+      "Gráfico III",
+      "Gráfico II",
+      "Gráfico I",
+      "Gráfico IV"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D37 (nível 3). Azul: 20 de 40 = metade; verde: 10 de 40 = um quarto; rosa e lilás: 5 de 40 = um oitavo cada (Gráfico I) (C). B troca azul com verde. A divide em partes iguais. D troca verde com rosa.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 670 190\"><rect x=\"0\" y=\"0\" width=\"670\" height=\"190\" fill=\"#fff\"/><path d=\"M 80 85 L 80.0 23.0 A 62 62 0 0 1 80.0 147.0 Z\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"117.2\" y=\"89.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Azul</text><path d=\"M 80 85 L 80.0 147.0 A 62 62 0 0 1 18.0 85.0 Z\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"53.7\" y=\"115.3\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Verde</text><path d=\"M 80 85 L 18.0 85.0 A 62 62 0 0 1 36.2 41.2 Z\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45.6\" y=\"74.8\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Rosa</text><path d=\"M 80 85 L 36.2 41.2 A 62 62 0 0 1 80.0 23.0 Z\" fill=\"#d9a0d0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"65.8\" y=\"54.6\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Lilás</text><text x=\"80.0\" y=\"167.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Gráfico I</text><path d=\"M 245 85 L 245.0 23.0 A 62 62 0 0 1 307.0 85.0 Z\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"271.3\" y=\"62.7\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Azul</text><path d=\"M 245 85 L 307.0 85.0 A 62 62 0 0 1 183.0 85.0 Z\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"245.0\" y=\"126.2\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Verde</text><path d=\"M 245 85 L 183.0 85.0 A 62 62 0 0 1 201.2 41.2 Z\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"210.6\" y=\"74.8\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Rosa</text><path d=\"M 245 85 L 201.2 41.2 A 62 62 0 0 1 245.0 23.0 Z\" fill=\"#d9a0d0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"230.8\" y=\"54.6\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Lilás</text><text x=\"245.0\" y=\"167.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Gráfico II</text><path d=\"M 410 85 L 410.0 23.0 A 62 62 0 0 1 472.0 85.0 Z\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"436.3\" y=\"62.7\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Azul</text><path d=\"M 410 85 L 472.0 85.0 A 62 62 0 0 1 410.0 147.0 Z\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"436.3\" y=\"115.3\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Verde</text><path d=\"M 410 85 L 410.0 147.0 A 62 62 0 0 1 348.0 85.0 Z\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"383.7\" y=\"115.3\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Rosa</text><path d=\"M 410 85 L 348.0 85.0 A 62 62 0 0 1 410.0 23.0 Z\" fill=\"#d9a0d0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"383.7\" y=\"62.7\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Lilás</text><text x=\"410.0\" y=\"167.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Gráfico III</text><path d=\"M 575 85 L 575.0 23.0 A 62 62 0 0 1 575.0 147.0 Z\" fill=\"#7aa6d8\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"612.2\" y=\"89.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Azul</text><path d=\"M 575 85 L 575.0 147.0 A 62 62 0 0 1 531.2 128.8 Z\" fill=\"#f0a35e\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"560.8\" y=\"123.4\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Verde</text><path d=\"M 575 85 L 531.2 128.8 A 62 62 0 0 1 531.2 41.2 Z\" fill=\"#9ad0a0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"537.8\" y=\"89.0\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Rosa</text><path d=\"M 575 85 L 531.2 41.2 A 62 62 0 0 1 575.0 23.0 Z\" fill=\"#d9a0d0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"560.8\" y=\"54.6\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\">Lilás</text><text x=\"575.0\" y=\"167.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Gráfico IV</text></svg>",
+    "figura_descricao": "Quatro gráficos de setores com as partes azul, verde, rosa e lilás. Gráfico I: azul metade, verde um quarto, rosa e lilás um oitavo cada. Gráfico II: azul um quarto, verde metade, rosa e lilás um oitavo cada. Gráfico III: quatro partes iguais. Gráfico IV: azul metade, verde um oitavo, rosa um quarto, lilás um oitavo."
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "chave": "q081",
+    "id": "N5-LP-081",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 5,
+    "bloom": "LEMBRAR",
+    "texto_base": "Escola ganha horta comunitária\n\nOs estudantes da Escola Municipal Pau-Brasil inauguraram, na última sexta-feira, uma horta no terreno ao lado da quadra. A ideia surgiu numa aula de Ciências, quando a turma estudou de onde vêm os alimentos. Os pais ajudaram a preparar os canteiros, e um agricultor do bairro doou mudas de alface, couve e cebolinha. As verduras colhidas vão para a merenda da escola. Nas férias, a horta será cuidada por voluntários da associação de moradores.",
+    "enunciado": "Quem vai cuidar da horta nas férias?",
+    "alternativas": [
+      "O agricultor que doou as mudas",
+      "Os estudantes da turma de Ciências",
+      "Os pais que prepararam os canteiros",
+      "Voluntários da associação de moradores"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D1 (nível 5). A última frase da notícia diz que, nas férias, a horta será cuidada pelos voluntários da associação (D). B, C e A são pessoas citadas no texto, mas com outros papéis: a turma teve a ideia, os pais prepararam os canteiros e o agricultor doou as mudas."
+  },
+  {
+    "chave": "q082",
+    "id": "N5-LP-082",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D1",
+    "nivel": 5,
+    "bloom": "LEMBRAR",
+    "texto_base": "O peixe-boi\n\nO peixe-boi-marinho vive em águas rasas e calmas do litoral do Nordeste brasileiro. Apesar do nome, ele não é peixe: é um mamífero, respira fora da água e amamenta os filhotes. Um adulto pode medir até 4 metros e pesar mais de 400 quilos. Ele se alimenta de capim-agulha e de algas. A espécie corre risco de extinção, por isso existem projetos que resgatam filhotes perdidos e os devolvem ao mar.",
+    "enunciado": "De que o peixe-boi-marinho se alimenta?",
+    "alternativas": [
+      "Do leite da mãe a vida toda",
+      "De peixes pequenos do litoral",
+      "De capim-agulha e de algas",
+      "De folhas que caem no mar"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D1 (nível 5). O texto diz que ele se alimenta de capim-agulha e de algas (C). B não aparece no texto. A mistura a informação sobre amamentar os filhotes. D não aparece no texto."
+  },
+  {
+    "chave": "q083",
+    "id": "N5-LP-083",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Na volta da escola\n\nMariana chegou em casa com os sapatos encharcados e a mochila pingando. Pendurou o guarda-chuva quebrado atrás da porta e foi direto tomar um banho quente.",
+    "enunciado": "Como estava o tempo quando Mariana voltou da escola?",
+    "alternativas": [
+      "Estava chovendo",
+      "Estava muito calor",
+      "Estava ventando pouco",
+      "Estava fazendo sol"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D4 (nível 4). O texto não diz que chovia, mas os sapatos encharcados, a mochila pingando e o guarda-chuva permitem inferir a chuva (A). B e D contradizem as pistas. C não combina com o guarda-chuva quebrado, que sugere vento forte."
+  },
+  {
+    "chave": "q084",
+    "id": "N5-LP-084",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "O presente\n\nVovô abriu o pacote, tirou o livro e ficou um tempão olhando a capa. Depois, tirou os óculos, enxugou os olhos com a manga da camisa e deu um abraço apertado na neta.",
+    "enunciado": "Como o avô se sentiu ao receber o presente?",
+    "alternativas": [
+      "Desapontado",
+      "Com raiva",
+      "Com sono",
+      "Emocionado"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D4 (nível 4). Enxugar os olhos e dar um abraço apertado mostram que ele ficou emocionado (D). B e A contradizem o abraço. C não combina com as atitudes descritas."
+  },
+  {
+    "chave": "q085",
+    "id": "N5-LP-085",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "O campeão de xadrez\n\nTodo domingo, Seu Bento desafiava o neto para uma partida de xadrez na varanda. Todo domingo, o neto ganhava. Seu Bento coçava a barba, dizia que estava ficando velho e pedia revanche para a semana seguinte. Anos depois, já adulto, o neto entrou num campeonato da cidade e perdeu logo na primeira partida, para um rapaz que mal sabia mexer a torre. Naquela noite, ligou para o avô e disse só uma frase: “Agora eu entendi aqueles domingos.”",
+    "enunciado": "O que o neto entendeu sobre os domingos com o avô?",
+    "alternativas": [
+      "Que o avô o deixava ganhar de propósito",
+      "Que o avô ficava cada vez mais velho",
+      "Que o avô não gostava de jogar xadrez",
+      "Que o avô jogava melhor só na varanda"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D4 (nível 8). Ao perder para um jogador fraco, o neto percebe que não era tão bom: o avô perdia de propósito para animá-lo (A). B repete a desculpa do avô, que o final desmente. C contradiz os desafios de todo domingo. D não tem apoio no texto."
+  },
+  {
+    "chave": "q086",
+    "id": "N5-LP-086",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D4",
+    "nivel": 8,
+    "bloom": "ANALISAR",
+    "texto_base": "Bilhete na geladeira\n\n“Filho, o almoço está no forno. Não esqueça de tirar o lixo e de dar comida para o Tobias. A chave reserva continua no lugar de sempre, mas, por favor, desta vez lembre de devolvê-la depois. Beijos, mãe.”",
+    "enunciado": "Pelo bilhete, pode-se concluir que o filho",
+    "alternativas": [
+      "nunca usou a chave reserva da casa",
+      "já esqueceu de devolver a chave outra vez",
+      "costuma tirar o lixo todos os dias",
+      "vai almoçar fora de casa nesse dia"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 8). A expressão “desta vez lembre de devolvê-la” deixa implícito que, em outra ocasião, ele não devolveu a chave (B). A contradiz “continua no lugar de sempre” e o pedido. C não pode ser concluído: a mãe precisa lembrá-lo. D contradiz o almoço no forno."
+  },
+  {
+    "chave": "q087",
+    "id": "N5-LP-087",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "O jogo de domingo\n\nO time da escola treinou a semana inteira. Embora tenha jogado muito bem, perdeu a final nos pênaltis.",
+    "enunciado": "Na segunda frase, a palavra “Embora” indica que",
+    "alternativas": [
+      "jogar bem é a conclusão de perder a final",
+      "o time perdeu porque jogou muito bem",
+      "o time jogou bem depois de perder a final",
+      "perder contraria o que se esperava de quem jogou bem"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D12 (nível 6). “Embora” apresenta um fato (jogar bem) que não impediu o resultado contrário (perder): é uma relação de concessão, de oposição (D). B transforma a relação em causa. C transforma em tempo. A transforma em conclusão."
+  },
+  {
+    "chave": "q088",
+    "id": "N5-LP-088",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A pipa\n\nO vento estava muito forte naquela tarde; portanto, a pipa de Davi subiu rápido e foi longe.",
+    "enunciado": "Na frase, a palavra “portanto” introduz",
+    "alternativas": [
+      "uma oposição ao vento forte",
+      "uma conclusão a partir do vento forte",
+      "o tempo em que a pipa subiu",
+      "uma comparação entre a pipa e o vento"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D12 (nível 6). “Portanto” liga o vento forte (motivo) à pipa subindo rápido (conclusão) (B). A, C e D atribuem a “portanto” sentidos que ele não tem: oposição, tempo e comparação."
+  },
+  {
+    "chave": "q089",
+    "id": "N5-LP-089",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D12",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "A feira de Ciências\n\nOs estudantes montaram um vulcão de argila. Quando a professora jogou vinagre na cratera, a “lava” de espuma escorreu pela mesa.",
+    "enunciado": "No texto, a palavra “Quando” indica",
+    "alternativas": [
+      "o momento em que a espuma escorreu",
+      "a causa de os estudantes montarem o vulcão",
+      "uma oposição entre o vinagre e a argila",
+      "a finalidade de jogar o vinagre"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D12 (nível 6). “Quando” marca o tempo: a espuma escorreu no momento em que o vinagre foi jogado (A). B, C e D dão a “Quando” sentidos de causa, oposição e finalidade, que ele não tem na frase."
+  },
+  {
+    "chave": "q090",
+    "id": "N5-LP-090",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe o cartaz feito pelos estudantes do 5º ano.",
+    "enunciado": "No cartaz, o desenho do termômetro marcando 8 °C serve para",
+    "alternativas": [
+      "avisar que a campanha termina quando esquentar",
+      "mostrar a temperatura da secretaria da escola",
+      "lembrar que faz frio e há quem precise de agasalho",
+      "ensinar a ler a temperatura num termômetro"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D5 (nível 4). O termômetro baixo, junto do pedido de roupas de frio, reforça a mensagem de que faz frio e há pessoas precisando de agasalho (C). B prende-se à palavra “secretaria”. A contradiz a data marcada (30 de junho). D não é a finalidade de uma campanha.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 270\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"270\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"420\" height=\"250\" rx=\"12\" fill=\"#eaf4ff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"220.0\" y=\"48.0\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\">CAMPANHA DO AGASALHO</text><text x=\"220.0\" y=\"76.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Doe roupas de frio em bom estado</text><rect x=\"60\" y=\"100\" width=\"18\" height=\"110\" rx=\"9\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"220.0\" r=\"16.0\" fill=\"#2c6fbb\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"64\" y=\"180\" width=\"10\" height=\"34\" fill=\"#2c6fbb\"/><text x=\"100.0\" y=\"190.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\">8 °C</text><text x=\"260.0\" y=\"140.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Entregue na secretaria</text><text x=\"260.0\" y=\"166.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">da escola até 30 de junho</text><text x=\"260.0\" y=\"210.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Seu casaco parado</text><text x=\"260.0\" y=\"232.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">pode aquecer alguém!</text></svg>",
+    "figura_descricao": "Cartaz com o título \"Campanha do agasalho\" e a frase \"Doe roupas de frio em bom estado\". À esquerda, um termômetro desenhado marcando 8 °C. À direita: \"Entregue na secretaria da escola até 30 de junho\" e \"Seu casaco parado pode aquecer alguém!\"."
+  },
+  {
+    "chave": "q091",
+    "id": "N5-LP-091",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D5",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Observe o cartaz afixado na porta da sala.",
+    "enunciado": "O número 15 circulado no calendário indica",
+    "alternativas": [
+      "a idade mínima para tomar a vacina na escola",
+      "o número de vacinas que cada estudante vai tomar",
+      "o dia em que a vacinação vai acontecer na escola",
+      "o último dia para devolver a caderneta"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D5 (nível 4). Num cartaz de vacinação com um calendário de março, o dia circulado marca a data da vacinação (C). B e A leem o número fora do calendário. D inventa um prazo que o cartaz não traz.",
+    "figura_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 270\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"270\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"420\" height=\"250\" rx=\"12\" fill=\"#fff8e6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"220.0\" y=\"46.0\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\">VACINAÇÃO NA ESCOLA</text><text x=\"220.0\" y=\"72.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\">Traga a caderneta de vacinação!</text><text x=\"60.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">D</text><text x=\"96.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">S</text><text x=\"132.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">T</text><text x=\"168.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Q</text><text x=\"204.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">Q</text><text x=\"240.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">S</text><text x=\"276.0\" y=\"108.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">S</text><text x=\"132.0\" y=\"132.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">1</text><text x=\"168.0\" y=\"132.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">2</text><text x=\"204.0\" y=\"132.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"240.0\" y=\"132.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">4</text><text x=\"276.0\" y=\"132.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"60.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"96.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">7</text><text x=\"132.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"168.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"204.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">10</text><text x=\"240.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">11</text><text x=\"276.0\" y=\"162.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"60.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"96.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">14</text><circle cx=\"132.0\" cy=\"187.0\" r=\"14.0\" fill=\"#f6c177\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"132.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"168.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"204.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">17</text><text x=\"240.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"276.0\" y=\"192.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">19</text><text x=\"60.0\" y=\"222.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">20</text><text x=\"96.0\" y=\"222.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\">21</text><text x=\"330.0\" y=\"236.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\">Março</text></svg>",
+    "figura_descricao": "Cartaz com o título \"Vacinação na escola\" e a frase \"Traga a caderneta de vacinação!\". Abaixo, um calendário do mês de março, com os dias de 1 a 21; o dia 15 está circulado."
+  },
+  {
+    "chave": "q092",
+    "id": "N5-LP-092",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Oi, Clara!\n\nNo sábado, dia 12, vou fazer 10 anos e quero muito que você venha comemorar comigo. A festa começa às 15 horas, aqui em casa, na Rua das Flores, 45. Vai ter bolo de chocolate e brincadeiras no quintal!\n\nUm abraço,\nLuísa",
+    "enunciado": "Esse texto foi escrito para",
+    "alternativas": [
+      "ensinar a fazer bolo de chocolate",
+      "convidar Clara para uma festa",
+      "contar como foi o aniversário de Luísa",
+      "vender ingressos para uma festa"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D9 (nível 3). O texto é um convite: informa dia, hora e lugar e pede que Clara venha à festa (B). A se prende ao bolo citado. C contradiz o tempo futuro (“vou fazer”). D não tem apoio no texto."
+  },
+  {
+    "chave": "q093",
+    "id": "N5-LP-093",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "AVISO\n\nSenhores moradores, na próxima terça-feira, das 8h às 12h, a água do prédio será desligada para o conserto da caixa-d’água. Guardem água para usar durante a manhã.\n\nA administração",
+    "enunciado": "Qual é a finalidade desse texto?",
+    "alternativas": [
+      "Avisar que a água será desligada",
+      "Ensinar a consertar uma caixa-d’água",
+      "Convidar os moradores para uma reunião",
+      "Contar uma história sobre o prédio"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 3). O aviso informa aos moradores que a água ficará desligada e o que fazer (A). B se prende ao conserto, que só é citado. C e D não correspondem ao texto."
+  },
+  {
+    "chave": "q094",
+    "id": "N5-LP-094",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D9",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Pedro,\n\nsaí para levar a Mel ao veterinário e volto antes do jantar. Pode, por favor, recolher a roupa do varal se começar a chover?\n\nMãe",
+    "enunciado": "A mãe escreveu esse bilhete principalmente para",
+    "alternativas": [
+      "pedir ajuda com a roupa do varal",
+      "explicar como cuidar da cachorra",
+      "informar o cardápio do jantar",
+      "contar uma notícia sobre o tempo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D9 (nível 3). O bilhete avisa a saída e faz um pedido: recolher a roupa se chover (A). B, C e D se prendem a palavras do texto (veterinário, jantar, chover), mas não são a finalidade do bilhete."
+  },
+  {
+    "chave": "q095",
+    "id": "N5-LP-095",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "O teste\n\nA professora entregou as provas. Joca olhou a nota, olhou de novo, esfregou os olhos e disse baixinho:\n— Será que... será que eu tirei dez?",
+    "enunciado": "As reticências em “Será que... será que eu tirei dez?” mostram que Joca",
+    "alternativas": [
+      "hesita, quase sem acreditar",
+      "está bravo com a professora",
+      "faz uma pergunta para a turma",
+      "terminou de falar de repente"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D14 (nível 6). As reticências marcam a fala interrompida e repetida, de quem hesita, surpreso (A). B não combina com o “disse baixinho”. C ignora que ele fala sozinho. D confunde reticências com ponto final."
+  },
+  {
+    "chave": "q096",
+    "id": "N5-LP-096",
+    "componente": "LP",
+    "ano_avaliado": "5º ano",
+    "descritor_codigo": "D14",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "O passeio\n\nA turma esperou o mês inteiro pelo passeio ao parque. No dia marcado, acordou com um temporal. Lucas olhou pela janela, cruzou os braços e resmungou:\n— Ah, que maravilha! Choveu justo hoje!",
+    "enunciado": "Na fala de Lucas, os pontos de exclamação reforçam",
+    "alternativas": [
+      "a calma de quem já sabia",
+      "a alegria sincera com a chuva",
+      "uma dúvida sobre o passeio",
+      "a ironia de quem ficou chateado"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D14 (nível 6). Lucas cruza os braços e resmunga: as exclamações intensificam o tom irônico de “que maravilha”, que quer dizer o contrário (D). B toma a fala ao pé da letra. C confunde com o ponto de interrogação. A contradiz o resmungo."
+  }
+]

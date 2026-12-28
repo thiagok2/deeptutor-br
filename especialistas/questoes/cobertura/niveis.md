@@ -25,7 +25,7 @@ Faixa = do menor ao maior nível em que a parte 01 da base (escala do Saeb) cita
 | D17 | 4–7 | 6 | sim | N4 racionais na forma decimal; N7 fração imprópria na reta |
 | D18 | 3–7 | 5 | — | N3 operações com inteiros; N7 expressões com inteiros, negativos e potências |
 | D19 | 2–4 | 3 | — | Naturais: a escala do 9º não cita; base dos níveis básicos (2–4) |
-| D20 | 2–4 | 3 | — | N3 operações com inteiros em situação-problema (um só nível citado: 2–4) |
+| D20 | 3–4 | 3 | — | N3 operações com inteiros em situação-problema (um só nível citado; n2 retirado em 28/12: a escala não cita a habilidade abaixo do N3) |
 | D21 | 2–7 | 2 | — | N2 quantia por extenso→decimal; N5 fração decimal; N6 extenso↔decimal; N7 fração→decimal |
 | D22 | 1–3 | 2 | sim | N2 fração parte-todo com figura hachurada (um só nível citado: 1–3) |
 | D23 | 2–6 | 2 | — | N2 simplificação por 3; N3 por 7; N6 reconhecer equivalentes |
@@ -39,7 +39,7 @@ Faixa = do menor ao maior nível em que a parte 01 da base (escala do Saeb) cita
 | D31 | 6–8 | 7 | — | N7 equação do 2º grau (um só nível citado: 6–8) |
 | D32 | 8–9 | 9 | sim | N9 expressão de uma regularidade (um só nível citado; topo da escala: 8–9) |
 | D33 | 5–7 | 5 | — | N5 equação do 1º grau; N7 inequação do 1º grau |
-| D34 | 4–6 | 5 | — | N5 sistemas lineares que expressam problema (um só nível citado: 4–6) |
+| D34 | 5–6 | 5 | — | N5 sistemas lineares que expressam problema (um só nível citado; n4 retirado em 28/12: a escala não cita a habilidade abaixo do N5) |
 | D35 | 6–8 | 7 | sim | N7 duas retas no plano ↔ sistema (um só nível citado: 6–8) |
 | D36 | 1–7 | 1 | sim | N1 tabela e colunas; N2 linha; N3 tabela simples e linha dupla; N4 dupla entrada; N6 dois gráficos; N7 média, setores, três entradas |
 | D37 | 2–3 | 2 | sim | N2 colunas↔tabela; N3 tabela↔setores |

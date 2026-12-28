@@ -150,8 +150,13 @@ Regras desta rodada:
   - Relatório: 15/15 descritores com 8 ou mais distintas; faltam 9, só por nível (D1 n5, D4 n4 e n8, D12 n6 ×2, D5 n4,
     D9 n3 ×2, D14 n6). Lição: o juiz reprova alternativa certa mais longa que as outras.
 
-- [ ] 11a. LP 9º, lotes só para cobrir os níveis que faltam (113 no relatório de 28/12). Cada questão com texto próprio.
+- [x] 11a. LP 9º, lotes só para cobrir os níveis que faltam (113 no relatório de 28/12). Cada questão com texto próprio.
   - _Requirements: R2.2 · Design: D2, D4 · decisão de 28/12_
+  - Feito 28/12: `9ano/cob-01..05-lp` (N9-LP-001..113), 113/113 carregadas; 15 ajustes do juiz (corretas longas, níveis, um provérbio
+    trocado de descritor, referente ambíguo). Relatório: 21/21, faltam 0.
+- [x] 11b. As 26 por nível dos anos de prova (ok do Thiago, 28/12).
+  - `niveis.json`: D20 (MT 9º) 3–4 e D34 5–6. Lotes `9ano/cob-10-mt` (16), `5ano/cob-08-mt` (14), `5ano/cob-04-lp` (16), com duas
+    candidatas por vaga; 6 ajustes do juiz. Relatório: MT 9º, MT 5º e LP 5º com faltam 0.
 
 ## Bloco E: anos leves
 
@@ -189,6 +194,7 @@ Regras desta rodada:
   - Feito 28/12: `especialistas/questoes/cobertura/relatorio-final.md`. Anos leves com faltam 0; MT 9º, MT 5º e LP 5º com
     8 ou mais distintas em todos os descritores, mas faltam 26 por nível (10 + 7 + 9), então o P7 fica pendente; LP 9º na 11a
     (113). pytest: 117 passaram; `montar_quinzenas.py --conferir` sem diferença.
+  - Rodada final (28/12): P7 atendido em todos os anos; pytest 117 passaram; quinzenas sem diferença.
   - _Requirements: R1, R2, R5_
 - [x] 16. Avisar a spec do acervo (`20261228-0851`) para recarregar os livros de questões com o banco novo.
   - Feito 28/12: aviso no topo de `specs/20261228-0851-acervo-dos-livros/tasks.md` (rodar `base` e `livro` de novo antes de 12b, 14 e 16).

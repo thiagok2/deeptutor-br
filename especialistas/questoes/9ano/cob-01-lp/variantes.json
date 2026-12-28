@@ -1,0 +1,401 @@
+[
+  {
+    "chave": "q001",
+    "id": "N9-LP-001",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 3,
+    "bloom": "LEMBRAR",
+    "texto_base": "O sabiá e o tatu\n\nUm sabiá passava as manhãs cantando no alto de uma mangueira. Lá embaixo, um tatu cavava sem parar e reclamava do barulho. Certo dia, choveu tanto que a toca do tatu se encheu de água. Foi o sabiá quem avisou os outros bichos, e todos ajudaram o tatu a cavar uma toca nova, no alto do barranco. Desde então, o tatu acorda com o canto do sabiá e não reclama mais.\n\nMoral: quem hoje incomoda pode amanhã socorrer.",
+    "enunciado": "Onde o tatu passou a morar depois da chuva?",
+    "alternativas": [
+      "No alto do barranco",
+      "Embaixo da mangueira",
+      "Na toca do sabiá",
+      "Perto do rio cheio"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 3). A fábula diz que os bichos cavaram “uma toca nova, no alto do barranco” (A). B é onde ficava a toca antiga. C confunde o tatu com o sabiá, que vive na árvore. D não aparece no texto."
+  },
+  {
+    "chave": "q002",
+    "id": "N9-LP-002",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 3,
+    "bloom": "LEMBRAR",
+    "texto_base": "Ônibus das sete\n\nTodo dia pego o ônibus das sete. Quase sempre vem lotado, e eu vou em pé, segurando a mochila entre os pés. Na terça, porém, aconteceu um milagre: sobrou um banco na janela. Sentei, abri o livro de poemas que a professora emprestou e, quando levantei os olhos, já tinha passado três pontos do meu. Desci correndo e cheguei à escola com o sinal tocando.",
+    "enunciado": "O que o narrador fazia quando passou do ponto?",
+    "alternativas": [
+      "Dormia no banco da janela",
+      "Lia um livro de poemas",
+      "Conversava com a professora",
+      "Segurava a mochila em pé"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D1 (nível 3). A crônica conta que ele abriu o livro de poemas e, ao levantar os olhos, já tinha passado o ponto (B). A não aparece no texto. C confunde: a professora só emprestou o livro. D é o que ele faz nos dias em que vai em pé, não nessa terça."
+  },
+  {
+    "chave": "q003",
+    "id": "N9-LP-003",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 4,
+    "bloom": "LEMBRAR",
+    "texto_base": "Celular na sala de aula: proibir resolve?\n\nMuitas escolas decidiram proibir o celular durante as aulas. A medida tem bons motivos: o aparelho distrai, e pesquisas mostram que só a presença dele sobre a mesa já reduz a atenção. Mas proibir, sozinho, não ensina nada. O estudante continua sem saber usar a tecnologia a favor dos estudos. Penso que o melhor caminho é combinar regras claras com aulas em que o celular seja ferramenta: para pesquisar, gravar uma entrevista, medir o tempo de um experimento. Guardado na mochila na maior parte do tempo, e na mão quando a aula pedir.",
+    "enunciado": "Segundo o artigo, o que as pesquisas mostram?",
+    "alternativas": [
+      "A presença do celular na mesa já reduz a atenção.",
+      "O celular ajuda a gravar entrevistas e medir tempo.",
+      "Proibir o celular não ensina nada ao estudante.",
+      "As escolas que proíbem o celular têm notas maiores."
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 4). O texto atribui às pesquisas a informação de que só a presença do aparelho na mesa reduz a atenção (A). B é uma sugestão do autor. C é uma opinião do autor, não um resultado de pesquisa. D não aparece no texto."
+  },
+  {
+    "chave": "q004",
+    "id": "N9-LP-004",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 5,
+    "bloom": "LEMBRAR",
+    "texto_base": "Rio de cidade volta a ter peixes\n\nDepois de vinte anos de poluição, um trecho de 8 quilômetros do Rio Jacutinga voltou a ter peixes. A mudança começou em 2015, quando a prefeitura ligou as casas de três bairros à rede de esgoto. Antes, cerca de 70% do esgoto desses bairros ia direto para o rio. Biólogos da universidade estadual acompanham o trecho desde 2018 e já registraram 14 espécies de peixes; em 2014, haviam encontrado apenas duas. Segundo os pesquisadores, falta agora tratar o esgoto das indústrias, que ainda chega ao rio em outro ponto.",
+    "enunciado": "Quantas espécies de peixes foram registradas no trecho, segundo os biólogos?",
+    "alternativas": [
+      "14",
+      "2",
+      "8",
+      "70"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D1 (nível 5). A reportagem informa que os biólogos “já registraram 14 espécies” (A). B é o número de espécies encontradas em 2014, antes da mudança. C é a extensão do trecho, em quilômetros. D é a porcentagem do esgoto que ia para o rio."
+  },
+  {
+    "chave": "q005",
+    "id": "N9-LP-005",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 6,
+    "bloom": "LEMBRAR",
+    "texto_base": "Merenda com o que a cidade planta\n\nDesde março, a merenda das 42 escolas municipais de Serra Alta inclui frutas e verduras compradas de agricultores familiares do próprio município. A lei federal exige que pelo menos 30% do dinheiro da merenda seja usado na agricultura familiar; Serra Alta chegou a 45% neste ano. São 63 famílias fornecedoras, a maioria a menos de 20 quilômetros das escolas. A nutricionista responsável conta que o desperdício caiu: os estudantes comem mais quando reconhecem o alimento. A secretaria quer chegar a 60% no ano que vem, mas depende de mais famílias se cadastrarem.",
+    "enunciado": "Que porcentagem do dinheiro da merenda Serra Alta usou na agricultura familiar neste ano?",
+    "alternativas": [
+      "30%",
+      "45%",
+      "60%",
+      "63%"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D1 (nível 6). O texto diz que “Serra Alta chegou a 45% neste ano” (B). A é o mínimo exigido pela lei federal. C é a meta para o ano que vem. D confunde a porcentagem com o número de famílias fornecedoras."
+  },
+  {
+    "chave": "q006",
+    "id": "N9-LP-006",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D1",
+    "nivel": 7,
+    "bloom": "LEMBRAR",
+    "texto_base": "A visita\n\nTia Odete chegou sem avisar, como sempre, com uma sacola de laranjas e uma opinião sobre tudo. Achou a sala escura, o café fraco e meu cabelo comprido demais. Minha mãe sorria e concordava, servindo mais café. Só quando a tia foi embora, já de noite, mamãe abriu a sacola e encontrou, debaixo das laranjas, um envelope com o dinheiro do aluguel atrasado e um bilhete de três palavras: “Não precisa devolver.”",
+    "enunciado": "O que a mãe encontrou debaixo das laranjas?",
+    "alternativas": [
+      "Uma conta de aluguel atrasada",
+      "Um envelope com dinheiro e um bilhete",
+      "Um bilhete pedindo o dinheiro de volta",
+      "Um pacote de café mais forte"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D1 (nível 7). O conto informa que, sob as laranjas, havia um envelope com o dinheiro do aluguel e um bilhete (B). A confunde o dinheiro do aluguel com a conta. C inverte o sentido do bilhete (“Não precisa devolver”). D retoma a crítica da tia ao café, que não tem relação com a sacola."
+  },
+  {
+    "chave": "q007",
+    "id": "N9-LP-007",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 1,
+    "bloom": "ENTENDER",
+    "texto_base": "Feira de livros começa hoje\n\nA Feira Municipal do Livro abre hoje, às 9 horas em ponto, na Praça Central. A entrada é gratuita.",
+    "enunciado": "Na notícia, a expressão “em ponto” significa que a feira abre",
+    "alternativas": [
+      "depois das 9 horas",
+      "por volta das 9 horas",
+      "num ponto da praça",
+      "exatamente às 9 horas"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D3 (nível 1). “Em ponto” indica horário exato (D). B dá o sentido de horário aproximado. C toma “ponto” como lugar. A contradiz a exatidão da expressão."
+  },
+  {
+    "chave": "q008",
+    "id": "N9-LP-008",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 2,
+    "bloom": "ENTENDER",
+    "texto_base": "Saudade\n\nMinha avó tinha mãos de seda\ne um quintal cheio de sol.\nQuando ela partiu, a casa\nficou do tamanho de um lençol.",
+    "enunciado": "No poema, a expressão “mãos de seda” indica que as mãos da avó eram",
+    "alternativas": [
+      "enfeitadas com joias",
+      "feitas de tecido",
+      "macias e delicadas",
+      "fracas e doentes"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D3 (nível 2). A seda é um tecido macio; “mãos de seda” compara as mãos da avó a essa maciez (C). B toma a expressão ao pé da letra. A e D não têm apoio no poema."
+  },
+  {
+    "chave": "q009",
+    "id": "N9-LP-009",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "Primeiro dia\n\nNo primeiro dia na escola nova, Rafael não conhecia ninguém. Na hora do recreio, um menino ofereceu metade do lanche e perguntou o nome dele. Foi o suficiente para quebrar o gelo: em dez minutos, os dois já riam como velhos amigos.",
+    "enunciado": "No texto, a expressão “quebrar o gelo” significa",
+    "alternativas": [
+      "acabar com o constrangimento inicial",
+      "resolver uma briga entre os dois",
+      "dividir o lanche em duas partes",
+      "esfriar a conversa entre eles"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D3 (nível 4). “Quebrar o gelo” é desfazer a timidez do primeiro contato, e o texto mostra os dois rindo logo depois (A). B supõe uma briga que não houve. C confunde a expressão com o gesto de dividir o lanche. D inverte o sentido."
+  },
+  {
+    "chave": "q010",
+    "id": "N9-LP-010",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 5,
+    "bloom": "ENTENDER",
+    "texto_base": "O pescador\n\nSeu Zé saiu de madrugada e voltou à tarde com o samburá vazio. Sentou na porta de casa, acendeu o cachimbo e ficou olhando o mar, calado. A mulher entendeu tudo e não perguntou nada. Na mesa, naquela noite, havia só farinha e café.",
+    "enunciado": "No conto, o “samburá” é",
+    "alternativas": [
+      "o cesto em que o pescador leva os peixes",
+      "o barco usado para ir ao mar",
+      "o cachimbo que ele acende na porta",
+      "a rede rasgada pelo mar bravo"
+    ],
+    "gabarito": "A",
+    "nota_pedagogica": "Descritor D3 (nível 5). O contexto (voltar da pesca com o samburá vazio e, por isso, só ter farinha e café para comer) indica um recipiente para os peixes (A). B não combina com “voltou com o samburá vazio”. C confunde com o cachimbo, citado à parte. D não tem apoio no texto."
+  },
+  {
+    "chave": "q011",
+    "id": "N9-LP-011",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 6,
+    "bloom": "ENTENDER",
+    "texto_base": "Cidade grande\n\nNa avenida, as pessoas passam sem rosto,\no relógio da praça engole as horas,\ne a pressa, dona de tudo,\nnão deixa ninguém olhar para o céu.",
+    "enunciado": "No poema, o verso “o relógio da praça engole as horas” sugere que",
+    "alternativas": [
+      "as pessoas não sabem ver as horas",
+      "o relógio da praça está quebrado",
+      "o tempo passa depressa demais na cidade",
+      "a praça fica vazia à noite"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D3 (nível 6). A imagem de “engolir as horas” sugere que o tempo some rápido, em sintonia com a pressa citada nos versos seguintes (C). B e A leem o verso ao pé da letra. D não tem apoio no poema."
+  },
+  {
+    "chave": "q012",
+    "id": "N9-LP-012",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D3",
+    "nivel": 7,
+    "bloom": "ANALISAR",
+    "texto_base": "O síndico\n\nSeu Arnaldo é síndico do prédio há quinze anos e trata o cargo como uma missão sagrada. Conhece o barulho de cada elevador, o nome de cada gato e a hora em que cada morador chega. Na reunião de condomínio, alguém sugeriu trocar o síndico. Seu Arnaldo ajeitou os óculos e respondeu, muito sereno: — Claro, a democracia é linda. Quem quiser se candidatar, é só falar comigo depois, em particular, no meu apartamento. Ninguém se candidatou.",
+    "enunciado": "No texto, a fala “a democracia é linda” deve ser entendida como",
+    "alternativas": [
+      "uma defesa sincera de que todos se candidatem",
+      "um elogio aparente, desmentido pelo convite intimidador",
+      "uma crítica de Seu Arnaldo à reunião de condomínio",
+      "um pedido para que alguém o substitua no cargo"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D3 (nível 7). Seu Arnaldo elogia a democracia, mas chama os candidatos para conversar “em particular”, o que intimida; o resultado (ninguém se candidatou) mostra a ironia (B). A toma a fala ao pé da letra. C não percebe que ele finge apoiar a ideia. D contradiz o apego dele ao cargo."
+  },
+  {
+    "chave": "q013",
+    "id": "N9-LP-013",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "(Fragmento de romance)\n\nLuísa desceu do ônibus com a mala de couro gasta e procurou, na rodoviária vazia, um rosto conhecido. Não havia ninguém. Sentou no banco, tirou da bolsa o papel com o endereço da tia, já amassado de tanto ser lido, e perguntou ao vendedor de jornais como chegar à Rua das Acácias.",
+    "enunciado": "Pelo fragmento, pode-se concluir que Luísa",
+    "alternativas": [
+      "morava perto da rodoviária",
+      "não conhecia bem a cidade",
+      "tinha brigado com a tia",
+      "era vendedora de jornais"
+    ],
+    "gabarito": "B",
+    "nota_pedagogica": "Descritor D4 (nível 4). Ela procura alguém conhecido, lê várias vezes o endereço e pergunta o caminho: sinais de que a cidade é nova para ela (B). A contradiz o pedido de informação. C não tem apoio no texto. D confunde Luísa com o vendedor."
+  },
+  {
+    "chave": "q014",
+    "id": "N9-LP-014",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "(Fragmento de romance)\n\nQuando a professora anunciou os nomes dos classificados para a olimpíada, Caetano não ouviu o próprio nome. Guardou o caderno na mochila devagar, saiu da sala sem se despedir de ninguém e foi para casa pelo caminho mais longo, chutando pedrinhas.",
+    "enunciado": "Pelo fragmento, conclui-se que Caetano",
+    "alternativas": [
+      "estava com pressa de chegar em casa",
+      "foi o primeiro colocado na olimpíada",
+      "ficou desapontado por não ter sido classificado",
+      "brigou com a professora na sala"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D4 (nível 4). Ele não ouve o próprio nome e sai calado, pelo caminho mais longo: sinais de desapontamento (C). B contradiz o fato de o nome não ter sido lido. A contradiz a escolha do caminho mais longo. D não tem apoio no texto."
+  },
+  {
+    "chave": "q015",
+    "id": "N9-LP-015",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "(Fragmento de romance)\n\nA casa de Dona Lurdes ficava no fim da rua de terra. Naquela tarde, as galinhas correram para debaixo do fogão a lenha, o céu escureceu de repente e ela tirou às pressas as roupas do varal, gritando para os netos entrarem.",
+    "enunciado": "Pelo fragmento, pode-se concluir que",
+    "alternativas": [
+      "era hora de as galinhas dormirem",
+      "os netos tinham fugido de casa",
+      "o fogão a lenha estava apagado",
+      "uma tempestade estava para cair"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D4 (nível 4). Céu escuro de repente, roupas recolhidas às pressas e bichos se abrigando indicam chuva forte a caminho (D). B não tem apoio: ela apenas chama os netos. C não pode ser concluído. A não explica a pressa de recolher as roupas."
+  },
+  {
+    "chave": "q016",
+    "id": "N9-LP-016",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D4",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "(Fragmento de romance)\n\nO pai de Tomás chegou do trabalho, viu o vaso de barro em pedaços no chão da sala e a bola encostada na parede. Olhou para o filho, que de repente se interessou muito pelo dever de casa, e perguntou só: — Foi o vento, não é?",
+    "enunciado": "Pelo fragmento, pode-se concluir que",
+    "alternativas": [
+      "Tomás estava fazendo o dever havia horas",
+      "o vento derrubou o vaso de barro",
+      "o pai sabe que Tomás quebrou o vaso",
+      "o pai acha que a bola é de outro menino"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D4 (nível 4). A bola perto do vaso quebrado e o súbito interesse do menino pelo dever mostram que o pai percebeu o que houve; a pergunta é irônica (C). B toma a pergunta ao pé da letra. A contradiz o “de repente”. D não tem apoio no texto."
+  },
+  {
+    "chave": "q017",
+    "id": "N9-LP-017",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Estudantes recolhem 2 toneladas de lixo em praia\n\nNo sábado, cerca de 300 estudantes de escolas públicas de Maragogi participaram de um mutirão de limpeza na praia. Em quatro horas, recolheram 2 toneladas de lixo, a maior parte garrafas plásticas e restos de redes de pesca. Os organizadores querem repetir a ação a cada três meses e levar o tema para as aulas.",
+    "enunciado": "Qual é o assunto principal da notícia?",
+    "alternativas": [
+      "A fabricação de garrafas plásticas",
+      "A pesca com redes na praia de Maragogi",
+      "O número de escolas públicas da cidade",
+      "Um mutirão de estudantes para limpar a praia"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D6 (nível 3). A notícia trata do mutirão de limpeza feito pelos estudantes (D). B e A são detalhes sobre o tipo de lixo. C não é informado no texto."
+  },
+  {
+    "chave": "q018",
+    "id": "N9-LP-018",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 3,
+    "bloom": "ENTENDER",
+    "texto_base": "Meu bairro\n\nTem buraco na calçada,\ntem fio solto no poste,\nmas tem vizinho que empresta,\ntem criança que corre forte,\ntem cheiro de pão às seis\ne bom-dia de quem me conhece.\nMeu bairro não é bonito:\nmeu bairro é onde eu cresço.",
+    "enunciado": "O tema do poema é",
+    "alternativas": [
+      "a padaria que abre às seis horas",
+      "a falta de manutenção das calçadas",
+      "o afeto pelo bairro, apesar dos problemas",
+      "as brincadeiras das crianças na rua"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D6 (nível 3). O poema cita defeitos, mas termina afirmando o vínculo com o lugar: o tema é o carinho pelo bairro (C). B, A e D são detalhes do poema tomados como tema."
+  },
+  {
+    "chave": "q019",
+    "id": "N9-LP-019",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 4,
+    "bloom": "ENTENDER",
+    "texto_base": "O violão do avô\n\nQuando o avô morreu, ninguém quis o violão velho, de cordas enferrujadas. Ficou anos no canto do quarto. Um dia, Bia, a neta mais nova, trocou as cordas, aprendeu três acordes com vídeos e tocou, desafinada, a música que o avô cantava nos almoços de domingo. A família inteira parou para ouvir. Ninguém disse nada, mas todos sabiam: o avô estava ali.",
+    "enunciado": "Qual é o tema do conto?",
+    "alternativas": [
+      "Os almoços de domingo da família",
+      "O conserto de instrumentos musicais antigos",
+      "O aprendizado de violão por meio de vídeos",
+      "A memória de quem partiu, mantida pela música"
+    ],
+    "gabarito": "D",
+    "nota_pedagogica": "Descritor D6 (nível 4). Ao tocar a música do avô, a neta faz a família senti-lo presente: o conto trata da memória afetiva (D). B, C e A são fatos do enredo, não o tema."
+  },
+  {
+    "chave": "q020",
+    "id": "N9-LP-020",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 5,
+    "bloom": "ANALISAR",
+    "texto_base": "Fila\n\nO brasileiro, dizem, odeia fila. Mas basta ver uma para entrar nela, mesmo sem saber o que se distribui lá na frente. Ontem, na padaria, formou-se uma fila diante do balcão. Entrei. Atrás de mim, mais cinco. Dez minutos depois, descobri que era a fila do bolão da loteria. Fiquei, comprei um bilhete e voltei para casa sem o pão. Não ganhei, claro. Mas ganhei assunto para esta crônica, o que, pensando bem, também é um prêmio.",
+    "enunciado": "O tema da crônica é",
+    "alternativas": [
+      "a chance pequena de ganhar na loteria",
+      "a dificuldade de comprar pão nas padarias",
+      "o costume de entrar em filas sem motivo",
+      "o trabalho de escrever crônicas todo dia"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D6 (nível 5). A crônica parte do comportamento de entrar em filas por impulso e o ilustra com o episódio da padaria (C). B, A e D são detalhes do episódio ou do fecho, tomados como tema."
+  },
+  {
+    "chave": "q021",
+    "id": "N9-LP-021",
+    "componente": "LP",
+    "ano_avaliado": "9º ano",
+    "descritor_codigo": "D6",
+    "nivel": 6,
+    "bloom": "ANALISAR",
+    "texto_base": "Texto I (notícia)\nUma pesquisa com 2 mil jovens mostrou que 6 em cada 10 passam mais de cinco horas por dia diante de telas e que muitos dizem se sentir sozinhos, mesmo conectados.\n\nTexto II (poema)\nTenho quinhentos amigos\nguardados no meu bolso.\nNenhum veio ao meu aniversário:\nestavam todos on-line.",
+    "enunciado": "Qual tema os dois textos têm em comum?",
+    "alternativas": [
+      "As festas de aniversário dos jovens",
+      "O tempo de uso de telas pelos jovens",
+      "A solidão em meio à conexão digital",
+      "O número de amigos nas redes sociais"
+    ],
+    "gabarito": "C",
+    "nota_pedagogica": "Descritor D6 (nível 6). A notícia fala de jovens que se sentem sozinhos mesmo conectados; o poema mostra muitos amigos virtuais e nenhum presente: o tema comum é a solidão apesar da conexão (C). B só aparece na notícia. A e D são detalhes só do poema."
+  }
+]

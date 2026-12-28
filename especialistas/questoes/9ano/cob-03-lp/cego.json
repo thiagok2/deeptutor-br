@@ -1,0 +1,233 @@
+[
+ {
+  "chave": "q044",
+  "texto_base": "Escola planta 500 mudas\n\nEstudantes de uma escola de Arapiraca plantaram 500 mudas de árvores nativas às margens do riacho do bairro. As mudas foram doadas por um viveiro da cidade. A professora de Ciências organizou a ação, que durou uma manhã.",
+  "enunciado": "Qual é a informação principal da notícia?",
+  "alternativas": [
+   "A professora de Ciências organizou a ação.",
+   "As mudas foram doadas por um viveiro da cidade.",
+   "Estudantes plantaram 500 mudas às margens do riacho.",
+   "A ação de plantio durou uma manhã inteira."
+  ]
+ },
+ {
+  "chave": "q045",
+  "texto_base": "O primeiro emprego\n\nMeu primeiro emprego foi numa banca de revistas, aos quinze anos. Eu chegava às seis, abria as portas de metal e arrumava os jornais. O dono, Seu Osvaldo, quase não falava. Ganhei pouco, acordei cedo, errei muitos trocos. Mas foi ali, entre manchetes e gibis, que descobri que gostava de ler o mundo, e foi por isso que virei jornalista.",
+  "enunciado": "Qual é a ideia principal da crônica?",
+  "alternativas": [
+   "O narrador ganhava pouco e errava muitos trocos na banca.",
+   "O narrador chegava às seis para abrir as portas da banca.",
+   "Seu Osvaldo, o dono da banca, quase nunca falava com ele.",
+   "A banca despertou nele o gosto que o fez jornalista."
+  ]
+ },
+ {
+  "chave": "q046",
+  "texto_base": "Tubarões em perigo\n\nAo contrário do que mostram os filmes, os tubarões correm mais perigo diante dos humanos do que o contrário. Todos os anos, cerca de 100 milhões deles são mortos pela pesca, muitas vezes só para retirar as barbatanas. Já os ataques a pessoas não chegam a 100 por ano no mundo inteiro. Algumas espécies, como o tubarão-martelo, já correm risco de desaparecer.",
+  "enunciado": "Qual é a ideia principal do texto?",
+  "alternativas": [
+   "Os humanos ameaçam mais os tubarões do que o contrário.",
+   "Os filmes mostram tubarões atacando pessoas.",
+   "O tubarão-martelo corre risco de desaparecer.",
+   "Os ataques a pessoas não chegam a 100 por ano."
+  ]
+ },
+ {
+  "chave": "q047",
+  "texto_base": "O bairro que virou sala de aula\n\nNo bairro do Vergel, em Maceió, uma escola municipal decidiu sair dos muros. Uma vez por mês, as turmas visitam o mercado, a colônia de pescadores e a associação de marisqueiras. Na volta, escrevem reportagens sobre o que viram, que são lidas na rádio comunitária. A diretora conta que, desde o início do projeto, a frequência às aulas subiu e os estudantes passaram a conhecer melhor a história do lugar onde vivem. As marisqueiras, por sua vez, dizem que se sentem valorizadas ao ver o trabalho delas contado pelas crianças.",
+  "enunciado": "Qual é a informação principal da reportagem?",
+  "alternativas": [
+   "As marisqueiras se sentem valorizadas pelo trabalho das crianças.",
+   "As reportagens dos estudantes são lidas na rádio comunitária.",
+   "Uma escola passou a usar o bairro como espaço de aprendizagem.",
+   "A frequência às aulas subiu desde o início do projeto."
+  ]
+ },
+ {
+  "chave": "q048",
+  "texto_base": "Silêncio\n\nA cidade perdeu o silêncio e nem percebeu. O alarme do carro, a moto sem escapamento, o som do vizinho, a propaganda do carro de som: cada um, sozinho, parece pouca coisa. Juntos, formam um barulho que já não escutamos, mas que nos cansa, nos irrita e rouba o sono. Médicos alertam que o ruído constante aumenta a pressão e a ansiedade. Talvez o primeiro passo seja simples: perceber o barulho que nós mesmos fazemos.",
+  "enunciado": "Qual é a ideia principal do artigo?",
+  "alternativas": [
+   "O ruído constante aumenta a pressão e a ansiedade das pessoas.",
+   "Cada fonte de barulho, sozinha, é pouca coisa e não incomoda.",
+   "O barulho que já não notamos faz mal às pessoas.",
+   "Cada morador deve baixar o som que faz em casa à noite."
+  ]
+ },
+ {
+  "chave": "q049",
+  "texto_base": "A cigarra e as formigas\n\nNo verão, as formigas trabalhavam sem parar, guardando comida, enquanto a cigarra cantava à sombra. Quando chegou o inverno, a cigarra, com fome e frio, bateu à porta do formigueiro pedindo ajuda.",
+  "enunciado": "Qual é o problema que move a história?",
+  "alternativas": [
+   "A cigarra fica sem comida no inverno.",
+   "As formigas trabalham muito no verão.",
+   "A cigarra canta à sombra das árvores.",
+   "O formigueiro fica com a porta fechada."
+  ]
+ },
+ {
+  "chave": "q050",
+  "texto_base": "A chave\n\nNa véspera da viagem, Marta guardou a chave do carro num lugar seguro. Tão seguro que, na manhã seguinte, com as malas na porta e os filhos impacientes, ninguém conseguiu encontrá-la. Viraram gavetas, almofadas e bolsos. Só ao meio-dia o caçula, chorando de fome, abriu a geladeira e achou a chave ao lado da manteiga.",
+  "enunciado": "Qual é o conflito gerador do conto?",
+  "alternativas": [
+   "A família não encontra a chave do carro.",
+   "O caçula está chorando de fome.",
+   "Os filhos ficam impacientes na porta.",
+   "Marta guarda a manteiga na geladeira."
+  ]
+ },
+ {
+  "chave": "q051",
+  "texto_base": "O guarda-chuva\n\nToda vez que chove, alguém esquece um guarda-chuva no ônibus da linha 12. O cobrador, Seu Dito, guarda todos numa caixa debaixo do banco. Na semana passada, uma senhora entrou molhada até os ossos. Seu Dito abriu a caixa e ofereceu o mais bonito, azul com bolinhas. Ela agradeceu, desceu no ponto seguinte e, da calçada, acenou com o guarda-chuva aberto.",
+  "enunciado": "Na crônica, Seu Dito é",
+  "alternativas": [
+   "o dono da caixa de guarda-chuvas azuis",
+   "o passageiro que esquece o guarda-chuva no ônibus",
+   "o motorista que leva a senhora até a casa dela",
+   "o cobrador que guarda os guarda-chuvas esquecidos"
+  ]
+ },
+ {
+  "chave": "q052",
+  "texto_base": "Domingo no parque\n\nO domingo amanheceu nublado, mas a família decidiu ir ao parque assim mesmo. Levaram toalha, sanduíches e a bola do Pedrinho. Mal estenderam a toalha, começou a chover. Correram para debaixo do coreto, onde já havia outras três famílias. Dividiram os sanduíches, inventaram uma brincadeira com a bola e só foram embora quando o guarda veio fechar o parque.",
+  "enunciado": "Onde se passa a maior parte da crônica?",
+  "alternativas": [
+   "Na casa da família, no domingo",
+   "No parque, debaixo do coreto",
+   "Na casa de outras três famílias",
+   "Na guarita do guarda do parque"
+  ]
+ },
+ {
+  "chave": "q053",
+  "texto_base": "A última aula\n\nDona Ivone deu aula de Português por trinta e cinco anos na mesma escola. No último dia antes da aposentadoria, entrou na sala, pôs os óculos e começou a fazer a chamada, como sempre. A turma respondia um por um. No fim, em vez de abrir o livro, ela tirou da bolsa um maço de redações antigas e leu, em voz alta, a primeira que o pai de um daqueles estudantes tinha escrito, trinta anos antes. Ninguém conseguiu falar até o sinal tocar.",
+  "enunciado": "Qual é o momento de maior tensão do conto?",
+  "alternativas": [
+   "Os trinta e cinco anos de aula na mesma escola",
+   "A chamada feita por Dona Ivone no último dia",
+   "A leitura da redação escrita pelo pai de um estudante",
+   "O sinal que toca no fim da última aula"
+  ]
+ },
+ {
+  "chave": "q054",
+  "texto_base": "O espelho\n\nDurante anos, Joaquim evitou o espelho do corredor. Dizia que estava velho, manchado, que precisava ser trocado. A mulher nunca o trocou. Quando ele completou setenta anos, os netos deram de presente um espelho novo, grande, de moldura dourada. Joaquim o pendurou no lugar do antigo, olhou-se demoradamente e, pela primeira vez em muito tempo, sorriu para o próprio rosto. No dia seguinte, pediu de volta o espelho velho e o pôs no quarto, ao lado da cama.",
+  "enunciado": "No conto, o conflito de Joaquim é, na verdade,",
+  "alternativas": [
+   "a dificuldade de encarar a própria velhice",
+   "o desejo de ter um espelho novo e bonito",
+   "a teimosia da mulher em não trocar o espelho",
+   "o medo de magoar os netos com a troca"
+  ]
+ },
+ {
+  "chave": "q055",
+  "texto_base": "Diário, 3 de abril\n\nHoje perdi o ônibus porque fiquei procurando o tênis que o Bolinha escondeu debaixo do sofá. Cheguei atrasada e não pude fazer a prova de Matemática.",
+  "enunciado": "Por que a autora do diário não fez a prova?",
+  "alternativas": [
+   "Porque o Bolinha escondeu a prova",
+   "Porque o tênis estava debaixo do sofá",
+   "Porque chegou atrasada à escola",
+   "Porque não estudou Matemática"
+  ]
+ },
+ {
+  "chave": "q056",
+  "texto_base": "Feira adiada\n\nA Feira de Ciências da Escola Estadual Rosa Leite, marcada para sexta-feira, foi adiada para o dia 20. O motivo foi a falta de energia no prédio, causada pela queda de uma árvore sobre a rede elétrica durante o temporal de quarta-feira.",
+  "enunciado": "Por que a Feira de Ciências foi adiada?",
+  "alternativas": [
+   "Porque o temporal molhou os trabalhos",
+   "Porque faltou energia no prédio da escola",
+   "Porque o dia 20 era um feriado",
+   "Porque a árvore caiu sobre a escola"
+  ]
+ },
+ {
+  "chave": "q057",
+  "texto_base": "Seca no açude\n\nO açude que abastece Santana do Ipanema chegou a 8% da capacidade. Com isso, a companhia de água passou a fazer rodízio: cada bairro recebe água em dias alternados. Comerciantes reclamam da queda nas vendas de restaurantes e lanchonetes.",
+  "enunciado": "Na reportagem, o rodízio de água é consequência",
+  "alternativas": [
+   "do aumento no número de bairros",
+   "da reclamação dos comerciantes",
+   "da queda nas vendas dos restaurantes",
+   "do nível baixo do açude"
+  ]
+ },
+ {
+  "chave": "q058",
+  "texto_base": "O pato\n\nO pato da fazenda de Seu Lino era o mais vaidoso do lago. Passava as tardes admirando o próprio reflexo e não percebeu quando a raposa se aproximou pela margem. Foi salvo pelo grito de um sapo, que ele sempre desprezou por ser feio. Desde então, o pato divide o lago com o sapo e já não passa tanto tempo diante da água.",
+  "enunciado": "O pato quase foi pego pela raposa porque",
+  "alternativas": [
+   "desprezava o sapo por ser feio",
+   "estava distraído admirando o próprio reflexo",
+   "morava num lago na fazenda",
+   "dividia o lago com o sapo"
+  ]
+ },
+ {
+  "chave": "q059",
+  "texto_base": "O muro\n\nQuando o vizinho levantou um muro de três metros entre os quintais, minha mãe ficou triste: a mangueira dela, que antes dava sombra para as duas casas, passou a ter metade dos galhos do lado de lá. No primeiro verão, as mangas caíram todas no quintal do vizinho. No segundo, ele bateu à nossa porta com um balde cheio delas e um pedido de desculpas. No terceiro, abriu um portão no muro.",
+  "enunciado": "No conto, o que levou o vizinho a abrir um portão no muro?",
+  "alternativas": [
+   "A convivência que nasceu da divisão das mangas",
+   "A tristeza da mãe quando o muro foi levantado",
+   "A sombra que a mangueira fazia nas duas casas",
+   "A altura de três metros, que escondia o quintal"
+  ]
+ },
+ {
+  "chave": "q060",
+  "texto_base": "Canção da chuva\n\nO céu ficou cinzento,\nmas a menina sorriu:\ntinha botas amarelas\ne um barquinho para o rio.",
+  "enunciado": "No poema, a palavra “mas” indica",
+  "alternativas": [
+   "oposição entre o céu cinzento e o sorriso",
+   "a causa de o céu ficar cinzento",
+   "o lugar onde a menina sorriu",
+   "o momento em que começou a chover"
+  ]
+ },
+ {
+  "chave": "q061",
+  "texto_base": "Tirinha (descrição)\n\nQuadro 1: Juca olha a janela e diz: “Vou jogar bola, porque o sol saiu.”\nQuadro 2: Começa a chover forte, e Juca, de chuteira, faz cara de espanto.",
+  "enunciado": "Na fala de Juca, a palavra “porque” introduz",
+  "alternativas": [
+   "uma oposição ao sol que saiu",
+   "a causa de ele querer jogar bola",
+   "uma comparação entre o sol e a bola",
+   "a conclusão de que vai chover"
+  ]
+ },
+ {
+  "chave": "q062",
+  "texto_base": "O exame\n\nCaio estudou durante o mês inteiro; mesmo assim, ficou nervoso na véspera do exame. Na hora da prova, porém, lembrou-se de tudo.",
+  "enunciado": "A expressão “mesmo assim” estabelece entre as ideias uma relação de",
+  "alternativas": [
+   "tempo: o nervosismo veio depois da prova",
+   "consequência: o nervosismo veio do estudo",
+   "concessão: estudar não evitou o nervosismo",
+   "finalidade: estudou para ficar nervoso"
+  ]
+ },
+ {
+  "chave": "q063",
+  "texto_base": "O jardim\n\nDona Celeste rega as plantas todas as manhãs, para que o sol do meio-dia não as encontre secas. Nas tardes de chuva, entretanto, deixa o regador guardado.",
+  "enunciado": "No texto, a expressão “para que” indica",
+  "alternativas": [
+   "causa",
+   "finalidade",
+   "tempo",
+   "oposição"
+  ]
+ },
+ {
+  "chave": "q064",
+  "texto_base": "A lenda do guaraná\n\nConta a lenda que um menino muito querido pela aldeia foi morto por uma serpente. Tupã, comovido com a tristeza do povo, mandou que plantassem os olhos do menino. Dali nasceu o guaraná, cujo fruto lembra um olho humano. Desde então, a planta é cuidada com respeito, visto que guarda a memória do menino.",
+  "enunciado": "No final da lenda, a expressão “visto que” estabelece relação de",
+  "alternativas": [
+   "concessão: há respeito, apesar da memória do menino",
+   "causa: o respeito vem de a planta guardar a memória do menino",
+   "tempo: o respeito começou quando o menino nasceu",
+   "comparação: a planta é parecida com o menino"
+  ]
+ }
+]
