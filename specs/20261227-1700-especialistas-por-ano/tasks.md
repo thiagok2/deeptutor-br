@@ -146,7 +146,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   - _Requirements: R2; Design: D4_
   - Feito: `montar_alma.py` já lia o campo `modelo`; o modelo leve tem as mesmas travas (recusa no topo, bloco de fonte,
     base primeiro, dados de pessoas).
-- [ ] 25. Para cada ano leve (4º, 3º, 8º, 7º, 6º, nessa ordem), Mat e LP:
+- [x] 25. Para cada ano leve (4º, 3º, 8º, 7º, 6º, nessa ordem), Mat e LP:
   - escrever as 5 partes da base, com 20 quinzenas;
   - gerar a alma e a entrada no mapa;
   - gerar o JSON das quinzenas.
@@ -163,7 +163,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
     MT 7 e LP 7 no mapa, JSON das quinzenas. O teste de "sem parceiro" passou a usar uma turma do ensino médio.
   - 6º ano feito (28/12): `base/mt-6ano/` e `base/lp-6ano/` (5 partes, 20 quinzenas; ponte para os descritores do Saeb
     do 9º), almas `mt-6ano` e `lp-6ano`, MT 6 e LP 6 no mapa, JSON das quinzenas. Com isso, todos os anos leves têm base.
-- [ ] 26. Questões de cada ano leve: cerca de 100 por componente (5 por quinzena, nos 3 níveis; pedido de 27/12: 30 era
+- [x] 26. Questões de cada ano leve: cerca de 100 por componente (5 por quinzena, nos 3 níveis; pedido de 27/12: 30 era
   pouco), `TUTOR_NOVO` com código BNCC. Em rodadas: a 1ª cobre as 20 quinzenas, as seguintes aumentam. Mesmo fluxo da tarefa 17
   (eu escrevo, um subagente resolve, outro julga, o script carrega). Depois de cada ano, o ano entra em `ANOS_COM_PRATICA`
   e as quinzenas recebem os ids.
