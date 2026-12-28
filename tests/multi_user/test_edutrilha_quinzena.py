@@ -234,3 +234,36 @@ def test_caderno_da_quinzena(turmas, monkeypatch):
     with pytest.raises(HTTPException) as erro:
         asyncio.run(api.caderno_da_quinzena(api.PedidoDaQuinzena(turma_id="t1", componente="LP")))
     assert erro.value.status_code == 400
+
+
+def test_linhas_do_contexto_trazem_a_quinzena_da_vez():
+    """A quinzena da vez entra no contexto do parceiro (achado de 28/12: a busca na base não distingue as quinzenas)."""
+    inicio, hoje = date(2026, 2, 2), date(2026, 3, 3)  # 29 dias: índice 2, quinzena 3
+    [mt] = modelo.linhas_do_contexto("4º Ano A", ["MT"], inicio, hoje)
+    q3 = modelo.carregar("mt-4ano")[2]
+    assert "quinzena 3 de 20" in mt and q3["titulo"] in mt and "Habilidade: EF04MA03." in mt
+    assert "Questões do banco: N4-MT-" in mt
+    [lp] = modelo.linhas_do_contexto("1º ano", ["LP"], inicio, hoje)
+    assert "Língua Portuguesa" in lp and "EF01LP10" in lp and "Questões" not in lp  # ano de conteúdo: sem questões
+    assert len(modelo.linhas_do_contexto("7º ano", ["MT", "LP"], inicio, hoje)) == 2
+    assert modelo.linhas_do_contexto("5º ano", ["MT"], inicio, hoje) == []  # ano de prova trabalha por estação
+    assert modelo.linhas_do_contexto("3ª série", ["MT"], inicio, hoje) == []
+
+
+def test_contexto_inclui_a_quinzena_e_falha_aberto(monkeypatch):
+    from deeptutor.edutrilha.contexto import ligacao, turma as turma_mod
+    from deeptutor.edutrilha.contexto.selecao import Selecao
+
+    ficha = SimpleNamespace(turmas=(SimpleNamespace(turma_id="t4", ano_escolar="4º ano"),
+                                    SimpleNamespace(turma_id="t9", ano_escolar="9º ano")))
+    monkeypatch.setattr(turma_mod, "inicio_do_ano_letivo", lambda tid: date(2026, 2, 2))
+    texto = ligacao._linhas_da_quinzena(ficha, Selecao(turma_id="t4", componente="MT"))
+    assert texto.startswith("Sugestão da quinzena (Matemática") and "\n" not in texto
+    assert ligacao._linhas_da_quinzena(ficha, Selecao(turma_id="t4")).count("Sugestão da quinzena") == 2
+    assert ligacao._linhas_da_quinzena(ficha, Selecao(turma_id="t9", componente="MT")) == ""
+    assert ligacao._linhas_da_quinzena(ficha, Selecao()) == ""
+
+    def quebra(tid):
+        raise RuntimeError("banco fora")
+    monkeypatch.setattr(turma_mod, "inicio_do_ano_letivo", quebra)
+    assert ligacao._linhas_da_quinzena(ficha, Selecao(turma_id="t4", componente="MT")) == ""

@@ -165,6 +165,9 @@ def texto_do_contexto(
     # Aluno citado pelo nome na mensagem: o PEI dele (só a parte pedagógica) entra no contexto.
     from deeptutor.edutrilha.contexto.pei import ler_pei_dos_citados
 
+    quinzena = _linhas_da_quinzena(ficha, selecao)
+    if quinzena:
+        bloco = f"{bloco}\n\n{quinzena}" if bloco else quinzena
     pei = ler_pei_dos_citados(ficha, selecao, mensagem)
     if pei:
         bloco = f"{bloco}\n\n{pei}" if bloco else pei
@@ -184,6 +187,26 @@ def texto_do_contexto(
         if dica:
             bloco = f"{bloco}\n\n{dica}" if bloco else dica
     return bloco
+
+
+def _linhas_da_quinzena(ficha: Any, selecao: Selecao) -> str:
+    """Ano leve ou de conteúdo: a quinzena da vez entra no contexto (spec 20261227-1700, D6). Falha aberta."""
+    try:
+        turma = next((t for t in getattr(ficha, "turmas", ()) if t.turma_id == selecao.turma_id), None) if selecao.tem_turma else None
+        if turma is None:
+            return ""
+        from deeptutor.edutrilha.pratica.anos import tipo_do_ano
+        from deeptutor.edutrilha.quinzena import modelo as quinzena_mod
+
+        if tipo_do_ano(turma.ano_escolar) not in ("leve", "conteudo"):
+            return ""
+        from deeptutor.edutrilha.contexto.turma import inicio_do_ano_letivo
+
+        componentes = [selecao.componente] if selecao.componente in ("MT", "LP") else ["MT", "LP"]
+        return "\n".join(quinzena_mod.linhas_do_contexto(turma.ano_escolar, componentes, inicio_do_ano_letivo(turma.turma_id)))
+    except Exception:
+        logger.warning("contexto: sem a quinzena da vez; turno segue sem ela", exc_info=True)
+        return ""
 
 
 def _registrar_conversa(conta: str, selecao_bruta: Any) -> None:

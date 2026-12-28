@@ -136,3 +136,39 @@ def da_vez(quinzenas: list[dict[str, Any]], indice: int) -> dict[str, Any] | Non
     alvo = indice + 1
     antes = [q for q in quinzenas if q["numero"] <= alvo]
     return antes[-1] if antes else quinzenas[0]
+
+
+_NOME_DO_COMPONENTE = {"MT": "Matemática", "LP": "Língua Portuguesa"}
+
+
+def linha_do_contexto(componente: str, quinzena: dict[str, Any], indice: int) -> str:
+    """Uma linha para o bloco do contexto: a quinzena da vez, para o parceiro não depender da busca na base.
+
+    A busca por semelhança não distingue "quinzena 3" de "quinzena 8" (achado de 28/12 nos parceiros leves); com o
+    número, o título e o código da habilidade no contexto, o parceiro busca pelo código, que a base acha bem.
+    """
+    habilidade = str(quinzena.get("habilidade") or "").split(".")[0].strip()
+    linha = (f"Sugestão da quinzena ({_NOME_DO_COMPONENTE.get(componente, componente)}, quinzena {quinzena['numero']} "
+             f"de {TOTAL}, a da semana de hoje): {quinzena['titulo']}. Habilidade: {habilidade}.")
+    questoes = [q for q in quinzena.get("questoes") or [] if q]
+    if questoes:
+        linha += " Questões do banco: " + ", ".join(questoes) + "."
+    return linha
+
+
+def linhas_do_contexto(ano_escolar: str | None, componentes: list[str], inicio: date | None,
+                       hoje: date | None = None) -> list[str]:
+    """As linhas da quinzena da vez para cada componente, só no ano leve ou de conteúdo; vazio nos outros anos."""
+    from deeptutor.edutrilha.pratica.anos import tipo_do_ano
+
+    if tipo_do_ano(ano_escolar) not in ("leve", "conteudo"):
+        return []
+    indice = indice_da_quinzena(hoje or date.today(), inicio)
+    linhas = []
+    for componente in componentes:
+        nome = nome_do_arquivo(componente, ano_escolar)
+        quinzenas = carregar(nome) if nome else None
+        quinzena = da_vez(quinzenas or [], indice)
+        if quinzena:
+            linhas.append(linha_do_contexto(componente, quinzena, indice))
+    return linhas

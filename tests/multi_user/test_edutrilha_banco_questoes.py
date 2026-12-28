@@ -49,6 +49,16 @@ def test_buscar_repassa_filtros(monkeypatch):
     assert visto["bloom"] == "APLICAR" and visto["limite"] == 3 and visto["excluir_ids"] == ["MT9-X"]
 
 
+@pytest.mark.parametrize("ano, esperado", [("4º ano", "4º ano"), ("4", "4º ano"), ("4º Ano B", "4º ano"),
+                                           ("7o ano", "7º ano"), (None, "9º ano"), ("", "9º ano")])
+def test_buscar_normaliza_o_ano(monkeypatch, ano, esperado):
+    """O modelo escreve o ano de vários jeitos; o banco grava "4º ano" (achado de 28/12 nos parceiros leves)."""
+    visto = {}
+    monkeypatch.setattr(repositorio, "buscar", lambda **kw: visto.update(kw) or [_q()])
+    ferramenta.executar(componente="MT", ano=ano)
+    assert visto["ano_avaliado"] == esperado
+
+
 def test_ver_aceita_id_entre_colchetes(monkeypatch):
     monkeypatch.setattr(repositorio, "ver", lambda i: _q(i) if i == "MT9-AAA111" else None)
     ok, texto = ferramenta.executar(acao="ver", ids=["[MT9-AAA111]", "NAO-EXISTE"])
