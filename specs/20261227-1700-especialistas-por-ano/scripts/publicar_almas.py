@@ -26,6 +26,9 @@ PARCEIROS = {
     "parceiro-de-l-ngua-portuguesa-9-ano": "lingua-portuguesa-9ano",
     # Em produção o de LP do 9º foi criado com outro id (sem o "-l-ngua-" que a tela gera).
     "parceiro-de-lingua-portuguesa-9-ano": "lingua-portuguesa-9ano",
+    # spec 20261228-2203 (D6): os parceiros leves, com a linha do caderno pronto.
+    **{f"parceiro-de-matem-tica-{n}-ano": f"mt-{n}ano" for n in (3, 4, 6, 7, 8)},
+    **{f"parceiro-de-l-ngua-portuguesa-{n}-ano": f"lp-{n}ano" for n in (3, 4, 6, 7, 8)},
 }
 
 

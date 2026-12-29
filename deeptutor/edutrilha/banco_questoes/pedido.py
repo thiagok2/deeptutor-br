@@ -304,7 +304,10 @@ def montar(
 def bloco_do_pedido(*, user_id: str, mensagem: str, selecao: Any, dados: Any, ficha: Any) -> str:
     """Caderno pronto para o contexto, ou ``""``. Só quando o pedido é de questões e há estação escolhida."""
     try:
-        if not getattr(selecao, "tem_estacao", False) or dados is None or not e_pedido_de_material(mensagem):
+        if not getattr(selecao, "tem_estacao", False):
+            # Turma de ano leve com componente e sem estação (spec 20261228-2203, D1); os demais seguem sem caderno.
+            return _bloco_leve(user_id=user_id, mensagem=mensagem, selecao=selecao, ficha=ficha)
+        if dados is None or not e_pedido_de_material(mensagem):
             return ""
         chave = (user_id, f"{selecao.turma_id}|{selecao.componente}|{selecao.faixa}|{mensagem.strip()}")
         agora = time.time()
@@ -330,4 +333,197 @@ def bloco_do_pedido(*, user_id: str, mensagem: str, selecao: Any, dados: Any, fi
         return texto
     except Exception:
         logger.warning("banco_questoes: erro ao montar o caderno do pedido; turno segue sem ele", exc_info=True)
+        return ""
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Anos leves (spec 20261228-2203): o caderno sai do banco do ano, pela habilidade pedida ou pela da quinzena, nos 3 níveis.
+# O caminho do 5º e do 9º (``montar``) não muda.
+
+
+def _quinzenas_vizinhas(quinzenas: list[dict[str, Any]], da_vez: dict[str, Any]) -> list[dict[str, Any]]:
+    """A anterior e a seguinte à da vez, nessa ordem, quando existem."""
+    numero = da_vez.get("numero")
+    return [q for alvo in (numero - 1, numero + 1) for q in quinzenas if q.get("numero") == alvo] if isinstance(numero, int) else []
+
+
+def escolher_leve(
+    *, componente: str, ano: str, mensagem: str, quinzenas: list[dict[str, Any]] | None, indice: int,
+) -> tuple[list[Any], dict[str, Any]]:
+    """As questões do caderno leve e o resumo da escolha (para o texto do bloco). Sem habilidade: ``([], {})``.
+
+    - habilidades: as citadas na mensagem; senão, as da quinzena da vez (e as vizinhas, só para completar);
+    - níveis: as cotas de ``leve.cotas`` (3/3/2, ou todas no nível pedido); nunca muda de nível para completar;
+    - em cada nível, revezando as habilidades, sem semente nem texto repetido no caderno inteiro;
+    - figura: se o nível saiu sem nenhuma e o banco tem, troca a última do nível por uma com figura, da mesma
+      habilidade e do mesmo nível (no 5º e no 9º, ``_garantir_figuras`` pode sair da habilidade; aqui não pode).
+    """
+    from deeptutor.edutrilha.banco_questoes import leve, repositorio
+    from deeptutor.edutrilha.quinzena.modelo import da_vez
+
+    componente = componente.upper()
+    citadas = leve.habilidades_da_mensagem(mensagem, componente)
+    quinzena = None
+    vizinhas: list[str] = []
+    if citadas:
+        principais = citadas
+    else:
+        quinzena = da_vez(quinzenas or [], indice)
+        principais = leve.habilidades_da_quinzena(quinzena, componente)
+        if quinzena:
+            for q in _quinzenas_vizinhas(quinzenas or [], quinzena):
+                vizinhas += [h for h in leve.habilidades_da_quinzena(q, componente) if h not in principais and h not in vizinhas]
+    if not principais:
+        return [], {}
+    nivel = leve.nivel_da_mensagem(mensagem)
+    quantidade = quantidade_pedida(mensagem)
+    cotas = leve.cotas(quantidade, nivel)
+
+    escolhidas: list[Any] = []
+    chaves: set[str] = set()
+    textos: set[str] = set()
+    por_nivel: dict[int, int] = {}
+
+    def novas(lista: list[Any]) -> list[Any]:
+        """Tira as que repetem semente ou texto de alguma já escolhida (em outro nível)."""
+        fora = []
+        for q in lista:
+            texto = re.sub(r"\W+", " ", (q.enunciado or "").lower()).strip()[:90]
+            if (q.semente_id or q.id) not in chaves and texto not in textos:
+                fora.append(q)
+        return fora
+
+    def guardar(lista: list[Any]) -> None:
+        for q in lista:
+            chaves.add(q.semente_id or q.id)
+            textos.add(re.sub(r"\W+", " ", (q.enunciado or "").lower()).strip()[:90])
+            escolhidas.append(q)
+
+    for n in sorted(cotas):
+        k = cotas[n]
+        if k <= 0:
+            continue
+        base = dict(componente=componente, ano_avaliado=ano, nivel_min=n, nivel_max=n)
+        todas = repositorio.candidatas(descritores=principais, excluir_ids=[q.id for q in escolhidas], **base)
+        sel = _distribuir(novas(todas), principais, k)
+        if len(sel) < k and vizinhas:
+            mais = repositorio.candidatas(descritores=vizinhas, excluir_ids=[q.id for q in escolhidas + sel], **base)
+            sel += _distribuir(novas(mais), vizinhas, k - len(sel))
+        if sel and not any(q.figura_svg for q in sel):
+            usadas = {q.id for q in sel}
+            com_figura = [q for q in novas(todas) if q.figura_svg and q.id not in usadas]
+            if com_figura:
+                sel[-1] = com_figura[0]
+        guardar(sel)
+        por_nivel[n] = len(sel)
+    vizinhas_usadas = [h for h in vizinhas if any(q.descritor_codigo == h for q in escolhidas)]
+    resumo = {
+        "origem": "pedida" if citadas else "quinzena",
+        "quinzena": (quinzena or {}).get("numero"),
+        "habilidades": principais,
+        "vizinhas_usadas": vizinhas_usadas,
+        "nivel_pedido": nivel,
+        "quantidade": quantidade,
+        "cotas": cotas,
+        "por_nivel": por_nivel,
+        "falta": quantidade - len(escolhidas),
+    }
+    return escolhidas, resumo
+
+
+def _texto_do_bloco_leve(cid: str, qs: list[Any], r: dict[str, Any], folhas: str) -> str:
+    from deeptutor.edutrilha.banco_questoes.leve import NOME_DO_NUMERO
+
+    habilidades = ", ".join(r["habilidades"])
+    varias = len(r["habilidades"]) > 1
+    hab = "das habilidades" if varias else "da habilidade"
+    if r["origem"] == "pedida":
+        de_onde = f"{hab} que o professor citou ({habilidades})"
+    else:
+        de_onde = f"{hab} da quinzena {r['quinzena']} ({habilidades})"
+    if r["vizinhas_usadas"]:
+        de_onde += f", completada com as das quinzenas vizinhas ({', '.join(r['vizinhas_usadas'])})"
+    niveis = ", ".join(f"{NOME_DO_NUMERO[n]} {k}" for n, k in sorted(r["por_nivel"].items()) if k)
+    falta = r["falta"]
+    return (
+        "[CADERNO PRONTO DO BANCO DE QUESTÕES]\n"
+        f"O professor pediu questões para a turma. O servidor já montou, do banco compartilhado, o caderno {cid} com {len(qs)} {'questão' if len(qs) == 1 else 'questões'} "
+        f"{de_onde}. Níveis: {niveis}"
+        + (" (o professor pediu esse nível)" if r["nivel_pedido"] else "")
+        + ". Sua resposta é entregar ESTE caderno, seja qual for o jeito em que o professor pediu (questões, atividade, folha, treino, revisão, simulado):\n"
+        "0. NÃO faça perguntas de volta (habilidade, nível, quantidade): o servidor já definiu. Entregue agora.\n"
+        "1. Abra com UMA frase: a habilidade (e a quinzena, se veio dela), os níveis e 'revisadas pela IA: vale uma olhada antes de aplicar'.\n"
+        "2. Cole as duas folhas abaixo EXATAMENTE como estão, com os títulos `## Folha do aluno` e `## Folha do professor`. "
+        "Não reescreva, não troque questões, não crie outras, não apague [ID] nem as linhas [[figura:...]]: cada linha [[figura:ID]] é obrigatória, sozinha numa linha, logo antes da questão dela (sem ela a figura some na impressão).\n"
+        + (f"3. O banco trouxe {len(qs)} de {r['quantidade']} pedidas; diga isso, explique que não mudou de nível nem de habilidade para completar e ofereça criar as que faltam, avisando que essas não são revisadas e não têm [ID].\n" if falta > 0 else "")
+        + "Se a mensagem do professor, lida com atenção, NÃO pedir questões prontas (dúvida conceitual, planejamento sem questões), ignore este bloco.\n"
+        "Não ofereça arquivo, PDF ou link: a impressão sai pelos botões abaixo da resposta.\n\n"
+        + folhas
+    )
+
+
+def montar_leve(
+    *, professor_id: str | None, turma_id: str, componente: str, mensagem: str, ano: str,
+    quinzenas: list[dict[str, Any]] | None, indice: int,
+) -> str:
+    """O bloco do caderno leve para o contexto, ou ``""`` quando não há habilidade ou questão (spec 20261228-2203)."""
+    from deeptutor.edutrilha.banco_questoes import cadernos
+
+    qs, resumo = escolher_leve(componente=componente, ano=ano, mensagem=mensagem, quinzenas=quinzenas, indice=indice)
+    if not qs:
+        return ""
+    componente = componente.upper()
+    titulo = f"Questões de {'Matemática' if componente == 'MT' else 'Língua Portuguesa'} · {', '.join(resumo['habilidades'])}"
+    try:
+        if professor_id:
+            cid, qs, _ = cadernos.criar(professor_id, titulo, [q.id for q in qs], turma_id or None)
+        else:
+            cid = "sem registro"
+    except Exception:
+        logger.warning("banco_questoes: não consegui registrar o caderno leve; entrego sem registro", exc_info=True)
+        cid = "sem registro"
+    return _texto_do_bloco_leve(cid, qs, resumo, cadernos.folhas(titulo, cid, qs))
+
+
+def _bloco_leve(*, user_id: str, mensagem: str, selecao: Any, ficha: Any) -> str:
+    """O ramo leve de ``bloco_do_pedido``: só turma de 3º, 4º, 6º, 7º ou 8º ano, com componente, e pedido de questões.
+
+    As condições baratas vêm antes de ``e_pedido_de_material`` (que pode consultar o modelo). A quinzena da vez é a do
+    cartão da Home (início do ano letivo da turma, ou 1º de fevereiro). Falha aberta: qualquer erro devolve ``""``.
+    """
+    try:
+        turma_id = getattr(selecao, "turma_id", None)
+        componente = (getattr(selecao, "componente", None) or "").upper()
+        if not turma_id or componente not in ("MT", "LP"):
+            return ""
+        turma = next((t for t in getattr(ficha, "turmas", ()) if t.turma_id == turma_id), None)
+        from deeptutor.edutrilha.pratica.anos import ano_avaliado, tipo_do_ano
+
+        if turma is None or tipo_do_ano(getattr(turma, "ano_escolar", None)) != "leve":
+            return ""
+        if not e_pedido_de_material(mensagem):
+            return ""
+        chave = (user_id, f"{turma_id}|{componente}||{mensagem.strip()}")
+        agora = time.time()
+        guardado = _recentes.get(chave)
+        if guardado and agora - guardado[0] < _PRAZO:
+            return guardado[1]
+        from datetime import date
+
+        from deeptutor.edutrilha.contexto.turma import inicio_do_ano_letivo
+        from deeptutor.edutrilha.quinzena import modelo as quinzena_mod
+        from deeptutor.multi_user.identity import get_user_by_id
+
+        nome = quinzena_mod.nome_do_arquivo(componente, turma.ano_escolar)
+        quinzenas = quinzena_mod.carregar(nome) if nome else None
+        indice = quinzena_mod.indice_da_quinzena(date.today(), inicio_do_ano_letivo(turma_id))
+        achou = get_user_by_id(user_id)
+        texto = montar_leve(
+            professor_id=(achou[1].get("edutrilha_id") if achou else None) or None, turma_id=turma_id, componente=componente, mensagem=mensagem,
+            ano=ano_avaliado(turma.ano_escolar), quinzenas=quinzenas, indice=indice,
+        )
+        _recentes[chave] = (agora, texto)
+        return texto
+    except Exception:
+        logger.warning("banco_questoes: erro ao montar o caderno leve; turno segue sem ele", exc_info=True)
         return ""

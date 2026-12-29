@@ -91,13 +91,23 @@ def _item(n: int, q: Questao) -> list[str]:
     return linhas
 
 
+def _rotulo_do_nivel(q: Questao) -> str:
+    """Ano leve: o nome do nível ("Precisa de apoio", "No caminho", "Avançando"); 5º e 9º: "nível N" (spec 20261228-2203)."""
+    from deeptutor.edutrilha.banco_questoes.leve import NOME_DO_NUMERO
+    from deeptutor.edutrilha.pratica.anos import tipo_do_ano
+
+    if tipo_do_ano(q.ano_avaliado) == "leve" and q.nivel in NOME_DO_NUMERO:
+        return NOME_DO_NUMERO[q.nivel]
+    return f"nível {q.nivel}"
+
+
 def folhas(titulo: str, caderno_id: str, questoes: list[Questao]) -> str:
     """Markdown com as duas folhas; os títulos são os que a impressão reconhece."""
     aluno = ["## Folha do aluno", f"**{titulo}**", (f"*Caderno {caderno_id}. " if caderno_id else "*") + "Nome: ________________  Turma: ______  Data: ___/___/_____*", ""]
     prof = ["## Folha do professor", f"**{titulo}**", (f"*Caderno {caderno_id}*" if caderno_id else ""), "", "**Gabarito:** " + " · ".join(f"{n}) {q.gabarito}" for n, q in enumerate(questoes, 1)), ""]
     for n, q in enumerate(questoes, 1):
         aluno += _item(n, q)
-        prof.append(f"**{n}. [{q.id}]** {q.descritor_codigo} · nível {q.nivel} · {q.bloom}")
+        prof.append(f"**{n}. [{q.id}]** {q.descritor_codigo} · {_rotulo_do_nivel(q)} · {q.bloom}")
         prof.append(f"Resposta: **{q.gabarito}**" + (f". {q.nota_pedagogica}" if q.nota_pedagogica else ""))
         prof.append("")
     return "\n".join(aluno) + "\n" + "\n".join(prof)
