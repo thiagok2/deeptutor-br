@@ -148,3 +148,14 @@ export function telaDoProfessor(
     },
   };
 }
+
+/**
+ * "Aprendizagem" no menu: o admin sempre vê; quem tem a home guiada só vê se a política dá a superfície `books`
+ * (livros publicados pela equipe, spec 20261228-0008-livros-publicados, D4).
+ */
+export function aprendizagemEscondida(
+  lista: ListaDeLiberacao | null | undefined,
+  superficies: readonly string[] | null | undefined,
+): boolean {
+  return Boolean(lista) && !(superficies ?? []).includes("books");
+}

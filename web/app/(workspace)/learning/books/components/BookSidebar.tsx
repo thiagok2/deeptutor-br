@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import {
   ArrowLeft,
   Bookmark,
@@ -8,8 +8,6 @@ import {
   ChevronRight,
   Compass,
   Download,
-  Loader2,
-  RotateCcw,
 } from "lucide-react";
 import { bookApi } from "@/lib/book-api";
 import { useTranslation } from "react-i18next";
@@ -17,7 +15,9 @@ import { ActivityMark } from "@/components/activity";
 import type { ActivityState, MarkTone } from "@/components/activity";
 import type { Book, Page } from "@/lib/book-types";
 import Tooltip from "@/shared/ui/Tooltip";
-import { FichaNoLivro } from "@/features/edutrilha/livros/FichaNoLivro";
+import { FichaNoLivro, TituloDoLivro } from "@/features/edutrilha/livros/FichaNoLivro";
+import { SoAdmin } from "@/features/edutrilha/SoAdmin";
+import { ReconstruirEscondido } from "@/features/edutrilha/livros/AcaoPerigosa";
 
 const STATUS_LABEL: Record<string, string> = {
   pending: "Queued",
@@ -78,15 +78,6 @@ export default function BookSidebar({
 }: BookSidebarProps) {
   const { t } = useTranslation();
   const [collapsed, setCollapsed] = useState(false);
-  const [confirmRebuild, setConfirmRebuild] = useState(false);
-
-  // Destructive controls forget: an armed state that outlives the interaction
-  // turns the next stray click into an unconfirmed rebuild.
-  useEffect(() => {
-    if (!confirmRebuild) return;
-    const timer = setTimeout(() => setConfirmRebuild(false), 3500);
-    return () => clearTimeout(timer);
-  }, [confirmRebuild]);
 
   if (collapsed) {
     return (
@@ -160,12 +151,8 @@ export default function BookSidebar({
 
       {book && (
         <div className="px-1">
-          <div
-            className="line-clamp-2 text-sm font-semibold text-[var(--foreground)]"
-            title={book.title || t("Untitled book")}
-          >
-            {book.title || t("Untitled book")}
-          </div>
+          {/* fork (EduTrilha): título inteiro, sem cortar, e trocado pela ficha (spec 20261228-0008). */}
+          <TituloDoLivro book={book} semTitulo={t("Untitled book")} />
           <div className="mt-0.5 text-[10px] uppercase tracking-wider text-[var(--muted-foreground)]">
             {t(book.status)} ·{" "}
             {t("{{count}} chapters", { count: book.chapter_count || 0 })}
@@ -176,7 +163,9 @@ export default function BookSidebar({
       {/* fork (EduTrilha): autor e revisão do livro; botão da ficha só para o admin (specs/20261228-1540-vitrine-dos-livros). */}
       {book && <FichaNoLivro book={book} />}
 
+      {/* fork (EduTrilha): exportar Markdown só para o admin (spec 20261228-0008). */}
       {book && (
+        <SoAdmin>
         <a
           href={bookApi.exportUrl(book.id)}
           download
@@ -185,51 +174,10 @@ export default function BookSidebar({
           <Download className="h-3.5 w-3.5" />
           {t("Export Markdown")}
         </a>
+        </SoAdmin>
       )}
 
-      {/* Rebuild deletes every page AND resets progress — reading position,
-          bookmarks, quiz history, notes and in-place edits all go. It needs the
-          same two-step confirmation the library uses for deleting a book. */}
-      {onRebuild && (
-        <div className="space-y-1">
-          <button
-            type="button"
-            onClick={() => {
-              if (confirmRebuild) {
-                setConfirmRebuild(false);
-                onRebuild();
-              } else {
-                setConfirmRebuild(true);
-              }
-            }}
-            onBlur={() => setConfirmRebuild(false)}
-            disabled={rebuilding}
-            className={`inline-flex w-full items-center justify-center gap-1.5 rounded-md border px-2 py-1.5 text-xs font-medium disabled:opacity-60 ${
-              confirmRebuild
-                ? "border-rose-400/60 bg-rose-500/10 text-rose-600 dark:text-rose-300"
-                : "border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:border-[var(--primary)]/40 hover:text-[var(--primary)]"
-            }`}
-          >
-            {rebuilding ? (
-              <Loader2 className="h-3.5 w-3.5 animate-spin" />
-            ) : (
-              <RotateCcw className="h-3.5 w-3.5" />
-            )}
-            {rebuilding
-              ? t("Rebuilding…")
-              : confirmRebuild
-                ? t("Click again to rebuild")
-                : t("Rebuild book")}
-          </button>
-          {confirmRebuild && !rebuilding && (
-            <p className="px-1 text-[10px] leading-snug text-[var(--muted-foreground)]">
-              {t(
-                "Replaces every generated chapter and clears your reading progress, bookmarks, notes and edits.",
-              )}
-            </p>
-          )}
-        </div>
-      )}
+      {/* fork (EduTrilha): o reconstruir saiu daqui para "Opções avançadas", no fim da barra, com aviso forte (spec 20261228-0008). */}
 
       <section className="flex-1 overflow-y-auto">
         {pages.length === 0 ? (
@@ -306,6 +254,8 @@ export default function BookSidebar({
           </>
         )}
       </section>
+
+      {onRebuild && <ReconstruirEscondido onRebuild={onRebuild} rebuilding={rebuilding} />}
     </aside>
   );
 }

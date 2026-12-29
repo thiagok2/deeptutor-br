@@ -12,6 +12,7 @@ import { isNavigationTargetActive } from '@/lib/navigation'
 import { useLearningIndex } from '@/hooks/useLearningIndex'
 import { useSidebarDrawer } from '@/components/layout/AppShell'
 import { browserStorage } from '@/shared/storage'
+import { SoAdmin } from '@/features/edutrilha/SoAdmin'
 import { displaySessionTitle } from '@/lib/session-title'
 import type { SessionSummary } from '@/lib/session-api'
 
@@ -105,7 +106,8 @@ export function LearningNavigation({
     })
   return (
     <div className="dt-learning-navigation">
-      <OverviewRow href="/learning/new" label={t('navigation.createLearning')} icon={Plus} />
+      {/* fork (EduTrilha): criar atividade é só do admin (spec 20261228-0008, D4) */}
+      <SoAdmin><OverviewRow href="/learning/new" label={t('navigation.createLearning')} icon={Plus} /></SoAdmin>
       <OverviewRow
         href="/learning"
         label={t('navigation.allLearning')}

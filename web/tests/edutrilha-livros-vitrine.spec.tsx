@@ -101,7 +101,8 @@ describe("cartão", () => {
     fireEvent.change(screen.getByPlaceholderText("Nomes separados por vírgula"), { target: { value: "Igor Souza" } });
     fireEvent.click(screen.getByRole("button", { name: "Salvar" }));
     await waitFor(() => expect(screen.getByText("Autor: Ana Lima · Revisão: Igor Souza")).toBeTruthy());
-    const [url, init] = estado.fetch.mock.calls[0];
+    // O modal também lê a publicação (spec 20261228-0008, D3): a chamada da ficha é a que termina em /ficha.
+    const [url, init] = estado.fetch.mock.calls.find(([u]) => String(u).endsWith("/ficha"))!;
     expect(url).toBe("/api/edutrilha/livros/bk_1/ficha");
     expect(init.method).toBe("PUT");
     expect(JSON.parse(init.body)).toMatchObject({ autor: "Ana Lima", revisor: "Igor Souza", tipo: "questoes", componente: "MT", ano: "9º" });

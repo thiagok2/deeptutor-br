@@ -1,5 +1,6 @@
 "use client";
 
+import { BotaoDeNovaGeracao } from "@/features/edutrilha/livros/AcaoPerigosa";
 import { bookRoute } from "@/lib/learning-routes";
 
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -517,20 +518,8 @@ export default function PageReader({
                 </button>
               </Tooltip>
             )}
-            {!headerCollapsed && onRecompile && (
-              <button
-                onClick={onRecompile}
-                disabled={loading}
-                className="dt-quiet-button h-7 text-xs font-medium disabled:cursor-not-allowed disabled:opacity-50"
-              >
-                {loading ? (
-                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                ) : (
-                  <RefreshCcw className="h-3.5 w-3.5" />
-                )}
-                {loading ? t("Regenerating…") : t("Force regenerate")}
-              </button>
-            )}
+            {/* fork (EduTrilha): gerar a página de novo pede confirmação forte (spec 20261228-0008). */}
+            {!headerCollapsed && onRecompile && <BotaoDeNovaGeracao onRecompile={onRecompile} loading={loading} />}
             <Tooltip label={headerCollapsed ? expandTip : collapseTip}>
               <button
                 type="button"

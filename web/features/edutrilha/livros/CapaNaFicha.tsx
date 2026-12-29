@@ -24,7 +24,10 @@ export function CapaNaFicha({
 }) {
   const [fazendo, setFazendo] = useState<"gerar" | "apagar" | null>(null);
   const [erro, setErro] = useState("");
-  const imagem = enderecoDaCapa(bookId, capa);
+  const [quebrada, setQuebrada] = useState<string | null>(null);
+  const endereco = enderecoDaCapa(bookId, capa);
+  // Imagem que não carrega (rota fora do ar, arquivo ausente) mostra o ícone, não a imagem quebrada.
+  const imagem = endereco && quebrada !== endereco ? endereco : null;
 
   async function executar(acao: "gerar" | "apagar") {
     setFazendo(acao);
@@ -52,7 +55,7 @@ export function CapaNaFicha({
           {fazendo === "gerar" ? (
             <Loader2 className="h-5 w-5 animate-spin text-[#2563eb]" aria-hidden="true" />
           ) : imagem ? (
-            <img src={imagem} alt="Capa do livro" className="h-full w-full object-cover" />
+            <img src={imagem} alt="Capa do livro" onError={() => setQuebrada(imagem)} className="h-full w-full object-cover" />
           ) : (
             <ImageIcon className="h-5 w-5 text-[var(--muted-foreground)]" aria-hidden="true" />
           )}
@@ -61,7 +64,7 @@ export function CapaNaFicha({
           <p className="text-[12px] leading-snug text-[var(--muted-foreground)]">
             {fazendo === "gerar"
               ? "Gerando a capa… leva uns 30 segundos."
-              : imagem
+              : endereco
                 ? "Capa gerada por IA. Sem ela, o livro usa a capa desenhada."
                 : "Sem capa gerada: o livro usa a capa desenhada. Isso gasta IA (centavos)."}
           </p>
@@ -72,9 +75,9 @@ export function CapaNaFicha({
               onClick={() => void executar("gerar")}
               className="rounded-lg border border-[#2563eb]/40 px-2.5 py-1 text-[12.5px] font-medium text-[#1d4ed8] hover:bg-[#2563eb]/10 disabled:opacity-50"
             >
-              {imagem ? "Gerar de novo" : "Gerar capa"}
+              {endereco ? "Gerar de novo" : "Gerar capa"}
             </button>
-            {imagem ? (
+            {endereco ? (
               <button
                 type="button"
                 disabled={fazendo !== null}
@@ -85,7 +88,7 @@ export function CapaNaFicha({
               </button>
             ) : null}
           </div>
-          {imagem && fazendo === null ? (
+          {endereco && fazendo === null ? (
             <p className="text-[11px] text-[var(--muted-foreground)]">Gerar de novo também gasta IA (centavos).</p>
           ) : null}
           {erro ? (

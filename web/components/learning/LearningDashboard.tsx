@@ -29,6 +29,9 @@ import {
 // fork (EduTrilha): cartões no padrão do Painel, capa e ficha dos livros (specs/20261228-1540-vitrine-dos-livros).
 import { CartaoDaAprendizagem } from '@/features/edutrilha/livros/CartaoDaAprendizagem'
 import { NumerosDosLivros } from '@/features/edutrilha/livros/NumerosDosLivros'
+// fork (EduTrilha): quatro cartões para professor e gestores e "Nova atividade" só do admin (spec 20261228-0008, D4).
+import { CaminhosDoProfessor } from '@/features/edutrilha/livros/CaminhosDoProfessor'
+import { SoAdmin } from '@/features/edutrilha/SoAdmin'
 import { LearningWays } from './LearningWays'
 import { LEARNING_SURFACES, learningSurface } from './surfaces'
 
@@ -48,8 +51,9 @@ export function LearningDashboard() {
       back={false}
       title={t('navigation.learning')}
       subtitle={t('navigation.learningDescription')}
-      action={<LearningCreateMenu />}
+      action={<SoAdmin><LearningCreateMenu /></SoAdmin>}
     >
+      <CaminhosDoProfessor />
       <NumerosDosLivros livros={sources.books} />
       <div className="mb-6 flex flex-wrap items-center gap-2">
         <div className="flex flex-wrap gap-1" role="group" aria-label={t('navigation.learningFilter')}>
@@ -146,7 +150,7 @@ export function LearningDashboard() {
             </section>
           )}
           {recent.length > limit && <button className="mt-5 rounded-lg border border-border px-4 py-2 text-sm" onClick={() => setLimit(value => value + 24)}>{t('Show more')}</button>}
-          {!all.length && failed.length === 0 && <LearningWays />}
+          {!all.length && failed.length === 0 && <SoAdmin><LearningWays /></SoAdmin>}
           {!recent.length && failed.length === 0 && (
             <LearningEmptyState
               title={t(all.length ? 'navigation.noResults' : 'Your next learning journey starts here')}

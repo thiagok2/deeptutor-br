@@ -118,3 +118,30 @@ export async function salvarFicha(bookId: string, ficha: FichaDoLivro): Promise<
   const j = (await r.json()) as { ficha?: Record<string, unknown> };
   return fichaGravada({ edutrilha_ficha: j.ficha ?? {} });
 }
+
+
+/** Avisa a barra lateral que o título do livro mudou. */
+export const EVENTO_TITULO = "edutrilha:titulo";
+
+/** Muda o título do livro (só admin). Devolve o título gravado, já limpo. */
+export async function salvarTitulo(bookId: string, titulo: string): Promise<string> {
+  const r = await apiFetch(apiUrl(`/api/edutrilha/livros/${encodeURIComponent(bookId)}/titulo`), {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ titulo }),
+    skipAuthRedirect: true,
+  });
+  if (!r.ok) {
+    let detalhe = "";
+    try {
+      const j = (await r.json()) as { detail?: unknown };
+      detalhe = typeof j.detail === "string" ? j.detail : "";
+    } catch {
+      /* sem corpo */
+    }
+    throw new Error(detalhe || "Não consegui mudar o título agora.");
+  }
+  const { titulo: gravado } = (await r.json()) as { titulo: string };
+  window.dispatchEvent(new CustomEvent(EVENTO_TITULO, { detail: { bookId, titulo: gravado } }));
+  return gravado;
+}

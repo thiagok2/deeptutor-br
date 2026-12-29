@@ -17,6 +17,7 @@ import MarkdownRenderer from "@/components/common/MarkdownRenderer";
 import Tooltip from "@/shared/ui/Tooltip";
 
 import BlockBodyEditor from "./BlockBodyEditor";
+import { AVISO_DO_BLOCO, ConfirmacaoSevera } from "@/features/edutrilha/livros/AcaoPerigosa";
 import TextBlock from "./TextBlock";
 import CalloutBlock from "./CalloutBlock";
 import QuizBlock, { type QuizAttemptArgs } from "./QuizBlock";
@@ -102,6 +103,8 @@ export default function BlockRenderer({
 }: BlockRendererProps) {
   const { t } = useTranslation();
   const [showTypeMenu, setShowTypeMenu] = useState(false);
+  // fork (EduTrilha): gerar o bloco de novo pede confirmação (spec 20261228-0008).
+  const [confirmaRegenerar, setConfirmaRegenerar] = useState(false);
   const [editingBody, setEditingBody] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
 
@@ -269,7 +272,8 @@ export default function BlockRenderer({
         </div>
       )}
       {hasActions && (
-        <div className="pointer-events-none absolute -top-3 right-2 z-10 flex translate-y-1 items-center gap-1 rounded-lg bg-[var(--card)] px-1 py-0.5 text-[var(--muted-foreground)] opacity-0 shadow-[var(--dt-shadow-sm,0_1px_3px_rgba(0,0,0,.12))] transition group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100">
+        // fork (EduTrilha): a barrinha fica sempre visível para quem edita (spec 20261228-0008).
+        <div className="pointer-events-none absolute -top-3 right-2 z-10 flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--card)] px-1 py-0.5 text-[var(--muted-foreground)] shadow-[var(--dt-shadow-sm,0_1px_3px_rgba(0,0,0,.12))]">
           {onMove && (
             <>
               <Tooltip label={t("Move up")}>
@@ -338,7 +342,7 @@ export default function BlockRenderer({
           {onRegenerate && (
             <Tooltip label={t("Regenerate")}>
               <button
-                onClick={() => onRegenerate(block)}
+                onClick={() => setConfirmaRegenerar(true)}
                 aria-label={t("Regenerate")}
                 className="pointer-events-auto rounded p-1 hover:bg-[var(--background)] hover:text-[var(--foreground)]"
               >
@@ -380,6 +384,15 @@ export default function BlockRenderer({
             </Tooltip>
           )}
         </div>
+      )}
+      {confirmaRegenerar && onRegenerate && (
+        <ConfirmacaoSevera
+          titulo="Gerar este bloco de novo?"
+          avisos={AVISO_DO_BLOCO}
+          rotulo="Apagar e gerar de novo"
+          onConfirmar={() => onRegenerate(block)}
+          fechar={() => setConfirmaRegenerar(false)}
+        />
       )}
       {body}
     </div>

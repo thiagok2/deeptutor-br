@@ -11,7 +11,8 @@ import { useState, type FormEvent } from "react";
 import { useVeTudo } from "../SoAdmin";
 import type { CapaGerada } from "./capa";
 import { CapaNaFicha } from "./CapaNaFicha";
-import { ROTULO_DO_TIPO, salvarFicha, type FichaDoLivro } from "./ficha";
+import { PublicacaoNaFicha } from "./PublicacaoNaFicha";
+import { ROTULO_DO_TIPO, salvarFicha, salvarTitulo, type FichaDoLivro } from "./ficha";
 
 const CAMPO =
   "h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-[13.5px] text-[var(--foreground)] focus:border-[#2563eb] focus:outline-none";
@@ -23,6 +24,7 @@ export function BotaoDaFicha({
   variante = "icone",
   capa,
   onCapa,
+  titulo,
 }: {
   bookId: string;
   ficha: FichaDoLivro;
@@ -31,6 +33,8 @@ export function BotaoDaFicha({
   /** Spec 20261228-1625-capa-por-ia: com `capa` (mesmo null), o modal ganha a seção da capa. */
   capa?: CapaGerada | null;
   onCapa?: (capa: CapaGerada | null) => void;
+  /** Com `titulo`, o modal ganha o campo do título do livro. */
+  titulo?: string;
 }) {
   const admin = useVeTudo();
   const [aberta, setAberta] = useState(false);
@@ -63,6 +67,7 @@ export function BotaoDaFicha({
           ficha={ficha}
           capa={capa}
           onCapa={onCapa}
+          titulo={titulo}
           fechar={() => setAberta(false)}
           onSalvo={(nova) => {
             onSalvo(nova);
@@ -81,15 +86,18 @@ function ModalDaFicha({
   onSalvo,
   capa,
   onCapa,
+  titulo,
 }: {
   bookId: string;
   ficha: FichaDoLivro;
+  titulo?: string;
   capa?: CapaGerada | null;
   onCapa?: (capa: CapaGerada | null) => void;
   fechar: () => void;
   onSalvo: (ficha: FichaDoLivro) => void;
 }) {
   const [campos, setCampos] = useState<FichaDoLivro>(ficha);
+  const [novoTitulo, setNovoTitulo] = useState(titulo ?? "");
   const [salvando, setSalvando] = useState(false);
   const [erro, setErro] = useState("");
   const [gerandoCapa, setGerandoCapa] = useState(false);
@@ -102,6 +110,7 @@ function ModalDaFicha({
     setSalvando(true);
     setErro("");
     try {
+      if (titulo !== undefined && novoTitulo.trim() !== titulo.trim()) await salvarTitulo(bookId, novoTitulo);
       onSalvo(await salvarFicha(bookId, campos));
     } catch (e) {
       setErro(e instanceof Error ? e.message : "Não consegui salvar a ficha agora.");
@@ -138,6 +147,18 @@ function ModalDaFicha({
           </button>
         </div>
         <div className="grid gap-3 text-[12.5px] font-medium text-[#3b5590]">
+          {titulo !== undefined ? (
+            <label className="grid gap-1">
+              Título
+              <textarea
+                className={`${CAMPO} h-auto min-h-[60px] resize-y py-2 leading-snug`}
+                value={novoTitulo}
+                maxLength={200}
+                rows={2}
+                onChange={(e) => setNovoTitulo(e.target.value)}
+              />
+            </label>
+          ) : null}
           <label className="grid gap-1">
             Autor
             <input className={CAMPO} value={campos.autor ?? ""} maxLength={160} placeholder="Nome de quem escreveu" onChange={(e) => mudar("autor")(e.target.value)} />
@@ -175,6 +196,8 @@ function ModalDaFicha({
         {capa !== undefined ? (
           <CapaNaFicha bookId={bookId} capa={capa} onMudou={(nova) => onCapa?.(nova)} onOcupado={setGerandoCapa} />
         ) : null}
+        {/* Spec 20261228-0008-livros-publicados (D3): publicar para professores e gestores. */}
+        <PublicacaoNaFicha bookId={bookId} />
         {erro ? (
           <p role="alert" className="mt-3 text-[12.5px] text-[var(--destructive)]">
             {erro}

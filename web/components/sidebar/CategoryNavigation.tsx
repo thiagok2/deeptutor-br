@@ -20,6 +20,7 @@ import { categoryForPath, type NavigationCategory } from '@/lib/navigation'
 import { navVisibleUnderPolicy } from './nav-entries'
 import { useAuthStatus } from '@/hooks/useAuthStatus'
 import { useListaGuiada } from '@/features/edutrilha/useListaGuiada'
+import { aprendizagemEscondida } from '@/features/edutrilha/home-guiada' // fork (EduTrilha)
 import { useInicio } from '@/features/edutrilha/painel/inicio'
 import { navigateTask } from '@/lib/workspace-scope'
 import { NavigationRow, OverviewRow, Section } from './NavigationPrimitives'
@@ -66,9 +67,9 @@ export function useCategoryNavigation() {
   const categories = CATEGORIES.filter(
     item =>
       navVisibleUnderPolicy(item.href, learningPolicy?.allowedSurfaces ?? null) &&
-      // "Aprendizagem" (Livros, Trilha de Domínio, Prática, Leitura imersiva) é do estudante que aprende sozinho:
-      // para o professor fica vazia e confunde. A tela continua existindo para o Administrador.
-      !(guiada && item.id === 'learning')
+      // "Aprendizagem": para quem tem a home guiada, só com os livros publicados liberados (superfície `books`,
+      // spec 20261228-0008-livros-publicados, D4). O Administrador vê sempre.
+      !(item.id === 'learning' && aprendizagemEscondida(guiada, learningPolicy?.allowedSurfaces))
   )
   const [visited, setVisited] = useState<NavigationCategory[]>([])
   const [selection, setSelection] = useState<{

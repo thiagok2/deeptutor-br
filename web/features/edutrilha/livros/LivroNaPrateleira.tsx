@@ -40,11 +40,14 @@ export function linhaDaFicha(ficha: FichaDoLivro | null): string {
 
 export function LivroNaPrateleira({
   livro,
+  publicado = false,
   confirmandoApagar,
   onAbrir,
   onApagar,
 }: {
   livro: Book;
+  /** Só o admin recebe verdadeiro (spec 20261228-0008, D3): quem só lê não vê selo. */
+  publicado?: boolean;
   confirmandoApagar: boolean;
   onAbrir: () => void;
   onApagar: () => void;
@@ -72,6 +75,11 @@ export function LivroNaPrateleira({
         >
           <CapaNaEstante titulo={livro.title || ""} ficha={ficha} imagem={urlDaCapa(livro)} progresso={lido} />
         </button>
+        {publicado && !estado ? (
+          <span className="pointer-events-none absolute left-7 top-4 z-[2] rounded-full bg-emerald-600/95 px-2 py-0.5 text-[10px] font-semibold text-white shadow-sm">
+            Publicado
+          </span>
+        ) : null}
         {estado ? (
           <span className="pointer-events-none absolute left-7 top-4 z-[2] rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-semibold text-slate-700 shadow-sm">
             {estado}

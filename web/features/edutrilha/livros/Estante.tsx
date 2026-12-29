@@ -16,6 +16,7 @@ import type { Book } from "@/lib/book-types";
 import { libraryItemKey } from "@/lib/learning-library";
 
 import { LivroNaPrateleira } from "./LivroNaPrateleira";
+import { usePublicados } from "./publicacao";
 
 export interface EstanteProps {
   livros: Book[];
@@ -26,6 +27,7 @@ export interface EstanteProps {
 export function Estante({ livros, onSelectBook, onDeleteBook }: EstanteProps) {
   const { t } = useTranslation();
   const [apagando, setApagando] = useState<string | null>(null);
+  const publicados = usePublicados(); // só o admin recebe (spec 20261228-0008, D3)
 
   return (
     <ul
@@ -39,6 +41,7 @@ export function Estante({ livros, onSelectBook, onDeleteBook }: EstanteProps) {
           <LivroNaPrateleira
             key={chave}
             livro={livro}
+            publicado={publicados.has(livro.id)}
             confirmandoApagar={apagando === chave}
             onAbrir={() => onSelectBook(livro.id)}
             onApagar={() => {

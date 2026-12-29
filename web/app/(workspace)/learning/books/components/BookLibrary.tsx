@@ -3,6 +3,7 @@
 import { pageGridClass } from '@/components/layout/FeaturePage'
 import { libraryItemKey } from '@/lib/learning-library'
 import { Estante } from '@/features/edutrilha/livros/Estante'
+import { SEM_LIVROS_PUBLICADOS } from '@/features/edutrilha/livros/CaminhosDoProfessor'
 
 import {
   LearningShell,
@@ -238,9 +239,10 @@ function EmptyState({ onNewBook }: { onNewBook?: () => void }) {
     <LearningEmptyState
       icon={<BookOpen size={28} />}
       title={t('No books yet')}
-      description={t(
+      // fork (EduTrilha): quem só lê não cria livro; vê o aviso dos publicados (spec 20261228-0008, D4).
+      description={onNewBook ? t(
         'Create your first AI-generated book from a knowledge base, chat selections or simply a topic.'
-      )}
+      ) : SEM_LIVROS_PUBLICADOS}
       action={
         onNewBook && (
           <button

@@ -5,13 +5,43 @@
  * "Autor · Revisão" para todos e, para o administrador, o botão da ficha. Guarda a ficha salva no próprio estado.
  */
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { capaGerada, type CapaGerada } from "./capa";
-import { fichaDoLivro, linhaDaFicha, type FichaDoLivro } from "./ficha";
+import { EVENTO_TITULO, fichaDoLivro, linhaDaFicha, type FichaDoLivro } from "./ficha";
 import { BotaoDaFicha } from "./FichaDoLivro";
+import { BotaoDePublicar } from "./PublicacaoNaFicha";
 
-export function FichaNoLivro({ book }: { book: { id: string; metadata?: Record<string, unknown> | null } }) {
+/** O título trocado nesta tela (vale até o livro recarregar). */
+function useTituloNovo(bookId: string): string | null {
+  const [novo, setNovo] = useState<{ id: string; titulo: string } | null>(null);
+  useEffect(() => {
+    const ouvir = (e: Event) => {
+      const d = (e as CustomEvent<{ bookId: string; titulo: string }>).detail;
+      if (d?.bookId === bookId) setNovo({ id: bookId, titulo: d.titulo });
+    };
+    window.addEventListener(EVENTO_TITULO, ouvir);
+    return () => window.removeEventListener(EVENTO_TITULO, ouvir);
+  }, [bookId]);
+  return novo?.id === bookId ? novo.titulo : null;
+}
+
+/** O título do livro na barra lateral: inteiro, sem cortar, e já com a troca feita na ficha. */
+export function TituloDoLivro({ book, semTitulo }: { book: { id: string; title?: string | null }; semTitulo: string }) {
+  const titulo = useTituloNovo(book.id) ?? (book.title || semTitulo);
+  return (
+    <div data-testid="titulo-do-livro" className="text-sm font-semibold leading-snug text-[var(--foreground)]">
+      {titulo}
+    </div>
+  );
+}
+
+export function FichaNoLivro({
+  book,
+}: {
+  book: { id: string; title?: string | null; metadata?: Record<string, unknown> | null };
+}) {
+  const tituloNovo = useTituloNovo(book.id);
   const [salva, setSalva] = useState<{ id: string; ficha: FichaDoLivro } | null>(null);
   const ficha = fichaDoLivro(salva?.id === book.id ? { ...book.metadata, edutrilha_ficha: salva.ficha } : book.metadata);
   const linha = linhaDaFicha(ficha);
@@ -25,7 +55,10 @@ export function FichaNoLivro({ book }: { book: { id: string; metadata?: Record<s
         onSalvo={(nova) => setSalva({ id: book.id, ficha: nova })}
         capa={capa}
         onCapa={(nova) => setCapaNova({ id: book.id, capa: nova })}
+        titulo={tituloNovo ?? book.title ?? ""}
       />
+      {/* Spec 20261228-0008 (D3): publicar sem abrir a ficha. Só o admin vê. */}
+      <BotaoDePublicar bookId={book.id} />
     </div>
   );
 }
