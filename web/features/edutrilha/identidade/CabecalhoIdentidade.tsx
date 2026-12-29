@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { fetchAuthStatus } from "@/lib/auth";
 import { EduTrilhaMark } from "../brand/EduTrilhaMark";
+import { CaminhoDeVolta } from "./CaminhoDeVolta";
 import { ROTULO_PERFIL, useFicha } from "./useFicha";
 
 /**
@@ -33,13 +34,15 @@ export function CabecalhoIdentidade() {
     };
   }, []);
   const ficha = useFicha(undefined, quem !== null);
-  if (!quem || !quem.nome) return null;
+  // O caminho de volta ao início vale para toda conta, inclusive o administrador sem ficha (pedido de 29/12).
+  if (!quem || !quem.nome) return <CaminhoDeVolta />;
   const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean);
   // Só o primeiro nome: o nome inteiro tomava a linha no celular.
   const primeiroNome = quem.nome.trim().split(/\s+/)[0] ?? quem.nome;
   const funcao = ROTULO_PERFIL[quem.perfil] ?? "Docente";
   return (
     <>
+      <CaminhoDeVolta />
       <span aria-hidden="true" className="et-topo-logo pointer-events-none select-none items-center gap-2 max-md:hidden">
         <EduTrilhaMark size={20} className="et-topo-logo-marca drop-shadow-sm" />
         <span className="et-topo-logo-nome text-[19px] font-black uppercase leading-none tracking-[0.22em] text-[#1e3a8a] dark:text-[#93b4ff]">

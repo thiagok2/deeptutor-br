@@ -185,4 +185,42 @@ def test_rota_do_gestor(tutor, catalogo, monkeypatch):  # noqa: F811
     monkeypatch.setattr(gestor, "resumo", lambda papel, agora=None: {"dias": 7, "alcance": None, "geral": None})
     r = cliente.get(BASE)
     assert r.status_code == 200
-    assert r.json()["acoes"] == {"normas": True, "modo_professor": True, "equipe": False}
+    assert r.json()["acoes"] == {
+        "normas": True,
+        "modo_professor": True,
+        "equipe": False,
+        "leitura": True,
+        "escrita": True,
+    }
+
+
+# --- Leitura imersiva e Escrita com IA (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D7) ---------
+
+
+def test_ferramentas_pela_politica_do_modo_gestor():
+    from deeptutor.edutrilha.painel.api import _ferramentas_do_gestor
+
+    assert _ferramentas_do_gestor(Papel(GESTOR_ESCOLAR, "e1", "GESTOR_ESCOLAR")) == {"leitura": True, "escrita": True}
+    assert _ferramentas_do_gestor(Papel(GESTOR_REDE, "g1", "GESTOR_REDE")) == {"leitura": True, "escrita": True}
+    # o administrador "como gestor da rede": sem conta e sem perfil gravado
+    assert _ferramentas_do_gestor(Papel(GESTOR_REDE, None, None, "r1")) == {"leitura": True, "escrita": True}
+
+
+def test_ferramentas_seguem_a_politica(monkeypatch):
+    from deeptutor.edutrilha import politica_docente
+    from deeptutor.edutrilha.painel.api import _ferramentas_do_gestor
+
+    sem_leitura = {"allowed_surfaces": ["chat", "books", "escrita_ia"], "allowed_capabilities": ["chat"]}
+    monkeypatch.setattr(politica_docente, "politica_do_perfil", lambda perfil, modo=None: sem_leitura)
+    assert _ferramentas_do_gestor(Papel(GESTOR_REDE, "g1", "GESTOR_REDE")) == {"leitura": False, "escrita": True}
+
+
+def test_ferramentas_falham_fechadas(monkeypatch):
+    from deeptutor.edutrilha import politica_docente
+    from deeptutor.edutrilha.painel.api import _ferramentas_do_gestor
+
+    def quebra(perfil, modo=None):
+        raise RuntimeError("política ilegível")
+
+    monkeypatch.setattr(politica_docente, "politica_do_perfil", quebra)
+    assert _ferramentas_do_gestor(Papel(GESTOR_REDE, "g1", "GESTOR_REDE")) == {"leitura": False, "escrita": False}

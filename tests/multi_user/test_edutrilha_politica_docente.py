@@ -91,7 +91,9 @@ def test_cada_perfil_recebe_a_politica_da_tabela(tutor, catalogo, perfil):  # no
     user_id = _sign_in(client).json()["user_id"]
     politica = learning_access.learning_policy_for_user(user_id)
     assert politica == pol.POLITICA_POR_PERFIL[perfil]
-    assert politica["allowed_capabilities"] == ["chat", "deep_question", "mastery_path"]
+    # Trilha de Domínio fechada a todos (spec 20261229-0144, R7.4); o gestor (no modo gestor) tem a Leitura imersiva.
+    esperado = ["chat", "deep_question"] if perfil == "DOCENTE" else ["chat", "deep_question", "immersive_reading"]
+    assert politica["allowed_capabilities"] == esperado
     assert politica["locked_persona"] == ""
 
 

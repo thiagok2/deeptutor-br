@@ -102,15 +102,17 @@ def politica_vista(admin_id: str) -> dict[str, Any] | None:
     """
     from deeptutor.multi_user.learning_access import learning_policy_for_user
 
+    from deeptutor.edutrilha.ferramentas.modo import modo_do_gestor
+    from deeptutor.edutrilha.politica_docente import PERFIS_DE_GESTOR, perfil_da_conta, politica_da_conta, politica_do_perfil
+
     vista = pessoa_vista(admin_id)
     if vista:
+        # Vendo um gestor, vale o modo que o administrador escolheu na tela (o dele, não o da pessoa; spec 20261229-0144).
+        if perfil_da_conta(vista) in PERFIS_DE_GESTOR:
+            return politica_da_conta(vista, modo=modo_do_gestor(admin_id, is_admin=True))
         return learning_policy_for_user(vista)
     if rede_vista(admin_id):
-        from copy import deepcopy
-
-        from deeptutor.edutrilha.politica_docente import POLITICA_POR_PERFIL
-
-        return deepcopy(POLITICA_POR_PERFIL["GESTOR_REDE"])
+        return politica_do_perfil("GESTOR_REDE", modo_do_gestor(admin_id, is_admin=True))
     return None
 
 

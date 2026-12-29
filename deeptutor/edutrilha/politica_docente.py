@@ -6,8 +6,10 @@ em ``multi_user/learning_access.py``. O resto do bloqueio (cortar ferramentas,
 busca na web, base de conhecimento e parceiros; recusar modo fora da lista)
 é do próprio upstream.
 
-Cada perfil do EduTrilha tem a sua linha em ``POLITICA_POR_PERFIL``. Hoje os
-três são iguais; para dar mais ao gestor da rede basta trocar uma linha.
+Cada perfil do EduTrilha tem a sua linha em ``POLITICA_POR_PERFIL``. Desde a spec
+20261229-0144-painel-do-professor-e-ferramentas-do-gestor (D2), o gestor tem a sua (Leitura imersiva e Escrita com IA)
+e a política depende também do **modo** do gestor: no modo professor ele recebe a do docente
+(``ferramentas/modo.py``). A Trilha de Domínio (``mastery_path``) saiu de todos.
 """
 
 from __future__ import annotations
@@ -23,14 +25,28 @@ logger = logging.getLogger(__name__)
 POLITICA_DOCENTE: dict[str, Any] = {
     "age_band": "",
     "locked_persona": "",  # sem o tutor socrático do molde infantil
-    "allowed_capabilities": ["chat", "deep_question", "mastery_path"],
+    # Sem ``mastery_path``: a Trilha de Domínio fica fechada (spec 20261229-0144, R7.4).
+    "allowed_capabilities": ["chat", "deep_question"],
     "default_capability": "chat",
     # ``books``: ler os livros publicados pela equipe (spec 20261228-0008, D2); criar fica fechado por perfil
     # (``livros/publicacao.py``).
     "allowed_surfaces": ["chat", "books"],
     # Marca a conta da home guiada (lida por ``superficie_das_bases``).
     "guiada": True,
-    "reading": {"allow_upload": True, "material_ids": [], "extensions": []},
+    # Leitura imersiva fechada ao professor (sem a superfície ``reading``); aqui também sem envio nem materiais.
+    "reading": {"allow_upload": False, "material_ids": [], "extensions": []},
+}
+
+# Superfície só do fork: as ações de IA da Escrita com IA (Co-Writer). Ver ``ferramentas/rotas.py``.
+SUPERFICIE_ESCRITA_IA = "escrita_ia"
+
+# Gestor no modo gestor (spec 20261229-0144, D2): Leitura imersiva (a conversa ao lado do material, sem extensões) e
+# Escrita com IA, dentro da cota (``guiada``). Cada conta só vê os próprios materiais; ``*`` libera todos eles.
+POLITICA_GESTOR: dict[str, Any] = {
+    **POLITICA_DOCENTE,
+    "allowed_capabilities": ["chat", "deep_question", "immersive_reading"],
+    "allowed_surfaces": ["chat", "books", "reading", SUPERFICIE_ESCRITA_IA],
+    "reading": {"allow_upload": True, "material_ids": ["*"], "extensions": []},
 }
 
 # Aluno da Prática (specs/20261227-0037-pratica-do-aluno, D1 e D2): nenhum modo de IA e nenhuma superfície do
@@ -49,11 +65,21 @@ POLITICA_ALUNO: dict[str, Any] = {
 
 POLITICA_POR_PERFIL: dict[str, dict[str, Any]] = {
     "DOCENTE": POLITICA_DOCENTE,
-    "GESTOR_ESCOLAR": POLITICA_DOCENTE,  # hoje igual ao docente
-    "GESTOR_REDE": POLITICA_DOCENTE,  # hoje igual ao docente
+    "GESTOR_ESCOLAR": POLITICA_GESTOR,  # no modo gestor; no modo professor, a do docente
+    "GESTOR_REDE": POLITICA_GESTOR,  # no modo gestor; no modo professor, a do docente
     PERFIL_ALUNO: POLITICA_ALUNO,
 }
 PERFIL_PADRAO = "DOCENTE"  # o mais restrito entre os professores; vale para conta sem perfil gravado (nunca para aluno)
+PERFIS_DE_GESTOR = frozenset({"GESTOR_ESCOLAR", "GESTOR_REDE"})
+
+
+def politica_do_perfil(perfil: str, modo: str | None = None) -> dict[str, Any]:
+    """A política de um perfil num modo. Gestor no modo professor fica limitado como o professor (R5.6, R7.2)."""
+    from deeptutor.edutrilha.ferramentas.modo import PROFESSOR
+
+    if perfil in PERFIS_DE_GESTOR and modo == PROFESSOR:
+        return deepcopy(POLITICA_DOCENTE)
+    return deepcopy(POLITICA_POR_PERFIL.get(perfil, POLITICA_DOCENTE))
 
 
 def perfil_da_conta(user_id: str) -> str | None:
@@ -72,8 +98,12 @@ def perfil_da_conta(user_id: str) -> str | None:
     return perfil if perfil in ROLE_PRIORITY else PERFIL_PADRAO
 
 
-def politica_da_conta(user_id: str) -> dict[str, Any] | None:
-    """Política da conta vinculada que não é administradora; senão ``None``."""
+def politica_da_conta(user_id: str, *, modo: str | None = None) -> dict[str, Any] | None:
+    """Política da conta vinculada que não é administradora; senão ``None``.
+
+    ``modo``: o do gestor; sem ele, vale o guardado pela conta (``ferramentas/modo.py``). O administrador que vê um
+    gestor passa o modo dele mesmo (``ver_como.politica_vista``).
+    """
     from deeptutor.multi_user.identity import get_user_by_id
 
     perfil = perfil_da_conta(user_id)
@@ -82,7 +112,11 @@ def politica_da_conta(user_id: str) -> dict[str, Any] | None:
     found = get_user_by_id(user_id)
     if found is not None and found[1].get("role") == "admin":
         return None
-    return deepcopy(POLITICA_POR_PERFIL.get(perfil, POLITICA_DOCENTE))
+    if perfil in PERFIS_DE_GESTOR and modo is None:
+        from deeptutor.edutrilha.ferramentas.modo import modo_do_gestor
+
+        modo = modo_do_gestor(user_id)
+    return politica_do_perfil(perfil, modo)
 
 
 def superficie_dos_cadernos() -> str:

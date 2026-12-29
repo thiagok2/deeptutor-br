@@ -15,10 +15,13 @@ import { apiFetch, apiUrl } from "@/lib/api";
 import { PAINEL_DA_PAGINA } from "../brand/painel";
 import { definirModoDoGestor } from "../gestor/meuParceiro";
 import { abrirNormas } from "../papel/Normas";
-import { TELA_DO_CHAT } from "./inicio";
+import { usePapel } from "../papel/usePapel";
+import { TELA_DO_CHAT, TELA_DO_PAINEL_DO_PROFESSOR } from "./inicio";
 import { UsoPorAno } from "./UsoPorAno";
 import {
   acoesVisiveis,
+  FERRAMENTAS_DO_GESTOR,
+  TELA_DA_ACAO,
   ROTULO_DO_TODO,
   WIDGETS_DO_GESTOR,
   type AcaoDoGestor,
@@ -180,6 +183,20 @@ function CartaoDoGestor({ acao, onClick }: { acao: AcaoDoGestor; onClick: () => 
       <span className="flex min-w-0 flex-col gap-1">
         <span className="text-[17px] font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{acao.rotulo}</span>
         <span className="text-[13.5px] leading-snug text-[var(--muted-foreground)]">{acao.explicacao}</span>
+        {acao.aviso ? (
+          <span role="note" className="text-[12.5px] font-medium text-amber-700 dark:text-amber-300">
+            {acao.aviso}
+          </span>
+        ) : null}
+        {acao.exemplos?.length ? (
+          <ul aria-label={`Exemplos de ${acao.rotulo}`} className="mt-1 list-disc pl-4 text-[12.5px] leading-snug text-[var(--muted-foreground)]">
+            {acao.exemplos.map((e) => (
+              <li key={e} className="first-letter:uppercase">
+                {e}
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </span>
     </button>
   );
@@ -207,11 +224,23 @@ export function PainelDoGestor() {
   const dias = dados ? dados.dias : 7;
   const [detalhe, setDetalhe] = useState<WidgetDoGestor | null>(null);
   const IconeDoAlcance = alcance?.tipo === "escola" ? School : Landmark;
+  const acoes = acoesVisiveis(dados ? dados.acoes : null);
+  const papel = usePapel();
+
+  // No modo professor, o painel do gestor é o do professor (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D6).
+  useEffect(() => {
+    if (!papel.carregando && papel.modoProfessor) router.replace(TELA_DO_PAINEL_DO_PROFESSOR);
+  }, [papel.carregando, papel.modoProfessor, router]);
 
   const agir = (acao: AcaoDoGestor) => {
-    if (acao.chave === "equipe") return router.push("/professores");
+    const tela = TELA_DA_ACAO[acao.chave];
+    if (tela) return router.push(tela); // livros, leitura, escrita e equipe abrem a tela delas, sem trocar de modo
+    if (acao.chave === "professor") {
+      definirModoDoGestor("professor");
+      return router.push(TELA_DO_PAINEL_DO_PROFESSOR); // trocar de modo leva ao início do novo modo (D6)
+    }
     if (acao.chave === "normas") abrirNormas();
-    else definirModoDoGestor(acao.chave === "professor" ? "professor" : "gestor");
+    else definirModoDoGestor("gestor");
     router.push(TELA_DO_CHAT);
   };
 
@@ -231,6 +260,12 @@ export function PainelDoGestor() {
             Os números não chegaram agora. As conversas continuam disponíveis.
           </p>
         ) : null}
+        {/* Ferramentas logo no começo do painel (pedido de 29/12, na conferência da spec 20261229-0144). */}
+        <div data-testid="ferramentas-do-gestor" className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+          {acoes.filter((a) => FERRAMENTAS_DO_GESTOR.has(a.chave)).map((a) => (
+            <CartaoDoGestor key={a.chave} acao={a} onClick={() => agir(a)} />
+          ))}
+        </div>
         <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {WIDGETS_DO_GESTOR.map((w) => (
             <QuadroDoGestor
@@ -248,7 +283,7 @@ export function PainelDoGestor() {
         ) : null}
         <UsoPorAno uso={alcance?.uso_por_ano} carregando={carregando} />
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
-          {acoesVisiveis(dados ? dados.acoes : null).map((a) => (
+          {acoes.filter((a) => !FERRAMENTAS_DO_GESTOR.has(a.chave)).map((a) => (
             <CartaoDoGestor key={a.chave} acao={a} onClick={() => agir(a)} />
           ))}
         </div>

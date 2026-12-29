@@ -853,6 +853,12 @@ def _learning_surface_for_path(
     path: str, method: str = "GET", *, route_path: str | None = None
 ) -> str:
     normalized = "/" + str(path or "").lstrip("/")
+    # fork (EduTrilha): Trilha de Domínio e ações de IA da escrita fechadas à conta da home guiada
+    # (edutrilha/ferramentas/rotas.py)
+    from deeptutor.edutrilha.ferramentas.rotas import superficie_do_fork
+
+    if (fork_surface := superficie_do_fork(normalized, method)) is not None:
+        return fork_surface
     for root, surface in (
         ("/api/reading", "reading"),
         ("/api/courses", "reading"),
@@ -968,6 +974,10 @@ async def require_learning_surface(
                 route_path=route_path,
             )
         )
+        # fork (EduTrilha): cota antes das ações de IA que não são turno do chat (edutrilha/ferramentas/cota.py)
+        from deeptutor.edutrilha.ferramentas.cota import conferir_rota
+
+        conferir_rota(request.method, request.url.path, route_path)
     except PermissionError as exc:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=str(exc)) from exc
 

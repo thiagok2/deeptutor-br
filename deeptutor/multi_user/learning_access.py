@@ -52,6 +52,11 @@ def apply_learning_policy(payload: dict[str, Any]) -> dict[str, Any]:
         raise PermissionError(
             "This learning account cannot use this mode. Please choose an allowed learning mode."
         )
+    # fork (EduTrilha): o companheiro do Co-Writer (turno com nota) só para quem tem a Escrita com IA
+    # (edutrilha/ferramentas/turno.py)
+    from deeptutor.edutrilha.ferramentas.turno import conferir_turno
+
+    conferir_turno(policy, payload)
     # fork (EduTrilha): cota de uso; falha aberta, só barra por limite (edutrilha/cota/verificacao.py)
     try:
         from deeptutor.edutrilha.cota.verificacao import verificar_turno

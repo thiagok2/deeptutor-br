@@ -11,6 +11,8 @@ vi.mock("@/lib/api", () => ({ apiFetch: rede.fetch, apiUrl: (p: string) => p }))
 vi.mock("@/lib/auth", () => ({ fetchAuthStatus: rede.status }));
 const rotas = vi.hoisted(() => ({ push: vi.fn() }));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: rotas.push, replace: vi.fn(), prefetch: vi.fn() }) }));
+// O caminho de volta ao início (pedido de 29/12) tem o seu próprio teste (edutrilha-caminho-de-volta.spec.tsx).
+vi.mock("@/features/edutrilha/identidade/CaminhoDeVolta", () => ({ CaminhoDeVolta: () => null }));
 
 const ficha = {
   conta: { id: "u1", nome: "Maria Silva", perfil: "DOCENTE" },

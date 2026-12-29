@@ -6,6 +6,9 @@
  * - `useMeuParceiro`: quem é o parceiro do gestor (nome, rede, página no Observatório), lido uma vez por sessão.
  * - `useModoDoGestor`: o gestor que também dá aula escolhe "Como gestor" ou "Como professor". O servidor confere
  *   se ele dá aula de fato; daqui só sai o pedido (`edutrilha_modo` no turno).
+ * - Desde a spec 20261229-0144 (D1), o modo do gestor também é gravado no servidor (`POST /api/edutrilha/modo`), que
+ *   limita o gestor no modo professor nas rotas que não são turno (Leitura imersiva, Escrita com IA). A tela envia o modo
+ *   a cada troca e uma vez ao abrir (alinha quem já tinha modo guardado no navegador).
  */
 
 import { useEffect, useState, useSyncExternalStore } from "react";
@@ -48,6 +51,9 @@ export interface MeuParceiro {
 }
 
 let pedido: Promise<MeuParceiro | null> | null = null;
+/** A conta da tela é de gestor (ou o admin como gestor): só ela grava o modo no servidor (o docente receberia 403). */
+let servidorGuardaModo = false;
+let envio: Promise<void> = Promise.resolve();
 
 function buscar(): Promise<MeuParceiro | null> {
   pedido ??= apiFetch(apiUrl("/api/edutrilha/meu-parceiro"))
@@ -55,7 +61,13 @@ function buscar(): Promise<MeuParceiro | null> {
     .catch(() => null)
     .then((dados) => {
       if (dados === null) pedido = null; // falhou: tenta de novo na próxima abertura
-      else definirContaDoModo(dados.conta ?? null);
+      else {
+        definirContaDoModo(dados.conta ?? null);
+        if (eGestor(dados) || dados.papel?.como_rede) {
+          servidorGuardaModo = true;
+          void enviarModo(lerModo()); // uma vez ao abrir
+        }
+      }
       return dados;
     });
   return pedido;
@@ -127,7 +139,29 @@ export function definirModoDoGestor(modo: ModoDoGestor): void {
   } catch {
     /* sem armazenamento: vale só nesta tela */
   }
+  void enviarModo(modo);
   ouvintes.forEach((f) => f());
+}
+
+/** Grava o modo no servidor (só conta de gestor); os envios vão em fila, na ordem em que o gestor trocou. */
+function enviarModo(modo: ModoDoGestor): Promise<void> {
+  if (!servidorGuardaModo) return envio;
+  envio = envio
+    .then(() =>
+      apiFetch(apiUrl("/api/edutrilha/modo"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ modo }),
+      }),
+    )
+    .then(() => undefined)
+    .catch(() => undefined); // sem servidor, a tela segue; o servidor continua decidindo pelo que tem
+  return envio;
+}
+
+/** Resolve quando o último modo escolhido já chegou ao servidor (antes de perguntar as ferramentas). */
+export function modoNoServidor(): Promise<void> {
+  return envio;
 }
 
 function assinar(f: () => void): () => void {
@@ -149,5 +183,7 @@ export function modoParaEnvio(): "professor" | "normas" | undefined {
 export function __reiniciarMeuParceiro(): void {
   pedido = null;
   contaDoModo = null;
+  servidorGuardaModo = false;
+  envio = Promise.resolve();
   ouvintes.clear();
 }

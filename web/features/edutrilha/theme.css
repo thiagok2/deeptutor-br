@@ -209,6 +209,10 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
     order: 2;
     margin-left: 6px;
   }
+  /* "⌂ Início › página" na ponta esquerda, antes da barra do upstream (pedido de 29/12). */
+  .et-topo-linha .et-topo-inicio {
+    order: -1;
+  }
   /* Título da conversa: até a metade da linha, menos o "Chat" (~110px) e meio logo com folga (~125px). */
   .et-topo-linha .dt-page-bar-instance {
     max-width: calc(50cqw - 235px);

@@ -60,7 +60,7 @@ describe("lista de liberação", () => {
     const tela = telaDoProfessor(salvo, POR_PERFIL.DOCENTE);
     expect(Object.values(tela.chat.controls).every((v) => v === false)).toBe(true);
     const visiveis = MODOS_CONHECIDOS.filter((m) => !tela.chat.hidden_modes.includes(m));
-    expect(visiveis).toEqual(["chat", "deep_question", "mastery_path"]);
+    expect(visiveis).toEqual(["chat", "deep_question"]);
     for (const guardado of ["solve", "research"] as const) expect(tela.chat.starters[guardado]).toEqual([]);
     for (const fica of ["explain", "plan", "practice"] as const) {
       expect(tela.chat.starters[fica]).toHaveLength(4);
@@ -160,7 +160,7 @@ describe("a tela segue quem é a pessoa", () => {
     auth.status.mockResolvedValue(docente);
     const prof = render(<PageCustomizationProvider><Leitor /></PageCustomizationProvider>);
     await waitFor(() => expect(prof.getByTestId("voz")).toHaveTextContent("false"));
-    expect(Number(prof.getByTestId("modos").textContent)).toBe(MODOS_CONHECIDOS.length - 3);
+    expect(Number(prof.getByTestId("modos").textContent)).toBe(MODOS_CONHECIDOS.length - 2); // chat e deep_question
     prof.unmount();
 
     auth.status.mockResolvedValue(admin);

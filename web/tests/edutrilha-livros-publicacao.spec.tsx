@@ -8,10 +8,12 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const estado = vi.hoisted(() => ({
   lista: null as null | Record<string, unknown>,
   papel: { docente: true, podeModoProfessor: false },
+  ferramentas: null as null | { leitura: boolean; escrita_ia: boolean },
   fetch: vi.fn(),
 }));
 vi.mock("@/features/edutrilha/useListaGuiada", () => ({ useListaGuiada: () => estado.lista }));
 vi.mock("@/features/edutrilha/papel/usePapel", () => ({ usePapel: () => estado.papel }));
+vi.mock("@/features/edutrilha/ferramentas/ferramentas", () => ({ useFerramentas: () => estado.ferramentas }));
 vi.mock("@/lib/api", () => ({ apiFetch: estado.fetch, apiUrl: (p: string) => p }));
 
 import { aprendizagemEscondida, type ListaDeLiberacao } from "@/features/edutrilha/home-guiada";
@@ -26,6 +28,7 @@ const PROFESSOR = { contexto: true } as unknown as ListaDeLiberacao;
 beforeEach(() => {
   estado.lista = null;
   estado.papel = { docente: true, podeModoProfessor: false };
+  estado.ferramentas = null;
   estado.fetch.mockReset();
 });
 afterEach(cleanup);
@@ -53,6 +56,27 @@ describe("quatro cartões", () => {
     const pratica = screen.getByText("Prática").closest("[data-caminho]");
     expect(pratica?.getAttribute("aria-disabled")).toBe("true");
     expect(pratica?.textContent).toContain(SEM_TURMA);
+  });
+
+  it("quem tem a leitura (gestor no modo gestor): Leitura imersiva abre; Trilha continua fechada (spec 20261229-0144, R6.6)", () => {
+    estado.lista = { contexto: true };
+    estado.papel = { docente: false, podeModoProfessor: false };
+    estado.ferramentas = { leitura: true, escrita_ia: true };
+    render(<CaminhosDoProfessor />);
+    expect(screen.getByText("Leitura imersiva").closest("a")?.getAttribute("href")).toBe("/learning/reading");
+    const trilha = screen.getByText("Trilha de Domínio").closest("[data-caminho]");
+    expect(trilha?.getAttribute("aria-disabled")).toBe("true");
+  });
+
+  it("sem a leitura (professor), ou enquanto a resposta não chega: Leitura imersiva fechada", () => {
+    estado.lista = { contexto: true };
+    estado.ferramentas = { leitura: false, escrita_ia: false };
+    render(<CaminhosDoProfessor />);
+    expect(screen.getByText("Leitura imersiva").closest("[data-caminho]")?.getAttribute("aria-disabled")).toBe("true");
+    cleanup();
+    estado.ferramentas = null;
+    render(<CaminhosDoProfessor />);
+    expect(screen.getByText("Leitura imersiva").closest("[data-caminho]")?.getAttribute("aria-disabled")).toBe("true");
   });
 
   it("admin não vê os cartões do fork (segue com os do upstream)", () => {

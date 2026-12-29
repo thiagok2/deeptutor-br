@@ -3,21 +3,26 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { inicioDaConta } from "@/features/edutrilha/painel/inicio";
-import { acoesVisiveis, numeroCurto, WIDGETS_DO_GESTOR } from "@/features/edutrilha/painel/itens";
+import { ACOES_DO_GESTOR, acoesVisiveis, AVISO_DA_LEITURA, numeroCurto, WIDGETS_DO_GESTOR } from "@/features/edutrilha/painel/itens";
 import { mostrar, PainelDoGestor } from "@/features/edutrilha/painel/PainelDoGestor";
 import { MenuVerComo } from "@/features/edutrilha/VerComo";
+import { __reiniciarMeuParceiro } from "@/features/edutrilha/gestor/meuParceiro";
 
-const rede = vi.hoisted(() => ({ fetch: vi.fn(), status: vi.fn() }));
+const rede = vi.hoisted(() => ({ fetch: vi.fn(), status: vi.fn(), push: vi.fn(), replace: vi.fn() }));
 vi.mock("@/lib/api", () => ({ apiFetch: rede.fetch, apiUrl: (p: string) => p }));
 vi.mock("@/lib/auth", () => ({ fetchAuthStatus: rede.status }));
 vi.mock("@/features/edutrilha/useListaGuiada", () => ({ useListaGuiada: () => null }));
-vi.mock("next/navigation", () => ({ useRouter: () => ({ replace: vi.fn(), push: vi.fn() }) }));
+vi.mock("next/navigation", () => ({ useRouter: () => ({ replace: rede.replace, push: rede.push }) }));
 
 const ok = (corpo: unknown) => ({ ok: true, status: 200, json: async () => corpo });
 
 beforeEach(() => {
   rede.fetch.mockReset();
   rede.status.mockReset();
+  rede.push.mockReset();
+  rede.replace.mockReset();
+  __reiniciarMeuParceiro();
+  window.localStorage.clear();
 });
 afterEach(cleanup);
 
@@ -27,8 +32,8 @@ describe("início do gestor (D2, P3)", () => {
     expect(inicioDaConta({ authenticated: true, is_admin: false, perfil: "GESTOR_ESCOLAR" } as never)).toBe("/painel-do-gestor");
   });
 
-  it("professor continua no chat", () => {
-    expect(inicioDaConta({ authenticated: true, is_admin: false, perfil: "DOCENTE" } as never)).toBe("/chat");
+  it("professor começa no painel do professor (spec 20261229-0144, D6)", () => {
+    expect(inicioDaConta({ authenticated: true, is_admin: false, perfil: "DOCENTE" } as never)).toBe("/painel-do-professor");
   });
 
   it("admin como gestor da rede vai ao painel do gestor; vendo uma pessoa gestora, ao chat", () => {
@@ -78,9 +83,14 @@ describe("números", () => {
 
 describe("ações (R4.2)", () => {
   it("ação sem permissão não aparece", () => {
-    expect(acoesVisiveis(null).map((a) => a.chave)).toEqual(["parceiro"]);
-    expect(acoesVisiveis({ normas: true, modo_professor: false, equipe: false }).map((a) => a.chave)).toEqual(["parceiro", "normas"]);
-    expect(acoesVisiveis({ normas: true, modo_professor: true, equipe: true })).toHaveLength(4);
+    expect(acoesVisiveis(null).map((a) => a.chave)).toEqual(["parceiro", "livros"]);
+    expect(acoesVisiveis({ normas: true, modo_professor: false, equipe: false }).map((a) => a.chave)).toEqual([
+      "parceiro",
+      "normas",
+      "livros",
+    ]);
+    expect(acoesVisiveis({ normas: true, modo_professor: true, equipe: true })).toHaveLength(5);
+    expect(acoesVisiveis({ normas: true, modo_professor: true, equipe: true, leitura: true, escrita: true })).toHaveLength(7);
   });
 
   it("a tela mostra o alcance, o geral e só as ações permitidas", async () => {
@@ -119,5 +129,114 @@ describe("ações (R4.2)", () => {
     expect(modal.textContent).toContain("62 mil");
     fireEvent.click(screen.getByLabelText("Fechar"));
     expect(screen.queryByRole("dialog")).toBeNull();
+  });
+});
+
+describe("modo professor leva ao painel do professor (spec 20261229-0144, D6)", () => {
+  const painel = {
+    dias: 7,
+    alcance: { tipo: "escola", nome: "Escola A", professores: 1, turmas: 2, cadastrados: 1, ativos: 1, conversas: 1, respostas: 1, tokens: 1, parcial: false },
+    geral: null,
+    acoes: { normas: false, modo_professor: true, equipe: false },
+  };
+  const meu = { perfil: "GESTOR_ESCOLAR", conta: "g1", papel: { tipo: "gestor", pode_modo_professor: true } };
+  const porRota = (u: string) => ok(u.includes("meu-parceiro") ? meu : u.includes("/modo") ? { modo: "professor" } : painel);
+
+  it("'Conversar como professor' grava o modo e abre o painel do professor", async () => {
+    rede.fetch.mockImplementation(async (u: string) => porRota(u));
+    render(<PainelDoGestor />);
+    fireEvent.click(await screen.findByText("Conversar como professor"));
+    expect(rede.push).toHaveBeenCalledWith("/painel-do-professor");
+    expect(window.localStorage.getItem("edutrilha:modo-do-gestor:g1")).toBe("professor");
+  });
+
+  it("no modo professor, o painel do gestor manda ao do professor", async () => {
+    window.localStorage.setItem("edutrilha:modo-do-gestor:g1", "professor");
+    rede.fetch.mockImplementation(async (u: string) => porRota(u));
+    render(<PainelDoGestor />);
+    await waitFor(() => expect(rede.replace).toHaveBeenCalledWith("/painel-do-professor"));
+  });
+
+  it("no modo gestor, fica", async () => {
+    rede.fetch.mockImplementation(async (u: string) => porRota(u));
+    render(<PainelDoGestor />);
+    await screen.findByText("Escola: Escola A");
+    await waitFor(() => expect(rede.fetch.mock.calls.some(([u]) => String(u).includes("meu-parceiro"))).toBe(true));
+    expect(rede.replace).not.toHaveBeenCalled();
+  });
+});
+
+describe("livros, Leitura imersiva e Escrita com IA (spec 20261229-0144, D7)", () => {
+  const painel = (acoes: Record<string, boolean>) =>
+    ok({
+      dias: 7,
+      alcance: { tipo: "escola", nome: "Escola B", professores: 1, turmas: 1, cadastrados: 1, ativos: 1, conversas: 1, respostas: 1, tokens: 1, parcial: false },
+      geral: null,
+      acoes: { normas: false, modo_professor: false, equipe: false, ...acoes },
+    });
+
+  it("exemplos palavra por palavra (R5.3, R5.4) e uma linha cada (R5.5)", () => {
+    const leitura = ACOES_DO_GESTOR.find((a) => a.chave === "leitura")!;
+    const escrita = ACOES_DO_GESTOR.find((a) => a.chave === "escrita")!;
+    expect(leitura.exemplos).toEqual([
+      'ler uma resolução do PDDE ou do Fundeb e perguntar "o que muda para a minha escola?"',
+      "ler o boletim do Saeb ou do Ideb da rede (PDF do Inep) e pedir os 3 pontos de atenção",
+      "ler o PPP atual antes de revisá-lo",
+      "ler o Plano Municipal de Educação e conferir as metas",
+      "ler a BNCC ou o ReCAL de um componente para alinhar o plano",
+    ]);
+    expect(escrita.exemplos).toEqual([
+      "plano de ação depois do resultado do Ideb",
+      "ofício ou relatório para a secretaria ou o conselho",
+      "revisão do PPP, trecho por trecho",
+      "pauta e ata da reunião pedagógica ou do conselho de classe",
+      "comunicado às famílias",
+    ]);
+    for (const e of [...leitura.exemplos!, ...escrita.exemplos!]) expect(e.length).toBeLessThanOrEqual(90);
+  });
+
+  it("com as duas liberadas: entradas, exemplos e o aviso da leitura", async () => {
+    rede.fetch.mockResolvedValue(painel({ leitura: true, escrita: true }));
+    render(<PainelDoGestor />);
+    expect(await screen.findByText("Leitura imersiva")).toBeTruthy();
+    expect(screen.getByText("Escrita com IA")).toBeTruthy();
+    expect(screen.getByText("Livros")).toBeTruthy();
+    expect(screen.getByRole("note").textContent).toBe(AVISO_DA_LEITURA);
+    expect(screen.getByRole("list", { name: "Exemplos de Leitura imersiva" }).querySelectorAll("li")).toHaveLength(5);
+    expect(screen.getByRole("list", { name: "Exemplos de Escrita com IA" }).querySelectorAll("li")).toHaveLength(5);
+  });
+
+  it("as três ficam logo no começo, antes dos números (pedido de 29/12)", async () => {
+    rede.fetch.mockResolvedValue(painel({ leitura: true, escrita: true }));
+    render(<PainelDoGestor />);
+    const topo = await screen.findByTestId("ferramentas-do-gestor");
+    await waitFor(() => expect(topo.textContent).toContain("Escrita com IA"));
+    expect(topo.textContent).toContain("Livros");
+    expect(topo.textContent).toContain("Leitura imersiva");
+    expect(topo.textContent).not.toContain("Conversar com um parceiro");
+    const numeros = screen.getByText("Tokens");
+    expect(topo.compareDocumentPosition(numeros) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it("sem as ações do servidor, só os livros", async () => {
+    rede.fetch.mockResolvedValue(painel({}));
+    render(<PainelDoGestor />);
+    expect(await screen.findByText("Escola: Escola B")).toBeTruthy();
+    expect(screen.getByText("Livros")).toBeTruthy();
+    expect(screen.queryByText("Leitura imersiva")).toBeNull();
+    expect(screen.queryByText("Escrita com IA")).toBeNull();
+    expect(screen.queryByText(AVISO_DA_LEITURA)).toBeNull();
+  });
+
+  it.each([
+    ["Livros", "/learning/books"],
+    ["Leitura imersiva", "/learning/reading"],
+    ["Escrita com IA", "/co-writer"],
+  ])("%s abre %s sem trocar de modo", async (rotulo, tela) => {
+    rede.fetch.mockResolvedValue(painel({ leitura: true, escrita: true }));
+    render(<PainelDoGestor />);
+    fireEvent.click((await screen.findByText(rotulo)).closest("button")!);
+    expect(rede.push).toHaveBeenCalledWith(tela);
+    expect(window.localStorage.length).toBe(0);
   });
 });

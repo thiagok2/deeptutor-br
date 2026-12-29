@@ -54,5 +54,37 @@ def painel_do_gestor() -> dict[str, Any]:
         "modo_professor": _ou_falso(lambda: pode_modo_professor(papel)),
         # A tela de equipe e cota: gestor da rede (e o administrador como gestor da rede), como em cota/api.py.
         "equipe": papel.tipo == GESTOR_REDE,
+        # Leitura imersiva e Escrita com IA (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D7): pela
+        # política do modo gestor, a mesma que o servidor aplica nas rotas.
+        **_ferramentas_do_gestor(papel),
     }
     return {**gestor.resumo(papel), "acoes": acoes}
+
+
+def _ferramentas_do_gestor(papel) -> dict[str, bool]:
+    """``leitura`` e ``escrita`` pela política do gestor no modo gestor; na falha, nenhuma (o servidor decide de todo jeito)."""
+    from deeptutor.edutrilha.ferramentas.api import ferramentas_da_politica
+    from deeptutor.edutrilha.ferramentas.modo import GESTOR
+    from deeptutor.edutrilha.papel import GESTOR_REDE
+    from deeptutor.edutrilha.politica_docente import PERFIS_DE_GESTOR, politica_do_perfil
+
+    try:
+        perfil = papel.perfil if papel.perfil in PERFIS_DE_GESTOR else ("GESTOR_REDE" if papel.tipo == GESTOR_REDE else "GESTOR_ESCOLAR")
+        tem = ferramentas_da_politica(politica_do_perfil(perfil, modo=GESTOR))
+        return {"leitura": tem["leitura"], "escrita": tem["escrita_ia"]}
+    except Exception:
+        logger.warning("painel do gestor: ferramentas indisponíveis", exc_info=False)
+        return {"leitura": False, "escrita": False}
+
+
+@router.get("/professor")
+def painel_do_professor() -> dict[str, Any]:
+    """O Painel do professor (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D5): turmas por ano,
+    especialistas, parceiro pedagógico e livros. Para docente e gestor (a tela mostra ao gestor no modo professor)."""
+    from deeptutor.edutrilha.painel import professor
+    from deeptutor.edutrilha.papel import papel_da_tela
+
+    papel = papel_da_tela()
+    if not (papel.e_docente or papel.e_gestor):
+        raise HTTPException(status_code=403, detail="Só o professor vê este painel.")
+    return professor.resumo(papel)

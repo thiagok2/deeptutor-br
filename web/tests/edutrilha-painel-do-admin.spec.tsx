@@ -27,7 +27,7 @@ describe("início da conta", () => {
   it("o administrador na própria tela começa no Painel; os outros, no chat (P1, P2)", () => {
     expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: null } as never)).toBe("/painel");
     expect(inicioDaConta({ authenticated: true, is_admin: false } as never)).toBe("/chat");
-    expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: { conta_id: "p", nome: "P", perfil: "DOCENTE" } } as never)).toBe("/chat");
+    expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: { conta_id: "p", nome: "P", perfil: "DOCENTE" } } as never)).toBe("/painel-do-professor");
     expect(inicioDaConta(null)).toBe("/chat");
   });
 

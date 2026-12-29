@@ -79,7 +79,8 @@ const BASE_PROFESSOR: ListaDeLiberacao = {
   seletorDeModelo: false,
   ferramentas: { outrosRespondentes: false, nota: false, arquivo: true, geogebra: true, endereco: false },
   menuMais: ["anexar-arquivo"],
-  modos: ["chat", "deep_question", "mastery_path"],
+  // Sem a Trilha de Domínio (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, R7.4).
+  modos: ["chat", "deep_question"],
   atalhos: ["explain", "plan", "practice"],
   ideiasFixas: true,
   contexto: false,

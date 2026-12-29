@@ -9,12 +9,16 @@
  * | Livros            | ativo                                             | a estante           |
  * | Prática           | ativo para quem tem turma; senão desabilitado     | o banco de questões |
  * | Trilha de Domínio | desabilitado: "Disponível nos períodos de formação" | —                 |
- * | Leitura imersiva  | desabilitado: "Disponível nos períodos de formação" | —                 |
+ * | Leitura imersiva  | ativo para quem tem a leitura (o gestor no modo gestor); senão desabilitado | a leitura |
+ *
+ * A Leitura imersiva segue `/api/edutrilha/ferramentas` (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor,
+ * D9, R6.6); a Trilha de Domínio continua desabilitada para todos.
  */
 
 import Link from "next/link";
 import { BookOpen, BookText, ClipboardCheck, Route, type LucideIcon } from "lucide-react";
 
+import { useFerramentas } from "../ferramentas/ferramentas";
 import { usePapel } from "../papel/usePapel";
 import { useVeTudo } from "../SoAdmin";
 
@@ -32,25 +36,29 @@ interface Caminho {
   fechado?: string;
 }
 
-export function caminhosDoProfessor(temTurma: boolean): Caminho[] {
+export function caminhosDoProfessor(temTurma: boolean, leitura = false): Caminho[] {
   return [
     { titulo: "Livros", descricao: "Os livros da equipe, para ler e estudar com a turma.", Icone: BookOpen, href: "/learning/books" },
     temTurma
       ? { titulo: "Prática", descricao: "Questões por componente e descritor, com anos e níveis.", Icone: ClipboardCheck, href: "/banco-de-questoes" }
       : { titulo: "Prática", descricao: "Questões por componente e descritor, com anos e níveis.", Icone: ClipboardCheck, fechado: SEM_TURMA },
     { titulo: "Trilha de Domínio", descricao: "Um mapa do que dominar, com revisões.", Icone: Route, fechado: FORMACAO },
-    { titulo: "Leitura imersiva", descricao: "Ler um material com o tutor ao lado.", Icone: BookText, fechado: FORMACAO },
+    leitura
+      ? { titulo: "Leitura imersiva", descricao: "Ler um material com o tutor ao lado.", Icone: BookText, href: "/learning/reading" }
+      : { titulo: "Leitura imersiva", descricao: "Ler um material com o tutor ao lado.", Icone: BookText, fechado: FORMACAO },
   ];
 }
 
 export function CaminhosDoProfessor() {
   const admin = useVeTudo();
   const papel = usePapel();
+  const ferramentas = useFerramentas();
   if (admin) return null;
   const temTurma = papel.docente || papel.podeModoProfessor;
+  const leitura = Boolean(ferramentas?.leitura);
   return (
     <section aria-label="Caminhos" data-testid="caminhos-do-professor" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-      {caminhosDoProfessor(temTurma).map(({ titulo, descricao, Icone, href, fechado }) => {
+      {caminhosDoProfessor(temTurma, leitura).map(({ titulo, descricao, Icone, href, fechado }) => {
         const corpo = (
           <>
             <span

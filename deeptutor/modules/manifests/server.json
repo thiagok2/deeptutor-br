@@ -449,6 +449,17 @@
       },
       "auth": "authenticated",
       "order": 854
+    },
+    {
+      "reference": "deeptutor.edutrilha.ferramentas.api:router",
+      "options": {
+        "prefix": "/api/edutrilha",
+        "tags": [
+          "edutrilha-ferramentas"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 856
     }
   ],
   "commands": [],

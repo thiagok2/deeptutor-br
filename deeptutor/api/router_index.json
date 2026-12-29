@@ -1,5 +1,5 @@
 {
-  "fingerprint": "54d00943269f22d3f21c5ccff85e653a1b9e251184f70976c78accc3cc4bee18",
+  "fingerprint": "f817bde6dcba309ae8ef6a010c5d3c5c7dcfe7fc057f1bea119d265e02cb2774",
   "routers": {
     "deeptutor.api.routers.auth:router": [
       {
@@ -6314,6 +6314,14 @@
         "methods": [
           "GET"
         ]
+      },
+      {
+        "path": "/professor",
+        "name": "painel_do_professor",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
       }
     ],
     "deeptutor.edutrilha.fontes.api:router": [
@@ -6667,6 +6675,80 @@
         "kind": "http",
         "methods": [
           "PUT"
+        ]
+      },
+      {
+        "path": "/{book_id}/titulo",
+        "name": "salvar_titulo",
+        "kind": "http",
+        "methods": [
+          "PUT"
+        ]
+      },
+      {
+        "path": "/{book_id}/capa",
+        "name": "baixar_capa",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/{book_id}/capa",
+        "name": "gerar_capa",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/{book_id}/capa",
+        "name": "apagar_capa",
+        "kind": "http",
+        "methods": [
+          "DELETE"
+        ]
+      },
+      {
+        "path": "/publicados",
+        "name": "livros_publicados",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/{book_id}/publicacao",
+        "name": "mudar_publicacao",
+        "kind": "http",
+        "methods": [
+          "PUT"
+        ]
+      }
+    ],
+    "deeptutor.edutrilha.ferramentas.api:router": [
+      {
+        "path": "/modo",
+        "name": "ler_modo",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/modo",
+        "name": "gravar_modo",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/ferramentas",
+        "name": "ferramentas",
+        "kind": "http",
+        "methods": [
+          "GET"
         ]
       }
     ],

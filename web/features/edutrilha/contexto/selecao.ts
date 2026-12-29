@@ -93,6 +93,14 @@ export function limparSelecao(): void {
   definir({});
 }
 
+/**
+ * Grava de uma vez a turma e o componente (o especialista do ano), sem alternar: o atalho do Painel do professor
+ * (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D5). A escola só vai para o gestor (o passo dele).
+ */
+export function escolherTurmaEComponente(turmaId: string, componente: string, escolaId?: string): void {
+  definir({ ...(escolaId ? { escolaId } : {}), turmaId, componente });
+}
+
 function assinar(f: () => void): () => void {
   ouvintes.add(f);
   return () => ouvintes.delete(f);

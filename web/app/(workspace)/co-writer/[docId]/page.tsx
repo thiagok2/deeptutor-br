@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { useParams } from "next/navigation";
-
+import { companheiroDoFork } from "@/features/edutrilha/ferramentas/companheiro";
 import NoteWorkspace from "@/features/notes/components/NoteWorkspace";
 
 const Companion = dynamic(() => import("@/features/notes/components/NoteCompanion"), { ssr: false });
@@ -14,5 +14,5 @@ export default function CoWriterPage() {
     ? (rawDocId[0] ?? "")
     : (rawDocId ?? "");
 
-  return <NoteWorkspace key={docId} docId={docId} companion={Companion} />;
+  return <NoteWorkspace key={docId} docId={docId} companion={companheiroDoFork(Companion)} />; // fork (EduTrilha): companheiro só com a Escrita com IA
 }

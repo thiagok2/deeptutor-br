@@ -7,6 +7,7 @@
 
 import {
   BookOpen,
+  BookOpenText,
   Coins,
   GraduationCap,
   Landmark,
@@ -14,6 +15,7 @@ import {
   MessageCircleReply,
   MessageSquarePlus,
   MessagesSquare,
+  PenLine,
   Scale,
   Store,
   UserCheck,
@@ -132,6 +134,9 @@ export interface AcoesPermitidas {
   normas: boolean;
   modo_professor: boolean;
   equipe: boolean;
+  /** Leitura imersiva e Escrita com IA (spec 20261229-0144, D7); servidor antigo não manda: não aparecem. */
+  leitura?: boolean;
+  escrita?: boolean;
 }
 
 /** Número curto em português: 845 mil, 2,1 milhões. */
@@ -190,13 +195,30 @@ export const WIDGETS_DO_GESTOR: WidgetDoGestor[] = [
 ];
 
 export interface AcaoDoGestor {
-  chave: "parceiro" | "normas" | "professor" | "equipe";
+  chave: "parceiro" | "normas" | "professor" | "livros" | "leitura" | "escrita" | "equipe";
   rotulo: string;
   explicacao: string;
   icone: LucideIcon;
+  /** Exemplos de uso, uma linha cada (spec 20261229-0144, R5.3–R5.5). */
+  exemplos?: string[];
+  /** Um cuidado em destaque no cartão (D9: a leitura não recebe documentos com dados de alunos). */
+  aviso?: string;
   /** Só aparece quando o servidor permite (`acoes`); sem `exige`, aparece sempre. */
   exige?: keyof AcoesPermitidas;
 }
+
+export const AVISO_DA_LEITURA = "Não envie documentos com dados de alunos.";
+
+/** As entradas que ficam logo no começo do painel, antes dos números (pedido de 29/12). */
+export const FERRAMENTAS_DO_GESTOR: ReadonlySet<string> = new Set(["livros", "leitura", "escrita"]);
+
+/** Para onde levam as entradas que abrem uma tela (as outras abrem o chat ou trocam de modo). */
+export const TELA_DA_ACAO: Partial<Record<AcaoDoGestor["chave"], string>> = {
+  livros: "/learning/books",
+  leitura: "/learning/reading",
+  escrita: "/co-writer",
+  equipe: "/professores",
+};
 
 export const ACOES_DO_GESTOR: AcaoDoGestor[] = [
   {
@@ -215,9 +237,44 @@ export const ACOES_DO_GESTOR: AcaoDoGestor[] = [
   {
     chave: "professor",
     rotulo: "Conversar como professor",
-    explicacao: "Escolha escola, turma e estação e prepare aulas e atividades.",
+    explicacao: "O painel do professor: os especialistas das suas turmas, o parceiro pedagógico, os livros e o banco de questões.",
     icone: GraduationCap,
     exige: "modo_professor",
+  },
+  {
+    chave: "livros",
+    rotulo: "Livros",
+    explicacao: "Os livros da equipe, prontos para ler.",
+    icone: BookOpen,
+  },
+  {
+    chave: "leitura",
+    rotulo: "Leitura imersiva",
+    explicacao: "Leia um PDF, EPUB ou link com a IA ao lado.",
+    icone: BookOpenText,
+    exige: "leitura",
+    aviso: AVISO_DA_LEITURA,
+    exemplos: [
+      "ler uma resolução do PDDE ou do Fundeb e perguntar \"o que muda para a minha escola?\"",
+      "ler o boletim do Saeb ou do Ideb da rede (PDF do Inep) e pedir os 3 pontos de atenção",
+      "ler o PPP atual antes de revisá-lo",
+      "ler o Plano Municipal de Educação e conferir as metas",
+      "ler a BNCC ou o ReCAL de um componente para alinhar o plano",
+    ],
+  },
+  {
+    chave: "escrita",
+    rotulo: "Escrita com IA",
+    explicacao: "Escreva e revise documentos com a IA, trecho por trecho.",
+    icone: PenLine,
+    exige: "escrita",
+    exemplos: [
+      "plano de ação depois do resultado do Ideb",
+      "ofício ou relatório para a secretaria ou o conselho",
+      "revisão do PPP, trecho por trecho",
+      "pauta e ata da reunião pedagógica ou do conselho de classe",
+      "comunicado às famílias",
+    ],
   },
   {
     chave: "equipe",
