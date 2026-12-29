@@ -201,6 +201,9 @@ Regras desta rodada:
 - [x] 17. Commit (com ok). Produção (questões, externas) só com ok, depois, em outra rodada.
   - Commit local em 28/12 (ok do Thiago), sem push; fora do commit: outras specs, `livros/` (exceto `questoes-externas/`) e o
     aviso na spec do acervo (pasta ainda não versionada). Pendentes: push, carga em produção (com ok), 26 por nível e 11a.
+  - 28/12 (ok do Thiago): commit e07444991 (níveis e LP 9º). Carga em produção com `scripts/copiar_questoes_prod.py` desta spec
+    (só insert): 1 721 TUTOR_NOVO novas do 3º ao 9º; em produção 2 721 de 2 721. Itens externos não entraram (licença a
+    confirmar). Falta o push, que em `develop` já faz o deploy; as quinzenas novas dos anos leves só aparecem depois dele.
   - _Requirements: R7.1_
 
 ## Status
