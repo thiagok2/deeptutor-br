@@ -94,3 +94,34 @@ def test_rota_registrada_no_manifesto():
     manifesto = json.loads(Path("deeptutor/modules/manifests/server.json").read_text(encoding="utf-8"))
     rotas = {r["reference"]: r.get("options", {}).get("prefix") for r in manifesto["routes"]}
     assert rotas["deeptutor.edutrilha.livros.api:router"] == BASE
+
+
+# ─── Título do livro (spec 20261228-0008, a pedido em 28/12) ───
+
+
+def test_titulo_grava_no_livro_sem_mexer_no_conteudo(acervo_do_admin):
+    book = _livro()
+    assert modulo.gravar_titulo(book.id, "  Matemática   no 9º ano ") == "Matemática no 9º ano"
+    salvo = acervo_do_admin.load_book(book.id)
+    assert salvo.title == "Matemática no 9º ano"
+    assert salvo.updated_at == 111.0 and salvo.revision == 3
+    for ruim in ("ab", "x" * 201, "   "):
+        with pytest.raises(modulo.TituloInvalido):
+            modulo.gravar_titulo(book.id, ruim)
+    gerando = _livro(status=BookStatus.COMPILING)
+    with pytest.raises(LivroGerando):
+        modulo.gravar_titulo(gerando.id, "Outro título")
+
+
+def test_rota_do_titulo_so_do_admin(tutor):  # noqa: F811
+    book = _livro()
+    corpo = {"titulo": "Matemática no 9º ano"}
+    assert _professor(tutor).put(f"{BASE}/{book.id}/titulo", json=corpo).status_code == 403
+    admin = _admin()
+    resposta = admin.put(f"{BASE}/{book.id}/titulo", json=corpo)
+    assert resposta.status_code == 200, resposta.text
+    assert resposta.json() == corpo
+    assert admin.put(f"{BASE}/{book.id}/titulo", json={"titulo": "ab"}).status_code == 422
+    assert admin.put(f"{BASE}/bk_naoexiste/titulo", json=corpo).status_code == 404
+    livros = admin.get("/api/books").json()["books"]
+    assert next(b for b in livros if b["id"] == book.id)["title"] == corpo["titulo"]

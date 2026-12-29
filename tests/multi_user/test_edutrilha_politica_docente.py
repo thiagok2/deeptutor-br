@@ -165,8 +165,10 @@ def test_turno_do_docente_corta_o_que_gasta(tutor, catalogo):  # noqa: F811
             with pytest.raises(PermissionError):
                 learning_access.apply_learning_policy({"capability": guardado})
         learning_access.assert_learning_surface("chat")
+        # Livros publicados: o docente lê (spec 20261228-0008, D2); criar fica fechado pela permissão por perfil.
+        learning_access.assert_learning_surface("books")
         with pytest.raises(PermissionError):
-            learning_access.assert_learning_surface("books")
+            learning_access.assert_learning_surface("reading")
     finally:
         reset_current_user(token)
 

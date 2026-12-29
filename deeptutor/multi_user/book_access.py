@@ -75,7 +75,17 @@ class ResolvedBook:
         }
 
 
+def _previa_do_admin(user):
+    """fork (EduTrilha): a permissão do perfil visto quando o admin está no "ver como"; ``None`` fora dela."""
+    from deeptutor.edutrilha.livros.publicacao import permissao_da_previa
+
+    return permissao_da_previa(user)
+
+
 def can_create_book() -> bool:
+    # fork (EduTrilha): admin no "ver como" segue o perfil visto (spec 20261228-0008, D2).
+    if _auth_enabled() and (previa := _previa_do_admin(get_current_user())) is not None:
+        return previa.create
     if not _auth_enabled() or get_current_user().is_admin:
         return True
     return permission_for_user(get_current_user()).create
@@ -88,7 +98,8 @@ def resolve_book(book_id: str) -> ResolvedBook | None:
 
     own_storage = get_book_storage()
     user = get_current_user()
-    if own_storage.book_exists(book_id):
+    previa = _previa_do_admin(user) if _auth_enabled() else None  # fork (EduTrilha)
+    if previa is None and own_storage.book_exists(book_id):
         return ResolvedBook(
             engine=get_book_engine(),
             source="own",
@@ -97,13 +108,13 @@ def resolve_book(book_id: str) -> ResolvedBook | None:
             can_delete=True,
             learning=own_storage,
         )
-    if not _auth_enabled() or user.is_admin:
+    if previa is None and (not _auth_enabled() or user.is_admin):
         return None
 
     admin_storage = _admin_storage()
     if not admin_storage.book_exists(book_id):
         return None
-    level = permission_for_user(user).level_for(book_id)
+    level = (previa or permission_for_user(user)).level_for(book_id)
     if level == "none":
         return None
     return ResolvedBook(
@@ -125,7 +136,9 @@ def accessible_books() -> list[tuple[Book, ResolvedBook]]:
     own_engine = get_book_engine()
     results: list[tuple[Book, ResolvedBook]] = []
     own_ids: set[str] = set()
-    for book in own_engine.list_books():
+    user = get_current_user()
+    previa = _previa_do_admin(user) if _auth_enabled() else None  # fork (EduTrilha)
+    for book in ([] if previa is not None else own_engine.list_books()):
         own_ids.add(book.id)
         results.append(
             (
@@ -141,9 +154,8 @@ def accessible_books() -> list[tuple[Book, ResolvedBook]]:
             )
         )
 
-    user = get_current_user()
-    if _auth_enabled() and not user.is_admin:
-        permission = permission_for_user(user)
+    if _auth_enabled() and (previa is not None or not user.is_admin):
+        permission = previa or permission_for_user(user)
         if permission.default != "none" or permission.books:
             admin_storage = _admin_storage()
             admin_engine = BookEngine(storage=admin_storage)

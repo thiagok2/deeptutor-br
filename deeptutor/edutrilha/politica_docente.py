@@ -25,7 +25,9 @@ POLITICA_DOCENTE: dict[str, Any] = {
     "locked_persona": "",  # sem o tutor socrático do molde infantil
     "allowed_capabilities": ["chat", "deep_question", "mastery_path"],
     "default_capability": "chat",
-    "allowed_surfaces": ["chat"],
+    # ``books``: ler os livros publicados pela equipe (spec 20261228-0008, D2); criar fica fechado por perfil
+    # (``livros/publicacao.py``).
+    "allowed_surfaces": ["chat", "books"],
     # Marca a conta da home guiada (lida por ``superficie_das_bases``).
     "guiada": True,
     "reading": {"allow_upload": True, "material_ids": [], "extensions": []},

@@ -101,15 +101,23 @@ def build_book_context(
     sections: list[str] = []
 
     for ref in refs:
-        book = store.load_book(ref.book_id)
+        ref_store = store
+        book = ref_store.load_book(ref.book_id)
+        if book is None and storage is None:
+            # fork (EduTrilha): livro publicado do admin, lido por quem tem permissão (spec 20261228-0008, D5).
+            from deeptutor.edutrilha.livros.publicacao import acervo_compartilhado
+
+            if (compartilhado := acervo_compartilhado(ref.book_id)) is not None:
+                ref_store = compartilhado
+                book = ref_store.load_book(ref.book_id)
         if book is None:
             warnings.append(f"book_not_found:{ref.book_id}")
             continue
 
-        spine = store.load_spine(ref.book_id)
+        spine = ref_store.load_spine(ref.book_id)
         page_sections: list[str] = []
         for page_id in ref.page_ids:
-            page = store.load_page(ref.book_id, page_id)
+            page = ref_store.load_page(ref.book_id, page_id)
             if page is None:
                 warnings.append(f"page_not_found:{ref.book_id}:{page_id}")
                 continue

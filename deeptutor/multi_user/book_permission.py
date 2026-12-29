@@ -106,6 +106,11 @@ def canonical_book_permission(raw: Any) -> dict[str, Any]:
 def permission_for_user(user: CurrentUser) -> BookPermission:
     if user.is_admin:
         return ADMIN_BOOK_PERMISSION
+    # fork (EduTrilha): perfil do EduTrilha lê só os livros publicados e não cria (spec 20261228-0008, D2).
+    from deeptutor.edutrilha.livros.publicacao import permissao_do_perfil
+
+    if (por_perfil := permissao_do_perfil(user)) is not None:
+        return por_perfil
     from .identity import get_user
 
     record = get_user(user.username) or {}

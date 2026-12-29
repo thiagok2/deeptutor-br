@@ -79,3 +79,28 @@ def gravar_ficha(book_id: str, ficha: Ficha) -> dict[str, str]:
     book.metadata = metadata
     acervo.save_book(book)
     return dados
+
+
+# ─── Título do livro (spec 20261228-0008, a pedido em 28/12) ─────────────────────────────────────────────────────
+# O título é o do próprio livro (``book.title``), não da ficha. Mudar o título não mexe no conteúdo nem na revisão.
+
+TITULO_MIN, TITULO_MAX = 3, 200
+
+
+class TituloInvalido(ValueError):
+    pass
+
+
+def gravar_titulo(book_id: str, titulo: str) -> str:
+    limpo = " ".join(str(titulo or "").split())
+    if not TITULO_MIN <= len(limpo) <= TITULO_MAX:
+        raise TituloInvalido(f"O título precisa ter de {TITULO_MIN} a {TITULO_MAX} letras.")
+    acervo = _acervo(book_id)
+    book = acervo.load_book(book_id)
+    if book is None:
+        raise LivroNaoEncontrado(book_id)
+    if book.status == BookStatus.COMPILING:
+        raise LivroGerando(book_id)
+    book.title = limpo
+    acervo.save_book(book)
+    return limpo
