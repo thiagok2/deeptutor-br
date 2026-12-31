@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 
-import { AtividadeNaLinhaDoLivro, BarraDoLivro, mostrarAtividadeDoLivro } from "@/features/edutrilha/livros/LeituraDoLivro";
+import { AtividadeNaLinhaDoLivro, avisoDoLivroCompartilhado, BarraDoLivro, mostrarAtividadeDoLivro } from "@/features/edutrilha/livros/LeituraDoLivro";
 
 afterEach(cleanup);
 
@@ -116,6 +116,27 @@ describe("Capítulos no celular", () => {
   });
 });
 
+describe("aviso do livro compartilhado no i (11e)", () => {
+  it("livro compartilhado: o i abre o aviso de quem só lê", () => {
+    render(<BarraDoLivro naLeitura compartilhado />);
+    fireEvent.click(screen.getByRole("button", { name: "Sobre este livro" }));
+    expect(document.querySelector('[data-et="dica"]')?.textContent).toBe(avisoDoLivroCompartilhado(false));
+    expect(avisoDoLivroCompartilhado(false)).toContain("somente leitura");
+  });
+
+  it("quem edita lê que a mudança vale para todos", () => {
+    expect(avisoDoLivroCompartilhado(true)).toContain("valem para todos");
+  });
+
+  it("livro próprio ou fora da leitura: sem i", () => {
+    const { unmount } = render(<BarraDoLivro naLeitura />);
+    expect(screen.queryByRole("button", { name: "Sobre este livro" })).toBeNull();
+    unmount();
+    render(<BarraDoLivro naLeitura={false} compartilhado />);
+    expect(screen.queryByRole("button", { name: "Sobre este livro" })).toBeNull();
+  });
+});
+
 describe("ganchos no upstream (guarda do sync, D7)", () => {
   it("BooksRoute.tsx: escopo, barra do gerador, aviso e linha do livro", () => {
     const rota = ler("app/(workspace)/learning/books/BooksRoute.tsx");
@@ -125,10 +146,20 @@ describe("ganchos no upstream (guarda do sync, D7)", () => {
     );
     expect(rota).toContain("</AtividadeNaLinhaDoLivro>");
     expect(rota).toContain('data-et="livro-aviso"');
-    expect(rota).toContain("<BarraDoLivro naLeitura={displayView === 'reader'} />");
+    expect(rota).toContain(
+      "<BarraDoLivro naLeitura={displayView === 'reader'} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />",
+    );
+    expect(rota).toContain('data-et="livro-chat"');
     // quem só lê não recebe mover/trocar tipo (senão a barrinha ↑↓ aparece)
     expect(rota).toContain("onMoveBlock={canEditBook ? (block, dir) => void handleMoveBlock(block, dir) : undefined}");
     expect(rota).toContain("onChangeBlockType={canEditBook ? (block, t) => void handleChangeBlockType(block, t) : undefined}");
+  });
+
+  it("theme.css: o aviso do alto some e o Chat do celular flutua sem faixa própria (11e)", () => {
+    const css = ler("features/edutrilha/theme.css");
+    expect(css).toMatch(/\[data-et-livro\] \[data-et="livro-aviso"\] \{\s*display: none;/);
+    expect(css).toContain('[data-et-livro] [data-et="livro-chat"]');
+    expect(css).not.toContain("padding: 0.125rem 0.75rem 3.75rem");
   });
 
   it("BlockRenderer.tsx e QuizBlock.tsx: barrinha e topo da questão marcados", () => {

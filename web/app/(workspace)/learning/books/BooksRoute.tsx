@@ -1044,7 +1044,7 @@ function BookPageInner() {
       {requestedBookId && openBook && (
         <div className="flex min-w-0 shrink-0 items-center">
           <BookCrumb id={openBook.id} label={openBook.title || t('Untitled book')} />
-          <BarraDoLivro naLeitura={displayView === 'reader'} />{/* fork (EduTrilha): "Capítulos" no celular e o lugar da atividade (spec 20261231-1253, D6a) */}
+          <BarraDoLivro naLeitura={displayView === 'reader'} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />{/* fork (EduTrilha): "Capítulos" no celular, o lugar da atividade e o "i" do livro compartilhado (spec 20261231-1253, D6a e 11e) */}
           {detail?.spine && canEditBook && <button className="ml-auto mr-4 text-sm" onClick={() => setStructureOpen(true)}>{t('Edit book structure')}</button>}
         </div>
       )}
@@ -1263,6 +1263,8 @@ function BookPageInner() {
 
         {displayView === 'reader' && !chatOpen && (
           <button
+            /* fork (EduTrilha): no celular o botão flutua acima do rodapé, sem faixa própria (spec 20261231-1253, 11e) */
+            data-et="livro-chat"
             onClick={() => setChatOpen(true)}
             className="absolute bottom-4 right-4 inline-flex items-center gap-2 rounded-full bg-[var(--primary)] px-4 py-2 text-sm font-medium text-[var(--primary-foreground)] shadow-lg hover:opacity-90"
           >

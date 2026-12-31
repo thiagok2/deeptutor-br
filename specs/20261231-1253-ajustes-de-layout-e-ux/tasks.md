@@ -209,6 +209,12 @@ Regras desta rodada:
       `BlockRenderer.tsx`). Guardas em `edutrilha-leitura-do-livro.spec.tsx`; 444/444 (fork + book),
       tsc 0; os 12 avisos de `act` (contexto, home do gestor, gestor-professor) já existiam no HEAD.
       Conferido na captura do celular (professora).
+    - [x] e. Livro (conferência em prod, 31/12): o aviso "Livro compartilhado (somente leitura)…" sai do alto e vira um
+      "i" ("Sobre este livro", `Dica`) na linha do livro, ao lado de "Capítulos" (`BarraDoLivro` recebe `compartilhado`
+      e `podeEditar`; a faixa do upstream fica no código, escondida pelo `theme.css`). No celular o "Chat" flutua por
+      cima do texto, logo acima do rodapé (`data-et="livro-chat"` em `BooksRoute.tsx`), e o rodapé perde a folga de
+      3,75 rem. O texto do capítulo começa a 129 px do alto (antes 164) e o corpo ganha cerca de 90 px. Testes em
+      `edutrilha-leitura-do-livro.spec.tsx` (455 de 455 com os do livro), `tsc` 0; conferido em captura.
     - Leitura imersiva: fica para depois (pedido do Thiago); nada dela nesta spec além do cartão do painel.
     - Livros: ainda sem mudança visível; é o bloco D (tarefas 7 e 8).
     - vitest do fork 404/404; `tsc` ok.
@@ -217,8 +223,8 @@ Regras desta rodada:
   - Thiago confere o conjunto no computador, no tablet e no celular.
   - Commit só desta spec (sem `livros/` nem os `tasks.md` de outras specs), com ok. Push e deploy em passos separados,
     cada um com ok.
-  - Commit feito 31/12 com ok do Thiago (só os arquivos desta spec; sem push). Falta: conferência final (livro, faixa
-    curta com login de admin), push e deploy, cada um com ok.
+  - Commit 670a196cc feito 31/12 com ok do Thiago (só os arquivos desta spec); push e deploy feitos 31/12 (rollback-20261231). Falta: conferência final em prod (livro, faixa
+    curta com login de admin).
 
 ## Próximos pedidos (31/12, depois da tarefa 4)
 

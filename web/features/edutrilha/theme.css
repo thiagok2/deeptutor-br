@@ -398,14 +398,9 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
 /* Leitura do livro: mais texto, menos moldura (spec 20261231-1253, D6 e D6a). Os ganchos `data-et` estão em
    BooksRoute.tsx, BookSidebar.tsx e PageReader.tsx (upstream); `[data-et-livro]` prende tudo à tela dos livros, sem
    vazar para o chat nem para a Leitura imersiva. Dois atributos no seletor ganham das classes do Tailwind. */
+/* O aviso de livro compartilhado vira o "i" da linha do livro (BarraDoLivro, corte 11e): a faixa do upstream some. */
 [data-et-livro] [data-et="livro-aviso"] {
-  margin: 0.375rem 1.5rem 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  font-size: 11.5px;
-  line-height: 1.35;
-  color: var(--muted-foreground);
+  display: none;
 }
 [data-et-livro] [data-et="livro-cabecalho"] {
   padding: 0.625rem 1.5rem 0.375rem;
@@ -432,9 +427,6 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
 }
 
 @media (max-width: 767px) {
-  [data-et-livro] [data-et="livro-aviso"] {
-    margin: 0.25rem 0.75rem 0;
-  }
   [data-et-livro] [data-et="livro-cabecalho"] {
     padding: 0.375rem 0.75rem 0.25rem;
   }
@@ -448,9 +440,15 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
     padding: 1.25rem 1rem 1.5rem;
     box-shadow: none;
   }
-  /* Folga embaixo para o botão "Chat" (flutuante, no canto) não cobrir a navegação. */
   [data-et-livro] [data-et="livro-rodape"] {
-    padding: 0.125rem 0.75rem 3.75rem;
+    padding: 0.125rem 0.75rem 0.375rem;
+  }
+  /* O "Chat" flutua por cima do texto, logo acima do rodapé de virar página: não reserva altura (corte 11e). */
+  [data-et-livro] [data-et="livro-chat"] {
+    bottom: 4.5rem;
+    right: 0.75rem;
+    z-index: 30;
+    padding: 0.5rem 0.875rem;
   }
 }
 
