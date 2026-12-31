@@ -10,6 +10,8 @@
  *
  * Na conversa com mensagens o fundo e a assinatura vertical ficam mais suaves (theme.css, .et-fundo-ondas): a marca
  * continua lá, sem disputar atenção com o texto (pedido de 24/12).
+ *
+ * No celular (abaixo de 768 px) as ondas e a faixa de cor do alto somem (theme.css, spec 20261231-1253 D4).
  */
 export function BrandBackdrop() {
   return (
@@ -25,7 +27,7 @@ export function BrandBackdrop() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 z-20 h-[3px] bg-gradient-to-r from-[#1e40af] via-[#3b82f6] to-[#818cf8]"
+        className="et-fundo-faixa pointer-events-none absolute inset-x-0 top-0 z-20 h-[3px] bg-gradient-to-r from-[#1e40af] via-[#3b82f6] to-[#818cf8]"
       />
       <span
         aria-hidden="true"

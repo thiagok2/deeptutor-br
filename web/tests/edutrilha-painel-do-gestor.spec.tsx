@@ -3,7 +3,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { inicioDaConta } from "@/features/edutrilha/painel/inicio";
-import { ACOES_DO_GESTOR, acoesVisiveis, AVISO_DA_LEITURA, numeroCurto, WIDGETS_DO_GESTOR } from "@/features/edutrilha/painel/itens";
+import { ACOES_DO_GESTOR, acoesVisiveis, AVISO_CURTO_DA_LEITURA, AVISO_DA_LEITURA, numeroCurto, WIDGETS_DO_GESTOR } from "@/features/edutrilha/painel/itens";
 import { mostrar, PainelDoGestor } from "@/features/edutrilha/painel/PainelDoGestor";
 import { MenuVerComo } from "@/features/edutrilha/VerComo";
 import { __reiniciarMeuParceiro } from "@/features/edutrilha/gestor/meuParceiro";
@@ -36,11 +36,18 @@ describe("início do gestor (D2, P3)", () => {
     expect(inicioDaConta({ authenticated: true, is_admin: false, perfil: "DOCENTE" } as never)).toBe("/painel-do-professor");
   });
 
-  it("admin como gestor da rede vai ao painel do gestor; vendo uma pessoa gestora, ao chat", () => {
+  it("admin como gestor da rede ou vendo uma pessoa gestora vai ao painel do gestor (spec 20261231-1253, D2)", () => {
     const comoRede = { conta_id: null, nome: "Rede", perfil: "GESTOR_REDE", rede: { nome: "Rede" } };
     expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: comoRede } as never)).toBe("/painel-do-gestor");
-    const pessoa = { conta_id: "u1", nome: "G", perfil: "GESTOR_REDE" };
-    expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: pessoa } as never)).toBe("/chat");
+    for (const perfil of ["GESTOR_REDE", "GESTOR_ESCOLAR"]) {
+      const pessoa = { conta_id: "u1", nome: "G", perfil };
+      expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: pessoa } as never)).toBe("/painel-do-gestor");
+      expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: pessoa } as never, "professor")).toBe(
+        "/painel-do-professor",
+      );
+    }
+    const semPerfil = { conta_id: "u2", nome: "X", perfil: "" };
+    expect(inicioDaConta({ authenticated: true, is_admin: true, ver_como: semPerfil } as never)).toBe("/chat");
   });
 });
 
@@ -195,15 +202,43 @@ describe("livros, Leitura imersiva e Escrita com IA (spec 20261229-0144, D7)", (
     for (const e of [...leitura.exemplos!, ...escrita.exemplos!]) expect(e.length).toBeLessThanOrEqual(90);
   });
 
-  it("com as duas liberadas: entradas, exemplos e o aviso da leitura", async () => {
+  it("com as duas liberadas: entradas e o aviso curto à vista; exemplos e frase inteira na dica (spec 20261231-1253, D5)", async () => {
     rede.fetch.mockResolvedValue(painel({ leitura: true, escrita: true }));
     render(<PainelDoGestor />);
     expect(await screen.findByText("Leitura imersiva")).toBeTruthy();
     expect(screen.getByText("Escrita com IA")).toBeTruthy();
     expect(screen.getByText("Livros")).toBeTruthy();
-    expect(screen.getByRole("note").textContent).toBe(AVISO_DA_LEITURA);
+    // No cartão: só o aviso curto; nada de lista de exemplos.
+    expect(screen.getByRole("note").textContent).toBe(AVISO_CURTO_DA_LEITURA);
+    expect(screen.queryByRole("list", { name: "Exemplos de Leitura imersiva" })).toBeNull();
+    expect(screen.queryByText(AVISO_DA_LEITURA)).toBeNull();
+    // Livros não tem dica; leitura e escrita têm.
+    expect(screen.queryByRole("button", { name: "Mais sobre Livros" })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Mais sobre Leitura imersiva" }));
+    expect((document.querySelector('[data-et="dica"]') as HTMLElement).textContent).toContain(AVISO_DA_LEITURA);
     expect(screen.getByRole("list", { name: "Exemplos de Leitura imersiva" }).querySelectorAll("li")).toHaveLength(5);
+    fireEvent.click(screen.getByRole("button", { name: "Mais sobre Escrita com IA" }));
     expect(screen.getByRole("list", { name: "Exemplos de Escrita com IA" }).querySelectorAll("li")).toHaveLength(5);
+  });
+
+  it("os números levam à Equipe e cota quando o gestor pode abri-la; o i continua abrindo a explicação", async () => {
+    rede.fetch.mockResolvedValue(painel({ equipe: true }));
+    render(<PainelDoGestor />);
+    const link = await screen.findByRole("link", { name: "Abrir Tokens na Equipe e cota" });
+    expect(link.getAttribute("href")).toBe("/professores");
+    expect(screen.getByRole("button", { name: "O que é Tokens" }).closest("a")).toBeNull();
+    cleanup();
+    rede.fetch.mockResolvedValue(painel({}));
+    render(<PainelDoGestor />);
+    await screen.findByText("Livros");
+    expect(screen.queryByRole("link", { name: /na Equipe e cota/ })).toBeNull();
+  });
+
+  it("o cartão é um botão só, e o i fica fora dele (sem botão dentro de botão)", async () => {
+    rede.fetch.mockResolvedValue(painel({ leitura: true, escrita: true }));
+    render(<PainelDoGestor />);
+    const dica = await screen.findByRole("button", { name: "Mais sobre Leitura imersiva" });
+    expect(dica.parentElement?.closest("button")).toBeNull();
   });
 
   it("as três ficam logo no começo, antes dos números (pedido de 29/12)", async () => {

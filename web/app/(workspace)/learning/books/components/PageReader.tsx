@@ -465,6 +465,7 @@ export default function PageReader({
     // the scrollable inner div.
     <div className="relative flex h-full flex-col">
       <header
+        data-et="livro-cabecalho" // fork (EduTrilha): folga menor (spec 20261231-1253, D6)
         className={[
           "bg-[var(--background)] transition-all duration-200 ease-out",
           headerCollapsed ? "px-8 py-2" : "px-8 py-5",
@@ -544,6 +545,7 @@ export default function PageReader({
       <div
         ref={setScrollContainer}
         data-testid="chapter-scroll-container"
+        data-et="livro-corpo" // fork (EduTrilha): folga menor (spec 20261231-1253, D6)
         className="flex-1 overflow-y-auto px-8 py-8"
       >
         {(writing || hydrating) && page.blocks.length === 0 ? (
@@ -726,7 +728,7 @@ export default function PageReader({
       </div>
 
       {(previousPage || nextPage) && onNavigate && (
-        <footer className="bg-[var(--background)] px-8 pb-3 pt-1">
+        <footer data-et="livro-rodape" className="bg-[var(--background)] px-8 pb-3 pt-1">{/* fork (EduTrilha): espaço do botão Chat (spec 20261231-1253, D6) */}
           <div className="mx-auto flex w-full max-w-[78ch] items-center justify-between gap-3">
             <NavButton
               page={previousPage}

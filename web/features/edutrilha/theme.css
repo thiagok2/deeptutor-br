@@ -353,3 +353,225 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
     box-shadow: 0 8px 24px -14px rgba(30, 58, 138, 0.22);
   }
 }
+
+/* Padrão único de tela (spec 20261231-1253, D3): as grades dos painéis medem a FOLHA, não a janela. Com a barra
+   lateral aberta, um tablet de 768 px deixa uns 500 px para a folha; as classes `md:`/`lg:` do Tailwind (pela janela)
+   punham 3 colunas nesses 500 px. A folha (`FOLHA_DA_PAGINA`, classe `et-folha`) é o container; as constantes
+   `GRADE_*` de `brand/tela.ts` usam estas classes. */
+.et-folha {
+  container-type: inline-size;
+}
+.et-grade {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+.et-grade-numeros-4,
+.et-grade-numeros-5 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@container (min-width: 480px) {
+  .et-grade-3,
+  .et-grade-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .et-grade-numeros-5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@container (min-width: 640px) {
+  .et-grade-numeros-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@container (min-width: 720px) {
+  .et-grade-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@container (min-width: 880px) {
+  .et-grade-numeros-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* Leitura do livro: mais texto, menos moldura (spec 20261231-1253, D6 e D6a). Os ganchos `data-et` estão em
+   BooksRoute.tsx, BookSidebar.tsx e PageReader.tsx (upstream); `[data-et-livro]` prende tudo à tela dos livros, sem
+   vazar para o chat nem para a Leitura imersiva. Dois atributos no seletor ganham das classes do Tailwind. */
+[data-et-livro] [data-et="livro-aviso"] {
+  margin: 0.375rem 1.5rem 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--muted-foreground);
+}
+[data-et-livro] [data-et="livro-cabecalho"] {
+  padding: 0.625rem 1.5rem 0.375rem;
+}
+[data-et-livro] [data-et="livro-cabecalho"] h1:not(.truncate) {
+  font-size: 22px;
+}
+[data-et-livro] [data-et="livro-cabecalho"] > div,
+[data-et-livro] [data-et="livro-rodape"] > div {
+  max-width: min(100%, 92ch);
+}
+[data-et-livro] [data-et="livro-corpo"] {
+  padding: 0.75rem 1.5rem 1.25rem;
+}
+[data-et-livro] .et-folha-livro {
+  max-width: min(100%, 92ch);
+  padding: 2rem 3rem 2.5rem;
+}
+[data-et-livro] [data-et="livro-rodape"] {
+  padding: 0.125rem 1.5rem 0.5rem;
+}
+[data-et-livro] [data-et="livro-capitulos"]:not(.w-14) {
+  width: 208px;
+}
+
+@media (max-width: 767px) {
+  [data-et-livro] [data-et="livro-aviso"] {
+    margin: 0.25rem 0.75rem 0;
+  }
+  [data-et-livro] [data-et="livro-cabecalho"] {
+    padding: 0.375rem 0.75rem 0.25rem;
+  }
+  [data-et-livro] [data-et="livro-cabecalho"] h1:not(.truncate) {
+    font-size: 18px;
+  }
+  [data-et-livro] [data-et="livro-corpo"] {
+    padding: 0.25rem 0.5rem 0.75rem;
+  }
+  [data-et-livro] .et-folha-livro {
+    padding: 1.25rem 1rem 1.5rem;
+    box-shadow: none;
+  }
+  /* Folga embaixo para o botão "Chat" (flutuante, no canto) não cobrir a navegação. */
+  [data-et-livro] [data-et="livro-rodape"] {
+    padding: 0.125rem 0.75rem 3.75rem;
+  }
+}
+
+/* Abaixo de 1024 px (celular e tablet, onde a barra lateral do app já toma espaço) a lista de capítulos some, e o
+   botão "Capítulos" (BarraDoLivro) a abre como gaveta por cima do texto. O botão e o fundo da gaveta só existem nessa
+   faixa; o `!important` vence o estilo dos botões da barra do topo do upstream. */
+.et-botao-capitulos,
+.et-fundo-da-gaveta {
+  display: none !important;
+}
+@media (max-width: 1023px) {
+  .et-botao-capitulos {
+    display: inline-flex !important;
+  }
+  .et-fundo-da-gaveta {
+    display: block !important;
+  }
+  [data-et-livro] [data-et="livro-capitulos"] {
+    display: none;
+  }
+  [data-et-livro][data-et-capitulos="aberto"] [data-et="livro-capitulos"] {
+    display: flex;
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 60;
+    width: min(85vw, 320px);
+    overflow-y: auto;
+    background: var(--card, #ffffff);
+    box-shadow: 0 18px 48px -12px rgba(15, 23, 42, 0.45);
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  [data-et-livro] .et-folha-livro {
+    padding: 1.5rem 1.75rem 2rem;
+  }
+}
+/* No tablet e no computador, o rodapé de virar página deixa a direita livre para o botão "Chat" (flutuante). */
+@media (min-width: 768px) {
+  [data-et-livro] [data-et="livro-rodape"] {
+    padding-right: 8rem;
+  }
+}
+
+/* A barra do gerador vira um botão na linha do livro (D6a): sem faixa própria, 32 px, detalhes à direita. A altura
+   de 46 px do upstream vem em `style`, por isso o `!important`, preso a esta classe do fork. */
+.et-atividade-na-linha {
+  border-bottom-width: 0;
+  max-width: 24rem;
+}
+.et-atividade-na-linha > div:first-child {
+  height: 32px !important;
+  max-width: none;
+  gap: 0.5rem;
+  padding: 0 0.5rem;
+  border-radius: 9999px;
+  background: rgba(30, 58, 138, 0.06);
+}
+.et-atividade-na-linha > div.absolute {
+  left: auto;
+  right: 0;
+  width: min(32rem, calc(100vw - 1rem));
+  padding: 0;
+  justify-content: flex-end;
+}
+@media (max-width: 767px) {
+  .et-atividade-na-linha {
+    max-width: 11rem;
+  }
+}
+
+/* Livro no celular (spec 20261231-1253): o nível da questão vai acima do
+   enunciado, que fica com a largura toda; a barrinha ↑↓ de quem edita entra
+   no fluxo, acima do bloco, sem cobrir o texto. */
+@media (max-width: 767px) {
+  [data-et-livro] [data-et="questao-topo"] {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 0.375rem;
+  }
+  [data-et-livro] [data-et="questao-topo"] > span {
+    font-size: 9px;
+    padding: 0.0625rem 0.5rem;
+  }
+  [data-et-livro] [data-et="bloco-acoes"] {
+    position: static;
+    width: max-content;
+    margin: 0 0 0.25rem auto;
+    box-shadow: none;
+  }
+}
+
+/* Celular (spec 20261231-1253 D4): sem as ondas do fundo e sem a faixa de cor do alto, para a área central ficar limpa. */
+@media (max-width: 767px) {
+  .et-fundo-ondas,
+  .et-fundo-faixa {
+    display: none;
+  }
+}
+
+/* Rodapé numa linha só quando a área é estreita (tablet com a barra lateral, spec 20261231-1253 D4): sai o lema, o
+   "© 2026" e a data do build (que segue no title do selo). */
+.et-rodape {
+  container-type: inline-size;
+}
+@container (max-width: 740px) {
+  .et-rodape > div,
+  .et-rodape > div > div {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+  .et-rodape .et-rodape-lema,
+  .et-rodape .et-rodape-copyright,
+  .et-rodape .et-rodape-build {
+    display: none;
+  }
+}
+@container (max-width: 560px) {
+  .et-rodape > div {
+    column-gap: 0.75rem;
+  }
+  .et-rodape > div > div {
+    column-gap: 0.625rem;
+  }
+}

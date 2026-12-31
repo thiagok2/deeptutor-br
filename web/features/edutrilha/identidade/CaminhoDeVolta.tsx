@@ -12,7 +12,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronRight, House } from "lucide-react";
 
-import { useInicioDecidido } from "../painel/inicio";
+import { TELA_DO_INICIO, useInicioDecidido } from "../painel/inicio";
 
 /** Nome curto das páginas conhecidas; as outras mostram só o "Início". */
 const PAGINAS: [string, string][] = [
@@ -38,7 +38,7 @@ export function nomeDaPagina(caminho: string): string | null {
 export function CaminhoDeVolta() {
   const caminho = usePathname() || "";
   const inicio = useInicioDecidido();
-  if (!inicio || caminho === inicio) return null;
+  if (!inicio || caminho === inicio || caminho === TELA_DO_INICIO) return null; // em /inicio a pessoa já está indo
   const pagina = nomeDaPagina(caminho);
   return (
     <nav aria-label="Caminho" className="et-topo-inicio flex shrink-0 items-center gap-1 text-[12.5px] max-md:hidden">

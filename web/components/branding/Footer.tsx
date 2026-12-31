@@ -21,8 +21,9 @@ export function Footer({
 }) {
   const light = !onDark && !brand;
   return (
+    // fork (EduTrilha): et-rodape* deixa o rodapé numa linha no tablet (theme.css, spec 20261231-1253 D4).
     <footer
-      className={`w-full shrink-0 border-t ${
+      className={`et-rodape w-full shrink-0 border-t ${
         brand
           ? "border-[#dbe6fb] bg-gradient-to-r from-[#f7faff] via-[#eef4ff] to-[#e3ecfd] dark:border-[#1e3a8a]/40 dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10"
           : onDark
@@ -43,13 +44,13 @@ export function Footer({
             <span className="font-black">EduTrilha</span> Tutor
           </span>
           {brand ? (
-            <span className="ml-1 hidden text-[#64748b] sm:inline">· Trilhas do saber</span>
+            <span className="et-rodape-lema ml-1 hidden text-[#64748b] sm:inline">· Trilhas do saber</span>
           ) : null}
         </div>
 
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <SeloDeBuild />
-          <span>© 2026 EduTrilha Tutor</span>
+          <span className="et-rodape-copyright">© 2026 EduTrilha Tutor</span>
           {brand ? (
             <>
               {/* fork (EduTrilha): entra já logado quando a conta é vinculada (spec 20261223-0815). */}

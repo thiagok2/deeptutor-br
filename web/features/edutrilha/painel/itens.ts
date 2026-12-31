@@ -38,6 +38,8 @@ export interface Widget {
   principal: (c: Record<string, number>) => number;
   /** A linha pequena abaixo do número; vazia quando não há detalhe. */
   detalhe?: (c: Record<string, number>) => string;
+  /** A tela que mostra o que o número conta (spec 20261231-1253, pedido de 31/12: números clicáveis). */
+  destino?: string;
 }
 
 const n = (v: number | undefined) => (v ?? 0).toLocaleString("pt-BR");
@@ -48,6 +50,7 @@ export const WIDGETS: Widget[] = [
     rotulo: "Usuários",
     icone: Users,
     principal: (c) => c.total,
+    destino: "/admin/users",
     detalhe: (c) =>
       `${n(c.DOCENTE)} professores · ${n(c.GESTOR_ESCOLAR)} gestores escolares · ${n(c.GESTOR_REDE)} gestores da rede`,
   },
@@ -56,15 +59,17 @@ export const WIDGETS: Widget[] = [
     rotulo: "Ativos em 7 dias",
     icone: UserCheck,
     principal: (c) => c.sete_dias,
+    destino: "/professores",
     detalhe: (c) => `${n(c.trinta_dias)} em 30 dias`,
   },
-  { chave: "bases", rotulo: "Bases de conhecimento", icone: BookOpen, principal: (c) => c.total },
-  { chave: "questoes", rotulo: "Questões no banco", icone: ListChecks, principal: (c) => c.total },
+  { chave: "bases", rotulo: "Bases de conhecimento", icone: BookOpen, principal: (c) => c.total, destino: "/knowledge-bases" },
+  { chave: "questoes", rotulo: "Questões no banco", icone: ListChecks, principal: (c) => c.total, destino: "/banco-de-questoes" },
   {
     chave: "parceiros",
     rotulo: "Parceiros",
     icone: UsersRound,
     principal: (c) => c.total,
+    destino: "/partners",
     detalhe: (c) => `${n(c.do_gestor)} do gestor · ${n(c.especialistas)} especialistas`,
   },
 ];
@@ -201,13 +206,16 @@ export interface AcaoDoGestor {
   icone: LucideIcon;
   /** Exemplos de uso, uma linha cada (spec 20261229-0144, R5.3–R5.5). */
   exemplos?: string[];
-  /** Um cuidado em destaque no cartão (D9: a leitura não recebe documentos com dados de alunos). */
+  /** Um cuidado (D9: a leitura não recebe documentos com dados de alunos): a frase inteira, na dica do cartão. */
   aviso?: string;
+  /** O mesmo cuidado em poucas palavras, sempre à vista no cartão (spec 20261231-1253, D5). */
+  avisoCurto?: string;
   /** Só aparece quando o servidor permite (`acoes`); sem `exige`, aparece sempre. */
   exige?: keyof AcoesPermitidas;
 }
 
 export const AVISO_DA_LEITURA = "Não envie documentos com dados de alunos.";
+export const AVISO_CURTO_DA_LEITURA = "Sem dados de alunos.";
 
 /** As entradas que ficam logo no começo do painel, antes dos números (pedido de 29/12). */
 export const FERRAMENTAS_DO_GESTOR: ReadonlySet<string> = new Set(["livros", "leitura", "escrita"]);
@@ -254,6 +262,7 @@ export const ACOES_DO_GESTOR: AcaoDoGestor[] = [
     icone: BookOpenText,
     exige: "leitura",
     aviso: AVISO_DA_LEITURA,
+    avisoCurto: AVISO_CURTO_DA_LEITURA,
     exemplos: [
       "ler uma resolução do PDDE ou do Fundeb e perguntar \"o que muda para a minha escola?\"",
       "ler o boletim do Saeb ou do Ideb da rede (PDF do Inep) e pedir os 3 pontos de atenção",

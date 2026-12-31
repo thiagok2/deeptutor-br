@@ -65,6 +65,8 @@ export interface BookSidebarProps {
   bookmarkedPageIds?: string[];
 }
 
+// fork (EduTrilha): `data-et="livro-capitulos"` nas duas <aside>: largura no computador e gaveta no celular
+// (specs/20261231-1253-ajustes-de-layout-e-ux, D6).
 export default function BookSidebar({
   book,
   onBackToLibrary,
@@ -81,7 +83,7 @@ export default function BookSidebar({
 
   if (collapsed) {
     return (
-      <aside className="flex h-full w-14 flex-col items-center gap-3 bg-[rgb(var(--dt-ink,55_53_47)/0.022)] px-2 py-4">
+      <aside data-et="livro-capitulos" className="flex h-full w-14 flex-col items-center gap-3 bg-[rgb(var(--dt-ink,55_53_47)/0.022)] px-2 py-4">
         <Tooltip label={t("All books")}>
           <button
             onClick={onBackToLibrary}
@@ -130,7 +132,7 @@ export default function BookSidebar({
   }
 
   return (
-    <aside className="flex h-full w-[232px] flex-col gap-3 bg-[rgb(var(--dt-ink,55_53_47)/0.022)] px-3 py-4">
+    <aside data-et="livro-capitulos" className="flex h-full w-[232px] flex-col gap-3 bg-[rgb(var(--dt-ink,55_53_47)/0.022)] px-3 py-4">
       <div className="flex items-center justify-between gap-2">
         <button
           onClick={onBackToLibrary}

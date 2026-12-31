@@ -23,7 +23,20 @@ import { useEffect, useState } from "react";
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
+import { CabecalhoDaPagina } from "../brand/CabecalhoDaPagina";
 import { PAINEL_DA_PAGINA } from "../brand/painel";
+import {
+  CARTAO_ATIVO,
+  CARTAO_COMPACTO,
+  CARTAO_FECHADO,
+  EXPLICACAO,
+  ICONE_DO_CARTAO,
+  ICONE_FECHADO,
+  TITULO_DA_SECAO,
+  TITULO_DO_CARTAO,
+  GRADE_DE_2,
+  GRADE_DE_3,
+} from "../brand/tela";
 import { escolherTurmaEComponente, limparSelecao } from "../contexto/selecao";
 import { definirModoDoGestor } from "../gestor/meuParceiro";
 import { SEM_TURMA } from "../livros/CaminhosDoProfessor";
@@ -84,12 +97,6 @@ export function useDadosDoPainelDoProfessor(): DadosDoPainelDoProfessor | null |
   return dados;
 }
 
-const CARTAO =
-  "flex min-h-[96px] items-center gap-4 rounded-2xl border-2 px-5 py-4 text-left transition";
-const ATIVO =
-  "border-[#2563eb]/15 bg-gradient-to-br from-white to-[#f1f6ff] hover:-translate-y-0.5 hover:border-[#2563eb]/60 hover:shadow-[0_12px_30px_-14px_rgba(37,99,235,0.6)] dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10";
-const FECHADO = "cursor-not-allowed border-[var(--border)] bg-[var(--card)] opacity-70";
-
 function Cartao({
   titulo,
   descricao,
@@ -113,18 +120,14 @@ function Cartao({
       aria-disabled={fechado ? "true" : undefined}
       aria-label={rotulo}
       onClick={fechado ? undefined : onClick}
-      className={`${CARTAO} ${fechado ? FECHADO : ATIVO}`}
+      className={`${CARTAO_COMPACTO} ${fechado ? CARTAO_FECHADO : CARTAO_ATIVO}`}
     >
-      <span
-        className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ${
-          fechado ? "bg-slate-100 text-slate-400 dark:bg-slate-800" : "bg-[#dbe7fd] text-[#1d4ed8] dark:bg-[#1e3a8a]/40 dark:text-[#bfd3ff]"
-        }`}
-      >
-        <Icone size={24} strokeWidth={1.8} aria-hidden="true" />
+      <span className={fechado ? ICONE_FECHADO : ICONE_DO_CARTAO}>
+        <Icone size={20} strokeWidth={1.8} aria-hidden="true" />
       </span>
-      <span className="flex min-w-0 flex-col gap-1">
-        <span className="text-[16px] font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{titulo}</span>
-        <span className="text-[13px] leading-snug text-[var(--muted-foreground)]">{descricao}</span>
+      <span className="flex min-w-0 flex-col gap-0.5">
+        <span className={TITULO_DO_CARTAO}>{titulo}</span>
+        <span className={`${EXPLICACAO} line-clamp-2`}>{descricao}</span>
         {fechado ? <span className="text-[12px] font-medium text-slate-500">{fechado}</span> : null}
       </span>
     </button>
@@ -136,9 +139,9 @@ function BlocoDoAno({ ano, gestor, onAbrir }: { ano: AnoDoPainel; gestor: boolea
   const turma = ano.turmas.find((t) => t.turma_id === turmaId) ?? ano.turmas[0];
   const mostraEscola = gestor || new Set(ano.turmas.map((t) => t.escola_id)).size > 1;
   return (
-    <section aria-label={ano.rotulo} data-ano={ano.ano} className="rounded-2xl border border-[#dbe6fb] p-4 dark:border-[#1e3a8a]/40">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <h3 className="text-[16px] font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{ano.rotulo}</h3>
+    <section aria-label={ano.rotulo} data-ano={ano.ano} className="rounded-2xl border border-[#dbe6fb] p-3 sm:p-4 dark:border-[#1e3a8a]/40">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2 sm:mb-3">
+        <h3 className={TITULO_DO_CARTAO}>{ano.rotulo}</h3>
         {ano.turmas.length > 1 ? (
           <label className="flex items-center gap-2 text-[13px] text-[var(--muted-foreground)]">
             Turma
@@ -163,7 +166,7 @@ function BlocoDoAno({ ano, gestor, onAbrir }: { ano: AnoDoPainel; gestor: boolea
           Mostrando {ano.turmas.length} de {ano.turmas_total} turmas. As outras você escolhe no chat.
         </p>
       ) : null}
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <div className={GRADE_DE_2}>
         {COMPONENTES.map(({ chave, nome, Icone }) => (
           <Cartao
             key={chave}
@@ -221,62 +224,40 @@ export function PainelDoProfessor() {
   return (
     <div className="h-full overflow-y-auto">
       <div className={`mx-auto max-w-5xl ${PAINEL_DA_PAGINA}`}>
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h1 className="text-2xl font-bold text-[#1e3a8a] dark:text-[#bfd3ff]">Painel do professor</h1>
-          <div className="flex flex-wrap items-center gap-2">
-          {papel.gestor ? (
-            <button
-              type="button"
-              onClick={modoGestor}
-              className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-[13px] font-medium text-[#1e3a8a] transition hover:bg-[#1e3a8a]/[0.06] dark:text-[#93b4ff]"
-            >
-              <LayoutDashboard size={15} aria-hidden="true" />
-              Voltar ao modo gestor
-            </button>
-          ) : null}
-          <button
-            type="button"
-            onClick={novaConversa}
-            className="inline-flex items-center gap-2 rounded-full border border-[#1e3a8a]/25 bg-white px-4 py-1.5 text-[13px] font-medium text-[#1e3a8a] transition hover:bg-[#1e3a8a]/[0.06] dark:bg-transparent dark:text-[#93b4ff]"
-          >
-            <MessageSquarePlus size={15} aria-hidden="true" />
-            Nova conversa
-          </button>
-          </div>
-        </div>
+        <CabecalhoDaPagina
+          titulo="Painel do professor"
+          acoes={
+            <>
+              {papel.gestor ? (
+                <button
+                  type="button"
+                  onClick={modoGestor}
+                  className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[13px] font-medium text-[#1e3a8a] transition hover:bg-[#1e3a8a]/[0.06] dark:text-[#93b4ff]"
+                >
+                  <LayoutDashboard size={15} aria-hidden="true" />
+                  Voltar ao modo gestor
+                </button>
+              ) : null}
+              <button
+                type="button"
+                onClick={novaConversa}
+                className="inline-flex items-center gap-2 rounded-full border border-[#1e3a8a]/25 bg-white px-3 py-1.5 text-[13px] font-medium text-[#1e3a8a] transition hover:bg-[#1e3a8a]/[0.06] dark:bg-transparent dark:text-[#93b4ff]"
+              >
+                <MessageSquarePlus size={15} aria-hidden="true" />
+                Nova conversa
+              </button>
+            </>
+          }
+        />
         {dados === false ? (
           <p role="alert" className="mt-4 rounded-md bg-amber-500/10 p-3 text-[13px]">
             O painel não carregou agora. A conversa continua disponível em &ldquo;Nova conversa&rdquo;.
           </p>
         ) : null}
 
-        <h2 className="mt-6 text-[15px] font-semibold text-[#3b5590] dark:text-[#bfd3ff]">Especialistas das suas turmas</h2>
-        {carregando ? (
-          <p className="mt-2 text-[13px] text-[var(--muted-foreground)]">Carregando…</p>
-        ) : temTurma && dados ? (
-          <div className="mt-3 flex flex-col gap-4" data-testid="especialistas">
-            {dados.anos
-              .filter((a) => a.turmas.length)
-              .map((a) => (
-                <BlocoDoAno key={a.ano || a.rotulo} ano={a} gestor={papel.gestor} onAbrir={abrirEspecialista} />
-              ))}
-          </div>
-        ) : (
-          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2" data-testid="especialistas-sem-turma">
-            {COMPONENTES.map(({ chave, nome, Icone }) => (
-              <Cartao
-                key={chave}
-                titulo={nome}
-                descricao={`Especialista de ${nome} do ano da turma`}
-                Icone={Icone}
-                fechado={falhou ? INDISPONIVEL : SEM_TURMA}
-              />
-            ))}
-          </div>
-        )}
-
-        <h2 className="mt-8 text-[15px] font-semibold text-[#3b5590] dark:text-[#bfd3ff]">Para o dia a dia</h2>
-        <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-3">
+        {/* Para o dia a dia no topo (pedido de 31/12, spec 20261231-1253). */}
+        <h2 className={`mt-4 lg:mt-5 ${TITULO_DA_SECAO}`}>Para o dia a dia</h2>
+        <div className={`mt-2 ${GRADE_DE_3}`}>
           <Cartao
             titulo="Parceiro pedagógico"
             descricao="Faltas, conselho de classe, avaliação, inclusão, ECA e as regras da sua rede."
@@ -300,6 +281,31 @@ export function PainelDoProfessor() {
             onClick={() => router.push("/banco-de-questoes")}
           />
         </div>
+        <h2 className={`mt-5 lg:mt-6 ${TITULO_DA_SECAO}`}>Especialistas das suas turmas</h2>
+        {carregando ? (
+          <p className="mt-2 text-[13px] text-[var(--muted-foreground)]">Carregando…</p>
+        ) : temTurma && dados ? (
+          <div className="mt-2 flex flex-col gap-3" data-testid="especialistas">
+            {dados.anos
+              .filter((a) => a.turmas.length)
+              .map((a) => (
+                <BlocoDoAno key={a.ano || a.rotulo} ano={a} gestor={papel.gestor} onAbrir={abrirEspecialista} />
+              ))}
+          </div>
+        ) : (
+          <div className={`mt-2 ${GRADE_DE_2}`} data-testid="especialistas-sem-turma">
+            {COMPONENTES.map(({ chave, nome, Icone }) => (
+              <Cartao
+                key={chave}
+                titulo={nome}
+                descricao={`Especialista de ${nome} do ano da turma`}
+                Icone={Icone}
+                fechado={falhou ? INDISPONIVEL : SEM_TURMA}
+              />
+            ))}
+          </div>
+        )}
+
       </div>
     </div>
   );

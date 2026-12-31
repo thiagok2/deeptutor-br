@@ -199,7 +199,8 @@ function QuizQuestionCard({
 
   return (
     <div className="rounded-xl bg-[rgb(var(--dt-ink,55_53_47)/0.03)] p-3">
-      <div className="flex items-start justify-between gap-2">
+      {/* fork (EduTrilha): data-et deixa o celular pôr o nível acima do enunciado (spec 20261231-1253). */}
+      <div data-et="questao-topo" className="flex items-start justify-between gap-2">
         <div className="flex min-w-0 flex-1 items-start gap-2">
           <span className="pt-0.5 text-sm font-medium text-[var(--foreground)]">
             {index + 1}.

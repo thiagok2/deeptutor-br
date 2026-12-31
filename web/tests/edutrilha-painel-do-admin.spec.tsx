@@ -82,8 +82,25 @@ describe("Painel", () => {
     expect(screen.getByRole("link", { name: /Iniciar conversa/ }).getAttribute("href")).toBe("/chat");
     expect(screen.queryByRole("link", { name: /especialista de mercado/ })).toBeNull();
     expect(screen.getByText("em breve")).toBeTruthy();
-    expect(screen.getByRole("button", { name: /Ver como professor sorteado/ })).toBeTruthy();
+    // Pedido de 31/12 (spec 20261231-1253): os botões do fim saíram (o "ver como" segue no menu do usuário).
+    expect(screen.queryByRole("button", { name: /Ver como professor sorteado/ })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Administração" })).toBeNull();
     expect(WIDGETS).toHaveLength(5);
+  });
+
+  it("cada número leva à sua área (pedido de 31/12)", async () => {
+    rede.fetch.mockResolvedValue(ok({ numeros: {}, parceiros_existentes: [] }));
+    render(<PainelDoAdmin />);
+    const destinos: Record<string, string> = {
+      "Usuários": "/admin/users",
+      "Ativos em 7 dias": "/professores",
+      "Bases de conhecimento": "/knowledge-bases",
+      "Questões no banco": "/banco-de-questoes",
+      "Parceiros": "/partners",
+    };
+    for (const [rotulo, href] of Object.entries(destinos)) {
+      expect((await screen.findByRole("link", { name: `Abrir ${rotulo}` })).getAttribute("href")).toBe(href);
+    }
   });
 
   it("sem resposta do servidor, avisa e mantém as ações", async () => {
@@ -97,5 +114,19 @@ describe("Painel", () => {
     rede.status.mockResolvedValue({ is_admin: true, ver_como: null });
     render(<MenuVerComo />);
     expect((await screen.findByRole("link", { name: "Painel" })).getAttribute("href")).toBe("/painel");
+  });
+
+  it("vendo uma pessoa gestora, o menu leva ao Painel do gestor e mantém o Voltar (spec 20261231-1253, D2)", async () => {
+    rede.status.mockResolvedValue({ is_admin: true, ver_como: { conta_id: "g1", nome: "G", perfil: "GESTOR_ESCOLAR" } });
+    render(<MenuVerComo />);
+    expect((await screen.findByRole("link", { name: "Painel" })).getAttribute("href")).toBe("/painel-do-gestor");
+    expect(screen.getByRole("button", { name: "Voltar à minha tela" })).toBeTruthy();
+  });
+
+  it("vendo um docente, o menu não mostra o Painel do gestor", async () => {
+    rede.status.mockResolvedValue({ is_admin: true, ver_como: { conta_id: "d1", nome: "D", perfil: "DOCENTE" } });
+    render(<MenuVerComo />);
+    expect(await screen.findByRole("button", { name: "Voltar à minha tela" })).toBeTruthy();
+    expect(screen.queryByRole("link", { name: "Painel" })).toBeNull();
   });
 });

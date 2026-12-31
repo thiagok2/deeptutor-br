@@ -188,7 +188,9 @@ describe("início de cada perfil (D6)", () => {
     ["docente", conta({ perfil: "DOCENTE" }), "gestor", "/painel-do-professor"],
     ["docente (modo guardado não muda nada)", conta({ perfil: "DOCENTE" }), "professor", "/painel-do-professor"],
     ["admin vendo um docente", admin({ conta_id: "p", nome: "P", perfil: "DOCENTE" }), "gestor", "/painel-do-professor"],
-    ["admin vendo uma pessoa gestora", admin({ conta_id: "g", nome: "G", perfil: "GESTOR_REDE" }), "gestor", "/chat"],
+    // spec 20261231-1253, D2: o admin vendo uma pessoa gestora começa no painel do gestor (antes, no chat).
+    ["admin vendo uma pessoa gestora", admin({ conta_id: "g", nome: "G", perfil: "GESTOR_REDE" }), "gestor", "/painel-do-gestor"],
+    ["admin vendo uma pessoa gestora, modo professor", admin({ conta_id: "g", nome: "G", perfil: "GESTOR_ESCOLAR" }), "professor", "/painel-do-professor"],
     ["aluno", conta({ perfil: "ALUNO" }), "gestor", "/chat"],
     ["conta sem perfil", conta({}), "gestor", "/chat"],
   ] as const)("%s", (_quem, status, modo, inicio) => {

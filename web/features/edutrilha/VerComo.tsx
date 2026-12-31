@@ -14,9 +14,10 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Eye, EyeOff, LayoutDashboard, Landmark, Shuffle } from "lucide-react";
+import { ArrowLeftRight, Eye, EyeOff, LayoutDashboard, Landmark, Shuffle, Undo2 } from "lucide-react";
 
 import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
+import { Tooltip } from "@/shared/ui/Tooltip";
 
 import { ROTULO_PERFIL } from "./identidade/useFicha";
 import { eGestorNoStatus, TELA_DO_PAINEL, TELA_DO_PAINEL_DO_GESTOR } from "./painel/inicio";
@@ -99,7 +100,26 @@ export function MenuVerComo() {
   );
 }
 
-/** Faixa no alto enquanto o administrador vê como alguém. */
+/**
+ * "Rede Municipal de Maceió" → "Maceió"; "Rede Estadual de Alagoas" → "Alagoas". A faixa curta do celular usa o nome
+ * curto (spec 20261231-1253 D4); sem o prefixo conhecido, o nome fica como veio.
+ */
+export function nomeCurtoDaRede(nome: string): string {
+  const curto = nome.trim().replace(/^rede\s+(municipal|estadual)(\s+de\s+ensino)?\s+(de|do|da|dos|das)\s+/i, "");
+  return curto || nome.trim();
+}
+
+/**
+ * Faixa no alto enquanto o administrador vê como alguém. Abaixo de 640 px fica numa linha só (spec 20261231-1253 D4):
+ * o nome curto e as ações só com ícone; o texto das ações continua como nome acessível (`sr-only`) e na dica (`Tooltip`).
+ */
+const FAIXA =
+  "flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-[var(--accent)] px-3 py-1 text-[12.5px] text-[var(--accent-foreground)] max-sm:flex-nowrap max-sm:gap-x-2 max-sm:py-0.5";
+const ACAO = "inline-flex shrink-0 items-center gap-1 underline max-sm:rounded max-sm:p-1 max-sm:no-underline";
+const SO_NO_CELULAR = "sm:hidden";
+const DICA_DA_ACAO = "inline-flex shrink-0";
+const TEXTO_DA_ACAO = "max-sm:sr-only";
+
 export function FaixaVerComo() {
   const status = useStatus();
   const [erro, agir] = useAcao();
@@ -107,39 +127,51 @@ export function FaixaVerComo() {
   if (!pessoa) return null;
   if (pessoa.rede) {
     return (
-      <div
-        role="status"
-        className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-[var(--accent)] px-3 py-1 text-[12.5px] text-[var(--accent-foreground)]"
-      >
-        <span>
-          Como gestor da rede · <strong className="font-semibold">{pessoa.rede.nome}</strong>
+      <div role="status" data-et-faixa="" className={FAIXA}>
+        <span className="min-w-0 truncate">
+          <span className="max-sm:hidden">Como gestor da rede · </span>
+          <Landmark size={13} strokeWidth={2} aria-hidden="true" className={`mr-1 inline align-[-2px] ${SO_NO_CELULAR}`} />
+          <strong className="font-semibold max-sm:hidden">{pessoa.rede.nome}</strong>
+          <strong className={`font-semibold ${SO_NO_CELULAR}`}>
+            {nomeCurtoDaRede(pessoa.rede.nome)}
+          </strong>
         </span>
-        <Link href={TELA_DA_REDE} prefetch={false} className="underline">
-          Trocar a rede
-        </Link>
-        <button type="button" onClick={() => agir(encerrarVerComo)} className="font-semibold underline">
-          Voltar à minha tela
-        </button>
+        <Tooltip label="Trocar a rede" className={DICA_DA_ACAO}>
+          <Link href={TELA_DA_REDE} prefetch={false} className={ACAO}>
+            <ArrowLeftRight size={14} strokeWidth={2} aria-hidden="true" className={SO_NO_CELULAR} />
+            <span className={TEXTO_DA_ACAO}>Trocar a rede</span>
+          </Link>
+        </Tooltip>
+        <Tooltip label="Voltar à minha tela" className={DICA_DA_ACAO}>
+          <button type="button" onClick={() => agir(encerrarVerComo)} className={`${ACAO} font-semibold`}>
+            <Undo2 size={14} strokeWidth={2} aria-hidden="true" className={SO_NO_CELULAR} />
+            <span className={TEXTO_DA_ACAO}>Voltar à minha tela</span>
+          </button>
+        </Tooltip>
         {erro && <span role="alert">{erro}</span>}
       </div>
     );
   }
   const grupo: GrupoParaSortear = pessoa.perfil === "DOCENTE" ? "professor" : "gestor";
   return (
-    <div
-      role="status"
-      className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-[var(--accent)] px-3 py-1 text-[12.5px] text-[var(--accent-foreground)]"
-    >
-      <span>
-        Vendo como <strong className="font-semibold">{pessoa.nome}</strong> · {ROTULO_PERFIL[pessoa.perfil] ?? pessoa.perfil}
+    <div role="status" data-et-faixa="" className={FAIXA}>
+      <span className="min-w-0 truncate">
+        <span className="max-sm:hidden">Vendo como </span>
+        <Eye size={13} strokeWidth={2} aria-hidden="true" className={`mr-1 inline align-[-2px] ${SO_NO_CELULAR}`} />
+        <strong className="font-semibold">{pessoa.nome}</strong> · {ROTULO_PERFIL[pessoa.perfil] ?? pessoa.perfil}
       </span>
-      <button type="button" onClick={() => agir(() => sortearVerComo(grupo))} className="inline-flex items-center gap-1 underline">
-        <Shuffle size={12} strokeWidth={2} />
-        Sortear outro
-      </button>
-      <button type="button" onClick={() => agir(encerrarVerComo)} className="font-semibold underline">
-        Voltar à minha tela
-      </button>
+      <Tooltip label="Sortear outro" className={DICA_DA_ACAO}>
+        <button type="button" onClick={() => agir(() => sortearVerComo(grupo))} className={ACAO}>
+          <Shuffle size={12} strokeWidth={2} aria-hidden="true" />
+          <span className={TEXTO_DA_ACAO}>Sortear outro</span>
+        </button>
+      </Tooltip>
+      <Tooltip label="Voltar à minha tela" className={DICA_DA_ACAO}>
+        <button type="button" onClick={() => agir(encerrarVerComo)} className={`${ACAO} font-semibold`}>
+          <Undo2 size={14} strokeWidth={2} aria-hidden="true" className={SO_NO_CELULAR} />
+          <span className={TEXTO_DA_ACAO}>Voltar à minha tela</span>
+        </button>
+      </Tooltip>
       {erro && <span role="alert">{erro}</span>}
     </div>
   );

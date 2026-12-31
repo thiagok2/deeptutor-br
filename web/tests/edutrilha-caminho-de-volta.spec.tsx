@@ -6,7 +6,7 @@ import { CaminhoDeVolta, nomeDaPagina } from "@/features/edutrilha/identidade/Ca
 
 const h = vi.hoisted(() => ({ caminho: "/learning/books", inicio: "/painel-do-professor" as string | null }));
 vi.mock("next/navigation", () => ({ usePathname: () => h.caminho }));
-vi.mock("@/features/edutrilha/painel/inicio", () => ({ useInicioDecidido: () => h.inicio }));
+vi.mock("@/features/edutrilha/painel/inicio", () => ({ TELA_DO_INICIO: "/inicio", useInicioDecidido: () => h.inicio }));
 
 beforeEach(() => {
   h.caminho = "/learning/books";

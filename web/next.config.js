@@ -146,7 +146,8 @@ const nextConfig = {
       // redirect() throws mid-render, and React 19.2's dev performance track
       // then measures that aborted render with a negative end time — the
       // "cannot have a negative time stamp" overlay (vercel/next.js#86060).
-      { source: "/", destination: "/chat", permanent: false },
+      // fork (EduTrilha): a raiz vai ao início de cada conta, o painel do perfil (spec 20261231-1253, D1).
+      { source: "/", destination: "/inicio", permanent: false },
       // fork (EduTrilha): a página Sobre virou pública em /sobre (spec 20261223-0815, requisito 5).
       { source: "/about", destination: "/sobre", permanent: true },
       // Existing clips used the singular URL; preserve their record query.

@@ -35,6 +35,8 @@ import BookLibrary from './components/BookLibrary'
 import BookPausedBanner from './components/BookPausedBanner'
 import BookGenerationActivity from './components/BookGenerationActivity'
 import BookSidebar from './components/BookSidebar'
+// fork (EduTrilha): leitura com mais texto e menos moldura (specs/20261231-1253-ajustes-de-layout-e-ux, D6 e D6a).
+import { AtividadeNaLinhaDoLivro, BarraDoLivro, mostrarAtividadeDoLivro } from '@/features/edutrilha/livros/LeituraDoLivro'
 import { BookCrumb } from '@/components/layout/instance-crumbs'
 import PageReader from './components/PageReader'
 import LearningCapturePanel from './components/LearningCapturePanel'
@@ -1037,11 +1039,12 @@ function BookPageInner() {
 
   const openBook = detail?.book || pendingBook || null
   return (
-    <div className="flex h-full w-full min-w-0 flex-col">
+    <div data-et-livro="" className="flex h-full w-full min-w-0 flex-col">{/* fork (EduTrilha): escopo do CSS da leitura (spec 20261231-1253, D6) */}
       {/* 「书 / this book」: the book switches to the others from the bar. */}
       {requestedBookId && openBook && (
         <div className="flex min-w-0 shrink-0 items-center">
           <BookCrumb id={openBook.id} label={openBook.title || t('Untitled book')} />
+          <BarraDoLivro naLeitura={displayView === 'reader'} />{/* fork (EduTrilha): "Capítulos" no celular e o lugar da atividade (spec 20261231-1253, D6a) */}
           {detail?.spine && canEditBook && <button className="ml-auto mr-4 text-sm" onClick={() => setStructureOpen(true)}>{t('Edit book structure')}</button>}
         </div>
       )}
@@ -1070,6 +1073,8 @@ function BookPageInner() {
             view: it changes height only when the reader asks it to. */}
         <div className="flex min-w-0 flex-1 flex-col overflow-hidden">
           {displayView !== 'list' && displayView !== 'opening' && (
+            /* fork (EduTrilha): só para quem edita e com trabalho de fato; na leitura, na linha do livro (spec 20261231-1253, D6a) */
+            <AtividadeNaLinhaDoLivro naLeitura={displayView === 'reader'} mostrar={mostrarAtividadeDoLivro(canEditBook, detail)}>
             <BookGenerationActivity
               book={detail?.book || pendingBook || null}
               pages={detail?.pages || []}
@@ -1086,6 +1091,7 @@ function BookPageInner() {
               pausing={pausingBook}
               resuming={resumingBook}
             />
+            </AtividadeNaLinhaDoLivro>
           )}
           <div className="min-h-0 flex-1 overflow-hidden">
           {displayView === 'opening' && (
@@ -1166,7 +1172,7 @@ function BookPageInner() {
                 }
               />
               {detail?.book.source === 'shared' && (
-                <div className="mx-6 mt-3 rounded-lg border border-sky-300/60 bg-sky-50 px-3 py-2 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-500/10 dark:text-sky-100">
+                <div data-et="livro-aviso" className="mx-6 mt-3 rounded-lg border border-sky-300/60 bg-sky-50 px-3 py-2 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-500/10 dark:text-sky-100">
                   {canEditBook
                     ? t(
                         'Shared book: content edits affect everyone who can access it. Reading progress and captures remain private to you.'
@@ -1193,12 +1199,9 @@ function BookPageInner() {
                       canEditBook ? block => void handleRegenerateBlock(block) : undefined
                     }
                     onDeleteBlock={canEditBook ? block => void handleDeleteBlock(block) : undefined}
-                    onMoveBlock={(block, dir) =>
-                      canEditBook ? void handleMoveBlock(block, dir) : undefined
-                    }
-                    onChangeBlockType={(block, t) =>
-                      canEditBook ? void handleChangeBlockType(block, t) : undefined
-                    }
+                    // fork (EduTrilha): quem só lê não recebe as barrinhas ↑↓ dos blocos (spec 20261231-1253).
+                    onMoveBlock={canEditBook ? (block, dir) => void handleMoveBlock(block, dir) : undefined}
+                    onChangeBlockType={canEditBook ? (block, t) => void handleChangeBlockType(block, t) : undefined}
                     onInsertBlock={canEditBook ? t => handleInsertBlock(t) : undefined}
                     onDeepDive={(topic, blockId) =>
                       canEditBook ? handleDeepDive(topic, blockId) : undefined

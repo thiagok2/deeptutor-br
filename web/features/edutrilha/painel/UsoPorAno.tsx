@@ -6,6 +6,8 @@
  * libera prática conta no ano da turma.
  */
 
+import { EXPLICACAO, TITULO_DA_SECAO } from "../brand/tela";
+
 export interface LinhaDoUso {
   ano: string;
   tipo: "prova" | "leve" | "conteudo" | null;
@@ -39,13 +41,13 @@ const COLUNAS: [keyof LinhaDoUso, string][] = [
 
 export function UsoPorAno({ uso, carregando }: { uso: UsoPorAnoDados | null | undefined; carregando: boolean }) {
   return (
-    <section aria-label="Uso por ano" className="mt-8">
-      <h2 className="text-[17px] font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">Uso por ano</h2>
-      <p className="mt-0.5 text-[13px] text-[var(--muted-foreground)]">
+    <section aria-label="Uso por ano" className="mt-5">
+      <h2 className={TITULO_DA_SECAO}>Uso por ano</h2>
+      <p className={`mt-0.5 ${EXPLICACAO}`}>
         {uso ? `${uso.professores.toLocaleString("pt-BR")} professores usaram nos últimos ${uso.dias} dias.` : carregando ? "…" : "Sem dados agora."}
       </p>
       {uso && uso.anos.length ? (
-        <div className="mt-3 overflow-x-auto rounded-xl border border-[var(--border)]">
+        <div className="mt-2 overflow-x-auto rounded-xl border border-[var(--border)]">
           <table className="w-full text-[13.5px]">
             <thead className="bg-[#1e3a8a]/5 text-left">
               <tr>

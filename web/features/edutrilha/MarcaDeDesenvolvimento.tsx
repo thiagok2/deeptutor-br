@@ -40,21 +40,22 @@ export function SeloDeBuild() {
   const curto = formatarBuildCurto(process.env.NEXT_PUBLIC_BUILD_DATE);
   return (
     <span title={`Em desenvolvimento · build de ${formatarBuild(process.env.NEXT_PUBLIC_BUILD_DATE)}`} className="whitespace-nowrap opacity-80">
-      Em desenvolvimento{curto ? ` · build ${curto}` : ""}
+      Em desenvolvimento{curto ? <span className="et-rodape-build">{` · build ${curto}`}</span> : null}
     </span>
   );
 }
 
 /**
  * Selo pequeno "Em desenvolvimento" na barra do celular, onde não há rodapé. Substituiu a marca d'água diagonal que
- * cobria a tela toda (pedido de 24/12); no computador o rodapé já traz o SeloDeBuild.
+ * cobria a tela toda (pedido de 24/12); no computador o rodapé já traz o SeloDeBuild. Abaixo de 640 px some também
+ * da barra, para sobrar espaço (spec 20261231-1253 D4).
  */
 export function MarcaDeDesenvolvimento({ className = "" }: { className?: string }) {
   if (process.env.NEXT_PUBLIC_MARCA_DESENVOLVIMENTO === "0") return null;
   return (
     <span
       aria-hidden="true"
-      className={`marca-dev pointer-events-none select-none whitespace-nowrap rounded-full border border-[#2563eb]/20 bg-[#2563eb]/[0.06] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-[#1e3a8a]/70 dark:text-[#93b4ff]/80 ${className}`}
+      className={`marca-dev pointer-events-none max-sm:hidden select-none whitespace-nowrap rounded-full border border-[#2563eb]/20 bg-[#2563eb]/[0.06] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-[#1e3a8a]/70 dark:text-[#93b4ff]/80 ${className}`}
     >
       Em desenvolvimento
     </span>

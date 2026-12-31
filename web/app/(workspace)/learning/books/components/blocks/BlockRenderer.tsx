@@ -272,8 +272,9 @@ export default function BlockRenderer({
         </div>
       )}
       {hasActions && (
-        // fork (EduTrilha): a barrinha fica sempre visível para quem edita (spec 20261228-0008).
-        <div className="pointer-events-none absolute -top-3 right-2 z-10 flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--card)] px-1 py-0.5 text-[var(--muted-foreground)] shadow-[var(--dt-shadow-sm,0_1px_3px_rgba(0,0,0,.12))]">
+        // fork (EduTrilha): a barrinha fica sempre visível para quem edita (spec 20261228-0008);
+        // data-et deixa o celular pô-la acima do bloco, sem cobrir o texto (spec 20261231-1253).
+        <div data-et="bloco-acoes" className="pointer-events-none absolute -top-3 right-2 z-10 flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--card)] px-1 py-0.5 text-[var(--muted-foreground)] shadow-[var(--dt-shadow-sm,0_1px_3px_rgba(0,0,0,.12))]">
           {onMove && (
             <>
               <Tooltip label={t("Move up")}>
