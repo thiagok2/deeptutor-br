@@ -1,0 +1,162 @@
+# Cenário de exemplo do gestor da rede de Maceió: novo PME 2026–2036 e recomposição das aprendizagens.
+# specs/20270101-0050-exemplo-pme-maceio (D1). Os materiais são gerados pelo montador; a minuta é escrita à mão;
+# conversas.json e minuta-blocos.json vêm do ensaio local (D5).
+cenario: pme_maceio
+versao: 1
+rede_ibge: "2704302"
+esfera: MUNICIPAL
+
+colecao:
+  titulo: "Novo PME de Maceió: fundamentação"
+  descricao: >-
+    Leituras para escrever o Plano Municipal de Educação 2026–2036: a lei do novo PNE, o roteiro do plano, o balanço
+    do PME 2015–2025 e os dados da rede (aprendizagem, escolas, financiamento e normas).
+  cor: blue
+
+materiais:
+  - chave: pne-2026-2036-lei-e-prazos
+    origem: gestor/comum/pne-2026-2036-lei-e-prazos.md
+    titulo: "PNE 2026–2036: a lei e os prazos para os municípios"
+  - chave: pme-roteiro-novo-plano
+    origem: gestor/comum/pme-roteiro-novo-plano.md
+    titulo: "Roteiro para escrever o novo PME"
+    remover:
+      - "6. Como o agente deve conduzir"
+  - chave: metas-pme
+    origem: gestor/maceio/2704302-maceio-metas-pme.md
+    titulo: "Maceió: o PME 2015–2025 e o que os dados mostram"
+  - chave: sintese-integrada
+    origem: gestor/maceio/2704302-maceio-sintese-integrada.md
+    titulo: "Maceió: síntese integrada da rede"
+    trocar:
+      - de: "arquivo de metodologia (`AL-metodologia-fontes-e-limites.md`)"
+        para: "metodologia do Observatório EduTrilha"
+  - chave: saeb-niveis
+    origem: gestor/maceio/2704302-maceio-saeb-niveis.md
+    titulo: "Maceió: aprendizagem pelos níveis do Saeb"
+    trocar:
+      - de: "- Contexto: Maceió/AL"
+        para: "- Recorte: Maceió/AL"
+  - chave: plano-de-ganho
+    origem: gestor/maceio/2704302-maceio-plano-de-ganho.md
+    titulo: "Maceió: aprendizagem e receita (VAAR e ICMS educacional)"
+    trocar:
+      - de: "a fala do parceiro do gestor para cada achado"
+        para: "uma frase de leitura para cada achado"
+      - de: "## Alavancas da rede e a fala do parceiro"
+        para: "## Alavancas da rede, em uma frase"
+      - de: "| Fala do parceiro |"
+        para: "| Em uma frase |"
+  - chave: financiamento
+    origem: gestor/maceio/2704302-maceio-financiamento-retrospectiva-perspectivas.md
+    titulo: "Maceió: financiamento, retrospectiva e perspectivas"
+  - chave: escolas-municipais
+    origem: gestor/maceio/2704302-maceio-escolas-municipais.md
+    titulo: "Maceió: escolas da rede municipal, uma a uma"
+  - chave: pme-repertorio-de-metas
+    origem: gestor/comum/pme-repertorio-de-metas.md
+    titulo: "Como outros municípios escreveram as metas"
+  - chave: normas-maceio
+    origem: normas/maceio/2704302-normas-maceio.md
+    titulo: "Maceió: normas da rede municipal"
+    trocar:
+      - de: "; diga isso ao usuário."
+        para: "."
+      - de: "avisa os pais\n(AL-lei-placa-ideb.md)."
+        para: "avisa os pais."
+  - chave: lei-15388-texto
+    arquivo: lei-15388-2026-texto.md
+    titulo: "Lei 15.388/2026 (PNE): texto da lei"
+  - chave: lei-15388-dou-anexo-i
+    arquivo: lei-15388-2026-dou-anexo-i.pdf
+    titulo: "Lei 15.388/2026 no Diário Oficial, com o Anexo I (metas)"
+
+# Páginas da Escrita com IA, na ordem de criação. A chave é o arquivo em minuta/.
+paginas:
+  - chave: comece-aqui
+    titulo: "Comece aqui: o cenário do novo PME"
+    fixar: true
+  - chave: minuta-pme
+    titulo: "Minuta do novo PME de Maceió (2026–2036)"
+  - chave: 01-comissao-e-cronograma
+    titulo: "1. Comissão e cronograma"
+    pai: minuta-pme
+  - chave: 02-balanco-pme-2015-2025
+    titulo: "2. Balanço do PME 2015–2025"
+    pai: minuta-pme
+  - chave: 03-diagnostico
+    titulo: "3. Diagnóstico da rede"
+    pai: minuta-pme
+  - chave: 04-metas-e-estrategias
+    titulo: "4. Metas e estratégias"
+    pai: minuta-pme
+  - chave: 05-recomposicao
+    titulo: "5. Plano de recomposição das aprendizagens"
+    pai: minuta-pme
+  - chave: 06-financiamento
+    titulo: "6. Financiamento"
+    pai: minuta-pme
+  - chave: 07-monitoramento
+    titulo: "7. Monitoramento"
+    pai: minuta-pme
+  - chave: 08-consulta-publica
+    titulo: "8. Consulta pública"
+    pai: minuta-pme
+
+# Perguntas das conversas de exemplo (R3). Respondidas uma vez no ensaio local, com o Claude.
+perguntas:
+  - chave: prazo
+    lugar: colecao
+    material: pne-2026-2036-lei-e-prazos
+    pergunta: "Qual é o prazo para Maceió aprovar o novo PME, e o que precisa estar pronto antes disso?"
+  - chave: metas-nao-alcancadas
+    lugar: colecao
+    material: metas-pme
+    pergunta: "Quais metas do PME 2015–2025 não foram alcançadas, e com que números?"
+  - chave: aprendizagem-pne
+    lugar: colecao
+    material: pne-2026-2036-lei-e-prazos
+    pergunta: "O que o novo PNE pede na meta de aprendizagem, e onde a rede municipal de Maceió está hoje?"
+  - chave: creche
+    lugar: colecao
+    material: metas-pme
+    pergunta: "Quanto falta para a creche e a pré-escola de Maceió chegarem ao que o PNE pede?"
+  - chave: escolas-prioritarias
+    lugar: colecao
+    material: saeb-niveis
+    pergunta: "Pelos níveis do Saeb, quais escolas municipais deveriam entrar primeiro num plano de recomposição das aprendizagens, e por quê?"
+  - chave: vaar
+    lugar: colecao
+    material: plano-de-ganho
+    pergunta: "Quanto de VAAR e de ICMS educacional está em jogo se a aprendizagem melhorar?"
+  - chave: tempo-integral-outros
+    lugar: colecao
+    material: pme-repertorio-de-metas
+    pergunta: "Como outros municípios escreveram a meta de tempo integral? Dê dois exemplos para a comissão."
+  - chave: normas-revisar
+    lugar: colecao
+    material: normas-maceio
+    pergunta: "Quais normas da rede municipal precisam ser revistas junto com o novo PME?"
+  - chave: reescrever-estrategia
+    lugar: pagina
+    pagina: 04-metas-e-estrategias
+    trecho: "Estratégia 1.2"
+    pergunta: "Reescreva esta estratégia com responsável, prazo e indicador de acompanhamento."
+  - chave: fechar-meta
+    lugar: pagina
+    pagina: 04-metas-e-estrategias
+    trecho: "Meta 5"
+    pergunta: "O que falta para fechar esta meta? Liste os dados que faltam e quem pode fornecer cada um."
+  - chave: cronograma-recomposicao
+    lugar: pagina
+    pagina: 05-recomposicao
+    trecho: "Avaliação diagnóstica de todos os alunos"
+    pergunta: "Organize estas ações num cronograma de 12 meses, por bimestre, com quem faz cada uma."
+  - chave: chamada-consulta
+    lugar: pagina
+    pagina: 08-consulta-publica
+    trecho: "Modelo de chamada"
+    pergunta: "Escreva uma chamada curta para a consulta pública, para o site da prefeitura e as redes sociais."
+
+# Nomes que nunca podem aparecer no pacote (pessoas citadas em dados públicos). Escola não entra aqui.
+nomes_bloqueados: []
