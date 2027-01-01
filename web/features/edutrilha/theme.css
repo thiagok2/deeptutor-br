@@ -573,3 +573,46 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
     column-gap: 0.625rem;
   }
 }
+
+/* Equipe e cota (spec 20261231-1710, D3): com a folha estreita (celular, ou tablet com a barra lateral) cada pessoa
+   vira um cartão: situação em cima, nome, perfil e escola, uso e ações na mesma linha. A folha é o container. */
+@container (max-width: 680px) {
+  .et-equipe,
+  .et-equipe > tbody,
+  .et-equipe-separador,
+  .et-equipe-separador > td {
+    display: block;
+  }
+  .et-equipe > thead {
+    display: none;
+  }
+  .et-equipe-linha {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.75rem;
+    row-gap: 0.25rem;
+    padding: 0.75rem 0;
+  }
+  .et-equipe-linha > td {
+    display: block;
+    padding: 0;
+  }
+  .et-equipe-acesso {
+    order: -1;
+    width: 100%;
+  }
+  .et-equipe-nome {
+    width: 100%;
+  }
+  .et-equipe-miudo {
+    font-size: 12px;
+  }
+  .et-equipe-rede,
+  .et-equipe-detalhe {
+    display: none;
+  }
+  .et-equipe-acoes {
+    margin-left: auto;
+  }
+}
