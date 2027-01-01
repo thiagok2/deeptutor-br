@@ -26,7 +26,7 @@ describe("caminho de volta ao início", () => {
     h.inicio = "/painel-do-gestor";
     render(<CaminhoDeVolta />);
     expect(screen.getByRole("link", { name: "Início" }).getAttribute("href")).toBe("/painel-do-gestor");
-    expect(screen.getByText("Caderno")).toBeTruthy();
+    expect(screen.getByText("Escrita com IA")).toBeTruthy();
   });
 
   it("na própria página inicial, e enquanto o início não chega, não aparece", () => {

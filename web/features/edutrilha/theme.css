@@ -616,3 +616,326 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
     margin-left: auto;
   }
 }
+
+/* ==== Leitura imersiva e Escrita com IA no padrão (spec 20261231-2254) =========================================
+   Tudo preso a ganchos que o upstream já tem: `.reading-v2` (lista e leitor da leitura), `[data-reading-workspace]`
+   (leitor), `.dt-note-workspace` (editor da escrita) e a lista da escrita (a página com `.dt-notes-toolbar`,
+   `.dt-notes-empty` ou `.dt-notes-skeleton`). Nenhuma outra tela muda. */
+
+/* D2: sem as ondas do fundo sobre o que se lê ou escreve (a onda passava por cima do PDF e do texto). */
+main:has([data-reading-workspace]) > :is(.et-fundo-ondas, .et-fundo-assinatura),
+main:has(.dt-note-workspace) > :is(.et-fundo-ondas, .et-fundo-assinatura) {
+  display: none;
+}
+main:has(.reading-v2:not([data-reading-workspace])) > .et-fundo-ondas,
+main:has(:is(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton)) > .et-fundo-ondas {
+  opacity: 0.3;
+}
+
+/* D3: nas listas da leitura e da escrita o cabeçalho (ícone, título, descrição) aparece também no computador. O
+   upstream recorta o título para 1 px quando a barra do topo mostra o nome exato da página (modern.css); aqui o
+   recorte é desfeito e o título segue a escala do padrão (TITULO_DA_PAGINA: 22/26/30 px, azul do fork). */
+main:has(.dt-page-bar[data-exact]) .reading-v2 [data-page-header][data-level="1"] > :first-child {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+}
+main:has(.dt-page-bar[data-exact]) [data-feature-page].reading-v2 [data-page-header][data-level="1"] {
+  margin-bottom: 1.25rem;
+}
+:root[data-ui-layout="modern"] main:has(.dt-page-bar) [data-feature-page].reading-v2 > .dt-page-container {
+  padding-top: 24px;
+}
+/* Com o título na página, o nome repetido na barra do topo sai (o "Início › Leitura imersiva" do fork já localiza).
+   No tablet ele passava por cima do botão "Nova coleção". */
+main:has([data-feature-page].reading-v2) .dt-page-bar > :has(> .dt-crumb.is-feature) {
+  display: none;
+}
+:is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+  [data-page-header][data-level="1"] h1 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #1e3a8a;
+}
+:is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+  [data-page-header][data-level="1"] p {
+  font-size: 14px;
+}
+@media (min-width: 640px) {
+  :is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+    [data-page-header][data-level="1"] h1 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 1024px) {
+  :is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+    [data-page-header][data-level="1"] h1 {
+    font-size: 30px;
+  }
+}
+.dark :is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+  [data-page-header][data-level="1"] h1 {
+  color: #bfd3ff;
+}
+/* Estados vazios, avisos e títulos de janela da leitura na fonte do padrão. A letra com serifa que a pessoa escolhe
+   para ler (o "Aa" do leitor, dentro de `[data-reader-unit]`) continua valendo. */
+.reading-v2 .font-serif:not([data-reader-unit] *) {
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* D4: escada de letra mínima. Os componentes do upstream usam tamanhos fixos pequenos (10 a 12,5 px). Dentro das duas
+   telas eles sobem: contagens e datas para 12 px; texto de ação, abas, filtros e explicações para 13 px no computador
+   e 14 px no celular. As miniaturas do menu de blocos da escrita (exemplos desenhados em 9–10 px) ficam de fora. */
+:is(.reading-v2, .dt-note-workspace, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+  :is(.text-\[10px\], .text-\[10\.5px\], .text-\[11px\]),
+:root :is(.dt-note-thread-row-head time, .dt-notes-review-count, .dt-note-web-card-header small) {
+  font-size: 12px;
+}
+:is(.reading-v2, .dt-note-workspace, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+  :is(.text-\[11\.5px\], .text-\[12px\], .text-\[12\.5px\], .text-xs),
+:root :is(
+  .dt-note-status,
+  .dt-note-outline-head,
+  .dt-note-outline-text,
+  .dt-note-tree-heading,
+  .dt-note-backlinks h2,
+  .dt-note-toolbar button,
+  .dt-note-toolbar select,
+  .dt-note-block-label,
+  .dt-note-hint,
+  .dt-note-menu-note,
+  .dt-note-thread-row-head strong,
+  .dt-note-thread-row-line,
+  .dt-note-thread-confirm button,
+  .dt-note-companion-head p,
+  .dt-note-companion-link,
+  .dt-note-companion-error,
+  .dt-note-anchor,
+  .dt-note-thread-switch,
+  .dt-note-make-title,
+  .dt-note-make-chips button,
+  .dt-note-composer-target,
+  .dt-note-composer-focus-ask,
+  .dt-notes-count,
+  .dt-notes-section h2,
+  .dt-notes-card p,
+  .dt-notes-card footer,
+  .dt-notes-confirm,
+  .dt-notes-error,
+  .dt-notes-review-trigger,
+  .dt-notes-review-export
+) {
+  font-size: 13px;
+}
+@media (max-width: 640px) {
+  :is(.reading-v2, .dt-note-workspace, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+    :is(.text-\[11\.5px\], .text-\[12px\], .text-\[12\.5px\], .text-xs),
+  :root :is(.dt-note-status, .dt-note-toolbar button, .dt-note-companion-link, .dt-note-make-chips button, .dt-notes-card p) {
+    font-size: 14px;
+  }
+}
+/* Botões pequenos (ordenar "Recente"/"Nome", ações de linha) nunca abaixo de 13 px. */
+:is(.reading-v2, .dt-note-workspace, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
+  button:is(.text-\[10px\], .text-\[10\.5px\], .text-\[11px\]) {
+  font-size: 13px;
+}
+/* "Salvo" no cinza do padrão (o upstream usa um cinza claro demais). */
+.dt-note-status.is-idle {
+  opacity: 0.9;
+}
+
+/* D5: cartões do padrão (azul suave: borda clara, branco para azul muito claro, título forte). A biblioteca de
+   materiais continua como lista com colunas (nome, tipo, tamanho): para uma biblioteca, a lista lê melhor; ela ganha
+   só a letra maior da D4. */
+.reading-v2 {
+  --folder-default: #7fa3e6; /* a pasta sem cor escolhida no azul do fork, no lugar do cinza */
+}
+.dark .reading-v2 {
+  --folder-default: #5b7fc4;
+}
+.reading-v2 ul.grid:has(> li.group > a) {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.reading-v2 ul.grid:has(> li.group > a) > li > a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 14px;
+  align-items: center;
+  min-height: 88px;
+  padding: 14px 40px 14px 16px;
+  text-align: left;
+  border: 1px solid rgb(37 99 235 / 0.15);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff, #f1f6ff);
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.reading-v2 ul.grid:has(> li.group > a) > li > a:hover,
+.reading-v2 ul.grid:has(> li.group > a) > li > a:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgb(37 99 235 / 0.6);
+  background: linear-gradient(135deg, #ffffff, #f1f6ff);
+  box-shadow: 0 12px 30px -14px rgb(37 99 235 / 0.6);
+}
+.reading-v2 ul.grid:has(> li.group > a) > li > a > span:first-child {
+  grid-row: span 2;
+}
+.reading-v2 ul.grid:has(> li.group > a) > li > a > span:first-child svg {
+  width: 44px;
+  height: 44px;
+}
+.reading-v2 ul.grid:has(> li.group > a) > li > a > span:nth-child(2) {
+  margin-top: 0;
+  align-self: end;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+.reading-v2 ul.grid:has(> li.group > a) > li > a > span:nth-child(3) {
+  align-self: start;
+  margin-top: 2px;
+}
+.dark .reading-v2 ul.grid:has(> li.group > a) > li > a {
+  border-color: rgb(191 211 255 / 0.15);
+  background: linear-gradient(135deg, rgb(30 58 138 / 0.3), rgb(30 58 138 / 0.1));
+}
+.dark .reading-v2 ul.grid:has(> li.group > a) > li > a > span:nth-child(2) {
+  color: #bfd3ff;
+}
+/* Páginas da Escrita com IA: o cartão do upstream com as cores do padrão. */
+:root .dt-notes-card {
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff, #f1f6ff);
+  box-shadow: 0 0 0 1px rgb(37 99 235 / 0.15);
+}
+:root .dt-notes-card:hover {
+  box-shadow:
+    0 0 0 1px rgb(37 99 235 / 0.6),
+    0 12px 30px -14px rgb(37 99 235 / 0.6);
+}
+:root .dt-notes-card h3 {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+:root.dark .dt-notes-card {
+  background: linear-gradient(135deg, rgb(30 58 138 / 0.3), rgb(30 58 138 / 0.1));
+  box-shadow: 0 0 0 1px rgb(191 211 255 / 0.15);
+}
+:root.dark .dt-notes-card h3 {
+  color: #bfd3ff;
+}
+
+/* D6: Escrita com IA — a fonte do padrão (sem serifa), a escala do livro do fork e uma coluna de ~80 caracteres. */
+:root .dt-note-workspace,
+:root [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton) {
+  --font-serif: var(--font-sans);
+}
+:root .dt-note-workspace {
+  --note-measure: 880px;
+}
+:root .dt-note-page-title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #1e3a8a;
+}
+:root.dark .dt-note-page-title {
+  color: #bfd3ff;
+}
+:root .dt-note-editor .bn-editor {
+  font-size: 16px;
+  line-height: 1.7;
+}
+:root .dt-note-editor .bn-block-content[data-content-type="heading"] h1 {
+  font-size: 24px;
+}
+:root .dt-note-editor .bn-block-content[data-content-type="heading"] h2 {
+  font-size: 20px;
+}
+:root .dt-note-editor .bn-block-content[data-content-type="heading"] h3 {
+  font-size: 17px;
+}
+:root .dt-note-editor .bn-block-content[data-content-type="heading"] :is(h1, h2, h3) {
+  font-weight: 700;
+  color: #1e3a8a;
+}
+:root.dark .dt-note-editor .bn-block-content[data-content-type="heading"] :is(h1, h2, h3) {
+  color: #bfd3ff;
+}
+@media (max-width: 640px) {
+  :root .dt-note-workspace {
+    --note-gutter: 16px;
+  }
+  :root .dt-note-head-body {
+    padding-top: 16px;
+  }
+  :root .dt-note-page-title {
+    font-size: 24px;
+  }
+  :root .dt-note-editor .bn-block-content[data-content-type="heading"] h1 {
+    font-size: 21px;
+  }
+  :root .dt-note-editor .bn-block-content[data-content-type="heading"] h2 {
+    font-size: 18px;
+  }
+  /* Barra do celular: o nome da página primeiro. "Perguntar ao Edu" vira só o ícone (o texto segue para leitor de
+     tela) e o "Salvo" parado some; erro de gravação continua aparecendo. */
+  :root .dt-note-ask {
+    font-size: 0;
+    gap: 0;
+  }
+  :root .dt-note-status.is-idle {
+    display: none;
+  }
+  :root .dt-note-crumb {
+    max-width: none;
+  }
+}
+
+/* D7: leitor — os nomes na barra usam o espaço livre. O chip "Leitura imersiva" repetia o "Início › Leitura
+   imersiva" do fork e tomava ~145 px; sem ele, a coleção vai até 360 px e o material cresce com o que sobra. */
+[data-reading-workspace] .dt-reading-feature {
+  display: none;
+}
+[data-reading-workspace] .dt-reading-collection {
+  max-width: 360px;
+}
+[data-reading-workspace] .dt-reading-collection > .dt-crumb-sep {
+  display: none;
+}
+@container reader-bar (max-width: 700px) {
+  /* Sem a coleção (barra estreita), a barra "/" antes do material ficava solta. */
+  [data-reading-workspace] .dt-reading-collection + span > .dt-crumb-sep {
+    display: none;
+  }
+}
+/* Folha do celular: menos moldura, mais texto (coluna com pelo menos 90% da largura). */
+@media (max-width: 640px) {
+  [data-reading-workspace] .dt-reader-scroll {
+    padding: 4px 4px 12px;
+  }
+  [data-reading-workspace] [data-reader-unit] article {
+    padding: 18px 14px 24px;
+    border-radius: 12px;
+    box-shadow: none;
+  }
+}
+
+/* D7 (R5.2, aprovado em 01/01): no celular, a fileira de ajustes do leitor (−, +, Aa, largura, tema, ‹ ›) vai para o
+   rodapé do leitor. O topo fica com uma barra só, e os botões ficam onde o polegar alcança. A fileira é a irmã
+   anterior da rolagem do texto (`TextUnitView`); com `order` ela passa para depois, sem mexer no upstream. */
+@media (max-width: 640px) {
+  [data-reading-workspace] div:has(> .dt-reader-scroll) > div:has(+ .dt-reader-scroll) {
+    order: 2;
+    border-top: 1px solid var(--border);
+    background: var(--background);
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
+}

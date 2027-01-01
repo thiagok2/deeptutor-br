@@ -23,7 +23,7 @@ const PAGINAS: [string, string][] = [
   ["/learning/reading", "Leitura imersiva"],
   ["/learning", "Aprendizagem"],
   ["/banco-de-questoes", "Banco de questões"],
-  ["/co-writer", "Caderno"],
+  ["/co-writer", "Escrita com IA"], // spec 20261231-2254, D8
   ["/notebooks", "Cadernos"],
   ["/professores", "Equipe e cota"],
   ["/ficha", "Meu resumo"],

@@ -68,7 +68,6 @@ export function pageSections({
         { href: '/chat', label: t('Chat'), icon: MessageCircle },
         { href: '/calendar', label: t('Calendar'), icon: CalendarDays, account: true },
         { href: '/kanban', label: t('Task Board'), icon: Columns3 },
-        { href: '/co-writer', label: t('Co-Writer'), icon: PenLine },
       ].filter(page => navVisibleUnderPolicy(page.href, allowedSurfaces)),
     },
     {
@@ -83,6 +82,11 @@ export function pageSections({
           label: t(surface.title),
           icon: surface.icon,
         })),
+        // fork (EduTrilha): a Escrita com IA (o Co-Writer) mora em Aprendizagem, ao lado da Leitura imersiva
+        // (spec 20261231-2254, D8); o filtro de política é o mesmo que ela tinha em Início.
+        ...[{ href: '/co-writer', label: t('Co-Writer'), icon: PenLine }].filter(page =>
+          navVisibleUnderPolicy(page.href, allowedSurfaces)
+        ),
       ],
     },
     {

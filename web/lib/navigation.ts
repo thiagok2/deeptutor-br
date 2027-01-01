@@ -18,7 +18,8 @@ export function categoryForPath(pathname: string): NavigationCategory {
   if (PERSONALIZATION_ROOTS.some(root => under(pathname, root))) return 'personalization'
   if (
     pathname === '/learning' ||
-    pathname.startsWith('/learning/')
+    pathname.startsWith('/learning/') ||
+    under(pathname, '/co-writer') // fork (EduTrilha): a Escrita com IA fica em Aprendizagem (spec 20261231-2254, D8)
   )
     return 'learning'
   if (['/space', '/notebooks', '/knowledge-bases'].some(root => under(pathname, root)))

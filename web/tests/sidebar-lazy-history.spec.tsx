@@ -20,7 +20,9 @@ vi.mock("@/hooks/useChatWorkspaces", () => ({ useChatWorkspaces: () => ({ worksp
 
 vi.mock("next/navigation", () => ({
   useSearchParams: () => new URLSearchParams(),
-  usePathname: () => "/co-writer",
+  // fork (EduTrilha): o Co-Writer mudou para Aprendizagem (spec 20261231-2254, D8); o teste usa o Quadro de tarefas,
+  // que segue em Início.
+  usePathname: () => "/kanban",
   useRouter: () => ({ push: fixture.push }),
 }));
 vi.mock("next/image", () => ({ default: () => null }));
@@ -68,15 +70,15 @@ it("loads conversation history while navigation remains usable, then preserves s
     />,
   );
   expect(container.querySelector('[aria-busy="true"]')).toBeInTheDocument();
-  expect(screen.getByRole("link", { name: "Co-Writer" })).toHaveAttribute(
+  expect(screen.getByRole("link", { name: "Task Board" })).toHaveAttribute(
     "href",
-    "/co-writer",
+    "/kanban",
   );
 
   const history = await screen.findByText("Retained session");
   const scroller = history.closest(".overflow-y-auto");
   expect(scroller).toContainElement(
-    screen.getByRole("link", { name: "Co-Writer" }),
+    screen.getByRole("link", { name: "Task Board" }),
   );
   expect(scroller).not.toContainElement(
     screen.getByRole("tab", { name: "navigation.home" }),

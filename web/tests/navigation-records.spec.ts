@@ -3,9 +3,10 @@ import { allLearningActivity, type LearningSources } from '@/lib/learning-dashbo
 import { categoryForPath, partnerSessionHref, isNavigationTargetActive } from '@/lib/navigation'
 
 it('keeps old feature URLs in their new categories', () => {
-  for (const path of ['/chat/old-session', '/co-writer/old-document', '/kanban'])
+  for (const path of ['/chat/old-session', '/kanban'])
     expect(categoryForPath(path)).toBe('home')
-  for (const path of ['/learning/books/old-book', '/learning/reading/old-material'])
+  // fork (EduTrilha): a Escrita com IA (o Co-Writer) fica em Aprendizagem (spec 20261231-2254, D8).
+  for (const path of ['/learning/books/old-book', '/learning/reading/old-material', '/co-writer', '/co-writer/old-document'])
     expect(categoryForPath(path)).toBe('learning')
   for (const path of ['/space', '/space/chat-history', '/knowledge-bases/old-kb', '/notebooks/old-notebook'])
     expect(categoryForPath(path)).toBe('resources')
