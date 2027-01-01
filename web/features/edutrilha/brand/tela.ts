@@ -14,7 +14,7 @@
  * A faixa de cor no alto continua (identidade do fork).
  */
 export const FOLHA_DA_PAGINA =
-  "et-folha relative my-3 w-[calc(100%-1rem)] rounded-xl border border-[var(--primary)]/20 bg-[var(--card)]/95 p-4 " +
+  "et-folha relative my-3 w-[calc(100%-1rem)] rounded-xl border border-[var(--primary)]/20 bg-[var(--card)]/[0.97] p-4 " +
   "shadow-[0_12px_40px_-14px_rgba(30,58,138,0.35)] backdrop-blur-sm sm:my-5 sm:w-[calc(100%-2rem)] sm:rounded-2xl " +
   "sm:p-6 lg:my-6 lg:p-8 " +
   "before:absolute before:inset-x-0 before:top-0 before:h-1 before:rounded-t-xl sm:before:rounded-t-2xl " +

@@ -124,7 +124,7 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
        `isolate` da área do chat. Sem máscara: ela cortaria a própria sombra. */
     z-index: -1;
     border-radius: 0;
-    background: rgba(255, 255, 255, 0.62);
+    background: rgba(255, 255, 255, 0.86);
     border: 1px solid rgba(30, 58, 138, 0.06);
     border-top: 0;
     border-bottom: 0;
@@ -301,7 +301,7 @@ main:has(.et-folha-da-conversa) > .et-fundo-assinatura {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: rgba(255, 255, 255, 0.72);
+    background: rgba(255, 255, 255, 0.88);
     border-left: 1px solid rgba(30, 58, 138, 0.06);
     border-right: 1px solid rgba(30, 58, 138, 0.06);
     box-shadow:
@@ -318,6 +318,13 @@ main:has(.et-folha-parceiro) > .et-fundo-ondas {
 }
 main:has(.et-folha-parceiro) > .et-fundo-assinatura {
   opacity: 0.4;
+}
+
+/* Folha das páginas (FOLHA_DA_PAGINA em brand/tela.ts): fica acima da camada das ondas (z 5), como a do livro, para
+   o branco não ficar tingido e o painel ganhar foco sobre o fundo (pedido de 01/01). A transparência que sobra é só
+   a da própria folha (97%), sutil. */
+.et-folha {
+  z-index: 6;
 }
 
 /* Livro: cada página é uma folha branca, com uma segunda folha aparecendo por baixo, sobre um fundo bem leve
