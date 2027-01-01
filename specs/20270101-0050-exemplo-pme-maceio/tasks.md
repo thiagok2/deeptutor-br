@@ -1,6 +1,6 @@
 # Tarefas: cenário de exemplo do gestor da rede de Maceió (novo PME e recomposição)
 
-Status: aprovado pelo Thiago em 01/01/2027 ("aprovado, pode seguir com as tarefas"). Design aprovado em 01/01, com a D8 (perfil Claude no local e na
+Status: concluída em 01/01/2027 (14/14); no ar desde 508861033 e semeada em produção. Aprovada pelo Thiago em 01/01/2027 ("aprovado, pode seguir com as tarefas"). Design aprovado em 01/01, com a D8 (perfil Claude no local e na
 produção).
 
 Regras desta rodada:
@@ -126,14 +126,28 @@ Regras desta rodada:
 
 ## Bloco E: produção (cada passo com ok)
 
-- [ ] 12. Commit, push e deploy
+- [x] 12. Commit, push e deploy
   - Commit só com os arquivos da spec; push; deploy com a rotina de sempre (imagem de rollback e backup do volume).
   - _Requirements: R4.4 · Design: D6_
+  - Feito 01/01, com ok: commit 508861033 (PDF do DOU com `git add -f`, o `.gitignore` ignora `*.pdf`), push, imagem
+    ok, restart pelo Coolify. Revisão 508861033 saudável, log limpo, rotas ok. Rollback `rollback-20270101b` e backup
+    `~/backups/deeptutor-data-20270101b.tgz` (587 MB, íntegro).
 
-- [ ] 13. Semear em produção
+- [x] 13. Semear em produção
   - `docker exec … semear pme_maceio` sem `--aplicar`: lista das contas para o Thiago ver.
   - Com ok, `--aplicar`. Conferência na tela com uma conta de gestor da rede.
   - _Requirements: R4.1, R4.4 · Design: D6_
+  - Feito 01/01, com ok: só uma conta de gestor da rede de Maceió em produção (`u_33c0071b…`). Aplicado; segunda
+    rodada não duplica. Conferido por script no container: 12 abas (primeira, o resumo do PNE), 8 conversas na coleção
+    sem nome de arquivo, 4 marcas nas páginas 4, 5 e 8 apontando para blocos existentes, "Comece aqui" fixado. Falta a
+    conferência do Thiago na tela, pelo `roteiro.md`.
 
-- [ ] 14. Fechar a spec
+- [x] 14. Fechar a spec
   - Status aqui e na memória; o que ficou para depois (professores, gestores escolares, outros municípios).
+  - Feito 01/01. Para depois:
+    - outros municípios: o pacote é reaproveitável (novo `cenario.yaml`, minuta com os números locais, conversas
+      geradas no local com o Claude, ~US$ 0,30). Murici tem base de gestor (21 arquivos), sem normas municipais;
+      falta saber se há conta de gestor da rede de Murici em produção;
+    - professores e gestores escolares: mesmo formato, com outro cenário;
+    - fora da spec: sugestão de pergunta e cabeçalho "New conversation" do companheiro em inglês;
+    - nas respostas: "outro material do Tutor (ficha)" e nomes de recursos inexistentes ("Gestão Escolar").
