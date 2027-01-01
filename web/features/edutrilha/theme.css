@@ -459,6 +459,64 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
   }
 }
 
+/* Cabeçalho e rodapé do capítulo translúcidos, por cima do texto (pedido de 01/01): o texto passa por baixo deles, e a
+   leitura parece uma rolagem contínua. Ficam acima da folha do livro (z 6) e abaixo do "Chat" (z 30) e do sumário
+   (z 20). A altura de cada um vem do PageReader (--et-cabecalho-altura, --et-rodape-altura) e o corpo a reserva. */
+[data-et-livro] [data-et="livro-leitor"] > [data-et="livro-cabecalho"],
+[data-et-livro] [data-et="livro-leitor"] > [data-et="livro-rodape"] {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 8;
+  background: color-mix(in srgb, var(--background) 72%, transparent);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  backdrop-filter: blur(10px) saturate(1.2);
+}
+[data-et-livro] [data-et="livro-leitor"] > [data-et="livro-cabecalho"] {
+  top: 0;
+  border-bottom: 1px solid rgba(30, 58, 138, 0.06);
+}
+[data-et-livro] [data-et="livro-leitor"] > [data-et="livro-rodape"] {
+  bottom: 0;
+  border-top: 1px solid rgba(30, 58, 138, 0.06);
+}
+[data-et-livro] [data-et="livro-leitor"] > [data-et="livro-corpo"] {
+  padding-top: calc(var(--et-cabecalho-altura, 0px) + 0.75rem);
+  padding-bottom: calc(var(--et-rodape-altura, 0px) + 1.25rem);
+  scroll-padding-top: calc(var(--et-cabecalho-altura, 0px) + 0.5rem);
+  scroll-padding-bottom: var(--et-rodape-altura, 0px);
+}
+
+/* O "Chat" do livro: azul levemente translúcido, opaco ao passar o mouse (pedido de 01/01). */
+[data-et-livro] [data-et="livro-chat"] {
+  z-index: 30;
+  background: color-mix(in srgb, var(--primary) 80%, transparent);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 24px -12px rgba(37, 99, 235, 0.6);
+}
+[data-et-livro] [data-et="livro-chat"]:hover {
+  background: var(--primary);
+  opacity: 1;
+}
+
+@media (max-width: 767px) {
+  [data-et-livro] [data-et="livro-leitor"] > [data-et="livro-corpo"] {
+    padding-top: calc(var(--et-cabecalho-altura, 0px) + 0.25rem);
+    padding-bottom: calc(var(--et-rodape-altura, 0px) + 0.75rem);
+  }
+  /* Título aberto no celular: as ações (status, marcador, gerar de novo, recolher) sobem para uma linha própria, à
+     direita, e o título usa a largura toda, em vez de espremido numa coluna estreita. */
+  [data-et-livro] [data-et="livro-cabecalho"] > div:has(> [data-et="livro-titulo"] > h1:not(.truncate)) {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 0.25rem;
+  }
+  [data-et-livro] [data-et="livro-cabecalho"] > div:has(> [data-et="livro-titulo"] > h1:not(.truncate)) > [data-et="livro-acoes-da-pagina"] {
+    align-self: flex-end;
+  }
+}
+
 /* Abaixo de 1024 px (celular e tablet, onde a barra lateral do app já toma espaço) a lista de capítulos some, e o
    botão "Capítulos" (BarraDoLivro) a abre como gaveta por cima do texto. O botão e o fundo da gaveta só existem nessa
    faixa; o `!important` vence o estilo dos botões da barra do topo do upstream. */

@@ -58,7 +58,8 @@ export default function LearningCapturePanel({
 }: LearningCapturePanelProps) {
   const { t } = useTranslation();
   const [showAll, setShowAll] = useState(false);
-  const [open, setOpen] = useState(true);
+  // fork (EduTrilha): começa recolhido, para não tirar espaço da leitura (pedido de 01/01).
+  const [open, setOpen] = useState(false);
 
   const reviewable = useMemo(
     () => captures.filter((capture) => reviewableStatuses.has(capture.status)),

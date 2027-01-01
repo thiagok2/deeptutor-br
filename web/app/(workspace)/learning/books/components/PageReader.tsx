@@ -420,6 +420,26 @@ export default function PageReader({
     return () => window.removeEventListener("keydown", handler);
   }, [navigateSequentially]);
 
+  // fork (EduTrilha): cabeçalho e rodapé translúcidos, por cima do texto (pedido de 01/01). A altura de cada um vira
+  // variável CSS na raiz do leitor, para o corpo reservar o espaço e o texto rolar por baixo deles (theme.css).
+  const temRodape = !!((previousPage || nextPage) && onNavigate);
+  const leitorRef = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    const raiz = leitorRef.current;
+    if (!raiz || typeof ResizeObserver === "undefined") return;
+    const cabecalho = raiz.querySelector<HTMLElement>(':scope > [data-et="livro-cabecalho"]');
+    const rodape = raiz.querySelector<HTMLElement>(':scope > [data-et="livro-rodape"]');
+    const medir = () => {
+      raiz.style.setProperty("--et-cabecalho-altura", `${cabecalho?.offsetHeight ?? 0}px`);
+      raiz.style.setProperty("--et-rodape-altura", `${rodape?.offsetHeight ?? 0}px`);
+    };
+    medir();
+    const observador = new ResizeObserver(medir);
+    if (cabecalho) observador.observe(cabecalho);
+    if (rodape) observador.observe(rodape);
+    return () => observador.disconnect();
+  }, [page?.id, temRodape]);
+
   if (!page) {
     return (
       <div className="flex h-full items-center justify-center text-[var(--muted-foreground)]">
@@ -463,7 +483,7 @@ export default function PageReader({
     // The outer container is `relative` so the floating outline nav can
     // anchor to the viewport-stable column instead of being trapped inside
     // the scrollable inner div.
-    <div className="relative flex h-full flex-col">
+    <div ref={leitorRef} data-et="livro-leitor" className="relative flex h-full flex-col">
       <header
         data-et="livro-cabecalho" // fork (EduTrilha): folga menor (spec 20261231-1253, D6)
         className={[
@@ -472,7 +492,7 @@ export default function PageReader({
         ].join(" ")}
       >
         <div className="mx-auto flex w-full max-w-[78ch] items-start justify-between gap-3">
-          <div className="min-w-0 flex-1">
+          <div data-et="livro-titulo" className="min-w-0 flex-1">
             <h1
               className={[
                 "font-semibold leading-tight tracking-tight text-[var(--foreground)] transition-all duration-200",
@@ -490,7 +510,7 @@ export default function PageReader({
               </ul>
             )}
           </div>
-          <div className="flex shrink-0 items-center gap-2">
+          <div data-et="livro-acoes-da-pagina" className="flex shrink-0 items-center gap-2">
             {!headerCollapsed && (
               <span className="rounded-full bg-[var(--muted)] px-2.5 py-0.5 text-[11px] uppercase tracking-wider text-[var(--muted-foreground)]">
                 {t(page.status)}

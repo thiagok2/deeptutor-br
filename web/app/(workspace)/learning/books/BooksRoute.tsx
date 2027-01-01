@@ -2,7 +2,8 @@
 
 import { Suspense, useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 import { useParams, useRouter, useSearchParams } from 'next/navigation'
-import { ArrowLeft, Loader2, MessageSquare } from 'lucide-react'
+import { ArrowLeft, Loader2, MessageSquare, PencilRuler } from 'lucide-react'
+import Tooltip from '@/shared/ui/Tooltip'
 import { notify } from '@/lib/notifications'
 import { randomUuid } from '@/lib/random-uuid'
 import { learningLibrary } from '@/lib/learning-library'
@@ -1045,7 +1046,19 @@ function BookPageInner() {
         <div className="flex min-w-0 shrink-0 items-center">
           <BookCrumb id={openBook.id} label={openBook.title || t('Untitled book')} />
           <BarraDoLivro naLeitura={displayView === 'reader'} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />{/* fork (EduTrilha): "Capítulos" no celular, o lugar da atividade e o "i" do livro compartilhado (spec 20261231-1253, D6a e 11e) */}
-          {detail?.spine && canEditBook && <button className="ml-auto mr-4 text-sm" onClick={() => setStructureOpen(true)}>{t('Edit book structure')}</button>}
+          {/* fork (EduTrilha): a estrutura do livro vira ícone, para a linha caber no celular (pedido de 01/01) */}
+          {detail?.spine && canEditBook && (
+            <Tooltip label={t('Edit book structure')}>
+              <button
+                type="button"
+                aria-label={t('Edit book structure')}
+                onClick={() => setStructureOpen(true)}
+                className="ml-auto mr-3 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+              >
+                <PencilRuler className="h-4 w-4" />
+              </button>
+            </Tooltip>
+          )}
         </div>
       )}
       <div className="flex min-h-0 min-w-0 flex-1">
