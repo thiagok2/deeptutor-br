@@ -1,7 +1,7 @@
 # Tarefas: regiões das escolas de Maceió
 
-Status (02/01/2027): tarefas 1–16 e 18–21 feitas (commits sem push); falta 17 (conferência do Thiago na tela) e 22–24
-(produção, cada passo com ok). Design aprovado em 02/01 (localização em colunas
+Status (02/01/2027): tarefas 1–16 e 18–23 feitas (push, banco de produção e base do gestor publicada); falta 17
+(conferência do Thiago na tela) e 24 (deploy do sis2tea), cada um com ok. Design aprovado em 02/01 (localização em colunas
 novas de `observatorio.instituicoes`). Tudo no banco local primeiro; produção só com ok; um deploy só no fim.
 
 ## Banco e carga
@@ -115,7 +115,14 @@ novas de `observatorio.instituicoes`). Tudo no banco local primeiro; produção 
     em develop), junto com a spec 20270102-0039; sem push. Do bases.yaml e do .md de vagas entraram só as linhas desta
     spec (as da spec 20270102-0053 ficaram no disco). Rotas novas nas listas de rotas abertas (test_lista_de_permissao,
     test_autorizacao).
-22. [ ] Produção, antes do deploy: rodar `19_localizacao.sql` e `ibge_bairros.py` no banco de produção, conferir as
+22. [x] Produção, antes do deploy: rodar `19_localizacao.sql` e `ibge_bairros.py` no banco de produção, conferir as
     mesmas contagens da tarefa 5.
-23. [ ] Publicar as bases do gestor de Maceió em produção (tarefas 18–19).
+    Feito 02/01 (com ok): `19_localizacao.sql` numa transação (10 colunas, 8 apelidos, SELECT do tutor_app) e
+    `ibge_bairros.py ... AL` (40 s). Igual ao local, com hash: 799 escolas com região, 125 bairros, 8 contornos, Maceió
+    516/517 ativas. Rollback: apagar `observatorio.bairro`, `regiao_contorno`, `regiao_apelido`, `escola_bairro_variacao`,
+    `escola_bairro_correcao`, `staging.ibge_bairro` e as 10 colunas (o app antigo não as lê). Push dos três repositórios
+    feito 02/01.
+23. [x] Publicar as bases do gestor de Maceió em produção (tarefas 18–19). Feito em 02/01/2027, com ok do Thiago:
+    `publicar_producao.py --executar`, plano conferido antes (só `gestor-maceio`); 11 arquivos, com `2704302-maceio-regioes.md`
+    e o texto do PME (spec 20270102-0053). O rascunho `neurodivergencia-na-sala.md` ficou fora da pasta durante a publicação.
 24. [ ] Deploy do sis2tea (imagem no Docker Hub, troca no Coolify, com o Carlos) e conferência em edutrilha.com.br.

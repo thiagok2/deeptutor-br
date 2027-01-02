@@ -32,4 +32,5 @@ produção e commit (com ok).
        Igor, spec 20261228-0851, que dizia "só entra quando o Thiago decidir"). Thiago pediu "o que mantém qualidade e
        convergência da base": a `comum` do professor foi refeita em produção sem ele em 02/01 (4 arquivos, plano conferido
        antes: só a `comum`); o arquivo segue no local para a spec 20261228-0851. Base de normas de Maceió: não publicada (não há script de produção).
-9. [ ] Commit (só com ok), só com os arquivos desta spec (a spec 0013 mexe em `bases.yaml` e `censo-bairros-vagas` também).
+       Republicada em 02/01 com as regiões (11 arquivos), a pedido do Thiago, junto com a tarefa 23 da spec 0013.
+9. [x] Commit af73fd541 (develop, sem push), com ok do Thiago. Antes: commit (só com ok), só com os arquivos desta spec (a spec 0013 mexe em `bases.yaml` e `censo-bairros-vagas` também).
