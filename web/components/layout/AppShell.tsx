@@ -173,8 +173,10 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
               </Suspense>
             </div>
           </PageChromeProvider>
-          {/* fork (EduTrilha): no celular o rodapé some, para sobrar espaço para a conversa. */}
-          <div className="shrink-0 max-md:hidden">
+          {/* fork (EduTrilha): no celular o rodapé some, para sobrar espaço para a conversa. Com mouse, ele só aparece
+              quando o ponteiro chega na borda de baixo ou o teclado entra nele (theme.css, .et-rodape-area). */}
+          <div className="et-rodape-area shrink-0 max-md:hidden">
+            <div aria-hidden="true" className="et-rodape-sensor" />
             <Footer brand />
           </div>
         </main>

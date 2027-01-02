@@ -165,6 +165,18 @@ def test_aplicar_cria_tudo_e_registra(mu_isolated_root, cenario):
     _no_contexto(GESTOR, conferir)
 
 
+def test_admin_recebe_na_propria_pasta_so_quando_pedido(mu_isolated_root, cenario, monkeypatch):
+    from deeptutor.multi_user.paths import LOCAL_ADMIN_ID, admin_scope
+
+    monkeypatch.setattr(pacote, "carregar", lambda nome: cenario)
+    for _ in range(2):  # a segunda rodada não duplica
+        contas, resultados = asyncio.run(semear.semear("teste", aplicar=True, admin=True))
+        assert [c.id for c in contas] == [LOCAL_ADMIN_ID] and resultados[0].avisos == []
+    assert semear._usuario(LOCAL_ADMIN_ID).scope == admin_scope()
+    assert len(_no_contexto(LOCAL_ADMIN_ID, lambda: semear._lojas()[0].list_workspaces())) == 1
+    assert _no_contexto(GESTOR, semear.ler_registro) == {}
+
+
 def test_segunda_rodada_nao_duplica(mu_isolated_root, cenario):
     _rodar(cenario, GESTOR, aplicar=True)
     segunda = _rodar(cenario, GESTOR, aplicar=True)

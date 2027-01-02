@@ -5,9 +5,11 @@
     python -m deeptutor.edutrilha.exemplos.semear pme_maceio            # só mostra o que faria
     python -m deeptutor.edutrilha.exemplos.semear pme_maceio --aplicar  # cria
     python -m deeptutor.edutrilha.exemplos.semear pme_maceio --aplicar --conta u_... [--sem-conversas]
+    python -m deeptutor.edutrilha.exemplos.semear pme_maceio --admin [--aplicar]     # só a pasta do administrador
 
 Contas: as de gestor da rede cuja rede é a do cenário (código IBGE e esfera), pelo mesmo ``papel_da_conta`` e
-``redes_do_papel`` do painel. O administrador fica de fora. Cada conta recebe a própria cópia, pelos mesmos serviços
+``redes_do_papel`` do painel. O administrador fica de fora, a não ser com
+``--admin``: no "como gestor da rede" ele usa a própria pasta (uma só para todos os administradores). Cada conta recebe a própria cópia, pelos mesmos serviços
 das rotas: materiais e coleção da Leitura imersiva, páginas da Escrita com IA e conversas.
 
 Registro por conta em ``user/edutrilha/exemplos.json``. O que está no registro nunca é tocado de novo: se a pessoa
@@ -48,8 +50,10 @@ class Conta:
 
 def _usuario(conta_id: str):
     from deeptutor.multi_user.models import CurrentUser
-    from deeptutor.multi_user.paths import scope_for_user
+    from deeptutor.multi_user.paths import LOCAL_ADMIN_ID, local_admin_user, scope_for_user
 
+    if conta_id == LOCAL_ADMIN_ID:
+        return local_admin_user()
     return CurrentUser(id=conta_id, username=conta_id, role="user", scope=scope_for_user(conta_id, is_admin=False))
 
 
@@ -376,10 +380,15 @@ async def _semear_no_contexto(
 
 
 async def semear(
-    nome: str, *, aplicar: bool, conta: str | None = None, com_conversas: bool = True
+    nome: str, *, aplicar: bool, conta: str | None = None, com_conversas: bool = True, admin: bool = False
 ) -> tuple[list[Conta], list[Resultado]]:
     cen = pacote.carregar(nome)
-    contas = contas_do_cenario(cen)
+    if admin:
+        from deeptutor.multi_user.paths import LOCAL_ADMIN_ID
+
+        contas = [Conta(LOCAL_ADMIN_ID, "admin")]
+    else:
+        contas = contas_do_cenario(cen)
     if conta:
         contas = [c for c in contas if c.id == conta]
     resultados = [
@@ -403,12 +412,20 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Copia um cenário de exemplo para as contas (sem IA).")
     parser.add_argument("cenario")
     parser.add_argument("--aplicar", action="store_true", help="cria de verdade; sem isto, só mostra")
-    parser.add_argument("--conta", help="só esta conta (id)")
+    quem = parser.add_mutually_exclusive_group()
+    quem.add_argument("--conta", help="só esta conta (id)")
+    quem.add_argument("--admin", action="store_true", help="só a pasta do administrador (comum a todos eles)")
     parser.add_argument("--sem-conversas", action="store_true", help="não importa as conversas")
     args = parser.parse_args(argv)
     _carregar_env()
     contas, resultados = asyncio.run(
-        semear(args.cenario, aplicar=args.aplicar, conta=args.conta, com_conversas=not args.sem_conversas)
+        semear(
+            args.cenario,
+            aplicar=args.aplicar,
+            conta=args.conta,
+            com_conversas=not args.sem_conversas,
+            admin=args.admin,
+        )
     )
     print(f"{'APLICADO' if args.aplicar else 'SÓ MOSTRANDO (use --aplicar para criar)'}: {len(contas)} conta(s)")
     for conta, resultado in zip(contas, resultados, strict=True):

@@ -217,6 +217,23 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
   .et-topo-linha .dt-page-bar-instance {
     max-width: calc(50cqw - 235px);
   }
+  /* Nome grande (logoNoFim.ts, pedido de 02/01): o logo sai do meio e vai para o fim, antes do nome da pessoa; o
+     título usa o espaço que sobra e só então corta com reticências. */
+  .et-topo-linha[data-logo="fim"] .et-topo-logo {
+    position: static;
+    transform: none;
+    order: 1;
+    flex-shrink: 0;
+    margin-left: 12px;
+  }
+  .et-topo-linha[data-logo="fim"]:not(:has(.dt-page-bar-actions:not(:empty))) .et-topo-logo {
+    margin-left: auto;
+  }
+  .et-topo-linha[data-logo="fim"] .dt-page-bar-instance {
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: none;
+  }
   /* Na Home de quem tem a saudação na barra, ela já ocupa o meio. */
   .et-topo-linha:has(.saudacao-home) .et-topo-logo {
     display: none;
@@ -468,9 +485,9 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
   left: 0;
   right: 0;
   z-index: 8;
-  background: color-mix(in srgb, var(--background) 72%, transparent);
-  -webkit-backdrop-filter: blur(10px) saturate(1.2);
-  backdrop-filter: blur(10px) saturate(1.2);
+  background: color-mix(in srgb, var(--background) 40%, transparent);
+  -webkit-backdrop-filter: blur(6px) saturate(1.2);
+  backdrop-filter: blur(6px) saturate(1.2);
 }
 [data-et-livro] [data-et="livro-leitor"] > [data-et="livro-cabecalho"] {
   top: 0;
@@ -479,6 +496,10 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
 [data-et-livro] [data-et="livro-leitor"] > [data-et="livro-rodape"] {
   bottom: 0;
   border-top: 1px solid rgba(30, 58, 138, 0.06);
+  /* O rodapé é mais transparente que o cabeçalho (pedido de 01/01): o texto aparece por baixo, pouco desfocado. */
+  background: color-mix(in srgb, var(--background) 30%, transparent);
+  -webkit-backdrop-filter: blur(4px) saturate(1.2);
+  backdrop-filter: blur(4px) saturate(1.2);
 }
 [data-et-livro] [data-et="livro-leitor"] > [data-et="livro-corpo"] {
   padding-top: calc(var(--et-cabecalho-altura, 0px) + 0.75rem);
@@ -490,7 +511,7 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
 /* O "Chat" do livro: azul levemente translúcido, opaco ao passar o mouse (pedido de 01/01). */
 [data-et-livro] [data-et="livro-chat"] {
   z-index: 30;
-  background: color-mix(in srgb, var(--primary) 80%, transparent);
+  background: color-mix(in srgb, var(--primary) 68%, transparent);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   box-shadow: 0 10px 24px -12px rgba(37, 99, 235, 0.6);
@@ -514,6 +535,16 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
   }
   [data-et-livro] [data-et="livro-cabecalho"] > div:has(> [data-et="livro-titulo"] > h1:not(.truncate)) > [data-et="livro-acoes-da-pagina"] {
     align-self: flex-end;
+  }
+  /* Rodapé de virar página no celular: só os botões redondos ← →, sem o texto espremido, e sem a dica das setas do
+     teclado (no toque não há teclado). O nome do capítulo segue no aviso e no aria-label (PageReader, NavButton). */
+  [data-et-livro] [data-et="livro-nav-texto"],
+  [data-et-livro] [data-et="livro-dica-teclas"] {
+    display: none;
+  }
+  [data-et-livro] [data-et="livro-nav-seta"] {
+    height: 2.25rem;
+    width: 2.25rem;
   }
 }
 
@@ -610,6 +641,43 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
   .et-fundo-ondas,
   .et-fundo-faixa {
     display: none;
+  }
+}
+
+/* O rodapé do sistema só aparece quando o mouse chega na borda de baixo, ou com o foco do teclado (pedido de 02/01).
+   Ele desliza por cima da página e não ocupa altura. A área não recebe cliques: só o sensor fino da borda e o próprio
+   rodapé aberto. Sem mouse (tablet) ele continua fixo, porque não haveria como chamá-lo. */
+.et-rodape-sensor {
+  display: none;
+}
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .et-rodape-area {
+    position: absolute;
+    inset: auto 0 0 0;
+    z-index: 40;
+    pointer-events: none;
+  }
+  .et-rodape-sensor {
+    display: block;
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 8px;
+    pointer-events: auto;
+  }
+  .et-rodape-area > .et-rodape {
+    position: relative;
+    transform: translateY(100%);
+    transition: transform 180ms ease 250ms;
+  }
+  .et-rodape-area:is(:hover, :focus-within) > .et-rodape {
+    transform: none;
+    pointer-events: auto;
+    transition-delay: 120ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .et-rodape-area > .et-rodape {
+    transition-duration: 0ms;
   }
 }
 

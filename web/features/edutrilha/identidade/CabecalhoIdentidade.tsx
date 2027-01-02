@@ -1,12 +1,13 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { fetchAuthStatus } from "@/lib/auth";
 import { EduTrilhaMark } from "../brand/EduTrilhaMark";
 import { CaminhoDeVolta } from "./CaminhoDeVolta";
+import { acompanharLogo } from "./logoNoFim";
 import { ROTULO_PERFIL, useFicha } from "./useFicha";
 
 /**
@@ -17,7 +18,8 @@ import { ROTULO_PERFIL, useFicha } from "./useFicha";
  * do menu (pedido de 24/12).
  *
  * Devolve o logo e o nome soltos (fragmento): no computador eles entram na mesma linha da barra "Chat / título"
- * (AppShell, .et-topo-linha no theme.css), o logo no meio e o nome na ponta direita.
+ * (AppShell, .et-topo-linha no theme.css), o logo no meio e o nome na ponta direita. Com um nome de página grande, o
+ * logo vai para o fim da linha (logoNoFim.ts, pedido de 02/01).
  */
 export function CabecalhoIdentidade() {
   const [quem, setQuem] = useState<{ nome: string; perfil: string } | null>(null);
@@ -34,6 +36,9 @@ export function CabecalhoIdentidade() {
     };
   }, []);
   const ficha = useFicha(undefined, quem !== null);
+  const logoRef = useRef<HTMLSpanElement>(null);
+  const temLogo = Boolean(quem?.nome);
+  useEffect(() => (temLogo && logoRef.current ? acompanharLogo(logoRef.current) : undefined), [temLogo]);
   // O caminho de volta ao início vale para toda conta, inclusive o administrador sem ficha (pedido de 29/12).
   if (!quem || !quem.nome) return <CaminhoDeVolta />;
   const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean);
@@ -43,7 +48,7 @@ export function CabecalhoIdentidade() {
   return (
     <>
       <CaminhoDeVolta />
-      <span aria-hidden="true" className="et-topo-logo pointer-events-none select-none items-center gap-2 max-md:hidden">
+      <span ref={logoRef} aria-hidden="true" className="et-topo-logo pointer-events-none select-none items-center gap-2 max-md:hidden">
         <EduTrilhaMark size={20} className="et-topo-logo-marca drop-shadow-sm" />
         <span className="et-topo-logo-nome text-[19px] font-black uppercase leading-none tracking-[0.22em] text-[#1e3a8a] dark:text-[#93b4ff]">
           EduTrilha

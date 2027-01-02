@@ -757,7 +757,7 @@ export default function PageReader({
               onNavigate={onNavigate}
             />
             <div className="flex min-w-0 shrink-0 flex-col items-center gap-1">
-              <span className="text-[10px] uppercase tracking-wider text-[var(--muted-foreground)]/70">
+              <span data-et="livro-dica-teclas" className="text-[10px] uppercase tracking-wider text-[var(--muted-foreground)]/70">
                 {t("← / → to turn pages")}
               </span>
               {chapterHasScroll && (
@@ -819,24 +819,37 @@ function NavButton({
 }) {
   if (!page) return <span className="min-w-0 flex-1" />;
   const isNext = direction === "next";
+  // fork (EduTrilha): a seta vira um botão redondo em azul, fácil de achar e de tocar (pedido de 01/01); no celular
+  // o texto some (theme.css, livro-nav-texto) e o nome do capítulo fica no aviso e no aria-label.
+  const Seta = isNext ? ChevronRight : ChevronLeft;
+  const seta = (
+    <span
+      data-et="livro-nav-seta"
+      aria-hidden="true"
+      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--primary)]/25 bg-[var(--card)] text-[var(--primary)] shadow-sm transition-colors group-hover:border-[var(--primary)] group-hover:bg-[var(--primary)] group-hover:text-[var(--primary-foreground)]"
+    >
+      <Seta className="h-4 w-4" strokeWidth={2.25} />
+    </span>
+  );
   return (
     <div className="min-w-0 flex-1 [&>span]:w-full">
       <Tooltip label={page.title}>
         <button
           type="button"
           onClick={() => onNavigate(page.id)}
-          className={`group inline-flex w-full min-w-0 items-center gap-1.5 rounded-md px-2 py-1 text-xs text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)]/40 hover:text-[var(--foreground)] ${
+          aria-label={`${label}: ${page.title}`}
+          className={`group inline-flex w-full min-w-0 items-center gap-2 rounded-md px-1 py-1 text-xs text-[var(--muted-foreground)] transition-colors hover:text-[var(--foreground)] ${
             isNext ? "justify-end text-right" : "justify-start text-left"
           }`}
         >
-          {!isNext && <ChevronLeft className="h-3.5 w-3.5 shrink-0" />}
-          <span className="min-w-0">
+          {!isNext && seta}
+          <span data-et="livro-nav-texto" className="min-w-0">
             <span className="block text-[10px] uppercase tracking-wider opacity-70">
               {label}
             </span>
             <span className="block truncate">{page.title}</span>
           </span>
-          {isNext && <ChevronRight className="h-3.5 w-3.5 shrink-0" />}
+          {isNext && seta}
         </button>
       </Tooltip>
     </div>
