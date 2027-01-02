@@ -29,6 +29,7 @@ do $$
 begin
   if exists (select 1 from pg_roles where rolname = 'tutor_app') then
     grant select, insert, update on tutor.mensagens to tutor_app;
+    revoke delete, truncate on tutor.mensagens from tutor_app;  -- o esquema concede por padrão
     grant usage, select on sequence tutor.mensagens_id_seq to tutor_app;
   end if;
 end $$;

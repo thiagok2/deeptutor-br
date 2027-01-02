@@ -10,4 +10,4 @@
 - [x] 6. Quadro "Mensagens" no painel do administrador
 - [x] 7. Novidades da versão, `como-estender-o-fork.md` e conferência de ponta a ponta no local
 - [x] 8. Commit e push (com ok)
-- [ ] 9. Produção: aplicar `mensagens_ddl.sql` antes do deploy da versão 1.1 (com ok)
+- [x] 9. Produção: aplicar `mensagens_ddl.sql` antes do deploy da versão 1.1 (com ok)
