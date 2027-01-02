@@ -1,7 +1,6 @@
 "use client";
 
 import { SaudacaoDoProfessor } from "@/features/edutrilha/identidade/SaudacaoDoProfessor";
-import { useTemContexto } from "@/features/edutrilha/contexto/AtalhosDoContexto";
 import { ContextoDaConversa } from "@/features/edutrilha/contexto/ContextoDaConversa";
 import { SeloDeContexto } from "@/features/edutrilha/contexto/SeloDeContexto";
 import { contextoParaEnvio } from "@/features/edutrilha/contexto/selecao";
@@ -840,7 +839,6 @@ export default function ChatWorkspace() {
   // Time-of-day greeting: seeded once on mount from the user's local clock so
   // the heading stays stable while they're on the page. State (not useMemo)
   // because the random pick would otherwise mismatch SSR ↔ client hydration.
-  const temContextoEdu = useTemContexto(); // fork (EduTrilha): turma/estação como contexto
   const [welcomeGreeting, setWelcomeGreeting] = useState<string>(
     "What would you like to learn?",
   );
@@ -2900,7 +2898,7 @@ export default function ChatWorkspace() {
               ) : !hasMessages ? (
                 // fork (EduTrilha): rola em vez de cortar quando as turmas/estações não cabem.
                 // No celular a lista não rola sozinha: ela cresce e empurra a caixa de texto para baixo.
-                <div className="flex w-full flex-col animate-fade-in px-6 max-md:flex-none max-md:pb-3 md:min-h-0 md:flex-1 md:overflow-y-auto md:pb-14">
+                <div className="flex w-full flex-col animate-fade-in px-6 max-md:flex-none max-md:pb-3 md:min-h-0 md:flex-1 md:overflow-y-auto md:pb-4">
                   {/* fork (EduTrilha): a pergunta vai para dentro da barra da página (dt-page-bar); sem a barra (celular), fica aqui no alto. */}
                   {!saudacaoNaBarra && (
                     <div className="mx-auto flex w-full max-w-[960px] items-center justify-center gap-2.5 pt-0">
@@ -3253,14 +3251,8 @@ export default function ChatWorkspace() {
               <SeloDeContexto aoTrocar={hasMessages ? startNewChat : undefined} />
               {/* fork (EduTrilha): sem "Ideias para você" na tela inicial — tela mais limpa
                   (specs/20261222-2346-ajustes-tela-do-chat, requisito 4). */}
-              <div
-                aria-hidden="true"
-                className="shrink-0"
-                style={{
-                  flexGrow: hasMessages ? 0 : temContextoEdu ? 0.15 : 1.4, // fork: com turmas, o campo desce e libera espaço
-                  transition: "flex-grow 650ms cubic-bezier(0.16, 1, 0.3, 1)",
-                }}
-              />
+              {/* fork (EduTrilha): sem o espaçador do upstream; a caixa de texto fica sempre embaixo, e a lista de
+                  escolas e turmas usa toda a altura (pedido de 02/01). */}
             </div>
             <NotebookRecordPicker
               open={showNotebookPicker}

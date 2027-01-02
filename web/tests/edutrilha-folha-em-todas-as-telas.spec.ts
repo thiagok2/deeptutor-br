@@ -15,7 +15,7 @@ const tema = ler("features/edutrilha/theme.css");
 describe("a folha em todas as telas", () => {
   it("as páginas do fork e as do upstream dividem o mesmo fundo quase opaco", () => {
     expect(tema).toMatch(
-      /\.et-folha,\s*main \[data-feature-page\] > \.dt-page-container \{[^}]*background: color-mix\(in srgb, var\(--card\) 95%, transparent\);/,
+      /\.et-folha,\s*main \[data-feature-page\] > \.dt-page-container \{[^}]*background: color-mix\(in srgb, var\(--card\) 80%, transparent\);/,
     );
   });
 

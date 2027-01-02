@@ -338,14 +338,15 @@ main:has(.et-folha-parceiro) > .et-fundo-assinatura {
 }
 
 /* Folha das páginas (FOLHA_DA_PAGINA em brand/tela.ts): fica acima da camada das ondas (z 5), como a do livro, para
-   o branco não ficar tingido e o painel ganhar foco sobre o fundo (pedido de 01/01). Transparência de 5% (02/01).
+   o branco não ficar tingido e o painel ganhar foco sobre o fundo (pedido de 01/01). Transparência de 20% (02/01): com 5% não
+   dava para notar, porque o fundo é claro.
    A MESMA folha vale para as páginas do upstream feitas com `FeaturePage` (Livros, Escrita com IA, Leitura imersiva,
    Cadernos, Bases, Parceiros, Perfil…): toda tela lê como um painel branco sobre o fundo (pedido de 02/01). Leitores,
    editores, chats e a janela de Configurações têm moldura própria e ficam de fora. */
 .et-folha,
 main [data-feature-page] > .dt-page-container {
   z-index: 6;
-  background: color-mix(in srgb, var(--card) 95%, transparent);
+  background: color-mix(in srgb, var(--card) 80%, transparent);
   border: 1px solid rgb(37 99 235 / 0.16);
   box-shadow: 0 12px 40px -14px rgb(30 58 138 / 0.35);
 }
@@ -355,7 +356,7 @@ main [data-feature-page] > .dt-page-container {
 }
 /* Telas da turma e da prática: as cores de dentro são fixas do tema claro, então a folha fica branca nos dois temas. */
 .et-folha.et-folha-clara {
-  background: rgb(255 255 255 / 0.95);
+  background: rgb(255 255 255 / 0.8);
   /* Sem container: as janelas dessas telas são `fixed` dentro da folha e não podem ficar presas a ela. */
   container-type: normal;
 }
@@ -755,6 +756,8 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
     inset: auto 0 0 0;
     z-index: 40;
     pointer-events: none;
+    /* Recolhido, ele fica abaixo da tela: sem o corte, um clique ou foco rolava a página inteira 35 px. */
+    overflow: clip;
   }
   .et-rodape-sensor {
     display: block;
