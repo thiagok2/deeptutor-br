@@ -67,7 +67,7 @@ describe("Painel", () => {
           ativos: { sete_dias: 3, trinta_dias: 5 },
           bases: { total: 30 },
           questoes: null,
-          parceiros: { total: 25, do_gestor: 23, especialistas: 2, outros: 0 },
+          parceiros: { total: 44, do_gestor: 23, municipios: 22, estaduais: 1, especialistas: 18, portugues: 9, matematica: 9, outros: 3 },
         },
         parceiros_existentes: [],
       }),
@@ -86,7 +86,13 @@ describe("Painel", () => {
     // Pedido de 31/12 (spec 20261231-1253): os botões do fim saíram (o "ver como" segue no menu do usuário).
     expect(screen.queryByRole("button", { name: /Ver como professor sorteado/ })).toBeNull();
     expect(screen.queryByRole("link", { name: "Administração" })).toBeNull();
-    expect(WIDGETS).toHaveLength(5);
+    const daRede = screen.getByRole("region", { name: "Especialistas nos municípios" }).textContent;
+    expect(daRede).toContain("23");
+    expect(daRede).toContain("Educação de 22 municípios e 1 rede estadual");
+    const didaticos = screen.getByRole("region", { name: "Especialistas didáticos" }).textContent;
+    expect(didaticos).toContain("18");
+    expect(didaticos).toContain("9 de Português · 9 de Matemática");
+    expect(WIDGETS).toHaveLength(6);
   });
 
   it("cada número leva à sua área (pedido de 31/12)", async () => {
@@ -97,7 +103,8 @@ describe("Painel", () => {
       "Ativos em 7 dias": "/professores",
       "Bases de conhecimento": "/knowledge-bases",
       "Questões no banco": "/banco-de-questoes",
-      "Parceiros": "/partners",
+      "Especialistas nos municípios": "/partners",
+      "Especialistas didáticos": "/partners",
     };
     for (const [rotulo, href] of Object.entries(destinos)) {
       expect((await screen.findByRole("link", { name: `Abrir ${rotulo}` })).getAttribute("href")).toBe(href);

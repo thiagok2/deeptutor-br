@@ -73,3 +73,8 @@ def parceiro_da_selecao(ficha: Ficha | None, selecao: Selecao) -> str | None:
 def todos_os_especialistas() -> list[str]:
     """Ids de todos os especialistas do mapa, na ordem do arquivo (concedidos no login, spec 20261226-1810 D4)."""
     return list(dict.fromkeys(_mapa().values()))
+
+
+def especialistas_do_componente(componente: str) -> set[str]:
+    """Ids dos especialistas de um componente ("LP" ou "MT"), para os quadros do Painel do administrador."""
+    return {parceiro for (c, _ano), parceiro in _mapa().items() if c == componente}

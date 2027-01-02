@@ -491,7 +491,7 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
   grid-template-columns: minmax(0, 1fr);
 }
 .et-grade-numeros-4,
-.et-grade-numeros-5 {
+.et-grade-numeros-6 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 @container (min-width: 480px) {
@@ -499,7 +499,7 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
   .et-grade-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .et-grade-numeros-5 {
+  .et-grade-numeros-6 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
@@ -511,11 +511,6 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
 @container (min-width: 720px) {
   .et-grade-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-@container (min-width: 880px) {
-  .et-grade-numeros-5 {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 

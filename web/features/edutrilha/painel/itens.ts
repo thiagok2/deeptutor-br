@@ -20,7 +20,6 @@ import {
   Store,
   UserCheck,
   Users,
-  UsersRound,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -32,6 +31,8 @@ export type Contagens = Record<string, number> | null;
 
 export interface Widget {
   chave: string;
+  /** A contagem da rota que alimenta o quadro, quando dois quadros leem a mesma; sem ela, a `chave`. */
+  fonte?: string;
   rotulo: string;
   icone: LucideIcon;
   /** O número grande. */
@@ -65,12 +66,23 @@ export const WIDGETS: Widget[] = [
   { chave: "bases", rotulo: "Bases de conhecimento", icone: BookOpen, principal: (c) => c.total, destino: "/knowledge-bases" },
   { chave: "questoes", rotulo: "Questões no banco", icone: ListChecks, principal: (c) => c.total, destino: "/banco-de-questoes" },
   {
-    chave: "parceiros",
-    rotulo: "Parceiros",
-    icone: UsersRound,
-    principal: (c) => c.total,
+    chave: "especialistas_da_rede",
+    fonte: "parceiros",
+    rotulo: "Especialistas nos municípios",
+    icone: Landmark,
+    principal: (c) => c.do_gestor,
     destino: "/partners",
-    detalhe: (c) => `${n(c.do_gestor)} do gestor · ${n(c.especialistas)} especialistas`,
+    detalhe: (c) =>
+      `Educação de ${n(c.municipios)} municípios${c.estaduais ? ` e ${n(c.estaduais)} rede estadual` : ""}`,
+  },
+  {
+    chave: "especialistas_didaticos",
+    fonte: "parceiros",
+    rotulo: "Especialistas didáticos",
+    icone: GraduationCap,
+    principal: (c) => c.especialistas,
+    destino: "/partners",
+    detalhe: (c) => `${n(c.portugues)} de Português · ${n(c.matematica)} de Matemática`,
   },
 ];
 

@@ -72,10 +72,25 @@ def test_ultimo_uso_le_o_historico_de_conversa(tmp_path, monkeypatch):
 
 def test_parceiros_separa_gestor_e_especialistas(monkeypatch):
     from deeptutor.edutrilha import catalogo as catalogo_mod
+    from deeptutor.edutrilha.contexto import parceiro as parceiro_mod
 
-    monkeypatch.setattr(numeros, "_ids_dos_parceiros", lambda: ["parceiro-do-gestor-maceio", "esp-mat", "math-bot"])
+    monkeypatch.setattr(
+        numeros,
+        "_ids_dos_parceiros",
+        lambda: ["parceiro-do-gestor-maceio", "parceiro-do-gestor-alagoas", "esp-mat", "math-bot"],
+    )
     monkeypatch.setattr(catalogo_mod, "especialistas", lambda: ["esp-mat"])
-    assert numeros.parceiros(AGORA) == {"total": 3, "do_gestor": 1, "especialistas": 1, "outros": 1}
+    monkeypatch.setattr(parceiro_mod, "_mapa", lambda: {("MT", "5"): "esp-mat", ("LP", "5"): "esp-que-nao-existe"})
+    assert numeros.parceiros(AGORA) == {
+        "total": 4,
+        "do_gestor": 2,
+        "municipios": 1,
+        "estaduais": 1,
+        "especialistas": 1,
+        "portugues": 0,
+        "matematica": 1,
+        "outros": 1,
+    }
 
 
 def test_questoes_sem_banco_vira_none(monkeypatch):

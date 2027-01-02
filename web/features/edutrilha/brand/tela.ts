@@ -94,7 +94,7 @@ export const DETALHE_DO_QUADRO = "text-[12px] leading-snug text-[var(--muted-for
 export const GRADE_DE_3 = "et-grade et-grade-3"; // 1 → 2 (480 px) → 3 (720 px)
 export const GRADE_DE_2 = "et-grade et-grade-2"; // 1 → 2 (480 px)
 export const GRADE_DE_NUMEROS_4 = "et-grade et-grade-numeros-4"; // 2 → 4 (640 px)
-export const GRADE_DE_NUMEROS_5 = "et-grade et-grade-numeros-5"; // 2 → 3 (480 px) → 5 (880 px)
+export const GRADE_DE_NUMEROS_6 = "et-grade et-grade-numeros-6"; // 2 → 3 (480 px): duas linhas de três
 
 /** O quadro de número que leva a uma tela: o mesmo realce do cartão ao passar o mouse. */
 export const QUADRO_CLICAVEL =

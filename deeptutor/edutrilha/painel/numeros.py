@@ -95,7 +95,7 @@ def _ids_dos_parceiros() -> list[str]:
     return [str(c.get("partner_id") or "") for c in visible_partner_cards() if c.get("partner_id")]
 
 
-def _ids_do_gestor() -> set[str]:
+def _ids_do_gestor(chaves: tuple[str, ...] = ("municipal", "estadual", "padrao")) -> set[str]:
     import json
     from pathlib import Path
 
@@ -103,16 +103,17 @@ def _ids_do_gestor() -> set[str]:
 
     mapa = json.loads((Path(gestor.__file__).parent / "mapa_parceiros_gestor.json").read_text(encoding="utf-8"))
     ids: set[str] = set()
-    for chave in ("municipal", "estadual"):
-        ids.update(str(v) for v in (mapa.get(chave) or {}).values() if isinstance(v, str))
-    padrao = mapa.get("padrao") or {}
-    ids.update(str(v) for v in padrao.values() if isinstance(v, str) and v.startswith("parceiro-"))
+    for chave in chaves:
+        valores = (mapa.get(chave) or {}).values()
+        ids.update(v for v in valores if isinstance(v, str) and (chave != "padrao" or v.startswith("parceiro-")))
     return ids
 
 
 def parceiros(agora: float) -> dict[str, int]:
-    """Parceiros que existem, separando os do gestor e os especialistas (o resto fica em "outros")."""
+    """Parceiros que existem, separando os do gestor (por município e da rede estadual) e os especialistas (por
+    componente); o resto fica em "outros"."""
     from deeptutor.edutrilha import catalogo
+    from deeptutor.edutrilha.contexto.parceiro import especialistas_do_componente
 
     ids = set(_ids_dos_parceiros())
     do_gestor = ids & _ids_do_gestor()
@@ -120,7 +121,11 @@ def parceiros(agora: float) -> dict[str, int]:
     return {
         "total": len(ids),
         "do_gestor": len(do_gestor),
+        "municipios": len(do_gestor & _ids_do_gestor(("municipal",))),
+        "estaduais": len(do_gestor & _ids_do_gestor(("estadual",))),
         "especialistas": len(especialistas),
+        "portugues": len(especialistas & especialistas_do_componente("LP")),
+        "matematica": len(especialistas & especialistas_do_componente("MT")),
         "outros": len(ids) - len(do_gestor) - len(especialistas),
     }
 

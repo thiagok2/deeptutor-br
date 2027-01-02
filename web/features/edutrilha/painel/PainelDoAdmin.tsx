@@ -26,7 +26,7 @@ import {
   ROTULO_DO_QUADRO,
   TITULO_DO_CARTAO,
   GRADE_DE_2,
-  GRADE_DE_NUMEROS_5,
+  GRADE_DE_NUMEROS_6,
 } from "../brand/tela";
 import { ProtegeRotaDeAdmin } from "../SoAdmin";
 import { ACOES, destinoDaAcao, WIDGETS, type Acao, type Contagens, type Widget } from "./itens";
@@ -69,7 +69,7 @@ function QuadroDoNumero({ widget, contagens, carregando }: { widget: Widget; con
         <Link href={widget.destino} prefetch={false} aria-label={`Abrir ${widget.rotulo}`} className={LINK_QUE_COBRE} />
       ) : null}
       <span className={ROTULO_DO_QUADRO}>
-        <Icone size={16} strokeWidth={1.9} aria-hidden="true" />
+        <Icone size={16} strokeWidth={1.9} className="shrink-0" aria-hidden="true" />
         {widget.rotulo}
       </span>
       <span className={NUMERO_DO_QUADRO}>
@@ -131,9 +131,9 @@ export function PainelDoAdmin() {
               Os números não chegaram agora. As ações continuam disponíveis.
             </p>
           ) : null}
-          <div className={`mt-4 lg:mt-5 ${GRADE_DE_NUMEROS_5}`}>
+          <div className={`mt-4 lg:mt-5 ${GRADE_DE_NUMEROS_6}`}>
             {WIDGETS.map((w) => (
-              <QuadroDoNumero key={w.chave} widget={w} contagens={numeros[w.chave]} carregando={carregando} />
+              <QuadroDoNumero key={w.chave} widget={w} contagens={numeros[w.fonte ?? w.chave]} carregando={carregando} />
             ))}
           </div>
           <UsoPorAno uso={dados ? dados.numeros.uso_por_ano : null} carregando={carregando} />
