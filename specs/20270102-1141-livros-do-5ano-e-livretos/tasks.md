@@ -1,6 +1,6 @@
 # Tarefas: livros do 5º ano e livretos dos anos sem prova
 
-Status: aprovadas em 02/01/2027. Tarefas 1 a 11 feitas, tudo só no local e sem publicar; parado na 12.
+Status: aprovadas em 02/01/2027. Tarefas 1 a 15 feitas, tudo só no local e sem publicar; próxima é a 16 (capas, com ok de custo).
 O Thiago pediu texto mais simples e objetivo; as metas de tamanho baixaram (LP e MT 5º, ~8 mil palavras; livretos, ~3 mil). Requisitos e design aprovados em 02/01.
 
 Regras: textos escritos na sessão local, sem API paga. Commit, push, deploy e envio à produção só com ok, cada um no seu
@@ -48,14 +48,14 @@ momento.
   - _Requirements: R3.4, R4.2 · Design: D1, D3_
 - [x] 11. Escrever, montar e conferir o LP 3º em `livros/livretos/lp-3ano/` (5 capítulos, ~3 mil palavras)
   - _Requirements: R3, R5 · Design: D3, D5_
-- [ ] 12. **Parada:** Thiago confere o livreto.
+- [x] 12. **Parada:** Thiago confere o livreto.
   - _Requirements: R7.1 · Design: D7_
 
 ## Bloco E: os outros 13 livretos
 
-- [ ] 13. 4º ano (LP e MT) e MT 3º
-- [ ] 14. 1º e 2º anos (LP e MT)
-- [ ] 15. 6º, 7º e 8º anos (LP e MT)
+- [x] 13. 4º ano (LP e MT) e MT 3º
+- [x] 14. 1º e 2º anos (LP e MT)
+- [x] 15. 6º, 7º e 8º anos (LP e MT)
   - Nas três: escrever, montar, passar na conferência automática e reler contra a base do ano.
   - _Requirements: R3, R5, R7.2 · Design: D3, D5_
 

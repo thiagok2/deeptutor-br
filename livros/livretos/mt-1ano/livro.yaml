@@ -1,0 +1,19 @@
+# Spec 20270102-1141. Montar: livros/scripts/montar_livro.py livros/livretos/mt-1ano
+id: bk_mt1livreto1
+marca: livretos/mt-1ano
+titulo: "Livreto de Matemática · 1º ano"
+descricao: >-
+  Um livreto rápido para o professor do 1º ano: o que ensinar, os erros mais comuns, atividades simples com ajuda e desafio e uma
+  sugestão para cada quinzena do ano.
+tipo: livreto
+componente: MT
+ano: "1º"
+palavras: 3000
+preliminar: true
+bases: [mt-1ano, comum]
+capitulos:
+  - 01-aula
+  - 02-o-que-ensinar
+  - 03-erros-comuns
+  - 04-atividades
+  - 05-o-ano

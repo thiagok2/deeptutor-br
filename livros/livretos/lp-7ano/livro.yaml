@@ -1,0 +1,19 @@
+# Spec 20270102-1141. Montar: livros/scripts/montar_livro.py livros/livretos/lp-7ano
+id: bk_lp7livreto1
+marca: livretos/lp-7ano
+titulo: "Livreto de Língua Portuguesa · 7º ano"
+descricao: >-
+  Um livreto rápido para o professor do 7º ano: o que ensinar, os erros mais comuns, atividades simples em 3 níveis e uma
+  sugestão para cada quinzena do ano.
+tipo: livreto
+componente: LP
+ano: "7º"
+palavras: 3000
+preliminar: true
+bases: [lp-7ano, comum]
+capitulos:
+  - 01-aula
+  - 02-o-que-ensinar
+  - 03-erros-comuns
+  - 04-atividades
+  - 05-o-ano
