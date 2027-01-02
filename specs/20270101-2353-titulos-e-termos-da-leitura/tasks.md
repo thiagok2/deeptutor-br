@@ -1,7 +1,6 @@
 # Títulos e termos da leitura: tarefas
 
-> Status: implementada local (02/01/2027), nada commitado. Commit, deploy e produção junto com a spec 20270101-1638,
-> cada um com ok.
+> Status: concluída em 02/01/2027 (8/8). No ar desde o deploy 8b9b2877c; conversas anteriores renomeadas em produção.
 
 - [x] 1. Marcador traduzido nas quatro telas (D1) · _R1_
   - Feito: `displaySessionTitle` em `ReadingBar`, `ReadingFolder`, `PartnerNavigation` e `CommandPalette`.
@@ -25,4 +24,7 @@
     Alagoas", "Prazo e requisitos para aprovação do novo PME". Uma conversa com pergunta vaga ficou "Objetivo e
     conteúdo do documento apresentado". Custo: menos de 1 centavo.
   - Depois, a conta de demonstração voltou à versão 1 para o ensaio da spec 20270101-1638 (tarefa 9).
-- [ ] 8. Produção (com ok, depois do deploy): plano do comando com `--todas`, depois `--aplicar`
+- [x] 8. Produção (com ok, depois do deploy): plano do comando com `--todas`, depois `--aplicar`
+  - Feito 02/01, com ok. O plano contou 94 porque os 5 admins dividem a mesma pasta (admin_scope) e a pasta era
+    visitada 5 vezes; `_contas` agora passa por ela uma vez só (teste novo). Aplicado uma vez por pasta: 50 conversas
+    em 4 pastas, 50 trocadas, modelo padrão de produção (GPT), centavos.

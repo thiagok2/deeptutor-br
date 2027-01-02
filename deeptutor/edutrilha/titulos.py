@@ -234,11 +234,18 @@ def _contas(todas: bool, conta: str) -> list[tuple[str, bool]]:
         return [(conta, False)]
     from deeptutor.multi_user.identity import load_users
 
-    return [
-        (str(r.get("id")), str(r.get("role") or "") == "admin")
-        for r in load_users().values()
-        if r.get("id")
-    ]
+    # Todos os admins dividem a mesma pasta (admin_scope): passa por ela uma vez só.
+    contas: list[tuple[str, bool]] = []
+    admin_visto = False
+    for r in load_users().values():
+        if not r.get("id"):
+            continue
+        admin = str(r.get("role") or "") == "admin"
+        if admin and admin_visto:
+            continue
+        admin_visto = admin_visto or admin
+        contas.append((str(r.get("id")), admin))
+    return contas
 
 
 def main(argv: list[str] | None = None) -> int:

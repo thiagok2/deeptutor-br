@@ -1,6 +1,7 @@
 # Tarefas: coleção do exemplo do PME de Maceió em PDFs oficiais
 
-Status: em andamento. Tarefas aprovadas pelo Thiago em 01/01/2027 ("aprovado, pode seguir com as tarefas até o final"). Design aprovado em 01/01 com as duas propostas
+Status: concluída em 02/01/2027 (14/14). No ar desde o deploy 8b9b2877c e semeada em produção na conta de gestor da rede
+de Maceió. Falta só o Thiago conferir na tela pelo `roteiro.md`. Tarefas aprovadas pelo Thiago em 01/01/2027 ("aprovado, pode seguir com as tarefas até o final"). Design aprovado em 01/01 com as duas propostas
 ("aprovado com as propostas"): ficam os 11 materiais, e a apresentação de 2015 fica com a origem "SEMED Maceió,
 2015, arquivo recebido da secretaria".
 
@@ -14,7 +15,7 @@ Regras desta rodada:
 
 ## Bloco A: pacote
 
-- [ ] 1. Campos novos e preparação dos PDFs (D2)
+- [x] 1. Campos novos e preparação dos PDFs (D2)
   - `pacote.Material` com `fonte`, `baixado_em` e `nota`; `carregar` lê os três.
   - `montar.preparar_pdf(origem, destino)`:
     - comprime as imagens acima de 3 MB;
@@ -30,7 +31,7 @@ Regras desta rodada:
     - aceita uma página sem texto (capa ou contracapa) além da fração de 80%.
     Testes em `test_edutrilha_exemplos_montar.py` (8 novos).
 
-- [ ] 2. Os 11 materiais no pacote (D1)
+- [x] 2. Os 11 materiais no pacote (D1)
   - Preparar os 10 PDFs de `pme-fontes/` e do scratchpad com os nomes do D1. Comprimir também os PMEs de Maceió e de
     Fortaleza se isso os reduzir; meta de no máximo 15 MB no total.
   - Gerar `resumo-sintese-integrada.md` pelo montador, com "Resumo do Tutor" no título.
@@ -47,7 +48,7 @@ Regras desta rodada:
 
 ## Bloco B: semeador
 
-- [ ] 3. Troca da versão 1 para a 2 (D5)
+- [x] 3. Troca da versão 1 para a 2 (D5)
   - Coleção: `begin_workspace_deletion`. As conversas do exemplo são apagadas; as do gestor só saem da pendência e
     ficam na barra lateral.
   - Materiais: `delete_material` só nos do registro.
@@ -63,7 +64,7 @@ Regras desta rodada:
     - Sem `--aplicar`, devolve uma cópia do registro como ficaria, e o plano mostra o que seria criado.
     - `Resultado.troca` traz as linhas do que sai e do que fica.
 
-- [ ] 4. Testes da troca (D6)
+- [x] 4. Testes da troca (D6)
   - Troca completa; conversa do gestor na coleção fica; material do gestor fica; página editada mantém a minuta;
     página do gestor dentro da minuta sobe para a raiz; segunda rodada não duplica; plano não apaga nada.
   - Rodar também os testes anteriores (`test_edutrilha_exemplos_semear.py` e `_montar.py`).
@@ -74,7 +75,7 @@ Regras desta rodada:
 
 ## Bloco C: minuta
 
-- [ ] 5. Fontes em duas linhas e "Comece aqui" (D4)
+- [x] 5. Fontes em duas linhas e "Comece aqui" (D4)
   - Nas 10 páginas, "Fontes:" vira "Bases do Tutor: …" e "Na coleção: …" (títulos do D1). A página 5 aponta a lista
     de escolas para as bases do Tutor.
   - "Comece aqui": a primeira aba é a lei do PNE, a coleção é de documentos oficiais e planos de outros municípios, e
@@ -179,12 +180,18 @@ Regras desta rodada:
   - Só os arquivos desta spec: código, pacote (PDFs com `git add -f`), testes e a pasta da spec. Mensagem curta, sem
     linha de atribuição.
 
-- [ ] 12. Push e deploy (com ok)
+- [x] 12. Push e deploy (com ok)
+  - Feito 02/01, com ok: push (junto foi 7935117b8, style(livro), de outra sessão), imagem :latest conferida no
+    servidor, restart pelo Coolify. Revisão 8b9b2877c saudável, log limpo, api e web 200, 11 materiais na imagem.
+    Rollback `rollback-20270102` (revisão 508861033) e backup `~/backups/deeptutor-data-20270102.tgz` (589 MB, íntegro).
   - Push, workflow, etiqueta de rollback, cópia do volume, restart pelo Coolify e conferências de sempre.
 
-- [ ] 13. Produção (com ok)
+- [x] 13. Produção (com ok)
+  - Feito 02/01, com ok: plano mostrado (sai a versão 1 com 12 materiais e 8 conversas e a minuta com 10 páginas;
+    nenhuma conversa da pessoa na coleção), `--aplicar` na conta u_33c0071b… e segunda rodada diz "coleção existe".
   - Semeador sem `--aplicar` na conta de gestor da rede de Maceió; mostrar o plano; depois `--aplicar`; conferir por
     script; segunda rodada não duplica.
 
-- [ ] 14. Fechar a spec
+- [x] 14. Fechar a spec
   - Status, memória e o que ficou para o Thiago conferir na tela.
+  - Feito 02/01: status acima; falta a conferência do Thiago pelo `roteiro.md` (entrar como gestor da rede de Maceió).

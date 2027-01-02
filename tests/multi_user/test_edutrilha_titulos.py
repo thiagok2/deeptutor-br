@@ -159,3 +159,17 @@ def test_guarda_de_sync_nas_sugestoes():
 
     for modulo in (chat_hints, reading_hints):
         assert "+ _linha_de_idioma(language)" in inspect.getsource(modulo._call_llm)
+
+
+def test_todas_passa_pela_pasta_do_admin_uma_vez(monkeypatch):
+    import deeptutor.multi_user.identity as identity
+
+    usuarios = {
+        "a": {"id": "u_a", "role": "admin"},
+        "p": {"id": "u_p", "role": "user"},
+        "b": {"id": "u_b", "role": "admin"},
+        "s": {"role": "user"},
+    }
+    monkeypatch.setattr(identity, "load_users", lambda: usuarios)
+    assert titulos._contas(True, "") == [("u_a", True), ("u_p", False)]
+    assert titulos._contas(False, "u_x") == [("u_x", False)]
