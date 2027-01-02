@@ -111,12 +111,13 @@ export function CapaNaEstante({
         <IconeFundo className="absolute -bottom-6 -right-6 h-32 w-32 text-white/10" strokeWidth={1.25} />
       )}
       <div className="relative flex h-full flex-col justify-between py-4 pl-7 pr-4 text-white">
-        <div className="flex items-start justify-between gap-2">
-          <span className="rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
+        {/* Sem espaço para os dois na mesma linha, o selo do ano desce, à direita: a capa corta o que passa da borda. */}
+        <div data-capa-topo="" className="flex flex-wrap items-start gap-2">
+          <span className="max-w-full rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
             {c.rotulo}
           </span>
           {c.ano ? (
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-sm font-bold" style={{ color: c.lombada }}>
+            <span data-capa-ano="" className="ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-sm font-bold" style={{ color: c.lombada }}>
               {c.ano}º
             </span>
           ) : null}
