@@ -8,8 +8,9 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Info, Landmark, School, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { ChartNoAxesColumn, Info, Landmark, School, UserCheck, X } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+import { useEffect, useState, type ReactNode } from "react";
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
@@ -36,13 +37,15 @@ import { definirModoDoGestor } from "../gestor/meuParceiro";
 import { abrirNormas } from "../papel/Normas";
 import { usePapel } from "../papel/usePapel";
 import { TELA_DO_CHAT, TELA_DO_PAINEL_DO_PROFESSOR } from "./inicio";
+import { AprendizagemDaRede } from "./AprendizagemDaRede";
 import { UsoPorAno } from "./UsoPorAno";
 import {
   acoesVisiveis,
   FERRAMENTAS_DO_GESTOR,
   TELA_DA_ACAO,
   ROTULO_DO_TODO,
-  WIDGETS_DO_GESTOR,
+  WIDGET_DAS_PESSOAS,
+  WIDGETS_DO_USO,
   type AcaoDoGestor,
   type AcoesPermitidas,
   type AlcanceDoGestor,
@@ -56,6 +59,8 @@ export interface DadosDoPainelDoGestor {
   geral: TotaisDoUso | null;
   acoes: AcoesPermitidas;
 }
+
+const TITULO_DO_USO = "Uso do Tutor";
 
 /** Os dados do Painel; `null` enquanto carrega, `false` se o servidor não respondeu (ou não é gestor). */
 export function useDadosDoPainelDoGestor(): DadosDoPainelDoGestor | null | false {
@@ -87,55 +92,82 @@ export function mostrar(totais: TotaisDoUso | null | undefined, widget: WidgetDo
   return `${totais.parcial ? "≈ " : ""}${widget.formato(v)}`;
 }
 
-function QuadroDoGestor({
-  widget,
-  alcance,
-  geral,
-  carregando,
+/** O quadro de um ou mais números de uso, com o botão de informação e o link para a Equipe e cota. */
+function QuadroDoUso({
+  titulo,
+  icone: Icone,
   onInfo,
   destino,
+  className = "",
+  children,
 }: {
-  widget: WidgetDoGestor;
-  alcance: TotaisDoUso | null | undefined;
-  geral: TotaisDoUso | null | undefined;
-  carregando: boolean;
+  titulo: string;
+  icone: LucideIcon;
   onInfo: () => void;
   /** A tela de quem usou (Equipe e cota), quando o gestor pode abri-la. */
   destino?: string;
+  className?: string;
+  children: ReactNode;
 }) {
-  const Icone = widget.icone;
   return (
-    <section aria-label={widget.rotulo} className={`${QUADRO_DO_NUMERO} ${destino ? QUADRO_CLICAVEL : ""}`}>
-      {destino ? <Link href={destino} prefetch={false} aria-label={`Abrir ${widget.rotulo} na Equipe e cota`} className={LINK_QUE_COBRE} /> : null}
+    <section aria-label={titulo} className={`${QUADRO_DO_NUMERO} ${destino ? QUADRO_CLICAVEL : ""} ${className}`}>
+      {destino ? <Link href={destino} prefetch={false} aria-label={`Abrir ${titulo} na Equipe e cota`} className={LINK_QUE_COBRE} /> : null}
       <span className={`${ROTULO_DO_QUADRO} pr-8`}>
         <Icone size={16} strokeWidth={1.9} aria-hidden="true" />
-        {widget.rotulo}
+        {titulo}
       </span>
       <button
         type="button"
         onClick={onInfo}
-        aria-label={`O que é ${widget.rotulo}`}
+        aria-label={`O que é ${titulo}`}
         className="absolute right-2 top-2 z-10 rounded-full p-1.5 text-[#64748b] transition hover:bg-[#2563eb]/10 hover:text-[#1e3a8a] dark:text-[#bfd3ff]"
       >
         <Info size={16} strokeWidth={2} aria-hidden="true" />
       </button>
-      <span className={NUMERO_DO_QUADRO}>{mostrar(alcance, widget, carregando)}</span>
-      <span className={DETALHE_DO_QUADRO}>
-        {ROTULO_DO_TODO}: {mostrar(geral, widget, carregando)}
-      </span>
+      {children}
     </section>
   );
 }
 
-/** O modal do botão de informação: o que o número conta, o recorte e a comparação com todo o Tutor. */
+/** O segundo quadro: na rede, as escolas usando; na escola, os professores ativos. `null` sem o dado. */
+export function quemUsa(alcance: AlcanceDoGestor | null): { titulo: string; usando: number; total: number; detalhe: string; explicacao: string } | null {
+  if (!alcance) return null;
+  if (alcance.tipo === "escola") {
+    if (typeof alcance.professores_ativos !== "number") return null;
+    return {
+      titulo: "Professores ativos",
+      usando: alcance.professores_ativos,
+      total: alcance.professores,
+      detalhe: "com conta no Tutor",
+      explicacao: "Professores da escola que fizeram ao menos uma pergunta ao Tutor no período, sobre os que têm conta.",
+    };
+  }
+  if (typeof alcance.escolas_usando !== "number" || typeof alcance.escolas !== "number") return null;
+  const faltam = alcance.escolas - alcance.escolas_usando;
+  return {
+    titulo: "Escolas usando",
+    usando: alcance.escolas_usando,
+    total: alcance.escolas,
+    detalhe: faltam > 0 ? `${faltam} ainda sem uso no período` : "todas usaram no período",
+    explicacao:
+      "Escolas com turma no EduTrilha em que ao menos um professor ou gestor escolar fez uma pergunta ao Tutor no período. O uso do gestor da rede não conta.",
+  };
+}
+
+/** O modal do botão de informação: o que cada número conta, o recorte e a comparação com todo o Tutor. */
 function DetalheDoQuadro({
-  widget,
+  titulo,
+  widgets,
+  texto,
   alcance,
   geral,
   dias,
   onFechar,
 }: {
-  widget: WidgetDoGestor;
+  titulo: string;
+  widgets: WidgetDoGestor[];
+  /** Explicação de um quadro sem comparação com o geral (escolas usando, professores ativos). */
+  texto?: string;
   alcance: AlcanceDoGestor | null | undefined;
   geral: TotaisDoUso | null | undefined;
   dias: number;
@@ -154,15 +186,15 @@ function DetalheDoQuadro({
       className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--overlay)] px-4"
       role="dialog"
       aria-modal="true"
-      aria-label={widget.rotulo}
+      aria-label={titulo}
       onClick={onFechar}
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-md rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-xl"
+        className="max-h-[85vh] w-full max-w-md overflow-y-auto rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-xl"
       >
         <div className="mb-3 flex items-center justify-between">
-          <h2 className="text-lg font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{widget.rotulo}</h2>
+          <h2 className="text-lg font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{titulo}</h2>
           <button
             type="button"
             onClick={onFechar}
@@ -172,16 +204,25 @@ function DetalheDoQuadro({
             <X size={18} />
           </button>
         </div>
-        <p className="text-[14px] leading-relaxed text-[var(--foreground)]">{widget.explicacao}</p>
-        <dl className="mt-4 grid grid-cols-[1fr_auto] gap-x-4 gap-y-2 rounded-xl bg-[var(--background)] p-4 text-[14px]">
-          <dt className="text-[var(--muted-foreground)]">{onde}</dt>
-          <dd className="text-right font-semibold tabular-nums">{mostrar(alcance, widget, false)}</dd>
-          <dt className="text-[var(--muted-foreground)]">Todo o Tutor (todas as redes)</dt>
-          <dd className="text-right font-semibold tabular-nums">{mostrar(geral, widget, false)}</dd>
-        </dl>
+        {texto ? <p className="text-[14px] leading-relaxed text-[var(--foreground)]">{texto}</p> : null}
+        {widgets.map((w) => (
+          <div key={w.chave} className="mb-4 last-of-type:mb-0">
+            {widgets.length > 1 ? <h3 className="text-[14px] font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{w.rotulo}</h3> : null}
+            <p className="text-[14px] leading-relaxed text-[var(--foreground)]">{w.explicacao}</p>
+            <dl className="mt-2 grid grid-cols-[1fr_auto] gap-x-4 gap-y-1.5 rounded-xl bg-[var(--background)] p-3 text-[14px]">
+              <dt className="text-[var(--muted-foreground)]">{onde}</dt>
+              <dd className="text-right font-semibold tabular-nums">{mostrar(alcance, w, false)}</dd>
+              <dt className="text-[var(--muted-foreground)]">Todo o Tutor (todas as redes)</dt>
+              <dd className="text-right font-semibold tabular-nums">{mostrar(geral, w, false)}</dd>
+            </dl>
+          </div>
+        ))}
         <p className="mt-3 text-[12.5px] leading-snug text-[var(--muted-foreground)]">
-          Últimos {dias} dias. &ldquo;Todo o Tutor&rdquo; soma todas as contas de professores e gestores, de todas as redes,
-          para você comparar. Só totais: nenhum nome aparece aqui.
+          Últimos {dias} dias.{" "}
+          {widgets.length
+            ? "“Todo o Tutor” soma todas as contas de professores e gestores, de todas as redes, para você comparar. "
+            : ""}
+          Só totais: nenhum nome aparece aqui.
           {alcance?.parcial || geral?.parcial ? " O sinal ≈ indica que o uso de alguma conta não pôde ser lido agora." : ""}
         </p>
       </div>
@@ -253,10 +294,12 @@ export function PainelDoGestor() {
   const alcance = dados ? dados.alcance : null;
   const geral = dados ? dados.geral : null;
   const dias = dados ? dados.dias : 7;
-  const [detalhe, setDetalhe] = useState<WidgetDoGestor | null>(null);
+  const [detalhe, setDetalhe] = useState<"pessoas" | "quem" | "uso" | null>(null);
   const IconeDoAlcance = alcance?.tipo === "escola" ? School : Landmark;
   const acoes = acoesVisiveis(dados ? dados.acoes : null);
   const papel = usePapel();
+  const quem = quemUsa(alcance);
+  const equipe = dados && dados.acoes?.equipe ? TELA_DA_ACAO.equipe : undefined;
 
   // No modo professor, o painel do gestor é o do professor (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D6).
   useEffect(() => {
@@ -301,21 +344,41 @@ export function PainelDoGestor() {
           ))}
         </div>
         <div className={`mt-3 lg:mt-4 ${GRADE_DE_NUMEROS_4}`}>
-          {WIDGETS_DO_GESTOR.map((w) => (
-            <QuadroDoGestor
-              key={w.chave}
-              widget={w}
-              alcance={alcance}
-              geral={geral}
-              carregando={carregando}
-              onInfo={() => setDetalhe(w)}
-              destino={dados && dados.acoes?.equipe ? TELA_DA_ACAO.equipe : undefined}
-            />
-          ))}
+          <QuadroDoUso titulo={WIDGET_DAS_PESSOAS.rotulo} icone={WIDGET_DAS_PESSOAS.icone} onInfo={() => setDetalhe("pessoas")} destino={equipe}>
+            <span className={NUMERO_DO_QUADRO}>{mostrar(alcance, WIDGET_DAS_PESSOAS, carregando)}</span>
+            <span className={DETALHE_DO_QUADRO}>
+              {ROTULO_DO_TODO}: {mostrar(geral, WIDGET_DAS_PESSOAS, carregando)}
+            </span>
+          </QuadroDoUso>
+          {quem ? (
+            <QuadroDoUso titulo={quem.titulo} icone={alcance?.tipo === "escola" ? UserCheck : School} onInfo={() => setDetalhe("quem")} destino={equipe}>
+              <span className={NUMERO_DO_QUADRO}>
+                {quem.usando} de {quem.total}
+              </span>
+              <span className={DETALHE_DO_QUADRO}>{quem.detalhe}</span>
+            </QuadroDoUso>
+          ) : null}
+          <QuadroDoUso
+            titulo={TITULO_DO_USO}
+            icone={ChartNoAxesColumn}
+            onInfo={() => setDetalhe("uso")}
+            destino={equipe}
+            className="col-span-2"
+          >
+            <dl className="grid grid-cols-3 gap-3">
+              {WIDGETS_DO_USO.map((w) => (
+                <div key={w.chave} className="flex min-w-0 flex-col-reverse justify-end">
+                  <dt className={DETALHE_DO_QUADRO}>{w.rotulo.toLowerCase()}</dt>
+                  <dd className={NUMERO_DO_QUADRO}>{mostrar(alcance, w, carregando)}</dd>
+                </div>
+              ))}
+            </dl>
+          </QuadroDoUso>
         </div>
         {linhaDoAlcance(alcance) ? (
           <p className="mt-2 text-[12.5px] text-[var(--muted-foreground)]">{linhaDoAlcance(alcance)}</p>
         ) : null}
+        <AprendizagemDaRede dados={alcance?.aprendizagem} />
         <UsoPorAno uso={alcance?.uso_por_ano} carregando={carregando} />
         <div className={`mt-5 ${GRADE_DE_2}`}>
           {acoes.filter((a) => !FERRAMENTAS_DO_GESTOR.has(a.chave)).map((a) => (
@@ -324,7 +387,11 @@ export function PainelDoGestor() {
         </div>
       </div>
       {detalhe ? (
-        <DetalheDoQuadro widget={detalhe} alcance={alcance} geral={geral} dias={dias} onFechar={() => setDetalhe(null)} />
+        <DetalheDoQuadro
+          titulo={detalhe === "pessoas" ? WIDGET_DAS_PESSOAS.rotulo : detalhe === "uso" ? TITULO_DO_USO : (quem?.titulo ?? "")}
+          widgets={detalhe === "pessoas" ? [WIDGET_DAS_PESSOAS] : detalhe === "uso" ? WIDGETS_DO_USO : []}
+          texto={detalhe === "quem" ? quem?.explicacao : undefined}
+          alcance={alcance} geral={geral} dias={dias} onFechar={() => setDetalhe(null)} />
       ) : null}
     </div>
   );

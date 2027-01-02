@@ -20,6 +20,7 @@ from deeptutor.edutrilha.papel import GESTOR_ESCOLAR, Papel
 
 logger = logging.getLogger(__name__)
 
+GESTOR_REDE_PERFIL = "GESTOR_REDE"
 DIA = 86400.0
 DIAS = 7
 CACHE_ALCANCE = 60.0
@@ -31,6 +32,8 @@ class Alcance:
     tipo: str  # "rede" ou "escola"
     nome: str
     contas: tuple[tuple[str, str], ...]  # (conta_id, perfil)
+    ids: frozenset[str] = frozenset()  # as redes ou escolas do vínculo
+    escolas: tuple[tuple[str, frozenset[str]], ...] = ()  # (conta_id, escolas dela dentro do alcance)
 
 
 def _contas() -> list[dict[str, Any]]:
@@ -106,15 +109,18 @@ def contas_do_alcance(papel: Papel) -> Alcance | None:
     vinculos = ficha_mod.escolas_dos_professores([str(r["edutrilha_id"]) for r in contas])
     if vinculos is None:
         return None
-    dentro = []
+    dentro, escolas = [], []
     for rec in contas:
         suas = vinculos.get(str(rec["edutrilha_id"]), ())
-        if any((e.escola_id if tipo == "escola" else e.rede_id) in ids for e in suas):
+        minhas = frozenset(e.escola_id for e in suas if (e.escola_id if tipo == "escola" else e.rede_id) in ids)
+        if minhas:
             dentro.append((str(rec["id"]), _perfil(rec)))
-    return Alcance(tipo, nome, tuple(dentro))
+            escolas.append((str(rec["id"]), minhas))
+    return Alcance(tipo, nome, tuple(dentro), frozenset(ids), tuple(escolas))
 
 
-def _somar(contas: list[str], desde: float) -> dict[str, Any]:
+def _somar(contas: list[str], desde: float, ativas: set[str] | None = None) -> dict[str, Any]:
+    """Soma o uso das contas; com ``ativas``, guarda ali quem usou (só para contar escolas, nunca sai daqui)."""
     total, ativos, parcial = uso_mod.Uso(), 0, False
     for conta in contas:
         u = uso_mod.uso_da_conta(conta, desde)
@@ -123,6 +129,8 @@ def _somar(contas: list[str], desde: float) -> dict[str, Any]:
             continue
         total += u
         ativos += u.ativo
+        if u.ativo and ativas is not None:
+            ativas.add(conta)
     return {
         "cadastrados": len(contas),
         "ativos": ativos,
@@ -133,11 +141,22 @@ def _somar(contas: list[str], desde: float) -> dict[str, Any]:
     }
 
 
-def _turmas(papel: Papel) -> int | None:
+def _turmas(papel: Papel) -> tuple[int, set[str]] | None:
+    """(quantas turmas, escolas com turma) do alcance."""
     from deeptutor.edutrilha.papel import alcance
 
     ficha = alcance(papel)
-    return len(ficha.turmas) if ficha is not None else None
+    return (len(ficha.turmas), {t.escola_id for t in ficha.turmas if t.escola_id}) if ficha is not None else None
+
+
+def _escolas_usando(alc: Alcance, ativas: set[str], com_turma: set[str]) -> int:
+    """Escolas com turma em que algum professor ou gestor escolar usou. O gestor da rede não conta por uma escola."""
+    perfis = dict(alc.contas)
+    usando: set[str] = set()
+    for conta, escolas in alc.escolas:
+        if conta in ativas and perfis.get(conta) != GESTOR_REDE_PERFIL:
+            usando |= escolas
+    return len(usando & com_turma)
 
 
 _cache: dict[str, tuple[float, Any]] = {}
@@ -159,7 +178,8 @@ def numeros_do_alcance(papel: Papel, agora: float) -> dict[str, Any] | None:
         alc = contas_do_alcance(papel)
         if alc is None:
             return None
-        somado = _somar([c for c, _ in alc.contas], desde)
+        ativas: set[str] = set()
+        somado = _somar([c for c, _ in alc.contas], desde, ativas)
         try:
             turmas = _turmas(papel)
         except Exception:
@@ -172,12 +192,23 @@ def numeros_do_alcance(papel: Papel, agora: float) -> dict[str, Any] | None:
         except Exception:
             logger.warning("painel do gestor: uso por ano indisponível", exc_info=False)
             uso_por_ano = None
+        try:  # diagnósticos e meta do Ideb (pedido de 02/01)
+            from deeptutor.edutrilha.painel import aprendizagem
+
+            alunos = aprendizagem.ler(alc.tipo, set(alc.ids))
+        except Exception:
+            logger.warning("painel do gestor: aprendizagem indisponível", exc_info=False)
+            alunos = None
         return {
             "tipo": alc.tipo,
             "nome": alc.nome,
             "uso_por_ano": uso_por_ano,
             "professores": sum(1 for _, p in alc.contas if p == "DOCENTE"),
-            "turmas": turmas,
+            "professores_ativos": sum(1 for c, p in alc.contas if p == "DOCENTE" and c in ativas),
+            "turmas": turmas[0] if turmas else None,
+            "escolas": len(turmas[1]) if turmas else None,
+            "escolas_usando": _escolas_usando(alc, ativas, turmas[1]) if turmas else None,
+            "aprendizagem": alunos,
             **somado,
         }
 

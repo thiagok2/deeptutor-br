@@ -113,7 +113,7 @@ describe("ações (R4.2)", () => {
     expect(await screen.findByText("Escola: Escola A")).toBeTruthy();
     expect(screen.getByText("últimos 7 dias")).toBeTruthy();
     expect(screen.getByText("845 mil")).toBeTruthy();
-    expect(screen.getByText("em todo o Tutor: 2,1 milhões")).toBeTruthy();
+    expect(screen.getByText("em todo o Tutor: 9")).toBeTruthy();
     expect(screen.getByText("Conversar com um parceiro que entende das normas e regras")).toBeTruthy();
     expect(screen.queryByText("Conversar como professor")).toBeNull();
     expect(screen.queryByText("Equipe e cota")).toBeNull();
@@ -129,13 +129,57 @@ describe("ações (R4.2)", () => {
       }),
     );
     render(<PainelDoGestor />);
-    fireEvent.click(await screen.findByLabelText("O que é Tokens"));
-    const modal = screen.getByRole("dialog", { name: "Tokens" });
+    fireEvent.click(await screen.findByLabelText("O que é Uso do Tutor"));
+    const modal = screen.getByRole("dialog", { name: "Uso do Tutor" });
     expect(modal.textContent).toContain("750 palavras");
     expect(modal.textContent).toContain("Todo o Tutor (todas as redes)");
     expect(modal.textContent).toContain("62 mil");
+    for (const nome of ["Conversas", "Respostas", "Tokens"]) expect(screen.getByRole("heading", { name: nome })).toBeTruthy();
     fireEvent.click(screen.getByLabelText("Fechar"));
     expect(screen.queryByRole("dialog")).toBeNull();
+  });
+});
+
+describe("quem usa e como estão os alunos (pedido de 02/01)", () => {
+  const base = { professores: 10, turmas: 14, cadastrados: 12, ativos: 4, conversas: 31, respostas: 120, tokens: 1, parcial: false };
+  const acoes = { normas: false, modo_professor: false, equipe: false };
+  const item = { componente: "LP", rodada: "3º ciclo", alunos: 203, insuficiente: 11, adequado_pct: 72, adequado_pct_inicial: 52, ano: "5º ano" };
+  const meta = { etapa: "ANOS_INICIAIS", edicao: 2025, meta_edicao: 2027, escolas: 86, na_meta: 12, perto: 18, unica: null,
+    distantes: [{ escola: "Escola Longe", ideb: 4.2, meta: 6.6, falta: 2.4 }] };
+
+  it("rede: escolas usando, diagnóstico com a mudança no ano e caminho da meta", async () => {
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, alcance: { ...base, tipo: "rede", nome: "Rede X", escolas: 7, escolas_usando: 2,
+      aprendizagem: { diagnostico: { ano_letivo: 2026, demonstracao: true, itens: [item, { ...item, componente: "MT", adequado_pct: 50, insuficiente: 0 }] }, metas: [meta] } } }));
+    render(<PainelDoGestor />);
+    expect((await screen.findByRole("region", { name: "Escolas usando" })).textContent).toContain("2 de 7");
+    const lp = screen.getByRole("region", { name: "Língua Portuguesa · 5º ano" });
+    expect(lp.textContent).toContain("72%");
+    expect(lp.textContent).toContain("+20 pontos desde o começo do ano");
+    expect(lp.textContent).toContain("11 alunos de 203 ainda no Insuficiente");
+    expect(screen.getByRole("region", { name: "Matemática · 5º ano" }).textContent).toContain("−2 pontos");
+    expect(screen.getByText(/Dados de demonstração/)).toBeTruthy();
+    const ideb = screen.getByRole("region", { name: "Ideb dos anos iniciais" });
+    expect(ideb.textContent).toContain("12 de 86");
+    expect(ideb.textContent).toContain("4,2 → 6,6");
+  });
+
+  it("escola: professores ativos e quanto falta para a meta dela", async () => {
+    const unica = { escola: "Escola A", ideb: 5.6, meta: 6.4, falta: 0.8 };
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, alcance: { ...base, tipo: "escola", nome: "Escola A", professores_ativos: 3, escolas: 1, escolas_usando: 1,
+      aprendizagem: { diagnostico: null, metas: [{ ...meta, escolas: 1, na_meta: 0, distantes: [unica], unica }] } } }));
+    render(<PainelDoGestor />);
+    expect((await screen.findByRole("region", { name: "Professores ativos" })).textContent).toContain("3 de 10");
+    expect(screen.queryByText("Escolas usando")).toBeNull();
+    expect(screen.getByRole("region", { name: "Ideb dos anos iniciais" }).textContent).toContain("Meta de 2027: 6,4; faltam 0,8.");
+    expect(screen.queryByText("Aprendizagem dos alunos")).toBeNull();
+  });
+
+  it("sem os dados do servidor, os blocos não aparecem", async () => {
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, alcance: { ...base, tipo: "rede", nome: "Rede X", aprendizagem: null } }));
+    render(<PainelDoGestor />);
+    await screen.findByText("Rede X");
+    expect(screen.queryByText("Escolas usando")).toBeNull();
+    expect(screen.queryByText("Caminho até a meta do Ideb")).toBeNull();
   });
 });
 
@@ -224,9 +268,9 @@ describe("livros, Leitura imersiva e Escrita com IA (spec 20261229-0144, D7)", (
   it("os números levam à Equipe e cota quando o gestor pode abri-la; o i continua abrindo a explicação", async () => {
     rede.fetch.mockResolvedValue(painel({ equipe: true }));
     render(<PainelDoGestor />);
-    const link = await screen.findByRole("link", { name: "Abrir Tokens na Equipe e cota" });
+    const link = await screen.findByRole("link", { name: "Abrir Uso do Tutor na Equipe e cota" });
     expect(link.getAttribute("href")).toBe("/professores");
-    expect(screen.getByRole("button", { name: "O que é Tokens" }).closest("a")).toBeNull();
+    expect(screen.getByRole("button", { name: "O que é Uso do Tutor" }).closest("a")).toBeNull();
     cleanup();
     rede.fetch.mockResolvedValue(painel({}));
     render(<PainelDoGestor />);
@@ -249,7 +293,7 @@ describe("livros, Leitura imersiva e Escrita com IA (spec 20261229-0144, D7)", (
     expect(topo.textContent).toContain("Livros");
     expect(topo.textContent).toContain("Leitura imersiva");
     expect(topo.textContent).not.toContain("Conversar com um parceiro");
-    const numeros = screen.getByText("Tokens");
+    const numeros = screen.getByText("Uso do Tutor");
     expect(topo.compareDocumentPosition(numeros) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 

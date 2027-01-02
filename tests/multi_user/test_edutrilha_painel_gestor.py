@@ -11,7 +11,7 @@ import pytest
 from deeptutor.edutrilha import ficha as ficha_mod
 from deeptutor.edutrilha.ficha.modelos import Escola
 from deeptutor.edutrilha.gestor.rede import RedeDoGestor
-from deeptutor.edutrilha.painel import gestor, uso
+from deeptutor.edutrilha.painel import aprendizagem, gestor, uso
 from deeptutor.edutrilha.papel import GESTOR_ESCOLAR, GESTOR_REDE, Papel
 from tests.multi_user.test_edutrilha_cota_api import _admin  # noqa: F401
 from tests.multi_user.test_edutrilha_home_do_docente import _professor
@@ -145,11 +145,13 @@ def test_gestor_da_rede_sem_vinculo_usa_as_escolas_da_ficha(mundo):
 def test_resumo_soma_e_marca_parcial(mundo, monkeypatch):
     usos = {"p1": uso.Uso(2, 5, 1000), "p2": uso.Uso(0, 0, 0), "g1": None, "e1": uso.Uso(1, 1, 10), "p3": uso.Uso(1, 2, 7)}
     monkeypatch.setattr(uso, "uso_da_conta", lambda conta, desde, **k: usos[conta])
-    monkeypatch.setattr(gestor, "_turmas", lambda papel: 4)
+    monkeypatch.setattr(gestor, "_turmas", lambda papel: (4, {"A", "B"}))
     feito = gestor.resumo(Papel(GESTOR_REDE, "g1", "GESTOR_REDE"), AGORA)
     a = feito["alcance"]
     assert (a["cadastrados"], a["ativos"], a["conversas"], a["respostas"], a["tokens"]) == (4, 2, 3, 6, 1010)
     assert a["parcial"] is True and a["professores"] == 2 and a["turmas"] == 4
+    # p1 (Escola A) usou, p2 (Escola B) não; g1 ilegível; e1 é da Escola A.
+    assert (a["escolas"], a["escolas_usando"], a["professores_ativos"]) == (2, 1, 1)
     g = feito["geral"]
     assert (g["cadastrados"], g["ativos"], g["tokens"]) == (5, 3, 1017)
     texto = json.dumps(feito)
@@ -166,6 +168,68 @@ def test_alcance_que_falha_nao_derruba_o_geral(mundo, monkeypatch):
     feito = gestor.resumo(Papel(GESTOR_REDE, "g1", "GESTOR_REDE"), AGORA)
     assert feito["alcance"] is None
     assert feito["geral"]["cadastrados"] == 5
+
+
+def test_gestor_da_rede_ativo_nao_conta_como_escola_usando():
+    alc = gestor.Alcance("rede", "R", (("g", "GESTOR_REDE"), ("p", "DOCENTE")), frozenset({"R1"}),
+                         (("g", frozenset({"A"})), ("p", frozenset({"B", "sem-turma"}))))
+    assert gestor._escolas_usando(alc, {"g", "p"}, {"A", "B"}) == 1
+
+
+# --- aprendizagem e metas (pedido de 02/01) ---------------------------------------------------------
+
+
+def _faixa(rodada, nome, alunos, componente="LP", letivo=2026, escola="A"):
+    return {"escola_id": escola, "componente": componente, "ano_avaliado": "5º ano", "ano_letivo": letivo,
+            "rodada": rodada, "nome_da_rodada": f"r{rodada}", "demonstracao": False, "faixa": 1,
+            "nome_da_faixa": nome, "alunos": alunos}
+
+
+def test_diagnostico_compara_a_ultima_rodada_com_a_primeira():
+    feito = aprendizagem.resumir_diagnostico([
+        _faixa(1, "Insuficiente", 5), _faixa(1, "Proficiente", 5),
+        _faixa(4, "Insuficiente", 2), _faixa(4, "Básico", 2), _faixa(4, "Proficiente", 4), _faixa(4, "Avançado", 2, escola="B"),
+        _faixa(1, "Básico", 3, "MT"),
+        _faixa(4, "Insuficiente", 99, letivo=2025),  # ano letivo passado não entra
+    ])
+    lp, mt = feito["itens"]
+    assert lp == {"ano": "5º ano", "componente": "LP", "rodada": "r4", "alunos": 10, "adequado_pct": 60,
+                  "insuficiente": 2, "adequado_pct_inicial": 50}
+    assert mt["adequado_pct_inicial"] is None  # uma rodada só: sem comparação
+    assert aprendizagem.resumir_diagnostico([]) is None
+
+
+def _meta(escola, ideb, meta, etapa="ANOS_INICIAIS", edicao=2025):
+    return {"escola_id": escola, "escola_nome": escola, "etapa": etapa, "edicao": edicao, "ideb": ideb,
+            "meta_edicao": edicao + 2, "meta_ideb": meta}
+
+
+def test_metas_contam_quem_chegou_quem_esta_perto_e_as_mais_distantes():
+    iniciais, finais = aprendizagem.resumir_metas([
+        _meta("A", "6.0", "6.0"), _meta("B", "5.7", "6.0"), _meta("C", "5.0", "6.0"), _meta("D", "4.0", "6.0"),
+        _meta("E", "5.2", "6.0"), _meta("velha", "3.0", "6.0", edicao=2019),
+        _meta("A", "4.3", "5.0", "ANOS_FINAIS"),
+    ])
+    assert (iniciais["escolas"], iniciais["na_meta"], iniciais["perto"], iniciais["meta_edicao"]) == (5, 1, 1, 2027)
+    assert [e["escola"] for e in iniciais["distantes"]] == ["D", "C", "E"]
+    assert finais["unica"] == {"escola": "A", "ideb": 4.3, "meta": 5.0, "falta": 0.7}
+
+
+def test_sem_banco_o_bloco_nao_aparece(monkeypatch):
+    monkeypatch.setattr(aprendizagem.fonte, "consultar", lambda sql, args=(): None)
+    assert aprendizagem.ler("rede", {"R1"}) is None
+    assert aprendizagem.ler("escola", {"A"}) is None
+
+
+def test_sql_do_gestor_esta_em_dia_e_so_tem_totais():
+    from pathlib import Path
+
+    from deeptutor.edutrilha.contexto.consultas import sql_das_views
+
+    arquivo = Path("specs/20270102-1500-indicadores-do-gestor/views_gestor.sql").read_text("utf-8")
+    assert sql_das_views(aprendizagem.CORPOS) in arquivo
+    for proibido in ("estudante", "turma_id", "cpf"):
+        assert proibido not in " ".join(aprendizagem.CORPOS.values()).lower()
 
 
 # --- rota ----------------------------------------------------------------------------------------

@@ -103,6 +103,12 @@ export const ACOES: Acao[] = [
     icone: MessageSquarePlus,
     para: TELA_DO_CHAT,
   },
+  {
+    rotulo: "Abrir a área de aprendizagem",
+    explicacao: "Livros, leitura imersiva, prática e as outras ferramentas de estudo.",
+    icone: GraduationCap,
+    para: "/learning",
+  },
 ];
 
 /** O endereço da ação, ou `null` quando ela ainda não está disponível ("em breve"). */
@@ -133,6 +139,11 @@ export interface AlcanceDoGestor extends TotaisDoUso {
   nome: string;
   professores: number;
   turmas: number | null;
+  /** Escolas com turma no alcance, e em quantas alguém usou o Tutor no período (servidor antigo não manda). */
+  escolas?: number | null;
+  escolas_usando?: number | null;
+  professores_ativos?: number;
+  aprendizagem?: import("./AprendizagemDaRede").DadosDaAprendizagem | null;
 }
 
 export interface AcoesPermitidas {
@@ -198,6 +209,10 @@ export const WIDGETS_DO_GESTOR: WidgetDoGestor[] = [
       "Conta a pergunta, a resposta e o material consultado, inclusive pelos parceiros. É o que mede o custo e a cota.",
   },
 ];
+
+/** Conversas, respostas e tokens: um quadro só (pedido de 02/01). */
+export const WIDGET_DAS_PESSOAS = WIDGETS_DO_GESTOR[0];
+export const WIDGETS_DO_USO = WIDGETS_DO_GESTOR.slice(1);
 
 export interface AcaoDoGestor {
   chave: "parceiro" | "normas" | "professor" | "livros" | "leitura" | "escrita" | "equipe";

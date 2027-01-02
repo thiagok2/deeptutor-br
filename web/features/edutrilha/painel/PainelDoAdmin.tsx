@@ -25,7 +25,7 @@ import {
   QUADRO_DO_NUMERO,
   ROTULO_DO_QUADRO,
   TITULO_DO_CARTAO,
-  GRADE_DE_3,
+  GRADE_DE_2,
   GRADE_DE_NUMEROS_5,
 } from "../brand/tela";
 import { ProtegeRotaDeAdmin } from "../SoAdmin";
@@ -137,7 +137,7 @@ export function PainelDoAdmin() {
             ))}
           </div>
           <UsoPorAno uso={dados ? dados.numeros.uso_por_ano : null} carregando={carregando} />
-          <div className={`mt-5 ${GRADE_DE_3}`}>
+          <div className={`mt-5 ${GRADE_DE_2}`}>
             {ACOES.map((a) => (
               <CartaoDaAcao key={a.rotulo} acao={a} destino={carregando && a.parceiro ? null : destinoDaAcao(a, existentes)} />
             ))}

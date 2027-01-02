@@ -80,6 +80,7 @@ describe("Painel", () => {
     expect(screen.getByRole("region", { name: "Questões no banco" }).textContent).toContain("—");
     expect(screen.getByRole("link", { name: /Acessar como gestor de uma rede/ }).getAttribute("href")).toBe("/como-gestor");
     expect(screen.getByRole("link", { name: /Iniciar conversa/ }).getAttribute("href")).toBe("/chat");
+    expect(screen.getByRole("link", { name: /área de aprendizagem/ }).getAttribute("href")).toBe("/learning");
     expect(screen.queryByRole("link", { name: /especialista de mercado/ })).toBeNull();
     expect(screen.getByText("em breve")).toBeTruthy();
     // Pedido de 31/12 (spec 20261231-1253): os botões do fim saíram (o "ver como" segue no menu do usuário).
