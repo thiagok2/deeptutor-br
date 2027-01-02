@@ -1,6 +1,7 @@
 # Tarefas: painel do professor e ferramentas do gestor
 
-Status: aprovado pelo Thiago em 29/12/2026. Design aprovado em [design.md](design.md).
+Status: aprovado pelo Thiago em 29/12/2026. Design aprovado em [design.md](design.md). Concluída em 29/12/2026: 15/15,
+em produção (a258a680d).
 
 Regras desta rodada:
 - Só local; nada em produção, nem commit, push ou deploy sem ok.
@@ -213,7 +214,7 @@ Regras desta rodada:
     `edutrilha-livros-publicacao.spec.tsx`. Vitest fork 373 verdes; notas/Co-Writer/aprendizagem do upstream 105 verdes;
     tsc ok.
 
-- [ ] 13. **Parada:** você confere na tela
+- [x] 13. **Parada:** você confere na tela
   - Professor: começa no painel do professor; especialista certo por ano/componente; parceiro pedagógico; livros; banco;
     Caderno sem o companheiro, notas funcionando.
   - Gestor: começa no painel do gestor; três entradas com exemplos e o aviso da leitura; Leitura imersiva e Escrita com
@@ -231,7 +232,8 @@ Regras desta rodada:
       disponível na sua rede" (motivos que não eram verdade).
     - Página do Caderno: de volta a `companion={companheiroDoFork(Companion)}` numa linha (o teste do upstream
       `co-writer-workspace.spec.tsx` exige a página com menos de 20 linhas); o fork guarda um invólucro por companheiro.
-  - Falta a conferência na tela com o servidor novo (parar o Tutor antigo da 8035/8036 e subir este).
+  - Conferido na tela pelo Thiago em 29/12, com o Tutor novo na 8035/8036 (o antigo, de outra sessão, parado com o ok
+    dele).
 
 ## Bloco C: fechamento
 
@@ -246,7 +248,7 @@ Regras desta rodada:
     companheiro antes da cota) e marcada "fork (EduTrilha)". A guarda da página do Caderno fica no vitest
     (`edutrilha-ferramentas.spec.tsx`); a de `server.json`, em `test_edutrilha_ferramentas_modo.py`.
 
-- [ ] 15. Bateria completa local e status da spec
+- [x] 15. Bateria completa local e status da spec
   - Testes do fork (Python e vitest) e `tsc` do front; registrar resultado aqui.
   - Commit, push e deploy: **só com o seu ok**, um passo de cada vez (mensagem de uma linha, sem Co-Authored-By). Em
     produção não há DDL: só a imagem nova e o restart.
@@ -255,4 +257,7 @@ Regras desta rodada:
     antigos; `tsc` sem erro. Upstream ligado (notes, co_writer, reading, fork, api, modules, architecture,
     services/session): mesmas falhas do HEAD rodado com o login ligado (401 em tests/api; modules/architecture do
     ambiente; `test_regenerate` instável, 2 subtestes nos dois lados); `test_router_loader` passou a passar (índice
-    regerado). Falta: conferência na tela (13) e o seu ok para commit.
+    regerado).
+  - Commit a258a680d (29/12, com ok), push e deploy no mesmo dia: imagem `a258a680d` no ar, healthy; rotas novas
+    respondem 401 em produção; sem DDL. Rollback: `rollback-20261229` (revision 69fbb5a15) e
+    `~/backups/deeptutor-data-20261229.tgz` no ampere-oracle. Falta só a conferência do Thiago em produção.

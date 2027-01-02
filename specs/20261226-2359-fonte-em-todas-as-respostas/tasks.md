@@ -29,4 +29,4 @@ Status 27/12: tarefas 1–10 feitas. pytest (multi_user + capabilities) e vitest
 
 - [x] 9. pytest e vitest do fork, tsc; bateria curta no gpt-4.1-mini (5 por tipo de parceiro).
 - [~] 10. Reiniciar o servidor local e conferir na tela. (servidor reiniciado e rota conferida pela API; a tela fica para o Thiago)
-- [ ] 11. Produção (almas e bases dos especialistas) e commit, só com ok do Thiago.
+- [x] 11. (27/12: feito; deploy sha-67cf1b9) Produção (almas e bases dos especialistas) e commit, só com ok do Thiago.

@@ -27,7 +27,7 @@ Status: 1–10 feitas em 26/12 (pytest e vitest do fork verdes, tsc ok). Ajuste 
 
 - [x] 10. pytest (edutrilha), vitest (edutrilha), tsc.
 - [~] 11. Conferência na tela pelo Thiago (gestor, gestor escolar, admin como gestor da rede, professor com o botão das normas).
-- [ ] 12. Commit, com ok do Thiago (junto ou separado do parceiro de normas).
+- [x] 12. (27/12: feito; deploy sha-67cf1b9) Commit, com ok do Thiago (junto ou separado do parceiro de normas).
 
 ## Ajustes depois da conferência na tela (27/12)
 

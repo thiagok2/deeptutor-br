@@ -132,4 +132,4 @@ commitado.
 - [ ] 20. Conferência local pelo Thiago: um quiz com modo jogo feito por 2 alunos em 2 navegadores (intervalo,
   posição, celebração, pódio), e um sem modo jogo.
 - [x] 21. Registrar no `specs/docs/radar-de-escala.md` a soma da posição com cache de 10 s.
-- [ ] 22. Commits por entrega, com ok. DDL em produção à parte, com ok.
+- [x] 22. (27/12: feito; deploy sha-67cf1b9) Commits por entrega, com ok. DDL em produção à parte, com ok.

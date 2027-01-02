@@ -104,5 +104,5 @@ nos próprios dados, e não no resumo, para não esperar outro pedido antes das 
   - o link da Home;
   - as pílulas;
   - o calendário depois de criar, encerrar e apagar um quiz e de liberar assuntos.
-- [ ] 14. Commits por entrega, com ok. Esta spec depende da spec 20261227-1532, que ainda não foi commitada: o commit
+- [x] 14. (27/12: feito; deploy sha-67cf1b9) Commits por entrega, com ok. Esta spec depende da spec 20261227-1532, que ainda não foi commitada: o commit
   dela vem antes.

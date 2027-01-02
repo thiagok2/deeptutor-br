@@ -62,4 +62,4 @@ Status (27/12): tarefas 1–6 feitas. Falta a conferência (7) e o commit (8). N
   - o caminho até a prática livre;
   - a faixa;
   - o fim do quiz.
-- [ ] 8. Commit, com ok.
+- [x] 8. (27/12: feito; deploy sha-67cf1b9) Commit, com ok.

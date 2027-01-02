@@ -86,6 +86,7 @@ Regras desta rodada:
 - [ ] 8. Commit (com ok). Produção: deploy (push em `develop` + reinício pelo Coolify, que o workflow não faz) e
   publicação das 10 almas leves (`specs/20261227-1700-especialistas-por-ano/scripts/publicar_almas.py`), só com ok.
   - _Requirements: R5_
+  - 28/12: commit 69fbb5a15 e push em `develop`. Deploy e almas em produção ficam com a outra janela.
 
 ## Status
 

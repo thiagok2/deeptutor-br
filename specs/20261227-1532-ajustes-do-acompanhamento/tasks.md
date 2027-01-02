@@ -149,4 +149,4 @@ Status (27/12): entregas 1–5 feitas (1–22). ajustes_ddl.sql só no banco loc
   - a página de um aluno com avaliação no EduTrilha;
   - abrir o quiz pelo QR no celular;
   - um quiz com ranking para os alunos, encerrado, visto como professor (tela cheia) e como aluno (top 5).
-- [ ] 24. Commits por entrega, com ok.
+- [x] 24. (27/12: feito; deploy sha-67cf1b9) Commits por entrega, com ok.

@@ -29,7 +29,7 @@ Faltam: 2, 10, 11, 17–20, 24 (resto), 26, 28, 29 e 34 (carga com a sessão ún
 
 - [x] 1. `pratica_ddl.sql`: cinco tabelas (D3, D11, D12), idempotente, só `estudante_id` (sem nome).
   - _Requirements: 2.2, 2.4, 5.1, 6.1, 6.2, 9.3, 10.5_
-- [ ] 2. **Aplicar o DDL** no banco do EduTrilha (= produção), com ok no momento; conferir as 5 tabelas vazias. Aplicar
+- [x] 2. (27/12: feito; deploy sha-67cf1b9) **Aplicar o DDL** no banco do EduTrilha (= produção), com ok no momento; conferir as 5 tabelas vazias. Aplicar
   também no `edutrilha_test` local (testes e carga).
   - _Requirements: 5.1_
 
@@ -118,7 +118,7 @@ Faltam: 2, 10, 11, 17–20, 24 (resto), 26, 28, 29 e 34 (carga com a sessão ún
 - [ ] 28. Conferência local com aluno de demonstração (9º ano de Maceió): professor gera código e libera; aluno entra,
   pratica, revisa, vê erros e calendário; qualquer rota do DeepTutor recusa; parceiro responde "quem praticou";
   professor traz questões para o Praticar e vê o calendário; desativar código derruba o aluno.
-- [ ] 29. Commit (com ok do Thiago).
+- [x] 29. (27/12: feito; deploy sha-67cf1b9) Commit (com ok do Thiago).
 
 ## v4: sessão única e aviso de entrada duplicada (D15, R13.5–13.6) — feita 27/12 (30, 32, 33); PIN adiado
 

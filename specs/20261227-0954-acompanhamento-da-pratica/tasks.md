@@ -115,4 +115,4 @@ Status (27/12): 1–18 e 20 feitas; DDL (`acompanhamento_ddl.sql`) aplicada só 
   - um quiz feito por 2 alunos em 2 navegadores.
 - [x] 20. Registrar em `specs/docs/radar-de-escala.md` o que muda na escala (consultas de agregação por turma; cache, se
   a medição pedir).
-- [ ] 21. Commits por entrega, com ok do Thiago. DDL em produção à parte, com ok.
+- [x] 21. (27/12: feito; deploy sha-67cf1b9) Commits por entrega, com ok do Thiago. DDL em produção à parte, com ok.
