@@ -9,6 +9,7 @@ import { Plus, ChevronRight, MessageCircle, Users } from 'lucide-react'
 import PartnerAvatar from '@/components/partners/PartnerAvatar'
 import { usePartnerNavigation } from '@/hooks/usePartnerNavigation'
 import { partnerSessionHref } from '@/lib/navigation'
+import { displaySessionTitle } from '@/lib/session-title' // fork (EduTrilha): marcador "New conversation" traduzido (spec 20270101-2353)
 
 export function PartnerNavigation({ active = true }: { active?: boolean }) {
   const { t } = useTranslation()
@@ -124,7 +125,7 @@ export function PartnerNavigation({ active = true }: { active?: boolean }) {
                 <NavigationRow
                   key={`${row.kind}:${row.owner_id}:${row.session_key}`}
                   href={href}
-                  label={row.title || t('New conversation')}
+                  label={displaySessionTitle(row.title, t('New conversation'))}
                   detail={row.owner_name}
                   icon={row.kind === 'group' ? Users : MessageCircle}
                   active={

@@ -24,6 +24,7 @@ import { READING_HOME, readingCollectionRoute } from "@/lib/learning-routes";
 import type { WorkspaceMenuItem } from "@/components/reading/workspace-menu-context";
 import { PageToolButtons, ReadAloudButton } from "./ReadAloudButton";
 import { WorkspaceMenu } from "./WorkspaceMenu";
+import { displaySessionTitle } from "@/lib/session-title"; // fork (EduTrilha): marcador "New conversation" traduzido (spec 20270101-2353)
 
 const ICON_BUTTON =
   "flex size-7 shrink-0 items-center justify-center rounded-md transition hover:bg-[var(--muted)] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent";
@@ -235,7 +236,7 @@ export function CompanionHead({
   return (
     <div className="dt-companion-head flex h-12 shrink-0 items-center gap-1 pl-4 pr-2">
       <span className="min-w-0 flex-1 truncate text-[13px] font-medium text-[var(--foreground)]">
-        {title?.trim() || t("Reading companion title")}
+        {displaySessionTitle(title, t("Reading companion title"))}
       </span>
       <BarButton label={t("New conversation")} onClick={onStartOver} disabled={!canStartOver}>
         <SquarePen size={14} />

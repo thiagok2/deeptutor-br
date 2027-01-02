@@ -19,6 +19,7 @@ import type { SessionSummary } from '@/lib/session-api'
 import { isNoteSession } from '@/lib/mastery-session'
 import { learningSurface } from '@/components/learning/surfaces'
 import { navVisibleUnderPolicy } from './nav-entries'
+import { displaySessionTitle } from '@/lib/session-title' // fork (EduTrilha): marcador "New conversation" traduzido (spec 20270101-2353)
 
 interface PaletteItem {
   id: string
@@ -118,7 +119,7 @@ export function CommandPalette({
       )
       .map(session => ({
         id: `session:${session.session_id}`,
-        label: session.title || t('New conversation'),
+        label: displaySessionTitle(session.title, t('New conversation')),
         icon: glyph(MessageCircle),
         run: () => void (onSelectSession ? onSelectSession(session.session_id) : go(`/chat/${session.session_id}`)()),
       }))

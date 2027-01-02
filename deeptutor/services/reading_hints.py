@@ -418,12 +418,15 @@ async def _call_llm(material: _Material, language: str) -> str:
     from deeptutor.services.llm import complete
     from deeptutor.services.model_selection.tasks import TaskKind, task_llm_scope
 
+    from deeptutor.edutrilha.idioma import linha_de_idioma as _linha_de_idioma  # fork (EduTrilha)
+
     zh = _is_zh(language)
     with task_llm_scope(TaskKind.READING_ASK_HINT):
         return await asyncio.wait_for(
             complete(
                 prompt=_render(material, zh),
-                system_prompt=_SYSTEM_ZH if zh else _SYSTEM_EN,
+                # fork (EduTrilha): sugestão sempre em português (edutrilha/idioma.py)
+                system_prompt=(_SYSTEM_ZH if zh else _SYSTEM_EN) + _linha_de_idioma(language),
                 temperature=0.7,
                 max_tokens=120,
                 max_retries=0,

@@ -1377,6 +1377,11 @@ class TurnExecutor:
                         session_id=session_id,
                         ui_language=str(payload.get("language", "en") or "en"),
                     )
+                    # fork (EduTrilha): título pelo objetivo, refeito no decorrer da conversa; falha aberta
+                    # (edutrilha/titulos.py)
+                    from deeptutor.edutrilha.titulos import depois_do_turno as _titulo_pelo_objetivo
+
+                    await _titulo_pelo_objetivo(self, execution, session_id)
                 except Exception:
                     # Not debug: this step is the only thing that names a
                     # conversation, and it has no other error surface. Hiding
