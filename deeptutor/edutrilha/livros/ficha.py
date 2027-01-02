@@ -1,5 +1,7 @@
 """Ficha do livro: autor, revisor, tipo, componente e ano (specs/20261228-1540-vitrine-dos-livros, D1 e D2).
 
+Em 02/01/2027 ganhou edição, data de lançamento e palavras-chave (specs/20270102-1141-livros-do-5ano-e-livretos, 16b).
+
 Fica em ``book.metadata["edutrilha_ficha"]``, sem mudar o modelo do upstream. Gravar a ficha não mexe em
 ``updated_at``, ``revision`` nem no conteúdo: não é edição do livro. Ler e gravar acontecem sem ``await`` no meio,
 como pede a nota de ``deeptutor/book/storage.py``.
@@ -7,7 +9,9 @@ como pede a nota de ``deeptutor/book/storage.py``.
 
 from __future__ import annotations
 
+from datetime import date, datetime
 from typing import Any, Literal
+from zoneinfo import ZoneInfo
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
@@ -36,11 +40,30 @@ class Ficha(BaseModel):
     tipo: Literal["", "serie", "questoes", "livreto", "gestor"] = ""
     componente: Literal["", "LP", "MT"] = ""
     ano: str = Field("", max_length=12)
+    edicao: str = Field("", max_length=20)
+    lancamento: str = ""  # AAAA-MM-DD
+    palavras_chave: str = Field("", max_length=300)  # separadas por vírgula
 
-    @field_validator("autor", "revisor", "ano", mode="before")
+    @field_validator("autor", "revisor", "ano", "edicao", "lancamento", mode="before")
     @classmethod
     def _apara(cls, valor: Any) -> Any:
         return " ".join(valor.split()) if isinstance(valor, str) else valor
+
+    @field_validator("lancamento")
+    @classmethod
+    def _data(cls, valor: str) -> str:
+        return date.fromisoformat(valor).isoformat() if valor else ""
+
+    @field_validator("palavras_chave", mode="before")
+    @classmethod
+    def _palavras(cls, valor: Any) -> Any:
+        if not isinstance(valor, str):
+            return valor
+        unicas: dict[str, str] = {}
+        for palavra in (" ".join(p.split()) for p in valor.split(",")):
+            if palavra:
+                unicas.setdefault(palavra.lower(), palavra)
+        return ", ".join(unicas.values())
 
     def limpa(self) -> dict[str, str]:
         """Só os campos preenchidos; campo vazio some."""
@@ -79,6 +102,19 @@ def gravar_ficha(book_id: str, ficha: Ficha) -> dict[str, str]:
     book.metadata = metadata
     acervo.save_book(book)
     return dados
+
+
+def marcar_lancamento(acervo: BookStorage, book_id: str) -> None:
+    """Na primeira publicação, a data de lançamento vazia vira o dia de hoje. Data já preenchida não muda."""
+    book = acervo.load_book(book_id)
+    if book is None:
+        return
+    ficha = ler_ficha(book)
+    if ficha.get("lancamento"):
+        return
+    hoje = datetime.now(ZoneInfo("America/Maceio")).date().isoformat()
+    book.metadata = {**(book.metadata or {}), CHAVE: {**ficha, "lancamento": hoje}}
+    acervo.save_book(book)
 
 
 # ─── Título do livro (spec 20261228-0008, a pedido em 28/12) ─────────────────────────────────────────────────────

@@ -15,6 +15,12 @@ export interface FichaDoLivro {
   tipo?: TipoDoLivro;
   componente?: ComponenteDoLivro;
   ano?: string;
+  /** "1ª". */
+  edicao?: string;
+  /** AAAA-MM-DD. */
+  lancamento?: string;
+  /** Separadas por vírgula. */
+  palavras_chave?: string;
 }
 
 export const ROTULO_DO_TIPO: Record<TipoDoLivro, string> = {
@@ -46,6 +52,12 @@ export function fichaGravada(metadata: Record<string, unknown> | null | undefine
   if (typeof f.tipo === "string" && TIPOS.has(f.tipo)) ficha.tipo = f.tipo as TipoDoLivro;
   if (typeof f.componente === "string" && COMPONENTES.has(f.componente)) ficha.componente = f.componente as ComponenteDoLivro;
   if (ano) ficha.ano = ano;
+  const edicao = texto(f.edicao);
+  const lancamento = texto(f.lancamento);
+  const palavras = texto(f.palavras_chave);
+  if (edicao) ficha.edicao = edicao;
+  if (lancamento) ficha.lancamento = lancamento;
+  if (palavras) ficha.palavras_chave = palavras;
   return ficha;
 }
 
@@ -73,6 +85,45 @@ export function linhaDaFicha(ficha: FichaDoLivro): string {
   return [ficha.autor && `Autor: ${ficha.autor}`, ficha.revisor && `Revisão: ${ficha.revisor}`].filter(Boolean).join(" · ");
 }
 
+const NOME_DO_COMPONENTE: Record<ComponenteDoLivro, string> = { LP: "Língua Portuguesa", MT: "Matemática" };
+
+/** "2027-01-02" → "02/01/2027", sem passar por Date (que mudaria o dia pelo fuso). */
+export function dataDoLancamento(ficha: FichaDoLivro): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ficha.lancamento ?? "");
+  return m ? `${m[3]}/${m[2]}/${m[1]}` : "";
+}
+
+export function palavrasChave(ficha: FichaDoLivro): string[] {
+  return (ficha.palavras_chave ?? "").split(",").map((p) => p.trim()).filter(Boolean);
+}
+
+/** Os dados do livro para o modal: rótulo e valor, só os que existem. */
+export function linhasDeInfo(ficha: FichaDoLivro): [string, string][] {
+  const linhas: [string, string | undefined][] = [
+    ["Autor", ficha.autor],
+    ["Revisão", ficha.revisor],
+    ["Edição", ficha.edicao],
+    ["Lançamento", dataDoLancamento(ficha)],
+    ["Tipo", ficha.tipo && ROTULO_DO_TIPO[ficha.tipo]],
+    ["Componente", ficha.componente && NOME_DO_COMPONENTE[ficha.componente]],
+    ["Ano", ficha.ano],
+  ];
+  return linhas.filter((l): l is [string, string] => Boolean(l[1]));
+}
+
+/** O resumo da dica: autoria, edição, lançamento e palavras-chave em uma linha só. */
+export function resumoDaFicha(ficha: FichaDoLivro): string {
+  const lancamento = dataDoLancamento(ficha);
+  return [
+    linhaDaFicha(ficha),
+    ficha.edicao && `${ficha.edicao} edição`,
+    lancamento && `Lançamento: ${lancamento}`,
+    palavrasChave(ficha).length > 0 && `Palavras-chave: ${palavrasChave(ficha).join(", ")}`,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
+
 export interface NumerosDeLivros {
   disponiveis: number;
   emLeitura: number;
@@ -91,6 +142,9 @@ export function contarLivros(livros: { reading?: { percent?: number } }[]): Nume
   return { disponiveis: livros.length, emLeitura, concluidos };
 }
 
+/** Avisa a tela aberta que a ficha mudou. */
+export const EVENTO_FICHA = "edutrilha:ficha";
+
 /** Grava a ficha (só admin; a rota recusa os outros). Devolve a ficha como ficou gravada. */
 export async function salvarFicha(bookId: string, ficha: FichaDoLivro): Promise<FichaDoLivro> {
   const corpo = {
@@ -99,6 +153,9 @@ export async function salvarFicha(bookId: string, ficha: FichaDoLivro): Promise<
     tipo: ficha.tipo ?? "",
     componente: ficha.componente ?? "",
     ano: ficha.ano ?? "",
+    edicao: ficha.edicao ?? "",
+    lancamento: ficha.lancamento ?? "",
+    palavras_chave: ficha.palavras_chave ?? "",
   };
   const r = await apiFetch(apiUrl(`/api/edutrilha/livros/${encodeURIComponent(bookId)}/ficha`), {
     method: "PUT",
@@ -117,7 +174,9 @@ export async function salvarFicha(bookId: string, ficha: FichaDoLivro): Promise<
     throw new Error(detalhe || "Não consegui salvar a ficha agora.");
   }
   const j = (await r.json()) as { ficha?: Record<string, unknown> };
-  return fichaGravada({ edutrilha_ficha: j.ficha ?? {} });
+  const gravada = fichaGravada({ edutrilha_ficha: j.ficha ?? {} });
+  window.dispatchEvent(new CustomEvent(EVENTO_FICHA, { detail: { bookId, ficha: gravada } }));
+  return gravada;
 }
 
 

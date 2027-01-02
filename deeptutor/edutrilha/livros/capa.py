@@ -7,7 +7,10 @@ A geração leva dezenas de segundos (``await``). Por isso o livro é lido **de 
 ler, mudar e gravar o manifesto acontecem sem ``await`` no meio, como pede a nota de ``deeptutor/book/storage.py``:
 assim uma ficha gravada enquanto a imagem era gerada não se perde.
 
-O pedido à IA leva só tipo, componente, ano e título. Nunca autor, revisor, professor ou aluno (R5.3).
+Cada ano tem a sua cor e os livros do 1º ao 8º têm uma cena própria (specs/20270102-1141, 16a); os outros usam a cena
+geral do componente. As cores são as mesmas de ``web/features/edutrilha/livros/coresDoAno.ts``.
+
+O pedido à IA leva só tipo, componente e ano. Nunca autor, revisor, professor ou aluno (R5.3).
 """
 
 from __future__ import annotations
@@ -26,14 +29,57 @@ from deeptutor.edutrilha.livros.ficha import LivroGerando, LivroNaoEncontrado, _
 
 CHAVE = "edutrilha_capa"
 ARQUIVO = "capa.webp"
-ESTILO = "plano-v1"
+ESTILO = "recorte-v2"
 LARGURA, ALTURA = 768, 1024  # 3:4
 
 ESTILO_FIXO = (
-    "Flat, soft vector illustration for the cover of a teacher's book. Simple rounded shapes, no heavy outlines, "
-    "gentle light-blue gradient background, calm blue palette (#1d4ed8, #3b82f6, #dbeafe) with one small accent "
-    "colour. Vertical composition; keep the top third mostly empty and calm."
+    "Imaginative layered paper-cut illustration for the cover of a teacher's book: crisp cut-paper shapes, soft "
+    "shadows between layers, subtle paper texture, playful and elegant, one clear focal idea. Vertical composition "
+    "filling the lower two thirds; keep the top quarter calm and almost empty."
 )
+# Por ano: nome da cor, cor forte, cor média e fundo claro.
+CORES_DO_ANO = {
+    "1": ("sunny golden yellow", "#a16207", "#eab308", "#fef3c7"),
+    "2": ("warm orange", "#c2410c", "#fb923c", "#ffedd5"),
+    "3": ("raspberry pink", "#be185d", "#f472b6", "#fce7f3"),
+    "4": ("violet purple", "#7e22ce", "#c084fc", "#f3e8ff"),
+    "5": ("leaf green", "#15803d", "#4ade80", "#dcfce7"),
+    "6": ("turquoise teal", "#0f766e", "#2dd4bf", "#ccfbf1"),
+    "7": ("cherry red", "#b91c1c", "#f87171", "#fee2e2"),
+    "8": ("olive and lime", "#4d7c0f", "#a3e635", "#ecfccb"),
+    "9": ("calm blue", "#1d4ed8", "#3b82f6", "#dbeafe"),
+}
+CENAS = {
+    ("LP", "1"): "a paper boat folded from a blank page sailing across a puddle, with a crayon as its mast and blank toy "
+    "blocks on the shore",
+    ("LP", "2"): "a big kite made from a blank notebook page flying over small hills, its tail made of tiny empty speech "
+    "bubbles",
+    ("LP", "3"): "an open pop-up storybook from which a small forest, a paper fox and a round moon rise",
+    ("LP", "4"): "a paper plane leaving a dotted trail over the rooftops of a small town, flying out of an open envelope",
+    ("LP", "5"): "a landscape whose rolling hills are the pages of an open book, and a large magnifying glass rising over "
+    "them like the sun",
+    ("LP", "6"): "a folded newspaper, with only grey lines instead of text, unfolding into the skyline of a city",
+    ("LP", "7"): "small woodcut-style prints of a bird, a cactus, a sun and a fish hanging by clothespins on a string, as "
+    "in a northeastern Brazilian cordel fair, above an open book",
+    ("LP", "8"): "two floating islands shaped like speech bubbles joined by a rope bridge, with a megaphone on one and an "
+    "open book on the other",
+    ("MT", "1"): "a hill with a giant colourful abacus, ladybirds and bottle caps lined up in small groups",
+    ("MT", "2"): "a little market stall with fruit sorted in equal groups, blank coins and a two-pan scale",
+    ("MT", "3"): "a garden seen from above with vegetables planted in neat equal rows and columns, and a watering can",
+    ("MT", "4"): "a winding river shaped like a blank ruler crossing fields cut into equal fraction pieces, like a quilt",
+    ("MT", "5"): "a small town built from geometric solids: cube houses, cone trees, cylinder towers and a pyramid",
+    ("MT", "6"): "tangram pieces coming together to form a large bird and a fish",
+    ("MT", "7"): "a cutaway of the sea with a hot-air balloon high above the waterline and a small submarine deep below, "
+    "the two linked by a vertical line with evenly spaced blank marks",
+    ("MT", "8"): "a suspension bridge whose cables draw a smooth curve over a blank square grid, next to a cube-shaped water "
+    "tank",
+}
+CENAS_DE_QUESTOES = {
+    ("LP", "5"): "a treasure map on a clipboard with a dotted path, check marks along the way and a magnifying glass over "
+    "an open book",
+    ("MT", "5"): "a mountain trail climbing over a clipboard, with check-mark flags along the way and geometric puzzle "
+    "pieces as rocks",
+}
 ASSUNTOS = {
     "MT": "a ruler, a compass, a protractor, simple geometric shapes and a small bar chart",
     "LP": "open books, speech bubbles, a quill pen and pages of text with no readable letters",
@@ -83,18 +129,23 @@ def assunto_do_livro(book: Book) -> Assunto:
 def pedido_da_capa(book: Book) -> str:
     """O texto enviado ao modelo de imagem. Só o assunto do livro; estilo e proibições fixos."""
     a = assunto_do_livro(book)
+    ano = a.ano.rstrip("º")
+    cenas = CENAS_DE_QUESTOES if a.tipo == "questoes" else CENAS
     if a.tipo == "gestor":
         objetos = ASSUNTO_GESTOR
+    elif (a.componente, ano) in cenas:
+        objetos = cenas[(a.componente, ano)]
     elif a.tipo == "questoes":
         objetos = ASSUNTO_QUESTOES + ASSUNTOS.get(a.componente, ASSUNTOS["outro"])
     else:
         objetos = ASSUNTOS.get(a.componente, ASSUNTOS["outro"])
-    publico = f"for teachers of grade {a.ano.rstrip('º')} " if a.ano else "for teachers "
-    titulo = " ".join((book.title or "").split())[:160]
-    return (
-        f"{ESTILO_FIXO} Subject: {objetos}, {publico}(Brazilian public school). "
-        f"The book is titled \"{titulo}\" (do not write it). {PROIBICOES}"
+    publico = f"for teachers of grade {ano} " if ano else "for teachers "
+    nome, forte, media, claro = CORES_DO_ANO.get(ano, CORES_DO_ANO["9"])
+    paleta = (
+        f"Dominant colour: {nome}. Background in a soft gradient of {claro}, main shapes in {media} and {forte}, "
+        "white paper, and one or two small contrasting accents."
     )
+    return f"{ESTILO_FIXO} {paleta} Subject: {objetos}, {publico}(Brazilian public school). {PROIBICOES}"
 
 
 def caminho_da_capa(acervo: Any, book_id: str) -> Path:

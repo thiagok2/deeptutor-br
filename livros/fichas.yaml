@@ -1,0 +1,30 @@
+# Fichas dos livros (spec 20270102-1141, 16b). Gravar: livros/scripts/aplicar_fichas.py [--aplicar]
+# Só os campos escritos aqui mudam; campo com "" é apagado. `todos` vale para todos os livros da lista.
+# O lançamento dos livros novos fica vazio: a primeira publicação preenche com o dia.
+todos:
+  edicao: "1ª"
+livros:
+  # Língua Portuguesa: autora Juliana Oliveira, sem revisor por enquanto
+  bk_a44ca3d21c: {autor: Juliana Oliveira, revisor: "", lancamento: "2026-12-28", palavras_chave: "leitura, descritores, oficina, estações, Saeb, 9º ano"}
+  bk_6bc9cfabc9: {autor: Juliana Oliveira, revisor: "", lancamento: "2026-12-28", palavras_chave: "questões, resoluções, leitura, descritores, Saeb, 9º ano"}
+  bk_lp5serie01: {autor: Juliana Oliveira, revisor: "", palavras_chave: "leitura, descritores, oficina, estações, Saeb, 5º ano"}
+  bk_ce0f86ce07: {autor: Juliana Oliveira, revisor: "", palavras_chave: "questões, resoluções, leitura, descritores, Saeb, 5º ano"}
+  bk_lp1livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "alfabetização, sílabas, rimas, sons e letras, escrita inicial, 1º ano"}
+  bk_lp2livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "alfabetização, fluência, ortografia, bilhete, Saveal, 2º ano"}
+  bk_lp3livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "leitura, escrita, ortografia, 3 níveis, quinzenas, 3º ano"}
+  bk_lp4livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "leitura, pontuação, produção de texto, 3 níveis, quinzenas, 4º ano"}
+  bk_lp6livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "notícia, fato e opinião, fábula, concordância, 3 níveis, 6º ano"}
+  bk_lp7livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "manchete, charge, conto, sujeito e verbo, 3 níveis, 7º ano"}
+  bk_lp8livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "opinião, argumentos, ironia, palavras de ligação, 3 níveis, 8º ano"}
+  # Matemática: autor Igor Belo; a revisão fica como está
+  bk_ccbab3e27e: {autor: Igor Belo, lancamento: "2026-12-28", palavras_chave: "descritores, oficina, estações, Saeb, 9º ano"}
+  bk_2820b08601: {autor: Igor Belo, lancamento: "2026-12-28", palavras_chave: "questões, resoluções, descritores, Saeb, 9º ano"}
+  bk_mt5serie01: {autor: Igor Belo, palavras_chave: "descritores, oficina, estações, Saeb, 5º ano"}
+  bk_ee27f17735: {autor: Igor Belo, palavras_chave: "questões, resoluções, descritores, Saeb, 5º ano"}
+  bk_mt1livreto1: {autor: Igor Belo, palavras_chave: "contagem, juntar e tirar, formas, calendário, gráficos, 1º ano"}
+  bk_mt2livreto1: {autor: Igor Belo, palavras_chave: "números até 999, conta com troca, dobro e metade, dinheiro, Saveal, 2º ano"}
+  bk_mt3livreto1: {autor: Igor Belo, palavras_chave: "operações, problemas, medidas, 3 níveis, quinzenas, 3º ano"}
+  bk_mt4livreto1: {autor: Igor Belo, palavras_chave: "operações, frações, medidas, 3 níveis, quinzenas, 4º ano"}
+  bk_mt6livreto1: {autor: Igor Belo, palavras_chave: "frações, números com vírgula, porcentagem, gráficos, 3 níveis, 6º ano"}
+  bk_mt7livreto1: {autor: Igor Belo, palavras_chave: "números negativos, equações, proporção, áreas, 3 níveis, 7º ano"}
+  bk_mt8livreto1: {autor: Igor Belo, palavras_chave: "equações, potências, proporção, volume, média, 3 níveis, 8º ano"}

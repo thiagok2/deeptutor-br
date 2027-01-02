@@ -65,7 +65,7 @@ def acervo_do_admin(mu_isolated_root, monkeypatch):
 def test_gera_grava_e_versao_sobe_sem_mexer_no_resto(acervo_do_admin, pedidos):
     book = _livro(edutrilha_ficha={"autor": "Ana"})
     capa = asyncio.run(gerar_capa(book.id))
-    assert capa["versao"] == 1 and capa["modelo"] == "gpt-image-2" and capa["estilo"] == "plano-v1"
+    assert capa["versao"] == 1 and capa["modelo"] == "gpt-image-2" and capa["estilo"] == "recorte-v2"
     arquivo = acervo_do_admin.book_root(book.id) / "capa.webp"
     with Image.open(arquivo) as img:
         assert img.format == "WEBP" and img.size == (768, 1024)
@@ -101,6 +101,21 @@ def test_pedido_sem_autoria_e_sempre_com_proibicoes():
     assert "Ana" not in pedido and "Igor" not in pedido and "@" not in pedido
     assert "no text" in pedido.lower() and "no people" in pedido.lower() and "no logos" in pedido.lower()
     assert "clipboard" in pedido and "speech bubbles" in pedido and "grade 9" in pedido
+
+
+def test_cada_ano_tem_cor_e_cena_proprias():
+    def pedido(titulo):
+        return pedido_da_capa(Book(title=titulo))
+
+    lp3, mt3, mt8 = (
+        pedido(t) for t in ("Livreto de Língua Portuguesa · 3º ano", "Livreto de Matemática · 3º ano", "Livreto de Matemática · 8º ano")
+    )
+    assert "#be185d" in lp3 and "#be185d" in mt3 and "#4d7c0f" in mt8
+    assert "storybook" in lp3 and "garden" in mt3 and "bridge" in mt8
+    assert "treasure map" in pedido("Questões e resoluções · Língua Portuguesa 5º ano")
+    assert len({c[1] for c in modulo.CORES_DO_ANO.values()}) == 9
+    # Sem ano, a cor é a da casa; o título nunca vai no pedido.
+    assert "#1d4ed8" in pedido("Um livro qualquer") and "Um livro" not in pedido("Um livro qualquer")
 
 
 def test_falha_do_modelo_nao_deixa_arquivo(acervo_do_admin, monkeypatch):

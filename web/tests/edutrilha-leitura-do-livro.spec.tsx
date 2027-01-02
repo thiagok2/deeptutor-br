@@ -118,9 +118,9 @@ describe("Capítulos no celular", () => {
 
 describe("aviso do livro compartilhado no i (11e)", () => {
   it("livro compartilhado: o i abre o aviso de quem só lê", () => {
-    render(<BarraDoLivro naLeitura compartilhado />);
+    render(<BarraDoLivro naLeitura compartilhado livro={{ id: "bk_1", title: "Livreto" }} />);
     fireEvent.click(screen.getByRole("button", { name: "Sobre este livro" }));
-    expect(document.querySelector('[data-et="dica"]')?.textContent).toBe(avisoDoLivroCompartilhado(false));
+    expect(screen.getByRole("dialog", { name: "Sobre este livro" }).textContent).toContain(avisoDoLivroCompartilhado(false));
     expect(avisoDoLivroCompartilhado(false)).toContain("somente leitura");
   });
 
@@ -128,11 +128,27 @@ describe("aviso do livro compartilhado no i (11e)", () => {
     expect(avisoDoLivroCompartilhado(true)).toContain("valem para todos");
   });
 
-  it("livro próprio ou fora da leitura: sem i", () => {
+  it("livro próprio: o i abre as informações, sem o aviso; Esc fecha", () => {
+    const metadata = {
+      edutrilha_ficha: { autor: "Ana", componente: "LP", ano: "3º", edicao: "1ª", lancamento: "2027-01-02", palavras_chave: "leitura, rima" },
+    };
+    render(<BarraDoLivro naLeitura livro={{ id: "bk_1", title: "Livreto", description: "Um livreto rápido.", metadata }} />);
+    fireEvent.click(screen.getByRole("button", { name: "Sobre este livro" }));
+    const texto = screen.getByRole("dialog").textContent ?? "";
+    for (const parte of ["Livreto", "Ana", "1ª", "02/01/2027", "Língua Portuguesa", "leitura", "rima", "Um livreto rápido."]) {
+      expect(texto).toContain(parte);
+    }
+    expect(texto).not.toContain("Revisão");
+    expect(texto).not.toContain("compartilhado");
+    fireEvent.keyDown(document, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it("sem livro ou fora da leitura: sem i", () => {
     const { unmount } = render(<BarraDoLivro naLeitura />);
     expect(screen.queryByRole("button", { name: "Sobre este livro" })).toBeNull();
     unmount();
-    render(<BarraDoLivro naLeitura={false} compartilhado />);
+    render(<BarraDoLivro naLeitura={false} compartilhado livro={{ id: "bk_1" }} />);
     expect(screen.queryByRole("button", { name: "Sobre este livro" })).toBeNull();
   });
 });
@@ -147,7 +163,7 @@ describe("ganchos no upstream (guarda do sync, D7)", () => {
     expect(rota).toContain("</AtividadeNaLinhaDoLivro>");
     expect(rota).toContain('data-et="livro-aviso"');
     expect(rota).toContain(
-      "<BarraDoLivro naLeitura={displayView === 'reader'} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />",
+      "<BarraDoLivro naLeitura={displayView === 'reader'} livro={detail?.book} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />",
     );
     expect(rota).toContain('data-et="livro-chat"');
     // quem só lê não recebe mover/trocar tipo (senão a barrinha ↑↓ aparece)

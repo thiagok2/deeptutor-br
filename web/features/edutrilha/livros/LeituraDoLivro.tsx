@@ -12,8 +12,8 @@
  * - `AtividadeNaLinhaDoLivro`: desenha a barra do gerador nesse lugar, compacta (`.et-atividade-na-linha`), na
  *   leitura; fora dela, onde sempre esteve.
  *
- * O aviso de livro compartilhado (somente leitura) sai do alto da leitura e vira um "i" (`Dica`) nesta mesma linha
- * (corte 11e, pedido do Thiago na conferência): a faixa do upstream fica no código e o `theme.css` a esconde.
+ * O aviso de livro compartilhado (somente leitura) sai do alto da leitura e vai para o "i" desta mesma linha
+ * (corte 11e; desde 02/01/2027 o "i" é o `InfoDoLivro`, com a ficha do livro, e aparece para todos): a faixa do upstream fica no código e o `theme.css` a esconde.
  *
  * O botão "Capítulos" não copia a lista: abre a própria lista do upstream (`[data-et="livro-capitulos"]`), que no
  * celular fica escondida e vira gaveta pelo CSS (`theme.css`, `[data-et-capitulos="aberto"]`).
@@ -25,9 +25,9 @@ import { createPortal } from "react-dom";
 
 import { PageBarSlot } from "@/components/layout/PageChrome";
 
-import { Dica } from "../brand/Dica";
+import { InfoDoLivro, type LivroParaInfo } from "./InfoDoLivro";
 
-/** O aviso do livro compartilhado, agora na dica do "i" (o texto do upstream, em português). */
+/** O aviso do livro compartilhado, agora no fim das informações do livro (o texto do upstream, em português). */
 export function avisoDoLivroCompartilhado(podeEditar: boolean): string {
   return podeEditar
     ? "Livro compartilhado: mudanças no conteúdo valem para todos que o acessam. Seu progresso de leitura e suas capturas ficam só para você."
@@ -109,11 +109,14 @@ function marcarGaveta(aberta: boolean) {
 /** Na linha do título: "Capítulos" (abaixo de 1024 px, na leitura; `theme.css`) e o lugar do botão da atividade. */
 export function BarraDoLivro({
   naLeitura,
+  livro,
   compartilhado = false,
   podeEditar = false,
 }: {
   naLeitura: boolean;
-  /** Livro compartilhado (`book.source === "shared"`): mostra o "i" com o aviso. */
+  /** O livro aberto: dá o "i" com as informações dele. */
+  livro?: LivroParaInfo | null;
+  /** Livro compartilhado (`book.source === "shared"`): o aviso entra nas informações. */
   compartilhado?: boolean;
   podeEditar?: boolean;
 }) {
@@ -159,10 +162,8 @@ export function BarraDoLivro({
           </button>
         ) : null}
         <span ref={definirLugar} className="et-lugar-da-atividade inline-flex items-center" />
-        {naLeitura && compartilhado ? (
-          <Dica rotulo="Sobre este livro">
-            {avisoDoLivroCompartilhado(podeEditar)}
-          </Dica>
+        {naLeitura && livro ? (
+          <InfoDoLivro livro={livro} aviso={compartilhado ? avisoDoLivroCompartilhado(podeEditar) : undefined} />
         ) : null}
       </span>
       {aberta ? (

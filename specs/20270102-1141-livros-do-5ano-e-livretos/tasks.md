@@ -1,6 +1,6 @@
 # Tarefas: livros do 5º ano e livretos dos anos sem prova
 
-Status: aprovadas em 02/01/2027. Tarefas 1 a 15 feitas, tudo só no local e sem publicar; próxima é a 16 (capas, com ok de custo).
+Status: aprovadas em 02/01/2027. Tarefas 1 a 18 feitas, tudo só no local e sem publicar; próxima é a 19 (push e deploy, com ok).
 O Thiago pediu texto mais simples e objetivo; as metas de tamanho baixaram (LP e MT 5º, ~8 mil palavras; livretos, ~3 mil). Requisitos e design aprovados em 02/01.
 
 Regras: textos escritos na sessão local, sem API paga. Commit, push, deploy e envio à produção só com ok, cada um no seu
@@ -61,11 +61,16 @@ momento.
 
 ## Bloco F: fechamento
 
-- [ ] 16. Capas dos 18 livros pelo botão da ficha (~US$ 0,04 cada)
-  - **Ok de custo antes.** Anotar o gasto real.
+- [x] 16. Capas dos 18 livros (~US$ 0,04 cada; 18 gerações no gpt-image-2, sem repetição)
   - _Requirements: R6.4_
-- [ ] 17. Atualizar `livros/catalogo.md` (situação, tamanho e gasto) e rodar as suítes do fork
-- [ ] 18. Commit, com ok
+- [x] 16a. Cada ano com a sua cor e cada livro do 1º ao 8º com a sua cena (pedido de 02/01): `capa.py` e `coresDoAno.ts`
+- [x] 16b. Edição, lançamento e palavras-chave na ficha (pedido de 02/01)
+  - Dica na estante e no "i" da linha do título; o clique no "i" abre os detalhes num modal.
+  - A primeira publicação preenche o lançamento vazio com o dia.
+  - `livros/fichas.yaml` + `aplicar_fichas.py`: todos na 1ª edição; Língua Portuguesa com Juliana Oliveira, sem revisor; Matemática com Igor Belo.
+  - **No envio à produção (20):** os 4 livros do 9º já estão lá com a ficha antiga. Gravar a nova ficha deles também.
+- [x] 17. Atualizar `livros/catalogo.md` (situação, tamanho e gasto) e rodar as suítes do fork
+- [x] 18. Commit, com ok
 - [ ] 19. Push e deploy, com ok, depois de guardar a imagem atual e um backup
   - Leva também os commits de 02/01 que estão sem push.
   - _Design: D4, D7_

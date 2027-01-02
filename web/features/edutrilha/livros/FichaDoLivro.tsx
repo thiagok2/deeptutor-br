@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Fork (EduTrilha): botão "Ficha do livro" e o modal com os cinco campos (specs/20261228-1540-vitrine-dos-livros, D4).
+ * Fork (EduTrilha): botão "Ficha do livro" e o modal com os campos da ficha (specs/20261228-1540-vitrine-dos-livros, D4).
  * Só aparece para quem vê tudo (administrador); a rota recusa os outros de qualquer forma.
  */
 
@@ -132,7 +132,7 @@ function ModalDaFicha({
       <form
         onSubmit={enviar}
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-md rounded-2xl border border-[#dbe6fb] bg-[var(--card)] p-5 text-left shadow-xl"
+        className="max-h-[92vh] w-full max-w-md overflow-y-auto rounded-2xl border border-[#dbe6fb] bg-[var(--card)] p-5 text-left shadow-xl"
       >
         <div className="mb-4 flex items-center justify-between">
           <h2 className="text-base font-semibold text-[#1e3a8a]">Ficha do livro</h2>
@@ -192,6 +192,20 @@ function ModalDaFicha({
               <input className={CAMPO} value={campos.ano ?? ""} maxLength={12} placeholder="9º" onChange={(e) => mudar("ano")(e.target.value)} />
             </label>
           </div>
+          <div className="grid grid-cols-2 gap-2">
+            <label className="grid gap-1">
+              Edição
+              <input className={CAMPO} value={campos.edicao ?? ""} maxLength={20} placeholder="1ª" onChange={(e) => mudar("edicao")(e.target.value)} />
+            </label>
+            <label className="grid gap-1">
+              Lançamento
+              <input type="date" className={CAMPO} value={campos.lancamento ?? ""} onChange={(e) => mudar("lancamento")(e.target.value)} />
+            </label>
+          </div>
+          <label className="grid gap-1">
+            Palavras-chave
+            <input className={CAMPO} value={campos.palavras_chave ?? ""} maxLength={300} placeholder="Separadas por vírgula" onChange={(e) => mudar("palavras_chave")(e.target.value)} />
+          </label>
         </div>
         {capa !== undefined ? (
           <CapaNaFicha bookId={bookId} capa={capa} onMudou={(nova) => onCapa?.(nova)} onOcupado={setGerandoCapa} />

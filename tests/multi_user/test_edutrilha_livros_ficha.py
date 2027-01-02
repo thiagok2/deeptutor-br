@@ -57,11 +57,29 @@ def test_campo_vazio_some_e_ficha_vazia_apaga_a_chave(acervo_do_admin):
 
 @pytest.mark.parametrize(
     "campos",
-    [{"tipo": "romance"}, {"componente": "CI"}, {"ano": "x" * 13}, {"autor": "a" * 161}, {"outro": "y"}],
+    [{"lancamento": "02/01/2027"}, {"lancamento": "2027-02-30"}, {"palavras_chave": "a" * 301}, {"tipo": "romance"}, {"componente": "CI"}, {"ano": "x" * 13}, {"autor": "a" * 161}, {"outro": "y"}],
 )
 def test_valores_invalidos_recusados(campos):
     with pytest.raises(ValidationError):
         Ficha(**campos)
+
+
+def test_edicao_lancamento_e_palavras_chave(acervo_do_admin):
+    book = _livro()
+    dados = gravar_ficha(book.id, Ficha(edicao=" 1ª ", lancamento="2027-01-02", palavras_chave="leitura,  sílabas ,, Leitura"))
+    assert dados == {"edicao": "1ª", "lancamento": "2027-01-02", "palavras_chave": "leitura, sílabas"}
+
+
+def test_publicar_marca_o_lancamento_uma_vez(acervo_do_admin):
+    book = _livro(edutrilha_ficha={"autor": "Ana"})
+    modulo.marcar_lancamento(acervo_do_admin, book.id)
+    ficha = acervo_do_admin.load_book(book.id).metadata["edutrilha_ficha"]
+    assert ficha["autor"] == "Ana" and len(ficha["lancamento"]) == 10
+    gravar_ficha(book.id, Ficha(lancamento="2026-12-28"))
+    modulo.marcar_lancamento(acervo_do_admin, book.id)
+    salvo = acervo_do_admin.load_book(book.id)
+    assert salvo.metadata["edutrilha_ficha"] == {"lancamento": "2026-12-28"}
+    assert salvo.updated_at == 111.0 and salvo.revision == 3
 
 
 def test_livro_gerando_e_livro_inexistente(acervo_do_admin):

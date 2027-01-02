@@ -1045,7 +1045,7 @@ function BookPageInner() {
       {requestedBookId && openBook && (
         <div className="flex min-w-0 shrink-0 items-center">
           <BookCrumb id={openBook.id} label={openBook.title || t('Untitled book')} />
-          <BarraDoLivro naLeitura={displayView === 'reader'} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />{/* fork (EduTrilha): "Capítulos" no celular, o lugar da atividade e o "i" do livro compartilhado (spec 20261231-1253, D6a e 11e) */}
+          <BarraDoLivro naLeitura={displayView === 'reader'} livro={detail?.book} compartilhado={detail?.book.source === 'shared'} podeEditar={canEditBook} />{/* fork (EduTrilha): "Capítulos" no celular, o lugar da atividade e o "i" com as informações do livro (spec 20261231-1253, D6a e 11e) */}
           {/* fork (EduTrilha): a estrutura do livro vira ícone, para a linha caber no celular (pedido de 01/01) */}
           {detail?.spine && canEditBook && (
             <Tooltip label={t('Edit book structure')}>

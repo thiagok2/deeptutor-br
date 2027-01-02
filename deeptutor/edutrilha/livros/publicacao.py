@@ -183,6 +183,10 @@ def publicar(book_id: str, publicado: bool) -> dict[str, Any]:
     else:
         livros.pop(book_id, None)
     _grava(livros)
+    if publicado:
+        from deeptutor.edutrilha.livros.ficha import marcar_lancamento
+
+        marcar_lancamento(acervo, book_id)
     return {"book_id": book_id, "publicado": publicado}
 
 

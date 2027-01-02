@@ -1,11 +1,22 @@
 # Catálogo dos livros do professor
 
-Spec: `specs/20261228-0851-acervo-dos-livros/`. Atualizado em 28/12/2026.
+Spec: `specs/20261228-0851-acervo-dos-livros/`. Atualizado em 02/01/2027.
 
 **O leitor é sempre o professor**, nunca o aluno. A única exceção é o livro do gestor, cujo leitor é o gestor da rede
 (secretaria ou escola).
 
 **Decisão de 28/12 (custo):** por ora só se geram com IA os dois livros de série do 9º ano (MT e LP, US$ 5–10 cada no Sonnet 5.5). Os livros de questões e resoluções, montados sem IA, seguem livres. Os demais livros de série e os do gestor ficam para depois (a decisão vale para hoje) (previsão da cobertura completa: US$ 70–130).
+
+**Situação em 02/01/2027 (vale sobre a tabela abaixo para o 1º ao 9º ano):** spec `specs/20270102-1141-livros-do-5ano-e-livretos/`.
+
+| Grupo | Livros | Tamanho | Situação |
+|---|---|---|---|
+| 1º, 2º, 3º, 4º, 6º, 7º e 8º | Livreto de LP e de MT (14) | ~2,4 a 2,7 mil palavras | prontos no local |
+| 5º ano ★ | Série LP e MT | ~7,7 mil palavras | prontos no local |
+| 5º ano ★ | Questões LP (120) e MT (221) | do banco | prontos no local |
+| 9º ano ★ | Série e Questões, LP e MT (4) | — | publicados |
+
+Os 18 novos foram escritos sem API paga; o gasto foi o das capas (~US$ 0,70, estimado). Autoria, edição e palavras-chave: `livros/fichas.yaml`.
 
 ## Tipos de livro
 

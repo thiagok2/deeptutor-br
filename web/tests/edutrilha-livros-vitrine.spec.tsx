@@ -15,7 +15,7 @@ vi.mock("next/navigation", () => ({ useRouter: () => ({ replace: vi.fn(), push: 
 
 import { CapaDoLivro } from "@/features/edutrilha/livros/CapaDoLivro";
 import { CartaoDaAprendizagem, chaveDoLivro } from "@/features/edutrilha/livros/CartaoDaAprendizagem";
-import { contarLivros, etiquetaDaFicha, fichaDoLivro, linhaDaFicha } from "@/features/edutrilha/livros/ficha";
+import { contarLivros, etiquetaDaFicha, fichaDoLivro, linhaDaFicha, resumoDaFicha } from "@/features/edutrilha/livros/ficha";
 import { FichaNoLivro } from "@/features/edutrilha/livros/FichaNoLivro";
 import { NumerosDosLivros } from "@/features/edutrilha/livros/NumerosDosLivros";
 
@@ -43,6 +43,10 @@ describe("ficha", () => {
     expect(linhaDaFicha({ revisor: "Igor" })).toBe("Revisão: Igor");
     expect(linhaDaFicha({ autor: "Ana", revisor: "Igor, Bia" })).toBe("Autor: Ana · Revisão: Igor, Bia");
     expect(linhaDaFicha({})).toBe("");
+    expect(resumoDaFicha({ autor: "Ana", edicao: "1ª", lancamento: "2027-01-02", palavras_chave: "rima, leitura" })).toBe(
+      "Autor: Ana · 1ª edição · Lançamento: 02/01/2027 · Palavras-chave: rima, leitura",
+    );
+    expect(resumoDaFicha({})).toBe("");
   });
 
   it("conta disponíveis, em leitura e concluídos", () => {

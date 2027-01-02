@@ -11,12 +11,8 @@ import type { Book } from "@/lib/book-types";
 import Tooltip from "@/shared/ui/Tooltip";
 
 import { capaGerada, enderecoDaCapa } from "./capa";
-import { CapaNaEstante, capaNaEstante, type FichaResumida } from "./CapaNaEstante";
-
-interface FichaDoLivro extends FichaResumida {
-  autor?: string;
-  revisor?: string;
-}
+import { CapaNaEstante, capaNaEstante } from "./CapaNaEstante";
+import { fichaDoLivro, resumoDaFicha, type FichaDoLivro } from "./ficha";
 
 /** Estados que pedem ação ou explicação; "pronto" não aparece (seria a mesma palavra em todo livro). */
 const ESTADOS: Partial<Record<Book["status"], string>> = {
@@ -62,19 +58,29 @@ export function LivroNaPrateleira({
   const estado = ESTADOS[livro.status];
   const autoria = linhaDaFicha(ficha);
   const titulo = livro.title || t("Untitled book");
+  const info = resumoDaFicha(fichaDoLivro(livro.metadata));
+  const botaoDaCapa = (
+    <button
+      type="button"
+      onClick={onAbrir}
+      aria-label={titulo}
+      className="block w-full cursor-pointer rounded-r-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]"
+    >
+      <CapaNaEstante titulo={livro.title || ""} ficha={ficha} imagem={urlDaCapa(livro)} progresso={lido} />
+    </button>
+  );
 
   return (
     <li className="group relative flex flex-col" data-testid="livro-na-prateleira">
       {/* Capa em pé, apoiada na tábua. */}
       <div className="relative px-5 pt-2">
-        <button
-          type="button"
-          onClick={onAbrir}
-          aria-label={titulo}
-          className="block w-full cursor-pointer rounded-r-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]"
-        >
-          <CapaNaEstante titulo={livro.title || ""} ficha={ficha} imagem={urlDaCapa(livro)} progresso={lido} />
-        </button>
+        {info ? (
+          <Tooltip as="div" label="Sobre este livro" description={info} delay={350}>
+            {botaoDaCapa}
+          </Tooltip>
+        ) : (
+          botaoDaCapa
+        )}
         {publicado && !estado ? (
           <span className="pointer-events-none absolute left-7 top-4 z-[2] rounded-full bg-emerald-600/95 px-2 py-0.5 text-[10px] font-semibold text-white shadow-sm">
             Publicado
