@@ -33,7 +33,8 @@ materiais:
     titulo: "PME de Maceió 2015–2025 (SEMED)"
     fonte: "https://maceio.al.gov.br/uploads/documentos/PME-MACEIO-2015-2025-FINAL.pdf"
     baixado_em: "2027-01-01"
-    nota: "O link da prefeitura dá 404; cópia do Internet Archive."
+    ocultar: "4-6"
+    nota: "O link da prefeitura dá 404; cópia do Internet Archive. As páginas 4 a 6 (expediente, com nomes) foram cobertas por um aviso; a numeração é a do original."
   - chave: pme-maceio-apresentacao
     arquivo: pme-maceio-2015-2025-apresentacao.pdf
     original: PMEMACEIO2015202504.09.15ap.pdf

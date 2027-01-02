@@ -118,13 +118,39 @@ def _recortar(origem: Path, destino: Path, paginas: str) -> None:
     """Só as páginas ``"a-b"`` (contadas de 1) do original."""
     import pymupdf
 
-    inicio, _, fim = paginas.partition("-")
     with pymupdf.open(origem) as doc:
-        doc.select(list(range(int(inicio) - 1, int(fim or inicio))))
+        doc.select(_intervalo(paginas))
         doc.save(destino, garbage=4, deflate=True)
 
 
-def preparar_pdf(origem: Path, destino: Path, *, paginas: str = "") -> dict[str, object]:
+AVISO_OCULTA = (
+    "Página retirada do exemplo do Tutor EduTrilha: o expediente traz nomes de pessoas. "
+    "O documento completo está na fonte indicada na coleção."
+)
+
+
+def _intervalo(paginas: str) -> list[int]:
+    """``"4-6"`` ou ``"4"`` → índices de 0 (páginas 4, 5 e 6)."""
+    inicio, _, fim = paginas.partition("-")
+    return list(range(int(inicio) - 1, int(fim or inicio)))
+
+
+def _ocultar(origem: Path, destino: Path, paginas: str) -> None:
+    """Apaga o conteúdo das páginas (texto e imagens) e escreve o aviso; a contagem de páginas não muda."""
+    import pymupdf
+
+    with pymupdf.open(origem) as doc:
+        for i in _intervalo(paginas):
+            pagina = doc[i]
+            pagina.add_redact_annot(pagina.rect, fill=(1, 1, 1))
+            pagina.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_REMOVE)
+            caixa = pymupdf.Rect(pagina.rect.x0 + 60, pagina.rect.y0 + 120, pagina.rect.x1 - 60, pagina.rect.y1 - 120)
+            pagina.insert_textbox(caixa, AVISO_OCULTA, fontsize=13, fontname="helv", align=pymupdf.TEXT_ALIGN_CENTER)
+        # Sem deflate de imagens e fontes o arquivo quase dobra (3 → 5,4 MB no PME de Maceió).
+        doc.save(destino, garbage=4, deflate=True, deflate_images=True, deflate_fonts=True, use_objstms=1)
+
+
+def preparar_pdf(origem: Path, destino: Path, *, paginas: str = "", ocultar: str = "") -> dict[str, object]:
     """Copia o PDF para ``destino`` (recortado em ``paginas``, comprimido se passar de 1 MB) e confere.
 
     Recusa sem gravar nada.
@@ -146,6 +172,11 @@ def preparar_pdf(origem: Path, destino: Path, *, paginas: str = "") -> dict[str,
                 comprimido = False
         else:
             shutil.copyfile(origem, provisorio)
+        if ocultar:
+            # Depois da compressão: cobrir antes muda as imagens e a compressão rende menos.
+            oculto = Path(pasta) / f"oculto-{destino.name}"
+            _ocultar(provisorio, oculto, ocultar)
+            shutil.move(oculto, provisorio)
         tamanho = provisorio.stat().st_size
         if tamanho > TETO:
             raise PdfRecusado(f"{origem.name}: {tamanho / 1e6:.1f} MB depois da compressão (teto 5 MB)")
@@ -171,7 +202,7 @@ def preparar_pdfs(cen: pacote.Cenario, pasta_pdfs: Path) -> list[tuple[Path, dic
             continue
         destino = cen.caminho_material(material)
         feitos.append(
-            (destino, preparar_pdf(pasta_pdfs / material.original, destino, paginas=material.paginas))
+            (destino, preparar_pdf(pasta_pdfs / material.original, destino, paginas=material.paginas, ocultar=material.ocultar))
         )
     return feitos
 

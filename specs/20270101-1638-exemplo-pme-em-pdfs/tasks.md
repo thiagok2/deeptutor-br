@@ -171,7 +171,11 @@ Regras desta rodada:
   - _Design: D7_
   - Feito 02/01: `roteiro.md` nesta spec, valendo também para a 20270101-2353.
 
-- [ ] 11. Commit (com ok)
+- [x] 11. Commit (com ok)
+  - Feito 02/01: `760660e7b` (esta spec) e `a52e87e3f` (títulos e termos, spec 20270101-2353).
+  - Depois, a pedido do Thiago: o expediente do PME de Maceió (p. 4 a 6, nomes de pessoas) coberto por um aviso, sem
+    mudar a numeração (campo `ocultar` no `cenario.yaml`; o montador cobre depois de comprimir e grava com deflate de
+    imagens e fontes, senão o arquivo ia de 3 para 5,4 MB).
   - Só os arquivos desta spec: código, pacote (PDFs com `git add -f`), testes e a pasta da spec. Mensagem curta, sem
     linha de atribuição.
 

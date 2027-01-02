@@ -140,6 +140,24 @@ def test_pacote_passa_nos_filtros():
     assert montar.conferir(CEN) == []
 
 
+def test_ocultar_cobre_as_paginas_e_mantem_a_numeracao(tmp_path):
+    pymupdf = pytest.importorskip("pymupdf")
+    paginas = [_TEXTO] * 3 + ["PREFEITO Fulano de Tal Beltrano SECRETÁRIA Ciclana da Silva " + _TEXTO] * 2 + [_TEXTO] * 3
+    origem = _pdf(tmp_path / "pme.pdf", paginas)
+    info = montar.preparar_pdf(origem, tmp_path / "saida.pdf", ocultar="4-5")
+    assert info["paginas"] == 8
+    with pymupdf.open(tmp_path / "saida.pdf") as doc:
+        textos = [" ".join(pg.get_text().split()) for pg in doc]
+    assert all("Fulano" not in t and "Ciclana" not in t for t in textos)
+    assert "retirada do exemplo" in textos[3] and "retirada do exemplo" in textos[4]
+    assert textos[2].startswith("O município") and textos[5].startswith("O município")
+
+
+def test_o_pme_de_maceio_oculta_o_expediente():
+    m = CEN.material("pme-maceio-2015")
+    assert m.ocultar == "4-6" and "expediente" in m.nota
+
+
 def test_numero_de_perguntas_do_r3():
     colecao = [p for p in CEN.perguntas if p.lugar == "colecao"]
     paginas = [p for p in CEN.perguntas if p.lugar == "pagina"]

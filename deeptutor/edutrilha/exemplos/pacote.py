@@ -26,6 +26,7 @@ class Material:
     nota: str = ""
     original: str = ""  # nome do arquivo na pasta de origem que o montador recebe (``--pdfs``)
     paginas: str = ""  # recorte do original, ex. "1-48" (a edição do Diário Oficial traz outros atos depois)
+    ocultar: str = ""  # páginas (do recorte) apagadas com aviso, ex. "4-6" (expediente com nomes); a numeração fica
 
 
 @dataclass(frozen=True)
@@ -121,6 +122,7 @@ def carregar(nome: str, pasta: Path | None = None) -> Cenario:
                 nota=str(m.get("nota") or ""),
                 original=str(m.get("original") or ""),
                 paginas=str(m.get("paginas") or ""),
+                ocultar=str(m.get("ocultar") or ""),
             )
             for m in dados.get("materiais") or []
         ),
