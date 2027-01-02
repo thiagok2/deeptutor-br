@@ -4,7 +4,7 @@ Contexto: Maceió/AL (IBGE 2704302). População por bairro do Censo 2022 (IBGE)
 
 ## Como ler
 
-- Contexto: Maceió/AL (IBGE 2704302). **Bairro** é o do IBGE (Censo 2022); a escola é ligada ao bairro pelo nome que a própria escola informa ao Censo Escolar. 515 de 517 escolas em funcionamento foram ligadas a um bairro do IBGE (12 por correspondência de nome, **a confirmar**); 2 ficaram sem bairro e aparecem à parte.
+- Contexto: Maceió/AL (IBGE 2704302). **Bairro** é o do IBGE (Censo 2022); a escola é ligada ao bairro pelo nome que a própria escola informa ao Censo Escolar. 515 de 517 escolas em funcionamento foram ligadas a um bairro do IBGE (12 por correspondência de nome, conferidas em 02/01/2027 com a lista das regiões da Secretaria e os bairros do IBGE); 2 ficaram sem bairro e aparecem à parte.
 - O IBGE publica a população em **grupos de cinco anos** por bairro. As faixas de creche (0 a 3 anos) e pré-escola (4 e 5 anos) aqui são **estimativas**: aplicam-se ao bairro as proporções de idade simples do município inteiro (0 a 3 = 78,7% de 0 a 4 anos; 4 anos = 21,3% de 0 a 4; 5 anos = 19,2% de 5 a 9). Em bairro pequeno a estimativa oscila.
 - **Matrículas na creche e na pré-escola** são todas as da etapa, de todas as redes, inclusive alunos de outras idades; a rede municipal aparece à parte. **A cobertura e o "Faltam" contam só crianças na idade certa** (até 3 anos na creche, 4 e 5 na pré-escola), como o indicador do município, por isso não são a divisão direta das colunas.
 - No município inteiro a cobertura é de **20,0% na creche e 59,5% na pré-escola**. Os bairros são ajustados para somar esse total: na creche, crianças de até 3 anos de cada escola × 0,970; na pré-escola, matrículas × 0,897 (o Censo por escola não separa a idade só da pré-escola, então ali a cobertura do bairro é aproximada).
@@ -100,7 +100,7 @@ Contexto: Maceió/AL (IBGE 2704302). Escolas em funcionamento cujo bairro inform
 | ESCOLA ESTADUAL PROFª MALBA LINS COSTA | NOVO MUNDO | 0 | 0 | 107 |
 | ESCOLA MUNICIPAL TRADUTOR JOAO SAMPAIO | CONJ JOAO SAMPAIO I | 0 | 0 | 777 |
 
-## Correspondências de nome usadas (a confirmar)
+## Correspondências de nome usadas
 
 | Bairro informado pela escola | Bairro do IBGE |
 |---|---|
@@ -112,7 +112,7 @@ Contexto: Maceió/AL (IBGE 2704302). Escolas em funcionamento cujo bairro inform
 | Antares I | Antares |
 | Ch Da Jaqueira | Cha Da Jaqueira |
 
-São suposições por semelhança de nome; confirmar antes de usar os números dos bairros envolvidos.
+Grafias diferentes do mesmo bairro, conferidas em 02/01/2027 (spec 20270102-0013). A localização das escolas no Observatório usa as mesmas correspondências e ainda liga pelo CEP a escola cujo bairro não tem nome do IBGE; lá a Escola Municipal Tradutor João Sampaio fica em Petrópolis.
 
 ## Fontes
 

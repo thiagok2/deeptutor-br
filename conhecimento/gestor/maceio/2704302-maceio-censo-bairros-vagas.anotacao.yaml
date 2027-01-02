@@ -1,7 +1,7 @@
 # Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
 # Lido inteiro; somas por região conferidas por amostra (Sexta, Terceira, Sétima).
 arquivo: maceio/2704302-maceio-censo-bairros-vagas.md
-sha256: "02765822a58710d1eb70f68571b71779ca3b9fad4a43551cd7aaed286d5220b6"
+sha256: "0a61bea9daa23b3538e8dc44c680ea5c261de01c77c3e4237ca8512117d297ac"
 lido_em: 2026-12-24
 titulo: "Maceió: crianças e vagas de creche e pré-escola por bairro"
 
@@ -15,7 +15,7 @@ links_extra:
     url: "https://edutrilha.com.br/observatorio/municipio/2704302/demografia"
 
 alertas:
-  - trecho: "515 de 517 escolas em funcionamento foram ligadas a um bairro do IBGE (12 por correspondência de nome, **a confirmar**)"
+  - trecho: "515 de 517 escolas em funcionamento foram ligadas a um bairro do IBGE (12 por correspondência de nome, conferidas em 02/01/2027 com a lista das regiões da Secretaria e os bairros do IBGE)"
     nota: >-
       São 12 escolas, mas a tabela de correspondências tem 7 nomes. Faz sentido (várias escolas por nome), mas o leitor
       pode achar que faltam linhas.

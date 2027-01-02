@@ -1,0 +1,30 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; tabela por região conferida com GET /observatorio/municipios/2704302/regioes (mesmos números);
+# achados conferidos com a prévia da spec 20270102-0013. Gerado por specs/20270102-0013-regioes-das-escolas-de-maceio/scripts/md_regioes.py.
+arquivo: maceio/2704302-maceio-regioes.md
+sha256: "733858235941e945fc103c0ba7c772b7d728ababedb71d564fca0a74592a4d4b"
+lido_em: 2027-01-02
+titulo: "Maceió: as regiões da cidade e as escolas de cada uma"
+
+esconder: []
+  # As linhas "Contexto:" trazem o recorte e o método do teste: ficam.
+
+fontes_oficiais:
+  - secao: "As regiões em números"
+    links: [ideb-resultados, censo-escolar-resultados]
+  # Falta a malha de bairros do IBGE em links-oficiais.yaml: o endereço não respondeu 200 daqui em 02/01/2027 (conferir e acrescentar).
+
+links_extra: []
+
+alertas:
+  - trecho: "Ideb dos anos finais"
+    nota: >-
+      Entra no teste só com 3 regiões (as que têm 3 ou mais escolas com Ideb nos anos finais: R2, R5, R7). "Sem diferença
+      clara" aqui quer dizer "sem dado para dizer", não "iguais".
+  - trecho: "Profissionais de apoio pedagógico por 100 alunos: as regiões diferem."
+    nota: >-
+      É o que a escola declara ao Censo Escolar; a região explica só 10% da diferença entre escolas. Bom para perguntar à
+      rede como distribui esse pessoal, não para concluir falta.
+  - trecho: "Página no Observatório"
+    nota: >-
+      A página de Regiões só existe em produção depois do deploy do sis2tea (tarefa 24 da spec 20270102-0013).

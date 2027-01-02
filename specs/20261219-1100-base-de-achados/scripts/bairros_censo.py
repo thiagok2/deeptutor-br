@@ -27,7 +27,8 @@ def fmt(v, d=0, p=False):
     return f"{v:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".") + ("%" if p else "")
 
 
-# Correspondência bairro da escola (Censo Escolar) → bairro do IBGE, só onde o nome difere. **A CONFIRMAR pelo Thiago.**
+# Correspondência bairro da escola (Censo Escolar) → bairro do IBGE, só onde o nome difere. Conferidas em 02/01/2027 (spec 20270102-0013); a lista completa,
+# usada pela localização das escolas, está em sis2tea-backend/scripts/observatorio/contexto/ibge_bairros.py (VARIACOES).
 CORRESP = {
     "2704302": {
         "TABULEIRO": "TABULEIRO DO MARTINS", "BENEDITO BENTES I": "BENEDITO BENTES", "BENEDITO BENTES II": "BENEDITO BENTES",
@@ -124,7 +125,7 @@ def main(ibge, nome, pasta, saida):
     R = [f"# {nome} (AL): Censo 2022 por bairro e vagas de creche e pré-escola por bairro", "",
          f"Contexto: {ctx}. População por bairro do Censo 2022 (IBGE) cruzada com as escolas e matrículas do Censo Escolar {ed} (Inep), para ver **onde estão as crianças e onde está a oferta**, sem depender de uma lista de bairros da Secretaria. Serve para localizar o déficit de creche e pré-escola e orientar a expansão.", "",
          "## Como ler", "",
-         f"- Contexto: {ctx}. **Bairro** é o do IBGE (Censo 2022); a escola é ligada ao bairro pelo nome que a própria escola informa ao Censo Escolar. {len(E) - len(sem)} de {len(E)} escolas em funcionamento foram ligadas a um bairro do IBGE ({via_corr} por correspondência de nome, **a confirmar**); {len(sem)} ficaram sem bairro e aparecem à parte.",
+         f"- Contexto: {ctx}. **Bairro** é o do IBGE (Censo 2022); a escola é ligada ao bairro pelo nome que a própria escola informa ao Censo Escolar. {len(E) - len(sem)} de {len(E)} escolas em funcionamento foram ligadas a um bairro do IBGE ({via_corr} por correspondência de nome, conferidas em 02/01/2027 com a lista das regiões da Secretaria e os bairros do IBGE); {len(sem)} ficaram sem bairro e aparecem à parte.",
          ] + ([f"- **ATENÇÃO, ligação fraca:** {len(sem)} de {len(E)} escolas em funcionamento ({fmt(100 * len(sem) / len(E), 0, p=True)}) não informam bairro (ou informam \"área rural\") e ficam fora dos números de bairro; entre elas há escolas de educação infantil urbanas. **Os números por bairro abaixo estão subestimados e razões como 199% no Centro são efeito disso.** Use o município inteiro e as faixas de idade; para localizar a oferta falta o endereço (CEP e número) cruzado com os endereços do Censo 2022 (CNEFE)."] if fraca else []) + [
          "- O IBGE publica a população em **grupos de cinco anos** por bairro. As faixas de creche (0 a 3 anos) e pré-escola (4 e 5 anos) aqui são **estimativas**: aplicam-se ao bairro as proporções de idade simples do município inteiro (0 a 3 = {}% de 0 a 4 anos; 4 anos = {}% de 0 a 4; 5 anos = {}% de 5 a 9). Em bairro pequeno a estimativa oscila.".format(fmt(100 * F["c03"], 1), fmt(100 * F["a4"], 1), fmt(100 * F["a5"], 1)),
          "- **Matrículas na creche e na pré-escola** são todas as da etapa, de todas as redes, inclusive alunos de outras idades; a rede municipal aparece à parte. **A cobertura e o \"Faltam\" contam só crianças na idade certa** (até 3 anos na creche, 4 e 5 na pré-escola), como o indicador do município, por isso não são a divisão direta das colunas.",
@@ -182,7 +183,7 @@ def main(ibge, nome, pasta, saida):
             R.append(f"| {e['nome']} | {e['bairro'] or '—'} | {fmt(float(e['cr']))} | {fmt(float(e['pre']))} | {fmt(float(e['tot']))} |")
         R += [""]
     if CORRESP.get(ibge):
-        R += ["## Correspondências de nome usadas (a confirmar)", "", "| Bairro informado pela escola | Bairro do IBGE |", "|---|---|"] + [f"| {k.title()} | {v.title()} |" for k, v in CORRESP[ibge].items()] + ["", "São suposições por semelhança de nome; confirmar antes de usar os números dos bairros envolvidos.", ""]
+        R += ["## Correspondências de nome usadas", "", "| Bairro informado pela escola | Bairro do IBGE |", "|---|---|"] + [f"| {k.title()} | {v.title()} |" for k, v in CORRESP[ibge].items()] + ["", "Grafias diferentes do mesmo bairro, conferidas em 02/01/2027 (spec 20270102-0013). A localização das escolas no Observatório usa as mesmas correspondências e ainda liga pelo CEP a escola cujo bairro não tem nome do IBGE; lá a Escola Municipal Tradutor João Sampaio fica em Petrópolis.", ""]
     R += ["## Fontes", "", "- IBGE, Censo Demográfico 2022, Agregados por Setores Censitários, arquivos por bairro (demografia e básico); Inep, Censo Escolar (matrículas e bairro informado pela escola). Ver `AL-metodologia-fontes-e-limites.md`.", ""]
     open(saida, "w", encoding="utf-8").write("\n".join(R))
     print(saida, len(R), "linhas;", len(E), "escolas;", len(sem), "sem bairro")
