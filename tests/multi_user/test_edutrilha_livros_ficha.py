@@ -70,6 +70,19 @@ def test_edicao_lancamento_e_palavras_chave(acervo_do_admin):
     assert dados == {"edicao": "1ª", "lancamento": "2027-01-02", "palavras_chave": "leitura, sílabas"}
 
 
+def test_salvar_a_ficha_logo_depois_de_publicar_nao_apaga_a_data(acervo_do_admin, monkeypatch):
+    """A tela aberta antes de publicar ainda tem a data vazia (02/01: 16 livros ficaram sem lançamento)."""
+    from deeptutor.edutrilha.livros import publicacao
+
+    book = _livro(edutrilha_ficha={"autor": "Ana"})
+    modulo.marcar_lancamento(acervo_do_admin, book.id)
+    monkeypatch.setattr(publicacao, "publicados", lambda: {book.id: {}})
+    assert len(gravar_ficha(book.id, Ficha(autor="Ana"))["lancamento"]) == 10
+    assert gravar_ficha(book.id, Ficha(lancamento="2026-12-28"))["lancamento"] == "2026-12-28"  # trocar continua valendo
+    monkeypatch.setattr(publicacao, "publicados", lambda: {})
+    assert "lancamento" not in gravar_ficha(book.id, Ficha(autor="Ana"))  # não publicado: pode limpar
+
+
 def test_publicar_marca_o_lancamento_uma_vez(acervo_do_admin):
     book = _livro(edutrilha_ficha={"autor": "Ana"})
     modulo.marcar_lancamento(acervo_do_admin, book.id)

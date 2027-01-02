@@ -86,6 +86,12 @@ def ler_ficha(book: Book) -> dict[str, str]:
     return dict(bruto) if isinstance(bruto, dict) else {}
 
 
+def _publicado(book_id: str) -> bool:
+    from deeptutor.edutrilha.livros.publicacao import publicados
+
+    return book_id in publicados()
+
+
 def gravar_ficha(book_id: str, ficha: Ficha) -> dict[str, str]:
     acervo = _acervo(book_id)
     book = acervo.load_book(book_id)
@@ -94,6 +100,11 @@ def gravar_ficha(book_id: str, ficha: Ficha) -> dict[str, str]:
     if book.status == BookStatus.COMPILING:
         raise LivroGerando(book_id)
     dados = ficha.limpa()
+    # Publicar grava a data de lançamento no servidor; a tela aberta antes disso ainda tem o campo vazio e, ao salvar,
+    # apagava a data (02/01). Livro publicado não perde a data: para mudar, escreve-se outra.
+    guardada = ler_ficha(book).get("lancamento")
+    if guardada and not dados.get("lancamento") and _publicado(book_id):
+        dados["lancamento"] = guardada
     metadata = dict(book.metadata or {})
     if dados:
         metadata[CHAVE] = dados
