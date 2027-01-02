@@ -145,13 +145,14 @@ describe("quem usa e como estão os alunos (pedido de 02/01)", () => {
   const acoes = { normas: false, modo_professor: false, equipe: false };
   const item = { componente: "LP", rodada: "3º ciclo", alunos: 203, insuficiente: 11, adequado_pct: 72, adequado_pct_inicial: 52, ano: "5º ano" };
   const meta = { etapa: "ANOS_INICIAIS", edicao: 2025, meta_edicao: 2027, escolas: 86, na_meta: 12, perto: 18, unica: null,
-    distantes: [{ escola: "Escola Longe", ideb: 4.2, meta: 6.6, falta: 2.4 }] };
+    distantes: [{ escola: "Escola Longe", ideb: 4.2, meta: 6.6, falta: 2.4, link: "https://edutrilha.com.br/observatorio/escola/27000001" }] };
 
   it("rede: escolas usando, diagnóstico com a mudança no ano e caminho da meta", async () => {
     rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, alcance: { ...base, tipo: "rede", nome: "Rede X", escolas: 7, escolas_usando: 2,
       aprendizagem: { diagnostico: { ano_letivo: 2026, demonstracao: true, itens: [item, { ...item, componente: "MT", adequado_pct: 50, insuficiente: 0 }] }, metas: [meta] } } }));
     render(<PainelDoGestor />);
     expect((await screen.findByRole("region", { name: "Escolas usando" })).textContent).toContain("2 de 7");
+    expect(screen.getByRole("link", { name: /Escola Longe/ }).getAttribute("href")).toBe("https://edutrilha.com.br/observatorio/escola/27000001");
     const lp = screen.getByRole("region", { name: "Língua Portuguesa · 5º ano" });
     expect(lp.textContent).toContain("72%");
     expect(lp.textContent).toContain("+20 pontos desde o começo do ano");
@@ -172,6 +173,18 @@ describe("quem usa e como estão os alunos (pedido de 02/01)", () => {
     expect(screen.queryByText("Escolas usando")).toBeNull();
     expect(screen.getByRole("region", { name: "Ideb dos anos iniciais" }).textContent).toContain("Meta de 2027: 6,4; faltam 0,8.");
     expect(screen.queryByText("Aprendizagem dos alunos")).toBeNull();
+  });
+
+  it("o gestor da rede vê as questões disponíveis no quadro de uso; o da escola, não", async () => {
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, questoes: 2721, alcance: { ...base, tipo: "rede", nome: "Rede X" } }));
+    render(<PainelDoGestor />);
+    await screen.findByText("Rede X");
+    expect(screen.getByRole("region", { name: "Uso do Tutor" }).textContent).toContain("2.721 questões disponíveis");
+    cleanup();
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, questoes: 2721, alcance: { ...base, tipo: "escola", nome: "Escola A" } }));
+    render(<PainelDoGestor />);
+    await screen.findByText("Escola: Escola A");
+    expect(screen.queryByText(/questões disponíveis/)).toBeNull();
   });
 
   it("sem os dados do servidor, os blocos não aparecem", async () => {

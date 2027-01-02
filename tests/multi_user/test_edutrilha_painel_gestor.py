@@ -170,6 +170,22 @@ def test_alcance_que_falha_nao_derruba_o_geral(mundo, monkeypatch):
     assert feito["geral"]["cadastrados"] == 5
 
 
+def test_resumo_traz_as_questoes_e_a_falha_nao_derruba(mundo, monkeypatch):
+    from deeptutor.edutrilha.painel import numeros
+
+    monkeypatch.setattr(numeros, "questoes", lambda agora: {"total": 2721})
+    papel = Papel(GESTOR_REDE, "g1", "GESTOR_REDE")
+    assert gestor.resumo(papel, AGORA)["questoes"] == 2721
+
+    def quebra(agora):
+        raise RuntimeError("banco fora")
+
+    gestor.limpar_cache()
+    monkeypatch.setattr(numeros, "questoes", quebra)
+    feito = gestor.resumo(papel, AGORA)
+    assert feito["questoes"] is None and feito["alcance"]
+
+
 def test_gestor_da_rede_ativo_nao_conta_como_escola_usando():
     alc = gestor.Alcance("rede", "R", (("g", "GESTOR_REDE"), ("p", "DOCENTE")), frozenset({"R1"}),
                          (("g", frozenset({"A"})), ("p", frozenset({"B", "sem-turma"}))))
@@ -212,7 +228,9 @@ def test_metas_contam_quem_chegou_quem_esta_perto_e_as_mais_distantes():
     ])
     assert (iniciais["escolas"], iniciais["na_meta"], iniciais["perto"], iniciais["meta_edicao"]) == (5, 1, 1, 2027)
     assert [e["escola"] for e in iniciais["distantes"]] == ["D", "C", "E"]
-    assert finais["unica"] == {"escola": "A", "ideb": 4.3, "meta": 5.0, "falta": 0.7}
+    assert finais["unica"] == {"escola": "A", "ideb": 4.3, "meta": 5.0, "falta": 0.7, "link": None}
+    com_codigo = aprendizagem.resumir_metas([{**_meta("A", "4.3", "5.0"), "codigo_inep": "27034755"}])[0]["unica"]
+    assert com_codigo["link"].endswith("/observatorio/escola/27034755")
 
 
 def test_sem_banco_o_bloco_nao_aparece(monkeypatch):

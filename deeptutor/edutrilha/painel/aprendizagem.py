@@ -24,7 +24,8 @@ WHERE r.deleted_at IS NULL AND a.publicada_em IS NOT NULL
 GROUP BY r.escola_id, a.componente, a.ano_avaliado, a.ano_letivo, a.rodada, a.nome_da_rodada, a.demonstracao,
          f.ordem, f.nome""",
     "escola_metas": """
-SELECT o.escola_id, e.nome AS escola_nome, o.etapa, o.edicao, o.ideb, m.edicao AS meta_edicao, m.meta_ideb
+SELECT o.escola_id, e.nome AS escola_nome, o.etapa, o.edicao, o.ideb, m.edicao AS meta_edicao, m.meta_ideb,
+       e.codigo_inep::text AS codigo_inep
 FROM (SELECT DISTINCT ON (x.escola_id, x.etapa) x.escola_id, x.etapa, x.edicao, x.ideb
       FROM trilhas.resultados_oficiais x
       WHERE x.deleted_at IS NULL AND x.ideb IS NOT NULL
@@ -96,6 +97,14 @@ def resumir_diagnostico(linhas: list[dict[str, Any]]) -> dict[str, Any] | None:
     return {"ano_letivo": letivo, "demonstracao": any(x["demonstracao"] for x in linhas), "itens": itens}
 
 
+def link_da_escola(inep: Any) -> str | None:
+    """A página da escola no Observatório; sem o código do Inep, sem link."""
+    from deeptutor.edutrilha.gestor.acesso import OBSERVATORIO_URL
+
+    codigo = str(inep or "").strip()
+    return f"{OBSERVATORIO_URL}/escola/{codigo}" if codigo.isdigit() else None
+
+
 def resumir_metas(linhas: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Por etapa: quantas escolas já alcançam a próxima meta do Ideb, quantas estão perto e as mais distantes."""
     etapas: dict[str, list[dict[str, Any]]] = {}
@@ -110,6 +119,7 @@ def resumir_metas(linhas: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "escola": str(x["escola_nome"]),
                 "ideb": float(x["ideb"]),
                 "meta": float(x["meta_ideb"]),
+                "link": link_da_escola(x.get("codigo_inep")),
                 "falta": round(float(x["meta_ideb"]) - float(x["ideb"]), 1),
             }
             for x in todas

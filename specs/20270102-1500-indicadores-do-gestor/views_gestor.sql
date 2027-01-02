@@ -16,7 +16,8 @@ GROUP BY r.escola_id, a.componente, a.ano_avaliado, a.ano_letivo, a.rodada, a.no
          f.ordem, f.nome;
 
 CREATE OR REPLACE VIEW tutor_leitura.escola_metas AS
-SELECT o.escola_id, e.nome AS escola_nome, o.etapa, o.edicao, o.ideb, m.edicao AS meta_edicao, m.meta_ideb
+SELECT o.escola_id, e.nome AS escola_nome, o.etapa, o.edicao, o.ideb, m.edicao AS meta_edicao, m.meta_ideb,
+       e.codigo_inep::text AS codigo_inep
 FROM (SELECT DISTINCT ON (x.escola_id, x.etapa) x.escola_id, x.etapa, x.edicao, x.ideb
       FROM trilhas.resultados_oficiais x
       WHERE x.deleted_at IS NULL AND x.ideb IS NOT NULL

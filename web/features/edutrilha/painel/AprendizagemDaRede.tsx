@@ -32,6 +32,8 @@ export interface EscolaNaMeta {
   ideb: number;
   meta: number;
   falta: number;
+  /** A página da escola no Observatório. */
+  link?: string | null;
 }
 export interface MetaDaEtapa {
   etapa: string;
@@ -49,6 +51,7 @@ export interface DadosDaAprendizagem {
 }
 
 const ETAPAS: Record<string, string> = { ANOS_INICIAIS: "Anos iniciais", ANOS_FINAIS: "Anos finais", ENSINO_MEDIO: "Ensino médio" };
+const LINK = "font-medium text-[#1d4ed8] hover:underline dark:text-[#bfd3ff]";
 const nota = (v: number) => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const alunos = (n: number) => `${n.toLocaleString("pt-BR")} ${n === 1 ? "aluno" : "alunos"}`;
 
@@ -98,6 +101,11 @@ function QuadroDaMeta({ meta }: { meta: MetaDaEtapa }) {
             Ideb {meta.edicao}. Meta de {meta.meta_edicao}: {nota(u.meta)}
             {u.falta > 0 ? `; faltam ${nota(u.falta)}.` : "; já alcançada."}
           </span>
+          {u.link ? (
+            <a href={u.link} target="_blank" rel="noopener noreferrer" className={`self-start text-[12.5px] ${LINK}`}>
+              Ver a escola no Observatório ↗
+            </a>
+          ) : null}
         </>
       ) : (
         <>
@@ -114,7 +122,13 @@ function QuadroDaMeta({ meta }: { meta: MetaDaEtapa }) {
               <ul className="mt-1 space-y-1">
                 {meta.distantes.map((e) => (
                   <li key={e.escola} className="flex items-baseline justify-between gap-3">
-                    <span className="min-w-0 text-[var(--foreground)]">{e.escola}</span>
+                    {e.link ? (
+                      <a href={e.link} target="_blank" rel="noopener noreferrer" title="Ver no Observatório" className={`min-w-0 ${LINK}`}>
+                        {e.escola} ↗
+                      </a>
+                    ) : (
+                      <span className="min-w-0 text-[var(--foreground)]">{e.escola}</span>
+                    )}
                     <span className="shrink-0 tabular-nums text-[var(--muted-foreground)]">
                       {nota(e.ideb)} → {nota(e.meta)}
                     </span>

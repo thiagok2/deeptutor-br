@@ -220,10 +220,25 @@ def numeros_gerais(agora: float) -> dict[str, Any]:
     return _guardado("geral", CACHE_GERAL, agora, lambda: _somar([str(r["id"]) for r in _contas()], desde))
 
 
+def questoes_disponiveis(agora: float) -> int | None:
+    """Questões em uso no banco do Tutor (pedido de 02/01): a mesma conta do Painel do administrador."""
+    from deeptutor.edutrilha.painel import numeros
+
+    def calcular():
+        lidas = numeros.questoes(agora)
+        return lidas["total"] if lidas else None
+
+    return _guardado("questoes", CACHE_GERAL, agora, calcular)
+
+
 def resumo(papel: Papel, agora: float | None = None) -> dict[str, Any]:
     agora = time.time() if agora is None else agora
     feito: dict[str, Any] = {"dias": DIAS, "gerado_em": agora}
-    for chave, ler in (("alcance", lambda: numeros_do_alcance(papel, agora)), ("geral", lambda: numeros_gerais(agora))):
+    for chave, ler in (
+        ("alcance", lambda: numeros_do_alcance(papel, agora)),
+        ("geral", lambda: numeros_gerais(agora)),
+        ("questoes", lambda: questoes_disponiveis(agora)),
+    ):
         try:
             feito[chave] = ler()
         except Exception:

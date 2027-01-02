@@ -57,6 +57,8 @@ export interface DadosDoPainelDoGestor {
   dias: number;
   alcance: AlcanceDoGestor | null;
   geral: TotaisDoUso | null;
+  /** Questões disponíveis no banco do Tutor (servidor antigo não manda). */
+  questoes?: number | null;
   acoes: AcoesPermitidas;
 }
 
@@ -159,6 +161,7 @@ function DetalheDoQuadro({
   titulo,
   widgets,
   texto,
+  nota,
   alcance,
   geral,
   dias,
@@ -168,6 +171,8 @@ function DetalheDoQuadro({
   widgets: WidgetDoGestor[];
   /** Explicação de um quadro sem comparação com o geral (escolas usando, professores ativos). */
   texto?: string;
+  /** Uma linha no fim das explicações (as questões disponíveis). */
+  nota?: string;
   alcance: AlcanceDoGestor | null | undefined;
   geral: TotaisDoUso | null | undefined;
   dias: number;
@@ -217,6 +222,7 @@ function DetalheDoQuadro({
             </dl>
           </div>
         ))}
+        {nota ? <p className="mt-4 text-[14px] leading-relaxed text-[var(--foreground)]">{nota}</p> : null}
         <p className="mt-3 text-[12.5px] leading-snug text-[var(--muted-foreground)]">
           Últimos {dias} dias.{" "}
           {widgets.length
@@ -299,6 +305,8 @@ export function PainelDoGestor() {
   const acoes = acoesVisiveis(dados ? dados.acoes : null);
   const papel = usePapel();
   const quem = quemUsa(alcance);
+  // Só o gestor da rede (pedido de 02/01); sem o número, a linha não aparece.
+  const questoes = dados && dados.questoes && alcance?.tipo === "rede" ? dados.questoes.toLocaleString("pt-BR") : null;
   const equipe = dados && dados.acoes?.equipe ? TELA_DA_ACAO.equipe : undefined;
 
   // No modo professor, o painel do gestor é o do professor (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D6).
@@ -373,6 +381,11 @@ export function PainelDoGestor() {
                 </div>
               ))}
             </dl>
+            {questoes ? (
+              <span className={DETALHE_DO_QUADRO}>
+                <strong className="font-semibold text-[var(--foreground)]">{questoes}</strong> questões disponíveis para usar com as turmas
+              </span>
+            ) : null}
           </QuadroDoUso>
         </div>
         {linhaDoAlcance(alcance) ? (
@@ -391,6 +404,7 @@ export function PainelDoGestor() {
           titulo={detalhe === "pessoas" ? WIDGET_DAS_PESSOAS.rotulo : detalhe === "uso" ? TITULO_DO_USO : (quem?.titulo ?? "")}
           widgets={detalhe === "pessoas" ? [WIDGET_DAS_PESSOAS] : detalhe === "uso" ? WIDGETS_DO_USO : []}
           texto={detalhe === "quem" ? quem?.explicacao : undefined}
+          nota={detalhe === "uso" && questoes ? `O banco tem ${questoes} questões disponíveis hoje. Esse total não depende do período.` : undefined}
           alcance={alcance} geral={geral} dias={dias} onFechar={() => setDetalhe(null)} />
       ) : null}
     </div>
