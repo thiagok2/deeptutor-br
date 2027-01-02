@@ -92,7 +92,8 @@ describe("Painel", () => {
     const didaticos = screen.getByRole("region", { name: "Especialistas didáticos" }).textContent;
     expect(didaticos).toContain("18");
     expect(didaticos).toContain("9 de Português · 9 de Matemática");
-    expect(WIDGETS).toHaveLength(6);
+    expect(screen.getByRole("region", { name: "Mensagens sem resposta" })).toBeTruthy();
+    expect(WIDGETS).toHaveLength(7);
   });
 
   it("cada número leva à sua área (pedido de 31/12)", async () => {

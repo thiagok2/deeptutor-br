@@ -94,6 +94,11 @@ export const NOVIDADES: GrupoDeNovidades[] = [
         texto: "Um quadro para os especialistas dos municípios e outro para os de Língua Portuguesa e Matemática.",
         para: ["admin"],
       },
+      {
+        titulo: "Mensagens dos usuários",
+        texto: "Erros, sugestões e elogios de professores e gestores numa lista, para responder e arquivar.",
+        para: ["admin"],
+      },
       { titulo: "Atalho para a aprendizagem", texto: "O painel abre a área de livros, leitura e prática.", para: ["admin"] },
       {
         titulo: "Exemplo do Plano Municipal de Educação",
@@ -105,6 +110,11 @@ export const NOVIDADES: GrupoDeNovidades[] = [
   {
     area: "Telas",
     itens: [
+      {
+        titulo: "Fale com a equipe",
+        texto: "O botão da carta envia erros, sugestões e elogios. A resposta chega no mesmo lugar.",
+        para: ["professor", "gestor"],
+      },
       { titulo: "Visual mais limpo", texto: "Todas as telas têm o mesmo painel claro, e o rodapé só aparece quando o mouse chega embaixo." },
       { titulo: "Caixa de texto fixa embaixo", texto: "Na conversa, o lugar de escrever fica sempre no mesmo ponto." },
       { titulo: "Títulos das conversas", texto: "O título automático não usa mais nome de pessoas." },

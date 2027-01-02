@@ -12,6 +12,7 @@ import {
   GraduationCap,
   Landmark,
   ListChecks,
+  Mail,
   MessageCircleReply,
   MessageSquarePlus,
   MessagesSquare,
@@ -41,11 +42,22 @@ export interface Widget {
   detalhe?: (c: Record<string, number>) => string;
   /** A tela que mostra o que o número conta (spec 20261231-1253, pedido de 31/12: números clicáveis). */
   destino?: string;
+  /** Ocupa a linha toda e ganha cor quando o número passa de zero (mensagens à espera de resposta). */
+  destaque?: boolean;
 }
 
 const n = (v: number | undefined) => (v ?? 0).toLocaleString("pt-BR");
 
 export const WIDGETS: Widget[] = [
+  {
+    chave: "mensagens",
+    rotulo: "Mensagens sem resposta",
+    icone: Mail,
+    principal: (c) => c.novas,
+    detalhe: (c) => `${n(c.total)} recebidas ao todo`,
+    destino: "/mensagens",
+    destaque: true,
+  },
   {
     chave: "usuarios",
     rotulo: "Usuários",

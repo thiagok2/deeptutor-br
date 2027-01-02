@@ -23,6 +23,7 @@ import {
   NUMERO_DO_QUADRO,
   QUADRO_CLICAVEL,
   QUADRO_DO_NUMERO,
+  QUADRO_EM_DESTAQUE,
   ROTULO_DO_QUADRO,
   TITULO_DO_CARTAO,
   GRADE_DE_2,
@@ -64,7 +65,7 @@ function QuadroDoNumero({ widget, contagens, carregando }: { widget: Widget; con
   const principal = lido ? widget.principal(lido) : null;
   const detalhe = lido && widget.detalhe ? widget.detalhe(lido) : "";
   return (
-    <section aria-label={widget.rotulo} className={`${QUADRO_DO_NUMERO} ${widget.destino ? QUADRO_CLICAVEL : ""}`}>
+    <section aria-label={widget.rotulo} className={`${QUADRO_DO_NUMERO} ${widget.destino ? QUADRO_CLICAVEL : ""} ${!widget.destaque ? "" : principal ? QUADRO_EM_DESTAQUE : "et-quadro-destaque"}`}>
       {widget.destino ? (
         <Link href={widget.destino} prefetch={false} aria-label={`Abrir ${widget.rotulo}`} className={LINK_QUE_COBRE} />
       ) : null}

@@ -102,6 +102,9 @@ export const QUADRO_CLICAVEL =
   "transition hover:-translate-y-0.5 hover:border-[#2563eb]/50 hover:shadow-[0_12px_30px_-14px_rgba(37,99,235,0.55)] " +
   "focus-within:border-[#2563eb]/60";
 
+/** O quadro em destaque: linha inteira (theme.css), fundo azul suave e borda mais forte que os vizinhos. */
+export const QUADRO_EM_DESTAQUE = "et-quadro-destaque !border-[#2563eb]/45 !bg-none !bg-[#dbe7fd] dark:!bg-[#1e3a8a]/40";
+
 /**
  * O link que cobre o quadro inteiro (o quadro precisa de `relative`). Fica embaixo dos botões do quadro (o "i" usa
  * `z-10`), para não haver botão dentro de link.

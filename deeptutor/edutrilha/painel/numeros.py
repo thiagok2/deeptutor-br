@@ -138,6 +138,13 @@ def uso_por_ano(agora: float) -> dict[str, Any] | None:
     return por_ano.ler()
 
 
+def mensagens(agora: float) -> dict[str, int]:
+    """Fale com a equipe: quantas esperam resposta e o total (spec 20270102-1410)."""
+    from deeptutor.edutrilha.mensagens import repositorio
+
+    return repositorio.contar()
+
+
 CONTAGENS: dict[str, Callable[[float], Any]] = {
     "usuarios": usuarios,
     "ativos": ativos,
@@ -145,6 +152,7 @@ CONTAGENS: dict[str, Callable[[float], Any]] = {
     "questoes": questoes,
     "parceiros": parceiros,
     "uso_por_ano": uso_por_ano,
+    "mensagens": mensagens,
 }
 
 _cache: dict[str, Any] = {}

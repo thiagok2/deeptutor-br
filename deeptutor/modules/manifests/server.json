@@ -451,6 +451,17 @@
       "order": 854
     },
     {
+      "reference": "deeptutor.edutrilha.mensagens.api:router",
+      "options": {
+        "prefix": "/api/edutrilha/mensagens",
+        "tags": [
+          "edutrilha-mensagens"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 855
+    },
+    {
       "reference": "deeptutor.edutrilha.ferramentas.api:router",
       "options": {
         "prefix": "/api/edutrilha",

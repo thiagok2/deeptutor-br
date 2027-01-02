@@ -26,6 +26,7 @@ const PAGINAS: [string, string][] = [
   ["/co-writer", "Escrita com IA"], // spec 20261231-2254, D8
   ["/notebooks", "Cadernos"],
   ["/professores", "Equipe e cota"],
+  ["/mensagens", "Mensagens"],
   ["/ficha", "Meu resumo"],
   ["/chat", "Conversa"],
 ];

@@ -121,6 +121,7 @@ def test_resumo_so_tem_contagens(contas, monkeypatch):
     monkeypatch.setitem(numeros.CONTAGENS, "bases", lambda agora: {"total": 3})
     monkeypatch.setitem(numeros.CONTAGENS, "questoes", lambda agora: {"total": 9})
     monkeypatch.setitem(numeros.CONTAGENS, "parceiros", lambda agora: {"total": 2})
+    monkeypatch.setitem(numeros.CONTAGENS, "mensagens", lambda agora: {"novas": 1, "total": 4})
     # Uso por ano (spec 20261227-1700): só totais por ano, sem conta.
     monkeypatch.setitem(numeros.CONTAGENS, "uso_por_ano", lambda agora: {"dias": 30, "professores": 1, "anos": [
         {"ano": "4º ano", "tipo": "leve", "professores": 1, "conversa": 1, "conteudo": 0, "folha": 0, "quiz": 0,
@@ -137,7 +138,7 @@ def test_resumo_so_tem_contagens(contas, monkeypatch):
 def test_resumo_guarda_por_60_segundos(contas, monkeypatch):
     chamadas = []
     monkeypatch.setitem(numeros.CONTAGENS, "bases", lambda agora: chamadas.append(agora) or {"total": 1})
-    for chave in ("ativos", "questoes", "parceiros", "uso_por_ano"):
+    for chave in ("ativos", "questoes", "parceiros", "uso_por_ano", "mensagens"):
         monkeypatch.setitem(numeros.CONTAGENS, chave, lambda agora: None)
     numeros.resumo(AGORA)
     numeros.resumo(AGORA + 30)

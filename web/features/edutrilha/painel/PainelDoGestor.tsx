@@ -27,6 +27,7 @@ import {
   NUMERO_DO_QUADRO,
   QUADRO_CLICAVEL,
   QUADRO_DO_NUMERO,
+  QUADRO_EM_DESTAQUE,
   ROTULO_DO_QUADRO,
   TITULO_DO_CARTAO,
   GRADE_DE_2,
@@ -65,8 +66,6 @@ export interface DadosDoPainelDoGestor {
 
 const TITULO_DO_USO = "Uso do Tutor";
 const TITULO_DAS_QUESTOES = "Questões disponíveis";
-/** O quadro em destaque: fundo azul suave e borda mais forte que os vizinhos. */
-const DESTAQUE = "et-quadro-destaque !border-[#2563eb]/45 !bg-none !bg-[#dbe7fd] dark:!bg-[#1e3a8a]/40";
 const EXPLICACAO_DAS_QUESTOES =
   "Questões de Língua Portuguesa e Matemática prontas no Tutor. Os professores usam nos quizzes, nas folhas de atividades e na prática dos alunos. O total é o mesmo para todas as redes.";
 const inteiro = (v: number) => v.toLocaleString("pt-BR");
@@ -359,7 +358,7 @@ export function PainelDoGestor() {
         </div>
         <div className={`mt-3 lg:mt-4 ${questoes ? GRADE_DE_NUMEROS_5 : GRADE_DE_NUMEROS_4}`}>
           {questoes ? (
-            <QuadroDoUso titulo={TITULO_DAS_QUESTOES} icone={ListChecks} onInfo={() => setDetalhe("questoes")} className={DESTAQUE}>
+            <QuadroDoUso titulo={TITULO_DAS_QUESTOES} icone={ListChecks} onInfo={() => setDetalhe("questoes")} className={QUADRO_EM_DESTAQUE}>
               <span className={NUMERO_DO_QUADRO}>{inteiro(questoes.total)}</span>
               <span className={DETALHE_DO_QUADRO}>
                 <span className="whitespace-nowrap">{inteiro(questoes.portugues)} de Português ·</span>{" "}
