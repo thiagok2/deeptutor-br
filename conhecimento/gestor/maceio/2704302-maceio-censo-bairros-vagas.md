@@ -14,7 +14,7 @@ Contexto: Maceió/AL (IBGE 2704302). População por bairro do Censo 2022 (IBGE)
 
 ## Por região (subdistrito do IBGE)
 
-Contexto: Maceió/AL (IBGE 2704302). Em Maceió o subdistrito do IBGE coincide com as oito regiões administrativas (Primeira a Oitava). Agrega bairros sem precisar de lista da Prefeitura.
+Contexto: Maceió/AL (IBGE 2704302). Em Maceió o subdistrito do IBGE coincide com as oito regiões administrativas (Primeira a Oitava). Agrega bairros sem precisar de lista da Prefeitura. São também as **8 Regiões Administrativas de Ensino da SEMED** (R1 a R8) do PME 2015–2025 (tabela 22, p. 51), com os mesmos bairros. Em 2013 o plano já mostrava o maior déficit de educação infantil na Sétima e na Quinta Região (p. 29–32), como a tabela abaixo.
 
 | Região | Bairros | População | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche | Matr. pré-escola | Cobertura creche | Cobertura pré | Faltam p/ 60% na creche | Faltam p/ pré universal |
 |---|---|---|---|---|---|---|---|---|---|---|---|

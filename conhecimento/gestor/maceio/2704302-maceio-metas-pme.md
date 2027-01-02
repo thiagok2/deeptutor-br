@@ -5,7 +5,7 @@ Dados: Censo Escolar (Inep), Censo 2022 (IBGE), Ideb e Criança Alfabetizada (In
 
 ## 1. Como ler este arquivo (leia antes de citar qualquer número)
 Contexto: Maceió, PME 2015–2025, avisos.
-- **Texto do plano:** o documento que temos é o texto de **agosto de 2015, declarado preliminar** pela Semed e pelo Conselho Municipal de Educação. **A lei que o aprovou não aparece no documento.** Citar como "texto preliminar de agosto de 2015". Não afirmar o número da lei.
+- **Texto do plano e lei:** o plano foi aprovado pela **Lei municipal nº 6.493, de 23 de novembro de 2015** (número e data confirmados em atos do Diário Oficial do Município de 2026). O texto que temos é o de **agosto de 2015**, o mesmo que a prefeitura publica como versão final; o texto da lei não foi encontrado, então não sabemos se a Câmara mudou alguma meta. Citar como "PME 2015–2025 (Lei 6.493/2015), texto de agosto de 2015". **O texto das metas, as estratégias com números e o diagnóstico de 2014 estão em `2704302-maceio-pme-2015-2025-texto.md`.**
 - O plano tem 19 metas e 278 estratégias. Muitas estratégias têm número local (vagas, unidades, professores), o que permite medir o cumprimento. Metas de outras esferas (superior, pós-graduação, percentual do PIB) não dependem do município.
 - **"Não alcançada" descreve a distância entre o alvo e o dado; não é juízo sobre a gestão.** Alguns alvos eram muito ambiciosos (421 creches novas em dez anos). Só dizer que o plano foi "descumprido" com o texto aprovado, o ano-base e o indicador oficial em mãos.
 - Situação das metas: **alcançada**, **parcial**, **não alcançada**, **sem dado** (não temos como medir hoje) e **não mensurável** (a meta é de processo ou nacional).
@@ -29,25 +29,25 @@ Contexto: Maceió, PME 2015–2025, placar por meta. Cada linha traz o compromis
 - Ressalva: o indicador é matrículas sobre a população da faixa no Censo 2022 (denominador fixo; pode passar de 100% em outros municípios e não é cobertura exata). Há um salto de 7.598 (2023) para 10.432 (2024) nas matrículas de crianças de até 3 anos ainda sem explicação; a matrícula de 2025 (9.908) está abaixo do pico de 2024.
 
 ### Ensino fundamental, médio e inclusão (metas 2, 3, 4)
-- **Fundamental universal e 95% de conclusão na idade (meta 2): parcial.** Escolarização de 6 a 14 anos: 97,1% sem deficiência e **87,8% com deficiência** (Censo 2022). Distorção idade-série no fundamental: 17,2% em todas as redes e 21,0% na rede municipal (2025), aproximação da conclusão no tempo certo.
+- **Fundamental universal e 95% de conclusão na idade (meta 2): parcial.** Escolarização de 6 a 14 anos: 97,1% sem deficiência e **87,8% com deficiência** (Censo 2022). Distorção idade-série no fundamental: 17,2% em todas as redes e 21,0% na rede municipal (2025), aproximação da conclusão no tempo certo. **Ponto de partida no plano** (2013, fundamental diurno, todas as redes, p. 37): reprovação de 14,3% no 3º ano e 19,8% no 6º; abandono de 14,0% no 6º ano; e 39.412 crianças de 6 a 14 anos fora da escola (cálculo do plano, 2014).
 - **Ensino médio: 15 a 17 anos na escola e taxa líquida de 85% (meta 3): parcial.** Escolarização de 15 a 17 anos: 84,5% sem deficiência e 73,2% com deficiência (2022). Taxa líquida do médio: sem dado. A oferta do médio é do Estado; o município apoia.
-- **Educação especial (meta 4): parcial.** Matrículas de educação especial na rede municipal: 3.728 (2019) → 5.752 (2025), +54%; 9,7% das matrículas (6ª entre 26 capitais). 109 das 158 escolas têm atendimento educacional especializado; 93 têm sala de recursos; só 38 têm rampa, banheiro acessível e AEE. **55 escolas (35%) declaram não ter rampa nem banheiro acessível e reúnem 1.419 matrículas de educação especial.** Não sabemos quantas crianças com deficiência estão fora da escola.
+- **Educação especial (meta 4): parcial.** Matrículas de educação especial na rede municipal: 3.728 (2019) → 5.752 (2025), +54%; 9,7% das matrículas (6ª entre 26 capitais). 109 das 158 escolas têm atendimento educacional especializado; 93 têm sala de recursos; só 38 têm rampa, banheiro acessível e AEE. **55 escolas (35%) declaram não ter rampa nem banheiro acessível e reúnem 1.419 matrículas de educação especial.** Não sabemos quantas crianças com deficiência estão fora da escola. **Ponto de partida no plano** (p. 56–57): 73 salas de recursos multifuncionais, 89 professores de AEE e 863 alunos atendidos nas salas (2015); cerca de 1.981 matrículas de educação especial na rede municipal em 2014 (leitura provável da tabela 24, que não nomeia as linhas; inclui EJA). De 2014 a 2025, quase o triplo (aproximação: as contagens podem não ser iguais).
 
 ### Alfabetização, qualidade e escolaridade (metas 5, 7, 8, 9)
 - **Alfabetização no 3º ano (meta 5): sem dado exato.** O dado do Inep (Criança Alfabetizada) é do **2º ano** e só da rede municipal: 50,0% em 2025 (41% em 2024), abaixo da meta anual do Inep (52,1%). Aproximação. O PNE 2026 passa a medir no 2º ano.
 - **Ideb (meta 7): sem dado.** A meta do plano é a média nacional, que não está no banco. Rede municipal, anos iniciais: 5,0 (2017), 5,4 (2019), 4,8 (2021), 5,3 (2023), 5,6 (2025); anos finais: 3,8, 4,3, 4,4, 4,1, 4,3. Comparado com a meta do Inep, os anos iniciais ficaram abaixo em 2021 (4,8 contra 5,4) e os anos finais, abaixo em 2017 e 2021.
 - **Escolaridade média (meta 8): não alcançada (aproximação).** Anos de estudo da população de 18 a 24 anos: 11,2 (branca 11,8; parda 11,0; preta 10,6), contra a meta de 12. A meta pede também igualar negros e não negros: a diferença é de 1,2 ano.
-- **Alfabetização de 15 anos ou mais (meta 9): não alcançada.** 91,6% (Censo 2022) contra 93,5%. Pretos, 87,2%; pardos, 91,2%; brancos, 93,8%. O analfabetismo funcional não tem dado.
+- **Alfabetização de 15 anos ou mais (meta 9): não alcançada.** 91,6% (Censo 2022) contra 93,5%. **Ponto de partida no plano:** 82.998 analfabetos, 11,86% (Censo 2010), ou 88,1% alfabetizados (p. 46): subiu 3,5 pontos e faltaram 1,9. Pretos, 87,2%; pardos, 91,2%; brancos, 93,8%. O analfabetismo funcional não tem dado.
 
 ### Tempo integral (meta 6)
 - **Parcial.** 153 das 268 escolas públicas (57%) têm alguma matrícula em tempo integral (critério do Censo, frouxo). **18,9% das matrículas públicas** estão em tempo integral (11,5% em 2019) contra 25%. Rede municipal 18,0%; estadual 19,9%; federal 19,2%.
 
 ### Profissionais (metas 11, 12, 13, 14, 15)
-- **Licenciatura na área (meta 11): parcial.** Rede municipal: sem curso superior, 2,7% (anos iniciais) e 0,1% (anos finais). **Formação adequada à disciplina:** 78,2% (iniciais), 68,2% (finais), 85,7% (infantil) e 35,0% (EJA fundamental).
+- **Licenciatura na área (meta 11): parcial.** Rede municipal: sem curso superior, 2,7% (anos iniciais) e 0,1% (anos finais). **Formação adequada à disciplina:** 78,2% (iniciais), 68,2% (finais), 85,7% (infantil) e 35,0% (EJA fundamental). **Ponto de partida no plano:** cerca de 72% do magistério com curso superior (Educacenso, 2015, p. 75); a medida não é a mesma de hoje (curso superior em qualquer área, não formação adequada à disciplina).
 - **Equiparação salarial (13), pós-graduação (14), formação técnica dos funcionários (12), plano de carreira (15): sem dado.** A RAIS não separa a rede com segurança; faltam fontes municipais.
 
 ### Gestão e financiamento (metas 16, 17, 18, 19)
-- **Gestão democrática (16): parcial.** 149 das 158 escolas municipais têm conselho escolar (94%; 90% em 2019). Mede existência, não funcionamento.
+- **Gestão democrática (16): parcial.** 149 das 158 escolas municipais têm conselho escolar (94%; 90% em 2019). Mede existência, não funcionamento. **Ponto de partida no plano** (contagem da Semed, 2015, p. 82): 94 conselhos em 95 escolas de fundamental e 170 conselhos em 173 unidades de educação infantil (creche e pré-escola contadas à parte).
 - **Aplicação em MDE:** 25,17% da receita de impostos em 2024, apenas 0,17 ponto acima do piso constitucional de 25%.
 - **7% e 10% do PIB (18), projeto político-pedagógico (17), educação ambiental (19): não mensuráveis** com nossos dados.
 
@@ -105,7 +105,7 @@ Como escrever as metas do novo plano (a partir do que funcionou e do que falhou 
 
 ## 7. O que ainda não sabemos
 Contexto: Maceió, PME 2015–2025, lacunas.
-- A lei de aprovação do PME e se foi prorrogado ou se há plano novo em elaboração.
+- O texto da Lei 6.493/2015 (se mudou metas do texto de agosto) e se o plano foi prorrogado ou se há plano novo em elaboração.
 - A causa do salto de matrículas de creche entre 2023 e 2024.
 - Tipo de contratação (efetivo ou temporário), plano de carreira, salário relativo e pós-graduação dos professores.
 - Demanda manifesta por creche e taxa líquida do ensino médio.

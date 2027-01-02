@@ -109,12 +109,20 @@ Contexto: Maceió/AL (IBGE 2704302). Vínculos da RAIS (não são pessoas) e sal
 ## Leitura crítica
 
 - **Quadro e matrículas:** docentes da rede municipal +35,4% entre 2019 e 2025 (1.987 → 2.690); matrículas da rede municipal (soma das etapas) +20,2%. Crescer o quadro mais que as matrículas é compatível com mais turmas pequenas de educação infantil e com mais apoio à inclusão; **os dados não separam as causas**.
-- **Vínculo:** 66,6% dos professores da rede municipal são efetivos, 26,3% temporários e 4,8% terceirizados (2024; um professor pode ter mais de um vínculo). Não há referência de Alagoas nem do Brasil nesta base; compare com a mediana dos municípios de Alagoas no arquivo estadual. A estratégia 18.1 do PNE 2014 pedia ao menos 90% do magistério em cargo efetivo; conferir o que o PME do município fixou.
+- **Vínculo:** 66,6% dos professores da rede municipal são efetivos, 26,3% temporários e 4,8% terceirizados (2024; um professor pode ter mais de um vínculo). Não há referência de Alagoas nem do Brasil nesta base; compare com a mediana dos municípios de Alagoas no arquivo estadual. A estratégia 18.1 do PNE 2014 pedia ao menos 90% do magistério em cargo efetivo; o PME de Maceió pediu o fim das contratações temporárias (13.3) e 90% dos funcionários não docentes efetivos até o 3º ano do plano (15.2).
   - Nos anos finais os temporários chegam a 44,8%: é onde a rede mais depende de contratos temporários; os dados não dizem se a expansão recente se apoiou neles.
 - **Formação adequada nos anos iniciais:** 78,2% (Alagoas 74,4%; Brasil 77,3%). Cerca de 21,8% das docências são dadas por quem não tem a formação adequada à disciplina: é o tamanho da demanda de formação continuada e de complementação pedagógica.
 - **Salário (RAIS, 40 h, R$ de 2025):** R$ 4.616 contra R$ 5.227 em Alagoas e R$ 6.147 no Brasil (município -24,9% em relação ao Brasil). Mistura redes pública e privada e conta o empregador no município: **não é o salário da tabela da rede nem o piso**. Para a meta 17 (equiparar com profissionais de mesma escolaridade), falta o salário de outras profissões do mesmo município, que esta base não tem.
 - **Vínculos da RAIS ÷ docentes do Censo:** 2,49 em 2025 (20.847 vínculos para 8.375 docentes). Razão fora de 0,8 a 1,3: o dado de RAIS reflete outro conjunto de empregadores (o município conta a secretaria estadual e outros órgãos); **não usar o número de vínculos como tamanho do quadro**.
 - O que a base **não** tem: carga horária de planejamento (a Lei do Piso limita a dois terços da jornada em sala), plano de carreira em vigor, remuneração por nível, absenteísmo, rotatividade, concurso previsto, professores cedidos. O pedido de dados à Secretaria deve cobrir esses itens (folha por cargo e regime).
+
+## O que o PME 2015–2025 registrou e prometeu
+
+Contexto: Maceió/AL (IBGE 2704302). PME 2015–2025 (Lei 6.493/2015), texto de agosto de 2015, p. 74–80 e metas 11 a 15. Detalhe em `2704302-maceio-pme-2015-2025-texto.md`.
+
+- **Carreira do magistério: Lei 4.731/1998.** Progressão por titulação (níveis A a E) e por avaliação de desempenho (níveis 1 a 6, 6% por nível, a cada dois anos). Progressões por desempenho homologadas: 1.012 (2008–2010), 1.631 (2010–2012), 657 (2011–2013), 1.243 (2012–2014), pagas com atraso e retroativo.
+- **Formação em 2015:** cerca de 72% do magistério com curso superior.
+- **Promessas:** licenciatura na área para todos (meta 11), 50% com pós-graduação (14), salário igual ao de outros profissionais com a mesma escolaridade até o 6º ano do plano (13.1), fim dos temporários (13.3), jornada pela Lei do Piso (13.13), 50% menos tempo em sala a partir de 23 anos de docência para professoras e 28 para professores (13.10), plano de carreira dos funcionários em 2 anos (15).
 
 ## Fontes
 

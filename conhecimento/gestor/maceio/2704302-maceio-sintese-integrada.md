@@ -62,4 +62,4 @@ Contexto: Maceió/AL (IBGE 2704302). Declarações da prefeitura ao IBGE (2021, 
 
 ## Onde está o detalhe
 
-Escolas uma a uma: `2704302-maceio-escolas-municipais.md`. Rankings: `2704302-maceio-rede-rankings.md`. Série histórica: `2704302-maceio-serie-historica-e-sintese.md`. Metas do PME: `2704302-maceio-metas-pme.md`. Agregações: `2704302-maceio-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2704302-maceio-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2704302-maceio-coortes-equidade-demanda.md`.
+Escolas uma a uma: `2704302-maceio-escolas-municipais.md`. Rankings: `2704302-maceio-rede-rankings.md`. Série histórica: `2704302-maceio-serie-historica-e-sintese.md`. Metas do PME: `2704302-maceio-metas-pme.md`. O texto do PME 2015–2025 (Lei 6.493/2015), com diagnóstico, metas e estratégias: `2704302-maceio-pme-2015-2025-texto.md`. Agregações: `2704302-maceio-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2704302-maceio-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2704302-maceio-coortes-equidade-demanda.md`.

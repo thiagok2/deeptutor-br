@@ -1,8 +1,9 @@
 # Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
 # Lido inteiro; números cruzados com agregados, gestão, bairros e potencial de receita.
 arquivo: maceio/2704302-maceio-sintese-integrada.md
-sha256: "f2b5de18c3e8cff54447fe0b9fc5c3ffc3c015299271fc70974f7b33b302c19b"
+sha256: "bd92137d70c6e6036c0245c35a076b923509f8b56d11348eac87d00d1beb016c"
 lido_em: 2026-12-24
+# 02/01/2027 (spec 20270102-0053): trechos novos do PME 2015–2025 lidos e conferidos contra o PDF; hash renovado.
 titulo: "Maceió: síntese da rede municipal em uma leitura"
 
 esconder: []

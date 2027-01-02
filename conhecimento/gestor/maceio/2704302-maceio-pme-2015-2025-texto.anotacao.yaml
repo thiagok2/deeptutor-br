@@ -1,0 +1,24 @@
+# Leitura crítica (spec 20270102-0053-pme-maceio-2015-na-base). Não vai para a busca do parceiro: só os .md são publicados.
+# Escrito à mão a partir do PDF (137 p.); os 19 textos de meta conferidos palavra por palavra e os números conferidos contra o texto extraído.
+arquivo: maceio/2704302-maceio-pme-2015-2025-texto.md
+sha256: "0a9931df5e490ff7ae411fca02f35799d77c90d5c2ed1e9f1b6cd05bdfb6824d"
+lido_em: 2027-01-02
+titulo: "Maceió: o Plano Municipal de Educação 2015–2025, o que o texto diz"
+
+esconder:
+  - linha_comeca: "Contexto: "
+    onde: secoes
+
+links_extra:
+  - trecho: "comparação com os dados de 2025"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/plano"
+
+alertas:
+  - trecho: "Déficit por região em 2013"
+    nota: >-
+      Os rótulos dos gráficos das p. 29 a 32 são ilegíveis em parte e o atendimento aparece zerado; os valores por idade
+      se parecem mais com a população da faixa do que com déficit. Usar só a ordem de grandeza.
+  - trecho: "Na linha que, pela ordem da sinopse, é a rede municipal"
+    nota: >-
+      A tabela 24 não nomeia as linhas; a leitura como estadual, federal, municipal e privada é inferência (a segunda
+      linha só tem ensino médio, o que combina com a rede federal).

@@ -30,7 +30,8 @@ ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-
        "ampla": RAIZ / "specs" / "20261222-1313-base-ampla-municipios" / "perguntas-teste-base-ampla.md",
        "plano": AQUI / "perguntas-teste-plano.md",
        "rastro": RAIZ / "specs" / "20261224-1254-receitas-despesas-e-planos" / "perguntas-teste-rastro-do-dinheiro.md",
-       "maceio30": RAIZ / "specs" / "20261225-1630-parceiros-leves-roteiro" / "perguntas-teste-maceio.md"}
+       "maceio30": RAIZ / "specs" / "20261225-1630-parceiros-leves-roteiro" / "perguntas-teste-maceio.md",
+       "pme2015": RAIZ / "specs" / "20270102-0053-pme-maceio-2015-na-base" / "perguntas-teste-pme2015.md"}
 
 
 LEVES = RAIZ / "specs" / "20261225-1630-parceiros-leves-roteiro" / "perguntas-teste-leves.md"
@@ -38,7 +39,7 @@ MODELO_DE_TESTE = "gpt-4.1-mini"  # decisão de 24/12/2026: rodadas de teste no 
 
 
 def destino(conj, n, sec):
-    if conj in ("maceio", "maceio30"):
+    if conj in ("maceio", "maceio30", "pme2015"):
         return "maceio"
     if conj == "rastro":
         return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]

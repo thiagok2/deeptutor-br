@@ -184,6 +184,8 @@ Contexto: Maceió/AL, Censo 2022 e Censo Escolar 2025. O Estado e os municípios
 | Matrículas de EJA em 2025 (todas as redes) | 12.729 (-41,2% desde 2019) |
 | EJA ÷ adultos 25+ sem fundamental completo | 6,5% |
 
+Em 2010, o PME 2015–2025 (texto de agosto de 2015, p. 46) contava **82.998 analfabetos de 15 anos ou mais (11,86%)** e pôs como meta 93,5% de alfabetização e o fim do analfabetismo absoluto (meta 9). Pelo Censo 2022, 7,7% (cerca de 59.169): caiu, mas não zerou. A EJA municipal tinha 8.580 matrículas em 2014 e abandono alto (2.468 deixaram de frequentar em 2013, contra 924 aprovados; p. 48–50).
+
 Leitura crítica:
 - A EJA atende uma fração pequena do público potencial (6,5% só dos adultos 25+ sem fundamental completo) e encolheu desde 2019. Por que a procura é baixa os dados não dizem (hipóteses a verificar: horário, trabalho, desmotivação, oferta longe de casa).
 - O analfabetismo é bem maior entre os mais velhos (20,0% aos 60+ contra 7,7% aos 15+): a ação muda conforme a faixa (alfabetização de idosos, qualificação de 30 a 59 anos, retorno de jovens de 18 a 24).

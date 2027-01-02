@@ -74,7 +74,17 @@ Contexto: Maceió/AL (IBGE 2704302). MUNIC 2021, **a edição mais recente com p
 - **Diretor:** em Alagoas, 85 municípios declararam indicação, 22 municípios declararam eleição, 9 municípios declararam processo seletivo (podem declarar mais de uma forma). Escolha só por indicação, sem critério técnico, não cumpre a condicionalidade I do VAAR. O município está habilitado para 2027. Conferir se a eleição segue com critério técnico ou de desempenho e se vale para todas as escolas.
 - **Conselhos escolares sem lei municipal** em 2021. O PDDE é pago ao conselho de cada escola: conselho irregular é dinheiro que não chega.
 - **Demanda por creche sem consulta pública** em 2021. A meta de creche do PNE 2026–2036 é atender toda a demanda manifestada: sem lista de espera, não há como medir.
-- **Lei do PME:** a prefeitura declarou a Lei 6.493/2015. É declaração ao IBGE; conferir no Diário Oficial antes de citar em documento.
+- **Lei do PME:** Lei 6.493, de 23 de novembro de 2015, confirmada em atos do Diário Oficial do Município de 2026 (Decreto 9.732 e Portaria SEMED 0217/2026). O texto do plano está em `2704302-maceio-pme-2015-2025-texto.md`.
+
+### O que o PME de 2015 registrava sobre a gestão
+
+Contexto: Maceió/AL (IBGE 2704302). PME 2015–2025, texto de agosto de 2015, p. 82–83: o retrato de 2015, antes das respostas de 2021 acima.
+
+- **Eleição de diretores e vice-diretores** desde 1993, pelas Leis municipais 5.313/2003 e 5.630/2007 (e Estatuto do Magistério, Lei 4.167/1993, art. 232). A meta 16.15 do plano pede mandato de 4 anos, sem reeleição no pleito seguinte, e requisitos de prestação de contas e formação para concorrer.
+- **Conselho escolar:** 12 membros na educação infantil (3 professores, 3 funcionários, 6 pais) e 16 no fundamental (4 de cada segmento: pais, professores, alunos maiores, funcionários); diretor é membro nato; mandato de 2 anos com uma recondução. Em 2015, 94 conselhos em 95 escolas de fundamental e 1.504 conselheiros; na educação infantil, 170 conselhos em 173 unidades. **Hoje (Censo Escolar 2025): 149 das 158 escolas municipais têm conselho escolar (94%)**; mede existência, não funcionamento.
+- **Unidades Executoras** (a entidade de cada escola que recebe PDDE e outros repasses): Decreto 5.664/1997. O plano não cita lei municipal dos conselhos escolares, o que combina com o "Não" de 2021 acima.
+- **Conselho Municipal de Educação:** Lei 4.401/1994, revista em 2007 para incluir a Câmara do Fundeb; estrutura atual pela Lei 7.113/2021.
+- O plano pediu também: Fórum Municipal de Educação, Conferência Municipal a cada 2 anos, eleição unificada dos conselhos escolares, Ouvidoria da Educação e repasse direto de recursos às escolas por lei (metas 16 e 18).
 
 ## Primeira infância (2023)
 

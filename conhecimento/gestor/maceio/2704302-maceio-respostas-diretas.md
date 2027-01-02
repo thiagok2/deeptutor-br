@@ -161,6 +161,16 @@ As maiores: Escola Municipal Professor Corintho da Paz (Cidade Universitaria), 6
 Primeiras da lista, por critério nosso: Escola de Ensino Fundamental Luiz Pedro da Silva II (Clima Bom), falta água potável, rampa, banheiro acessível, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, refeitório, quadra, sala climatizada; CMEI Professor Edvaldo Albuquerque dos Santos (Cidade Universitaria), falta água potável, rampa, banheiro acessível, refeitório, sala climatizada; CMEI Professor Silvanio Barbosa dos Santos (Jacarecica), falta água potável, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, sala climatizada; CMEI Professora Dulcinete Barros Alves (Antares), falta água potável, banheiro acessível, internet para aprendizagem, biblioteca ou sala de leitura; CMEI Professora Lucineide Gomes Flor (Bebedouro), falta água potável, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura.
 - O dado é declarado pela escola: conferir no local.
 
+## O que o PME 2015–2025 de Maceió prometia (Lei 6.493/2015)
+
+- **Lei e texto:** Lei municipal 6.493, de 23/11/2015. O texto que existe é o de agosto de 2015, com 19 metas e cerca de 278 estratégias. Texto completo resumido em `2704302-maceio-pme-2015-2025-texto.md`; o que foi cumprido, em `2704302-maceio-metas-pme.md`.
+- **Creche e pré-escola:** pré-escola para todas as crianças de 4 e 5 anos e creche para 50% das de até 3 anos; 14.818 vagas de pré-escola, 25.405 de creche, 124 unidades de pré-escola e 421 de creche, 741 professores de pré-escola, 2.541 de creche e 2.541 auxiliares (estratégias 1.1 a 1.6).
+- **Fundamental:** atender 39.412 crianças de 6 a 14 anos fora da escola (cálculo do plano com dados de 2014) e 95% concluindo na idade certa; município com o 1º ao 5º ano e Estado com o 6º ao 9º.
+- **Alfabetização:** todas as crianças até o 3º ano, com ciclo de três anos e avaliação municipal anual (meta 5).
+- **Adultos:** 93,5% de alfabetização e fim do analfabetismo absoluto; eram 82.998 analfabetos em 2010 (meta 9).
+- **Tempo integral:** 50% das escolas e 25% dos alunos (meta 6).
+- Cuidado: o texto de agosto é o que a prefeitura publica como final, mas o texto da lei não foi encontrado; se a Câmara mudou metas, não sabemos.
+
 ## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
 
 - **Anos iniciais:** Maceió 5,6 (era 5,3 em 2023); Murici 9,2 (era 6,9 em 2023); Palmeira dos Índios 6,1 (era 5,7 em 2023).

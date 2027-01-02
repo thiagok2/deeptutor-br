@@ -47,6 +47,8 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, Censo Escolar. O número de
 | Escolas sem refeitório | 76 | 81 | 75 | 72 |
 | Escolas sem biblioteca nem sala de leitura | 38 | 45 | 53 | 59 |
 
+Antes da série, o retrato do PME 2015–2025 (texto de agosto de 2015, p. 34 e 76): **55 centros de educação infantil, só 32 em condições mínimas**, cerca de 313 salas de educação infantil; **134 escolas, 78 com laboratório de informática e 80 com internet**. O plano pedia laboratórios de ciências, matemática, português, humanas e informática em 2 anos (7.9), bibliotecas com bibliotecário em todas as escolas em 5 anos (13.9) e quadras cobertas e refeitórios em todas (2.23). Detalhe em `2704302-maceio-pme-2015-2025-texto.md`.
+
 ## Quais escolas já têm salas para virar tempo integral
 
 Contexto: Maceió/AL (IBGE 2704302), rede municipal, Censo Escolar de 2025. Escolas com pelo menos 50 alunos do fundamental em tempo parcial e **uma sala ou mais por turma** (sem contar EJA). **Sinal firme:** em pelo menos dois dos três Censos anteriores, as salas informadas já bastavam para as turmas de hoje. A receita é o valor a mais por ano se todos esses alunos passassem a integral, com valores de 2026, no Fundeb e na merenda.
