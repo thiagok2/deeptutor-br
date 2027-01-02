@@ -1,6 +1,6 @@
 # Tarefas: livros do 5º ano e livretos dos anos sem prova
 
-Status: aprovadas em 02/01/2027. Tarefas 1 a 18 feitas, tudo só no local e sem publicar; próxima é a 19 (push e deploy, com ok).
+Status: aprovadas em 02/01/2027. Tarefas 1 a 18 feitas, sem publicar; a 20 foi antecipada: os 18 livros estão em produção, escondidos. Falta a 19 (push e deploy, quando a outra frente terminar as telas) e a 21.
 O Thiago pediu texto mais simples e objetivo; as metas de tamanho baixaram (LP e MT 5º, ~8 mil palavras; livretos, ~3 mil). Requisitos e design aprovados em 02/01.
 
 Regras: textos escritos na sessão local, sem API paga. Commit, push, deploy e envio à produção só com ok, cada um no seu
@@ -68,13 +68,14 @@ momento.
   - Dica na estante e no "i" da linha do título; o clique no "i" abre os detalhes num modal.
   - A primeira publicação preenche o lançamento vazio com o dia.
   - `livros/fichas.yaml` + `aplicar_fichas.py`: todos na 1ª edição; Língua Portuguesa com Juliana Oliveira, sem revisor; Matemática com Igor Belo.
-  - **No envio à produção (20):** os 4 livros do 9º já estão lá com a ficha antiga. Gravar a nova ficha deles também.
+  - Fichas dos 4 livros do 9º atualizadas em produção em 02/01 (backup `~/backups/livros-20270102-130444.tgz`).
+  - **Até o deploy:** não salvar ficha pela tela de produção (a versão de lá apaga edição, lançamento, palavras-chave e o tipo Livreto). Livro publicado antes do deploy fica sem lançamento: preencher depois.
 - [x] 17. Atualizar `livros/catalogo.md` (situação, tamanho e gasto) e rodar as suítes do fork
 - [x] 18. Commit, com ok
 - [ ] 19. Push e deploy, com ok, depois de guardar a imagem atual e um backup
   - Leva também os commits de 02/01 que estão sem push.
   - _Design: D4, D7_
-- [ ] 20. Enviar os 18 livros à produção com `levar_livros_prod.py`, com ok. Chegam escondidos.
+- [x] 20. Enviar os 18 livros à produção com `levar_livros_prod.py`, com ok. Chegam escondidos.
   - _Requirements: R7.3 · Design: D7_
 - [ ] 21. **Parada:** Thiago publica pela ficha. Autor e revisor só entram depois da revisão dos dois em cada livro.
   - _Requirements: R7.3_

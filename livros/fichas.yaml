@@ -5,8 +5,8 @@ todos:
   edicao: "1ª"
 livros:
   # Língua Portuguesa: autora Juliana Oliveira, sem revisor por enquanto
-  bk_a44ca3d21c: {autor: Juliana Oliveira, revisor: "", lancamento: "2026-12-28", palavras_chave: "leitura, descritores, oficina, estações, Saeb, 9º ano"}
-  bk_6bc9cfabc9: {autor: Juliana Oliveira, revisor: "", lancamento: "2026-12-28", palavras_chave: "questões, resoluções, leitura, descritores, Saeb, 9º ano"}
+  bk_a44ca3d21c: {autor: Juliana Oliveira, revisor: "", lancamento: "2026-12-29", palavras_chave: "leitura, descritores, oficina, estações, Saeb, 9º ano"}
+  bk_6bc9cfabc9: {autor: Juliana Oliveira, revisor: "", lancamento: "2026-12-29", palavras_chave: "questões, resoluções, leitura, descritores, Saeb, 9º ano"}
   bk_lp5serie01: {autor: Juliana Oliveira, revisor: "", palavras_chave: "leitura, descritores, oficina, estações, Saeb, 5º ano"}
   bk_ce0f86ce07: {autor: Juliana Oliveira, revisor: "", palavras_chave: "questões, resoluções, leitura, descritores, Saeb, 5º ano"}
   bk_lp1livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "alfabetização, sílabas, rimas, sons e letras, escrita inicial, 1º ano"}
@@ -17,8 +17,8 @@ livros:
   bk_lp7livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "manchete, charge, conto, sujeito e verbo, 3 níveis, 7º ano"}
   bk_lp8livreto1: {autor: Juliana Oliveira, revisor: "", palavras_chave: "opinião, argumentos, ironia, palavras de ligação, 3 níveis, 8º ano"}
   # Matemática: autor Igor Belo; a revisão fica como está
-  bk_ccbab3e27e: {autor: Igor Belo, lancamento: "2026-12-28", palavras_chave: "descritores, oficina, estações, Saeb, 9º ano"}
-  bk_2820b08601: {autor: Igor Belo, lancamento: "2026-12-28", palavras_chave: "questões, resoluções, descritores, Saeb, 9º ano"}
+  bk_ccbab3e27e: {autor: Igor Belo, lancamento: "2026-12-29", palavras_chave: "descritores, oficina, estações, Saeb, 9º ano"}
+  bk_2820b08601: {autor: Igor Belo, lancamento: "2026-12-29", palavras_chave: "questões, resoluções, descritores, Saeb, 9º ano"}
   bk_mt5serie01: {autor: Igor Belo, palavras_chave: "descritores, oficina, estações, Saeb, 5º ano"}
   bk_ee27f17735: {autor: Igor Belo, palavras_chave: "questões, resoluções, descritores, Saeb, 5º ano"}
   bk_mt1livreto1: {autor: Igor Belo, palavras_chave: "contagem, juntar e tirar, formas, calendário, gráficos, 1º ano"}
