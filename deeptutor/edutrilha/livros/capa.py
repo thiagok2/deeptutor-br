@@ -63,7 +63,10 @@ def assunto_do_livro(book: Book) -> Assunto:
     ficha = ler_ficha(book)
     titulo = (book.title or "").lower()
     tipo = ficha.get("tipo") or (
-        "questoes" if "questões" in titulo or "questoes" in titulo else "gestor" if "gestor" in titulo else "serie"
+        "questoes" if "questões" in titulo or "questoes" in titulo
+        else "livreto" if titulo.startswith("livreto")
+        else "gestor" if "gestor" in titulo
+        else "serie"
     )
     componente = ficha.get("componente") or (
         "MT" if "matemática" in titulo or "matematica" in titulo

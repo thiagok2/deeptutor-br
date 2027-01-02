@@ -6,7 +6,7 @@
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
-export type TipoDoLivro = "serie" | "questoes" | "gestor";
+export type TipoDoLivro = "serie" | "questoes" | "livreto" | "gestor";
 export type ComponenteDoLivro = "LP" | "MT";
 
 export interface FichaDoLivro {
@@ -20,10 +20,11 @@ export interface FichaDoLivro {
 export const ROTULO_DO_TIPO: Record<TipoDoLivro, string> = {
   serie: "Série",
   questoes: "Questões e resoluções",
+  livreto: "Livreto",
   gestor: "Gestor",
 };
 
-const TIPOS = new Set<string>(["serie", "questoes", "gestor"]);
+const TIPOS = new Set<string>(["serie", "questoes", "livreto", "gestor"]);
 const COMPONENTES = new Set<string>(["LP", "MT"]);
 const MARCA_MONTADO = /^questoes-(lp|mt)-(\d+)ano$/;
 

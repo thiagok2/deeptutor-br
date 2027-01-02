@@ -125,3 +125,12 @@ def test_rota_do_titulo_so_do_admin(tutor):  # noqa: F811
     assert admin.put(f"{BASE}/bk_naoexiste/titulo", json=corpo).status_code == 404
     livros = admin.get("/api/books").json()["books"]
     assert next(b for b in livros if b["id"] == book.id)["title"] == corpo["titulo"]
+
+
+def test_livreto_e_um_tipo_da_ficha_e_da_capa():
+    """specs/20270102-1141, D4."""
+    from deeptutor.edutrilha.livros.capa import assunto_do_livro
+
+    assert Ficha(tipo="livreto").limpa() == {"tipo": "livreto"}
+    assert assunto_do_livro(Book(title="Livreto de Matemática · 4º ano")).tipo == "livreto"
+    assert assunto_do_livro(Book(title="Matemática 5º ano")).tipo == "serie"

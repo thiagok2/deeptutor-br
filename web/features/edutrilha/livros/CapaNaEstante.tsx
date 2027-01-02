@@ -14,7 +14,8 @@ import {
   BookMarked,
 } from "lucide-react";
 
-type Tipo = "questoes" | "gestor" | "serie";
+type Tipo = "questoes" | "livreto" | "gestor" | "serie";
+const TIPOS: readonly string[] = ["questoes", "livreto", "gestor", "serie"];
 type Componente = "MT" | "LP" | "outro";
 
 export interface Capa {
@@ -37,9 +38,11 @@ export interface FichaResumida {
 
 export function capaNaEstante(titulo: string, ficha?: FichaResumida | null): Capa {
   const t = (titulo || "").toLowerCase();
-  const tipoDaFicha = ficha?.tipo === "serie" || ficha?.tipo === "questoes" || ficha?.tipo === "gestor" ? ficha.tipo : null;
+  const tipoDaFicha = ficha?.tipo && TIPOS.includes(ficha.tipo) ? (ficha.tipo as Tipo) : null;
   const tipo: Tipo = tipoDaFicha ?? (t.includes("questões") || t.includes("questoes")
     ? "questoes"
+    : t.startsWith("livreto")
+    ? "livreto"
     : /gestor|da rede|educação como meta/.test(t)
       ? "gestor"
       : "serie");
@@ -67,7 +70,9 @@ export function capaNaEstante(titulo: string, ficha?: FichaResumida | null): Cap
       ? "Gestor"
       : tipo === "questoes"
         ? "Questões e resoluções"
-        : "Livro do professor";
+        : tipo === "livreto"
+          ? "Livreto"
+          : "Livro do professor";
   return { tipo, componente, ano, rotulo, fundo, lombada, Icone, IconeFundo };
 }
 

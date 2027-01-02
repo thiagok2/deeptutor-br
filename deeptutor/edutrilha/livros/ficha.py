@@ -16,7 +16,7 @@ from deeptutor.book.storage import BookStorage, get_book_storage
 from deeptutor.multi_user.paths import get_admin_path_service
 
 CHAVE = "edutrilha_ficha"
-TIPOS = ("serie", "questoes", "gestor")
+TIPOS = ("serie", "questoes", "livreto", "gestor")
 COMPONENTES = ("LP", "MT")
 
 
@@ -33,7 +33,7 @@ class Ficha(BaseModel):
 
     autor: str = Field("", max_length=160)
     revisor: str = Field("", max_length=160)
-    tipo: Literal["", "serie", "questoes", "gestor"] = ""
+    tipo: Literal["", "serie", "questoes", "livreto", "gestor"] = ""
     componente: Literal["", "LP", "MT"] = ""
     ano: str = Field("", max_length=12)
 

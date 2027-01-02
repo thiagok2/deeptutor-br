@@ -5,13 +5,14 @@
  * componente e ano na etiqueta. Sem tipo, a capa padrão de livro (R2.3).
  */
 
-import { BarChart3, BookOpen, ListChecks, type LucideIcon } from "lucide-react";
+import { BarChart3, BookOpen, ListChecks, NotebookText, type LucideIcon } from "lucide-react";
 
 import { etiquetaDaFicha, ROTULO_DO_TIPO, type FichaDoLivro, type TipoDoLivro } from "./ficha";
 
 const VISUAL: Record<TipoDoLivro | "padrao", { icone: LucideIcon; fundo: string; tinta: string }> = {
   serie: { icone: BookOpen, fundo: "bg-[#dbe7fd]", tinta: "text-[#1d4ed8]" },
   questoes: { icone: ListChecks, fundo: "bg-[#e0f2fe]", tinta: "text-[#0369a1]" },
+  livreto: { icone: NotebookText, fundo: "bg-[#ecfdf5]", tinta: "text-[#047857]" },
   gestor: { icone: BarChart3, fundo: "bg-[#ede9fe]", tinta: "text-[#6d28d9]" },
   padrao: { icone: BookOpen, fundo: "bg-[#eef2f8]", tinta: "text-[#64748b]" },
 };

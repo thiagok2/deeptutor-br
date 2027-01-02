@@ -49,6 +49,15 @@ describe("capa desenhada", () => {
     expect(capaNaEstante(TITULO_LONGO)).toMatchObject({ tipo: "serie", componente: "MT", ano: "9" });
   });
 
+  it("reconhece o livreto pelo título e pela ficha (spec 20270102-1141, D4)", () => {
+    const pelaTela = capaNaEstante("Livreto de Língua Portuguesa · 3º ano");
+    expect(pelaTela).toMatchObject({ tipo: "livreto", componente: "LP", ano: "3", rotulo: "Livreto" });
+    expect(capaNaEstante("Outro nome", { tipo: "livreto", componente: "MT", ano: "4º" })).toMatchObject({
+      tipo: "livreto",
+      componente: "MT",
+    });
+  });
+
   it("a ficha vence o título", () => {
     expect(capaNaEstante("Livro qualquer", { tipo: "gestor", componente: "LP", ano: "5º" })).toMatchObject({
       tipo: "gestor",
