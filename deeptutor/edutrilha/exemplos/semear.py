@@ -12,6 +12,10 @@ das rotas: materiais e coleção da Leitura imersiva, páginas da Escrita com IA
 
 Registro por conta em ``user/edutrilha/exemplos.json``. O que está no registro nunca é tocado de novo: se a pessoa
 editou ou apagou, fica como ela deixou. O que falta é criado. Rodar de novo não duplica.
+
+Troca de versão (spec 20270101-1638, D5): quando o cenário sobe de versão, o exemplo antigo da conta sai antes de o
+novo entrar, mas só o que o semeador criou. Conversas e materiais do gestor ficam; a minuta só é trocada se nenhuma
+página foi editada depois da semeadura.
 """
 
 from __future__ import annotations
@@ -132,9 +136,11 @@ class Resultado:
     paginas: list[str] = field(default_factory=list)
     conversas: list[str] = field(default_factory=list)
     avisos: list[str] = field(default_factory=list)
+    troca: list[str] = field(default_factory=list)  # o que sai e o que fica na troca de versão
 
     def linhas(self) -> list[str]:
         saida = [f"conta {self.conta}: coleção {self.colecao or '—'}"]
+        saida += [f"  {linha}" for linha in self.troca]
         if self.materiais:
             saida.append(f"  materiais: {', '.join(self.materiais)}")
         if self.paginas:
@@ -177,6 +183,97 @@ def _registrar_material(catalogo, loja, cen: pacote.Cenario, material: pacote.Ma
     return manifesto.material_id
 
 
+# --- troca de versão (spec 20270101-1638, D5) ---------------------------------------------------------------------
+
+FOLGA_DE_EDICAO = 60.0  # segundos depois da semeadura em que uma mudança na página ainda é do próprio semeador
+
+
+def paginas_editadas(escrita, registro: dict[str, Any]) -> list[str]:
+    """Páginas do exemplo mudadas pela pessoa depois da semeadura (apagada não conta)."""
+    limite = float(registro.get("atualizado_em") or 0) + FOLGA_DE_EDICAO
+    editadas = []
+    for chave, doc_id in (registro.get("paginas") or {}).items():
+        doc = escrita.load_document(doc_id)
+        if doc is not None and doc.updated_at > limite:
+            editadas.append(chave)
+    return editadas
+
+
+def _apagar_material(catalogo, loja, material_id: str) -> bool:
+    """Como a rota de apagar material; fica se a pessoa o pôs noutra coleção."""
+    registro = catalogo.get_material(material_id)
+    if registro is None or catalogo.collections_for_material(material_id):
+        return False
+    if catalogo.count_materials_for_content(registro.content_id) > 1:
+        loja.delete_material_state(material_id, content_id=registro.content_id)
+        return catalogo.delete_material(material_id)
+    with loja.staged_delete(material_id) as staged:
+        if staged:
+            catalogo.delete_material(material_id)
+    return bool(staged) or catalogo.delete_material(material_id)
+
+
+async def _trocar_versao(
+    cen: pacote.Cenario, registro: dict[str, Any], resultado: Resultado, *, aplicar: bool, catalogo, loja, escrita
+) -> dict[str, Any]:
+    """Tira da conta o exemplo da versão anterior. Sem ``aplicar`` só descreve e devolve o registro como ficaria."""
+    from deeptutor.notes.threads import list_threads
+    from deeptutor.services.session import get_session_store
+
+    novo = json.loads(json.dumps(registro))
+    nossas = {sessao: chave for chave, sessao in (registro.get("conversas") or {}).items()}
+    de_pagina = {p.chave for p in cen.perguntas if p.lugar == "pagina"}
+    resultado.troca.append(f"trocar versão {registro.get('versao') or 1} → {cen.versao}")
+    sessoes = get_session_store()
+
+    # 1. Coleção: as conversas do exemplo saem; as da pessoa só perdem o vínculo e ficam na barra lateral.
+    colecao_id = str(registro.get("colecao") or "")
+    if colecao_id and catalogo.get_workspace(colecao_id) is not None:
+        ligadas = [s.session_id for s in catalogo.list_sessions(colecao_id)]
+        do_gestor = [s for s in ligadas if s not in nossas]
+        materiais = list((registro.get("materiais") or {}).values())
+        resultado.troca.append(
+            f"sai a coleção com {len(materiais)} materiais e {len(ligadas) - len(do_gestor)} conversas do exemplo; "
+            f"ficam {len(do_gestor)} conversas da pessoa"
+        )
+        if aplicar:
+            for sessao in catalogo.begin_workspace_deletion(colecao_id) or []:
+                if sessao in nossas:
+                    await sessoes.delete_session(sessao)
+                catalogo.finish_session_deletion(colecao_id, sessao)
+            mantidos = [m for m in materiais if not _apagar_material(catalogo, loja, m)]
+            if mantidos:
+                resultado.avisos.append(f"{len(mantidos)} materiais do exemplo ficaram (estão noutra coleção)")
+        for chave in [c for c in novo["conversas"] if c not in de_pagina]:
+            del novo["conversas"][chave]
+        novo["colecao"], novo["materiais"] = "", {}
+    elif colecao_id:
+        resultado.troca.append("coleção apagada pela pessoa: fica assim")
+
+    # 2. Minuta: troca inteira, só se nenhuma página foi editada.
+    editadas = paginas_editadas(escrita, registro)
+    if editadas:
+        resultado.avisos.append(f"minuta editada pela pessoa: mantida ({', '.join(editadas)})")
+    elif registro.get("paginas"):
+        resultado.troca.append(f"sai a minuta com {len(registro['paginas'])} páginas e as conversas presas a ela")
+        if aplicar:
+            for chave in de_pagina & set(registro.get("conversas") or {}):
+                await sessoes.delete_session(registro["conversas"][chave])
+            ordem = [p.chave for p in cen.paginas if p.chave in registro["paginas"]]
+            ordem += [c for c in registro["paginas"] if c not in ordem]
+            for chave in reversed(ordem):  # filhas antes das mães; páginas da pessoa sobem para a raiz
+                doc_id = registro["paginas"][chave]
+                if escrita.load_document(doc_id) is not None:
+                    for fio in list_threads(escrita, doc_id):
+                        if fio.get("session_id") in nossas:
+                            await sessoes.delete_session(fio["session_id"])
+                    escrita.delete_document(doc_id)
+        novo["paginas"] = {}
+        for chave in [c for c in novo["conversas"] if c in de_pagina]:
+            del novo["conversas"][chave]
+    return novo
+
+
 async def semear_conta(
     cen: pacote.Cenario, conta_id: str, *, aplicar: bool, com_conversas: bool = True
 ) -> Resultado:
@@ -194,6 +291,15 @@ async def _semear_no_contexto(
     registro_todo = ler_registro()
     registro = registro_todo.get(cen.nome) or _vazio(cen)
     catalogo, loja, escrita = _lojas()
+
+    # 0. Troca de versão ------------------------------------------------------------------------------------------
+    if cen.nome in registro_todo and int(registro.get("versao") or 1) < cen.versao:
+        registro = await _trocar_versao(
+            cen, registro, resultado, aplicar=aplicar, catalogo=catalogo, loja=loja, escrita=escrita
+        )
+        if aplicar:
+            registro["versao"] = cen.versao
+            gravar_registro({**registro_todo, cen.nome: registro})
 
     # 1. Materiais e coleção --------------------------------------------------------------------------------------
     colecao_id = str(registro.get("colecao") or "")

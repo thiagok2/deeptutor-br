@@ -109,4 +109,6 @@
 - **Valor-base:** 25,17% da receita de impostos aplicada em educação em 2024, 0,17 ponto acima do piso constitucional (Siope).
 - **Pergunta:** [a comissão completa: custo das metas 1 e 4 e fonte de cada parcela; ver página 6.]
 
-Fontes: PNE 2026–2036: a lei e os prazos para os municípios; Lei 15.388/2026 no Diário Oficial, com o Anexo I (metas); Maceió: o PME 2015–2025 e o que os dados mostram; Maceió: síntese integrada da rede; Maceió: aprendizagem pelos níveis do Saeb; Roteiro para escrever o novo PME.
+Bases do Tutor: PNE 2026–2036: a lei e os prazos para os municípios; Maceió: o PME 2015–2025 e o que os dados mostram; Maceió: síntese integrada da rede; Maceió: aprendizagem pelos níveis do Saeb; Roteiro para escrever o novo PME.
+
+Na coleção: Lei 15.388/2026 (PNE) no Diário Oficial, com as metas; PME de Maceió 2015–2025 (SEMED); PME de Fortaleza 2015–2025 (Lei 10.371/2015); Minuta do PME 2026–2036 de São José dos Campos (SP).

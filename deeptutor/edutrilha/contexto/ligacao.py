@@ -32,7 +32,9 @@ from deeptutor.edutrilha.papel import (  # noqa: F401  (MODO_*: nomes usados pel
 logger = logging.getLogger(__name__)
 
 CHAVE = "edutrilha_selecao"
-CHAVES_PROIBIDAS = (CHAVE, "edutrilha_contexto_bloco")
+# Teto de rodadas do turno (lido pelo executor e por ``AgenticLoopPipeline.effective_max_rounds``). Só o servidor põe.
+CHAVE_TETO = "edutrilha_teto_rodadas"
+CHAVES_PROIBIDAS = (CHAVE, "edutrilha_contexto_bloco", CHAVE_TETO)
 
 
 def _selecao_para_dict(s: Selecao) -> dict[str, str]:
@@ -62,6 +64,11 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
     try:
         if not (policy and policy.get("guiada")):
             return limpo
+        leitura = _leitura_pelo_documento(payload)
+        if leitura:
+            # Leitura imersiva (spec 20270101-1638): o documento aberto responde, pelas ferramentas de leitura, com
+            # teto de rodadas (custo); o parceiro não vê o PDF e responderia pelas bases.
+            return {**limpo, "consult_partner_id": None, "partner_discussion_group_id": None, CHAVE_TETO: leitura}
         papel = papel_da_tela()
         parceiro, selecao = destino(papel, payload)
         if selecao is None:
@@ -79,6 +86,25 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
     except Exception:
         logger.warning("contexto: erro inesperado ao ler a seleção; turno segue sem contexto", exc_info=True)
         return limpo
+
+
+def _turno_de_leitura(payload: dict[str, Any]) -> bool:
+    """Turno com um material aberto na Leitura imersiva."""
+    return bool(str(payload.get("reading_material_id") or payload.get("readingMaterialId") or "").strip())
+
+
+def _leitura_pelo_documento(payload: dict[str, Any]) -> int:
+    """Teto de rodadas quando o documento aberto responde; ``0`` quando o turno segue o caminho de sempre.
+
+    Chave no ``cota.json`` do sistema (``leitura_pelo_documento``, ``leitura_max_rodadas``): desligar volta ao
+    parceiro sem deploy.
+    """
+    if not _turno_de_leitura(payload):
+        return 0
+    from deeptutor.edutrilha.cota.config import carregar
+
+    cfg = carregar()
+    return max(1, int(cfg.leitura_max_rodadas)) if cfg.leitura_pelo_documento else 0
 
 
 _consultas_registradas: set[tuple[str, str, str]] = set()

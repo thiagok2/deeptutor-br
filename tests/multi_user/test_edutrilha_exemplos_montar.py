@@ -122,11 +122,18 @@ def test_pacote_aponta_para_arquivos_que_existem():
 
 
 def test_cada_pagina_da_minuta_tem_fontes():
+    """Versão 2 (spec 20270101-1638, D4): bases do Tutor e documentos da coleção, em duas linhas, no .md e nos blocos."""
+    titulos = {m.titulo for m in CEN.materiais}
+    blocos = CEN.blocos()
     for pagina in CEN.paginas:
         if pagina.chave == "comece-aqui":
             continue
         texto = CEN.caminho_pagina(pagina).read_text(encoding="utf-8")
-        assert "Fontes:" in texto, pagina.chave
+        assert "Bases do Tutor: " in texto and "Na coleção: " in texto, pagina.chave
+        linha = next(l for l in texto.splitlines() if l.startswith("Na coleção: "))
+        assert all(t in titulos for t in linha[len("Na coleção: ") : -1].split("; ")), pagina.chave
+        textos = ["".join(c.get("text", "") for c in b["content"]) for b in blocos[pagina.chave] if isinstance(b.get("content"), list)]
+        assert linha in textos, pagina.chave
 
 
 def test_pacote_passa_nos_filtros():
@@ -136,5 +143,99 @@ def test_pacote_passa_nos_filtros():
 def test_numero_de_perguntas_do_r3():
     colecao = [p for p in CEN.perguntas if p.lugar == "colecao"]
     paginas = [p for p in CEN.perguntas if p.lugar == "pagina"]
-    assert 6 <= len(colecao) <= 8
+    assert len(colecao) == 4  # versão 2: 4 conversas sobre os PDFs, pelo custo (spec 20270101-1638)
     assert 3 <= len(paginas) <= 4
+
+
+# --- PDFs oficiais (spec 20270101-1638, D2) ---------------------------------------------------------------------
+
+
+def _pdf(caminho: Path, paginas: list[str]) -> Path:
+    pymupdf = pytest.importorskip("pymupdf")
+    doc = pymupdf.open()
+    for texto in paginas:
+        pagina = doc.new_page()
+        if texto:
+            pagina.insert_textbox(pymupdf.Rect(40, 40, 560, 800), texto)
+    doc.save(caminho)
+    doc.close()
+    return caminho
+
+
+_TEXTO = "O município aprovará o plano municipal de educação no prazo da lei, com metas e estratégias. " * 3
+
+
+def test_preparar_pdf_com_texto_passa(tmp_path):
+    origem = _pdf(tmp_path / "lei.pdf", [_TEXTO] * 5)
+    info = montar.preparar_pdf(origem, tmp_path / "saida" / "lei.pdf")
+    assert (tmp_path / "saida" / "lei.pdf").exists()
+    assert info["paginas"] == 5 and info["com_texto"] == 5 and info["comprimido"] is False
+
+
+def test_preparar_pdf_escaneado_e_recusado_sem_gravar(tmp_path):
+    origem = _pdf(tmp_path / "scan.pdf", [_TEXTO, "", "", "", ""])
+    with pytest.raises(montar.PdfRecusado, match="1 de 5 páginas"):
+        montar.preparar_pdf(origem, tmp_path / "saida" / "scan.pdf")
+    assert not (tmp_path / "saida" / "scan.pdf").exists()
+
+
+def test_preparar_pdf_curto_com_contracapa_passa(tmp_path):
+    origem = _pdf(tmp_path / "folder.pdf", [_TEXTO, _TEXTO, ""])
+    assert montar.preparar_pdf(origem, tmp_path / "folder-saida.pdf")["com_texto"] == 2
+
+
+def test_preparar_pdf_recorta_as_paginas(tmp_path):
+    origem = _pdf(tmp_path / "diario.pdf", [_TEXTO, _TEXTO, _TEXTO + " CPF 123.456.789-09"])
+    info = montar.preparar_pdf(origem, tmp_path / "lei.pdf", paginas="1-2")  # o ato com CPF fica de fora
+    assert info["paginas"] == 2
+
+
+def test_preparar_pdf_grande_demais_e_recusado(tmp_path, monkeypatch):
+    origem = _pdf(tmp_path / "grande.pdf", [_TEXTO] * 3)
+    monkeypatch.setattr(montar, "TETO", 100)
+    with pytest.raises(montar.PdfRecusado, match="teto 5 MB"):
+        montar.preparar_pdf(origem, tmp_path / "grande-saida.pdf")
+
+
+def test_preparar_pdf_comprime_quando_pesa(tmp_path, monkeypatch):
+    origem = _pdf(tmp_path / "pesado.pdf", [_TEXTO] * 3)
+    monkeypatch.setattr(montar, "COMPRIMIR_ACIMA", 10)
+    chamadas = []
+    original = montar._comprimir
+    monkeypatch.setattr(montar, "_comprimir", lambda o, d: (chamadas.append(o), original(o, d)))
+    info = montar.preparar_pdf(origem, tmp_path / "leve.pdf")
+    assert chamadas == [origem]
+    assert info["com_texto"] == 3  # a compressão não tira o texto
+
+
+def test_preparar_pdf_barra_cpf_no_texto(tmp_path):
+    origem = _pdf(tmp_path / "cpf.pdf", [_TEXTO + " CPF 123.456.789-09"] * 2)
+    with pytest.raises(montar.PdfRecusado, match="CPF"):
+        montar.preparar_pdf(origem, tmp_path / "cpf-saida.pdf")
+
+
+def test_cenario_le_fonte_data_nota_e_original(tmp_path):
+    pasta = tmp_path / "cen"
+    pasta.mkdir()
+    (pasta / "cenario.yaml").write_text(
+        textwrap.dedent(
+            """\
+            cenario: cen
+            rede_ibge: "2704302"
+            materiais:
+              - chave: guia
+                titulo: Guia do MEC
+                arquivo: guia.pdf
+                original: Guia original.pdf
+                fonte: https://exemplo.gov.br/guia.pdf
+                baixado_em: "2027-01-01"
+                nota: cópia hospedada por terceiros
+            """
+        ),
+        encoding="utf-8",
+    )
+    material = pacote.carregar("cen", tmp_path).material("guia")
+    assert material.fonte == "https://exemplo.gov.br/guia.pdf"
+    assert material.baixado_em == "2027-01-01"
+    assert material.nota == "cópia hospedada por terceiros"
+    assert material.original == "Guia original.pdf"

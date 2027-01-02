@@ -1,4 +1,4 @@
-# Maceió: síntese integrada da rede
+# Resumo do Tutor: Maceió, síntese integrada da rede
 
 > Material do Tutor EduTrilha, copiado das bases de dados do Tutor em 01/01/2027. Os números trazem a fonte no próprio texto. É material de trabalho: confira nos sistemas oficiais antes de publicar.
 
@@ -58,4 +58,4 @@ Em bairros como Santa Lúcia (45,3 alunos por sala utilizada), Petrópolis (45,0
 
 ## Onde está o detalhe
 
-Escolas uma a uma: "Maceió: escolas da rede municipal, uma a uma". Rankings: outro material do Tutor (rede rankings). Série histórica: outro material do Tutor (serie historica e sintese). Metas do PME: "Maceió: o PME 2015–2025 e o que os dados mostram". Agregações: outro material do Tutor (agregados quartis bairros). Desvios, recuperação e projeção: outro material do Tutor (desvios recuperacao projecao). Coortes, equidade e demanda: outro material do Tutor (coortes equidade demanda).
+Escolas uma a uma: outro material do Tutor (escolas municipais). Rankings: outro material do Tutor (rede rankings). Série histórica: outro material do Tutor (serie historica e sintese). Metas do PME: outro material do Tutor (metas pme). Agregações: outro material do Tutor (agregados quartis bairros). Desvios, recuperação e projeção: outro material do Tutor (desvios recuperacao projecao). Coortes, equidade e demanda: outro material do Tutor (coortes equidade demanda).

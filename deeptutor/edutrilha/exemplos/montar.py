@@ -2,11 +2,14 @@
 
 Roda no repositório, nunca em produção (a imagem não leva ``conhecimento/``)::
 
-    python -m deeptutor.edutrilha.exemplos.montar pme_maceio
+    python -m deeptutor.edutrilha.exemplos.montar pme_maceio [--pdfs <pasta com os PDFs originais>]
 
 Cada base vira uma cópia legível: o título do cenário no lugar do título da base, um cabeçalho com a origem e a data,
 sem as linhas "Contexto:" (repetem o recorte para a busca) e com "Uso:" trocado por "Para que serve:". Ao fim, os
 filtros de segurança olham os materiais e a minuta; se algum pegar, o montador falha e não deixa o pacote pela metade.
+
+PDFs oficiais (spec 20270101-1638, D2): com ``--pdfs``, cada material com ``original`` é lido da pasta, comprimido
+quando pesa e conferido (texto extraível, tamanho, filtros) antes de ir para ``materiais/``.
 """
 
 from __future__ import annotations
@@ -80,6 +83,99 @@ def limpar(
     return cabecalho + corpo + "\n"
 
 
+# --- PDFs oficiais (spec 20270101-1638, D2) ---------------------------------------------------------------------
+
+COMPRIMIR_ACIMA = 1024 * 1024
+SEGUNDA_PASSADA_ACIMA = 3 * 1024 * 1024  # ainda pesado depois da primeira: imagens a 100 dpi
+TETO = 5 * 1024 * 1024
+FRACAO_COM_TEXTO = 0.8
+_MIN_CARACTERES = 50  # página com menos que isso conta como sem texto (capa, imagem)
+
+
+class PdfRecusado(Exception):
+    """O PDF não serve para a coleção: escaneado, grande demais ou barrado pelos filtros."""
+
+
+def _texto_das_paginas(caminho: Path) -> list[str]:
+    import pymupdf
+
+    with pymupdf.open(caminho) as doc:
+        return [pagina.get_text() for pagina in doc]
+
+
+def _comprimir(origem: Path, destino: Path) -> None:
+    import pymupdf
+
+    for limiar, alvo, qualidade in ((160, 130, 70), (120, 100, 60)):
+        with pymupdf.open(origem) as doc:
+            doc.rewrite_images(dpi_threshold=limiar, dpi_target=alvo, quality=qualidade)
+            doc.save(destino, garbage=4, deflate=True, clean=True)
+        if destino.stat().st_size <= SEGUNDA_PASSADA_ACIMA:
+            return
+
+
+def _recortar(origem: Path, destino: Path, paginas: str) -> None:
+    """Só as páginas ``"a-b"`` (contadas de 1) do original."""
+    import pymupdf
+
+    inicio, _, fim = paginas.partition("-")
+    with pymupdf.open(origem) as doc:
+        doc.select(list(range(int(inicio) - 1, int(fim or inicio))))
+        doc.save(destino, garbage=4, deflate=True)
+
+
+def preparar_pdf(origem: Path, destino: Path, *, paginas: str = "") -> dict[str, object]:
+    """Copia o PDF para ``destino`` (recortado em ``paginas``, comprimido se passar de 1 MB) e confere.
+
+    Recusa sem gravar nada.
+    """
+    import shutil
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as pasta:
+        provisorio = Path(pasta) / destino.name
+        if paginas:
+            recorte = Path(pasta) / f"recorte-{origem.name}"
+            _recortar(origem, recorte, paginas)
+            origem = recorte
+        comprimido = origem.stat().st_size > COMPRIMIR_ACIMA
+        if comprimido:
+            _comprimir(origem, provisorio)
+            if provisorio.stat().st_size >= origem.stat().st_size:
+                shutil.copyfile(origem, provisorio)
+                comprimido = False
+        else:
+            shutil.copyfile(origem, provisorio)
+        tamanho = provisorio.stat().st_size
+        if tamanho > TETO:
+            raise PdfRecusado(f"{origem.name}: {tamanho / 1e6:.1f} MB depois da compressão (teto 5 MB)")
+        paginas = _texto_das_paginas(provisorio)
+        com_texto = sum(1 for t in paginas if len(t.strip()) >= _MIN_CARACTERES)
+        # Uma página sem texto (capa, contracapa) sempre pode; o resto segue a fração.
+        if not paginas or (len(paginas) - com_texto > 1 and com_texto / len(paginas) < FRACAO_COM_TEXTO):
+            raise PdfRecusado(f"{origem.name}: só {com_texto} de {len(paginas)} páginas com texto (escaneado?)")
+        # Nomes de autoridades dos documentos oficiais ficam; a lista de bloqueio vale para o que nós escrevemos.
+        achados = [f"p. {n}: {a}" for n, t in enumerate(paginas, 1) for a in seguranca.problemas(t)]
+        if achados:
+            raise PdfRecusado(f"{origem.name}: " + "; ".join(achados[:5]))
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(provisorio, destino)
+    return {"paginas": len(paginas), "com_texto": com_texto, "bytes": tamanho, "comprimido": comprimido}
+
+
+def preparar_pdfs(cen: pacote.Cenario, pasta_pdfs: Path) -> list[tuple[Path, dict[str, object]]]:
+    """Todos os materiais com ``original``: da pasta de origem para ``materiais/``."""
+    feitos = []
+    for material in cen.materiais:
+        if not material.original:
+            continue
+        destino = cen.caminho_material(material)
+        feitos.append(
+            (destino, preparar_pdf(pasta_pdfs / material.original, destino, paginas=material.paginas))
+        )
+    return feitos
+
+
 def conferir(cen: pacote.Cenario) -> list[str]:
     """Filtros de segurança em todo o texto do pacote: materiais ``.md``, páginas da minuta e conversas."""
     achados: list[str] = []
@@ -125,7 +221,18 @@ def montar(nome: str, *, conhecimento: Path = CONHECIMENTO, pasta: Path | None =
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("cenario")
+    parser.add_argument("--pdfs", type=Path, help="pasta com os PDFs originais (campo original do cenario.yaml)")
     args = parser.parse_args(argv)
+    if args.pdfs:
+        try:
+            for destino, info in preparar_pdfs(pacote.carregar(args.cenario), args.pdfs):
+                print(
+                    f"pdf {destino.name}  {int(info['bytes']) // 1024} KB  {info['com_texto']}/{info['paginas']} p."
+                    + ("  (comprimido)" if info["comprimido"] else "")
+                )
+        except PdfRecusado as exc:
+            print(f"PDF recusado: {exc}", file=sys.stderr)
+            return 1
     try:
         gravados = montar(args.cenario)
     except seguranca.PacoteInseguro as exc:

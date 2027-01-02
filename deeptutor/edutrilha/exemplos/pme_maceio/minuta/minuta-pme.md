@@ -24,4 +24,6 @@
 - Os materiais de fundamentação estão na coleção "Novo PME de Maceió: fundamentação", na Leitura imersiva.
 - Os números são de 2025, salvo indicação. O corte de "adequado" no Saeb é o provisório do Inep (o do VAAR); o do PNE ainda não foi definido.
 
-Fontes: Lei 15.388/2026 (PNE): texto da lei; PNE 2026–2036: a lei e os prazos para os municípios; Maceió: o PME 2015–2025 e o que os dados mostram.
+Bases do Tutor: PNE 2026–2036: a lei e os prazos para os municípios; Maceió: o PME 2015–2025 e o que os dados mostram.
+
+Na coleção: Lei 15.388/2026 (PNE) no Diário Oficial, com as metas; PME de Maceió 2015–2025 (SEMED).

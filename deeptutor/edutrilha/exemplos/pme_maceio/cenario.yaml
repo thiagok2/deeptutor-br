@@ -1,75 +1,92 @@
 # Cenário de exemplo do gestor da rede de Maceió: novo PME 2026–2036 e recomposição das aprendizagens.
-# specs/20270101-0050-exemplo-pme-maceio (D1). Os materiais são gerados pelo montador; a minuta é escrita à mão;
-# conversas.json e minuta-blocos.json vêm do ensaio local (D5).
+# specs/20270101-0050-exemplo-pme-maceio (D1); versão 2 com PDFs oficiais: specs/20270101-1638-exemplo-pme-em-pdfs.
+# Os PDFs saem da pasta de origem pelo montador (--pdfs, campo original); o resumo sai das bases; a minuta é escrita
+# à mão; conversas.json e minuta-blocos.json vêm do ensaio local.
 cenario: pme_maceio
-versao: 1
+versao: 2
 rede_ibge: "2704302"
 esfera: MUNICIPAL
 
 colecao:
   titulo: "Novo PME de Maceió: fundamentação"
   descricao: >-
-    Leituras para escrever o Plano Municipal de Educação 2026–2036: a lei do novo PNE, o roteiro do plano, o balanço
-    do PME 2015–2025 e os dados da rede (aprendizagem, escolas, financiamento e normas).
+    Documentos para escrever o Plano Municipal de Educação 2026–2036: a lei do novo PNE, o guia do MEC, o PME
+    2015–2025 de Maceió, dados de alfabetização e de financiamento, e planos de outros municípios.
   cor: blue
 
 materiais:
-  - chave: pne-2026-2036-lei-e-prazos
-    origem: gestor/comum/pne-2026-2036-lei-e-prazos.md
-    titulo: "PNE 2026–2036: a lei e os prazos para os municípios"
-  - chave: pme-roteiro-novo-plano
-    origem: gestor/comum/pme-roteiro-novo-plano.md
-    titulo: "Roteiro para escrever o novo PME"
-    remover:
-      - "6. Como o agente deve conduzir"
-  - chave: metas-pme
-    origem: gestor/maceio/2704302-maceio-metas-pme.md
-    titulo: "Maceió: o PME 2015–2025 e o que os dados mostram"
-  - chave: sintese-integrada
+  - chave: lei-pne-dou
+    arquivo: lei-15388-2026-dou-anexo-i.pdf
+    titulo: "Lei 15.388/2026 (PNE) no Diário Oficial, com as metas"
+    fonte: "https://www.in.gov.br (Diário Oficial da União, 15/04/2026)"
+    baixado_em: "2027-01-01"
+  - chave: guia-mec-2025
+    arquivo: guia-metodologico-sase-mec-2025.pdf
+    original: guia-sase-2025.pdf
+    titulo: "Guia metodológico do MEC para elaborar os planos de educação (2025)"
+    fonte: "https://sindicatoapase.org.br/wp-content/uploads/2025/08/Guia-MetodoloI_gico-VersaI_o-Digital-ISBN-2025.pdf"
+    baixado_em: "2027-01-01"
+    nota: "Publicação da SASE/MEC com a Fundaj e a Editora Anpae; cópia hospedada pelo sindicato Apase (também no TCM-GO), sem link no gov.br."
+  - chave: pme-maceio-2015
+    arquivo: pme-maceio-2015-2025.pdf
+    original: pme-maceio-2015.pdf
+    titulo: "PME de Maceió 2015–2025 (SEMED)"
+    fonte: "https://maceio.al.gov.br/uploads/documentos/PME-MACEIO-2015-2025-FINAL.pdf"
+    baixado_em: "2027-01-01"
+    nota: "O link da prefeitura dá 404; cópia do Internet Archive."
+  - chave: pme-maceio-apresentacao
+    arquivo: pme-maceio-2015-2025-apresentacao.pdf
+    original: PMEMACEIO2015202504.09.15ap.pdf
+    titulo: "PME de Maceió 2015–2025: apresentação (2015)"
+    fonte: "SEMED Maceió, 2015, arquivo recebido da secretaria"
+    baixado_em: "2027-01-01"
+  - chave: panorama-maceio
+    arquivo: panorama-educacional-maceio-tpe-2025.pdf
+    original: panorama-educacional-maceio-al.pdf
+    titulo: "Panorama educacional de Maceió (Todos pela Educação, 2025)"
+    fonte: "https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2025/12/panorama-educacional-maceio-al.pdf"
+    baixado_em: "2027-01-01"
+  - chave: ica-alagoas-2025
+    arquivo: ica-alagoas-2025.pdf
+    original: al_ica2025.pdf
+    titulo: "Criança Alfabetizada: Alagoas e municípios, 2025 (MEC)"
+    fonte: "https://www.gov.br/mec/pt-br/crianca-alfabetizada (al_ica2025.pdf)"
+    baixado_em: "2027-01-01"
+  - chave: alfabetizacao-alagoas
+    arquivo: alfabetizacao-alagoas-metas.pdf
+    original: alagoas.pdf
+    titulo: "Alagoas: compromisso com a alfabetização e metas até 2030 (MEC/Inep)"
+    fonte: "https://www.gov.br/mec/pt-br/crianca-alfabetizada (alagoas.pdf)"
+    baixado_em: "2027-01-01"
+    nota: "Imagens recomprimidas para o pacote (36 MB → 2 MB); o texto é o do original."
+  - chave: cartilha-fundeb
+    arquivo: cartilha-fundeb-fnde-2025.pdf
+    original: Cartilha_v_final_01_08_2025.pdf
+    titulo: "Cartilha do Fundeb (FNDE, 2025)"
+    fonte: "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb/manuais-a-cartilhas-1/Cartilha_v_final_01_08_2025.pdf"
+    baixado_em: "2027-01-01"
+    nota: "Imagens recomprimidas para o pacote; o texto é o do original."
+  - chave: pme-fortaleza
+    arquivo: pme-fortaleza-2015-2025.pdf
+    original: pme-fortaleza-2015.pdf
+    paginas: "1-48"
+    titulo: "PME de Fortaleza 2015–2025 (Lei 10.371/2015)"
+    fonte: "https://transparencia-cdn.sefin.fortaleza.ce.gov.br/PLANEJAMENTO/PME/Plano%20Municipal%20de%20Educa%C3%A7%C3%A3o%202015-2025.pdf"
+    baixado_em: "2027-01-01"
+    nota: "Edição de 24/06/2015 do Diário Oficial do Município; só as páginas 1 a 48 (a lei e o anexo). As outras trazem atos sem relação, com dados pessoais."
+  - chave: minuta-sjc
+    arquivo: minuta-pme-sao-jose-dos-campos-2026.pdf
+    original: minuta-sjc-2026.pdf
+    titulo: "Minuta do PME 2026–2036 de São José dos Campos (SP)"
+    fonte: "https://www.sjc.sp.gov.br/media/onpfqp0k/minuta-de-texto-base-pme-2026-a-2036.pdf"
+    baixado_em: "2027-01-01"
+  - chave: resumo-sintese
     origem: gestor/maceio/2704302-maceio-sintese-integrada.md
-    titulo: "Maceió: síntese integrada da rede"
+    arquivo: resumo-sintese-integrada.md
+    titulo: "Resumo do Tutor: Maceió, síntese integrada da rede"
     trocar:
       - de: "arquivo de metodologia (`AL-metodologia-fontes-e-limites.md`)"
         para: "metodologia do Observatório EduTrilha"
-  - chave: saeb-niveis
-    origem: gestor/maceio/2704302-maceio-saeb-niveis.md
-    titulo: "Maceió: aprendizagem pelos níveis do Saeb"
-    trocar:
-      - de: "- Contexto: Maceió/AL"
-        para: "- Recorte: Maceió/AL"
-  - chave: plano-de-ganho
-    origem: gestor/maceio/2704302-maceio-plano-de-ganho.md
-    titulo: "Maceió: aprendizagem e receita (VAAR e ICMS educacional)"
-    trocar:
-      - de: "a fala do parceiro do gestor para cada achado"
-        para: "uma frase de leitura para cada achado"
-      - de: "## Alavancas da rede e a fala do parceiro"
-        para: "## Alavancas da rede, em uma frase"
-      - de: "| Fala do parceiro |"
-        para: "| Em uma frase |"
-  - chave: financiamento
-    origem: gestor/maceio/2704302-maceio-financiamento-retrospectiva-perspectivas.md
-    titulo: "Maceió: financiamento, retrospectiva e perspectivas"
-  - chave: escolas-municipais
-    origem: gestor/maceio/2704302-maceio-escolas-municipais.md
-    titulo: "Maceió: escolas da rede municipal, uma a uma"
-  - chave: pme-repertorio-de-metas
-    origem: gestor/comum/pme-repertorio-de-metas.md
-    titulo: "Como outros municípios escreveram as metas"
-  - chave: normas-maceio
-    origem: normas/maceio/2704302-normas-maceio.md
-    titulo: "Maceió: normas da rede municipal"
-    trocar:
-      - de: "; diga isso ao usuário."
-        para: "."
-      - de: "avisa os pais\n(AL-lei-placa-ideb.md)."
-        para: "avisa os pais."
-  - chave: lei-15388-texto
-    arquivo: lei-15388-2026-texto.md
-    titulo: "Lei 15.388/2026 (PNE): texto da lei"
-  - chave: lei-15388-dou-anexo-i
-    arquivo: lei-15388-2026-dou-anexo-i.pdf
-    titulo: "Lei 15.388/2026 no Diário Oficial, com o Anexo I (metas)"
 
 # Páginas da Escrita com IA, na ordem de criação. A chave é o arquivo em minuta/.
 paginas:
@@ -103,40 +120,24 @@ paginas:
     titulo: "8. Consulta pública"
     pai: minuta-pme
 
-# Perguntas das conversas de exemplo (R3). Respondidas uma vez no ensaio local, com o Claude.
+# Perguntas das conversas de exemplo. Respondidas uma vez no ensaio local, com o Claude (as da coleção na versão 2).
 perguntas:
-  - chave: prazo
+  - chave: metas-aprendizagem
     lugar: colecao
-    material: pne-2026-2036-lei-e-prazos
-    pergunta: "Qual é o prazo para Maceió aprovar o novo PME, e o que precisa estar pronto antes disso?"
-  - chave: metas-nao-alcancadas
+    material: lei-pne-dou
+    pergunta: "O que o novo PNE pede de aprendizagem no ensino fundamental? Quais são os percentuais e os prazos das metas?"
+  - chave: metas-alfabetizacao-2015
     lugar: colecao
-    material: metas-pme
-    pergunta: "Quais metas do PME 2015–2025 não foram alcançadas, e com que números?"
-  - chave: aprendizagem-pne
+    material: pme-maceio-2015
+    pergunta: "O que o PME de 2015 previa para a alfabetização, com que estratégias e prazos?"
+  - chave: ica-maceio
     lugar: colecao
-    material: pne-2026-2036-lei-e-prazos
-    pergunta: "O que o novo PNE pede na meta de aprendizagem, e onde a rede municipal de Maceió está hoje?"
-  - chave: creche
+    material: ica-alagoas-2025
+    pergunta: "Como Maceió aparece no indicador Criança Alfabetizada de 2025, comparada a Alagoas e à meta do estado?"
+  - chave: meta-fortaleza
     lugar: colecao
-    material: metas-pme
-    pergunta: "Quanto falta para a creche e a pré-escola de Maceió chegarem ao que o PNE pede?"
-  - chave: escolas-prioritarias
-    lugar: colecao
-    material: saeb-niveis
-    pergunta: "Pelos níveis do Saeb, quais escolas municipais deveriam entrar primeiro num plano de recomposição das aprendizagens, e por quê?"
-  - chave: vaar
-    lugar: colecao
-    material: plano-de-ganho
-    pergunta: "Quanto de VAAR e de ICMS educacional está em jogo se a aprendizagem melhorar?"
-  - chave: tempo-integral-outros
-    lugar: colecao
-    material: pme-repertorio-de-metas
-    pergunta: "Como outros municípios escreveram a meta de tempo integral? Dê dois exemplos para a comissão."
-  - chave: normas-revisar
-    lugar: colecao
-    material: normas-maceio
-    pergunta: "Quais normas da rede municipal precisam ser revistas junto com o novo PME?"
+    material: pme-fortaleza
+    pergunta: "Como Fortaleza escreveu a meta de alfabetização? O que dá para aproveitar em Maceió?"
   - chave: reescrever-estrategia
     lugar: pagina
     pagina: 04-metas-e-estrategias

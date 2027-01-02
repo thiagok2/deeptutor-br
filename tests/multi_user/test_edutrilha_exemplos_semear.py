@@ -237,9 +237,22 @@ def test_exportar_e_importar_de_novo_da_o_mesmo(mu_isolated_root, cenario):
 
 
 def test_fontes_legiveis_troca_nomes_de_arquivo_pelos_titulos():
+    from dataclasses import replace
+
     from deeptutor.edutrilha.exemplos import conversas, pacote
 
-    cen = pacote.carregar("pme_maceio")
+    # Materiais da versão 1 (bases em .md); a versão 2 só tem um resumo, mas a troca é a mesma.
+    cen = replace(
+        pacote.carregar("pme_maceio"),
+        materiais=(
+            pacote.Material("a", "Roteiro para escrever o novo PME", origem="gestor/comum/pme-roteiro-novo-plano.md"),
+            pacote.Material(
+                "b",
+                "PNE 2026–2036: a lei e os prazos para os municípios",
+                origem="gestor/comum/pne-2026-2036-lei-e-prazos.md",
+            ),
+        ),
+    )
     texto = (
         "O prazo vence em julho.\n\n"
         "Fonte: pme-roteiro-novo-plano.md, gestor-comum/pne-2026-2036-lei-e-prazos.md, AL-metodologia-fontes-e-limites.md\n"
@@ -267,3 +280,124 @@ def test_exportacao_tira_a_copia_da_chamada_ao_modelo():
     m = {"role": "assistant", "content": "ok", "metadata": {"model_turn": {"system": "interno"}, "outro": 1}, "events": []}
     saida = conversas._mensagem_exportada(m, cen)
     assert saida["metadata"] == {"outro": 1}
+
+
+# --- troca de versão (spec 20270101-1638, D5) -------------------------------------------------------------------
+
+
+def _versao_2(cen: pacote.Cenario) -> pacote.Cenario:
+    """O mesmo cenário na versão 2: o material A vira o C e a conversa p1 vira a p3; a p2 (da página) continua."""
+    base = cen.pasta
+    (base / "materiais" / "c.md").write_text("# Material C\n\nTexto do material C.\n", encoding="utf-8")
+    yaml_ = (base / "cenario.yaml").read_text(encoding="utf-8")
+    yaml_ = yaml_.replace("versao: 1", "versao: 2").replace(
+        '{chave: a, titulo: "Material A", arquivo: a.md}', '{chave: c, titulo: "Material C", arquivo: c.md}'
+    ).replace("{chave: p1, lugar: colecao, material: b,", "{chave: p3, lugar: colecao, material: c,")
+    (base / "cenario.yaml").write_text(yaml_, encoding="utf-8")
+    conversas = json.loads(cen.caminho_conversas.read_text(encoding="utf-8"))
+    conversas[0]["chave"] = "p3"
+    conversas[0]["lugar"]["material"] = "c"
+    conversas[0]["preferencias"]["reading_material_id"] = "{{material:c}}"
+    cen.caminho_conversas.write_text(json.dumps(conversas, ensure_ascii=False), encoding="utf-8")
+    return pacote.carregar("teste", base.parent)
+
+
+def _coisas_da_pessoa(cen):
+    """Na coleção e na minuta da versão 1: uma conversa, um material e uma página da própria pessoa."""
+    from deeptutor.services.session import get_session_store
+
+    registro = semear.ler_registro()["teste"]
+    catalogo, loja, escrita = semear._lojas()
+    sessao = asyncio.run(get_session_store().create_session(title="Minha pergunta"))
+    catalogo.attach_session(registro["colecao"], sessao["id"], title="Minha pergunta")
+    arquivo = cen.pasta / "meu.md"
+    arquivo.write_text("# Meu material\n\nDa secretaria.\n", encoding="utf-8")
+    meu = semear._registrar_material(catalogo, loja, cen, pacote.Material("meu", "Meu material", arquivo="../meu.md"))
+    catalogo.add_material(registro["colecao"], meu)
+    pagina = escrita.create_document(title="Minha página", content="# Minha\n", parent_id=registro["paginas"]["principal"])
+    return {"sessao": sessao["id"], "material": meu, "pagina": pagina.id, "antigo": registro}
+
+
+def test_troca_de_versao_tira_o_exemplo_antigo_e_deixa_o_da_pessoa(mu_isolated_root, cenario):
+    _rodar(cenario, GESTOR, aplicar=True)
+    meu = _no_contexto(GESTOR, lambda: _coisas_da_pessoa(cenario))
+    v2 = _versao_2(cenario)
+
+    plano = _rodar(v2, GESTOR, aplicar=False)
+    assert plano.troca[0] == "trocar versão 1 → 2"
+    assert "ficam 1 conversas da pessoa" in plano.troca[1]
+    assert plano.colecao == "criar" and plano.materiais == ["c", "b"] and plano.conversas == ["p3", "p2"]
+    assert _no_contexto(GESTOR, lambda: semear.ler_registro()["teste"]["versao"]) == 1  # o plano não mexe
+    assert _no_contexto(GESTOR, lambda: semear._lojas()[0].get_workspace(meu["antigo"]["colecao"])) is not None
+
+    feito = _rodar(v2, GESTOR, aplicar=True)
+    assert feito.colecao == "criada" and feito.avisos == []
+
+    def conferir():
+        from deeptutor.notes.threads import list_threads
+        from deeptutor.services.session import get_session_store
+
+        antigo = meu["antigo"]
+        registro = semear.ler_registro()["teste"]
+        catalogo, _, escrita = semear._lojas()
+        loja = get_session_store()
+        assert registro["versao"] == 2
+        assert [w.workspace_id for w in catalogo.list_workspaces()] == [registro["colecao"]]
+        assert [t.material.title for t in catalogo.get_workspace(registro["colecao"]).tabs] == [
+            "Material C",
+            "Lei 1/2026: Material B",
+        ]
+        # O exemplo antigo saiu: materiais, conversa da coleção, páginas e a conversa presa à página.
+        # (o B é o mesmo arquivo nas duas versões: o id do material vem do conteúdo e volta igual)
+        assert catalogo.get_material(antigo["materiais"]["a"]) is None
+        assert asyncio.run(loja.get_session(antigo["conversas"]["p1"])) is None
+        assert asyncio.run(loja.get_session(antigo["conversas"]["p2"])) is None
+        assert all(escrita.load_document(d) is None for d in antigo["paginas"].values())
+        # O da pessoa ficou: conversa (sem coleção), material na biblioteca e página na raiz.
+        assert asyncio.run(loja.get_session(meu["sessao"])) is not None
+        assert catalogo.get_material(meu["material"]) is not None
+        assert escrita.load_document(meu["pagina"]).parent_id is None
+        # A minuta nova tem a conversa da página de novo.
+        filha = registro["paginas"]["filha"]
+        assert [f["session_id"] for f in list_threads(escrita, filha)] == [registro["conversas"]["p2"]]
+        assert sorted(registro["conversas"]) == ["p2", "p3"]
+
+    _no_contexto(GESTOR, conferir)
+
+    de_novo = _rodar(v2, GESTOR, aplicar=True)
+    assert de_novo.troca == [] and de_novo.colecao == "existe"
+    assert de_novo.materiais == [] and de_novo.paginas == [] and de_novo.conversas == []
+
+
+def test_troca_de_versao_mantem_a_minuta_editada(mu_isolated_root, cenario):
+    _rodar(cenario, GESTOR, aplicar=True)
+
+    def editar():
+        registro = semear.ler_registro()["teste"]
+        _, _, escrita = semear._lojas()
+        doc = escrita.update_document(registro["paginas"]["principal"], content="# Principal\n\nEditado.\n")
+        doc.updated_at += 2 * semear.FOLGA_DE_EDICAO  # a edição veio bem depois da semeadura
+        escrita._write(doc)
+        return dict(registro["paginas"]), registro["conversas"]["p2"]
+
+    paginas, p2 = _no_contexto(GESTOR, editar)
+    feito = _rodar(_versao_2(cenario), GESTOR, aplicar=True)
+    assert feito.avisos == ["minuta editada pela pessoa: mantida (principal)"]
+    assert feito.colecao == "criada" and feito.paginas == [] and feito.conversas == ["p3"]
+
+    def conferir():
+        registro = semear.ler_registro()["teste"]
+        _, _, escrita = semear._lojas()
+        assert registro["paginas"] == paginas and registro["conversas"]["p2"] == p2
+        assert "Editado." in escrita.load_document(paginas["principal"]).content
+
+    _no_contexto(GESTOR, conferir)
+
+
+def test_troca_de_versao_respeita_a_colecao_apagada(mu_isolated_root, cenario):
+    _rodar(cenario, GESTOR, aplicar=True)
+    _no_contexto(GESTOR, lambda: semear._lojas()[0].begin_workspace_deletion(semear.ler_registro()["teste"]["colecao"]))
+    feito = _rodar(_versao_2(cenario), GESTOR, aplicar=True)
+    assert "coleção apagada pela pessoa: fica assim" in feito.troca
+    assert feito.colecao == "apagada pela pessoa"
+    assert _no_contexto(GESTOR, lambda: semear._lojas()[0].list_workspaces()) == []

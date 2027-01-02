@@ -17,6 +17,9 @@ PERFIL_PADRAO = {"janela_uu": 400_000.0, "semana_uu": 3_000_000.0}
 PERFIS_PADRAO = {"padrao": dict(PERFIL_PADRAO), "gestor": {"janela_uu": 800_000.0, "semana_uu": 6_000_000.0}}
 FUNCAO_PADRAO = {"GESTOR_REDE": "gestor", "GESTOR_ESCOLAR": "gestor"}
 CONVERSA_LONGA_TOKENS = 20_000.0
+# Leitura imersiva (spec 20270101-1638): com um PDF aberto, o próprio documento responde (o parceiro não vê o PDF).
+# Cada rodada reenvia o pedido inteiro (~15 mil tokens), então o custo cresce com as rodadas: o teto as segura.
+LEITURA_MAX_RODADAS = 2
 CACHE_SEGUNDOS = 30.0
 
 
@@ -31,6 +34,8 @@ class Config:
     perfis: dict[str, dict[str, float]] = field(default_factory=lambda: {k: dict(v) for k, v in PERFIS_PADRAO.items()})
     perfil_por_funcao: dict[str, str] = field(default_factory=lambda: dict(FUNCAO_PADRAO))
     conversa_longa_tokens: float = CONVERSA_LONGA_TOKENS  # a tela sugere conversa nova a partir daqui
+    leitura_pelo_documento: bool = True  # desligado: turno de leitura vai ao parceiro, como antes
+    leitura_max_rodadas: int = LEITURA_MAX_RODADAS  # rodadas de busca/leitura antes de responder
 
     def perfil_da_funcao(self, funcao: str | None) -> dict[str, float]:
         """Limites da função. Nenhum fica abaixo do ``padrao`` (o do professor): a cota de outro perfil só amplia."""
@@ -73,6 +78,8 @@ def interpretar(bruto: Any) -> Config:
         perfis=perfis,
         perfil_por_funcao=funcoes,
         conversa_longa_tokens=_numero(bruto.get("conversa_longa_tokens"), CONVERSA_LONGA_TOKENS, minimo=1.0),
+        leitura_pelo_documento=bruto.get("leitura_pelo_documento") is not False,  # só ``false`` desliga
+        leitura_max_rodadas=int(_numero(bruto.get("leitura_max_rodadas"), LEITURA_MAX_RODADAS, minimo=1.0)),
     )
 
 

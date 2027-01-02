@@ -32,4 +32,6 @@ O roteiro sugere 15 meses. Como a lei é de abril de 2026, restam cerca de seis 
 - **Projeções do Inep por município:** a lei manda o plano municipal seguir essas projeções (art. 6º, § 2º). O prazo de 180 dias venceu em 12/10/2026 e elas ainda não tinham saído até 21/12/2026. A comissão pode partir das metas nacionais e dos dados da rede, e ajustar quando saírem.
 - **Lei do plano anterior:** o texto do PME 2015–2025 que temos é o preliminar de agosto de 2015, sem o número da lei. [a comissão completa: número da lei que aprovou o PME 2015 e se houve prorrogação.]
 
-Fontes: Roteiro para escrever o novo PME; PNE 2026–2036: a lei e os prazos para os municípios; Lei 15.388/2026 (PNE): texto da lei.
+Bases do Tutor: Roteiro para escrever o novo PME; PNE 2026–2036: a lei e os prazos para os municípios.
+
+Na coleção: Lei 15.388/2026 (PNE) no Diário Oficial, com as metas; Guia metodológico do MEC para elaborar os planos de educação (2025).

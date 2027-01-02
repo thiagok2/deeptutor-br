@@ -1049,6 +1049,8 @@ class TurnExecutor:
                     consult_partner_id=payload.get("consult_partner_id"),
                     partner_discussion_group_id=payload.get("partner_discussion_group_id"),
                     answer_by=payload.get("answer_by"),
+                    # fork (EduTrilha): teto de rodadas da leitura imersiva (edutrilha/contexto/ligacao.py)
+                    max_loop_rounds=payload.get("edutrilha_teto_rodadas") or 0,
                     workspace=get_content_workspace_service().create_runtime_context(
                         capability=capability_name,
                         session_id=session_id,

@@ -23,4 +23,6 @@
 
 - O PME 2015–2025 não trazia indicadores de monitoramento no texto. Sem indicador, periodicidade e responsável, 10 das 19 metas ficaram sem dado no balanço.
 
-Fontes: Roteiro para escrever o novo PME; Lei 15.388/2026 (PNE): texto da lei; Maceió: o PME 2015–2025 e o que os dados mostram.
+Bases do Tutor: Roteiro para escrever o novo PME; Maceió: o PME 2015–2025 e o que os dados mostram.
+
+Na coleção: Lei 15.388/2026 (PNE) no Diário Oficial, com as metas; Guia metodológico do MEC para elaborar os planos de educação (2025).

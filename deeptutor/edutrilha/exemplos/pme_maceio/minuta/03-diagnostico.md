@@ -27,4 +27,6 @@
 
 [a comissão completa: por que os anos finais perderam aprendizagem; lista de espera da creche; vínculo dos professores (efetivos e temporários); acessibilidade verificada em campo; resultados por raça/cor e nível socioeconômico. São dados da Semed ou de bases fora do Observatório.]
 
-Fontes: Maceió: síntese integrada da rede; Maceió: aprendizagem pelos níveis do Saeb; Maceió: escolas da rede municipal, uma a uma; Maceió: o PME 2015–2025 e o que os dados mostram.
+Bases do Tutor: Maceió: síntese integrada da rede; Maceió: aprendizagem pelos níveis do Saeb; Maceió: escolas da rede municipal, uma a uma; Maceió: o PME 2015–2025 e o que os dados mostram.
+
+Na coleção: Resumo do Tutor: Maceió, síntese integrada da rede; Panorama educacional de Maceió (Todos pela Educação, 2025); Criança Alfabetizada: Alagoas e municípios, 2025 (MEC).

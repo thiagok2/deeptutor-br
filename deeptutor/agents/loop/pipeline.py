@@ -430,7 +430,13 @@ class AgenticLoopPipeline:
             floor = int(context.runtime.min_loop_rounds or 0)
         except (TypeError, ValueError):
             floor = 0
-        return max(self.max_rounds, floor)
+        # fork (EduTrilha): teto do turno (leitura imersiva, edutrilha/contexto/ligacao.py); o piso prevalece
+        try:
+            teto = int(getattr(context.runtime, "max_loop_rounds", 0) or 0)
+        except (TypeError, ValueError):
+            teto = 0
+        rounds = max(self.max_rounds, floor)
+        return min(rounds, max(teto, floor)) if teto > 0 else rounds
 
     @property
     def exploring_max_tokens(self) -> int:

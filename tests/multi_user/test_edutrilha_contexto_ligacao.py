@@ -253,3 +253,66 @@ def test_juntar_conta_sem_perfil_nao_recebe_contexto(monkeypatch):
     monkeypatch.setattr("deeptutor.edutrilha.politica_docente.perfil_da_conta", lambda uid: None)
     monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
     assert ligacao.juntar("x", {ligacao.CHAVE: {}}) == "x"
+
+
+# --- Leitura imersiva: o documento aberto responde, com teto de rodadas (spec 20270101-1638) ---
+
+
+def _cota(monkeypatch, **campos):
+    from deeptutor.edutrilha.cota import config
+
+    monkeypatch.setattr(config, "carregar", lambda *a, **k: config.interpretar(campos))
+
+
+def test_leitura_com_pdf_aberto_nao_vai_ao_parceiro_e_leva_o_teto(gestor, monkeypatch):
+    _cota(monkeypatch)
+    saida = ligacao.aplicar(GUIADA, {"content": "qual o prazo?", "reading_material_id": "mat-1"})
+    assert saida["consult_partner_id"] is None
+    assert saida[ligacao.CHAVE_TETO] == 2
+
+
+def test_leitura_desligada_no_cota_json_volta_ao_parceiro(gestor, monkeypatch):
+    _cota(monkeypatch, leitura_pelo_documento=False)
+    saida = ligacao.aplicar(GUIADA, {"content": "qual o prazo?", "reading_material_id": "mat-1"})
+    assert saida["consult_partner_id"] == "parceiro-do-gestor-maceio"
+    assert ligacao.CHAVE_TETO not in saida
+
+
+def test_teto_ajustavel_e_valor_do_navegador_descartado(gestor, monkeypatch):
+    _cota(monkeypatch, leitura_max_rodadas=4)
+    assert ligacao.aplicar(GUIADA, {"reading_material_id": "m", ligacao.CHAVE_TETO: 50})[ligacao.CHAVE_TETO] == 4
+    sem_leitura = ligacao.aplicar(GUIADA, {"content": "oi", ligacao.CHAVE_TETO: 50})
+    assert ligacao.CHAVE_TETO not in sem_leitura
+
+
+def test_cota_json_invalido_na_leitura_usa_o_padrao():
+    from deeptutor.edutrilha.cota.config import interpretar
+
+    cfg = interpretar({"leitura_pelo_documento": "talvez", "leitura_max_rodadas": "x"})
+    assert cfg.leitura_pelo_documento is True and cfg.leitura_max_rodadas == 2
+    assert interpretar({"leitura_max_rodadas": 0}).leitura_max_rodadas == 2
+
+
+def test_teto_de_rodadas_no_laco_respeita_o_piso():
+    from deeptutor.agents.loop.pipeline import AgenticLoopPipeline
+
+    pipe = AgenticLoopPipeline.__new__(AgenticLoopPipeline)
+    pipe._max_rounds = 8
+    rodadas = lambda piso, teto: pipe.effective_max_rounds(  # noqa: E731
+        SimpleNamespace(runtime=SimpleNamespace(min_loop_rounds=piso, max_loop_rounds=teto))
+    )
+    assert rodadas(0, 0) == 8
+    assert rodadas(0, 2) == 2
+    assert rodadas(4, 2) == 4  # a capacidade que precisa de folga prevalece
+    assert rodadas(0, "x") == 8
+
+
+def test_guardas_de_sync_do_teto_de_rodadas():
+    from deeptutor.agents.loop import pipeline
+    from deeptutor.core.context import TurnRuntimeContext
+    from deeptutor.services.session.turns import executor
+
+    assert TurnRuntimeContext().max_loop_rounds == 0
+    assert 'max_loop_rounds=payload.get("edutrilha_teto_rodadas")' in inspect.getsource(executor)
+    assert "max_loop_rounds" in inspect.getsource(pipeline.AgenticLoopPipeline.effective_max_rounds)
+    assert ligacao.CHAVE_TETO == "edutrilha_teto_rodadas"

@@ -76,6 +76,8 @@ class TurnRuntimeContext:
     partner_discussion_group_id: str | None = None
     answer_by: str | None = None
     min_loop_rounds: int = 0
+    # fork (EduTrilha): teto de rodadas do turno (0 = sem teto); leitura imersiva, edutrilha/contexto/ligacao.py
+    max_loop_rounds: int = 0
     workspace: WorkspaceRuntimeContext | None = None
 
 

@@ -22,4 +22,6 @@
 
 [a comissão completa: texto curto da chamada para o site da Prefeitura e as redes sociais, com o prazo, o link do formulário e as datas das audiências.]
 
-Fontes: Roteiro para escrever o novo PME; PNE 2026–2036: a lei e os prazos para os municípios.
+Bases do Tutor: Roteiro para escrever o novo PME; PNE 2026–2036: a lei e os prazos para os municípios.
+
+Na coleção: Guia metodológico do MEC para elaborar os planos de educação (2025).

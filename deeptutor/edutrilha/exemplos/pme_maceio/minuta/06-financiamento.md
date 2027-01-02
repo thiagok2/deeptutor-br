@@ -33,4 +33,6 @@
 - O plano de ações de dois anos, seis meses depois do PME, precisa dizer quanto dinheiro vai para cada meta, em reais e em percentual. O PPA, a LDO e o orçamento anual precisam estar de acordo com o plano (art. 19).
 - O Programa Nacional de Infraestrutura Escolar ainda não tem regras de adesão publicadas; não dá para pôr esse dinheiro no orçamento.
 
-Fontes: Maceió: financiamento, retrospectiva e perspectivas; Maceió: aprendizagem e receita (VAAR e ICMS educacional); PNE 2026–2036: a lei e os prazos para os municípios.
+Bases do Tutor: Maceió: financiamento, retrospectiva e perspectivas; Maceió: aprendizagem e receita (VAAR e ICMS educacional); PNE 2026–2036: a lei e os prazos para os municípios.
+
+Na coleção: Cartilha do Fundeb (FNDE, 2025).

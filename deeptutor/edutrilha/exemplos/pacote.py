@@ -20,6 +20,12 @@ class Material:
     arquivo: str = ""  # nome do arquivo em ``materiais/``
     trocar: tuple[tuple[str, str], ...] = ()
     remover: tuple[str, ...] = ()  # começo do título de seções ``## `` que saem (ex.: instruções ao modelo)
+    # PDF oficial (spec 20270101-1638, D2): de onde veio, quando foi baixado e o que vale anotar sobre a cópia
+    fonte: str = ""
+    baixado_em: str = ""
+    nota: str = ""
+    original: str = ""  # nome do arquivo na pasta de origem que o montador recebe (``--pdfs``)
+    paginas: str = ""  # recorte do original, ex. "1-48" (a edição do Diário Oficial traz outros atos depois)
 
 
 @dataclass(frozen=True)
@@ -110,6 +116,11 @@ def carregar(nome: str, pasta: Path | None = None) -> Cenario:
                 arquivo=str(m.get("arquivo") or ""),
                 trocar=tuple((str(t["de"]), str(t["para"])) for t in (m.get("trocar") or [])),
                 remover=tuple(str(r) for r in (m.get("remover") or [])),
+                fonte=str(m.get("fonte") or ""),
+                baixado_em=str(m.get("baixado_em") or ""),
+                nota=str(m.get("nota") or ""),
+                original=str(m.get("original") or ""),
+                paginas=str(m.get("paginas") or ""),
             )
             for m in dados.get("materiais") or []
         ),

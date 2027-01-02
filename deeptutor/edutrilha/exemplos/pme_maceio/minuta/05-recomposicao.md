@@ -24,7 +24,7 @@
 
 **Faixa 3: por pouco do adequado (13 escolas e etapas).** Ganho rápido, com poucos pontos. Exemplos: Escola Municipal Professora Natalina Costa Cavalcante (27226611, 5º ano, 677 alunos, faltam 0,4 ponto em Língua Portuguesa); Escola Municipal Professora Zilka de Oliveira Graca (27230236, faltam 0,2 em Língua Portuguesa); Escola Municipal Frei Damiao (27226379, faltam 0,3 em Matemática); Escola Municipal Jaime de Altavilla (27036375, 961 alunos, faltam 2,8 em Matemática).
 
-A lista completa está no material "Maceió: aprendizagem e receita (VAAR e ICMS educacional)", seção "Escolas por grupo". [a comissão completa: confirmar a lista com as direções e a supervisão antes de publicar.]
+A lista completa está nas bases do Tutor: pergunte ao Chat "quais escolas municipais de Maceió estão em cada grupo do plano de ganho?". [a comissão completa: confirmar a lista com as direções e a supervisão antes de publicar.]
 
 ## Ações do primeiro ano (2027)
 
@@ -48,4 +48,6 @@ A lista completa está no material "Maceió: aprendizagem e receita (VAAR e ICMS
 - Cada 5 alunos em 100 a mais no adequado, em todos os grupos, vale entre R$ 250 mil e R$ 260 mil por ano de VAAR; levar o abandono a zero, entre R$ 530 mil e R$ 560 mil. Estimativa, não promessa (plano de ganho, Tutor EduTrilha).
 - [a comissão completa: custo das aulas a mais e da formação; quem coordena na Semed.]
 
-Fontes: Maceió: aprendizagem e receita (VAAR e ICMS educacional); Maceió: aprendizagem pelos níveis do Saeb; Maceió: escolas da rede municipal, uma a uma; PNE 2026–2036: a lei e os prazos para os municípios.
+Bases do Tutor: Maceió: aprendizagem e receita (VAAR e ICMS educacional); Maceió: aprendizagem pelos níveis do Saeb; Maceió: escolas da rede municipal, uma a uma; PNE 2026–2036: a lei e os prazos para os municípios.
+
+Na coleção: Criança Alfabetizada: Alagoas e municípios, 2025 (MEC); Alagoas: compromisso com a alfabetização e metas até 2030 (MEC/Inep).
