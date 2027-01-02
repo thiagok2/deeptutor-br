@@ -10,6 +10,10 @@ e o deploy junto com a spec 20270102-0013.
 4. [x] Testes: `CompararEscolas.test.tsx` (espelho, mediana das parecidas, aviso de público, modal com sugestões, axe) e
    o link "Comparar com" em `Regioes.test.tsx`. Observatório + invariantes: 36 arquivos, 123 passam; tsc e build ok.
 5. [x] Lint: nenhum aviso novo (o de `Comparar.tsx:23` já existia).
+5b. [x] Pedido do Thiago (02/01, imagem 2025 × 2009): anos diferentes não se comparam. `Valor.ano` em
+    `Comparar.tsx`; linha com anos diferentes nos dois lados fica sem ▲ e diz "Anos diferentes (2025 e 2009): não compare"
+    (ícone + texto); vale também na comparação de municípios. Teste novo em `CompararEscolas.test.tsx`. Lint sem erro,
+    build ok, 124 testes do Observatório e das regras do repositório passando. Commit no sis2tea-frontend pendente de ok.
 6. [ ] Conferir à mão: http://localhost:5173/observatorio/escola/27036049 → "Comparar"; celular (360 px) e computador.
 7. [ ] R4.2: a alma do parceiro gestor de Maceió indicar `https://edutrilha.com.br/observatorio/comparar-escolas/A/B`
    quando a pergunta for "a escola X está melhor que a Y?" (depois do deploy, para o link existir).
