@@ -220,15 +220,11 @@ def numeros_gerais(agora: float) -> dict[str, Any]:
     return _guardado("geral", CACHE_GERAL, agora, lambda: _somar([str(r["id"]) for r in _contas()], desde))
 
 
-def questoes_disponiveis(agora: float) -> int | None:
+def questoes_disponiveis(agora: float) -> dict[str, int] | None:
     """Questões em uso no banco do Tutor (pedido de 02/01): a mesma conta do Painel do administrador."""
     from deeptutor.edutrilha.painel import numeros
 
-    def calcular():
-        lidas = numeros.questoes(agora)
-        return lidas["total"] if lidas else None
-
-    return _guardado("questoes", CACHE_GERAL, agora, calcular)
+    return _guardado("questoes", CACHE_GERAL, agora, lambda: numeros.questoes(agora))
 
 
 def resumo(papel: Papel, agora: float | None = None) -> dict[str, Any]:

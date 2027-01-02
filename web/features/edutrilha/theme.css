@@ -508,6 +508,18 @@ main:has(.et-folha-livro) > .et-fundo-ondas {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+/* O quadro em destaque (questões disponíveis) ocupa a linha toda até caber ao lado dos outros. */
+.et-quadro-destaque {
+  grid-column: 1 / -1;
+}
+@container (min-width: 900px) {
+  .et-grade-numeros-5 {
+    grid-template-columns: minmax(0, 1.35fr) repeat(4, minmax(0, 1fr));
+  }
+  .et-grade-numeros-5 > .et-quadro-destaque {
+    grid-column: auto;
+  }
+}
 @container (min-width: 720px) {
   .et-grade-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));

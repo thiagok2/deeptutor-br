@@ -8,6 +8,6 @@ Pedido do Thiago em 02/01/2027, antes do deploy.
 4. Uma bolinha avisa que há novidade, até a pessoa abrir a lista daquela versão (guardado no navegador).
 5. O botão não cobre o "Chat" do livro, a caixa de texto nem a assinatura; no celular, fica na barra do alto.
 6. O número é do EduTrilha (começa em 1.1), sem mexer na versão do DeepTutor.
-7. Junto: o gestor da rede vê no quadro "Uso do Tutor" quantas questões estão disponíveis.
+7. Junto: o gestor da rede vê, num quadro próprio em destaque, quantas questões estão disponíveis, por componente.
 
 **A cada deploy:** atualizar `web/features/edutrilha/novidades/versao.ts` (número, data e lista).

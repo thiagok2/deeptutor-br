@@ -173,9 +173,9 @@ def test_alcance_que_falha_nao_derruba_o_geral(mundo, monkeypatch):
 def test_resumo_traz_as_questoes_e_a_falha_nao_derruba(mundo, monkeypatch):
     from deeptutor.edutrilha.painel import numeros
 
-    monkeypatch.setattr(numeros, "questoes", lambda agora: {"total": 2721})
+    monkeypatch.setattr(numeros, "questoes", lambda agora: {"total": 2721, "portugues": 1300, "matematica": 1421})
     papel = Papel(GESTOR_REDE, "g1", "GESTOR_REDE")
-    assert gestor.resumo(papel, AGORA)["questoes"] == 2721
+    assert gestor.resumo(papel, AGORA)["questoes"]["total"] == 2721
 
     def quebra(agora):
         raise RuntimeError("banco fora")

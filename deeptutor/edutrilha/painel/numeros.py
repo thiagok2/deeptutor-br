@@ -81,12 +81,13 @@ def questoes(agora: float) -> dict[str, int] | None:
     from deeptutor.edutrilha.ficha import fonte
 
     linhas = fonte.consultar(
-        "select count(*) as total from tutor.questoes "
+        "select count(*) as total, count(*) filter (where componente = 'LP') as portugues, "
+        "count(*) filter (where componente = 'MT') as matematica from tutor.questoes "
         "where removido_em is null and situacao_revisao <> 'APOSENTADO'"
     )
     if not linhas:
         return None
-    return {"total": int(linhas[0]["total"])}
+    return {chave: int(linhas[0][chave]) for chave in ("total", "portugues", "matematica")}
 
 
 def _ids_dos_parceiros() -> list[str]:

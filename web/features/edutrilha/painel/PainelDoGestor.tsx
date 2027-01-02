@@ -8,7 +8,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ChartNoAxesColumn, Info, Landmark, School, UserCheck, X } from "lucide-react";
+import { ChartNoAxesColumn, Info, Landmark, ListChecks, School, UserCheck, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
@@ -32,6 +32,7 @@ import {
   GRADE_DE_2,
   GRADE_DE_3,
   GRADE_DE_NUMEROS_4,
+  GRADE_DE_NUMEROS_5,
 } from "../brand/tela";
 import { definirModoDoGestor } from "../gestor/meuParceiro";
 import { abrirNormas } from "../papel/Normas";
@@ -58,11 +59,17 @@ export interface DadosDoPainelDoGestor {
   alcance: AlcanceDoGestor | null;
   geral: TotaisDoUso | null;
   /** Questões disponíveis no banco do Tutor (servidor antigo não manda). */
-  questoes?: number | null;
+  questoes?: { total: number; portugues: number; matematica: number } | null;
   acoes: AcoesPermitidas;
 }
 
 const TITULO_DO_USO = "Uso do Tutor";
+const TITULO_DAS_QUESTOES = "Questões disponíveis";
+/** O quadro em destaque: fundo azul suave e borda mais forte que os vizinhos. */
+const DESTAQUE = "et-quadro-destaque !border-[#2563eb]/45 !bg-none !bg-[#dbe7fd] dark:!bg-[#1e3a8a]/40";
+const EXPLICACAO_DAS_QUESTOES =
+  "Questões de Língua Portuguesa e Matemática prontas no Tutor. Os professores usam nos quizzes, nas folhas de atividades e na prática dos alunos. O total é o mesmo para todas as redes.";
+const inteiro = (v: number) => v.toLocaleString("pt-BR");
 
 /** Os dados do Painel; `null` enquanto carrega, `false` se o servidor não respondeu (ou não é gestor). */
 export function useDadosDoPainelDoGestor(): DadosDoPainelDoGestor | null | false {
@@ -161,7 +168,7 @@ function DetalheDoQuadro({
   titulo,
   widgets,
   texto,
-  nota,
+  semPeriodo = false,
   alcance,
   geral,
   dias,
@@ -171,8 +178,8 @@ function DetalheDoQuadro({
   widgets: WidgetDoGestor[];
   /** Explicação de um quadro sem comparação com o geral (escolas usando, professores ativos). */
   texto?: string;
-  /** Uma linha no fim das explicações (as questões disponíveis). */
-  nota?: string;
+  /** O número é o de hoje, não o do período (questões disponíveis). */
+  semPeriodo?: boolean;
   alcance: AlcanceDoGestor | null | undefined;
   geral: TotaisDoUso | null | undefined;
   dias: number;
@@ -222,9 +229,8 @@ function DetalheDoQuadro({
             </dl>
           </div>
         ))}
-        {nota ? <p className="mt-4 text-[14px] leading-relaxed text-[var(--foreground)]">{nota}</p> : null}
         <p className="mt-3 text-[12.5px] leading-snug text-[var(--muted-foreground)]">
-          Últimos {dias} dias.{" "}
+          {semPeriodo ? "Total de hoje." : `Últimos ${dias} dias.`}{" "}
           {widgets.length
             ? "“Todo o Tutor” soma todas as contas de professores e gestores, de todas as redes, para você comparar. "
             : ""}
@@ -300,13 +306,13 @@ export function PainelDoGestor() {
   const alcance = dados ? dados.alcance : null;
   const geral = dados ? dados.geral : null;
   const dias = dados ? dados.dias : 7;
-  const [detalhe, setDetalhe] = useState<"pessoas" | "quem" | "uso" | null>(null);
+  const [detalhe, setDetalhe] = useState<"pessoas" | "quem" | "uso" | "questoes" | null>(null);
   const IconeDoAlcance = alcance?.tipo === "escola" ? School : Landmark;
   const acoes = acoesVisiveis(dados ? dados.acoes : null);
   const papel = usePapel();
   const quem = quemUsa(alcance);
-  // Só o gestor da rede (pedido de 02/01); sem o número, a linha não aparece.
-  const questoes = dados && dados.questoes && alcance?.tipo === "rede" ? dados.questoes.toLocaleString("pt-BR") : null;
+  // Só o gestor da rede (pedido de 02/01); sem o número, o quadro não aparece.
+  const questoes = dados && dados.questoes?.total && alcance?.tipo === "rede" ? dados.questoes : null;
   const equipe = dados && dados.acoes?.equipe ? TELA_DA_ACAO.equipe : undefined;
 
   // No modo professor, o painel do gestor é o do professor (specs/20261229-0144-painel-do-professor-e-ferramentas-do-gestor, D6).
@@ -351,7 +357,16 @@ export function PainelDoGestor() {
             <CartaoDoGestor key={a.chave} acao={a} onClick={() => agir(a)} />
           ))}
         </div>
-        <div className={`mt-3 lg:mt-4 ${GRADE_DE_NUMEROS_4}`}>
+        <div className={`mt-3 lg:mt-4 ${questoes ? GRADE_DE_NUMEROS_5 : GRADE_DE_NUMEROS_4}`}>
+          {questoes ? (
+            <QuadroDoUso titulo={TITULO_DAS_QUESTOES} icone={ListChecks} onInfo={() => setDetalhe("questoes")} className={DESTAQUE}>
+              <span className={NUMERO_DO_QUADRO}>{inteiro(questoes.total)}</span>
+              <span className={DETALHE_DO_QUADRO}>
+                <span className="whitespace-nowrap">{inteiro(questoes.portugues)} de Português ·</span>{" "}
+                <span className="whitespace-nowrap">{inteiro(questoes.matematica)} de Matemática</span>
+              </span>
+            </QuadroDoUso>
+          ) : null}
           <QuadroDoUso titulo={WIDGET_DAS_PESSOAS.rotulo} icone={WIDGET_DAS_PESSOAS.icone} onInfo={() => setDetalhe("pessoas")} destino={equipe}>
             <span className={NUMERO_DO_QUADRO}>{mostrar(alcance, WIDGET_DAS_PESSOAS, carregando)}</span>
             <span className={DETALHE_DO_QUADRO}>
@@ -381,11 +396,6 @@ export function PainelDoGestor() {
                 </div>
               ))}
             </dl>
-            {questoes ? (
-              <span className={DETALHE_DO_QUADRO}>
-                <strong className="font-semibold text-[var(--foreground)]">{questoes}</strong> questões disponíveis para usar com as turmas
-              </span>
-            ) : null}
           </QuadroDoUso>
         </div>
         {linhaDoAlcance(alcance) ? (
@@ -401,10 +411,10 @@ export function PainelDoGestor() {
       </div>
       {detalhe ? (
         <DetalheDoQuadro
-          titulo={detalhe === "pessoas" ? WIDGET_DAS_PESSOAS.rotulo : detalhe === "uso" ? TITULO_DO_USO : (quem?.titulo ?? "")}
+          titulo={detalhe === "pessoas" ? WIDGET_DAS_PESSOAS.rotulo : detalhe === "uso" ? TITULO_DO_USO : detalhe === "questoes" ? TITULO_DAS_QUESTOES : (quem?.titulo ?? "")}
           widgets={detalhe === "pessoas" ? [WIDGET_DAS_PESSOAS] : detalhe === "uso" ? WIDGETS_DO_USO : []}
-          texto={detalhe === "quem" ? quem?.explicacao : undefined}
-          nota={detalhe === "uso" && questoes ? `O banco tem ${questoes} questões disponíveis hoje. Esse total não depende do período.` : undefined}
+          texto={detalhe === "quem" ? quem?.explicacao : detalhe === "questoes" ? EXPLICACAO_DAS_QUESTOES : undefined}
+          semPeriodo={detalhe === "questoes"}
           alcance={alcance} geral={geral} dias={dias} onFechar={() => setDetalhe(null)} />
       ) : null}
     </div>

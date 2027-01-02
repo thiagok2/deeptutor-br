@@ -175,16 +175,20 @@ describe("quem usa e como estão os alunos (pedido de 02/01)", () => {
     expect(screen.queryByText("Aprendizagem dos alunos")).toBeNull();
   });
 
-  it("o gestor da rede vê as questões disponíveis no quadro de uso; o da escola, não", async () => {
-    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, questoes: 2721, alcance: { ...base, tipo: "rede", nome: "Rede X" } }));
+  it("o gestor da rede vê as questões disponíveis num quadro próprio; o da escola, não", async () => {
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, questoes: { total: 2721, portugues: 1300, matematica: 1421 }, alcance: { ...base, tipo: "rede", nome: "Rede X" } }));
     render(<PainelDoGestor />);
     await screen.findByText("Rede X");
-    expect(screen.getByRole("region", { name: "Uso do Tutor" }).textContent).toContain("2.721 questões disponíveis");
+    const quadro = screen.getByRole("region", { name: "Questões disponíveis" }).textContent;
+    expect(quadro).toContain("2.721");
+    expect(quadro).toContain("1.300 de Português · 1.421 de Matemática");
+    fireEvent.click(screen.getByLabelText("O que é Questões disponíveis"));
+    expect(screen.getByRole("dialog").textContent).toContain("Total de hoje.");
     cleanup();
-    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, questoes: 2721, alcance: { ...base, tipo: "escola", nome: "Escola A" } }));
+    rede.fetch.mockResolvedValue(ok({ dias: 7, geral: null, acoes, questoes: { total: 2721, portugues: 1300, matematica: 1421 }, alcance: { ...base, tipo: "escola", nome: "Escola A" } }));
     render(<PainelDoGestor />);
     await screen.findByText("Escola: Escola A");
-    expect(screen.queryByText(/questões disponíveis/)).toBeNull();
+    expect(screen.queryByText("Questões disponíveis")).toBeNull();
   });
 
   it("sem os dados do servidor, os blocos não aparecem", async () => {

@@ -61,7 +61,12 @@ export const NOVIDADES: GrupoDeNovidades[] = [
     itens: [
       {
         titulo: "Uso do Tutor no painel",
-        texto: "Pessoas ativas, quem está usando, conversas, respostas e tokens dos últimos 7 dias. Na rede, também o total de questões disponíveis.",
+        texto: "Pessoas ativas, quem está usando, conversas, respostas e tokens dos últimos 7 dias.",
+        para: ["gestor"],
+      },
+      {
+        titulo: "Questões disponíveis",
+        texto: "O gestor da rede vê quantas questões de Português e Matemática o Tutor já tem.",
         para: ["gestor"],
       },
       {

@@ -98,8 +98,8 @@ def test_questoes_sem_banco_vira_none(monkeypatch):
 
     monkeypatch.setattr(fonte, "consultar", lambda *a, **k: None)
     assert numeros.questoes(AGORA) is None
-    monkeypatch.setattr(fonte, "consultar", lambda *a, **k: [{"total": 1856}])
-    assert numeros.questoes(AGORA) == {"total": 1856}
+    monkeypatch.setattr(fonte, "consultar", lambda *a, **k: [{"total": 1856, "portugues": 900, "matematica": 956}])
+    assert numeros.questoes(AGORA) == {"total": 1856, "portugues": 900, "matematica": 956}
 
 
 def test_uma_contagem_que_falha_nao_derruba_as_outras(contas, monkeypatch):
