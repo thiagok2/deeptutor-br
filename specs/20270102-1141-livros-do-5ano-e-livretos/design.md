@@ -42,7 +42,7 @@ Sem `--aplicar`, só mostra o que faria. O montador recusa um id que não tenha 
 
 **Série do 5º ano**
 
-| Capítulo | LP (~12 mil palavras) | MT (~14 mil palavras) |
+| Capítulo | LP (~8 mil palavras) | MT (~8 mil palavras) |
 |---|---|---|
 | 1 | Estações e a oficina (comum) | Estações e a oficina (comum) |
 | 2 | Procedimentos de leitura: D1, D3, D4, D6, D11 | Números naturais: D13 a D20 |
@@ -54,9 +54,9 @@ Sem `--aplicar`, só mostra o que faria. O montador recusa um id que não tenha 
 | 8 | – | Fechamento: mini-simulado e erros por estação |
 
 Cada descritor ocupa um bloco curto: o que é, o erro mais comum, a atividade por estação e a linha "Adaptação:". São cerca
-de 500 palavras em LP e 300 em MT. No máximo uma figura por capítulo.
+de 300 palavras em LP e 200 em MT. No máximo uma figura por capítulo.
 
-**Livreto (~4 mil palavras)**
+**Livreto (~3 mil palavras)**
 
 | Capítulo | 3º, 4º, 6º, 7º e 8º | 1º e 2º |
 |---|---|---|

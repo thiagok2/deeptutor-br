@@ -1,14 +1,14 @@
 # Procedimentos de leitura (D1, D3, D4, D6, D11)
 
-Estes cinco descritores são a base de tudo. Em todos eles a criança volta ao texto e procura uma prova. O que muda é o tipo de prova: às vezes a resposta está escrita, às vezes ela só está sugerida.
+Estes cinco descritores são a base da leitura. Comece por eles. Em todos, a criança volta ao texto para mostrar de onde tirou a resposta.
 
 ## D1: Localizar informações explícitas
 
-**O que o aluno precisa saber fazer.** Achar no texto uma informação que está escrita. Parece simples, mas pede três passos: entender a pergunta, procurar no lugar certo e conferir se o trecho responde mesmo.
+**O que o aluno precisa saber fazer.** Achar no texto uma informação que está escrita.
 
-**Erro mais comum.** Responder com outro dado do texto, do mesmo tipo do pedido. A pergunta quer a hora e a criança responde o dia. Ela leu o texto, mas não guardou a pergunta. Mandar "ler de novo" ajuda pouco. Pergunte: "o que a pergunta quer saber: quem, onde, quando ou quanto?".
+**Erro mais comum.** Responder com outra informação do texto. A pergunta quer a **hora** e a criança responde o **dia**.
 
-**Outro erro para observar.** Responder com o que já sabe do assunto. Se a pergunta é "a que horas começa a feira?" e a criança diz "de manhã, porque feira é de manhã", ela acertou por sorte e não usou o texto. A intervenção é outra: pedir o dedo no trecho antes de aceitar a resposta.
+**O que fazer.** Pergunte antes: "o que eles querem saber? Quem, onde, quando ou quanto?". Depois peça que ela mostre a resposta com o dedo.
 
 **Atividade: o aviso da feira (20 minutos).** Copie no quadro:
 
@@ -26,15 +26,13 @@ Estes cinco descritores são a base de tudo. Em todos eles a criança volta ao t
 
 **Outra ideia, em 10 minutos.** Caça ao tesouro com o cardápio da merenda ou um cartaz do corredor. Você faz cinco perguntas rápidas e as duplas correm os olhos pelo texto. Ganha quem mostrar o lugar certo, não quem falar primeiro.
 
-**Sinal de avanço.** A criança relê a pergunta **depois** de achar a resposta, para conferir, sem você pedir.
-
 ## D3: Inferir o sentido de uma palavra ou expressão
 
-**O que o aluno precisa saber fazer.** Descobrir o que uma palavra quer dizer **naquele texto**, usando o que vem antes e depois. Não é saber de cor o dicionário. É testar: troco a palavra por outra e vejo se a frase continua dizendo a mesma coisa.
+**O que o aluno precisa saber fazer.** Descobrir o que uma palavra quer dizer **naquele texto**, usando o resto da frase.
 
-**Erro mais comum.** Escolher o sentido mais conhecido da palavra, sem olhar a frase. Em "a professora **bateu** o sinal", a criança pensa em pancada. O erro mostra que ela reconheceu a palavra, mas não voltou ao contexto. Peça a troca: "a professora tocou o sinal" funciona; "a professora machucou o sinal" não.
+**Erro mais comum.** Usar o sentido mais conhecido. Em "a professora **bateu** o sinal", a criança pensa em pancada.
 
-**Outro erro para observar.** Trocar por uma palavra que combina com o assunto, mas muda o sentido. Em "a menina sussurrou o segredo", a criança propõe "gritou", porque também é um jeito de falar. Ela acertou a família da palavra e errou o valor. Volte à pista: segredo se conta como?
+**O que fazer.** Peça para trocar a palavra por outra e ler de novo. "A professora **tocou** o sinal" funciona. "A professora **machucou** o sinal" não funciona.
 
 **Atividade: detetive de palavras (20 minutos).** Leia com a turma:
 
@@ -49,15 +47,13 @@ Estes cinco descritores são a base de tudo. Em todos eles a criança volta ao t
 
 **Outra ideia, em 10 minutos.** Palavra tampada. Cubra uma palavra de um texto já lido e peça três palavras que caberiam ali. Depois destampe e comparem: qual chegou mais perto? O que na frase ajudou?
 
-**Sinal de avanço.** Diante de uma palavra nova, a criança lê a frase até o fim antes de perguntar o que ela quer dizer.
-
 ## D4: Inferir uma informação implícita
 
-**O que o aluno precisa saber fazer.** Chegar a algo que o texto não diz, mas mostra por pistas. Inferir não é adivinhar. A criança precisa conseguir completar: "eu acho isso **porque o texto diz** aquilo".
+**O que o aluno precisa saber fazer.** Descobrir algo que o texto não diz, mas mostra por pistas.
 
-**Erro mais comum.** Responder com a própria experiência. "Ele está triste porque brigou com a mãe", quando o texto não fala de briga nem de mãe. A resposta até é possível, só não tem prova. Não diga que está errada de saída. Pergunte "que palavra do texto fez você pensar nisso?" e deixe a criança perceber que não achou.
+**Erro mais comum.** Responder pela própria vida, sem usar o texto. "Ele está triste porque brigou com a mãe", mas o texto não fala de briga.
 
-**Outro erro para observar.** Dizer "o texto não fala" e parar por aí. Essa criança aprendeu bem a localizar e acha que toda resposta precisa estar escrita. Mostre a diferença com duas perguntas sobre o mesmo trecho: uma que está escrita e outra que se descobre.
+**O que fazer.** Pergunte: "que parte do texto mostra isso?". Se ela não achar, procurem juntos duas pistas.
 
 **Atividade: o que aconteceu antes? (25 minutos).** Leia duas vezes:
 
@@ -72,15 +68,13 @@ Estes cinco descritores são a base de tudo. Em todos eles a criança volta ao t
 
 **Outra ideia, em 10 minutos.** Quem mora aqui? Descreva uma mochila em três linhas: um caderno com desenhos de foguete, um binóculo de brinquedo e um livro sobre planetas. A turma diz do que o dono gosta e aponta a pista. Depois, cada dupla descreve outra mochila.
 
-**Sinal de avanço.** A criança usa "porque" ligado a um trecho, e não a algo que aconteceu na casa dela.
-
 ## D6: Identificar o tema de um texto
 
-**O que o aluno precisa saber fazer.** Dizer do que o texto trata **do começo ao fim**. Um detalhe aparece numa parte; o tema atravessa o texto inteiro. Um bom teste: se eu tirar esse assunto, sobra texto?
+**O que o aluno precisa saber fazer.** Dizer do que o texto fala, **do começo ao fim**.
 
-**Erro mais comum.** Escolher um detalhe que chamou a atenção ou a primeira coisa que o texto cita. A criança está presa a uma frase e não juntou as partes. Peça que ela diga em poucas palavras o que cada parágrafo conta e procure o que se repete.
+**Erro mais comum.** Escolher um detalhe que aparece só uma vez.
 
-**Outro erro para observar.** Dar um tema grande demais: "fala da natureza". Não está errado, mas serviria para mil textos. Mostra que a criança percebeu o campo e não chegou ao ponto. Pergunte: "o que da natureza?" e aperte até caber só neste texto.
+**O que fazer.** Releia uma frase por vez e pergunte: "ainda é sobre o quê?". O assunto que aparece em quase todas é o tema.
 
 **Atividade: qual título serve? (20 minutos).** Leia o texto sem título:
 
@@ -95,15 +89,13 @@ Estes cinco descritores são a base de tudo. Em todos eles a criança volta ao t
 
 **Outra ideia, em 10 minutos.** Título trocado. Leia um texto curto com um título que não combina e pergunte o que está estranho. A turma propõe outro e vota. Quem defende um título precisa citar duas partes do texto que combinam com ele.
 
-**Sinal de avanço.** A criança descarta uma alternativa dizendo "isso aparece, mas é só um pedaço".
-
 ## D11: Distinguir fato de opinião
 
-**O que o aluno precisa saber fazer.** Separar o que se pode **conferir** do que alguém **acha**. Fato dá para checar contando, medindo ou olhando. Opinião depende de quem fala e costuma trazer palavras como "melhor", "lindo", "chato", "acho".
+**O que o aluno precisa saber fazer.** Separar o que dá para **conferir** (fato) do que alguém **acha** (opinião).
 
-**Erro mais comum.** Chamar de fato toda opinião com a qual concorda. "O recreio é a melhor parte da escola" vira fato porque todos gostam do recreio. A criança está avaliando se é **verdade para ela**, não se dá para conferir. Pergunte: "como a gente faria para checar isso?". Se não há como checar, é opinião.
+**Erro mais comum.** Chamar de fato uma opinião com que concorda. "O recreio é a melhor parte da escola" vira fato, porque todos gostam.
 
-**Outro erro para observar.** Achar que toda frase com número é fato e toda frase sem número é opinião. "Nota 10 para a merenda!" tem número e é opinião; "a escola fica perto do rio" não tem número e dá para conferir. O teste continua o mesmo: como eu checaria?
+**O que fazer.** Pergunte: "como a gente confere isso?". Se não dá para contar, medir ou olhar, é opinião.
 
 **Atividade: dá para conferir? (20 minutos).** Leia a notícia do jornal da escola:
 
@@ -119,8 +111,6 @@ Estes cinco descritores são a base de tudo. Em todos eles a criança volta ao t
 
 **Outra ideia, em 10 minutos.** Dois lados da sala: fato de um lado, opinião do outro. Você lê uma frase, as crianças caminham até o lado que escolheram e uma delas explica. Use frases da própria escola: "a quadra tem duas traves", "a quadra é pequena demais para nós".
 
-**Sinal de avanço.** A criança reconhece como opinião uma frase com a qual ela concorda.
-
 ## Uma conversa em sala: da resposta solta à pista
 
 A turma leu: "Davi chegou em casa, largou a mochila e foi direto abrir a geladeira. Nem tirou o tênis." A pergunta é: como Davi estava?
@@ -134,6 +124,6 @@ A turma leu: "Davi chegou em casa, largou a mochila e foi direto abrir a geladei
 - **Professor:** E o que mostra que era **muita** fome?
 - **Aluno:** Ele nem tirou o tênis.
 
-Veja o que o professor **não** fez: não disse "errado" e não deu a resposta. Aceitou a primeira pista e pediu a segunda. "Cansado" usava um pedaço do texto; "com fome" usa o texto todo. Essas duas perguntas, "que parte mostra?" e "e a outra pista?", servem para qualquer inferência.
+O professor não disse "errado" e não deu a resposta. Ele fez duas perguntas: "que parte mostra?" e "e a outra pista?". Use as duas sempre que a resposta não estiver escrita.
 
 > **Para guardar:** nos cinco descritores a pergunta que mais ensina é a mesma: "onde o texto mostra isso?".

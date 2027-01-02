@@ -8,7 +8,7 @@ Este livro é para você, professor de Língua Portuguesa do 5º ano. Ele é cur
 
 ## O leitor de cada estação
 
-As descrições abaixo resumem o que os alunos de cada estação **provavelmente** conseguem fazer, segundo a escala do Saeb. Elas ajudam a escolher a tarefa, não a rotular ninguém.
+Veja o que os alunos de cada estação **provavelmente** já fazem. Em Língua Portuguesa, a escala do Saeb fica assim: Insuficiente, níveis 0 e 1; Básico, 2 e 3; Proficiente, 4 e 5; Avançado, 6 em diante.
 
 - **Insuficiente.** Acha uma informação que está escrita com todas as letras em textos bem curtos e reconhece o assunto principal. Parte do grupo ainda lê palavra por palavra. Aqui a prioridade é **ler com segurança**: leitura compartilhada, textos do dia a dia e perguntas como "quem?", "onde?" e "quando?".
 - **Básico.** Localiza informações em contos e reportagens, reconhece para que serve uma receita e lê tirinhas com apoio da imagem. O próximo passo é **ligar informações**: quem é "ele" no texto, por que aquilo aconteceu.

@@ -4,7 +4,7 @@
 
 ## Na aula de Português do 5º ano
 
-Cada atividade deste livro traz uma linha de **adaptação**. Abaixo, o mesmo raciocínio por situação, com um cuidado: adaptar o **caminho** e manter o **objetivo**. Se a aula é de inferência, a criança que ouve o texto em vez de lê-lo continua fazendo inferência.
+Cada atividade deste livro tem uma linha de **adaptação**. Mude o jeito de fazer a tarefa. Mantenha o que você quer ensinar.
 
 | Quando a criança… | Experimente | O objetivo continua sendo |
 | --- | --- | --- |
@@ -27,13 +27,13 @@ Repare que ela fez a tarefa da estação Básico, e por inteiro. Se a resposta e
 
 ## Exemplo 2: começa bem e se perde no caminho
 
-Agora, a comparação dos dois textos sobre o celular (D15, capítulo 4). Uma criança lê o primeiro com interesse, levanta no meio do segundo e responde a qualquer coisa para acabar logo. Não é falta de capacidade: são muitas etapas seguidas, e nenhuma delas tem fim visível.
+Agora, a comparação dos dois textos sobre o celular (D15, capítulo 4). Uma criança lê o primeiro com interesse, levanta no meio do segundo e responde a qualquer coisa para acabar logo. Ela é capaz. A tarefa é que tem muitas partes seguidas.
 
 1. **Divida em três cartões.** "Leia o texto 1 e diga o que o autor acha." "Leia o texto 2 e diga o que o autor acha." "No que os dois concordam?" Entregue um de cada vez.
 2. **Ponha movimento entre eles.** Depois de cada cartão, a criança vai até o quadro e escreve duas ou três palavras na coluna certa.
 3. **Retome no meio.** Passe por ela no segundo cartão, e não só no fim: "falta um, e já temos as duas colunas".
 4. **Registre o que viu.** "Comparou os textos em três etapas, com uma retomada."
 
-O quadro cheio no final tem outro efeito: a turma inteira usa as anotações dela para conversar. Se a divisão em cartões funcionou, experimente a mesma ideia nos quatro grupos na oficina seguinte.
+Se funcionou, use os cartões com a turma toda na próxima oficina.
 
 > **Atenção:** dificuldade para ler não é diagnóstico, e este livro não serve para dar um. Se algo preocupa você, registre o que observou, com exemplos, e converse com a coordenação, a família e a equipe de apoio da escola.

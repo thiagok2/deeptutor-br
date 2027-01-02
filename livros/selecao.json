@@ -68,6 +68,7 @@
   },
 
   "anos": {
-    "9º ano": { "componentes": ["MT", "LP"] }
+    "9º ano": { "componentes": ["MT", "LP"] },
+    "5º ano": { "componentes": ["MT", "LP"] }
   }
 }

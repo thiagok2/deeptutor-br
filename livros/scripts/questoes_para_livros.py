@@ -522,15 +522,14 @@ def blocos_da_questao(it: Item, rotulos: dict[str, Any]) -> list:
     return blocos
 
 
-def apagar_livro(marca: str) -> list[str]:
+def livro_existente(marca: str):
+    """O livro já montado com esta marca, ou ``None``."""
     storage = _storage()
-    apagados = []
     for book_id in storage.list_book_ids():
         book = storage.load_book(book_id)
         if book and (book.metadata or {}).get(MARCA) == marca:
-            storage.delete_book(book_id)
-            apagados.append(book_id)
-    return apagados
+            return book
+    return None
 
 
 def _storage():
@@ -552,7 +551,8 @@ def ficha_do_livro(componente: str, ano: str, autor: str = "", revisor: str = ""
 
 
 def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") -> str:
-    """Monta o livro de questões no espaço do admin, refeito do zero. Devolve o id do livro."""
+    """Monta o livro de questões no espaço do admin. Montar de novo troca as páginas e mantém o id, a capa, a ficha e a
+    publicação. Devolve o id do livro."""
     from deeptutor.book.models import (
         BlockType, Book, BookStatus, Chapter, ContentType, Page, PageStatus, Spine,
     )
@@ -584,8 +584,11 @@ def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") 
     sem_questao = sorted((d for d in textos if d not in com_questao), key=ordem_do_descritor)
 
     marca = f"questoes-{pasta}"
-    apagados = apagar_livro(marca)
+    anterior = livro_existente(marca)
+    metadata = dict(anterior.metadata or {}) if anterior else {}
+    ficha = {**(metadata.get("edutrilha_ficha") or {}), **ficha_do_livro(componente, ano, autor, revisor)}
     book = Book(
+        **({"id": anterior.id} if anterior else {}),
         title=f"Questões e resoluções · {rotulo} {ano}",
         description=(
             f"Livro do professor de {rotulo} do {ano}: questões no estilo da avaliação externa, por descritor, com figura, "
@@ -594,10 +597,11 @@ def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") 
         status=BookStatus.READY,
         language="pt",
         metadata={
+            **metadata,
             MARCA: marca,
             "lazy_compile": False,
             "montado_em": time.strftime("%Y-%m-%d %H:%M"),
-            "edutrilha_ficha": ficha_do_livro(componente, ano, autor, revisor),
+            "edutrilha_ficha": ficha,
         },
     )
     capitulos: list[Chapter] = []
@@ -617,6 +621,7 @@ def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") 
         return ch
 
     total = sum(len(resultado[d].escolhidas) for d in com_questao)
+    exemplo = resultado[com_questao[0]].escolhidas[0].q.id if com_questao else "MT9-26D9D9"
     ch = novo_capitulo("Como usar este livro")
     nova_pagina(ch, "Como usar este livro", [
         _bloco(BlockType.TEXT, {"content": (
@@ -627,7 +632,7 @@ def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") 
             "para ver se acertou e a explicação. Por fim, a resolução comentada, que mostra o raciocínio e o que cada "
             "alternativa errada revela sobre o aluno que a marca.\n\n"
             "**De onde vêm as questões.** Do banco do Tutor: as do EduTrilha, as criadas e conferidas pelo Tutor e, "
-            "quando houver, as de fontes externas, com a fonte anotada. O código entre colchetes (ex.: **[MT9-26D9D9]**) "
+            f"quando houver, as de fontes externas, com a fonte anotada. O código entre colchetes (ex.: **[{exemplo}]**) "
             "é o mesmo do banco: use-o para achar a questão na Prática ou pedir ao parceiro uma parecida.\n\n"
             "**Nada aqui foi reescrito.** Enunciado, alternativas, gabarito e figura são copiados do banco sem alteração."
         )}),
@@ -669,6 +674,10 @@ def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") 
     storage.ensure_book_root(book.id)
     storage.save_book(book)
     storage.save_spine(Spine(book_id=book.id, chapters=capitulos))
+    novas = {pg.id for pg in paginas}
+    for velha in storage.list_pages(book.id):
+        if velha.id not in novas:
+            storage.delete_page(book.id, velha.id)
     for pg in paginas:
         storage.save_page(pg)
     for a in avisos:
@@ -677,7 +686,7 @@ def montar_livro(componente: str, ano: str, autor: str = "", revisor: str = "") 
     print(
         f"Livro {book.id} montado: {len(capitulos)} capítulos, {len(paginas)} páginas, {total} questões "
         f"({figuras} com figura), {len(sem_questao)} descritores sem questão."
-        + (f" Substituiu: {', '.join(apagados)}." if apagados else "")
+        + (" Atualizou o livro que já existia." if anterior else "")
     )
     return book.id
 

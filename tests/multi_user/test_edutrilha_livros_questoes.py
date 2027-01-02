@@ -186,11 +186,19 @@ def test_montar_refaz_so_o_proprio_livro(m, cfg, tmp_path, monkeypatch):
     monkeypatch.setattr(m, "textos_dos_descritores", lambda c, a: {"D1": "Localizar objeto", "D3": "Triângulos"})
     monkeypatch.setattr(m, "grupos_dos_descritores", lambda c, a: {"D1": "Espaço e forma", "D3": "Espaço e forma"})
 
-    primeiro = m.montar_livro("MT", "9º ano")
+    primeiro = m.montar_livro("MT", "9º ano", autor="Ana")
+    livro = storage.load_book(primeiro)
+    livro.metadata["edutrilha_capa"] = {"versao": 1}
+    storage.save_book(livro)
+    n_paginas = len(storage.list_pages(primeiro))
     segundo = m.montar_livro("MT", "9º ano")
 
     ids = set(storage.list_book_ids())
-    assert outro.id in ids and segundo in ids and primeiro not in ids
+    # Specs/20270102-1141, D2: montar de novo mantém o id (e com ele a publicação), a capa e a ficha, sem sobrar página.
+    assert ids == {outro.id, primeiro} and segundo == primeiro
+    assert storage.load_book(segundo).metadata["edutrilha_capa"] == {"versao": 1}
+    assert storage.load_book(segundo).metadata["edutrilha_ficha"]["autor"] == "Ana"
+    assert len(storage.list_pages(segundo)) == n_paginas
     paginas = storage.list_pages(segundo)
     tipos = [b.type for p in paginas for b in p.blocks]
     assert tipos.count(BlockType.QUIZ) == 2

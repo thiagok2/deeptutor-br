@@ -1,13 +1,13 @@
 ## Quatro estações, uma turma só
 
-Numa sala de 5º ano há criança que ainda lê com esforço e criança que já brinca com o duplo sentido de uma tirinha. Dar a mesma tarefa para todas deixa uma parte para trás e outra entediada. A estação resolve isso: ela diz **de onde cada aluno parte hoje** e qual é o próximo passo dele.
+Numa turma de 5º ano, cada criança está num ponto diferente. Se a tarefa é igual para todas, umas ficam para trás e outras se cansam de esperar. A estação ajuda nisso. Ela mostra **onde o aluno está hoje** e qual é o próximo passo.
 
-| Estação | Níveis da escala do Saeb | Foco do trabalho |
-|---|---|---|
-| **Insuficiente** | 0 e 1 | Recuperação: retomar a base |
-| **Básico** | 2 e 3 | Reforço: firmar o que já começou |
-| **Proficiente** | 4 e 5 | Aprofundamento: ir além do evidente |
-| **Avançado** | 6 em diante | Desafio: analisar e criar |
+| Estação | O que fazer |
+|---|---|
+| **Insuficiente** | Recuperação: retomar a base |
+| **Básico** | Reforço: firmar o que já começou |
+| **Proficiente** | Aprofundamento: ir além da resposta direta |
+| **Avançado** | Desafio: analisar e criar |
 
 O nome da estação serve ao seu planejamento, não ao aluno. Em sala, diga "hoje este grupo vai começar por aqui", nunca "os fracos". A estação é uma estimativa e muda: quem avança troca de trilha na oficina seguinte.
 
@@ -25,7 +25,7 @@ flowchart TD
 
 1. **Abertura comum (10 minutos).** Agenda no quadro, um desafio curto para todos e um exemplo resolvido em voz alta. É aqui que você mostra como se pensa.
 2. **Trilhas (25 minutos).** O assunto é o mesmo; a tarefa muda. Cada estação sobe um degrau de cada vez. Quem termina passa para o degrau seguinte, sem esperar.
-3. **Conversa (10 minutos).** Um aluno de cada grupo conta como chegou à resposta. O caminho interessa mais do que o acerto.
+3. **Conversa (10 minutos).** Um aluno de cada grupo conta como chegou à resposta. Importa mais como pensou do que se acertou.
 4. **Mini-simulado.** Pelo menos 10 itens curtos, misturando o que foi trabalhado. O último capítulo mostra como montar e como ler o resultado.
 
 Se o tempo for de uma aula só, faça a abertura e as trilhas num dia e deixe a conversa e o mini-simulado para o outro.

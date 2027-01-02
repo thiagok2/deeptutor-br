@@ -149,6 +149,7 @@ def test_citacao_mantem_as_linhas_e_destaque_comeca_com_maiuscula():
     cap = ml.ler_capitulo("c", "# T\n\n> — Oi?\n> — Oi!\n>\n> Fim.\n\n> **Dica:** use a lousa.\n")
     assert cap.blocos[0][1]["content"] == "> — Oi?  \n> — Oi!\n>\n> Fim."
     assert cap.blocos[1][1]["body"] == "Use a lousa."
+    assert ml.ler_capitulo("c", "# T\n\nSão 7 290 e 12 mil.\n").blocos[0][1]["content"] == "São 7\u00a0290 e 12 mil."
 
 
 def test_nao_importa_cliente_de_ia():

@@ -30,12 +30,14 @@ Pedido do Thiago (02/01):
 
 ### R1. Livros da série do 5º ano (LP e MT)
 
-1. O livro de LP SHALL ter cerca de 12 mil palavras, e o de MT, cerca de 14 mil (tolerância de 20%).
+1. Cada livro SHALL ter cerca de 8 mil palavras (tolerância de 20%). _Era 12 mil (LP) e 14 mil (MT); baixou em 02/01/2027,
+   quando o Thiago pediu texto mais simples e objetivo._
 2. Cada livro SHALL cobrir todos os descritores do ano: 15 em LP e 28 em MT.
 3. Para cada descritor, o livro SHALL dizer o que o aluno precisa saber fazer, o erro mais comum e o que ele revela, e
    trazer uma atividade curta com variação por estação e uma linha "Adaptação:".
 4. O livro SHALL seguir o tom e a ordem do LP 9º: estações e oficina, blocos de descritores, neurodivergência e fechamento.
 5. O livro SHALL NOT trazer questão de prova completa; elas ficam no livro de questões.
+6. Livros e livretos SHALL usar frase curta, palavra comum e instrução direta: o leitor é formado, mas lê pouco.
 
 ### R2. Livros de questões do 5º ano (LP e MT)
 
@@ -46,7 +48,8 @@ Pedido do Thiago (02/01):
 ### R3. Livretos dos anos sem prova
 
 1. SHALL haver um livreto por ano e componente: 1º, 2º, 3º, 4º, 6º, 7º e 8º, em LP e MT (14 livretos).
-2. Cada livreto SHALL ter cerca de 4 mil palavras (tolerância de 20%) e no máximo 5 capítulos.
+2. Cada livreto SHALL ter cerca de 3 mil palavras (tolerância de 20%) e no máximo 5 capítulos. _Era 4 mil; baixou pelo
+   mesmo motivo do R1.1._
 3. O livreto SHALL trazer o que ensinar no ano, os erros comuns e como agir, atividades simples e um resumo das quinzenas.
    As quinzenas completas continuam com o parceiro.
 4. Do 3º ao 8º, as atividades SHALL usar os 3 níveis, não as estações. No 1º e no 2º, SHALL usar "ajuda e desafio na mesma

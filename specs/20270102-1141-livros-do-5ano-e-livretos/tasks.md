@@ -1,6 +1,7 @@
 # Tarefas: livros do 5º ano e livretos dos anos sem prova
 
-Status: aprovadas em 02/01/2027. Tarefas 1 a 5 feitas (LP 5º com 9,6 mil palavras, só no local, sem publicar); parado na 6. Requisitos e design aprovados em 02/01.
+Status: aprovadas em 02/01/2027. Tarefas 1 a 11 feitas, tudo só no local e sem publicar; parado na 12.
+O Thiago pediu texto mais simples e objetivo; as metas de tamanho baixaram (LP e MT 5º, ~8 mil palavras; livretos, ~3 mil). Requisitos e design aprovados em 02/01.
 
 Regras: textos escritos na sessão local, sem API paga. Commit, push, deploy e envio à produção só com ok, cada um no seu
 momento.
@@ -22,30 +23,30 @@ momento.
 
 ## Bloco B: piloto, LP 5º
 
-- [x] 4. Escrever os 7 capítulos em `livros/5ano/lp-serie/` (~12 mil palavras, 15 descritores)
+- [x] 4. Escrever os 7 capítulos em `livros/5ano/lp-serie/` (~8 mil palavras, 15 descritores)
   - _Requirements: R1, R5 · Design: D3_
 - [x] 5. Montar no local, conferir na tela (computador e celular) e reler contra a base do 5º
   - _Requirements: R5.1, R7.2 · Design: D2, D5_
-- [ ] 6. **Parada:** Thiago confere tamanho, tom e atividades. Ajustes antes de seguir.
+- [x] 6. **Parada:** Thiago confere tamanho, tom e atividades. Ajustes antes de seguir.
   - _Requirements: R7.1 · Design: D7_
 
 ## Bloco C: resto do 5º ano
 
-- [ ] 7. Escrever e montar o MT 5º em `livros/5ano/mt-serie/` (8 capítulos, ~14 mil palavras, 28 descritores)
+- [x] 7. Escrever e montar o MT 5º em `livros/5ano/mt-serie/` (8 capítulos, ~8 mil palavras, 28 descritores)
   - Conferir de novo cada conta e cada resposta das atividades.
   - _Requirements: R1, R5 · Design: D3_
-- [ ] 8. Livros de questões do 5º (LP e MT)
+- [x] 8. Livros de questões do 5º (LP e MT)
   - Dois esqueletos, "5º ano" em `selecao.json` e id mantido ao montar de novo, sem mudar os livros do 9º.
   - Mostrar o relatório da seleção por descritor antes de montar.
   - _Requirements: R2 · Design: D2, D6_
 
 ## Bloco D: piloto dos livretos, LP 3º
 
-- [ ] 9. Tipo "Livreto" na ficha: `ficha.py`, `capa.py`, `ficha.ts` e testes
+- [x] 9. Tipo "Livreto" na ficha: `ficha.py`, `capa.py`, `ficha.ts` e testes
   - _Design: D4_
-- [ ] 10. Partes comuns `aula-3niveis.md` e `aula-1e2.md`
+- [x] 10. Partes comuns `aula-3niveis.md` e `aula-1e2.md`
   - _Requirements: R3.4, R4.2 · Design: D1, D3_
-- [ ] 11. Escrever, montar e conferir o LP 3º em `livros/livretos/lp-3ano/` (5 capítulos, ~4 mil palavras)
+- [x] 11. Escrever, montar e conferir o LP 3º em `livros/livretos/lp-3ano/` (5 capítulos, ~3 mil palavras)
   - _Requirements: R3, R5 · Design: D3, D5_
 - [ ] 12. **Parada:** Thiago confere o livreto.
   - _Requirements: R7.1 · Design: D7_

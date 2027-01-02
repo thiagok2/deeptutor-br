@@ -86,6 +86,7 @@ def incluir_comuns(texto: str, comuns: Path) -> str:
 
 def _quebras(texto: str) -> str:
     """Mantém as linhas das citações (falas, cartazes, quadros); o Markdown juntaria tudo num parágrafo só."""
+    texto = re.sub(r"(?<=\d) (?=\d{3}\b)", "\u00a0", texto)  # 7 290 não se parte no fim da linha
     return re.sub(r"^(> ?\S.*?) *\n(?=> ?\S)", r"\1  \n", texto, flags=re.M)
 
 

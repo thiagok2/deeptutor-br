@@ -1,28 +1,24 @@
 # Para fechar: conferir, ler o resultado e recomeçar
 
-A oficina só termina quando você sabe o que mudou. Este capítulo mostra como montar um mini-simulado curto, como ler o resultado sem se perder em números e como decidir o próximo encontro.
+Depois da oficina, confira o que mudou. Este capítulo mostra como montar um mini-simulado, como ler os erros e o que fazer na semana seguinte.
 
 ## Como montar o mini-simulado
 
-Use **pelo menos dez questões**. Com menos do que isso, dois chutes certos mudam a estação da criança. Dez cabem numa aula e não cansam.
+- **Use 10 questões ou mais.** Com poucas questões, um chute certo engana você.
+- **Escolha 2 ou 3 descritores**, os que você trabalhou. Ponha pelo menos 3 questões de cada um.
+- **Comece com questões fáceis.** Assim ninguém desiste na primeira.
+- **Use textos novos e curtos.** Texto repetido mede a memória.
+- **Varie:** uma tirinha, um bilhete, uma notícia pequena, um trecho de história.
+- **Diga que não vale nota.** Serve para planejar a próxima aula.
 
-- **Escolha de dois a três descritores**, os que você trabalhou. Com três ou mais questões de cada um, dá para ver um padrão; com uma só, não.
-- **Misture a dificuldade.** Comece com questões que quase todos acertam. A criança que está na estação Insuficiente precisa de um começo possível para não desistir.
-- **Use textos novos.** Se o texto já foi lido em sala, você mede a memória.
-- **Prefira textos curtos e variados**: uma tirinha, um bilhete, uma notícia pequena, um trecho de história.
-- **Combine o clima.** Explique que o resultado serve para planejar a próxima aula e não vale nota.
-
-Você pode montar o mini-simulado com as questões do próprio EduTrilha Tutor, escolhendo o ano e o descritor, e imprimir.
+Você pode pegar as questões no próprio EduTrilha Tutor: escolha o ano e o descritor e imprima.
 
 ## Como ler o resultado
 
-Comece pelas questões, não pelas crianças.
-
-1. **Qual questão a turma mais errou?** Veja o descritor e, principalmente, **qual alternativa errada foi a mais marcada**. Ela conta o que as crianças pensaram.
-2. **O erro é de muitos ou de poucos?** Se foi de muitos, retome com a turma toda. Se foi de poucos, resolva no grupo da estação.
-3. **Alguém surpreendeu?** Uma criança que lê bem e foi mal pode ter tido um dia ruim. Converse antes de mudá-la de estação.
-
-Um mini-simulado dá uma **indicação**. A mudança de estação pede também o que você viu nas atividades. Quando os dois discordam, vale ouvir a criança explicar duas ou três respostas.
+1. **Veja qual questão a turma mais errou.** Olhe também qual resposta errada foi a mais marcada.
+2. **Muitos erraram?** Ensine de novo para a turma toda.
+3. **Poucos erraram?** Trabalhe só com esse grupo na próxima oficina.
+4. **Alguém foi muito diferente do normal?** Converse com a criança antes de mudar a estação dela. Peça que ela explique duas respostas.
 
 ## O que o erro costuma indicar
 
@@ -46,14 +42,14 @@ Um mini-simulado dá uma **indicação**. A mudança de estação pede também o
 
 ## Os erros em cada estação
 
-O mesmo descritor pede ajuda diferente conforme o lugar em que a criança está. Use esta tabela para preparar as trilhas.
+Use esta tabela para preparar as trilhas.
 
 | Estação | O que costuma travar | O que ajuda | O que evitar |
 | --- | --- | --- | --- |
-| **Insuficiente** | gasta a força decifrando as palavras e perde o sentido; responde com o que já sabia | leitura compartilhada, texto de duas a quatro linhas, uma pergunta por vez, resposta oral | dar só treino de sílabas e deixar a criança sem texto de verdade |
-| **Básico** | acha a informação, mas não liga uma parte à outra; prende-se ao nome mais próximo | setas, cores, "porque" e "por isso", quadro da história | repetir perguntas de localizar, que já domina |
-| **Proficiente** | entende a história, mas não explica como percebeu; dá o nome do recurso sem o efeito | pedir a prova no texto, trocar uma palavra ou um sinal e comparar | aceitar "porque sim" por ela ter acertado |
-| **Avançado** | responde rápido e se contenta com a primeira leitura; explica pouco | dois textos, escrever com intenção, defender uma leitura diante de outra | usar a criança como ajudante o tempo todo ou dar apenas mais folhas |
+| **Insuficiente** | lê com esforço e não entende o texto; responde com o que já sabia | leitura compartilhada, texto de duas a quatro linhas, uma pergunta por vez, resposta oral | dar só treino de sílabas e deixar a criança sem texto de verdade |
+| **Básico** | acha a informação, mas não liga uma parte à outra; prende-se ao nome mais próximo | setas, cores, "porque" e "por isso", quadro da história | só fazer perguntas de achar no texto, que já sabe |
+| **Proficiente** | entende a história, mas não explica como descobriu | pedir a prova no texto, trocar uma palavra ou um sinal e comparar | aceitar "porque sim" por ela ter acertado |
+| **Avançado** | responde rápido e explica pouco | comparar dois textos, escrever, explicar a sua resposta | usar a criança como ajudante o tempo todo ou dar apenas mais folhas |
 
 ## Do resultado ao próximo encontro
 
@@ -63,7 +59,7 @@ Veja um exemplo com uma turma inventada de 24 crianças. No mini-simulado de D4 
 - **Nos grupos:** as seis crianças que erraram inferência trabalham com você, com textos de duas linhas e duas pistas. As demais fazem a tarefa da sua estação.
 - **Na semana seguinte:** três perguntas rápidas de causa e consequência no começo de outras aulas, inclusive de Ciências.
 
-Duas ações bem feitas valem mais do que retomar os quinze descritores.
+Faça poucas coisas de cada vez. Duas já bastam.
 
 ## Uma oficina completa, do começo ao fim
 
@@ -73,7 +69,7 @@ Este exemplo usa D8 e cabe em duas aulas. O texto é o da horta, do capítulo 3.
 
 1. **Abertura, 10 minutos.** Escreva no quadro: "O chão estava molhado. Lucas escorregou." Pergunte o que aconteceu primeiro. Mostre em voz alta como você pensa: "Lucas escorregou **porque** o chão estava molhado. Posso dizer ao contrário? O chão estava molhado porque Lucas escorregou? Não faz sentido."
 2. **Trilhas, 25 minutos.** Leia o texto da horta para todos e entregue a tarefa de cada estação. Comece sentando com o grupo que está no Insuficiente, que põe as tiras em ordem. Depois passe no Básico e peça a uma dupla que leia as frases com "porque". No Proficiente, pergunte qual ligação o texto não escreveu. Termine no Avançado, ouvindo uma das novas histórias.
-3. **Conversa, 10 minutos.** O grupo das tiras mostra a sequência no quadro. O do Básico põe o "porque" entre elas. O do Proficiente revela a ligação escondida. O do Avançado conta o que mudaria. Assim, cada grupo acrescenta uma camada ao mesmo texto, e o primeiro a falar é o que costuma falar por último.
+3. **Conversa, 10 minutos.** O grupo das tiras mostra a sequência no quadro. O do Básico põe o "porque" entre elas. O do Proficiente revela a ligação escondida. O do Avançado conta o que mudaria. Assim, todos os grupos falam.
 
 **Segunda aula**
 
@@ -83,26 +79,19 @@ Este exemplo usa D8 e cabe em duas aulas. O texto é o da horta, do capítulo 3.
 
 No fim, anote duas linhas: o que travou e com quem. A próxima oficina começa daí.
 
-## Um caminho possível para o bimestre
+## Uma ordem para o bimestre
 
-| Encontro | Foco | Por que nessa ordem |
-| --- | --- | --- |
-| 1 | D1 e D3 | quem acha a informação e entende as palavras ganha confiança |
-| 2 | D4 e D6 | junta pistas e chega ao tema |
-| 3 | D2 e D12 | segura o fio do texto |
-| 4 | D7 e D8 | entende a história por dentro |
-| 5 | D5 e D9 | amplia os tipos de texto |
-| 6 | D11 e D15 | compara ideias e opiniões |
-| 7 | D10, D13 e D14 | lê o jeito de dizer |
-| 8 | mini-simulado e conversa | confere e planeja o próximo ciclo |
+| Encontro | Descritores |
+| --- | --- |
+| 1 | D1 e D3 |
+| 2 | D4 e D6 |
+| 3 | D2 e D12 |
+| 4 | D7 e D8 |
+| 5 | D5 e D9 |
+| 6 | D11 e D15 |
+| 7 | D10, D13 e D14 |
+| 8 | mini-simulado e conversa |
 
-É uma sugestão. Se a sua turma já localiza bem, comece pelo encontro 2. Se travou em D8, fique mais uma semana ali.
+Mude a ordem se a sua turma precisar.
 
-## Antes de fechar o livro
-
-- Escolha **um** descritor para a próxima semana.
-- Separe a atividade e decida quem fica em cada estação.
-- Combine com você o que vai observar: um erro, não dez.
-- Anote o que deu certo. Na próxima turma, essa anotação vale mais do que este livro.
-
-> **Para guardar:** estação é o lugar onde a criança está hoje. O seu trabalho é saber qual é a próxima e dar a ela o passo que falta.
+> **Para guardar:** escolha um descritor por semana. Faça a atividade, veja o erro mais comum e ajuste a próxima aula.

@@ -1,0 +1,23 @@
+# Spec 20270102-1141. Montar: livros/scripts/montar_livro.py livros/5ano/mt-serie
+id: bk_mt5serie01
+marca: 5ano/mt-serie
+titulo: "Matemática 5º ano: descritor por descritor e oficina das quatro estações"
+descricao: >-
+  Livro curto, de professor para professor. Para cada um dos 28 descritores de Matemática do 5º ano: o que a criança
+  precisa saber fazer, o erro mais comum e uma atividade para as quatro estações, com respostas.
+tipo: serie
+componente: MT
+ano: "5º"
+palavras: 8000
+preliminar: true
+bases: [matematica-5ano, comum]
+descritores: [D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28]
+capitulos:
+  - 01-estacoes-e-oficina
+  - 02-numeros-naturais
+  - 03-fracoes-decimais-porcentagem
+  - 04-espaco-e-forma
+  - 05-grandezas-e-medidas
+  - 06-tabelas-e-graficos
+  - 07-neurodivergencia
+  - 08-fechamento

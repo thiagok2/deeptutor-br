@@ -1,14 +1,14 @@
 # Coerência e coesão (D2, D7, D8, D12)
 
-No capítulo anterior a criança procurava uma informação. Agora ela **liga** informações: quem é "ele", o que causou o quê, qual é o problema da história, o que muda quando aparece um "mas". É a passagem da estação Básico para a estação Proficiente, e costuma ser onde a turma do 5º ano mais precisa de tempo.
+No capítulo anterior, a criança achava informações. Agora ela **liga** uma informação à outra: quem é "ele", o que causou o quê, qual é o problema da história. Aqui está a maior dificuldade de muitas turmas. Vá com calma.
 
 ## D2: Perceber repetições e substituições
 
-**O que o aluno precisa saber fazer.** Acompanhar de quem ou do que o texto está falando quando o nome muda. "O gato", "ele", "o bichano", "o danado" podem ser o mesmo bicho. Quem perde esse fio lê quatro personagens onde só há um.
+**O que o aluno precisa saber fazer.** Saber de quem o texto está falando quando o nome muda. "O gato", "ele" e "o bichano" podem ser o mesmo bicho.
 
-**Erro mais comum.** Ligar o pronome ao nome **mais próximo**. Em "Rita viu a prima no portão e correu até **ela**", tudo bem: o nome mais perto é o certo. Mas em "Rita emprestou o lápis à prima porque **ela** tinha dois", "ela" é Rita. A criança que responde "a prima" usou a distância, e não o sentido. Peça que ela releia trocando o pronome pelo nome e veja se a frase fica lógica.
+**Erro mais comum.** Ligar "ele" ou "ela" ao nome mais perto. Em "Rita emprestou o lápis à prima porque **ela** tinha dois", a criança diz que "ela" é a prima. É Rita.
 
-**Outro erro para observar.** Pensar que "o bichano" é outro animal. Falta vocabulário, não atenção. Nesse caso, leia o parágrafo com a turma e façam juntos uma lista de todos os nomes que o texto deu à mesma personagem.
+**O que fazer.** Troque "ela" pelo nome e leia de novo: "porque **Rita** tinha dois". Pergunte se faz sentido.
 
 **Atividade: setas no texto (25 minutos).** Copie com espaço entre as linhas:
 
@@ -23,15 +23,13 @@ No capítulo anterior a criança procurava uma informação. Agora ela **liga** 
 
 **Outra ideia, em 10 minutos.** Telefone sem nome. Você começa: "Encontrei o Caio na padaria. Ele estava…". Cada criança acrescenta uma frase sem repetir "Caio". Quando alguém se perder sobre quem é "ele", a turma conserta a frase.
 
-**Sinal de avanço.** Ao ler "isso" ou "lá", a criança volta os olhos para a frase anterior.
-
 ## D7: Identificar o conflito e os elementos da narrativa
 
-**O que o aluno precisa saber fazer.** Reconhecer as peças de uma história: quem participa, onde e quando acontece, qual é o **problema** que faz a história andar e como ele se resolve. O problema, ou conflito, é a peça principal. Sem ele não há história, só uma descrição.
+**O que o aluno precisa saber fazer.** Dizer quem participa da história, onde ela acontece, qual é o **problema** e como ele se resolve.
 
-**Erro mais comum.** Contar o começo ou o final quando a pergunta é sobre o problema. Perguntada sobre o conflito, a criança responde "era uma vez um menino que morava num sítio". Ela conhece a história, mas não separa as partes. Ajuda perguntar: "**o que atrapalhou** a personagem?" ou "se isso não tivesse acontecido, teria história?".
+**Erro mais comum.** Contar o começo da história quando a pergunta é sobre o problema.
 
-**Outro erro para observar.** Confundir quem conta com quem participa. Se o texto diz "eu vi o menino cair", a criança acha que quem narra é o menino. Pergunte quem está dizendo "eu".
+**O que fazer.** Pergunte: "o que **atrapalhou** a personagem?". Essa pergunta leva direto ao problema.
 
 **Atividade: o quadro da história (30 minutos).** Leia em voz alta, com entonação:
 
@@ -48,15 +46,13 @@ No capítulo anterior a criança procurava uma informação. Agora ela **liga** 
 
 **Outra ideia, em 10 minutos.** Que história é essa? Você diz só o problema de uma história conhecida ("o caminho pela floresta tinha um lobo") e a turma descobre qual é. Depois, as duplas inventam o problema e os colegas adivinham.
 
-**Sinal de avanço.** A criança resume uma história começando por "o problema é que…".
-
 ## D8: Relacionar causa e consequência
 
-**O que o aluno precisa saber fazer.** Dizer o que aconteceu **por causa** de quê. Às vezes o texto avisa, com "porque" ou "por isso". Outras vezes as duas partes estão lá, lado a lado, e cabe ao leitor fazer a ligação.
+**O que o aluno precisa saber fazer.** Dizer o que aconteceu por causa de quê.
 
-**Erro mais comum.** Inverter: dizer a consequência quando a pergunta é pela causa. "Por que a rua alagou?" "Porque os carros pararam." A criança percebeu que os fatos estão ligados, mas não a ordem. Faça o teste do **antes e depois**: o que aconteceu primeiro? A causa vem antes no tempo, mesmo quando aparece depois no texto.
+**Erro mais comum.** Trocar a causa pela consequência. "Por que a rua alagou?" "Porque os carros pararam."
 
-**Outro erro para observar.** Achar que tudo o que vem antes é causa. "O galo cantou e o sol nasceu" não quer dizer que o galo fez o sol nascer. Pergunte: "se o galo não cantasse, o sol nasceria?".
+**O que fazer.** Pergunte: "o que aconteceu **primeiro**?". A causa vem primeiro. Depois peça a frase com "porque".
 
 **Atividade: a corrente dos acontecimentos (25 minutos).** Leia:
 
@@ -71,15 +67,13 @@ No capítulo anterior a criança procurava uma informação. Agora ela **liga** 
 
 **Outra ideia, em 10 minutos.** Por quê, por quê, por quê? Escolha um fato do dia ("hoje o recreio foi na sala") e pergunte "por quê?" três vezes seguidas. Cada resposta vira a próxima pergunta. Pare quando a turma chegar a algo que ninguém sabe provar.
 
-**Sinal de avanço.** A criança usa "por isso" para juntar duas frases que o texto deixou separadas.
-
 ## D12: Entender a ligação feita por conjunções e advérbios
 
-**O que o aluno precisa saber fazer.** Perceber que palavras pequenas mandam na frase. "Mas" avisa que vem algo contrário. "Porque" traz a razão. "Quando" e "depois" marcam o tempo. "Se" põe uma condição. Trocar uma pela outra muda a ideia, mesmo que o resto fique igual.
+**O que o aluno precisa saber fazer.** Entender palavras pequenas que ligam as ideias: mas, porque, quando, se, depois.
 
-**Erro mais comum.** Pular a palavrinha. A criança lê "Estudou, **mas** foi mal na prova" e guarda só "estudou" e "prova". Sabe os fatos e perde a relação. Peça que leia a frase sem o "mas" e depois com ele. O que o autor quis mostrar? Que o resultado não foi o esperado.
+**Erro mais comum.** Pular a palavrinha. Em "estudou, **mas** foi mal na prova", a criança lê as duas partes e não percebe a surpresa.
 
-**Outro erro para observar.** Decorar que "mas é contrário" sem entender contrário a quê. Peça a frase completa: "eu esperava que…, mas…".
+**O que fazer.** Leia a frase sem o "mas" e depois com ele. Pergunte: "o que a gente esperava que acontecesse?".
 
 **Atividade: a frase muda de rumo (20 minutos).** Escreva no quadro:
 
@@ -94,8 +88,6 @@ No capítulo anterior a criança procurava uma informação. Agora ela **liga** 
 
 **Outra ideia, em 10 minutos.** Continue a frase. Você diz "Fui ao mercado, mas…" e aponta para alguém. A turma julga se a continuação combina com o "mas". Depois troque o conector e repita com o mesmo começo.
 
-**Sinal de avanço.** A criança para no "mas" durante a leitura em voz alta e muda a entonação.
-
 ## Uma conversa em sala: o que veio primeiro?
 
 A turma leu: "As ruas ficaram vazias. A cidade inteira assistia à final do campeonato." A pergunta é: por que as ruas ficaram vazias?
@@ -108,6 +100,6 @@ A turma leu: "As ruas ficaram vazias. A cidade inteira assistia à final do camp
 - **Professor:** E se eu começar pelo jogo, que palavra eu uso?
 - **Aluno:** Todo mundo estava vendo o jogo, **por isso** as ruas ficaram vazias.
 
-O primeiro "porque" do aluno só repetiu o fato com outras palavras, um erro muito comum e fácil de deixar passar. Dizer a mesma ligação nos dois sentidos, com "porque" e com "por isso", mostra se a criança entendeu o que causou o quê.
+No começo, o aluno só repetiu o que já estava dito. Peça sempre as duas frases: uma com "porque" e outra com "por isso".
 
 > **Dica:** os quatro descritores cabem na mesma história. Com a da sanfona, pergunte quem é "ela" em "lá estava ela" (D2), qual é o problema (D7), por que não haveria quadrilha (D8) e o que muda se trocarmos o "sem sanfona" por "com sanfona" (D12). Um texto bem explorado vale por quatro.
