@@ -1,0 +1,73 @@
+{
+  "_sobre": "Critérios de escolha das questões dos livros (spec 20261228-0851-acervo-dos-livros, design D5b). Lido por livros/scripts/questoes_para_livros.py. Mude aqui, não no script.",
+  "maximo_por_descritor": 8,
+  "minimo_para_pagina": 1,
+
+  "origens": {
+    "EDUTRILHA": {
+      "aceita": true,
+      "rotulo": "EduTrilha",
+      "exige_portao": false
+    },
+    "TUTOR_VARIANTE": {
+      "aceita": true,
+      "rotulo": "Tutor (variante)",
+      "exige_portao": true
+    },
+    "TUTOR_NOVO": {
+      "aceita": true,
+      "rotulo": "Tutor",
+      "exige_portao": true
+    },
+    "EXTERNA": {
+      "aceita": true,
+      "rotulo": "Fonte externa",
+      "exige_portao": false,
+      "pasta": "livros/questoes-externas",
+      "exige_campos": ["fonte", "licenca"]
+    }
+  },
+
+  "portao_aprovado": {
+    "_sobre": "Questão do Tutor só entra se o portão gravado em tutor.questoes.portao disser tudo isto.",
+    "resolver.ambiguo": false,
+    "resolver.resposta_igual_ao_gabarito": true,
+    "resolver.outras_corretas_vazio": true,
+    "fidelidade.mesmo_descritor": true,
+    "fidelidade.distratores_ok": true
+  },
+
+  "descarte": {
+    "situacao_revisao": ["APOSENTADO"],
+    "removidas": true,
+    "repetidas": {
+      "_sobre": "Duas questões com texto-base + enunciado + alternativas quase iguais: fica só uma (a de maior prioridade de origem).",
+      "similaridade_minima": 0.9
+    },
+    "variante_junto_da_semente": {
+      "_sobre": "Variante só entra junto da própria semente se o nível for diferente ou se a similaridade com ela for baixa.",
+      "sim_semente_maxima": 0.6
+    }
+  },
+
+  "ordem_de_escolha": [
+    "cobrir_niveis: uma questão por nível da escala antes de repetir nível, do mais simples ao mais difícil",
+    "figura_quando_o_descritor_pede: se alguma candidata do descritor tem figura, ao menos metade das escolhidas tem figura",
+    "prioridade_de_origem: EDUTRILHA, EXTERNA, TUTOR_NOVO, TUTOR_VARIANTE",
+    "menos_usadas: menor valor de usos",
+    "id: ordem alfabética, para o resultado ser sempre o mesmo"
+  ],
+
+  "ordem_na_pagina": "nivel crescente; dentro do nível, a ordem de escolha",
+
+  "figuras": {
+    "_sobre": "Figura nunca é pedida à IA. Vem do banco ou da pasta; a pasta ganha do banco.",
+    "pasta": "livros/figuras",
+    "nome_do_arquivo": "<componente>-<ano>/<id da questão>.svg ou .png",
+    "sem_figura_e_com_descricao": "mostrar a descrição da figura num destaque"
+  },
+
+  "anos": {
+    "9º ano": { "componentes": ["MT", "LP"] }
+  }
+}
