@@ -5,6 +5,7 @@
  * lista paginada, a questão aberta ao lado, marcar questões para montar um quiz e liberar um descritor para uma turma.
  */
 
+import { TITULO_DA_FOLHA_CLARA } from "@/features/edutrilha/brand/tela";
 import { useRouter } from "next/navigation";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
@@ -84,7 +85,7 @@ export function BancoDeQuestoes() {
     <PainelSolido>
       <Caminho passos={[{ rotulo: "← Voltar à conversa", href: "/" }, { rotulo: "Banco de questões" }]} />
       <header>
-        <h1 className="text-[26px] font-bold tracking-tight text-slate-900">Banco de questões</h1>
+        <h1 className={TITULO_DA_FOLHA_CLARA}>Banco de questões</h1>
         <p className="text-slate-500">
           As questões que a Prática usa: sementes do EduTrilha e variantes do Tutor, com gabarito e resolução. Só você vê esta
           tela; o aluno nunca vê o gabarito antes de responder.

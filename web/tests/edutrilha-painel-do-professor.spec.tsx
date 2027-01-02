@@ -119,6 +119,22 @@ describe("sem turma, sem rede", () => {
     expect(h.push).toHaveBeenCalledWith("/chat");
   });
 
+  it("o gestor no modo professor abre o parceiro pedagógico sem voltar ao painel do gestor", async () => {
+    h.papel = { carregando: false, docente: false, gestor: true, modoProfessor: true };
+    h.inicio = "/painel-do-professor";
+    responde(dados({}));
+    const { rerender } = render(<PainelDoProfessor />);
+    const botao = (await screen.findByText("Parceiro pedagógico")).closest("button")!;
+    await waitFor(() => expect(botao.disabled).toBe(false));
+    fireEvent.click(botao);
+    // abrirNormas troca o modo: a tela, ainda montada, deixa de ver o modo professor
+    h.papel = { carregando: false, docente: false, gestor: true, modoProfessor: false };
+    h.inicio = "/painel-do-gestor";
+    rerender(<PainelDoProfessor />);
+    expect(h.push).toHaveBeenCalledWith("/chat");
+    expect(h.replace).not.toHaveBeenCalled();
+  });
+
   it("servidor fora: aviso e a conversa continua", async () => {
     h.fetch.mockResolvedValue({ ok: false, status: 500, json: async () => ({}) });
     render(<PainelDoProfessor />);

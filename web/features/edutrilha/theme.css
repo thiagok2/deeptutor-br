@@ -338,10 +338,109 @@ main:has(.et-folha-parceiro) > .et-fundo-assinatura {
 }
 
 /* Folha das páginas (FOLHA_DA_PAGINA em brand/tela.ts): fica acima da camada das ondas (z 5), como a do livro, para
-   o branco não ficar tingido e o painel ganhar foco sobre o fundo (pedido de 01/01). A transparência que sobra é só
-   a da própria folha (97%), sutil. */
-.et-folha {
+   o branco não ficar tingido e o painel ganhar foco sobre o fundo (pedido de 01/01). Transparência de 5% (02/01).
+   A MESMA folha vale para as páginas do upstream feitas com `FeaturePage` (Livros, Escrita com IA, Leitura imersiva,
+   Cadernos, Bases, Parceiros, Perfil…): toda tela lê como um painel branco sobre o fundo (pedido de 02/01). Leitores,
+   editores, chats e a janela de Configurações têm moldura própria e ficam de fora. */
+.et-folha,
+main [data-feature-page] > .dt-page-container {
   z-index: 6;
+  background: color-mix(in srgb, var(--card) 95%, transparent);
+  border: 1px solid rgb(37 99 235 / 0.16);
+  box-shadow: 0 12px 40px -14px rgb(30 58 138 / 0.35);
+}
+.dark :is(.et-folha, [data-feature-page] > .dt-page-container) {
+  border-color: rgb(191 211 255 / 0.14);
+  box-shadow: 0 18px 44px -18px rgb(0 0 0 / 0.55);
+}
+/* Telas da turma e da prática: as cores de dentro são fixas do tema claro, então a folha fica branca nos dois temas. */
+.et-folha.et-folha-clara {
+  background: rgb(255 255 255 / 0.95);
+  /* Sem container: as janelas dessas telas são `fixed` dentro da folha e não podem ficar presas a ela. */
+  container-type: normal;
+}
+/* O fundo da página do upstream era opaco e cortava o véu azul do alto numa linha reta. */
+main [data-feature-page] {
+  background: transparent;
+}
+/* Medidas iguais às de FOLHA_DA_PAGINA (brand/tela.ts). O `!important` é só para o respiro do alto, que o modern.css
+   define com três seletores longos. */
+main [data-feature-page] > .dt-page-container {
+  position: relative;
+  width: calc(100% - 1rem);
+  margin-block: 0.75rem;
+  padding: 1rem;
+  padding-top: 1.25rem !important;
+  border-radius: 0.75rem;
+}
+main [data-feature-page] > .dt-page-container::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  border-radius: 0.75rem 0.75rem 0 0;
+  background: linear-gradient(to right, var(--primary), #60a5fa);
+}
+@media (min-width: 640px) {
+  main [data-feature-page] > .dt-page-container {
+    width: calc(100% - 2rem);
+    margin-block: 1.25rem;
+    padding: 1.5rem;
+    padding-top: 1.5rem !important;
+    border-radius: 1rem;
+  }
+  main [data-feature-page] > .dt-page-container::before {
+    border-radius: 1rem 1rem 0 0;
+  }
+}
+@media (min-width: 1024px) {
+  main [data-feature-page] > .dt-page-container {
+    margin-block: 1.5rem;
+    padding: 2rem;
+    padding-top: 2rem !important;
+  }
+}
+
+/* O título fica dentro da folha em todas essas páginas, na escala do padrão (TITULO_DA_PAGINA: 22/26/30 px, azul do
+   fork). O upstream recorta o título para 1 px quando a barra do topo mostra o nome exato da página (modern.css); aqui
+   o recorte é desfeito, o nome repetido sai da barra (o "Início › página" do fork já localiza) e o ícone grande sai de
+   cima do título, como nos painéis do fork. */
+main:has(.dt-page-bar[data-exact]) [data-feature-page] [data-page-header][data-level="1"] > :first-child {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+}
+main:has(.dt-page-bar[data-exact]) [data-feature-page] [data-page-header][data-level="1"]:not(:has(> [data-page-actions])) {
+  margin-bottom: 1.25rem;
+}
+main:has([data-feature-page] [data-page-header][data-level="1"]) .dt-page-bar[data-exact] > :has(> .dt-crumb.is-feature) {
+  display: none;
+}
+:root[data-ui-layout] [data-feature-page] [data-page-header][data-level="1"] .dt-page-icon {
+  display: none;
+}
+:root[data-ui-layout] [data-feature-page] [data-page-header][data-level="1"] h1 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #1e3a8a;
+}
+@media (min-width: 640px) {
+  :root[data-ui-layout] [data-feature-page] [data-page-header][data-level="1"] h1 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 1024px) {
+  :root[data-ui-layout] [data-feature-page] [data-page-header][data-level="1"] h1 {
+    font-size: 30px;
+  }
+}
+:root[data-ui-layout].dark [data-feature-page] [data-page-header][data-level="1"] h1 {
+  color: #bfd3ff;
 }
 
 /* Livro: cada página é uma folha branca, com uma segunda folha aparecendo por baixo, sobre um fundo bem leve
@@ -760,61 +859,8 @@ main:has([data-reading-workspace]) > :is(.et-fundo-ondas, .et-fundo-assinatura),
 main:has(.dt-note-workspace) > :is(.et-fundo-ondas, .et-fundo-assinatura) {
   display: none;
 }
-main:has(.reading-v2:not([data-reading-workspace])) > .et-fundo-ondas,
-main:has(:is(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton)) > .et-fundo-ondas {
-  opacity: 0.3;
-}
 
-/* D3: nas listas da leitura e da escrita o cabeçalho (ícone, título, descrição) aparece também no computador. O
-   upstream recorta o título para 1 px quando a barra do topo mostra o nome exato da página (modern.css); aqui o
-   recorte é desfeito e o título segue a escala do padrão (TITULO_DA_PAGINA: 22/26/30 px, azul do fork). */
-main:has(.dt-page-bar[data-exact]) .reading-v2 [data-page-header][data-level="1"] > :first-child {
-  position: static;
-  width: auto;
-  height: auto;
-  overflow: visible;
-  clip-path: none;
-  white-space: normal;
-}
-main:has(.dt-page-bar[data-exact]) [data-feature-page].reading-v2 [data-page-header][data-level="1"] {
-  margin-bottom: 1.25rem;
-}
-:root[data-ui-layout="modern"] main:has(.dt-page-bar) [data-feature-page].reading-v2 > .dt-page-container {
-  padding-top: 24px;
-}
-/* Com o título na página, o nome repetido na barra do topo sai (o "Início › Leitura imersiva" do fork já localiza).
-   No tablet ele passava por cima do botão "Nova coleção". */
-main:has([data-feature-page].reading-v2) .dt-page-bar > :has(> .dt-crumb.is-feature) {
-  display: none;
-}
-:is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
-  [data-page-header][data-level="1"] h1 {
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  color: #1e3a8a;
-}
-:is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
-  [data-page-header][data-level="1"] p {
-  font-size: 14px;
-}
-@media (min-width: 640px) {
-  :is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
-    [data-page-header][data-level="1"] h1 {
-    font-size: 26px;
-  }
-}
-@media (min-width: 1024px) {
-  :is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
-    [data-page-header][data-level="1"] h1 {
-    font-size: 30px;
-  }
-}
-.dark :is(.reading-v2, [data-feature-page]:has(.dt-notes-toolbar, .dt-notes-empty, .dt-notes-skeleton))
-  [data-page-header][data-level="1"] h1 {
-  color: #bfd3ff;
-}
+/* D3: o título dentro da página, antes só destas listas, virou regra de todas as páginas (seção da folha, acima). */
 /* Estados vazios, avisos e títulos de janela da leitura na fonte do padrão. A letra com serifa que a pessoa escolhe
    para ler (o "Aa" do leitor, dentro de `[data-reader-unit]`) continua valendo. */
 .reading-v2 .font-serif:not([data-reader-unit] *) {

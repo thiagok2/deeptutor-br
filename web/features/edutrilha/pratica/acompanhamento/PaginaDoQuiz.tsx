@@ -6,6 +6,7 @@
  * encerrar, reabrir e apagar.
  */
 
+import { TITULO_DA_FOLHA_CLARA } from "@/features/edutrilha/brand/tela";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 
@@ -82,7 +83,7 @@ function PaginaDoQuizDaTurma({ turmaId, quizId }: { turmaId: string; quizId: str
       <Caminho passos={[{ rotulo: "← Voltar à conversa", href: "/" }, { rotulo: v.turma.nome || "Turma", href: turmaHref }, { rotulo: q.nome }]} />
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-[26px] font-bold tracking-tight text-slate-900">{q.nome}</h1>
+          <h1 className={TITULO_DA_FOLHA_CLARA}>{q.nome}</h1>
           <p className="text-slate-500">
             {COMPONENTES[q.componente]} · {q.questoes} questões · {q.estado === "encerrado" ? "encerrado" : `prazo ${new Date(q.fecha_em).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}`}
           </p>

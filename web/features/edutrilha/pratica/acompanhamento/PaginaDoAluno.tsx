@@ -5,6 +5,7 @@
  * tela; nada vai ao modelo. Histórico por quiz (nota em ordem de data) e prática livre por semana, para ver melhoria.
  */
 
+import { TITULO_DA_FOLHA_CLARA } from "@/features/edutrilha/brand/tela";
 import { useEffect, useState } from "react";
 
 import { acompanhamento, type PaginaDoAluno as Dados } from "../api";
@@ -69,7 +70,7 @@ function PaginaDoAlunoDaTurma({ turmaId, codigo }: { turmaId: string; codigo: st
       <Caminho passos={[{ rotulo: "← Voltar à conversa", href: "/" }, { ...voltarTurma, rotulo: v.turma.nome || "Turma" }, { rotulo: v.aluno.nome }]} />
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-[26px] font-bold tracking-tight text-slate-900">{v.aluno.nome}</h1>
+          <h1 className={TITULO_DA_FOLHA_CLARA}>{v.aluno.nome}</h1>
           <p className="text-slate-500">Prática no Tutor · {v.turma.nome}</p>
         </div>
         <SeletorDePeriodo valor={periodo} onChange={(p) => (setPagina(1), setPeriodo(p))} />

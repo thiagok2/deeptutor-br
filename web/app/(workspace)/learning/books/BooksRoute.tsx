@@ -1128,7 +1128,8 @@ function BookPageInner() {
           )}
 
           {displayView === 'creator' && (
-            <div className="h-full overflow-y-auto [scrollbar-gutter:stable]">
+            // fork (EduTrilha): `data-feature-page` dá a folha branca das páginas (theme.css).
+            <div data-feature-page className="h-full overflow-y-auto [scrollbar-gutter:stable]">
               <BookCreator
                 back={<button type="button" onClick={() => void handleSelectBook(null)} className="dt-section-back inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground"><ArrowLeft size={14} />{t('All books')}</button>}
                 book={pendingBook}

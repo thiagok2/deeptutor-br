@@ -22,11 +22,6 @@ describe("D2: fundo fora do leitor e do editor", () => {
     );
   });
 
-  it("deixa as ondas suaves nas listas", () => {
-    expect(secao).toMatch(/main:has\(\.reading-v2:not\(\[data-reading-workspace\]\)\) > \.et-fundo-ondas/);
-    expect(secao).toMatch(/\.dt-notes-toolbar, \.dt-notes-empty, \.dt-notes-skeleton\)\) > \.et-fundo-ondas \{\s*opacity: 0\.3;/);
-  });
-
   it("os ganchos do upstream continuam existindo", () => {
     expect(ler("components/reading/workspace/ReadingWorkspace.tsx")).toContain("data-reading-workspace");
     expect(ler("features/notes/components/NoteWorkspace.tsx")).toContain('className="dt-note-workspace"');
@@ -63,27 +58,7 @@ describe("D8: Escrita com IA no nome e em Aprendizagem", () => {
   });
 });
 
-describe("D3: cabeçalho com título nas listas", () => {
-  it("desfaz o recorte do título do upstream só na leitura", () => {
-    expect(secao).toMatch(
-      /main:has\(\.dt-page-bar\[data-exact\]\) \.reading-v2 \[data-page-header\]\[data-level="1"\] > :first-child \{\s*position: static;[\s\S]*?clip-path: none;/,
-    );
-    // o recorte continua no upstream; o fork só o desfaz com escopo
-    expect(ler("features/ui-layout/modern/modern.css")).toContain(
-      'main:has(.dt-page-bar[data-exact]) [data-page-header][data-level="1"] > :first-child',
-    );
-  });
-
-  it("o título segue a escala do padrão nas duas listas", () => {
-    expect(secao).toContain("[data-page-header][data-level=\"1\"] h1 {\n  font-size: 22px;");
-    expect(secao).toMatch(/min-width: 1024px\)[\s\S]*?font-size: 30px;/);
-  });
-
-  it("o nome repetido sai da barra do topo nas listas da leitura", () => {
-    expect(secao).toContain("main:has([data-feature-page].reading-v2) .dt-page-bar > :has(> .dt-crumb.is-feature)");
-    expect(ler("components/layout/LocationCrumbs.tsx")).toContain('className="dt-crumb is-feature"');
-  });
-
+describe("D3: fonte do padrão nas listas", () => {
   it("a serifa sai dos avisos, mas não da leitura escolhida pela pessoa", () => {
     expect(secao).toContain(".reading-v2 .font-serif:not([data-reader-unit] *)");
   });

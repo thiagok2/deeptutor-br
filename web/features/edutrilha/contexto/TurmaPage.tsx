@@ -1,6 +1,7 @@
 "use client";
 
 import { CarregandoPagina } from "@/features/edutrilha/brand/CarregandoPagina";
+import { FOLHA_DA_PAGINA, TITULO_DA_FOLHA_CLARA } from "@/features/edutrilha/brand/tela";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { Fragment, useEffect, useRef, useState } from "react";
@@ -164,7 +165,7 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
   if (pagina === undefined) return <CarregandoPagina />;
   if (pagina === null || !pagina.turma)
     return (
-      <div className="h-full overflow-y-auto"><div className="mx-auto max-w-2xl px-6 py-10 text-[13px]">
+      <div className="h-full overflow-y-auto"><div className={`${FOLHA_DA_PAGINA} et-folha-clara mx-auto max-w-2xl text-[13px] text-slate-800`}>
         {voltar}
         <p className="mt-3">Não consegui abrir esta turma agora, ou ela não é uma das suas turmas.</p>
       </div></div>
@@ -360,11 +361,9 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
   );
 
   return (
-    <div className="h-full overflow-y-auto px-3 py-4 sm:px-5 sm:py-6">
-      {/* relative z-10: acima das ondas da marca (BrandBackdrop, z-[5]); o painel é sólido e quase as esconde. */}
-      <div className="relative z-10 mx-auto w-full max-w-[1280px] rounded-2xl border border-slate-200 bg-[#f2f4f8] text-[13.5px] text-slate-800 shadow-[0_18px_50px_-20px_rgba(30,58,138,0.45)]">
-        <div className="h-1.5 rounded-t-2xl bg-gradient-to-r from-[#93c5fd] via-[#60a5fa] to-[#bfdbfe]" />
-        <div className="space-y-5 p-4 sm:p-6">
+    <div className="h-full overflow-y-auto">
+      <div className={`${FOLHA_DA_PAGINA} et-folha-clara mx-auto max-w-[1280px] text-[13.5px] text-slate-800`}>
+        <div className="space-y-5">
           <nav className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px]" aria-label="Caminho">
             {voltar}
             <span aria-hidden="true" className="text-slate-300">/</span>
@@ -373,7 +372,7 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
 
           <header className="flex flex-wrap items-end justify-between gap-3">
             <div className="min-w-0">
-              <h1 className="flex flex-wrap items-center gap-2 text-[26px] font-bold tracking-tight text-slate-900">
+              <h1 className={`flex flex-wrap items-center gap-2 ${TITULO_DA_FOLHA_CLARA}`}>
                 {t.nome}
                 {t.demonstracao ? (
                   <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11.5px] font-medium text-amber-800">

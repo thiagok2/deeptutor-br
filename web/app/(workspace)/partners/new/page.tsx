@@ -295,7 +295,8 @@ export default function NewPartnerPage() {
       </div>
 
       {/* Step body */}
-      <div className="min-h-0 flex-1 overflow-y-auto">
+      {/* fork (EduTrilha): `data-feature-page` dá a folha branca das páginas (theme.css). */}
+      <div data-feature-page className="min-h-0 flex-1 overflow-y-auto">
         <PageContainer key={step} className="animate-fade-in">
           <div className="mx-auto w-full max-w-2xl">
             <PageHeader title={stepTitle[step].title} description={stepTitle[step].subtitle} />

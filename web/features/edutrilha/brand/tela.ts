@@ -11,11 +11,13 @@
 
 /**
  * A folha branca da página. No celular, margem de 8 px de cada lado e folga pequena; no computador, a folga de sempre.
- * A faixa de cor no alto continua (identidade do fork).
+ * A faixa de cor no alto continua (identidade do fork). Fundo, borda e sombra ficam no theme.css (`.et-folha`), junto
+ * com a folha das páginas do upstream: o Tailwind descarta `bg-[var(--card)]/[0.97]` sem avisar, e a folha ficava sem
+ * fundo nenhum.
  */
 export const FOLHA_DA_PAGINA =
-  "et-folha relative my-3 w-[calc(100%-1rem)] rounded-xl border border-[var(--primary)]/20 bg-[var(--card)]/[0.97] p-4 " +
-  "shadow-[0_12px_40px_-14px_rgba(30,58,138,0.35)] backdrop-blur-sm sm:my-5 sm:w-[calc(100%-2rem)] sm:rounded-2xl " +
+  "et-folha relative my-3 w-[calc(100%-1rem)] rounded-xl p-4 " +
+  "sm:my-5 sm:w-[calc(100%-2rem)] sm:rounded-2xl " +
   "sm:p-6 lg:my-6 lg:p-8 " +
   "before:absolute before:inset-x-0 before:top-0 before:h-1 before:rounded-t-xl sm:before:rounded-t-2xl " +
   "before:bg-gradient-to-r before:from-[var(--primary)] before:to-[#60a5fa]";
@@ -23,6 +25,10 @@ export const FOLHA_DA_PAGINA =
 /** O `<h1>` da página: claramente o maior da tela (22 px no celular, 30 px no computador). */
 export const TITULO_DA_PAGINA =
   "text-[22px] font-bold leading-tight tracking-tight text-[#1e3a8a] sm:text-[26px] lg:text-[30px] dark:text-[#bfd3ff]";
+
+/** O mesmo título nas telas de folha sempre branca (`et-folha-clara`: turma, aluno, quiz, banco de questões). */
+export const TITULO_DA_FOLHA_CLARA =
+  "text-[22px] font-bold leading-tight tracking-tight text-[#1e3a8a] sm:text-[26px] lg:text-[30px]";
 
 /** O `<h2>` de uma seção da página. */
 export const TITULO_DA_SECAO = "text-[16px] font-semibold leading-snug text-[#1e3a8a] lg:text-[18px] dark:text-[#bfd3ff]";

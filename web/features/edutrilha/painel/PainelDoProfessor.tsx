@@ -19,7 +19,7 @@ import {
   Scale,
   type LucideIcon,
 } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
@@ -190,11 +190,14 @@ export function PainelDoProfessor() {
   const dados = useDadosDoPainelDoProfessor();
   const professor = papel.docente || papel.modoProfessor;
   const decidido = !papel.carregando;
+  // O parceiro pedagógico troca o modo para "normas": o gestor deixa de estar no modo professor com esta tela ainda
+  // montada, e o desvio abaixo passava na frente da ida ao chat (ele voltava ao painel do gestor).
+  const saindo = useRef(false);
 
   // Quem não é professor (admin na própria tela, gestor no modo gestor) vai ao seu início (R1.4), só depois que o papel
   // e o início de verdade chegaram.
   useEffect(() => {
-    if (decidido && !professor && inicio && inicio !== TELA_DO_PAINEL_DO_PROFESSOR) router.replace(inicio);
+    if (!saindo.current && decidido && !professor && inicio && inicio !== TELA_DO_PAINEL_DO_PROFESSOR) router.replace(inicio);
   }, [decidido, professor, inicio, router]);
 
   const abrirEspecialista = (turma: TurmaDoPainel, componente: string) => {
@@ -212,6 +215,7 @@ export function PainelDoProfessor() {
     router.push(TELA_DO_PAINEL_DO_GESTOR);
   };
   const pedagogico = () => {
+    saindo.current = true;
     abrirNormas();
     router.push(TELA_DO_CHAT);
   };
