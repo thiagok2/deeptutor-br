@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { ContextoDaConversa } from "@/features/edutrilha/contexto/ContextoDaConversa";
+import { SeloDeContexto } from "@/features/edutrilha/contexto/SeloDeContexto";
 import { anoPorExtenso } from "@/features/edutrilha/contexto/modelo";
 import { __reiniciarSelecao } from "@/features/edutrilha/contexto/selecao";
 import { TurmaPage } from "@/features/edutrilha/contexto/TurmaPage";
@@ -152,25 +153,44 @@ describe("Detalhes no widget da turma", () => {
     await waitFor(() => expect(screen.getByText("9º ano")).toBeTruthy()); // sem "º anoº ano"
   });
 
-  it("escolhida a turma com prática, o atalho leva aos quizzes; a turma sem prática não tem atalho", async () => {
+  it("escolhida a turma com prática, o botão abaixo da caixa de texto leva aos quizzes ou a criar o primeiro; a turma sem prática não tem atalho", async () => {
     rede.status.mockResolvedValue({ perfil: "DOCENTE", is_admin: false });
-    rede.fetch.mockResolvedValue(ok({
+    const ficha = ok({
       conta: { id: "u", nome: "M", perfil: "DOCENTE" }, integracao: true,
       ficha: { nome: "M", cargo: "", especialidade: "", demonstracao: false, atual: true, escolas: [],
         turmas: [
           { id: "ta", nome: "9º A", etapa: "EF", ano: "9º ano", pratica: true, escola_id: "e", vinculo: "ESP", faixas: [] },
           { id: "tb", nome: "7º B", etapa: "EF", ano: "7º ano", pratica: false, escola_id: "e", vinculo: "ESP", faixas: [] },
         ] },
-    }));
-    render(<ContextoDaConversa />);
-    expect(screen.queryByText("🎯 Quizzes da turma")).toBeNull();
+    });
+    let total = 0;
+    rede.fetch.mockImplementation(async (u: string) =>
+      String(u).includes("resumo-da-pratica")
+        ? ok({ tem_pratica: true, pronta: true, quizzes_abertos: total, quizzes_total: total, respostas_7d: 0 })
+        : ficha,
+    );
+    const tela = (emConversa: boolean) => <><ContextoDaConversa /><SeloDeContexto aoTrocar={emConversa ? () => undefined : undefined} /></>;
+    const { rerender } = render(tela(false));
     fireEvent.click(await screen.findByRole("button", { name: /9º A/ }));
-    const atalho = await screen.findByRole("link", { name: "🎯 Quizzes da turma" });
-    expect(atalho.getAttribute("href")).toBe("/turma/ta?aba=pratica&ver=quizzes");
+    // Nenhum quiz na turma: o botão abre o formulário.
+    // Na tela inicial há dois, um por largura de tela; o CSS mostra só um.
+    const criar = await screen.findAllByRole("link", { name: "Criar quiz" });
+    expect(criar.map((a) => a.getAttribute("href"))).toEqual(["/turma/ta?novo_quiz=1", "/turma/ta?novo_quiz=1"]);
+    expect(criar.map((a) => /(max-)?md:hidden/.exec(a.className)?.[0])).toEqual(["md:hidden", "max-md:hidden"]);
+    // Durante a conversa, continua no mesmo lugar.
+    rerender(tela(true));
+    expect(screen.getAllByRole("link", { name: "Criar quiz" }).some((a) => !a.className.includes("md:hidden"))).toBe(true);
+    rerender(tela(false));
     fireEvent.click(screen.getByRole("button", { name: /9º A: trocar a turma/ }));
     fireEvent.click(await screen.findByRole("button", { name: /7º B/ }));
     await screen.findByRole("button", { name: /7º B: trocar a turma/ });
-    expect(screen.queryByText("🎯 Quizzes da turma")).toBeNull();
+    expect(screen.queryByRole("link", { name: /quiz/i })).toBeNull();
+    // Turma que já tem quiz: o botão abre a lista e mostra os abertos.
+    total = 1;
+    fireEvent.click(screen.getByRole("button", { name: /7º B: trocar a turma/ }));
+    fireEvent.click(await screen.findByRole("button", { name: /9º A/ }));
+    const [lista] = await screen.findAllByRole("link", { name: "Quizzes da turma 1 aberto" });
+    expect(lista.getAttribute("href")).toBe("/turma/ta?aba=pratica&ver=quizzes");
   });
 });
 

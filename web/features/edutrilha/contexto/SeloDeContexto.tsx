@@ -6,6 +6,7 @@ import { SeloDasNormas } from "../papel/Normas";
 import { LinhaDoParceiro } from "../papel/ParceiroDaTela";
 import { usePapel } from "../papel/usePapel";
 import { BotaoVoltarAoInicio } from "../papel/VoltarAoInicio";
+import { BotaoDeQuiz } from "../pratica/BotaoDeQuiz";
 import { limparSelecao } from "./selecao";
 import { anoPorExtenso, rotuloComponente } from "./modelo";
 import { useContextoDaTela } from "./useContexto";
@@ -27,14 +28,16 @@ export function SeloDeContexto({ aoTrocar }: { aoTrocar?: () => void } = {}) {
       </>
     );
   if (!ativo || !turma) return <LinhaDoParceiro />;
+  const ano = anoPorExtenso(turma.ano);
+  const anoNoNome = Boolean(ano) && turma.nome.toLocaleLowerCase("pt-BR").includes(ano.toLocaleLowerCase("pt-BR"));
   const partes = [
-    [turma.nome, anoPorExtenso(turma.ano)].filter(Boolean).join(" ").trim(),
+    [turma.nome, anoNoNome ? "" : ano].filter(Boolean).join(" ").trim(),
     estacao ? rotuloComponente(estacao.componente) : "",
     estacao ? `estação ${estacao.nome}` : "",
   ].filter(Boolean);
   return (
     <>
-    <div className="mb-3 mt-2 flex items-center justify-center px-4">
+    <div className="mb-3 mt-2 flex flex-wrap items-center justify-center gap-2 px-4">
       <span className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--muted)] px-3 py-1 text-[12px] text-[var(--foreground)]">
         <span className="truncate">Conversando sobre: {partes.join(" · ")}</span>
         {aoTrocar ? (
@@ -56,6 +59,7 @@ export function SeloDeContexto({ aoTrocar }: { aoTrocar?: () => void } = {}) {
           </button>
         )}
       </span>
+      {turma.pratica ? <BotaoDeQuiz turmaId={turma.id} className={aoTrocar ? "" : "max-md:hidden"} /> : null}
       {/* Gestor no modo professor: volta ao modo gestor sem sair da conversa (spec 20261226-1810, R4). */}
       {gestor && aoTrocar ? <BotaoVoltarAoInicio /> : null}
     </div>

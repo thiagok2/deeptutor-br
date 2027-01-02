@@ -131,12 +131,13 @@ async def resumo_da_pratica(turma_id: str):
         dados = _turma_do_alcance(turma_id)
         nono = repositorio.tem_pratica(dados)
         if not nono:
-            return {"tem_pratica": False, "nono_ano": False, "pronta": False, "quizzes_abertos": 0, "respostas_7d": 0}
+            return {"tem_pratica": False, "nono_ano": False, "pronta": False, "quizzes_abertos": 0,
+                    "quizzes_total": 0, "respostas_7d": 0}
         pronta = codigos.da_turma(turma_id) is not None and bool(repositorio.liberacoes(turma_id, cache=False))
-        abertos, respostas = painel.contagens_da_pratica(turma_id)
+        abertos, total, respostas = painel.contagens_da_pratica(turma_id)
         # ``nono_ano`` fica por compatibilidade; o que a tela lê é ``tem_pratica`` (spec 20261227-1608, D1).
         return {"tem_pratica": True, "nono_ano": True, "pronta": pronta, "quizzes_abertos": abertos,
-                "respostas_7d": respostas}
+                "quizzes_total": total, "respostas_7d": respostas}
 
     return await _rodar(montar)
 

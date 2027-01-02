@@ -35,10 +35,10 @@ def test_resumo_da_pratica(prof, monkeypatch):
     estado = {"codigo": CODIGO, "libs": []}
     monkeypatch.setattr(codigos, "da_turma", lambda tid: estado["codigo"])
     monkeypatch.setattr(repositorio, "liberacoes", lambda tid, cache=True: estado["libs"])
-    monkeypatch.setattr(painel, "contagens_da_pratica", lambda tid: (2, 34))
+    monkeypatch.setattr(painel, "contagens_da_pratica", lambda tid: (2, 3, 34))
     r = prof.get(f"/api/edutrilha/pratica/turmas/{TURMA}/resumo-da-pratica").json()
     assert r == {"tem_pratica": True, "nono_ano": True, "pronta": False, "quizzes_abertos": 2,
-                 "respostas_7d": 34}  # sem liberação
+                 "quizzes_total": 3, "respostas_7d": 34}  # sem liberação
     estado["libs"] = [{"id": "l1", "componente": "MT", "descritor": None, "por_estacao": False}]
     assert prof.get(f"/api/edutrilha/pratica/turmas/{TURMA}/resumo-da-pratica").json()["pronta"] is True
     estado["codigo"] = None
@@ -49,7 +49,8 @@ def test_resumo_da_pratica(prof, monkeypatch):
 def test_resumo_de_turma_que_nao_e_de_nono_ano(prof, monkeypatch):
     monkeypatch.setattr(repositorio, "turma", lambda tid: {"turma_id": tid, "nome": "2º A", "ano_escolar": "2º ano"})
     assert prof.get(f"/api/edutrilha/pratica/turmas/{TURMA}/resumo-da-pratica").json() == {
-        "tem_pratica": False, "nono_ano": False, "pronta": False, "quizzes_abertos": 0, "respostas_7d": 0}
+        "tem_pratica": False, "nono_ano": False, "pronta": False, "quizzes_abertos": 0, "quizzes_total": 0,
+        "respostas_7d": 0}
 
 
 def test_liberar_varios_assuntos_pula_os_ja_liberados(prof, monkeypatch):

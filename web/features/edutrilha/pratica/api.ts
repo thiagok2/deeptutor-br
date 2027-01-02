@@ -205,7 +205,7 @@ export const professor = {
       body: JSON.stringify({ componente, descritores }),
     }),
   resumo: (id: string) =>
-    chamar<{ nono_ano: boolean; pronta: boolean; quizzes_abertos: number; respostas_7d: number }>(
+    chamar<{ nono_ano: boolean; pronta: boolean; quizzes_abertos: number; quizzes_total?: number; respostas_7d: number }>(
       `${PROF}/turmas/${encodeURIComponent(id)}/resumo-da-pratica`,
     ),
   retirar: (id: string, liberacao: string) =>

@@ -314,13 +314,14 @@ def respostas_do_quiz(quiz_id: str) -> list[dict[str, Any]]:
     )
 
 
-def contagens_da_pratica(turma_id: str) -> tuple[int, int]:
-    """Quizzes abertos agora e respostas dos últimos 7 dias (resumo da "Prática no Tutor", spec 20261227-1532)."""
+def contagens_da_pratica(turma_id: str) -> tuple[int, int, int]:
+    """Quizzes abertos agora, todos os quizzes (para a tela saber se falta criar o primeiro) e respostas dos últimos 7 dias (resumo da "Prática no Tutor", spec 20261227-1532)."""
     linhas = _consultar(
         "select (select count(*) from tutor.pratica_quizzes where turma_id = %s::uuid and removido_em is null "
         "  and encerrado_em is null and abre_em <= now() and fecha_em > now()) as abertos, "
+        "(select count(*) from tutor.pratica_quizzes where turma_id = %s::uuid and removido_em is null) as total, "
         "(select count(*) from tutor.pratica_tentativas where turma_id = %s::uuid "
         "  and criado_em >= now() - interval '7 days') as respostas",
-        [turma_id, turma_id],
+        [turma_id, turma_id, turma_id],
     )
-    return int(linhas[0]["abertos"]), int(linhas[0]["respostas"])
+    return int(linhas[0]["abertos"]), int(linhas[0]["total"]), int(linhas[0]["respostas"])
