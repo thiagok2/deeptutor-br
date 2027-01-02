@@ -14,6 +14,8 @@ import {
   BookMarked,
 } from "lucide-react";
 
+import { corDoAno } from "./coresDoAno";
+
 type Tipo = "questoes" | "livreto" | "gestor" | "serie";
 const TIPOS: readonly string[] = ["questoes", "livreto", "gestor", "serie"];
 type Componente = "MT" | "LP" | "outro";
@@ -61,6 +63,10 @@ export function capaNaEstante(titulo: string, ficha?: FichaResumida | null): Cap
   };
   let [fundo, lombada] = cores[componente];
   if (tipo === "gestor") [fundo, lombada] = ["linear-gradient(150deg, #7c2d12 0%, #b45309 50%, #d97706 100%)", "#7c2d12"];
+
+  // Uma cor por ano (spec 20270102-1141, 16a): lombada, selo, etiqueta e a capa desenhada.
+  const doAno = tipo === "gestor" ? undefined : corDoAno(ano);
+  if (doAno) [fundo, lombada] = [`linear-gradient(150deg, ${doAno} 0%, ${doAno}cc 100%), #ffffff`, doAno];
 
   const Icone: LucideIcon =
     tipo === "gestor" ? Landmark : tipo === "questoes" ? ListChecks : componente === "MT" ? Calculator : componente === "LP" ? BookOpenText : BookMarked;
@@ -113,7 +119,12 @@ export function CapaNaEstante({
       <div className="relative flex h-full flex-col justify-between py-4 pl-7 pr-4 text-white">
         {/* Sem espaço para os dois na mesma linha, o selo do ano desce, à direita: a capa corta o que passa da borda. */}
         <div data-capa-topo="" className="flex flex-wrap items-start gap-2">
-          <span className="max-w-full rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
+          {/* Sobre a capa gerada (clara), o branco translúcido sumia: a etiqueta leva a cor da lombada. */}
+          <span
+            data-capa-rotulo=""
+            className={`max-w-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider ${imagem ? "rounded-lg text-center max-sm:px-1 max-sm:tracking-normal" : "rounded-full bg-white/15"}`}
+            style={imagem ? { background: c.lombada } : undefined}
+          >
             {c.rotulo}
           </span>
           {c.ano ? (
