@@ -20,6 +20,7 @@ import { SHOW_UPSTREAM_LINKS } from "@/features/edutrilha/upstream-links";
 import { BrandBackdrop } from "@/features/edutrilha/brand/BrandBackdrop";
 import { FaixaVerComo } from "@/features/edutrilha/VerComo";
 import { MarcaDeDesenvolvimento } from "@/features/edutrilha/MarcaDeDesenvolvimento";
+import { NovidadesDaVersao } from "@/features/edutrilha/novidades/NovidadesDaVersao";
 import { useTranslation } from "react-i18next";
 import { useDevice } from "@/hooks/useDevice";
 import { ModelGoPromoCard } from "@/components/sidebar/ModelGoPromoCard";
@@ -132,6 +133,7 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
           className="relative isolate flex min-w-0 flex-1 flex-col overflow-hidden bg-[var(--background)]"
         >
           <BrandBackdrop />
+          <NovidadesDaVersao />
           <div className="flex h-11 shrink-0 items-center gap-1 border-b border-[var(--border)] px-2 md:hidden">
             <button
               type="button"
@@ -152,7 +154,7 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
               />
               <NomeDoTutor className="text-[16px]" />
             </Link>
-            <MarcaDeDesenvolvimento className="ml-auto mr-1" />
+            <MarcaDeDesenvolvimento className="ml-auto mr-10" />
           </div>
 
           {/* The bar and the page share slots: a page header hands its
