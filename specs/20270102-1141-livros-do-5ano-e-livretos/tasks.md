@@ -1,30 +1,30 @@
 # Tarefas: livros do 5º ano e livretos dos anos sem prova
 
-Status: escritas em 02/01/2027, aguardando o ok do Thiago para começar. Requisitos e design aprovados em 02/01.
+Status: aprovadas em 02/01/2027. Tarefas 1 a 5 feitas (LP 5º com 9,6 mil palavras, só no local, sem publicar); parado na 6. Requisitos e design aprovados em 02/01.
 
 Regras: textos escritos na sessão local, sem API paga. Commit, push, deploy e envio à produção só com ok, cada um no seu
 momento.
 
 ## Bloco A: montador e partes comuns
 
-- [ ] 1. Montador `livros/scripts/montar_livro.py`
+- [x] 1. Montador `livros/scripts/montar_livro.py`
   - Lê `livro.yaml` e os capítulos, inclui as partes comuns e converte em blocos do livro.
   - Mantém o mesmo id ao montar de novo: capa, ficha e publicação ficam. Recusa livro sem a marca dele.
   - Sem `--aplicar`, só mostra o que faria.
   - _Requirements: R6.2, R6.3 · Design: D1, D2_
-- [ ] 2. Conferência automática e testes
+- [x] 2. Conferência automática e testes
   - Regras da D5 dentro do montador, e `tests/multi_user/test_edutrilha_livros_montar.py`, sem banco, rede ou IA.
   - Casos: montar duas vezes, capa e ficha preservadas, livro do 9º recusado, descritor faltando, sobra de "9º ano".
   - _Requirements: R4.4, R5.2, R7.2 · Design: D5_
-- [ ] 3. Partes comuns do 5º ano em `livros/comuns/`
+- [x] 3. Partes comuns do 5º ano em `livros/comuns/`
   - `oficina-5ano.md` e `neurodivergencia.md`, condensadas do LP 9º e de `neurodivergencia-na-sala.md`.
   - _Requirements: R4.1 a R4.4 · Design: D1, D3_
 
 ## Bloco B: piloto, LP 5º
 
-- [ ] 4. Escrever os 7 capítulos em `livros/5ano/lp-serie/` (~12 mil palavras, 15 descritores)
+- [x] 4. Escrever os 7 capítulos em `livros/5ano/lp-serie/` (~12 mil palavras, 15 descritores)
   - _Requirements: R1, R5 · Design: D3_
-- [ ] 5. Montar no local, conferir na tela (computador e celular) e reler contra a base do 5º
+- [x] 5. Montar no local, conferir na tela (computador e celular) e reler contra a base do 5º
   - _Requirements: R5.1, R7.2 · Design: D2, D5_
 - [ ] 6. **Parada:** Thiago confere tamanho, tom e atividades. Ajustes antes de seguir.
   - _Requirements: R7.1 · Design: D7_

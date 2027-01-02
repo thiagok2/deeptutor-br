@@ -1,0 +1,22 @@
+# Spec 20270102-1141. Montar: livros/scripts/montar_livro.py livros/5ano/lp-serie
+id: bk_lp5serie01
+marca: 5ano/lp-serie
+titulo: "Língua Portuguesa 5º ano: leitura por descritor e oficina das quatro estações"
+descricao: >-
+  Livro curto, de professor para professor. Para cada um dos 15 descritores de leitura do 5º ano: o que a criança precisa
+  saber fazer, o erro mais comum e uma atividade para as quatro estações, pronta para a oficina.
+tipo: serie
+componente: LP
+ano: "5º"
+palavras: 12000
+preliminar: true
+bases: [lingua-portuguesa-5ano, comum]
+descritores: [D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15]
+capitulos:
+  - 01-estacoes-e-oficina
+  - 02-procedimentos-de-leitura
+  - 03-coerencia-e-coesao
+  - 04-genero-e-relacao-entre-textos
+  - 05-efeitos-de-sentido
+  - 06-neurodivergencia
+  - 07-fechamento
