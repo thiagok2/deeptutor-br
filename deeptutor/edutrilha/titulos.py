@@ -28,13 +28,27 @@ _PRIMEIRAS = (3, 6, 10)
 _DEPOIS_A_CADA = 5
 
 _SISTEMA = (
-    "Você dá títulos a conversas de professores e gestores da educação com o Tutor. O título diz o objetivo da pessoa "
+    "Você dá títulos a conversas de professores e gestores da educação com o Tutor. "
+    "Regra principal: o título nunca traz nome de pessoa (aluno, professor ou qualquer outra), nem quando a conversa "
+    "é sobre uma pessoa só; diga aluno, aluna, a turma ou o papel. Errado: \"Plano para Yasmin no 5º Ano B\"; "
+    "certo: \"Plano para uma aluna do 5º Ano B\". O título diz o objetivo da pessoa "
     "na conversa: o que ela quer fazer, decidir ou entender. Comece pelo assunto concreto (documento, meta, turma, "
     "tema), nunca por verbo genérico (Entender, Analisar, Discutir), e nomeie o documento ou o lugar quando houver; se a pergunta for vaga, use o documento ou o assunto que a "
     "resposta do Tutor nomeia. "
     "Exemplos: \"Metas de alfabetização do PME 2015 de Maceió\", \"Prioridades da educação infantil no novo PME\". "
     "Português do Brasil, 4 a 8 palavras. Responda só o título, sem aspas, sem markdown e sem ponto final."
 )
+
+
+# Linha somada ao prompt do título do primeiro turno (upstream, title_service.py).
+LINHA_SEM_NOME = (
+    " Never include a person's name (student, teacher or anyone else) in the title;"
+    " say aluno, aluna, the class or the role instead."
+)
+
+
+def linha_sem_nome() -> str:
+    return LINHA_SEM_NOME
 
 
 # --- regra -------------------------------------------------------------------------------------------------------

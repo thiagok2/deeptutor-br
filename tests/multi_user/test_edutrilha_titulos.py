@@ -173,3 +173,17 @@ def test_todas_passa_pela_pasta_do_admin_uma_vez(monkeypatch):
     monkeypatch.setattr(identity, "load_users", lambda: usuarios)
     assert titulos._contas(True, "") == [("u_a", True), ("u_p", False)]
     assert titulos._contas(False, "u_x") == [("u_x", False)]
+
+
+def test_titulo_sem_nome_de_pessoa():
+    assert "nunca traz nome de pessoa" in titulos._SISTEMA
+    assert "name" in titulos.linha_sem_nome()
+
+
+def test_guarda_de_sync_titulo_sem_nome():
+    from deeptutor.services.session.turns import title_service
+
+    fonte = inspect.getsource(title_service.SessionTitleService._maybe_generate_session_title)
+    assert "fork (EduTrilha)" in fonte
+    assert "sys_prompt += _linha_sem_nome()" in fonte
+    assert fonte.index("_linha_sem_nome()") < fonte.index("async def _collect_title")

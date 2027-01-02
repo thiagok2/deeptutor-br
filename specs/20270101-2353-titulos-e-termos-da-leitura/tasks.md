@@ -28,3 +28,12 @@
   - Feito 02/01, com ok. O plano contou 94 porque os 5 admins dividem a mesma pasta (admin_scope) e a pasta era
     visitada 5 vezes; `_contas` agora passa por ela uma vez só (teste novo). Aplicado uma vez por pasta: 50 conversas
     em 4 pastas, 50 trocadas, modelo padrão de produção (GPT), centavos.
+
+## Depois do fechamento
+
+- [x] 9. Título sem nome de pessoa (pedido do Thiago, 02/01)
+  - Regra principal no prompt do fork e `linha_sem_nome()` somada ao prompt do título do primeiro turno (upstream,
+    `title_service.py`, linha com "fork (EduTrilha)", registro no guia e `test_guarda_de_sync_titulo_sem_nome`).
+  - Conferido no gpt-4.1-mini com conversas que citam aluna pelo nome: "Plano para uma aluna do 5º Ano B",
+    "Atividade de Matemática Adaptada para PEI".
+  - Falta (com ok): deploy e refazer em produção os 5 títulos renomeados com nome de aluno.

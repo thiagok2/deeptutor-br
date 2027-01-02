@@ -104,6 +104,11 @@ class SessionTitleService:
                     f"[Assistant]\n{_clip_text(first_assistant, 1500)}"
                 )
 
+            # fork (EduTrilha): título sem nome de pessoa (spec 20270101-2353).
+            from deeptutor.edutrilha.titulos import linha_sem_nome as _linha_sem_nome
+
+            sys_prompt += _linha_sem_nome()
+
             async def _collect_title() -> str:
                 if os.getenv("DEEPTUTOR_CHAT_ENGINE") == "typescript-native":
                     from deeptutor.runtime.ts_engine.completion import complete_native
