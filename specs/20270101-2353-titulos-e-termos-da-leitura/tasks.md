@@ -36,4 +36,5 @@
     `title_service.py`, linha com "fork (EduTrilha)", registro no guia e `test_guarda_de_sync_titulo_sem_nome`).
   - Conferido no gpt-4.1-mini com conversas que citam aluna pelo nome: "Plano para uma aluna do 5º Ano B",
     "Atividade de Matemática Adaptada para PEI".
-  - Falta (com ok): deploy e refazer em produção os 5 títulos renomeados com nome de aluno.
+  - Commit ceb83ff6e. Em produção, com ok (02/01): os 5 títulos com nome de aluna refeitos com a regra nova (ex.:
+    "Desempenho de uma aluna da turma 5º Ano B"). Falta (com ok): push e deploy, para valer nas conversas novas.
